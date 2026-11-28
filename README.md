@@ -2,7 +2,7 @@
 
 **Mountain bike invention from 1869 to today — who patented it, who fought over it, and when it became free for everyone to use.**
 
-An interactive timeline of mountain bike intellectual property: 692 patents and applications spanning 1869 to 2026, organized into nine categories, with dedicated views for the industry's major litigation, a live stats dashboard, four distinct visual themes, and zero build tooling required. A single HTML file that opens in any browser.
+An interactive timeline of mountain bike intellectual property: 699 patents and applications spanning 1869 to 2026, organized into nine categories, with dedicated views for the industry's major litigation, a live stats dashboard, four distinct visual themes, and zero build tooling required. A single HTML file that opens in any browser.
 An interactive timeline of mountain bike intellectual property: 591 patents and applications spanning 1869 to 2026, organized into nine categories, with dedicated views for the industry's major litigation, a live stats dashboard, four distinct visual themes, and zero build tooling required. A single HTML file that opens in any browser.
 An interactive timeline of mountain bike intellectual property: 564 patents and applications spanning 1869 to 2026, organized into nine categories, with dedicated views for the industry's major litigation, a live stats dashboard, four distinct visual themes, and zero build tooling required. A single HTML file that opens in any browser.
 An interactive timeline of mountain bike intellectual property: 563 patents and applications spanning 1869 to 2026, organized into nine categories, with dedicated views for the industry's major litigation, a live stats dashboard, four distinct visual themes, and zero build tooling required. A single HTML file that opens in any browser.
@@ -17,10 +17,10 @@ An interactive timeline of mountain bike intellectual property: 563 patents and 
 
 | | |
 |---|---|
-| **Total entries** | 692 |
+| **Total entries** | 699 |
 | **Year range** | 1869 – 2026 |
-| **Active patents** | 287 |
-| **Expired patents** | 330 |
+| **Active patents** | 292 |
+| **Expired patents** | 332 |
 | **Total entries** | 591 |
 | **Year range** | 1869 – 2026 |
 | **Active patents** | 240 |
@@ -40,7 +40,7 @@ An interactive timeline of mountain bike intellectual property: 563 patents and 
 | **Brands** | 243 |
 | **Named inventors** | 79 |
 | **Non-US jurisdictions** | 15 (AU, BE, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 618 |
+| **Verified entries** | 625 |
 | **Verified entries** | 517 |
 | **Verified entries** | 490 |
 | **Verified entries** | 489 |
@@ -1113,3 +1113,4 @@ Facts, figures and quotations taken from third-party studies and sources remain 
 - 2026-11-28: Queue batch 10 (7 cards, 669 → 676): Fox air shock with an external air can over the damper (US 6,311,962), GT flex joint replacing a rear pivot (US 5,797,613 + CIPs 5,865,456, 5,947,499, 6,092,823), Giant shock sharing the lower-link pivot (US 7,806,422), Giant frame with a torsion member at the chainstay pivot (US 6,793,230), Shimano wide-narrow cassette sprocket (US 10,378,637 + division 10,927,940), Speedplay off-road pedal and cleat with hard non-metal wear surfaces (US 9,499,231 + CIP 9,511,817), Madsen rear suspension defined by its instant center (US 10,745,078 + CIP 10,933,941). All tier v from Google Patents records and PDFs; the CIP and division members are listed from the parent's family record only. The cited-often list of uncarded 1996+ grants is now nearly exhausted; what remains is on hold (Yeti 12,145,684, 12,077,241, 10,766,563), needs review (Fox 11,306,798, Answer 6,505,719, Zusy 9,598,131, Trvstper 10,518,839) or off-topic.
 - 2026-11-28: Onewheel and Hyundai (9 cards, 676 → 685): Future Motion US 9,101,817 (self-stabilizing skateboard, + 9,400,505), 9,962,597 (shock suspension, + 10,272,319), 10,010,784 (four-bar suspension, + 10,343,050/051), 11,123,629 (transverse shock, + 11,484,776/12,005,340/12,324,978), 11,273,364 (rider-detection footpad, + 11,590,409), 11,299,059 (charger-ID port, + 12,246,613), 11,890,528 (concave side rails), 12,187,373 (T-slot foot stops); Hyundai US 8,727,057 (three-wheeled car rear suspension). All verified on Google Patents, all active. Off-topic for MTB strictly; added at Jon's request.
 - 2026-11-28: Queue batch 11 (7 cards, 685 → 692): Fox seat post US 9,422,018 (+ 10,472,013, 11,021,204, 11,897,571, 12,491,961), Fox 2009 bypass chains US 10,415,662 (+ 9,353,818), 10,443,671 (+ 11,499,601), 10,094,443 (+ 9,616,728, 10,781,879, 11,408,482), Fox set-up app US 10,086,670 (+ 8,838,335, 9,278,598, 10,759,247), Fox position-sensitive damper US 10,677,309 (+ 11,796,028), Shimano rear derailleur US 8,419,573 (lapsed June 2025). Needs review: the Fox bypass chains share one 2009 provisional but sit in separate continuation chains (one card each); expiry years follow Google's chain dates (10,086,670 shown 2032, earliest chain filing Sept 2012); 9,422,018 is a continuation-in-part chain, so its 2031 expiry includes 527 PTA days from a 2009 earliest filing; US 10,086,670 claims software, not hardware. Tier v (verified on Google Patents).
+- 2026-11-28: Queue batch 12 (7 cards, 692 → 699): Fox compression isolator US 10,400,847 (+ 9,784,333, 9,038,791, 11,519,477), Fox bottom-out active valve US 11,306,798 (+ 10,814,689, 11,131,361, 12,504,053, 12,504,054), Fox adjustable pilot-valve damper US 11,299,233 (+ 10,723,409, 11,866,120), Fox gas spring travel control US 9,415,653 (+ 10,132,379, 10,941,828; expired for unpaid fees), Trvstper inline-shock fork US 10,518,839 (+ 10,549,813), RockShox retrofit disc brake mount US 5,957,244 (expired 2018), Zusy articulated two-wheeler US 9,598,131 (+ 10,414,457). Needs review: Fox 11,306,798 is a continuation-in-part of two CIPs (expiry follows Google's adjusted date, 2029); Trvstper's assignee is shown as Trvstper → Specialized (2021 assignment) as on the other Trvstper card; Zusy is an individual inventor and off the usual bike-component path (articulated-frame two-wheeler, cited by 7 Atlas cards); Shimano US 10,378,637 was already carded and dropped from the list; Fox 10,821,795 (separate adjustable-damper division) left uncarded. Tier v (verified on Google Patents).
