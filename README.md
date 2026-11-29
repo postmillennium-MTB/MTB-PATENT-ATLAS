@@ -6,7 +6,7 @@
 
 🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
 
-- **What it is:** an interactive timeline of mountain bike intellectual property: 713 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and four visual themes. One HTML file that opens in any browser.
+- **What it is:** An interactive timeline of mountain bike intellectual property: 713 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and four visual themes. One HTML file that opens in any browser.
 - **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are still in force.
 - **Languages:** English and French, switchable in the header.
 
