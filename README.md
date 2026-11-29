@@ -2,11 +2,20 @@
 
 **Mountain bike invention from 1869 to today — who patented it, who fought over it, and when it became free for everyone to use.**
 
-An interactive timeline of mountain bike intellectual property: 713 patents and applications spanning 1869 to 2026, organized into nine categories, with dedicated views for the industry's major litigation, a live stats dashboard, four distinct visual themes, and zero build tooling required. A single HTML file that opens in any browser.
+[![MTB Patent Atlas: timeline, search and Patent of the Day](docs/readme-hero.png)](https://postmillenniumrenaissance.com/atlas)
 
-🔗 **Live:** [postmillennium-mtb.github.io/MTB-PATENT-ATLAS](https://postmillennium-mtb.github.io/MTB-PATENT-ATLAS/)
-📁 **Repo:** [github.com/postmillennium-MTB/MTB-PATENT-ATLAS](https://github.com/postmillennium-MTB/MTB-PATENT-ATLAS)
+🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
+
+- **What it is:** An interactive timeline of mountain bike intellectual property: 713 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and four visual themes. One HTML file that opens in any browser.
+- **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are still in force.
+- **Languages:** English and French, switchable in the header.
+
+📁 **Repo:** [github.com/postmillennium-MTB/MTB-PATENT-ATLAS](https://github.com/postmillennium-MTB/MTB-PATENT-ATLAS) · Also on [GitHub Pages](https://postmillennium-mtb.github.io/MTB-PATENT-ATLAS/)
 ✍️ A RedFoxRun / PostMillennium MTB project.
+
+## Accuracy policy
+
+Every date, number, inventor and claim is checked against the patent text or Google Patents. When a source disagrees with a pasted answer, a press article or an earlier version of a card, the source wins. A card only shows what the record supports; a patent number that can't be confirmed stays blank instead of guessed. Each card carries a confidence tier (verified, medium, draft), and the counts below show how many sit at each.
 
 ---
 
@@ -29,7 +38,7 @@ An interactive timeline of mountain bike intellectual property: 713 patents and 
 | **Medium confidence** | 39 |
 | **Draft / in progress** | 35 |
 
-This table is a snapshot. For live, always-current numbers — plus a category breakdown and a most-patented-names leaderboard — see the **📊 Stats** tab in the tool itself, which recomputes from the data on every load.
+The card total in the intro and this table is one number, rewritten from the data by `node tools/sync_counts.js`; CI (`verify_data.js`) fails if it drifts. For live, always-current numbers — plus a category breakdown and a most-patented-names leaderboard — see the **📊 Stats** tab in the tool itself, which recomputes from the data on every load.
 
 ---
 
