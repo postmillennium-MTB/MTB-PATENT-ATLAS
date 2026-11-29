@@ -2,7 +2,7 @@
 
 **Mountain bike invention from 1869 to today — who patented it, who fought over it, and when it became free for everyone to use.**
 
-An interactive timeline of mountain bike intellectual property: 706 patents and applications spanning 1869 to 2026, organized into nine categories, with dedicated views for the industry's major litigation, a live stats dashboard, four distinct visual themes, and zero build tooling required. A single HTML file that opens in any browser.
+An interactive timeline of mountain bike intellectual property: 713 patents and applications spanning 1869 to 2026, organized into nine categories, with dedicated views for the industry's major litigation, a live stats dashboard, four distinct visual themes, and zero build tooling required. A single HTML file that opens in any browser.
 An interactive timeline of mountain bike intellectual property: 591 patents and applications spanning 1869 to 2026, organized into nine categories, with dedicated views for the industry's major litigation, a live stats dashboard, four distinct visual themes, and zero build tooling required. A single HTML file that opens in any browser.
 An interactive timeline of mountain bike intellectual property: 564 patents and applications spanning 1869 to 2026, organized into nine categories, with dedicated views for the industry's major litigation, a live stats dashboard, four distinct visual themes, and zero build tooling required. A single HTML file that opens in any browser.
 An interactive timeline of mountain bike intellectual property: 563 patents and applications spanning 1869 to 2026, organized into nine categories, with dedicated views for the industry's major litigation, a live stats dashboard, four distinct visual themes, and zero build tooling required. A single HTML file that opens in any browser.
@@ -17,10 +17,10 @@ An interactive timeline of mountain bike intellectual property: 563 patents and 
 
 | | |
 |---|---|
-| **Total entries** | 706 |
+| **Total entries** | 713 |
 | **Year range** | 1869 – 2026 |
-| **Active patents** | 294 |
-| **Expired patents** | 337 |
+| **Active patents** | 296 |
+| **Expired patents** | 342 |
 | **Total entries** | 591 |
 | **Year range** | 1869 – 2026 |
 | **Active patents** | 240 |
@@ -37,10 +37,10 @@ An interactive timeline of mountain bike intellectual property: 563 patents and 
 | **Confirmed no patent** | 12 |
 | **Litigated entries** | 31 |
 | **Patent Fights (named rivalries)** | 9 |
-| **Brands** | 243 |
+| **Brands** | 244 |
 | **Named inventors** | 79 |
 | **Non-US jurisdictions** | 15 (AU, BE, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 632 |
+| **Verified entries** | 639 |
 | **Verified entries** | 517 |
 | **Verified entries** | 490 |
 | **Verified entries** | 489 |
@@ -1115,3 +1115,4 @@ Facts, figures and quotations taken from third-party studies and sources remain 
 - 2026-11-28: Queue batch 11 (7 cards, 685 → 692): Fox seat post US 9,422,018 (+ 10,472,013, 11,021,204, 11,897,571, 12,491,961), Fox 2009 bypass chains US 10,415,662 (+ 9,353,818), 10,443,671 (+ 11,499,601), 10,094,443 (+ 9,616,728, 10,781,879, 11,408,482), Fox set-up app US 10,086,670 (+ 8,838,335, 9,278,598, 10,759,247), Fox position-sensitive damper US 10,677,309 (+ 11,796,028), Shimano rear derailleur US 8,419,573 (lapsed June 2025). Needs review: the Fox bypass chains share one 2009 provisional but sit in separate continuation chains (one card each); expiry years follow Google's chain dates (10,086,670 shown 2032, earliest chain filing Sept 2012); 9,422,018 is a continuation-in-part chain, so its 2031 expiry includes 527 PTA days from a 2009 earliest filing; US 10,086,670 claims software, not hardware. Tier v (verified on Google Patents).
 - 2026-11-28: Queue batch 12 (7 cards, 692 → 699): Fox compression isolator US 10,400,847 (+ 9,784,333, 9,038,791, 11,519,477), Fox bottom-out active valve US 11,306,798 (+ 10,814,689, 11,131,361, 12,504,053, 12,504,054), Fox adjustable pilot-valve damper US 11,299,233 (+ 10,723,409, 11,866,120), Fox gas spring travel control US 9,415,653 (+ 10,132,379, 10,941,828; expired for unpaid fees), Trvstper inline-shock fork US 10,518,839 (+ 10,549,813), RockShox retrofit disc brake mount US 5,957,244 (expired 2018), Zusy articulated two-wheeler US 9,598,131 (+ 10,414,457). Needs review: Fox 11,306,798 is a continuation-in-part of two CIPs (expiry follows Google's adjusted date, 2029); Trvstper's assignee is shown as Trvstper → Specialized (2021 assignment) as on the other Trvstper card; Zusy is an individual inventor and off the usual bike-component path (articulated-frame two-wheeler, cited by 7 Atlas cards); Shimano US 10,378,637 was already carded and dropped from the list; Fox 10,821,795 (separate adjustable-damper division) left uncarded. Tier v (verified on Google Patents).
 - 2026-11-29: Queue batch 13 (7 cards, 699 → 706): Fox remotely operated reservoir valve US 9,239,090 (+ 12,698,818), K2 in-chamber bypass shock US 6,244,398 (expired 2017), Saris cassette power meter US 7,775,128 (+ 8,141,438; assigned to SRAM 2019, in force to 2028), Bohn electronically controlled suspension US 6,050,583 (+ 6,149,174; expired 2017, assigned to Shimano 2008), Cannondale electronic suspension US 5,971,116 (expired 2017), Miller anti-bob system US 6,935,157 (lapsed for unpaid fees 2017), Fox on-the-fly air spring US 7,703,585 (expired 2022). Needs review: Fox 9,239,090 is a continuation-in-part of two CIPs (expiry 2031 = January 2010 earliest filing + 505 PTA days); Fox 7,703,585 has later chain members (7,641,028, 8,752,681, 9,567,029, 10,202,166) left uncarded; Cannondale's division US 6,073,736 (valve assembly) and Bohn's CIP US 6,336,648 (anti-dive) left as separate families; K2 and Miller carded with no brand tag, Bohn tagged Shimano for the 2008 assignment; Saris is a power-meter patent, off the suspension path but cited by MTB cards. Tier v (verified on Google Patents).
+- 2026-11-29: Queue batch 14 (7 cards, 706 → 713): Segway/Deka balancing-transporter card US 6,223,104 (+ 6,332,103, 6,553,271, 6,288,505; all expired), Giant fluid regulating device US 6,254,067 (lapsed 2009), Marzocchi coil shock US 6,318,525 (expired 2019, assigned to Fox 2016), Specialized dropper post US 8,328,454 (+ 8,702,336; in force), Campagnolo electric derailleur US 6,623,389 (+ IT 1310731 B1; expired 2020), Shimano motorized seat post US 8,016,349 (in force), Öhlins three-chamber shock US 6,446,771 (lapsed 2014). Needs review: the Segway card is off the bike path by design (one card for four patents cited by 8 Atlas cards each; other Segway/Deka patents not carded); the four Segway patents sit in separate Google families and the headline is the most-cited, 6,223,104; Marzocchi is tagged Marzocchi only despite the 2016 Fox assignment; Specialized and Shimano posts are carded as comp; figure numerals are read from the drawings, claim 1 only for the Segway patents. Tier v (verified on Google Patents).
