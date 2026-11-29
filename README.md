@@ -3,9 +3,6 @@
 **Mountain bike invention from 1869 to today — who patented it, who fought over it, and when it became free for everyone to use.**
 
 An interactive timeline of mountain bike intellectual property: 699 patents and applications spanning 1869 to 2026, organized into nine categories, with dedicated views for the industry's major litigation, a live stats dashboard, four distinct visual themes, and zero build tooling required. A single HTML file that opens in any browser.
-An interactive timeline of mountain bike intellectual property: 591 patents and applications spanning 1869 to 2026, organized into nine categories, with dedicated views for the industry's major litigation, a live stats dashboard, four distinct visual themes, and zero build tooling required. A single HTML file that opens in any browser.
-An interactive timeline of mountain bike intellectual property: 564 patents and applications spanning 1869 to 2026, organized into nine categories, with dedicated views for the industry's major litigation, a live stats dashboard, four distinct visual themes, and zero build tooling required. A single HTML file that opens in any browser.
-An interactive timeline of mountain bike intellectual property: 563 patents and applications spanning 1869 to 2026, organized into nine categories, with dedicated views for the industry's major litigation, a live stats dashboard, four distinct visual themes, and zero build tooling required. A single HTML file that opens in any browser.
 
 🔗 **Live:** [postmillennium-mtb.github.io/MTB-PATENT-ATLAS](https://postmillennium-mtb.github.io/MTB-PATENT-ATLAS/)
 📁 **Repo:** [github.com/postmillennium-MTB/MTB-PATENT-ATLAS](https://github.com/postmillennium-MTB/MTB-PATENT-ATLAS)
@@ -21,18 +18,6 @@ An interactive timeline of mountain bike intellectual property: 563 patents and 
 | **Year range** | 1869 – 2026 |
 | **Active patents** | 292 |
 | **Expired patents** | 332 |
-| **Total entries** | 591 |
-| **Year range** | 1869 – 2026 |
-| **Active patents** | 240 |
-| **Expired patents** | 276 |
-| **Total entries** | 564 |
-| **Year range** | 1869 – 2026 |
-| **Active patents** | 229 |
-| **Expired patents** | 260 |
-| **Total entries** | 563 |
-| **Year range** | 1869 – 2026 |
-| **Active patents** | 232 |
-| **Expired patents** | 256 |
 | **Pending applications** | 47 |
 | **Confirmed no patent** | 12 |
 | **Litigated entries** | 31 |
@@ -41,9 +26,6 @@ An interactive timeline of mountain bike intellectual property: 563 patents and 
 | **Named inventors** | 79 |
 | **Non-US jurisdictions** | 15 (AU, BE, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
 | **Verified entries** | 625 |
-| **Verified entries** | 517 |
-| **Verified entries** | 490 |
-| **Verified entries** | 489 |
 | **Medium confidence** | 39 |
 | **Draft / in progress** | 35 |
 
@@ -135,7 +117,7 @@ body copy, and buttons stay on the shared Barlow/Barlow Condensed pair for
 consistent readability across themes.
 
 ### 🌐 Language switcher (English / French)
-An EN/FR toggle sits in the header next to the theme switcher. Every piece of UI chrome — filter labels, tabs, buttons, tooltips, the Stats and Patent Fights view copy, the footer, and the Colorado MTB Innovation panel — is fully translated. **The French text for the patent write-ups themselves (titles, summaries, and "why it matters" analysis) is AI-drafted and has not yet been checked by a French speaker against the English original** — a banner says so on-page for as long as that's true, and stays until a real review happens. This is a deliberate, disclosed tradeoff, not an oversight: patent-law and suspension-engineering terminology is exactly the kind of text where a wrong word is worse than no word, so it's flagged rather than presented as finished. All 276 entries have a drafted French version as of the latest pass — the 7 that briefly rendered English-only under French (added to `main` while the initial translation branch was in flight: the three absoluteBLACK EU design entries, the two WickWerks/RampWerks chainring patents, the RampWerks v. absoluteBLACK litigation entry, and the Shimano Ice Tech rotor) were caught up in a follow-up pass rather than left as a permanent gap. New entries added from here forward are expected to ship bilingual from the start; the `tx()`/`txEN()` fallback mechanism described above still exists and still renders English gracefully for any field that isn't, so a future gap stays an honest one rather than a rendering bug. Language choice is remembered per-browser via `localStorage` (a preference only — the tool works fine with it empty), the page opens in English by default, and every deep link (`#p=...`) and Patent Fights jump-link resolves to the same card regardless of which language is active. A bare `#fr` or `#en` in the URL — e.g. `.../MTB-PATENT-ATLAS/#fr`, or the same on a page that embeds the atlas in an iframe pointed at that URL — opens directly in that language and updates the saved preference, so it works as a shareable/embeddable link, not just a same-session toggle. It combines with the other deep-link params too (`#cat=susp&lang=fr`), using `lang=fr`/`lang=en` instead of the bare form in that case.
+An EN/FR toggle sits in the header next to the theme switcher. Every piece of UI chrome — filter labels, tabs, buttons, tooltips, the Stats and Patent Fights view copy, the footer, and the Colorado MTB Innovation panel — is fully translated. **The French text for the patent write-ups themselves (titles, summaries, and "why it matters" analysis) is AI-drafted and has not yet been checked by a French speaker against the English original** — a banner says so on-page for as long as that's true, and stays until a real review happens. This is a deliberate, disclosed tradeoff, not an oversight: patent-law and suspension-engineering terminology is exactly the kind of text where a wrong word is worse than no word, so it's flagged rather than presented as finished. Every entry has a drafted French version as of the latest pass — the 7 that briefly rendered English-only under French (added to `main` while the initial translation branch was in flight: the three absoluteBLACK EU design entries, the two WickWerks/RampWerks chainring patents, the RampWerks v. absoluteBLACK litigation entry, and the Shimano Ice Tech rotor) were caught up in a follow-up pass rather than left as a permanent gap. New entries added from here forward are expected to ship bilingual from the start; the `tx()`/`txEN()` fallback mechanism described above still exists and still renders English gracefully for any field that isn't, so a future gap stays an honest one rather than a rendering bug. Language choice is remembered per-browser via `localStorage` (a preference only — the tool works fine with it empty), the page opens in English by default, and every deep link (`#p=...`) and Patent Fights jump-link resolves to the same card regardless of which language is active. A bare `#fr` or `#en` in the URL — e.g. `.../MTB-PATENT-ATLAS/#fr`, or the same on a page that embeds the atlas in an iframe pointed at that URL — opens directly in that language and updates the saved preference, so it works as a shareable/embeddable link, not just a same-session toggle. It combines with the other deep-link params too (`#cat=susp&lang=fr`), using `lang=fr`/`lang=en` instead of the bare form in that case.
 
 **Proper nouns and assignee names are left untranslated, by design.** In the French text, company, brand, product, person, and place names — and the titles of cited patents and articles — appear exactly as in the English original. A patent's title is its identity on the record, and translating an assignee or brand would make an entry harder to match against USPTO or Google Patents. The surrounding common nouns are translated normally. An untranslated name in the French version is intentional, not a missed translation.
 
@@ -276,6 +258,10 @@ The Atlas rules for families:
    A family member with its own card is left out of the parent card's `nums[]`, and the two cards link to each other with `[[card:…]]`.
 8. **Search, links and the citation map** already treat every number in `nums[]` as the card: search finds the card by any member's number, `entry.js find`/`show` accept any member, `patent_details.py` reports a member as "already in the Atlas", and the citation map counts a citation to any member as a citation to the card. Count totals count cards, not documents, so adding family members to a card never changes them.
 
+### Adding a card
+
+The step-by-step process lives outside this file so it stays current: **`CLAUDE.md`** (the short operating guide) and **`docs/card-checklist.md`** and **`docs/reference.md`** (full detail). In outline: check for duplicates and patent families (`node tools/entry.js find`), fetch the facts and drawings with the *Fetch patent figure* workflow, write the card with `tools/entry.js add`, make thumbnails (`tools/make_thumbs.py`), run `node tools/sync_counts.js`, `node tools/verify_data.js` and `node tools/smoke_test.js`, append a bullet to "Recent updates" below, and add a dated line at the top of the `WHATS_NEW` array in `index.html` (the date is the day the card goes live; the checks fail if a card bullet is newer than the newest `WHATS_NEW` date). Then open a pull request.
+
 ### Adding a new brand or inventor
 
 Every value used in an entry's `who[]` array must already exist in `BRANDS` (companies) or `INVENTORS` (named individuals, `{label, key}` pairs) near the top of the script. If a chip doesn't appear in the filter row, the missing registration here is the first place to check.
@@ -304,10 +290,10 @@ Corrections, additional patents, and better sourcing are welcome — open an iss
 
 ---
 
-## Recent updates (September 2026)
+## Recent updates (September–November 2026)
 
 - **Added a language switcher: English / French.** EN/FR buttons sit next to the theme switcher in the header. All UI chrome (filter labels, buttons, tooltips, the Stats and Patent Fights view copy, the footer, and the Colorado MTB Innovation panel) is translated and wired through a `T[lang]` registry, with helper accessors (`t()` for chrome strings, `tx()` for data fields) that fall back to English if a translation is ever missing. Every `t`/`s`/`w` field — plus image alt text and captions — across all 256 patent entries, and the `title`/`sub`/`stakes`/`outcome` fields on all 7 Patent Fights, was converted from a plain string to a `{en, fr}` object. Deep links (`#p=...`) and Patent Fights → card jump-links use a stable, English-derived slug so they keep working regardless of which language is active when a link is generated or opened; free-text search checks both languages at once so switching languages mid-session never breaks a query already typed. Language choice persists via `localStorage` (a preference only — same pattern as the theme switcher, the tool works fine with it empty) and the page defaults to English.
-- **The French translation of the 256 entries is AI-drafted and unreviewed.** A banner says so on-page whenever French is selected (dismissible for that page view, but it comes back on reload or re-selecting French, rather than being permanently silenced) and stays until a French speaker has actually checked the technical/legal terminology against the English source — patent-law and suspension-engineering vocabulary is exactly the kind of text where a wrong word is worse than no word. Treat the French data as a first draft, not a verified translation, until that review happens.
+- **The French translation of every entry is AI-drafted and unreviewed.** A banner says so on-page whenever French is selected (dismissible for that page view, but it comes back on reload or re-selecting French, rather than being permanently silenced) and stays until a French speaker has actually checked the technical/legal terminology against the English source — patent-law and suspension-engineering vocabulary is exactly the kind of text where a wrong word is worse than no word. Treat the French data as a first draft, not a verified translation, until that review happens.
 - **Scope note for future language additions:** the `T` registry and the `{en, fr}` field pattern are built to extend to more languages (add a language button, a `T.xx` chrome block, and an `xx` key on each `{en, fr}` data field) without another structural pass — but no German, Spanish, or other-language content has been drafted yet.
 - **Reconciled with four entries added to `main` after the translation pass.** The three absoluteBLACK EU design entries, the two WickWerks/RampWerks chainring patents plus the RampWerks v. absoluteBLACK litigation entry (and its new Patent Fight), and the Shimano Ice Tech rotor entry all landed on `main` independently while this branch's translation work was in progress. None were retranslated here — they carry through as plain English strings and render correctly under either language via the same `tx()`/`txEN()` fallback that already covers any not-yet-translated field, consistent with the gap called out above. `NATOFFICE.EU`'s label was converted to a `{en, fr}` pair to match the rest of that registry (a plain string there would have broken `natOfficeFull()`'s language lookup), and the `shareText` patent count was bumped 256 → 263 in both languages to match the new total.
 - **Added `#fr`/`#en` as direct-load language links.** A bare `#fr` or `#en` at the end of the URL (e.g. `.../MTB-PATENT-ATLAS/#fr`) now opens the page straight into that language and updates the remembered `localStorage` preference, the same as clicking the toggle — meant for a link or iframe `src` on postmillenniumrenaissance.com that should always land in French, without waiting for a click. Combines with the existing filter/search deep-link params via `lang=fr`/`lang=en` (`#cat=susp&lang=fr`) rather than the bare form. Read once at initial page load, same as every other deep-link param — it doesn't react to the hash changing after the page is already open, which matches how `#p=...`/`#cat=...` already behave.
