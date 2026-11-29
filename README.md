@@ -17,6 +17,20 @@
 
 Every date, number, inventor and claim is checked against the patent text or Google Patents. When a source disagrees with a pasted answer, a press article or an earlier version of a card, the source wins. A card only shows what the record supports; a patent number that can't be confirmed stays blank instead of guessed. Each card carries a confidence tier (verified, medium, draft), and the counts below show how many sit at each.
 
+## How a card is structured
+
+One card per patent family. The parent, or the granted member that best matches the product, is the headline number; continuations and foreign counterparts sit on the same card as a collapsed list. A member gets its own card only when it adds new matter, covers a different mechanism, was litigated or licensed on its own, or has its own story ([full family rules](#patent-families-and-continuations)).
+
+- **Title:** brand first, then the product or idea, then the number, for example "Fox inertia-valve damper + adjustable pressure-relief (US 9,746,049)".
+- **Text:** a hook, a plain-language summary (`s`), a "why it matters" (`w`), and links to related cards. Every text field exists in English and French.
+- **Dates and status:** filing year, grant year, estimated expiry and status (active, expired, pending, unknown) describe the whole family, and the card says when members differ.
+- **Confirmed no patent (`np: true`):** inventions that were never patented, such as open standards, trademarks and trade secrets, get a card with no number and no expiry, so the Atlas shows what was free from day one.
+- **Dated "What's new" entry:** every change that adds cards also adds a dated line to the What's new strip on the Atlas tab, so the strip always shows the latest additions. A check fails when it falls behind.
+
+## Corrections
+
+Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Correct a card" form](https://github.com/postmillennium-MTB/MTB-PATENT-ATLAS/issues/new?template=correct-card.yml). To suggest a patent the Atlas is missing, use the [Suggest a patent form](https://github.com/postmillennium-MTB/MTB-PATENT-ATLAS/issues/new?template=suggest-patent.yml). Corrections are checked against the patent record before a card changes, and the record wins.
+
 ---
 
 ## At a glance
@@ -996,11 +1010,22 @@ This was an open question from July 2026 through mid-September: every entry then
 
 ---
 
+## Roadmap (ideas, not promises)
+
+Ideas on the list. None is scheduled and any may change or never ship.
+
+- **Patent Clock:** a year slider where every drawing flips from locked to free as its patent expires, with a running count.
+- **More Match modes:** a Guess the brand round alongside the existing decade, timeline and daily games.
+- **More See it move:** the animated linkage viewer extended beyond its current three designs, plus a two-up race comparing axle paths side by side.
+- **Constellation:** a mini map, a top-level tab of its own, and a share image of the current view.
+
 ## License
 
 Copyright (c) 2026 Post Millennium Renaissance (https://www.postmillenniumrenaissance.com).
 
 Released under the [PolyForm Noncommercial License 1.0.0](LICENSE). In short: free to use, copy, modify and share for any noncommercial purpose, including personal use, research, education, and use by charities, environmental-protection organizations and government institutions. Commercial use needs a separate license; ask through postmillenniumrenaissance.com. Copies must keep the `Required Notice:` line in `LICENSE`. The license text controls over this summary.
+
+**Credits.** Created and written by Jon (RedFoxRun / Post Millennium Renaissance). Patent drawings come from the published patent documents, which are public records, and each card links back to its patent. Drawings marked as illustrations or sketches are labelled on the card and are not patent drawings.
 
 Facts, figures and quotations taken from third-party studies and sources remain the property of their authors. This license covers only this project's own code, selection and arrangement of material, and original text. Third-party components keep their own licenses.
 - **Ten more bike-rack cards from the constellation map (474 → 484), with drawings and thumbnails.** Rogers US 3,921,869; Berchman US 4,171,077; Red Rock US 5,647,521; Phillips US 6,406,051; Hilk/Yakima US 6,435,523; McLemore US 6,491,195; Softride US 7,815,083; Hammond US 9,862,439; Preston WO 2003/064214 (ceased, no grant); Walstrom US 2001/0035446 (abandoned). All `v`. Fee-lapsed patents carry `exp: null` as with the rotor-cover card; the three pre-1995 filings use the term rules.
