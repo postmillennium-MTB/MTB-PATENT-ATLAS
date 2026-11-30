@@ -433,6 +433,14 @@ PIC_DIRS.forEach(dn => {
   const all = fs.readdirSync(dir);
   if (all.length > 600) console.log(`  NOTE: ${dn}/ holds ${all.length} entries (keep under ~600; GitHub's web view truncates at 1,000)`);
   all.filter(f => IMG_EXT.test(f)).forEach(f => picFiles.push({ dn, f }));
+  if (dn === 'pictures') {
+    /* pictures/ is closed at the files in tools/pictures_original.txt; new drawings go in pictures2/. */
+    try {
+      const orig = new Set(fs.readFileSync(path.join(repoRoot, 'tools', 'pictures_original.txt'), 'utf8').split('\n').filter(Boolean));
+      const added = all.filter(f => IMG_EXT.test(f) && !orig.has(f));
+      if (added.length) console.log(`  WARNING: new drawing(s) in pictures/ -- move to pictures2/: ${added.join(', ')}`);
+    } catch (e) { /* list missing: skip */ }
+  }
 });
 {
   /* A file name must be unique across both folders (thumbnails are keyed by name),

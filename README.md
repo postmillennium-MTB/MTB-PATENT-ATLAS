@@ -164,6 +164,17 @@ Canfield (Lance & Chris) · Dave Weagle · Horst Leitner · Joe Breeze · Josh A
 
 ---
 
+## Where drawings live
+
+Patent drawings are in two folders, **`pictures/`** and **`pictures2/`**. GitHub's web view truncates a folder with more than 1,000 entries and stops accepting uploads to it, so on 2026-11-30 the drawings were split in two. The split is alphabetical, not by patent number, so nobody has to work out which folder a patent belongs in: `pictures/` holds the first 522 files (up to `US5550599A.png`) and `pictures2/` holds the rest.
+
+- **New drawings go in `pictures2/`.** A card's image path names the folder its file is in (`pictures2/US1234567A.png`).
+- A drawing uploaded to `pictures/` by mistake still works, but a check on every upload (**Drawings folder check** in the Actions tab) shows a warning so it can be moved.
+- Thumbnails stay together in `pictures/thumbs/`, named after the drawing, so a file name must be unique across both folders.
+- Each folder should stay under about 600 files; `node tools/verify_data.js` notes it when one gets close. When `pictures2/` fills up, start `pictures3/` the same way.
+
+---
+
 ## Tech stack
 
 Single HTML file. No build step, no package manager, no framework. Six Google Fonts loaded via CDN: Barlow and Barlow Condensed for shared body/UI text, plus one display font per visual theme (Nunito, Bitter, Anton, IBM Plex Mono — see "Four distinct visual themes" above). Opens directly in a browser or deploys as-is to GitHub Pages. Tested against a jsdom harness covering filtering, theme token application, era-bracket aggregation at all three bar-chart granularities, Patent Fights rendering, Stats view rendering and click-through, going-free-soon matching, deep-link read/write (including graceful fallback when the browser blocks URL rewriting), surprise-me from every tab, Colorado panel visibility, scroll-arrow behavior, `who[]` registration integrity against `BRANDS`/`INVENTORS`, and regression across all major features after each build.
@@ -1140,3 +1151,5 @@ Facts, figures and quotations taken from third-party studies and sources remain 
 - 2026-11-30: Constellation: new "Stay put / Spring back" control (EN/FR, remembered per browser, default Stay put) decides whether a dragged dot is pinned where it is dropped or drifts back to its layout position; "Reset dots" appears while any dot is pinned and releases them. No card changes.
 
 - 2026-11-30: RockShox US 5,186,481 card: added Fig. 2 (front view of the fork) and Fig. 8 (top view of the cross member) to the existing drawing, with EN/FR captions and alt text; numerals read from the patent's drawing descriptions. Dates, inventor and assignee re-checked on Google Patents (filed April 3, 1991, granted February 16, 1993, expired fee related). Tier v.
+- 2026-11-30: Added a "Where drawings live" section and a **Drawings folder check** workflow that warns when a new drawing lands in `pictures/` instead of `pictures2/`; `verify_data.js` prints the same warning. No card changes.
+- 2026-11-29: Design clean-up (no card data changed): 13 duplicated CSS rules merged (no visual change); one list of design settings at the top of the stylesheet (9 text sizes from 11px, 8 spacing steps 4-64px, 4 line spacings, 4 screen widths) and the page switched over to it (173 text sizes, 437 spacings, 31 line spacings, 7 media queries). Odd values snapped to the nearest step: text rounds up (nothing below 11px), spacing rounds down to keep the compact feel; breakpoints 360->380, 600->639, 760->900, 911->899.
