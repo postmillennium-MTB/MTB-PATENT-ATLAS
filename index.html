@@ -3546,6 +3546,7 @@ const T = {
     cmapZoomIn:"Zoom in", cmapZoomOut:"Zoom out", cmapZoomFit:"Fit", cmapZoomFitAria:"Reset the view and fit the whole map", cmapSpin:"Auto-rotate",
     cmapSelDetails:"Details below",
     cmapToolAria:"What dragging does", cmapToolRotate:"Rotate", cmapToolMove:"Move dots",
+    cmapDropAria:"When you let go of a dot", cmapDropLabel:"Dropped dots", cmapDropStay:"Stay put", cmapDropSpring:"Spring back", cmapDropReset:"Reset dots", cmapDropResetAria:"Release every pinned dot and let the layout settle again",
     cmapHintMove:"Drag a dot: the dots it is linked to follow, the rest push away. Drag empty space to rotate. Tap a dot to select it. Pinch to zoom, two fingers to slide.",
     cmapHint:"One finger rotates. Tap a dot to select it. Pinch to zoom, two fingers to slide. Switch to Move dots to drag a dot.",
     cmapPickTitle:"Pick a patent", cmapPickBody:"Tap any dot to see what it cites and what cites it. Arrows point from the newer patent to the older one it cites.",
@@ -3761,6 +3762,7 @@ const T = {
     cmapZoomIn:"Zoom avant", cmapZoomOut:"Zoom arrière", cmapZoomFit:"Tout", cmapZoomFitAria:"Rétablir la vue et afficher toute la carte", cmapSpin:"Rotation auto",
     cmapSelDetails:"Détails ci-dessous",
     cmapToolAria:"Effet du glissement", cmapToolRotate:"Pivoter", cmapToolMove:"Déplacer les points",
+    cmapDropAria:"Quand vous lâchez un point", cmapDropLabel:"Points lâchés", cmapDropStay:"Restent en place", cmapDropSpring:"Reviennent", cmapDropReset:"Réinitialiser", cmapDropResetAria:"Libérer tous les points épinglés et laisser la carte se réorganiser",
     cmapHintMove:"Glissez un point : ceux auxquels il est lié le suivent, les autres s'écartent. Glissez dans le vide pour pivoter. Touchez un point pour le choisir. Pincez pour zoomer, deux doigts pour glisser.",
     cmapHint:"Un doigt pivote. Touchez un point pour le choisir. Pincez pour zoomer, deux doigts pour glisser. Passez à Déplacer les points pour tirer un point.",
     cmapPickTitle:"Choisissez un brevet", cmapPickBody:"Touchez un point pour voir ce qu'il cite et ce qui le cite. Les flèches vont du brevet le plus récent vers le brevet plus ancien qu'il cite.",
@@ -5489,9 +5491,11 @@ const CITE_GRIP_LINK = 0.03;       // link strength on the dragged dot's own lin
 const CITE_HELD_SHOVE = 4;           // the dragged dot's push on the others is this many times the normal repulsion
 const CITE_TOUCH_HALO = 24;          // px around a dot that a finger still grabs (a mouse gets 10)
 const CITE_MOVE_REHEAT = 0.35;      // dragging a dot in Move mode warms the layout back up to this, so the other dots push away and settle
+const CITE_DROP_KEY = "pmr-patent-atlas-constellation-drop";   // "stay" (a dropped dot is pinned where you let go) or "spring" (it drifts back to where the layout wants it)
+function citeLoadDrop(){ try{ return localStorage.getItem(CITE_DROP_KEY)==="spring"?"spring":"stay"; }catch(e){ return "stay"; } }   // default: stay, as on the phone before this control existed
 const CITE_GOOGLE_PATENT_URL = "https://patents.google.com/patent/";
 
-const CITE = { built:false, N:[], X:[], E:[], EX:[], top:[], mode:"web", tool:"move", showExt:false, cats:null, sel:null, hover:null, q:"",
+const CITE = { built:false, N:[], X:[], E:[], EX:[], top:[], mode:"web", tool:"move", drop:citeLoadDrop(), showExt:false, cats:null, sel:null, hover:null, q:"",
   k:1, tx:0, ty:0, alpha:0, laidOut:false, W:0, H:0, raf:0, t0:0, C:{}, drag:{node:null,pan:false,moved:false,down:false,px:0,py:0,depth:0,pull:false}, pts:new Map(), pinch:0, ro:null,
   yaw:CITE_START_YAW, pitch:CITE_START_PITCH, cam:600, ox:0, zmin:0, zmax:1, spin:!window.matchMedia("(prefers-reduced-motion: reduce)").matches };
 
@@ -5531,7 +5535,8 @@ function citeTheme(){
 
 /* ---- Layout: a small force simulation in 3D (repel, links, gravity) ---- */
 function citeYearX(y){ return y<CITE_YEAR_BREAK ? (y-CITE_YEAR_BREAK)*CITE_YEAR_OLD_PX : (y-CITE_YEAR_BREAK)*CITE_YEAR_PX; }
-function citeSeed(){
+function citeUnpinAll(){ for(const n of CITE.N.concat(CITE.X)) n.pinned=false; }
+function citeSeed(){ citeUnpinAll();
   const ns=citeNodes(), N=ns.length||1;
   if(CITE.mode==="year"){ let lo=1e9,hi=-1e9; ns.forEach(n=>{ const x=citeYearX(n.y); lo=Math.min(lo,x); hi=Math.max(hi,x); }); CITE.ox=(lo+hi)/2; }
   ns.forEach((n,i)=>{
@@ -5569,7 +5574,7 @@ function citeTick(){
     dx*=f; dy*=f; dz*=f; t.vx-=dx*b; t.vy-=dy*b; t.vz-=dz*b; s.vx+=dx*(1-b); s.vy+=dy*(1-b); s.vz+=dz*(1-b);
   }
   for(const n of ns){
-    if(n.held){ n.vx=n.vy=n.vz=0; continue; }              // the dot under the pointer in Move mode stays where it is dragged
+    if(n.held||n.pinned){ n.vx=n.vy=n.vz=0; continue; }   // the dot under the pointer in Move mode stays where it is dragged; a pinned one (Stay put) stays where it was dropped
     const gy=CITE_GRAVITY*a*(yearMode?CITE_YEAR_GRAVITY_Y:1);
     n.vx-=n.x*CITE_GRAVITY*a*(yearMode?0:1); n.vy-=n.y_*gy; n.vz-=n.z*gy;
     n.vx*=0.6; n.vy*=0.6; n.vz*=0.6;
@@ -5578,6 +5583,7 @@ function citeTick(){
   }
   CITE.alpha*=0.985;
 }
+function citeSyncReset(){ const b=document.getElementById("cmDropReset"); if(b) b.hidden=!CITE.N.concat(CITE.X).some(n=>n.pinned); }   // "Reset dots" shows only while something is pinned
 function citeCenter(){                                    // put the middle of the cloud's bounding box on the origin, so it turns about its own middle
   const ns=citeNodes(); if(!ns.length) return;
   const lo=[1e9,1e9,1e9], hi=[-1e9,-1e9,-1e9];
@@ -5803,6 +5809,11 @@ function renderCite(){
         <button type="button" data-cm-mode="web" aria-pressed="${CITE.mode==="web"}">${t("cmapModeWeb")}</button>
         <button type="button" data-cm-mode="year" aria-pressed="${CITE.mode==="year"}">${t("cmapModeYear")}</button>
       </div>
+      <div class="cm-seg" role="group" aria-label="${citeEsc(t("cmapDropAria"))}" title="${citeEsc(t("cmapDropLabel"))}">
+        <button type="button" data-cm-drop="stay" aria-pressed="${CITE.drop==="stay"}">${t("cmapDropStay")}</button>
+        <button type="button" data-cm-drop="spring" aria-pressed="${CITE.drop==="spring"}">${t("cmapDropSpring")}</button>
+      </div>
+      <button type="button" class="cm-btn" id="cmDropReset" aria-label="${citeEsc(t("cmapDropResetAria"))}" hidden>${t("cmapDropReset")}</button>
       <button type="button" class="cm-btn" id="cmExt" aria-pressed="${CITE.showExt}">${t(CITE.showExt?"cmapExtHide":"cmapExtShow")}</button>
       <button type="button" class="cm-btn" id="cmSpin" aria-pressed="${CITE.spin}"${CITE.mode==="web"?"":" hidden"}>${t("cmapSpin")}</button>
     </div>
@@ -5888,7 +5899,7 @@ function renderCite(){
     const h=hit(x,y); if(h!==CITE.hover){ CITE.hover=h; cv.style.cursor=h?(CITE.tool==="move"?"grab":"pointer"):"grab"; showTip(h,x,y); citeDraw(); } else if(h) showTip(h,x,y);
   };
   const end=e=>{ const had=pts.size; pts.delete(e.pointerId); CITE.pinch=0; CITE.pmx=null;
-    if(had===1){ if(!drag.moved) citeSelect(drag.node); if(drag.node) drag.node.held=false; drag.node=null; drag.pan=false; drag.pull=false; cv.style.cursor="grab"; }
+    if(had===1){ if(!drag.moved) citeSelect(drag.node); if(drag.node){ if(drag.pull&&drag.moved&&CITE.drop==="stay") drag.node.pinned=true; drag.node.held=false; citeSyncReset(); } drag.node=null; drag.pan=false; drag.pull=false; cv.style.cursor="grab"; }
     else if(had===2){ const r=[...pts.values()][0]; if(r){ drag.px=r[0]; drag.py=r[1]; } }          // the finger left behind carries on turning from where it is
     if(!pts.size) drag.down=false; };
   cv.onpointerup=end; cv.onpointercancel=end;
@@ -5917,6 +5928,14 @@ function renderCite(){
     const h=document.getElementById("cmHint"); if(h) h.textContent=t(CITE.tool==="move"?"cmapHintMove":"cmapHint");
     if(CITE.tool==="move") citeStopSpin();
   });
+  tl.querySelectorAll("[data-cm-drop]").forEach(b=>b.onclick=()=>{
+    CITE.drop=b.dataset.cmDrop;
+    try{ localStorage.setItem(CITE_DROP_KEY,CITE.drop); }catch(e){ /* storage blocked -- the choice still holds for this visit */ }
+    tl.querySelectorAll("[data-cm-drop]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));
+    if(CITE.drop==="spring"){ citeUnpinAll(); if(CITE.alpha<CITE_MOVE_REHEAT) CITE.alpha=CITE_MOVE_REHEAT; citeRun(); citeSyncReset(); }   // switching to Spring back lets pinned dots go home
+  });
+  $("#cmDropReset").onclick=()=>{ citeUnpinAll(); citeSyncReset(); if(CITE.alpha<CITE_MOVE_REHEAT) CITE.alpha=CITE_MOVE_REHEAT; citeRun(); };
+  citeSyncReset();
   $("#cmExt").onclick=()=>citeSetExt(!CITE.showExt);
   tl.querySelectorAll("[data-cm-cat]").forEach(b=>b.onclick=()=>{
     const k=b.dataset.cmCat, all=Object.keys(CATS);
