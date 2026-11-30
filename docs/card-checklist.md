@@ -89,7 +89,7 @@ broken, so you don't have to police them by eye.
       thumbnail everywhere). Each has `alt` (what is drawn, with its reference
       numerals) and `caption`, both languages.
 - [ ] Non-patent image: caption ends "— not a patent drawing", `"link": false`.
-- [ ] `python3 tools/make_thumbs.py pictures/<file>` for each new first drawing.
+- [ ] `python3 tools/make_thumbs.py pictures2/<file>` for each new first drawing.
 - [ ] If the thumbnail shows a printed date or patent number, add the file stem
       to `GAME_HIDDEN_DRAWINGS`.
 

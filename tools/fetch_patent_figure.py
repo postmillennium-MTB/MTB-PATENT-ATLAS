@@ -87,7 +87,7 @@ def parse_number(raw):
                     code) -- only meaningful when canonical_name starts with
                     "US"; for a non-US number it's the same digits, unused
                     by the (US-only) USPTO endpoint.
-    canonical_name  what the file should be called, matching pictures/'s
+    canonical_name  what the file should be called, matching the drawings folders'
                     dominant <COUNTRY><number><kind>.png convention. A bare
                     number or one already prefixed "US" defaults to the US
                     office, covering the vast majority of numbers in this
@@ -538,7 +538,7 @@ def main():
     print("Candidates are in %s/ -- nothing has been added to pictures/." % args.out)
     print("To finish a figure:")
     print("  1. look at the candidates and pick the one that shows the mechanism")
-    print("  2. rename it to US<number><kind>.png and move it into pictures/")
+    print("  2. rename it to US<number><kind>.png and move it into pictures2/")
     print("  3. read <patent>.report.txt and check the entry's number, title,")
     print("     inventor and dates against the PDF's own front page")
     print("  4. write img + bilingual imgAlt on the entry, describing the actual")

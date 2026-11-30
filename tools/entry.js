@@ -6,7 +6,7 @@
      node tools/entry.js find <text>...      duplicate check: matches num, nums, title, assignee, who
      node tools/entry.js show <ref>          one card as readable JSON (ref = number, num-N, or line:<n>)
      node tools/entry.js near <ref> [n]      the cards just before/after it (one line each), to pick placement
-     node tools/entry.js pics <num>...       drawings in pictures/ for these numbers (and whether a thumbnail exists)
+     node tools/entry.js pics <num>...       drawings in pictures/ and pictures2/ for these numbers (and whether a thumbnail exists)
      node tools/entry.js template            a blank card to fill in
      node tools/entry.js add <file.json> --after <ref>
                                              insert the card(s) in the file (one object or an array) after <ref>
@@ -92,7 +92,7 @@ function checkOrDie(cards, allowDupNum) {
   if (bad) console.error('(warnings only; written anyway)');
 }
 const NEXT = `next: node tools/sync_counts.js && node tools/verify_data.js
-      new drawings: python3 tools/make_thumbs.py pictures/<file>
+      new drawings: python3 tools/make_thumbs.py pictures2/<file>
       before the PR: node tools/smoke_test.js; add a README "Recent updates" bullet and a WHATS_NEW line (required when cards are added)`;
 
 const TEMPLATE = {
@@ -105,7 +105,7 @@ const TEMPLATE = {
   s: { en: 'What it covers, filing/grant history, the mechanism.', fr: '…' },
   w: { en: 'Why it matters.', fr: '…' },
   imgs: [{
-    src: 'pictures/US1234567B2.png',
+    src: 'pictures2/US1234567B2.png',
     alt: { en: 'Fig. 1 of US 1,234,567: what the drawing shows, with its reference numerals', fr: 'Fig. 1 de l\'US 1 234 567 : …' },
     caption: { en: 'Fig. 1 (US 1,234,567) — short label', fr: 'Fig. 1 (US 1 234 567) — légende courte' },
   }],
@@ -130,19 +130,20 @@ switch (cmd) {
     break;
   }
   case 'pics': {
-    const files = fs.readdirSync(path.join(ROOT, 'pictures'));
+    const files = [];   // "pictures/<name>" or "pictures2/<name>"
+    ['pictures', 'pictures2'].forEach(dn => { try { fs.readdirSync(path.join(ROOT, dn)).forEach(f => files.push(dn + '/' + f)); } catch (e) {} });
     args.forEach(num => {
       const key = norm(num.replace(/^US/i, ''));
       /* A family card answers for all its numbers: drawings Jon uploads under
          any member's number belong to the same card. */
       const fam = A.D.find(d => norm(String(d.num || '')) === key || (d.nums || []).some(n => norm(n) === key));
       const keys = [...new Set([key, ...(fam ? [fam.num, ...(fam.nums || [])].filter(Boolean).map(n => norm(String(n).replace(/^US/i, ''))) : [])])];
-      const m = files.filter(f => keys.some(k => norm(f).includes(k)));
+      const m = files.filter(f => keys.some(k => norm(f.split('/')[1]).includes(k)) && !/\/(thumbs|placeholders)$/.test(f));
       console.log(`${num}: ${m.length ? '' : 'none'}${fam && keys.length > 1 ? `  (family card: ${keys.join(', ')})` : ''}`);
       m.forEach(f => {
-        const thumb = fs.existsSync(path.join(ROOT, 'pictures', 'thumbs', f.replace(/\.[^.]+$/, '.webp')));
-        const used = A.D.some(d => d.img === `pictures/${f}` || (d.imgs || []).some(x => x.src === `pictures/${f}`));
-        console.log(`  pictures/${f}${used ? '  (used)' : '  (not on any card)'}${thumb ? '  thumb ok' : ''}`);
+        const thumb = fs.existsSync(path.join(ROOT, 'pictures', 'thumbs', f.split('/')[1].replace(/\.[^.]+$/, '.webp')));
+        const used = A.D.some(d => d.img === f || (d.imgs || []).some(x => x.src === f));
+        console.log(`  ${f}${used ? '  (used)' : '  (not on any card)'}${thumb ? '  thumb ok' : ''}`);
       });
     });
     break;

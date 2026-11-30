@@ -186,7 +186,7 @@ Accepts `US12570369B1`, `12570369`, `D1140680`, `RE45684`.
    drawing sheet is frequently a generic whole-bike view, and the useful one is
    further in. The DW-Link entry uses the abstract kinematic diagram from sheet
    1 of 56 precisely because the geometry is the point.
-2. Rename to `US<number><kind>.png`, move into `pictures/`.
+2. Rename to `US<number><kind>.png`, move into `pictures2/`.
 3. Read `<patent>.report.txt`. It holds the PDF's own front page — the title,
    inventor, assignee, application number and dates. **Check the atlas entry
    against it.** This is the primary source that decides the entry's `conf`
