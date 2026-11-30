@@ -164,6 +164,17 @@ Canfield (Lance & Chris) · Dave Weagle · Horst Leitner · Joe Breeze · Josh A
 
 ---
 
+## Where drawings live
+
+Patent drawings are in two folders, **`pictures/`** and **`pictures2/`**. GitHub's web view truncates a folder with more than 1,000 entries and stops accepting uploads to it, so on 2026-11-30 the drawings were split in two. The split is alphabetical, not by patent number, so nobody has to work out which folder a patent belongs in: `pictures/` holds the first 522 files (up to `US5550599A.png`) and `pictures2/` holds the rest.
+
+- **New drawings go in `pictures2/`.** A card's image path names the folder its file is in (`pictures2/US1234567A.png`).
+- A drawing uploaded to `pictures/` by mistake still works, but a check on every upload (**Drawings folder check** in the Actions tab) shows a warning so it can be moved.
+- Thumbnails stay together in `pictures/thumbs/`, named after the drawing, so a file name must be unique across both folders.
+- Each folder should stay under about 600 files; `node tools/verify_data.js` notes it when one gets close. When `pictures2/` fills up, start `pictures3/` the same way.
+
+---
+
 ## Tech stack
 
 Single HTML file. No build step, no package manager, no framework. Six Google Fonts loaded via CDN: Barlow and Barlow Condensed for shared body/UI text, plus one display font per visual theme (Nunito, Bitter, Anton, IBM Plex Mono — see "Four distinct visual themes" above). Opens directly in a browser or deploys as-is to GitHub Pages. Tested against a jsdom harness covering filtering, theme token application, era-bracket aggregation at all three bar-chart granularities, Patent Fights rendering, Stats view rendering and click-through, going-free-soon matching, deep-link read/write (including graceful fallback when the browser blocks URL rewriting), surprise-me from every tab, Colorado panel visibility, scroll-arrow behavior, `who[]` registration integrity against `BRANDS`/`INVENTORS`, and regression across all major features after each build.
@@ -1138,3 +1149,5 @@ Facts, figures and quotations taken from third-party studies and sources remain 
 - 2026-11-29: Queue batch 14 (7 cards, 706 → 713): Segway/Deka balancing-transporter card US 6,223,104 (+ 6,332,103, 6,553,271, 6,288,505; all expired), Giant fluid regulating device US 6,254,067 (lapsed 2009), Marzocchi coil shock US 6,318,525 (expired 2019, assigned to Fox 2016), Specialized dropper post US 8,328,454 (+ 8,702,336; in force), Campagnolo electric derailleur US 6,623,389 (+ IT 1310731 B1; expired 2020), Shimano motorized seat post US 8,016,349 (in force), Öhlins three-chamber shock US 6,446,771 (lapsed 2014). Needs review: the Segway card is off the bike path by design (one card for four patents cited by 8 Atlas cards each; other Segway/Deka patents not carded); the four Segway patents sit in separate Google families and the headline is the most-cited, 6,223,104; Marzocchi is tagged Marzocchi only despite the 2016 Fox assignment; Specialized and Shimano posts are carded as comp; figure numerals are read from the drawings, claim 1 only for the Segway patents. Tier v (verified on Google Patents).
 
 - 2026-11-30: Constellation: new "Stay put / Spring back" control (EN/FR, remembered per browser, default Stay put) decides whether a dragged dot is pinned where it is dropped or drifts back to its layout position; "Reset dots" appears while any dot is pinned and releases them. No card changes.
+
+- 2026-11-30: Added a "Where drawings live" section and a **Drawings folder check** workflow that warns when a new drawing lands in `pictures/` instead of `pictures2/`; `verify_data.js` prints the same warning. No card changes.
