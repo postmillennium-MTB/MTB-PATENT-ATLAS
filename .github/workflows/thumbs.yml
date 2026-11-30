@@ -33,6 +33,7 @@ on:
     branches: [main]
     paths:
       - "pictures/**"
+      - "pictures2/**"
       - "index.html"
       - "!pictures/thumbs/**"
 

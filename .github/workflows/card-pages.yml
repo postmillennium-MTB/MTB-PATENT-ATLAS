@@ -27,6 +27,7 @@ on:
       - "index.html"
       - "tools/build_card_pages.js"
       - "pictures/**"
+      - "pictures2/**"
       - "!pictures/thumbs/**"
 
 permissions:

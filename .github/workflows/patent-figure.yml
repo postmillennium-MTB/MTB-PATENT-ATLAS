@@ -127,7 +127,7 @@ jobs:
             1. Look at the images in `figures-out/` and pick the figure that
                actually shows the mechanism. The first drawing sheet is often
                not the best one.
-            2. Rename it to `US<number><kind>.png` and move it into `pictures/`.
+            2. Rename it to `US<number><kind>.png` and move it into `pictures2/`.
             3. Open `*.details.md` (dates, inventors, status, PTA, the
                expiry the Atlas rule gives, which cited patents are already
                cards) and `*.card.json` (a draft card with the record's facts
@@ -142,7 +142,7 @@ jobs:
                the image.
             5. Delete the unused candidates and `figures-out/` before merging.
 
-            Nothing here has been added to `pictures/` or `index.html`.
+            Nothing here has been added to `pictures2/` or `index.html`.
 
       - name: Report how to get the candidates
         run: |

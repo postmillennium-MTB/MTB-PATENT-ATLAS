@@ -419,14 +419,34 @@ console.log('\npre-1995 patent-term mismatches (informational, not blocking):',
    US4942778A.png and US4942778A.1.png count as one patent. */
 const IMG_EXT = /\.(png|jpe?g|webp|gif|svg)$/i;
 const picDir = path.join(repoRoot, 'pictures');
-const usedImgs = new Set([...html.matchAll(/pictures\/([^"'\\\s]+)/g)].map(m => m[1]));
+/* Drawings live in two folders (pictures/ and pictures2/; new uploads go to
+   pictures2/) so neither passes GitHub's 1,000-entry listing limit. */
+const PIC_DIRS = ['pictures', 'pictures2'];
+const usedImgs = new Set([...html.matchAll(/pictures2?\/([^"'\\\s]+)/g)].map(m => m[1]));
 const patentKey = f => f.replace(IMG_EXT, '').replace(/\.\d+$/, '');
 const usedKeys = new Set([...usedImgs].map(patentKey));
 const orphanNone = [], orphanExtra = [];
-if (fs.existsSync(picDir)) {
-  fs.readdirSync(picDir).filter(f => IMG_EXT.test(f) && !usedImgs.has(f)).sort()
-    .forEach(f => (usedKeys.has(patentKey(f)) ? orphanExtra : orphanNone).push(f));
+const picFiles = [];
+PIC_DIRS.forEach(dn => {
+  const dir = path.join(repoRoot, dn);
+  if (!fs.existsSync(dir)) return;
+  const all = fs.readdirSync(dir);
+  if (all.length > 600) console.log(`  NOTE: ${dn}/ holds ${all.length} entries (keep under ~600; GitHub's web view truncates at 1,000)`);
+  all.filter(f => IMG_EXT.test(f)).forEach(f => picFiles.push({ dn, f }));
+});
+{
+  /* A file name must be unique across both folders (thumbnails are keyed by name),
+     and each card's src must name the folder the file is really in. */
+  const seen = new Map();
+  picFiles.forEach(({ dn, f }) => { if (seen.has(f)) { console.error(`ERROR: ${f} exists in both ${seen.get(f)}/ and ${dn}/`); process.exitCode = 1; } seen.set(f, dn); });
+  [...html.matchAll(/(pictures2?)\/([^"'\\\s]+)/g)].forEach(m => {
+    let f; try { f = decodeURIComponent(m[2]); } catch (e) { f = m[2]; }
+    if (/^(thumbs|placeholders)\//.test(f)) return;
+    if (seen.has(f) && seen.get(f) !== m[1]) { console.error(`ERROR: index.html points at ${m[1]}/${f} but the file is in ${seen.get(f)}/`); process.exitCode = 1; }
+  });
 }
+picFiles.map(x => x.f).filter(f => !usedImgs.has(f)).sort()
+  .forEach(f => (usedKeys.has(patentKey(f)) ? orphanExtra : orphanNone).push(f));
 console.log('\nunreferenced drawings in pictures/ (informational, not blocking):',
   (orphanNone.length || orphanExtra.length) ? '' : 'none');
 /* A drawing named after a family member listed in some card's nums[] belongs
