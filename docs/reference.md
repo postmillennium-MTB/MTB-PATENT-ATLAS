@@ -950,3 +950,12 @@ It is the icon set for every PMR tool, and the Atlas already uses it throughout.
 ## License and notice (do not remove)
 
 This repo is licensed under PolyForm Noncommercial 1.0.0 (`LICENSE`). Every edit and rebuild must keep: the `Required Notice:` line at the top of `LICENSE`; the (c) / SPDX comment right after the doctype of each HTML page; and the visible `.pmr-license` footer on each page. Do not remove, reword or hide them. New pages get the same footer. Third-party material keeps its own license: never relicense it, and keep its notices. Jon holds the copyright and decides any license change.
+
+## Gazette theme and text-size dial (added 2026-12-01)
+
+A fifth look beside WMBC / COMBA / CAMBA / CAMBR. Everything is scoped to `html[data-theme="gazette"]`; the CSS sits between the `GAZETTE-START` / `GAZETTE-END` comments at the end of `<style>` (fonts first, then rules), so the other four themes are untouched. The swatch is `.sw-gazette` (`data-set="gazette"`) in the header; the theme click handler is the same one as the other four.
+- **Fonts:** Fraunces, Archivo Narrow and IBM Plex Mono (all SIL OFL 1.1; licence in `/Gazette/OFL.txt`), embedded as Latin + French woff2 subsets (about 157 KB of the file). `font-display:swap`; nothing loads from a CDN.
+- **Status marks** never rely on colour: `.st-dot` is a solid dot (active), hollow ring (expired), half-filled dot (pending), dashed diamond (unknown), a dash (no patent); the word is still shown on the open card and in the legend.
+- **Text-size dial:** `GAZETTE_SIZES` (script, just above "Language switch") is the one registry: key, scale, label `{en,fr}`, size of the "A" on its button. `setGazetteSize()` writes `--gz-scale` on `<html>`; Gazette multiplies every `--fs-*` token and the Constellation's px sizes by it. The dial (`#gzSize`, built by `buildGazetteDial()`) is hidden by CSS unless Gazette is on. The choice is saved in localStorage under `pmr-patent-atlas-gazette-size`; the theme choice itself is not saved by any theme.
+- **Known limits:** the Constellation's in-canvas labels and the Match/Cite canvas text are drawn at fixed pixel sizes and do not follow the dial; the title keeps one size at every step.
+- To add a size step: one line in `GAZETTE_SIZES`.
