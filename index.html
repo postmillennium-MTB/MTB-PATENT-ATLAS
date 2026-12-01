@@ -388,9 +388,6 @@ header::before{
 .cm-see svg{width:16px;height:16px;color:var(--primary);flex:0 0 auto}
 .cm-see:hover{border-color:var(--primary);color:var(--primary)}
 .cm-see:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
-/* Numbered card with no dot: none of its citations reach another card, so say why the pill is missing. */
-.cm-nodot{display:flex;align-items:flex-start;gap:var(--sp-2);margin:var(--sp-3) 0 2px;color:var(--ink-soft);font-size:var(--fs-sm);line-height:var(--lh-ui)}
-.cm-nodot svg{width:16px;height:16px;flex:0 0 auto;margin-top:2px;opacity:.55}
 /* Hero search */
 .home-hero{margin:0 0 var(--sp-4)}
 .home-kicker{font-family:var(--font-mono);font-size:var(--fs-2xs);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
@@ -3559,7 +3556,7 @@ const T = {
     cmapHeroKicker:"Patent Constellation", cmapHeroTitle:"Who built on whom",
     cmapHeroSub:(n,m)=>`${n} cards joined by ${m} citations. Every dot is a patent; every line is one patent pointing back at another.`,
     cmapHeroAria:"Open the Patent Constellation",
-    cmapSeeIt:"See it in the constellation", cmapNoDot:"No dot in the constellation yet: the map only shows cards whose citations link to another Atlas card.", cmapSeeItAria:"Open the Patent Constellation, centred on this patent",
+    cmapSeeIt:"See it in the constellation", cmapSeeItAria:"Open the Patent Constellation, centred on this patent",
     cmapTitle:"Patent Constellation",
     cmapIntro:"Every dot is a card in the atlas. A line joins two cards when a patent on one cites a patent on the other, as listed on Google Patents. Bigger dots are cited by more cards. Drag to turn the map in 3D.",
     cmapStatCards:"connected cards", cmapStatLinks:"citation links", cmapStatRead:"patent numbers read", cmapStatReadN:(a,b)=>`${a} of ${b}`,
@@ -3775,7 +3772,7 @@ const T = {
     cmapHeroKicker:"Constellation de brevets", cmapHeroTitle:"Qui s'est appuyé sur qui",
     cmapHeroSub:(n,m)=>`${n} fiches reliées par ${m} citations. Chaque point est un brevet ; chaque trait est un brevet qui en cite un autre.`,
     cmapHeroAria:"Ouvrir la Constellation de brevets",
-    cmapSeeIt:"Voir dans la constellation", cmapNoDot:"Pas encore de point dans la constellation : la carte ne montre que les fiches reliées à une autre fiche de l’Atlas par leurs citations.", cmapSeeItAria:"Ouvrir la Constellation de brevets, centrée sur ce brevet",
+    cmapSeeIt:"Voir dans la constellation", cmapSeeItAria:"Ouvrir la Constellation de brevets, centrée sur ce brevet",
     cmapTitle:"Constellation de brevets",
     cmapIntro:"Chaque point est une fiche de l'atlas. Un trait relie deux fiches lorsqu'un brevet de l'une cite un brevet de l'autre, d'après Google Patents. Plus un point est gros, plus il est cité par d'autres fiches. Glissez pour faire tourner la carte en 3D.",
     cmapStatCards:"fiches reliées", cmapStatLinks:"liens de citation", cmapStatRead:"numéros de brevet lus", cmapStatReadN:(a,b)=>`${a} sur ${b}`,
@@ -5120,7 +5117,7 @@ function cardHTML(d,eraKey){
       ${gp}
       ${coLink}${wgLink}
       ${tourNoteHTML(d)}
-      ${citeHasCard(d)?`<button type="button" class="cm-see" data-cm-see="${ref}" aria-label="${t("cmapSeeItAria")}">${ICON_GRAPH_STAR}<span>${t("cmapSeeIt")}</span></button>`:(d.num&&!d.np?`<p class="cm-nodot">${ICON_GRAPH_STAR}<span>${t("cmapNoDot")}</span></p>`:"")}
+      ${citeHasCard(d)?`<button type="button" class="cm-see" data-cm-see="${ref}" aria-label="${t("cmapSeeItAria")}">${ICON_GRAPH_STAR}<span>${t("cmapSeeIt")}</span></button>`:""}
       <div class="card-nav">
         <button type="button" class="cn-btn cn-prev" aria-label="${t("cardPrevAria")}">${ICON_CHEVRON_LEFT}${t("cardPrev")}</button>
         <span class="cn-pos" aria-live="polite"></span>
