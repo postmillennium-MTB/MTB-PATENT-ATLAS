@@ -6,7 +6,7 @@
 
 🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
 
-- **What it is:** An interactive timeline of mountain bike intellectual property: 751 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and four visual themes. One HTML file that opens in any browser.
+- **What it is:** An interactive timeline of mountain bike intellectual property: 753 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and four visual themes. One HTML file that opens in any browser.
 - **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are still in force.
 - **Languages:** English and French, switchable in the header.
 
@@ -37,18 +37,18 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 
 | | |
 |---|---|
-| **Total entries** | 751 |
+| **Total entries** | 753 |
 | **Year range** | 1869 – 2026 |
-| **Active patents** | 324 |
-| **Expired patents** | 351 |
+| **Active patents** | 325 |
+| **Expired patents** | 352 |
 | **Pending applications** | 47 |
 | **Confirmed no patent** | 12 |
 | **Litigated entries** | 31 |
 | **Patent Fights (named rivalries)** | 9 |
-| **Brands** | 245 |
+| **Brands** | 246 |
 | **Named inventors** | 79 |
 | **Non-US jurisdictions** | 15 (AU, BE, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 677 |
+| **Verified entries** | 679 |
 | **Medium confidence** | 39 |
 | **Draft / in progress** | 35 |
 
@@ -1163,3 +1163,4 @@ Facts, figures and quotations taken from third-party studies and sources remain 
 - 2026-12-04: Queue batch 18 (7 cards, 734 → 741): Shimano up-shift sprocket US 6,340,338 (expired 2020), MIT segmented-chainring automatic transmission US 6,431,573 (lapsed 2006), Trek automatic drop seatpost US 8,833,786 + divisional 9,272,745 (in force to 2032), Shimano two-position shifter mount US 8,042,427 (lapsed 2023), Merida two-damper rear suspension frame US 6,170,845 (lapsed 2005), Giant wrap-around fluid regulator US 6,286,642 (lapsed 2005), SRAM lockout with blow-off US 7,163,223 (expired 2024). Review items: figure numerals are read from the drawings. Tabled: K2 US 6,026,939 (continuation-in-part chain with carded K2 6,244,398), Specialized US 8,336,683 (parent of carded 8,960,389), Sicz/Wisseman US 7,025,522 (parent of the carded Gravity Dropper 7,422,224; belongs in its nums), Shimano US 8,744,699 (derailleur chain-guide resistance; overlaps the Shadow Plus clutch card). Tier v (verified on Google Patents).
 - 2026-12-04: Queue batch 19 (7 cards, 741 → 748): Shimano in-line lockout fork US 7,722,069 (lapsed 2022, reinstated 2023, in force to 2028), Shimano low-battery suspension control US 8,458,080 (in force to 2031), Shimano shifter-on-brake-clamp mount US 8,201,476 + divisionals 8,413,543 and 8,695,454 (in force to 2030), Bill Huang twin-cam disc caliper US 6,199,669 (lapsed 2005), Öhlins nested-tube motorcycle fork leg US 7,255,210 (lapsed 2011), Shimano motor-driven ratchet seatpost US 9,511,809 (in force to 2034), Rolando Cruz Alonzo two-stage rear suspension US 7,395,892 (lapsed 2016). Review items: figure numerals are read from the drawings; Öhlins 7,255,210 is a motorcycle fork (moto suspension is in scope). Left out: Bosch US 7,931,132 (generic vehicle damper, no bicycle in the text), Öhlins US 7,975,814 (motorcycle steering damper). Tier v (verified on Google Patents).
 - 2026-12-04: Queue batch 20 (3 cards): Giant cadence-driven automatic shock control US 9,676,441 (in force to 2035), Fluidlogic magnetic quick-connect hydration system, one family card headed by US 11,994,246 with US 10,502,351, US 11,137,098 and pending US 2024/0392904 (in force to 2037), Bettin compact folding bicycle ridden standing up US 9,051,021 (in force to 2032). Review items: the Fluidlogic card is headed by the granted US 11,994,246 rather than the pending application; its expiry follows the 2017 parent filing, not the 2021 filing date; figure numerals are read from the drawings. Tier v (verified on Google Patents).
+- 2026-12-04: Queue batch 21 (2 cards, one inventor): RevGrips shock absorbing grip assembly US 9,580,133 (in force to 2035) and Brandon Aymar's earlier externally adjustable internal bypass shock US 7,270,222 (expired 2025). Two cards rather than one because the patents are not a family and differ in status; each links the other. Review items: the RevGrips product link rests on the company's own site, since the patent lists the inventor as an individual; the grip card describes the abstract and drawings, not the claims. Registered RevGrips in `BRANDS`; the shock is filed under `fork`, matching the atlas's rear-shock-internals convention. Tier v (verified on Google Patents).
