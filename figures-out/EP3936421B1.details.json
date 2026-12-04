@@ -1,0 +1,84 @@
+{
+ "number": "EP3936421B1",
+ "title": "Bicycle saddle",
+ "inventors": [
+  "Tobias Hild"
+ ],
+ "assignee_original": [
+  "SQlab GmbH",
+  "Selle Royal Group S P A",
+  "MPR GmbH & Co. KG",
+  "James Jelley",
+  "Henry Jelley",
+  "Sq-Lab Gmbh",
+  "Mendez Raymond F",
+  "Sq-Lab Gmbh",
+  "Sq-Lab Gmbh",
+  "김철수",
+  "Trek Bicycle Corporation",
+  "SQlab GmbH",
+  "Velo Entpr Co Ltd",
+  "Sqlab Gmbh",
+  "SQlab GmbH"
+ ],
+ "assignee_current": [
+  "SQlab GmbH"
+ ],
+ "application": "EP20184237.4A",
+ "priority_date": "2020-07-06",
+ "filing_date": "2020-07-06",
+ "publication_date": "2024-10-30",
+ "grant_date": "2024-10-30",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2040-07-06",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "",
+ "family": [
+  "EP3936421A1",
+  "EP3936421B1"
+ ],
+ "cites": [],
+ "cited_by": [],
+ "events": [
+  {
+   "date": "2020-07-06",
+   "type": "filed",
+   "title": "Application filed by SQlab GmbH"
+  },
+  {
+   "date": "2020-07-06",
+   "type": "priority",
+   "title": "Priority to EP20184237.4A"
+  },
+  {
+   "date": "2022-01-12",
+   "type": "publication",
+   "title": "Publication of EP3936421A1"
+  },
+  {
+   "date": "2024-10-30",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2024-10-30",
+   "type": "publication",
+   "title": "Publication of EP3936421B1"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2040-07-06",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}
