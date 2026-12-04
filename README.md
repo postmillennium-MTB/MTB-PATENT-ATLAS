@@ -6,7 +6,7 @@
 
 🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
 
-- **What it is:** An interactive timeline of mountain bike intellectual property: 753 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
+- **What it is:** An interactive timeline of mountain bike intellectual property: 755 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
 - **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are still in force.
 - **Languages:** English and French, switchable in the header.
 
@@ -37,10 +37,10 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 
 | | |
 |---|---|
-| **Total entries** | 753 |
+| **Total entries** | 755 |
 | **Year range** | 1869 – 2026 |
 | **Active patents** | 325 |
-| **Expired patents** | 352 |
+| **Expired patents** | 354 |
 | **Pending applications** | 47 |
 | **Confirmed no patent** | 12 |
 | **Litigated entries** | 31 |
@@ -48,8 +48,8 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 | **Brands** | 246 |
 | **Named inventors** | 79 |
 | **Non-US jurisdictions** | 15 (AU, BE, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 679 |
-| **Medium confidence** | 39 |
+| **Verified entries** | 682 |
+| **Medium confidence** | 38 |
 | **Draft / in progress** | 35 |
 
 The card total in the intro and this table is one number, rewritten from the data by `node tools/sync_counts.js`; CI (`verify_data.js`) fails if it drifts. For live, always-current numbers — plus a category breakdown and a most-patented-names leaderboard — see the **📊 Stats** tab in the tool itself, which recomputes from the data on every load.
@@ -1165,3 +1165,5 @@ Facts, figures and quotations taken from third-party studies and sources remain 
 - 2026-12-04: Queue batch 19 (7 cards, 741 → 748): Shimano in-line lockout fork US 7,722,069 (lapsed 2022, reinstated 2023, in force to 2028), Shimano low-battery suspension control US 8,458,080 (in force to 2031), Shimano shifter-on-brake-clamp mount US 8,201,476 + divisionals 8,413,543 and 8,695,454 (in force to 2030), Bill Huang twin-cam disc caliper US 6,199,669 (lapsed 2005), Öhlins nested-tube motorcycle fork leg US 7,255,210 (lapsed 2011), Shimano motor-driven ratchet seatpost US 9,511,809 (in force to 2034), Rolando Cruz Alonzo two-stage rear suspension US 7,395,892 (lapsed 2016). Review items: figure numerals are read from the drawings; Öhlins 7,255,210 is a motorcycle fork (moto suspension is in scope). Left out: Bosch US 7,931,132 (generic vehicle damper, no bicycle in the text), Öhlins US 7,975,814 (motorcycle steering damper). Tier v (verified on Google Patents).
 - 2026-12-04: Queue batch 20 (3 cards): Giant cadence-driven automatic shock control US 9,676,441 (in force to 2035), Fluidlogic magnetic quick-connect hydration system, one family card headed by US 11,994,246 with US 10,502,351, US 11,137,098 and pending US 2024/0392904 (in force to 2037), Bettin compact folding bicycle ridden standing up US 9,051,021 (in force to 2032). Review items: the Fluidlogic card is headed by the granted US 11,994,246 rather than the pending application; its expiry follows the 2017 parent filing, not the 2021 filing date; figure numerals are read from the drawings. Tier v (verified on Google Patents).
 - 2026-12-04: Queue batch 21 (2 cards, one inventor): RevGrips shock absorbing grip assembly US 9,580,133 (in force to 2035) and Brandon Aymar's earlier externally adjustable internal bypass shock US 7,270,222 (expired 2025). Two cards rather than one because the patents are not a family and differ in status; each links the other. Review items: the RevGrips product link rests on the company's own site, since the patent lists the inventor as an individual; the grip card describes the abstract and drawings, not the claims. Registered RevGrips in `BRANDS`; the shock is filed under `fork`, matching the atlas's rear-shock-internals convention. Tier v (verified on Google Patents).
+
+- 2026-12-04: Shimano Rapidfire placeholder filled with US 5,012,692 (Nagano, filed 1989-09-22, granted 1991-05-07, expired 2009; JP priority 1988-09-24 and 1989-05-10), tier v, two drawings; Nagano's separate applications US 4,920,818 (filed 1988, expired 2008) and US 5,020,387 (filed 1986, expired 2008) get their own cards (3 changes, +2 cards). Huffy design D319,612 is not a Shimano patent and is not on the card.
