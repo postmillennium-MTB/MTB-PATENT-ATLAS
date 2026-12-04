@@ -1,0 +1,799 @@
+{
+ "number": "US9051021B2",
+ "title": "Compact, collapsible bicycle",
+ "inventors": [
+  "Karsten Bettin"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Karsten Bettin",
+  "Richard Priest",
+  "Pt Motion Works, Inc.",
+  "Cane Creek Cycling Components, Inc.",
+  "Veselin Mandaric",
+  "Braga Neto Jarbas",
+  "Karsten Bettin",
+  "Karsten Bettin",
+  "Eric Raymond Twers",
+  "ヤマハ発動機株式会社",
+  "罗梓珊",
+  "Ford Global Technologies, Llc",
+  "Vittorio Spadoni",
+  "Timothy LARONDE",
+  "Mobility Holdings Ltd.",
+  "Hsin Lung Accessories Co., Ltd.",
+  "Hsin Lung Accessories Co., Ltd.",
+  "郁磨 福井",
+  "Андрей Александрович Романовский",
+  "Kwiggle®Bike GmbH",
+  "Kwiggle®Bike GmbH",
+  "Scott & Sargeant Properties Ltd",
+  "Ｔｏｙｏ Ｔｉｒｅ株式会社",
+  "张晓铮",
+  "浙江逗哈科技股份有限公司",
+  "John Northfield Quinten",
+  "谭露营",
+  "Helix Labs Inc.",
+  "浙江正嘉建设有限公司",
+  "Pt Motion Works, Inc.",
+  "深圳市雅秀文化传媒有限公司",
+  "郁磨 福井",
+  "KILLWATT GmbH",
+  "Permobil, Inc.",
+  "Anthony Dupree Mills",
+  "Marcel Noel",
+  "Clark Charles Haskell",
+  "Newland David Edward",
+  "Bombardier Ltd",
+  "A. Lassiere Ltd.",
+  "Best Melvin H M",
+  "Rinaldi Giovanna",
+  "Tomy Kogyo Co., Ltd.",
+  "A. Lassiere Ltd.",
+  "Anton Denk",
+  "Cockburn Paul A",
+  "Alex 5060 Bergisch Gladbach Ignatius",
+  "Licencia Talalmanyokat Ertekesito Vallalat",
+  "Sanders Mark A",
+  "David Chiu",
+  "Pierre Blanchard",
+  "Sven Hellestam",
+  "Ching-Huang Tsai",
+  "Veb Mechanisierung Wismar,Dd",
+  "Fred Hildebrandt",
+  "Philippus Poppink",
+  "Richard Sapper",
+  "Albert Muerdter",
+  "Jan Huls",
+  "Bharj, Ash, 80799 München",
+  "Eiji Kawakami",
+  "Chang; Teng-Shou",
+  "Ralf Henne",
+  "Cycleurope Ab",
+  "Herder; Jaime",
+  "Fang Paul Hsin Chieh",
+  "Guanli Zhang",
+  "Katsuichi Murayama",
+  "Urban Solutions B.V.",
+  "Sony Corporation",
+  "Trendgap GmbH, 45886 Gelsenkirchen",
+  "Sailer, Otto, 72119 Ammerbuch",
+  "Chin-Chuan Lin",
+  "Liang, Fa-Kuang, Taipeh/T'ai-pei",
+  "Fa-Kuang Liang",
+  "Far Great Plastics Ind Co Ltd",
+  "Ping-Tien Wang",
+  "Gcp, Llc",
+  "Merida Industry Co., Ltd.",
+  "Pascal Denier",
+  "Janssen Dean R.",
+  "Hamba R&D Co., Ltd.",
+  "Yun-Chuan Chang",
+  "Timothy R. Tucker",
+  "Alessandro Belli",
+  "Liu, Yueh-Fen, Taichung",
+  "Jeeng-Neng Fan",
+  "Cactus Marketing Services, L.L.C.",
+  "Accell Group N.V.",
+  "Iko-Sportartikel-Handels-Gmbh",
+  "Liang-Fong Pan",
+  "Pei-Chuan Ma",
+  "Bego Production",
+  "Ming-Chang Chen",
+  "Arthur Chu",
+  "Woo Ming F",
+  "Daka Research Inc.",
+  "Min-Chang Chen",
+  "Benoit Patry",
+  "Kentfa Advanced Technology Corp.",
+  "Mas Design Products Limited",
+  "Atras Auto Co., Ltd., Ibaraki",
+  "Invenciones Técnicas Y Mecánicas, S.L.",
+  "Min-Chang Chen",
+  "Yu-Tu Hsu",
+  "Wang-On Kwok",
+  "Wang-Hsing Lin",
+  "Hideo Hotoda",
+  "David Tak-Wei Hon",
+  "김한수",
+  "Yu-Tu Hsu",
+  "Dynacraft Bsc Llc",
+  "Liang-Fong Pan",
+  "Dreamslide",
+  "I-Shyong Lu",
+  "Kraiß, Martin",
+  "Cannondale Bicycle Corporation",
+  "Wen-Liang Shiao",
+  "Jiri Laurin",
+  "제너럴로터(주)",
+  "Chen I Huang",
+  "Kenneth Marvin Daniels",
+  "Hsin Lung Accessories Co., Ltd.",
+  "栄一 ▲濱▼田",
+  "Joshua Hon",
+  "Chanton Trading Co., Ltd",
+  "Decathlon",
+  "Joon Kyu Song",
+  "Karsten Bettin",
+  "Karsten Bettin",
+  "Karsten Bettin",
+  "Karsten Bettin",
+  "Karsten Bettin",
+  "Karsten Bettin",
+  "Yao-Chin WANG",
+  "Fook Fah Yap",
+  "김세웅",
+  "林庶宏",
+  "Swarovski & Co",
+  "이면우",
+  "新太郎 後藤",
+  "Masayoshi Nishimaniwa",
+  "焦焱",
+  "Honda Motor Co Ltd",
+  "岳道 李",
+  "Mutsumi Giken Kk",
+  "종 례 이",
+  "Robrady Capital, Llc",
+  "Tomoaki Koseki",
+  "Karsten Bettin",
+  "Marcel Noel",
+  "Clark Charles Haskell",
+  "Newland David Edward",
+  "Bombardier Ltd",
+  "A. Lassiere Ltd.",
+  "Best Melvin H M",
+  "A. Lassiere Ltd.",
+  "Rinaldi Giovanna",
+  "Tomy Kogyo Co., Ltd.",
+  "Anton Denk",
+  "Cockburn Paul A",
+  "Licencia Talalmanyokat Ertekesito Vallalat",
+  "Alex 5060 Bergisch Gladbach Ignatius",
+  "Sanders Mark A",
+  "Sven Hellestam",
+  "David Chiu",
+  "Pierre Blanchard",
+  "Veb Mechanisierung Wismar,Dd",
+  "Ching-Huang Tsai",
+  "Fred Hildebrandt",
+  "Philippus Poppink",
+  "Richard Sapper",
+  "Albert Muerdter",
+  "Jan Huls",
+  "Eiji Kawakami",
+  "Bharj, Ash, 80799 München",
+  "Ralf Henne",
+  "Chang; Teng-Shou",
+  "Urban Solutions B.V.",
+  "Alessandro Belli",
+  "Herder; Jaime",
+  "Cycleurope Ab",
+  "Accell Group N.V.",
+  "Guanli Zhang",
+  "Fang Paul Hsin Chieh",
+  "Katsuichi Murayama",
+  "Katsuichi Murayama",
+  "Timothy R. Tucker",
+  "Chin-Chuan Lin",
+  "Sony Corporation",
+  "Takuya Niitsu",
+  "Sony Corporation",
+  "Janssen Dean R.",
+  "Bego Production",
+  "Liang, Fa-Kuang, Taipeh/T'ai-pei",
+  "Yun-Chuan Chang",
+  "Fa-Kuang Liang",
+  "Far Great Plastics Ind Co Ltd",
+  "Ping-Tien Wang",
+  "Ping-Tien Wang",
+  "Gcp, Llc",
+  "Merida Industry Co., Ltd.",
+  "Merida Industry Co., Ltd.",
+  "Iko-Sportartikel-Handels-Gmbh",
+  "Sailer, Otto, 72119 Ammerbuch",
+  "Cactus Marketing Services, L.L.C.",
+  "Pascal Denier",
+  "Trendgap GmbH, 45886 Gelsenkirchen",
+  "Hamba R&D Co., Ltd.",
+  "Atras Auto Co., Ltd., Ibaraki",
+  "Jeeng-Neng Fan",
+  "Mark Andrew Sanders",
+  "Mas Design Products Limited",
+  "Liang-Fong Pan",
+  "Pei-Chuan Ma",
+  "Liu, Yueh-Fen, Taichung",
+  "Arthur Chu",
+  "Giant Manufacturing Co., Inc.",
+  "Ming-Chang Chen",
+  "Woo Ming F",
+  "Sinclair Clive M",
+  "Daka Research Inc.",
+  "Min-Chang Chen",
+  "Giant Manufacturing Co., Ltd.",
+  "Benoit Patry",
+  "Kentfa Advanced Technology Corp.",
+  "Invenciones Técnicas Y Mecánicas, S.L.",
+  "Min-Chang Chen",
+  "Liang-Fong Pan",
+  "Yu-Tu Hsu",
+  "Wang-On Kwok",
+  "Yu-Tu Hsu",
+  "Wang-On Kwok",
+  "Wang-Hsing Lin",
+  "Dreamslide",
+  "Hideo Hotoda",
+  "David Tak-Wei Hon",
+  "David Tak-Wei Hon",
+  "David Tak-Wei Hon",
+  "Dynacraft Bsc Llc",
+  "Dynacraft Bsc Llc",
+  "김한수",
+  "I-Shyong Lu",
+  "Kraiß, Martin",
+  "Cannondale Bicycle Corporation",
+  "Cannondale Bicycle Corporation",
+  "Jiri Laurin",
+  "Wen-Liang Shiao",
+  "Hsin Lung Accessories Co., Ltd.",
+  "제너럴로터(주)",
+  "Chen I Huang",
+  "Kenneth Marvin Daniels",
+  "栄一 ▲濱▼田",
+  "Mando Corporation",
+  "Joon Kyu Song",
+  "Joshua Hon",
+  "Joshua Hon",
+  "Decathlon",
+  "Chanton Trading Co., Ltd",
+  "Karsten Bettin",
+  "Karsten Bettin",
+  "Karsten Bettin",
+  "Karsten Bettin",
+  "Karsten Bettin",
+  "Karsten Bettin",
+  "Yao-Chin WANG",
+  "Fook Fah Yap",
+  "Karsten Bettin",
+  "Karsten Bettin",
+  "Richard Priest",
+  "Richard Priest",
+  "Julian Casablancas",
+  "Julian Casablancas",
+  "Cane Creek Cycling Components, Inc.",
+  "Pt Motion Works, Inc.",
+  "Veselin Mandaric"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US14/350,071",
+ "priority_date": "2011-10-17",
+ "filing_date": "2012-10-16",
+ "publication_date": "2015-06-09",
+ "grant_date": "2015-06-09",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2032-10-16",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "The invention relates to a compact, foldable bike with small wheels and a bicycle drive for driving the rear wheel, comprising a traction mechanism or a spur-gear transmission, driven by a crank, the distance of the bottom-bracket axle to the rear-wheel axle being larger than half the outer diameter of the rear wheel. The bicycle exhibits a front frame part and a rear frame part that are rotatably connected to each other by a folding hinge that is aligned at right angles to the ground plane, whereby the front frame part, the rear frame part, and a front-wheel fork, in the folded state, seen laterally, form the sides of a triangle having the following characteristic combination of features: The bicycle is ridden while standing up, the driving wheel and the output wheel of the bicycle drive are arranged on the same side of the bicycle frame and the steering tube exhibits a lower and an upper steering tube, that in the folded state of the bicycle are folded-in laterally beside the front wheel. With this combination of features, a particularly compact folding size is achieved for the folding bicycle.",
+ "family": [
+  "CN104136313A",
+  "CN104136313B",
+  "DE102011055748A1",
+  "DE102011122836A1",
+  "DE102011122836B4",
+  "DK2768722T3",
+  "EP2768722A1",
+  "EP2768722B1",
+  "HRP20161384T1",
+  "JP2014532007A",
+  "JP5812553B2",
+  "KR101691269B1",
+  "KR101780164B1",
+  "KR20140083034A",
+  "KR20170000400A",
+  "US20140225346A1",
+  "US9051021B2",
+  "WO2013056702A1"
+ ],
+ "cites": [
+  {
+   "pn": "DE152616C",
+   "title": ""
+  },
+  {
+   "pn": "FR493509A",
+   "title": ""
+  },
+  {
+   "pn": "DE138824C",
+   "title": ""
+  },
+  {
+   "pn": "FR411607A",
+   "title": "Bicycle without chain"
+  },
+  {
+   "pn": "US1381281A",
+   "title": "Bicycle"
+  },
+  {
+   "pn": "FR876657A",
+   "title": "Chainless transmission for bicycles"
+  },
+  {
+   "pn": "US3419283A",
+   "title": "Folding bicycles"
+  },
+  {
+   "pn": "DE2352321A1",
+   "title": "MECHANISM FOR ADJUSTING THE TILT ANGLE OF THE CONTROL HEAD OF THE FRONT FORK OF A MOTORCYCLE"
+  },
+  {
+   "pn": "US3979136A",
+   "title": "Foldable bicycle"
+  },
+  {
+   "pn": "US3990717A",
+   "title": "Collapsible vehicle"
+  },
+  {
+   "pn": "FR2366491A1",
+   "title": "DEVICE FOR TRANSMISSION OF MOVEMENT WITH VARIABLE RATIO, BETWEEN ROTATING ORGANS"
+  },
+  {
+   "pn": "US4111447A",
+   "title": "Folding bicycle"
+  },
+  {
+   "pn": "US4132428A",
+   "title": "Foldable bicycle"
+  },
+  {
+   "pn": "EP0010201A1",
+   "title": "Bicycle"
+  },
+  {
+   "pn": "US4389055A",
+   "title": "Velocipede"
+  },
+  {
+   "pn": "DE3225340A1",
+   "title": "Bicycle of compact construction"
+  },
+  {
+   "pn": "US4598923A",
+   "title": "Bicycle portable as a bag"
+  },
+  {
+   "pn": "US4718688A",
+   "title": "Collapsible bicycles with triangular frames"
+  },
+  {
+   "pn": "US4824130A",
+   "title": "Mini foldable cycle"
+  },
+  {
+   "pn": "US4844494A",
+   "title": "Collapsible vehicle"
+  },
+  {
+   "pn": "US4895386A",
+   "title": "Bicycle with a collapsible frame"
+  },
+  {
+   "pn": "EP0388540A1",
+   "title": "Collapsible folding bicycle assembly"
+  },
+  {
+   "pn": "DD284200A5",
+   "title": "TWOWZW. TRICYCLE"
+  },
+  {
+   "pn": "DE4006095A1",
+   "title": "Foldable, adjustable bicycle - has short wheel base pedals and transmission above steerable front wheel"
+  },
+  {
+   "pn": "NL9002644A",
+   "title": "Folding bicycles frame construction - has hinge-point permitting front and rear wheel axles to align with each other"
+  },
+  {
+   "pn": "US5186482A",
+   "title": "Bicycle with folding frame"
+  },
+  {
+   "pn": "DE4316366A1",
+   "title": "Pedal cycle"
+  },
+  {
+   "pn": "DE19521064A1",
+   "title": "Miniature bicycle with closely spaced wheels"
+  },
+  {
+   "pn": "DE29618907U1",
+   "title": "bicycle"
+  },
+  {
+   "pn": "WO1998000331A1",
+   "title": "Bicycle"
+  },
+  {
+   "pn": "US5785338A",
+   "title": "Collapsible bicycle"
+  },
+  {
+   "pn": "DE19803462A1",
+   "title": "Folding mini-wheel cycle"
+  },
+  {
+   "pn": "WO1999059865A1",
+   "title": "Bicycle frame, method for making same and structural bar for making same"
+  },
+  {
+   "pn": "US6032971A",
+   "title": "Folding bicycle frame"
+  },
+  {
+   "pn": "WO2000029277A1",
+   "title": "Foldable bicycle"
+  },
+  {
+   "pn": "US6196566B1",
+   "title": "Lightweight folding bicycle"
+  },
+  {
+   "pn": "US20010004150A1",
+   "title": "Folding bicycle"
+  },
+  {
+   "pn": "US6267401B1",
+   "title": "Foldable bicycle"
+  },
+  {
+   "pn": "EP1142780A2",
+   "title": "Bicycle and bicycle folding method"
+  },
+  {
+   "pn": "DE20112963U1",
+   "title": "Mini bike and drive wheel for a mini bike"
+  },
+  {
+   "pn": "DE20110016U1",
+   "title": "Standing bike as an outdoor fitness device with an elliptical drive"
+  },
+  {
+   "pn": "US6336649B1",
+   "title": "Structure of foldable bicycle"
+  },
+  {
+   "pn": "DE20120092U1",
+   "title": "Stand-Tretrad"
+  },
+  {
+   "pn": "US6439590B1",
+   "title": "Standing-pedaling bike"
+  },
+  {
+   "pn": "GB2373771A",
+   "title": "Bicycle handlebar structure"
+  },
+  {
+   "pn": "US20020153695A1",
+   "title": "Bike handle tightening device after separated from a bike frame"
+  },
+  {
+   "pn": "US20020163159A1",
+   "title": "Foot pump scooter"
+  },
+  {
+   "pn": "US20020167151A1",
+   "title": "Foldable bicycle"
+  },
+  {
+   "pn": "WO2003008260A1",
+   "title": "Novel type of collapsible cycle"
+  },
+  {
+   "pn": "US20030030245A1",
+   "title": "Step-cycle for exercise, recreation, and transport having telescopically movable pedals"
+  },
+  {
+   "pn": "US20030051934A1",
+   "title": "Foldable electric vehicle for recreation and travelling"
+  },
+  {
+   "pn": "US20030114274A1",
+   "title": "Collapsible exercise bicycle"
+  },
+  {
+   "pn": "US6595536B1",
+   "title": "Collapsible vehicle"
+  },
+  {
+   "pn": "US6595539B1",
+   "title": "Two-wheeled vehicle with frame which can be folded up by actuation control and transmission means"
+  },
+  {
+   "pn": "DE20311511U1",
+   "title": "Folding compact bicycle has a main frame with folding handlebars and folding rear forks"
+  },
+  {
+   "pn": "US6641159B1",
+   "title": "Compound drive foldable bicycle"
+  },
+  {
+   "pn": "US20040004341A1",
+   "title": "Scooter"
+  },
+  {
+   "pn": "US6688625B1",
+   "title": "Bicycle having pedal drive, and pedal drive"
+  },
+  {
+   "pn": "US6695334B2",
+   "title": "Bicycle"
+  },
+  {
+   "pn": "US6764090B1",
+   "title": "Bicycle with a drive sprocket disposed in front of a seat tube"
+  },
+  {
+   "pn": "US20040180758A1",
+   "title": "Foldable bike"
+  },
+  {
+   "pn": "US6799771B2",
+   "title": "Folding bicycle"
+  },
+  {
+   "pn": "US20050062256A1",
+   "title": "Bicycle foldable to align front and rear wheels along a transverse direction of the bicycle"
+  },
+  {
+   "pn": "US6883817B2",
+   "title": "Folding bicycle structure"
+  },
+  {
+   "pn": "US20050230933A1",
+   "title": "Collapsable bicycle"
+  },
+  {
+   "pn": "EP1600368A2",
+   "title": "Portable folding bicycle"
+  },
+  {
+   "pn": "US20060061060A1",
+   "title": "Foldable bicycle"
+  },
+  {
+   "pn": "FR2876657A1",
+   "title": "All-terrain bicycle for e.g. sports practice, has frame with hole receiving bottom bracket shell having pedals of size equal to that of foot and elliptical chain wheel, where pedal has short bent in middle of plain and horizontal part"
+  },
+  {
+   "pn": "US7055842B1",
+   "title": "Folding electric bicycle"
+  },
+  {
+   "pn": "US20060175797A1",
+   "title": "Folding cycle"
+  },
+  {
+   "pn": "DE60303842T2",
+   "title": "Folding bicycle"
+  },
+  {
+   "pn": "WO2006111590A1",
+   "title": "Folding bicycle"
+  },
+  {
+   "pn": "US20070018421A1",
+   "title": "Foldable bicycle"
+  },
+  {
+   "pn": "US20070024023A1",
+   "title": "Folding bicycle"
+  },
+  {
+   "pn": "US20070063478A1",
+   "title": "Folding collapsible bicycle"
+  },
+  {
+   "pn": "US20070069499A1",
+   "title": "Foldable bicycle"
+  },
+  {
+   "pn": "WO2007057992A1",
+   "title": "Bicycle"
+  },
+  {
+   "pn": "US20070210556A1",
+   "title": "Folding bicycle"
+  },
+  {
+   "pn": "KR100768964B1",
+   "title": "Standing bicycle compact bicycle"
+  },
+  {
+   "pn": "US7290780B2",
+   "title": "Folding bicycle"
+  },
+  {
+   "pn": "US20070290479A1",
+   "title": "Folding Mechanism And Land Vehicle Comprising Same"
+  },
+  {
+   "pn": "US7367576B2",
+   "title": "Foldable bicycle"
+  },
+  {
+   "pn": "US20080217881A1",
+   "title": "Method and Device for Pedalling"
+  },
+  {
+   "pn": "US20080224441A1",
+   "title": "Foldable bicycle"
+  },
+  {
+   "pn": "EP1995165A2",
+   "title": "Bicycle powered by legs and arms"
+  },
+  {
+   "pn": "US20090058038A1",
+   "title": "Bicycle frame and drive link case therefore"
+  },
+  {
+   "pn": "US7510202B1",
+   "title": "Foldable bicycle"
+  },
+  {
+   "pn": "WO2009056078A2",
+   "title": "Bicycle"
+  },
+  {
+   "pn": "WO2009145599A2",
+   "title": "Portable bicycle"
+  },
+  {
+   "pn": "WO2010054500A1",
+   "title": "Foldable bicycle"
+  },
+  {
+   "pn": "US20100133777A1",
+   "title": "Detachable bicycle frame"
+  },
+  {
+   "pn": "US7784808B2",
+   "title": "Rear-pedaling standing type bicycle structure"
+  },
+  {
+   "pn": "JP2010260457A",
+   "title": "Structure for standing-riding type bicycle"
+  },
+  {
+   "pn": "US20120056399A1",
+   "title": "Trolley-like folding bicycle"
+  },
+  {
+   "pn": "US8162345B1",
+   "title": "Foldable bicycle"
+  },
+  {
+   "pn": "US20120169029A1",
+   "title": "Foldable bicycle"
+  },
+  {
+   "pn": "US20120273287A1",
+   "title": "Folding type bicycle"
+  },
+  {
+   "pn": "DE102011050447A1",
+   "title": "Gear unit with one or two gears, optional for bicycles or for trailer bicycles"
+  },
+  {
+   "pn": "DE102011051850B3",
+   "title": "Rear-wheel drive, optionally for bicycles with small wheels or for trailer bicycles"
+  },
+  {
+   "pn": "DE102011052270A1",
+   "title": "Bicycle frame has supporting frame part made from extruded profiled, where extruded profile has multiple chambers, and frame part has openings of extruded chambers on its top side and on its bottom side"
+  },
+  {
+   "pn": "DE102011052134A1",
+   "title": "Folding device with lock for a bicycle, optionally for connecting two frame parts or for connecting two handlebar sections"
+  },
+  {
+   "pn": "DE102011053875B3",
+   "title": "Frame, optional for bicycles or for trailer bicycles"
+  },
+  {
+   "pn": "DE102011053733A1",
+   "title": "Bicycle frame made of extruded hollow profile"
+  },
+  {
+   "pn": "US20130087988A1",
+   "title": "Foldable bicycle"
+  },
+  {
+   "pn": "US8430414B1",
+   "title": "Folding bicycle assembly"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20140140756A1",
+   "title": "Folding Device with Locking Means"
+  },
+  {
+   "pn": "US20180186425A1",
+   "title": "Folding bicycle and method of use"
+  },
+  {
+   "pn": "US10414459B2",
+   "title": "Stowable steering column for cycle and method of use"
+  },
+  {
+   "pn": "US10421517B2",
+   "title": "Headset with damping features"
+  },
+  {
+   "pn": "US11208171B2",
+   "title": "Drive assembly for a bicycle"
+  }
+ ],
+ "events": [
+  {
+   "date": "2012-10-16",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2014-08-14",
+   "type": "publication",
+   "title": "Publication of US20140225346A1"
+  },
+  {
+   "date": "2015-06-09",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2015-06-09",
+   "type": "publication",
+   "title": "Publication of US9051021B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2032-10-16",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}
