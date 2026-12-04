@@ -6,7 +6,7 @@
 
 🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
 
-- **What it is:** An interactive timeline of mountain bike intellectual property: 760 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
+- **What it is:** An interactive timeline of mountain bike intellectual property: 761 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
 - **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are still in force.
 - **Languages:** English and French, switchable in the header.
 
@@ -37,18 +37,18 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 
 | | |
 |---|---|
-| **Total entries** | 760 |
+| **Total entries** | 761 |
 | **Year range** | 1869 – 2026 |
 | **Active patents** | 326 |
-| **Expired patents** | 355 |
+| **Expired patents** | 356 |
 | **Pending applications** | 48 |
 | **Confirmed no patent** | 12 |
 | **Litigated entries** | 31 |
 | **Patent Fights (named rivalries)** | 9 |
-| **Brands** | 247 |
+| **Brands** | 248 |
 | **Named inventors** | 79 |
 | **Non-US jurisdictions** | 15 (AU, BE, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 687 |
+| **Verified entries** | 688 |
 | **Medium confidence** | 38 |
 | **Draft / in progress** | 35 |
 
@@ -1169,3 +1169,4 @@ Facts, figures and quotations taken from third-party studies and sources remain 
 - 2026-12-04: Shimano Rapidfire placeholder filled with US 5,012,692 (Nagano, filed 1989-09-22, granted 1991-05-07, expired 2009; JP priority 1988-09-24 and 1989-05-10), tier v, two drawings; Nagano's separate applications US 4,920,818 (filed 1988, expired 2008) and US 5,020,387 (filed 1986, expired 2008) get their own cards (3 changes, +2 cards). Huffy design D319,612 is not a Shimano patent and is not on the card.
 - 2026-12-04: SQlab batch (4 cards): Hild saddle with two-stiffness tape patches EP 3,936,421 B1 (granted 2024, in force to 2040), Hild/Schlecht/Holz grip EP 4,516,653 A1 (pending), Hild TPU-layer saddle EP 3,441,291 A1 (withdrawn; deemed withdrawn effective 2022-03-01) and two-level saddle EP 2,965,974 A1 (withdrawn 2016-07-15). Brand SQlab added. Review items: the withdrawn applications carry st unknown, exp null (Fludicon precedent); figure numerals read from the drawings. Tier v (verified on Google Patents and the EP B1 front page).
 - 2026-12-04: Canyon conical-clamp bicycle grip, German utility model DE 20 2008 011 773 U1 (757 → 758 cards). Filed 2008-09-04, published 2010-03-25; Google Patents shows status Expired, a lapse after 3 years effective 2012-04-03 and an anticipated expiration of 2018-09-05 (card `exp` 2012). No inventor is listed on the record. Drawing: Jon's upload, Fig. 1. Tier v (verified on Google Patents).
+- 2026-12-04: Huffy gear shifting console, US design patent D319,612 (760 → 761 cards). Ropp and Beiser (the printed front page spells it Beiser; Google Patents metadata says Bieser), assigned to Huffy Corporation; filed 1989-11-06, granted 1991-09-03, 14-year term (card `exp` 2005, status expired). Drawing: Fig. 1 of the patent, header band cropped. Linked to the Rapidfire card. Tier v (front page and Google Patents record).
