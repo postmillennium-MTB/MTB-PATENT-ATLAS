@@ -158,15 +158,32 @@ const MIN_EXPECTED_CARDS = 1; // any of these terms returning 0 is itself suspic
   errors.length = 0;
   await page.fill('#searchInput', '');
   await page.waitForTimeout(300);
-  const emptyChips = await page.evaluate(() => {
+  /* Speed: each chip click re-renders every card twice, and with ~330 chips
+     this loop took ~44 of CI's ~50 minutes. On a pull request it checks a
+     sample of CHIP_SAMPLE chips spread across the list (the starting point
+     moves each day, so the whole list is covered over a couple of weeks);
+     verify_data.js already checks every name against the data. SMOKE_FULL=1
+     clicks every chip: set on pushes to main, the nightly run and by hand. */
+  const CHIP_SAMPLE = 20;
+  const full = process.env.SMOKE_FULL === '1';
+  const dayOffset = Math.floor(Date.now() / 86400000);
+  const chipResult = await page.evaluate(([full, sample, day]) => {
     const out = [];
-    document.querySelectorAll('.chip[data-fset="brand"], .chip[data-fset="inv"]').forEach(b => {
+    const all = [...document.querySelectorAll('.chip[data-fset="brand"], .chip[data-fset="inv"]')];
+    let pick = all;
+    if (!full && all.length > sample) {
+      const step = all.length / sample, off = day % Math.max(1, Math.floor(step));
+      pick = Array.from({ length: sample }, (_, i) => all[Math.min(all.length - 1, Math.floor(i * step) + off)]);
+    }
+    pick.forEach(b => {
       b.click();
       if (!document.querySelectorAll('.card').length) out.push(b.dataset.fset + ':' + b.dataset.fkey);
       b.click();
     });
-    return out;
-  });
+    return { out, checked: pick.length, total: all.length };
+  }, [full, CHIP_SAMPLE, dayOffset]);
+  const emptyChips = chipResult.out;
+  console.log(`brand/inventor chips checked: ${chipResult.checked} of ${chipResult.total}${full ? ' (full run)' : ' (sample; SMOKE_FULL=1 for all)'}`);
   console.log(`brand/inventor chips returning zero cards: ${JSON.stringify(emptyChips)}, errors: ${JSON.stringify(errors)}`);
   if (emptyChips.length || errors.length) {
     failed = true;

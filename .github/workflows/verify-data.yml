@@ -45,6 +45,12 @@ on:
       - "index.html"
       - "README.md"
 
+  # Nightly full run (every Brands/Inventors chip), 08:00 UTC = 1 or 2 AM
+  # in Colorado. Pull requests check a sample of chips to save ~35 minutes.
+  schedule:
+    - cron: "0 8 * * *"
+  workflow_dispatch:
+
 permissions:
   contents: read
 
@@ -69,3 +75,6 @@ jobs:
 
       - name: Browser smoke test (search + Rabbit Holes)
         run: node tools/smoke_test.js
+        env:
+          # Every chip on main, nightly and manual runs; a sample on PRs.
+          SMOKE_FULL: ${{ github.event_name == 'pull_request' && '0' || '1' }}
