@@ -52,7 +52,7 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 | **Medium confidence** | 38 |
 | **Draft / in progress** | 35 |
 
-The card total in the intro and this table is one number, rewritten from the data by `node tools/sync_counts.js`; CI (`verify_data.js`) fails if it drifts. For live, always-current numbers — plus a category breakdown and a most-patented-names leaderboard — see the **📊 Stats** tab in the tool itself, which recomputes from the data on every load.
+The card total in the intro and this table is one number, rewritten from the data by `node tools/sync_counts.js`, which runs on `main` after every merge. For live, always-current numbers — plus a category breakdown and a most-patented-names leaderboard — see the **📊 Stats** tab in the tool itself, which recomputes from the data on every load.
 
 ---
 
@@ -296,7 +296,7 @@ The Atlas rules for families:
 
 ### Adding a card
 
-The step-by-step process lives outside this file so it stays current: **`CLAUDE.md`** (the short operating guide) and **`docs/card-checklist.md`** and **`docs/reference.md`** (full detail). In outline: check for duplicates and patent families (`node tools/entry.js find`), fetch the facts and drawings with the *Fetch patent figure* workflow, write the card with `tools/entry.js add`, make thumbnails (`tools/make_thumbs.py`), run `node tools/sync_counts.js`, `node tools/verify_data.js` and `node tools/smoke_test.js`, append a bullet to "Recent updates" below, and add a dated line at the top of the `WHATS_NEW` array in `index.html` (the date is the day the card goes live; the checks fail if a card bullet is newer than the newest `WHATS_NEW` date). Then open a pull request.
+The step-by-step process lives outside this file so it stays current: **`CLAUDE.md`** (the short operating guide) and **`docs/card-checklist.md`** and **`docs/reference.md`** (full detail). In outline: check for duplicates and patent families (`node tools/entry.js find`), fetch the facts and drawings with the *Fetch patent figure* workflow, write the card with `tools/entry.js add`, make thumbnails (`tools/make_thumbs.py`), run `node tools/verify_data.js` and `node tools/smoke_test.js`, and add one small note file in `updates/` carrying the "Recent updates" bullet and the What's new line (see `updates/README.md`). Then open a pull request. After it is merged, a GitHub workflow writes the bullet, the dated `WHATS_NEW` line and every count on `main`, so open pull requests never fight over the same lines.
 
 ### Adding a new brand or inventor
 
