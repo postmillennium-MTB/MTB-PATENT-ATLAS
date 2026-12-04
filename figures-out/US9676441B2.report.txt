@@ -1,0 +1,156 @@
+patent: US9676441B2
+source: https://patentimages.storage.googleapis.com/fb/6b/bd/23e0a8a24d76f9/US9676441.pdf
+pages: 50
+per-page extracted text length: {1: 2435, 2: 718, 3: 58, 4: 76, 5: 214, 6: 546, 7: 160, 8: 221, 9: 95, 10: 112, 11: 577, 12: 65, 13: 0, 14: 143, 15: 107, 16: 296, 17: 104, 18: 70, 19: 209, 20: 193, 21: 135, 22: 146, 23: 88, 24: 223, 25: 59, 26: 59, 27: 59, 28: 59, 29: 59, 30: 59, 31: 85, 32: 59, 33: 72, 34: 59, 35: 71, 36: 222, 37: 248, 38: 6900, 39: 7771, 40: 6574, 41: 7192, 42: 7325, 43: 7320, 44: 7446, 45: 7022, 46: 7235, 47: 7247, 48: 7319, 49: 6226, 50: 3324}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+USOO9676441B2
+
+(12) United States Patent
+Chen et al.
+(54) AUTOMATIC SHOCK ABSORBER SYSTEM
+
+(10) Patent No.:
+US 9,676.441 B2
+(45) Date of Patent:
+Jun. 13, 2017
+(58) Field of Classification Search
+
+CPC ........ B62K 23/02: B62K 23/06; B62K 23/08:
+
+FOR BICYCLE
+
+B62K 2207/00; B62D 17/00, B60K 26/02
+USPC ... 280/124.108, 124.157, 124.158; 180/218,
+
+(71) Applicant: GLANT MANUFACTURING CO.
+LTD., Taichung Hsien (TW)
+(72) Inventors: Chien-Hung Chen, Miaoli County
+(TW); Min-Chang Chen, Taichung
+(TW); Chung-Wei Lin, Taichung (TW)
+
+180/219, 227
+
+See application file for complete search history.
+(56)
+
+U.S. PATENT DOCUMENTS
+
+(73) Assignee: GIANT MANUFACTURING CO.
+LTD, Taichung (TW)
+(*) Notice:
+
+4,881,750 A
+5,217,246 A
+
+Subject to any disclaimer, the term of this
+patent is extended or adjusted under 35
+U.S.C. 154(b) by 100 days.
+
+(30)
+
+May 14, 2015
+
+(TW) ............................. 102141089 A
+(TW) ............................. 103126.190 A
+
+(51) Int. Cl.
+B60G 7700
+B62K 25/04
+B60G 7/06
+B60G 7/065
+B60G 7/06
+
+5,509,677 A
+
+4/1996 Bradbury
+
+5,975,225 A
+6,026,939 A
+6,149,174 A
+
+11/1999 Kamen
+2/2000 Girvin et al.
+11/2000 Bohn
+4/2008 Voss
+
+8,286,982 B2 10/2012 Plantet
+8.403,092 B1* 3/2013 Trethewey ........... B62K 25.283
+
+Foreign Application Priority Data
+
+Nov. 12, 2013
+Jul. 31, 2014
+
+8/1995 Bradbury
+10, 1995 Turner
+
+188,266.2
+
+180,227
+
+Prior Publication Data
+
+US 2015/O13O153 A1
+
+5,445,401 A
+5,456,480 A
+
+7,350,787 B2
+
+Nov. 5, 2014
+
+(65)
+
+11/1989 Hartmann
+6, 1993 Williams
+
+7,128,192 B2 * 10/2006 Fox ........................ B62K 25/04
+
+(21) Appl. No.: 14/534,152
+(22) Filed:
+
+References Cited
+
+(2006.01)
+(2006.01)
+(2006.01)
+(2006.01)
+(2006.01)
+
+(52) U.S. Cl.
+CPC ............ B62K 25/04 (2013.01); B60G 17/016
+
+(2013.01); B60G 1770.165 (2013.01); B60G
+17/06 (2013.01); B60G 2300/12 (2013.01);
+B62K 2025/044 (2013.01)
+
+8,825,322 B1
+
+9/2014 Ikemoto
+
+2002/018016.6 A1* 12/2002 Voss ......................... B62J 99/OO
+280/55
+2006/0064.223 A1
+3/2006 Voss ....................... B62K 25/04
+7O1, 52
+
+(Continued)
+Primary Examiner — Toan. To
+(74) Attorney, Agent, or Firm — Vierra Magen Marcus
+LLP
+
+(57)
+
+ABSTRACT
+
+An automatic control shock absorber system for a bicycle is
+provided. The system includes one or more sensors. A
+controller outputs a control signal to a damping adjuster
+according to the one or more sensors, such that the damping
+adjuster controls level of damping force based on the
+SSOS.
+
+23 Claims, 35 Drawing Sheets
+
+

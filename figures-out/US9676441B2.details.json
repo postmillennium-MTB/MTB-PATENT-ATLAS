@@ -1,0 +1,302 @@
+{
+ "number": "US9676441B2",
+ "title": "Automatic shock absorber system for bicycle",
+ "inventors": [
+  "Chien-Hung Chen",
+  "Min-Chang Chen",
+  "Chung-Wei Lin"
+ ],
+ "assignee_original": [
+  "Giant Manufacturing Co Ltd",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Roadio, Inc.",
+  "SR Suntour Europe GmbH",
+  "Roadio, Inc.",
+  "Christopher Hudec",
+  "巨大機械工業股份有限公司",
+  "Dt Swiss Ag",
+  "株式会社シマノ",
+  "サーチウェア株式会社",
+  "パイオニア株式会社",
+  "株式会社シマノ",
+  "カシオ計算機株式会社",
+  "カシオ計算機株式会社",
+  "カシオ計算機株式会社",
+  "株式会社シマノ",
+  "パナソニックＩｐマネジメント株式会社",
+  "株式会社シマノ",
+  "本田技研工業株式会社",
+  "株式会社シマノ",
+  "Dassi Limited",
+  "株式会社シマノ",
+  "한림대학교 산학협력단",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Robert Bosch Gesellschaft mit beschränkter Haftung",
+  "株式会社シマノ",
+  "Zf Friedrichshafen Ag",
+  "C-Tech United Corporation",
+  "Shimano Inc.",
+  "Hartmann Dirck T",
+  "Group Lotus Plc",
+  "Manitou Mountain Bikes, Inc.",
+  "Rockshox, Inc.",
+  "Deka Products Limited Partnership",
+  "K2 Bike Inc.",
+  "Bohn; David D.",
+  "Voss Darrell W.",
+  "Darrell Voss",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Mario Galasso",
+  "Shimano Inc.",
+  "Pierre-Geoffroy Plantet",
+  "Praxis Works LLC",
+  "Mario Galasso",
+  "Shimano Inc.",
+  "Mark Trethewey",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "株式会社昭和製作所",
+  "Dietrich Gerhard Ellsaesser",
+  "Toyota Motor Corp",
+  "Cannondale Corporation",
+  "Shimano Inc.",
+  "Shimano Inc",
+  "Sartorius Ag",
+  "株式会社豊田中央研究所",
+  "Cycling Sports Group, Inc.",
+  "Shimano, Inc.",
+  "Dt Swiss Ag",
+  "Robert Bosch Gmbh",
+  "Hartmann Dirck T",
+  "Group Lotus Plc",
+  "Deka Products Limited Partnership",
+  "Manitou Mountain Bikes, Inc.",
+  "Manitou Mountain Bikes, Inc.",
+  "Rockshox, Inc.",
+  "Bohn; David D.",
+  "K2 Bike Inc.",
+  "Voss Darrell W.",
+  "Voss Darrell W",
+  "Fox Factory, Inc.",
+  "Darrell Voss",
+  "Shimano Inc.",
+  "Pierre-Geoffroy Plantet",
+  "Cycles Lapierre",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Mario Galasso",
+  "Mario Galasso",
+  "Shimano Inc.",
+  "Praxis Works LLC",
+  "Mark Trethewey",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "SR Suntour Europe GmbH",
+  "Roadio, Inc.",
+  "Roadio, Inc."
+ ],
+ "assignee_current": [
+  "Giant Manufacturing Co Ltd"
+ ],
+ "application": "US14/534,152",
+ "priority_date": "2013-11-12",
+ "filing_date": "2014-11-05",
+ "publication_date": "2017-06-13",
+ "grant_date": "2017-06-13",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2035-02-13",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "An automatic control shock absorber system for a bicycle is provided. The system includes one or more sensors. A controller outputs a control signal to a damping adjuster according to the one or more sensors, such that the damping adjuster controls level of damping force based on the sensors.",
+ "family": [
+  "AU2014262175A1",
+  "AU2014262175B2",
+  "CA2870644A1",
+  "CA2870644C",
+  "DK2871082T3",
+  "EP2871082A2",
+  "EP2871082A3",
+  "EP2871082B1",
+  "ES2680593T3",
+  "JP2015093671A",
+  "JP5964928B2",
+  "PL2871082T3",
+  "US20150130153A1",
+  "US9676441B2"
+ ],
+ "cites": [
+  {
+   "pn": "US4881750A",
+   "title": "ATB shock absorber"
+  },
+  {
+   "pn": "US5217246A",
+   "title": "Control system for controlling the suspension of a land vehicle"
+  },
+  {
+   "pn": "US5445401A",
+   "title": "Suspension fork for bicycles"
+  },
+  {
+   "pn": "US5456480A",
+   "title": "Fork suspension with variable hydraulic damping"
+  },
+  {
+   "pn": "US5975225A",
+   "title": "Transportation vehicles with stability enhancement using CG modification"
+  },
+  {
+   "pn": "US6026939A",
+   "title": "Shock absorber with stanchion mounted bypass damping"
+  },
+  {
+   "pn": "US6149174A",
+   "title": "Electronically controlled bicycle suspension apparatus"
+  },
+  {
+   "pn": "US20020180166A1",
+   "title": "Vehicles and methods using center of gravity and mass shift control system"
+  },
+  {
+   "pn": "US20060064223A1",
+   "title": "Vehicle systems and method"
+  },
+  {
+   "pn": "US7128192B2",
+   "title": "Inertia valve shock absorber"
+  },
+  {
+   "pn": "US20090088934A1",
+   "title": "Bicycle control system"
+  },
+  {
+   "pn": "US20100276906A1",
+   "title": "Suspension system for a vehicle"
+  },
+  {
+   "pn": "US20110012317A1",
+   "title": "Bicycle suspension having stroke and damper adjustment"
+  },
+  {
+   "pn": "US20110095507A1",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US20110109060A1",
+   "title": "Active shock-damping system"
+  },
+  {
+   "pn": "US20110202236A1",
+   "title": "Methods and apparatus for suspension adjustment"
+  },
+  {
+   "pn": "US20120253599A1",
+   "title": "Bicycle suspension control apparatus"
+  },
+  {
+   "pn": "US8403092B1",
+   "title": "Motorcycle suspension system"
+  },
+  {
+   "pn": "US8825322B1",
+   "title": "Bicycle component controlling apparatus"
+  },
+  {
+   "pn": "US20140316652A1",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US20150081171A1",
+   "title": "Method and apparatus for an adjustable damper"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20190061851A1",
+   "title": "Electric seatpost assembly"
+  },
+  {
+   "pn": "DE102020100276A1",
+   "title": "SUSPENSION CONTROL SYSTEM FOR THE SUSPENSION OF A HUMAN DRIVEN VEHICLE"
+  },
+  {
+   "pn": "US11912363B2",
+   "title": "Control device for telescopic apparatus"
+  },
+  {
+   "pn": "US12128920B2",
+   "title": "Method and system for producing an environmental awareness for alerting an operator of a vehicle"
+  },
+  {
+   "pn": "US20240375741A1",
+   "title": "Damper control arrangement"
+  },
+  {
+   "pn": "US12354373B2",
+   "title": "Method and system for providing a rider with a dynamic environmental awareness"
+  }
+ ],
+ "events": [
+  {
+   "date": "2013-11-12",
+   "type": "external-priority",
+   "title": "Priority claimed from TW102141089A"
+  },
+  {
+   "date": "2014-07-31",
+   "type": "external-priority",
+   "title": "Priority claimed from TW103126190A"
+  },
+  {
+   "date": "2014-11-05",
+   "type": "filed",
+   "title": "Application filed by Giant Manufacturing Co Ltd"
+  },
+  {
+   "date": "2014-11-06",
+   "type": "reassignment",
+   "title": "Assigned to GIANT MANUFACTURING CO. LTD."
+  },
+  {
+   "date": "2015-05-14",
+   "type": "publication",
+   "title": "Publication of US20150130153A1"
+  },
+  {
+   "date": "2017-06-13",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2017-06-13",
+   "type": "publication",
+   "title": "Publication of US9676441B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2035-02-13",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}
