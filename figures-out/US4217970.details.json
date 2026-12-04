@@ -1,0 +1,864 @@
+{
+ "number": "US4217970",
+ "title": "Configuration and construction of four wheeled motor vehicles",
+ "inventors": [
+  "John J. Chika"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Suzuki Motor Company Limited",
+  "Durand Francois",
+  "Renault",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Bayerische Motoren Werke Ag",
+  "Richard Ortenheim",
+  "Da Silva Rui Ferreira",
+  "Design Performance",
+  "C.R.F. Società Consortile Per Azioni",
+  "Carbike Leichtfahrzeuge Gmbh &",
+  "Chrysler Corporation",
+  "Chrysler Corporation",
+  "Morton International, Inc.",
+  "Roland Koebler",
+  "Daimlerchrysler Corporation",
+  "Dower; Gordon E.",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Reuben Hoppenstein",
+  "O-R Fab, Inc.",
+  "Renault",
+  "Magna International Inc.",
+  "William M. Lawson, Jr.",
+  "Borroni-Bird Christopher E.",
+  "Larson Rudolph G.",
+  "William Gunby",
+  "Glenn Brasseal",
+  "Stephens William C.",
+  "General Motors Corporation",
+  "David Ervin",
+  "Metts Carey G Iv",
+  "Frederick Jena B",
+  "Dan Denney",
+  "American Axle & Manufacturing, Inc.",
+  "Richard Larry Sunsdahl",
+  "Richard Larry Sunsdahl",
+  "Terra Cat, Inc.",
+  "Motive Power Industry Co., Ltd.",
+  "Williams Andrew D",
+  "GM Global Technology Operations, Inc.",
+  "Cocky Coach Llc",
+  "John Burns",
+  "John Burns",
+  "John Burns",
+  "John Burns",
+  "John Burns",
+  "John Burns",
+  "John Burns",
+  "Hodgen Seth A",
+  "Peugeot Citroën Automobiles SA",
+  "Rma Automotive Co., Ltd.",
+  "Kabushiki Kaisha Toyota Chuo Kenkyusho",
+  "Gordon Murray Design Limited",
+  "Energy Control Ltd",
+  "GM Global Technology Operations LLC",
+  "Innovative Mobility Automobile Gmbh",
+  "Troya Recacha Jose Vicente De",
+  "Polaris Industries Inc.",
+  "Энерджи Контрол Лимитед",
+  "Polaris Industries Inc.",
+  "Energy Control Limited",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Paolo M.B. Tiramani",
+  "P-Gevs S.R.L.",
+  "Eicher Polaris Private Limited",
+  "Benteler Automobiltechnik Gmbh",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Paul Hirneise",
+  "Honda Motor Co., Ltd.",
+  "Polaris Industries Inc.",
+  "Shanghai Lunliang Mechanical And Electrical Science-Technology Co., Ltd.",
+  "Commissariat A L'energie Atomique Et Aux Energies Alternatives",
+  "Polaris Industries Inc.",
+  "Arctic Cat Inc.",
+  "Polaris Industries Inc.",
+  "Bombardier Recreational Products Inc.",
+  "Paul Hirneise",
+  "Polaris Industries Inc.",
+  "Arctic Cat Inc.",
+  "Arctic Cat Inc.",
+  "Honda Motor Co., Ltd.",
+  "Hyundai Motor Company",
+  "Benteler Automobiltechnik Gmbh",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Bombardier Recreational Products Inc.",
+  "Polaris Industries Inc.",
+  "Chunyan Ye",
+  "Polaris Industries Inc.",
+  "Chunyan Ye",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Rollin Alger Baldwin",
+  "Alfred B Fowler",
+  "Pour Tous App Mecaniques Sa",
+  "Adolph E Burkhardt",
+  "Wind King Electric Mfg Company",
+  "Daimler Benz Ag",
+  "John S Frayne",
+  "Muller Jacques",
+  "William E Hendricks",
+  "Paul Bucher",
+  "Fox Corp",
+  "L Popp",
+  "Ispow Ag",
+  "Lew Hyok S",
+  "Rupenian Emanuel A",
+  "Daimler-Benz Aktiengesellschaft",
+  "Nissan Motor Co., Ltd.",
+  "Cecil Edward Wright",
+  "Ansel Eldan L",
+  "Rollin Alger Baldwin",
+  "Alfred B Fowler",
+  "Pour Tous App Mecaniques Sa",
+  "Adolph E Burkhardt",
+  "Wind King Electric Mfg Company",
+  "Daimler Benz Ag",
+  "John S Frayne",
+  "Muller Jacques",
+  "Paul Bucher",
+  "William E Hendricks",
+  "Fox Corp",
+  "Daimler-Benz Aktiengesellschaft",
+  "L Popp",
+  "Ispow Ag",
+  "Lew Hyok S",
+  "Nissan Motor Co., Ltd.",
+  "Rupenian Emanuel A",
+  "Cecil Edward Wright",
+  "Ansel Eldan L",
+  "Suzuki Motor Company Limited",
+  "Durand Francois",
+  "Renault",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Bayerische Motoren Werke Ag",
+  "Richard Ortenheim",
+  "Da Silva Rui Ferreira",
+  "Design Performance",
+  "C.R.F. Societa Consortile Per Azioni",
+  "C.R.F. Società Consortile Per Azioni",
+  "Daimlerchrysler Corporation",
+  "Chrysler Corporation",
+  "Chrysler Corporation",
+  "Carbike Leichtfahrzeuge Gmbh &",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Morton International, Inc.",
+  "Dower; Gordon E.",
+  "Magna International Inc.",
+  "Roland Koebler",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Renault",
+  "William M. Lawson, Jr.",
+  "Lawson William M.",
+  "William M. Lawson, Jr.",
+  "O-R Fab, Inc.",
+  "Reuben Hoppenstein",
+  "General Motors Corporation",
+  "Borroni-Bird Christopher E.",
+  "General Motors Corporation",
+  "Glenn Brasseal",
+  "William Gunby",
+  "William Gunby",
+  "Larson Rudolph G.",
+  "Stephens William C.",
+  "David Ervin",
+  "David Ervin",
+  "Metts Carey G Iv",
+  "Metts Iv Carey Gregory",
+  "Frederick Jena B",
+  "Frederick Jena B",
+  "Cocky Coach Llc",
+  "Dan Denney",
+  "Thorpe North & Western LLP",
+  "American Axle & Manufacturing, Inc.",
+  "American Axle & Manufacturing, Inc.",
+  "American Axle & Mfg Inc",
+  "American Axle & Manufacturing, Inc.",
+  "American Axle & Manufacturing, Inc.",
+  "Terra Cat, Inc.",
+  "Hodgen Seth A",
+  "Williams Andrew D",
+  "Richard Larry Sunsdahl",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Richard Larry Sunsdahl",
+  "Polaris Industries Inc.",
+  "Richard Larry Sunsdahl",
+  "Motive Power Industry Co., Ltd.",
+  "GM Global Technology Operations, Inc.",
+  "GM Global Technology Operations LLC",
+  "GM Global Technology Operations LLC",
+  "Gm Global Technology Operations, Inc.",
+  "John Burns",
+  "John Burns",
+  "John Burns",
+  "John Burns",
+  "John Burns",
+  "John Burns",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "John Burns",
+  "Rma Automotive Co., Ltd.",
+  "Gordon Murray Design Limited",
+  "Gordon Murray Design Limited",
+  "Peugeot Citroën Automobiles SA",
+  "Peugeot Citroen Automobiles Sa",
+  "Innovative Mobility Automobile Gmbh",
+  "Colibri Innovative Mobility Automobile Gmbh",
+  "Innovative Mobility Automobile Gmbh",
+  "Kabushiki Kaisha Toyota Chuo Kenkyusho",
+  "Kabushiki Kaisha Toyota Chuo Kenkyusho",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Энерджи Контрол Лимитед",
+  "Energy Control Ltd",
+  "Energy Control Limited",
+  "Energy Control Ltd",
+  "Energy Control Limited.",
+  "GM Global Technology Operations LLC",
+  "GM Global Technology Operations LLC",
+  "Troya Recacha Jose Vicente De",
+  "Eicher Polaris Private Limited",
+  "Eicher Polaris Private Limited",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Polaris Industries Inc.",
+  "Paolo M.B. Tiramani",
+  "500 Group, Inc.",
+  "P-Gevs S.R.L.",
+  "Poli-Model S.R.L.",
+  "Benteler Automobiltechnik Gmbh",
+  "Benteler Automobiltechnik Gmbh",
+  "Shanghai Lunliang Mechanical And Electrical Science-Technology Co., Ltd.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Honda Motor Co., Ltd.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Paul Hirneise",
+  "Bombardier Recreational Products Inc.",
+  "Arctic Cat Inc.",
+  "Arctic Cat Inc.",
+  "Arctic Cat Inc.",
+  "Arctic Cat Inc.",
+  "Arctic Cat Inc.",
+  "Arctic Cat Inc.",
+  "Arctic Cat Inc.",
+  "Commissariat A L'Énergie Atomique Et Aux Energies Alternatives",
+  "コミサリア ア レネルジ アトミク エ オウ エネルジ アルタナティヴ",
+  "Commissariat A L'energie Atomique Et Aux Energies Alternatives",
+  "Commissariat A L'Énergie Atomique Et Aux Energies Alternatives",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Benteler Automobiltechnik Gmbh",
+  "Polaris Industries Inc.",
+  "Honda Motor Co., Ltd.",
+  "Polaris Industries Inc.",
+  "Paul Hirneise",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Hyundai Motor Company",
+  "Hyundai Motor Company",
+  "Bombardier Recreational Products Inc.",
+  "Bombardier Recreational Products Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Chunyan Ye",
+  "Chunyan Ye"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US05/857,568",
+ "priority_date": "1974-01-28",
+ "filing_date": "1977-12-05",
+ "publication_date": "1980-08-19",
+ "grant_date": "1980-08-19",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "1997-08-19",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A four-wheeled motor vehicle constructed by operatively coupling two exclusively configured left and right longitudinal side structures by plural, transversely positioned connecting and bracing members. Each side structure operatively supported by its own front wheel adapted for steering and rear wheel adapted for propelling the vehicle. Each of the connecting members comprising a longer mid-portion positioned transversely between the two longitudinal sides, and two shorter end-portions which are secured to correspondingly positioned structurally rigid sections of them. Steering system operatively couples the two front wheels of the two sides for steering thus coupled vehicle. A propulsion plant propels at least one of the wheels. All operating controls are configured for safe and legal operation of the vehicle by its driver. The longer mid-portions of said connecting members support body panels positioned intermediate the two side structures, vehicle floor and seats. The basic configuration is adaptable to be combined into variously configured, open, closed and convertible vehicle bodies. Various facets of the basic concept are adaptable for partial application in construction of ",
+ "family": [
+  "US4217970A"
+ ],
+ "cites": [
+  {
+   "pn": "DE121044C",
+   "title": ""
+  },
+  {
+   "pn": "GB189818531A",
+   "title": "Improved Means for Electrically Operating Electrical Railway Switches."
+  },
+  {
+   "pn": "US784042A",
+   "title": "Steering-gear."
+  },
+  {
+   "pn": "FR971572A",
+   "title": "Vehicle refinements"
+  },
+  {
+   "pn": "US2625230A",
+   "title": "Wheeled motor carrying attachment"
+  },
+  {
+   "pn": "US2691421A",
+   "title": "Lawn mower wheel drive and control therefor"
+  },
+  {
+   "pn": "GB728346A",
+   "title": "Improvements relating to the construction of motor vehicle bodies"
+  },
+  {
+   "pn": "US2891804A",
+   "title": "Vehicle body rigidifying device and mounting for passenger harness"
+  },
+  {
+   "pn": "GB1078535A",
+   "title": "Improvements in and relating to motor vehicles"
+  },
+  {
+   "pn": "US3429584A",
+   "title": "Three-wheeled velocipede"
+  },
+  {
+   "pn": "US3435701A",
+   "title": "Safety steering wheel"
+  },
+  {
+   "pn": "US3517764A",
+   "title": "Motorbike"
+  },
+  {
+   "pn": "US3794352A",
+   "title": "Frame assemblage for bicycles connected in parallel"
+  },
+  {
+   "pn": "US3887210A",
+   "title": "Downhill racing cart"
+  },
+  {
+   "pn": "US3894615A",
+   "title": "Torque distributor"
+  },
+  {
+   "pn": "US3941075A",
+   "title": "Pedal powered amphibian tricycle with blower-turbine coupling means"
+  },
+  {
+   "pn": "US3951427A",
+   "title": "Shock-absorbing front-wall for motor vehicles"
+  },
+  {
+   "pn": "US3961807A",
+   "title": "Safety harness arrangement"
+  },
+  {
+   "pn": "US4028957A",
+   "title": "Rack and pinion steering unit"
+  },
+  {
+   "pn": "US4093258A",
+   "title": "Multipassenger pedal vehicle"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US4425976A",
+   "title": "Small-type four-wheel automobile"
+  },
+  {
+   "pn": "FR2530212A1",
+   "title": "Short-length motor vehicle for two people."
+  },
+  {
+   "pn": "FR2559119A1",
+   "title": "Single-seater vehicle with three wheels"
+  },
+  {
+   "pn": "US4924959A",
+   "title": "Off-road vehicle"
+  },
+  {
+   "pn": "DE4125832A1",
+   "title": "Integral body frame for motor vehicle - has separate support frame, connected to body frame via support columns and roof frame"
+  },
+  {
+   "pn": "US5251721A",
+   "title": "Semi-hybrid electric automobile"
+  },
+  {
+   "pn": "FR2720048A1",
+   "title": "Undercarriage of a side car motorcycle, articulated suspended and cushioned on the side car chassis."
+  },
+  {
+   "pn": "FR2727377A1",
+   "title": "Method for assembling two scooters to form small car"
+  },
+  {
+   "pn": "WO1996027518A1",
+   "title": "Motor vehicle with a supporting structure of light alloy"
+  },
+  {
+   "pn": "DE19613446A1",
+   "title": "Four-wheel totally enclosed light-weight mixed-drive vehicle"
+  },
+  {
+   "pn": "US5741045A",
+   "title": "Car body part with hidden bonding surface"
+  },
+  {
+   "pn": "US5806620A",
+   "title": "Unitary one-piece automobile hood, fascia, and front fender assembly"
+  },
+  {
+   "pn": "US5845937A",
+   "title": "Structural assembly"
+  },
+  {
+   "pn": "DE19804104A1",
+   "title": "Motor vehicle concept"
+  },
+  {
+   "pn": "US5934745A",
+   "title": "Motor vehicle body"
+  },
+  {
+   "pn": "US6059058A",
+   "title": "Modular vehicle construction and transportation system"
+  },
+  {
+   "pn": "US6145922A",
+   "title": "Reinforced construction for rear wheel housing in automobile, and restraint device for use in same"
+  },
+  {
+   "pn": "US6250711B1",
+   "title": "Energy absorber securing structure and method"
+  },
+  {
+   "pn": "WO2002049889A1",
+   "title": "Improved vehicle chassis and body constructions"
+  },
+  {
+   "pn": "US6419304B1",
+   "title": "Interior enclosure for vehicles"
+  },
+  {
+   "pn": "US6578904B1",
+   "title": "Vehicle, in particular passenger vehicle, with impact absorbing structure avoiding overlap"
+  },
+  {
+   "pn": "US6623067B2",
+   "title": "Door seal interface structure for a motor vehicle space frame"
+  },
+  {
+   "pn": "US6631925B1",
+   "title": "Miniaturized motor vehicle"
+  },
+  {
+   "pn": "US20040066025A1",
+   "title": "Frontal impact energy dissipation zone"
+  },
+  {
+   "pn": "US20040084889A1",
+   "title": "Resilient supportive structure"
+  },
+  {
+   "pn": "US20040104065A1",
+   "title": "Transport engine and drive arrangement"
+  },
+  {
+   "pn": "US20040129489A1",
+   "title": "Sand rail vehicle"
+  },
+  {
+   "pn": "US20040154854A1",
+   "title": "Wee-kart"
+  },
+  {
+   "pn": "US6905138B2",
+   "title": "Chassis with energy-absorption zones"
+  },
+  {
+   "pn": "US20050280254A1",
+   "title": "Recreational motor vehicle"
+  },
+  {
+   "pn": "US20050285415A1",
+   "title": "Soft top for vehicles"
+  },
+  {
+   "pn": "US20060033361A1",
+   "title": "Filler panel apparatus and method for reinformcing a vehicle body"
+  },
+  {
+   "pn": "US20070000715A1",
+   "title": "All terrain vehicle swept a-frame suspension and central support truss"
+  },
+  {
+   "pn": "US20070207889A1",
+   "title": "Propeller shaft assembly with energy storage mechanism and controlled clutch"
+  },
+  {
+   "pn": "US20080023240A1",
+   "title": "Side-by-side ATV"
+  },
+  {
+   "pn": "US20080023249A1",
+   "title": "Side-by-side ATV"
+  },
+  {
+   "pn": "USD563274S1",
+   "title": "All terrain vehicle"
+  },
+  {
+   "pn": "USD564410S1",
+   "title": "Frame for cross-country car"
+  },
+  {
+   "pn": "USD575675S1",
+   "title": "Mini-kart"
+  },
+  {
+   "pn": "EP1977922A1",
+   "title": "Cabriolet soft top"
+  },
+  {
+   "pn": "US20090001764A1",
+   "title": "Vehicle Chassis"
+  },
+  {
+   "pn": "USD585789S1",
+   "title": "Off-road vehicle frame"
+  },
+  {
+   "pn": "USD585788S1",
+   "title": "Off-road vehicle frame"
+  },
+  {
+   "pn": "USD585790S1",
+   "title": "Off-road vehicle frame"
+  },
+  {
+   "pn": "USD586261S1",
+   "title": "Off-road vehicle frame"
+  },
+  {
+   "pn": "USD586260S1",
+   "title": "Off-road vehicle frame"
+  },
+  {
+   "pn": "USD586695S1",
+   "title": "Off-road vehicle frame"
+  },
+  {
+   "pn": "USD586696S1",
+   "title": "Off-road vehicle frame"
+  },
+  {
+   "pn": "US7721836B1",
+   "title": "Four-wheel vehicle with motorcycle body"
+  },
+  {
+   "pn": "WO2011004093A1",
+   "title": "Vehicle the chassis of which comprises at least two axial structures"
+  },
+  {
+   "pn": "USD638333S1",
+   "title": "Vehicle"
+  },
+  {
+   "pn": "US20110285170A1",
+   "title": "Vehicle body structure"
+  },
+  {
+   "pn": "US20120098300A1",
+   "title": "Vehicle chassis"
+  },
+  {
+   "pn": "GB2492786A",
+   "title": "Chassis for electric vehicle"
+  },
+  {
+   "pn": "US20130056293A1",
+   "title": "Tubular frame structure for a three-wheeled motor vehicle"
+  },
+  {
+   "pn": "US20130187407A1",
+   "title": "Vehicle frame"
+  },
+  {
+   "pn": "ES2412031R1",
+   "title": "CONVERTIBLE VEHICLE"
+  },
+  {
+   "pn": "US8613335B2",
+   "title": "Side-by-side vehicle"
+  },
+  {
+   "pn": "RU2507086C2",
+   "title": "Electric vehicle chassis"
+  },
+  {
+   "pn": "US8746719B2",
+   "title": "Side-by-side vehicle"
+  },
+  {
+   "pn": "US20140224557A1",
+   "title": "Chassis for an electric vehicle"
+  },
+  {
+   "pn": "US20140224564A1",
+   "title": "Vehicle"
+  },
+  {
+   "pn": "US20150210319A1",
+   "title": "Vehicle system"
+  },
+  {
+   "pn": "WO2015155697A1",
+   "title": "Motor-vehicle frame"
+  },
+  {
+   "pn": "US20150352949A1",
+   "title": "Side-by-side utility vehicle"
+  },
+  {
+   "pn": "US20160008863A1",
+   "title": "Method for producing a torsional profile from a blank, and torsional profile"
+  },
+  {
+   "pn": "US20160207418A1",
+   "title": "Electric vehicle"
+  },
+  {
+   "pn": "US9649928B2",
+   "title": "All-terrain vehicle"
+  },
+  {
+   "pn": "USD787985S1",
+   "title": "All-terrain vehicle"
+  },
+  {
+   "pn": "US9988832B2",
+   "title": "Modular vehicle door"
+  },
+  {
+   "pn": "US10071655B2",
+   "title": "Vehicle body structure"
+  },
+  {
+   "pn": "US10183605B2",
+   "title": "Utility vehicle"
+  },
+  {
+   "pn": "US10189502B2",
+   "title": "Wheel beam type axleless vehicle frame"
+  },
+  {
+   "pn": "FR3071813A1",
+   "title": "ATTELABLE ROAD MOTOR VEHICLE HAS SUSPENSION AND COMPACT DIRECTION"
+  },
+  {
+   "pn": "US10457140B2",
+   "title": "All terrain vehicle"
+  },
+  {
+   "pn": "US10717474B2",
+   "title": "Cab and fasteners for vehicle cab"
+  },
+  {
+   "pn": "US10766533B2",
+   "title": "Utility vehicle"
+  },
+  {
+   "pn": "US10843743B2",
+   "title": "Vehicle having a removable panel assembly"
+  },
+  {
+   "pn": "US10919371B2",
+   "title": "Vehicle roof system"
+  },
+  {
+   "pn": "US10946736B2",
+   "title": "All-terrain vehicle"
+  },
+  {
+   "pn": "US11014419B2",
+   "title": "Off-road utility vehicle"
+  },
+  {
+   "pn": "US11046176B2",
+   "title": "Off-road utility vehicle"
+  },
+  {
+   "pn": "US11059518B2",
+   "title": "Vehicle frame structure"
+  },
+  {
+   "pn": "US20220194478A1",
+   "title": "Front Vehicle Body Structure"
+  },
+  {
+   "pn": "US11524324B2",
+   "title": "Method for producing a bent torsional profile and torsional profile"
+  },
+  {
+   "pn": "US11572110B2",
+   "title": "Vehicle"
+  },
+  {
+   "pn": "US11926265B2",
+   "title": "Audio system for a utility vehicle"
+  },
+  {
+   "pn": "US20240083538A1",
+   "title": "All-terrain vehicle"
+  },
+  {
+   "pn": "US12172518B2",
+   "title": "Vehicle"
+  },
+  {
+   "pn": "USD1055798S1",
+   "title": "Vehicle protective panel"
+  },
+  {
+   "pn": "US12187127B2",
+   "title": "Off-road vehicle"
+  },
+  {
+   "pn": "USD1057618S1",
+   "title": "Vehicle protective panel"
+  },
+  {
+   "pn": "US12385429B2",
+   "title": "Powertrain for a utility vehicle"
+  },
+  {
+   "pn": "US12384464B2",
+   "title": "Off-road vehicle"
+  },
+  {
+   "pn": "US12391199B2",
+   "title": "Utility vehicle fluid containment system"
+  },
+  {
+   "pn": "US12485981B2",
+   "title": "Electric recreational vehicle"
+  },
+  {
+   "pn": "USD1103845S1",
+   "title": "Grille for an off-road vehicle"
+  },
+  {
+   "pn": "USD1120805S1",
+   "title": "Body assembly for an off-road vehicle"
+  },
+  {
+   "pn": "US12686442B2",
+   "title": "Utility vehicle"
+  },
+  {
+   "pn": "USD1135764S1",
+   "title": "Dashboard for an off-road vehicle"
+  },
+  {
+   "pn": "US12722708B2",
+   "title": "Frame for a utility vehicle"
+  }
+ ],
+ "events": [
+  {
+   "date": "1977-12-05",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "1977-12-05",
+   "type": "priority",
+   "title": "Priority to US05/857,568"
+  },
+  {
+   "date": "1980-08-19",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1980-08-19",
+   "type": "publication",
+   "title": "Publication of US4217970A"
+  },
+  {
+   "date": "1997-08-19",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

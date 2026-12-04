@@ -1,0 +1,124 @@
+{
+ "number": "US2491966",
+ "title": "Play pen",
+ "inventors": [
+  "Ralph A Gans"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Patricia A Fournier",
+  "George Blomquist",
+  "Geriatric Utility Bed Corp",
+  "Disposit Products Inc",
+  "Bailey; Arthur",
+  "Lanxia Zou",
+  "Eric Anderson",
+  "Schmitt",
+  "John R Wright",
+  "Eric Anderson",
+  "Schmitt",
+  "John R Wright",
+  "Patricia A Fournier",
+  "George Blomquist",
+  "Geriatric Utility Bed Corp",
+  "Disposit Products Inc",
+  "Bailey; Arthur",
+  "Lanxia Zou"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US779864A",
+ "priority_date": "1947-10-15",
+ "filing_date": "1947-10-15",
+ "publication_date": "1949-12-20",
+ "grant_date": "1949-12-20",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "1966-12-20",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "",
+ "family": [
+  "US2491966A"
+ ],
+ "cites": [
+  {
+   "pn": "US1175673A",
+   "title": "Folding crib."
+  },
+  {
+   "pn": "US2043072A",
+   "title": "Folding crib"
+  },
+  {
+   "pn": "US2395603A",
+   "title": "Foldable play pen"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US2629110A",
+   "title": "Playpen"
+  },
+  {
+   "pn": "US2659903A",
+   "title": "Foldable crib"
+  },
+  {
+   "pn": "US2691781A",
+   "title": "Invalid utility bed"
+  },
+  {
+   "pn": "US2733453A",
+   "title": "Cifarelli"
+  },
+  {
+   "pn": "US3631548A",
+   "title": "Combined folding child{40 s crib and playpen"
+  },
+  {
+   "pn": "US5399132A",
+   "title": "Safety enclosure for trampoline"
+  },
+  {
+   "pn": "USD1062260S1",
+   "title": "Safety fencing for children"
+  }
+ ],
+ "events": [
+  {
+   "date": "1947-10-15",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "1947-10-15",
+   "type": "priority",
+   "title": "Priority to US779864A"
+  },
+  {
+   "date": "1949-12-20",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1949-12-20",
+   "type": "publication",
+   "title": "Publication of US2491966A"
+  },
+  {
+   "date": "1966-12-20",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

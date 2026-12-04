@@ -1,0 +1,64 @@
+{
+ "number": "US1020240",
+ "title": "Plow.",
+ "inventors": [
+  "Rupert E Whitcher"
+ ],
+ "assignee_original": [
+  "Individual"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US63528311A",
+ "priority_date": "1911-06-26",
+ "filing_date": "1911-06-26",
+ "publication_date": "1912-03-12",
+ "grant_date": "1912-03-12",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "1929-03-12",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "",
+ "family": [
+  "US1020240A"
+ ],
+ "cites": [],
+ "cited_by": [],
+ "events": [
+  {
+   "date": "1911-06-26",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "1911-06-26",
+   "type": "priority",
+   "title": "Priority to US63528311A"
+  },
+  {
+   "date": "1912-03-12",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1912-03-12",
+   "type": "publication",
+   "title": "Publication of US1020240A"
+  },
+  {
+   "date": "1929-03-12",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

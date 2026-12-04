@@ -1,0 +1,4953 @@
+{
+ "number": "US10004976",
+ "title": "Card handling devices and related methods",
+ "inventors": [
+  "Attila Grauzer",
+  "Oliver M. Schubert",
+  "James V. Kelly",
+  "James B. Stasson",
+  "Feraidoon Bourbour",
+  "Paul K. Scheper",
+  "Troy D. Nelson"
+ ],
+ "assignee_original": [
+  "Bally Gaming Inc",
+  "Sierra Artificial Neural Networks",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shfl Entertainment, Inc.",
+  "Shuffle Master Gmbh & Co Kg",
+  "Shfl Entertainment, Inc.",
+  "Tracer Detection Technology Corp.",
+  "Bally Gaming International, Inc.",
+  "Mindplay Llc",
+  "Arl, Inc.",
+  "Shuffle Master, Inc",
+  "Shuffle Master, Inc.",
+  "SHFL entertaiment, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shfl Entertainment, Inc.",
+  "The United States Playing Card Company",
+  "Vendingdata Corporation",
+  "Shfl Entertainment, Inc.",
+  "Elixir Gaming Technologies, Inc.",
+  "Tracer Detection Technology Corp.",
+  "Alliance Gaming Corporation",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Bally Gaming International, Inc.",
+  "Arl, Inc.",
+  "Bally Gaming International, Inc.",
+  "Angel Playing Cards Co., Ltd",
+  "Bally Gaming International, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Bally Gaming, Inc.",
+  "Shuffle Master, Inc.",
+  "Bally Gaming, Inc.",
+  "Bally Gaming, Inc.",
+  "Bally Gaming, Inc.",
+  "Shuffle Master Gmbh & Co Kg",
+  "Bally Gaming, Inc.",
+  "Bally Gaming, Inc.",
+  "Bally Gaming, Inc.",
+  "Bally Gaming, Inc.",
+  "Bally Gaming, Inc.",
+  "Bally Gaming, Inc.",
+  "Shfl Entertainment, Inc.",
+  "Shfl Entertainment, Inc.",
+  "Shfl Entertainment, Inc.",
+  "Bally Gaming, Inc.",
+  "Bally Gaming, Inc.",
+  "Shuffle Master, Inc.",
+  "Cfph, Llc",
+  "Bally Gaming, Inc.",
+  "Bally Gaming, Inc.",
+  "エンゼルプレイングカード株式会社",
+  "Bally Gaming, Inc.",
+  "Angel Playing Cards Co., Ltd.",
+  "Angel Playing Cards Co Ltd",
+  "Angel Playing Cards Co., Ltd.",
+  "Tracer Detection Technology Corp.",
+  "Shuffle Tech International Llc",
+  "Bally Gaming, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master Gmbh & Co Kg",
+  "Angel Playing Cards Co Ltd",
+  "Angel Playing Cards Co., Ltd.",
+  "Wms Gaming, Inc.",
+  "Bally Gaming, Inc.",
+  "Savant Shuffler LLC",
+  "Savant Shuffler LLC",
+  "Bally Gaming, Inc.",
+  "Bally Gaming, Inc.",
+  "Mark Hamilton Jones and Sheryle Lynn Jones",
+  "中国移动通信集团广东有限公司",
+  "Angel Playing Cards Co., Ltd.",
+  "Bally Gaming, Inc.",
+  "Angel Group Co., Ltd.",
+  "Angel Playing Cards Co., Ltd.",
+  "Bally Gaming, Inc.",
+  "Bally Gaming Inc.",
+  "Mladen Blazevic",
+  "Mladen Blazevic",
+  "Digideal Corporation",
+  "Angel Playing Cards Co. Ltd.",
+  "Angel Playing Cards Co., Ltd.",
+  "Bally Gaming, Inc.",
+  "Bally Gaming, Inc.",
+  "Bally Gaming, Inc.",
+  "Bally Gaming, Inc.",
+  "Bally Gaming, Inc.",
+  "江苏唐邦机电有限公司",
+  "R.R. Donnelley & Sons Company",
+  "Shuffle Master Gmbh & Co Kg",
+  "Angel Playing Cards Co Ltd",
+  "Tzu-Hsiang Tseng",
+  "エンゼルプレイングカード株式会社",
+  "Shuffle Master Gmbh & Co Kg",
+  "Shuffle Master Gmbh & Co Kg",
+  "Girolamo Billardello",
+  "Behr Process Corporation",
+  "Wahoo Fitness Llc",
+  "Ags Llc",
+  "Sg Gaming, Inc.",
+  "Sg Gaming, Inc.",
+  "Sg Gaming, Inc.",
+  "Shark Trap Gaming & Security Systems, Llc",
+  "Ags Llc",
+  "Shuffle Master Gmbh & Co Kg",
+  "Sg Gaming, Inc.",
+  "Charles M Curley",
+  "Charles M. Curley",
+  "Charles M. Curley",
+  "Charles M Curley",
+  "Charles M. Curley",
+  "Bellows Novelty Company",
+  "George M Vickers Jr",
+  "Lewis Caleb Williams",
+  "Edward J Smith",
+  "Horace Hurm",
+  "George J Perret",
+  "George C Wing",
+  "Tauschek Gustav",
+  "Gustav Wendorff",
+  "Francis D Mccaddin",
+  "Robert C Mckay",
+  "Hammond Laurens",
+  "Paul E Matthaey",
+  "Gordon John Crichton Wakeford",
+  "Robert C Mckay",
+  "Shepherd William",
+  "Richard C Smith",
+  "Wilford J Nevius",
+  "James L Entwistle",
+  "Western Electric Co",
+  "Jeannette Northrup",
+  "Robert H Plass",
+  "Fernseh Akt Ges",
+  "Eugene A Roll",
+  "Sydney C Nott",
+  "Gen Motors Corp",
+  "Alexander W Laing",
+  "Eastman Kodak Co",
+  "Crucible Steel Co America",
+  "Samuel J Cohen",
+  "Clifford P Sivertson",
+  "Josef Haendler",
+  "William A Fonken",
+  "Claude T Skillman",
+  "Fred H Stevens",
+  "Floyd H Ogden",
+  "Mathias J Miller",
+  "Floyd H Ogden",
+  "Daniel E Newcomb",
+  "Morgan Earl",
+  "Rocco Products Inc",
+  "Joseph W Droll",
+  "Jr Charles W Semisch",
+  "Robert N Brown",
+  "Joseph O Howard",
+  "Loyd I Aldrich",
+  "Fred W Nothaft",
+  "Floyd H Ogden",
+  "Ibm",
+  "James R Stephenson",
+  "George M Williams",
+  "Albert J Matter",
+  "Josiah W Adams",
+  "Liebelt Gottlieb",
+  "Basil G Hall",
+  "Heinoo Lauri",
+  "Superior Mfg Co",
+  "Levy Maurice Moise",
+  "Burroughs Corp",
+  "Conrad D Kohler",
+  "Eruest T Osborn",
+  "Gronneberg Roar",
+  "Sjostrand Hjalmar Emanuel",
+  "Lang William",
+  "Invac Corp",
+  "Carl E Gingher",
+  "Emil J Granius",
+  "Willard I Friedman",
+  "George H. Britton",
+  "Itt",
+  "Gen Electric",
+  "Mamoru Matsuoka",
+  "John P Slay",
+  "Supreme Equip & Syst",
+  "Pitney Bowes Inc",
+  "Burroughs Corp",
+  "Marlo W V Erickson",
+  "Frank A Mazur",
+  "Burroughs Corp",
+  "John Cassady",
+  "Hyman Fanselow",
+  "B Porter",
+  "T Seifert",
+  "Automata Corp",
+  "D Levy",
+  "Rubatex Corp",
+  "J David Erickson",
+  "Hideo Watanabe",
+  "David Levy",
+  "S I T A V S P A Societa Increm",
+  "Genevieve I. Hanscom",
+  "Sol Fineman",
+  "Optron, Inc.",
+  "Xerox Corporation",
+  "Lawrence L. Reiner",
+  "Francoise Pic",
+  "Bally Manufacturing Corporation",
+  "Peripheral Dynamics, Inc.",
+  "Tanaka Seiki Co",
+  "Burroughs Corporation",
+  "Edward Lichtenberg",
+  "Wiggins Teape Limited",
+  "Sharp Kabushiki Kaisha",
+  "Hugh Vincent Boughton",
+  "Maul Lochkartengerate Gmbh",
+  "James Hill",
+  "Summit Systems, Inc. (Interscience Systems)",
+  "Leo Willette",
+  "Remote Dynamics",
+  "Rockwell International Corporation",
+  "Xerox Corporation",
+  "Xerox Corporation",
+  "Parker Richard A",
+  "Walton Russell C",
+  "Vingt-Et-Un Corporation",
+  "Xerox Corporation",
+  "Nippon Electric Co., Ltd.",
+  "Carter Iii Bartus",
+  "Delgado Pedro R",
+  "Scheffer Bruce A",
+  "Fromm Stephen J",
+  "Fromm Stephen J",
+  "Hedges Richard A",
+  "Seymour Troy",
+  "Plevyak Jerome B",
+  "John Matviak",
+  "American Gaming Industries, Inc.",
+  "Robert Howard",
+  "Uhland Joseph C",
+  "Tyler Griffin Company",
+  "Morris Greitzer",
+  "Xerox Corporation",
+  "General Motors Corporation",
+  "Harold Lorber",
+  "Churkendoose, Incorporated",
+  "Harold Lorber",
+  "Womako Maschinenkonstruktionen Gmbh",
+  "Churkendoose, Incorporated",
+  "Churkendoose, Incorporated",
+  "Xerox Corporation",
+  "Pn Computer Gaming Systems, Inc.",
+  "Lorenzo Bacchi",
+  "Sanden Corporation",
+  "Wolfe Henry S",
+  "Golden Nugget, Inc.",
+  "Shuffle Master, Inc.",
+  "Acticiel S.A.",
+  "Computer Gaming Systems, Inc.",
+  "A. C. Nielsen Company",
+  "Caribbean Stud Enterprises, Inc.",
+  "Jobst Kramer",
+  "Ameer Mikhail G",
+  "侯有库",
+  "Canon Kabushiki Kaisha",
+  "Rizzuto Anthony B",
+  "Shibuya Computer Service Kabushiki Kaisha",
+  "Sidley Joseph D H",
+  "Caribbean Stud Enterprises, Inc.",
+  "Acticiel S.A.",
+  "Peripheral Dynamics, Inc.",
+  "Asahi Seiko Kabushiki Kaisha",
+  "Cheng Kuan H",
+  "Card-Tech, Ltd.",
+  "Tech Art, Inc.",
+  "Technical Systems Corp.",
+  "Caribbean Stud Enterprises, Inc.",
+  "Xerox Corporation",
+  "Lloyd Embury",
+  "Ingenieurburo Willi Schneider",
+  "Domenick Tucci",
+  "Sanyo Electric Co., Ltd.",
+  "Willard Friedman",
+  "Adobe Systems Incorporated",
+  "Four Queens, Inc.",
+  "Tech Art, Incorporated",
+  "Bally Manufacturing Corporation",
+  "Arachnid, Inc.",
+  "Stewart Lamle",
+  "Peter Eiba",
+  "No Peek 21",
+  "Fairform Mfg Co Ltd",
+  "Shuffle Master, Inc.",
+  "Williams Electronics Games, Inc.",
+  "Technical Systems Corp.",
+  "Shuffle Master, Inc.",
+  "Eastman Kodak Company",
+  "Shuffle Master, Inc.",
+  "Gtech Corporation",
+  "Cias, Inc.",
+  "Shuffle Master, Inc.",
+  "E. I. Dupont De Nemours & Co.",
+  "Shuffle Master, Inc.",
+  "Lee Rodney S",
+  "Nationale Stichting Tot Exploitatie Van Casinospelen In Nederland",
+  "Tech Art, Inc.",
+  "Albrecht; Jim",
+  "D&D Gaming Patents, Inc.",
+  "Casinos Austria Aktiengesellschaft",
+  "D & D Gaming Patents, Inc.",
+  "Xerox Corporation",
+  "Hesse; Michael A.",
+  "At&T Corp.",
+  "Video Lottery Technologies, Inc.",
+  "Hofberg; Renee B.",
+  "Mpc Computing, Inc",
+  "Steinbach; James R.",
+  "Casinovations Inc.",
+  "Bally Gaming International, Inc.",
+  "Casinos Austria Aktiengesellschaft",
+  "Moody; Ernest W.",
+  "Strisower John M",
+  "Sutherland; John",
+  "Bally Gaming International, Inc.",
+  "Moody Ernest W",
+  "Shuffle Master, Inc.",
+  "Mikohn Gaming Corporation",
+  "Casinovations, Inc.",
+  "Mccrea, Jr.; Charles H.",
+  "Grips Electronic Ges.Mbh",
+  "Harrah's Club",
+  "Peripheral Dynamics, Inc.",
+  "Roberts; Carl",
+  "Gaming Products Limited",
+  "Chip Track International",
+  "Acres Gaming, Inc.",
+  "Intergame",
+  "Peripheral Dynamics, Inc.",
+  "International Game Technology",
+  "Garner; Lee B.",
+  "Tohoku Ricoh Co., Ltd.",
+  "Paulson Gaming Supplies, Inc.,",
+  "Shuffle Master, Inc.",
+  "Xerox Corporation",
+  "Mccrea, Jr.; Charles H.",
+  "Mikohn Gaming Corporation",
+  "Shuffle Master, Inc.",
+  "Basf Aktiengesellschaft",
+  "Tony A. Cranford",
+  "Hsu; James",
+  "Smart Shoes, Inc.",
+  "Konami Co Ltd",
+  "Chip Track International",
+  "Dah Yang Toy Industrial Co., Ltd.",
+  "Progressive Games, Inc.",
+  "Walker Asset Management Limited Partnership",
+  "Basf Aktiengesellschaft",
+  "Franchi; John Franco",
+  "Peripheral Dynamics, Inc.",
+  "Digital Biometrics, Inc.",
+  "Fm Gaming Electronics L.P.",
+  "Van Putten; Mauritius Hendrikus Paulus Maria",
+  "Mao, Inc.",
+  "Nomi; Shigehiko",
+  "Ramton International Corporation",
+  "John M. Strisower",
+  "Access Investments Pty Ltd",
+  "Trilli; Pasquale",
+  "Pitney Bowes Inc.",
+  "Mag-Tek, Inc.",
+  "Shultz; James Doouglas",
+  "Berg Tehnology, Inc.",
+  "Shuffle Master, Inc.",
+  "Wirth; John E.",
+  "Lott; A. W.",
+  "Angstrom Technologies, Inc.",
+  "Takamisawa Cybernetics Co Ltd",
+  "Stupero; John R.",
+  "Telex Communications, Inc.",
+  "Rosewarne; Fenton",
+  "Coin Acceptors, Inc.",
+  "Steven R. Pyykkonen",
+  "Grips Electronic Gmbh",
+  "The Whitaker Corporation",
+  "Max Hachuel",
+  "Order; Michail",
+  "Gaming Products Pty Ltd",
+  "Smart Shoes, Inc.",
+  "Shuffle Master, Inc.",
+  "Table Trac, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master Inc.",
+  "Tracer Detection Technology Corp.",
+  "Alza Corporation",
+  "Terayon Communication Systems, Inc.",
+  "Casino Concepts, Inc.",
+  "The Whitaker Corporation",
+  "Shuffle Master, Inc.",
+  "Taylor; Elizabeth",
+  "Ite, Inc.",
+  "General Instrument Corporation",
+  "Shuffle Master, Inc.",
+  "Hatano; Richard",
+  "Casino Data Systems",
+  "Dolphin Advanced Technologies Pty. Limited",
+  "Wirth; John E.",
+  "Nippon Lsi Card Co Ltd",
+  "Advanced Casino Technologies, Inc.",
+  "Fusion Uv Systems, Inc.",
+  "Nbs Technologies, Inc.",
+  "Shuffle Master, Inc.",
+  "Jones, Ii; Griffith",
+  "Digideal Corporation",
+  "Quixotic Solutions Inc.",
+  "Harrah's Operating Co.",
+  "Mikohn Gaming Corporation",
+  "Asahi Seiko Usa, Inc.",
+  "John Huxley Limited",
+  "Rolf E. Carlson",
+  "Cash And Change Control Sweden Ab",
+  "Dp Stud, Inc.",
+  "Blake Cumbers",
+  "Intermec Ip Corp.",
+  "James Albrecht",
+  "Mark A. Litman",
+  "Mikohn Gaming Corporation",
+  "Tokyo Seimitsu Co. Ltd.",
+  "Angel Co.,Ltd",
+  "Casinovations Incorporated",
+  "Baccarat Plus Enterprises, Inc.",
+  "Shuffle Master, Inc.",
+  "Randy D. Sines",
+  "Magtek, Inc.",
+  "International Game Technology",
+  "Venkat Easwar",
+  "Casino Software & Services",
+  "Sega Corp",
+  "Smart Shoes, Inc.",
+  "John S. Lee",
+  "Xerox Corporation",
+  "Mccrea, Jr. Charles H.",
+  "Shuffle Master, Inc.,",
+  "500 Group Inc.",
+  "Lawrence M. Block",
+  "Mindplay Llc",
+  "Shuffle Master, Inc.",
+  "Breeding John G.",
+  "Smart Shoes, Inc.",
+  "Nippon Bmc:Kk",
+  "Bob Stardust",
+  "David Warren",
+  "Gabi Harkham",
+  "Giobbi John J.",
+  "International Gaming Technology",
+  "Lynn Hessing",
+  "Jung Ryeol Kim",
+  "Shuffle Master, Inc.",
+  "Nobuhiro Fujinawa",
+  "Bartlett Lawrence E.",
+  "Mindplay Llc",
+  "Shuffle Master, Inc.",
+  "Adc Telecommunications, Inc.",
+  "Mindplay Llc",
+  "Vt Tech Corp.",
+  "Litel Instruments",
+  "Jayant S. Karmarkar",
+  "Cias, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Digital Biometrics, Inc.",
+  "Ernst Blaha",
+  "Shinji Yamakawa",
+  "Attila Grauzer",
+  "Shuffle Master, Inc.",
+  "Shuffle Master,Inc.",
+  "Shuffle Master, Inc.",
+  "Card-Casinos Austria R& D-Casinos Austria Forschungs- Und Entwicklungsges, M.B.H.",
+  "Card-Casinos Austria R&D-Casinos Austria Forschungs-Und Entwicklungsges, M.B.H.",
+  "Shuffle Master, Inc.",
+  "Baccarat Plus Enterprises, Inc.",
+  "Etablissements Bourgogne Et Grasset",
+  "Shuffle Master, Inc.",
+  "Baccarat Plus Enterprises, Inc.",
+  "Kimberly-Clark Worldwide, Inc.",
+  "Lynn Hessing",
+  "Michail Order",
+  "Sierra Design Group",
+  "Schlumberger Systems",
+  "Danbonetto Systems Kk",
+  "Innovative Gaming Corporation Of America",
+  "Gold Coin Gaming Inc.",
+  "Amusement Soft, Llc",
+  "R. Martin Oliveras",
+  "Igt",
+  "Hill Otho Dale",
+  "Joseph D. Robinson",
+  "Igt",
+  "Arcade Planet, Inc.",
+  "Mindplay Llc",
+  "Digideal Corporation",
+  "Hitachi, Ltd.",
+  "Anthony Oskwarek",
+  "Shuffle Master, Inc.",
+  "Dolphin Advanced Technologies Pty Ltd.",
+  "David J. Akers",
+  "Universal Identity Technologies, Inc.",
+  "Anthony Beavers",
+  "International Business Machines Corporation",
+  "Walker Jay S.",
+  "Igt",
+  "Mindplay Llc",
+  "Jeffeerson J. Jarvis",
+  "Mark Hamilton Jones",
+  "Thompson Baker",
+  "Shuffle Master, Inc.",
+  "Blas Buono-Correa",
+  "New Vision Gaming And Development, Inc.",
+  "Sierra Design Group",
+  "Shuffle Master, Inc.",
+  "Hitachi, Ltd.",
+  "Vendingdata Corporation",
+  "Unisys Corporation",
+  "Grips Electronics Ges.M.B.H",
+  "Hong Bui",
+  "Emmitt Haggard",
+  "Ncr Corporation",
+  "Namco Ltd.",
+  "Nicely Mark C.",
+  "Sierra Design Group",
+  "B.C.D. Mécanique Ltée",
+  "Battelle Memorial Institute",
+  "Rationel Vinduer A/S",
+  "Shuffle Master, Inc.",
+  "Jose Cherem Haber",
+  "Igt",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Silverbrook Research Pty Ltd",
+  "Richard Fletcher",
+  "Arl, Inc.",
+  "Tangam Gaming Technology Inc.",
+  "Roger M. Snow",
+  "Ricoh Company, Ltd",
+  "Igt",
+  "Martin Bisig",
+  "Genesis Gaming Solutions, Inc.",
+  "Hewlett-Packard Development Company, L.P.",
+  "Zih Corp., A Delaware Corporation With Its Principal Office In Hamilton, Bermuda",
+  "Bally Gaming International, Inc.",
+  "Shuffle Master, Inc.",
+  "William Wells",
+  "Bally Gaming International, Inc.",
+  "Peter Krenn",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Attila Grauzer",
+  "Rocco R. Promutico",
+  "Shuffle Master, Inc.",
+  "Anthony F. Patroni",
+  "First Data Corporation",
+  "Shuffle Master, Inc.",
+  "Nokia Corporation",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Hodgson Lawrence J.",
+  "Arl, Inc.",
+  "Game Account Limited",
+  "Prime Table Games Llc",
+  "Mike Timpano",
+  "Bally Gaming International, Inc.",
+  "Shuffle Master, Inc.",
+  "Tain Liu G.",
+  "Shuffle Master, Inc.",
+  "Matsui Gaming Machine:Kk",
+  "Tain Liu G.",
+  "Shuffle Master, Inc.",
+  "Igt",
+  "Shuffle Master, Inc.",
+  "Addison M. Fischer",
+  "Votehere, Inc.",
+  "Coinstar, Inc.",
+  "Igt",
+  "ZF Lemförder Metallwaren AG",
+  "Shuffle Master, Inc.",
+  "Louis Tran",
+  "Knust Randy L",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "N.V. Michel Van De Wiele",
+  "Kyrychenko Olexandr I",
+  "Attila Grauzer",
+  "Black Gerald R",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Inco Limited",
+  "Kabushiki Kaisha Tokyo Kikai Seisakusho",
+  "Fujinon Corporation",
+  "General Electric Company",
+  "Digideal Corporation",
+  "Cross Match Technologies, Inc.",
+  "Vue Technology, Inc.",
+  "Tracer Detection Technology Corp.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Daniel David A",
+  "Konami Corporation",
+  "Micron Technology, Inc.",
+  "Original Deal, Inc.",
+  "3M Innovative Properties Company",
+  "Shuffle Master, Inc.",
+  "Thompson Baker",
+  "Aruze Corp.",
+  "Oneida Indian Nation",
+  "Tangam Technologies Inc.",
+  "Tangam Technologies Inc.",
+  "Hewlett-Packard Development Company, L.P.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "肖秀萍",
+  "Shuffle Master, Inc.",
+  "Gioia Systems, Llc",
+  "Tracer Detection Technology Corp.",
+  "Igt",
+  "Louis Tran",
+  "The Pala Band Of Mission Indians",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Bally Gaming, Inc.",
+  "Igt",
+  "Shuffle Master, Inc.",
+  "Aruze Corp.",
+  "Shuffle Master, Inc.",
+  "Lavoie James R",
+  "California Indian Legal Services",
+  "Hewlett-Packard Development Company, L.P.",
+  "Igt",
+  "Shuffle Master, Inc.",
+  "Tangam Technologies Inc.",
+  "Nicholas Sorge",
+  "Ball Gaming International, Inc.",
+  "Lagare Michael E",
+  "Xerox Corporation",
+  "Mcafee, Inc.",
+  "Ita, Inc.",
+  "Shuffle Master, Inc.",
+  "Cyberview Technology, Inc.",
+  "Mcafee, Inc.",
+  "Gong Xiaoqiang D",
+  "Igt",
+  "Shuffle Master, Inc",
+  "Shuffle Master, Inc.",
+  "Neal Weisman",
+  "Shuffle Master, Inc.",
+  "Itt Manufacturing Enterprises, Inc.",
+  "Geoff Daly",
+  "Shuffle Master, Inc.",
+  "Ruckle Clyde A",
+  "Kelly Bryan M",
+  "Gametech International, Inc.",
+  "Cyberview Technology, Inc.",
+  "Igt",
+  "Shuffle Master, Inc.",
+  "任鹏飞",
+  "Bally Gaming International, Inc.",
+  "Shuffle Master, Inc.",
+  "Igt",
+  "Shuffle Master, Inc.",
+  "Attila Grauzer",
+  "Elixir Gaming Technologies, Inc.",
+  "Shuffle Master, Inc.",
+  "Yu-Chiun Kuo",
+  "Steven Laut",
+  "Ulf Abrink",
+  "盛年",
+  "Gallagher Thomas B",
+  "Joseph Palmer",
+  "Demoxi, Inc.",
+  "Sega Corporation",
+  "Igt",
+  "I-Cheng Chiu",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Zbigniew Czyzewski",
+  "Zbigniew Czyzewski",
+  "Zbigniew Czyzewski",
+  "Andrew Polay",
+  "Shuffle Master, Inc.",
+  "Yasushi Shigeta",
+  "Raphael Mourad",
+  "Igt",
+  "Igt",
+  "Jeffrey Alan Miller",
+  "Shuffle Master, Inc",
+  "Igt",
+  "Igt",
+  "Beatty John A",
+  "Fischer Addison M",
+  "Samii Kk",
+  "谭钜坤",
+  "Bally Gaming, Inc.",
+  "Hirohide Toyama",
+  "Shuffle Master, Inc.",
+  "Attila Grauzer",
+  "Richard Darling",
+  "Andrew Schwartz",
+  "Hirohide Toyama",
+  "Moti Shai",
+  "Hofferber David A",
+  "French John B",
+  "Taiwan Fulgent Enterprise Co., Ltd.",
+  "Kuo-Lung Tseng",
+  "Shuffle Master, Inc",
+  "Bally Gaming, Inc.",
+  "Igt",
+  "Bally Gaming, Inc.",
+  "Shuffle Master, Inc.",
+  "Douglas Joel S",
+  "Igt",
+  "E-Synergies.Com Pty Ltd",
+  "Kevin Burman",
+  "Wynn Resorts Holdings, Llc",
+  "Bally Gaming, Inc.",
+  "Shuffle Master, Inc.",
+  "Elektroncek D.D.",
+  "Yoseloff Mark L",
+  "Binh Quach",
+  "Nikon Corporation",
+  "Rosh Melvin S",
+  "Katz Marcus A",
+  "Lee Amaitis",
+  "Lee Amaitis",
+  "Peter Krenn",
+  "French John B",
+  "Wright Robert J",
+  "Wright Robert J",
+  "Larry Lambert",
+  "Shuffle Master, Inc",
+  "Gioia Systems, Llc",
+  "Wright Robert J",
+  "Attila Grauzer",
+  "Gioia Systems, Llc",
+  "Inag, Inc.",
+  "Walker Jay S",
+  "David A Krise",
+  "Cai-Shiang Ho",
+  "Tzu-Hsiang Tseng",
+  "Wms Gaming Inc.",
+  "Taiwan Fulgent Enterprise Co., Ltd.",
+  "Taiwan Fulgent Enterprise Co., Ltd.",
+  "Walker Jay S",
+  "上海商赛科技发展有限公司",
+  "Hirohide Toyama",
+  "Prismaflex International",
+  "Shuffle Master, Inc.",
+  "Attila Grauzer",
+  "Scheper Paul K",
+  "Igt",
+  "Aristocrat Technologies Australia Pty Limited",
+  "Inag, Inc.",
+  "LPP Enterprises, LLC",
+  "Xtale Limited",
+  "夏弗玛斯特公司",
+  "Taiwan Fulgent Enterprise Co., Ltd.",
+  "Waterleaf Limited",
+  "Wms Gaming Inc.",
+  "Weike (S) Ptd Ltd",
+  "Taiwan Fulgent Enterprise Co., Ltd.",
+  "International Business Machines Corporation",
+  "Bob Stardust",
+  "Igt",
+  "Gavin Clarkson",
+  "Walter Szrek",
+  "L-1 Secure Credentialing, Inc.",
+  "Snow Roger M",
+  "Sines Randy D",
+  "Igt",
+  "Walker Digital, Llc",
+  "Miller Mark A",
+  "Miller Mark A",
+  "Fairplay, Inc.",
+  "Tzu-Hsiang Tseng",
+  "Igt",
+  "Bally Gaming, Inc.",
+  "Shuffle Tech International Llc",
+  "Igt",
+  "Nidec Sankyo Corporation",
+  "Bounds Barry B",
+  "Igt",
+  "Rynda Robert J",
+  "Hamman Robert D",
+  "Igt",
+  "NexRf Corporation",
+  "Alderucci Dean P",
+  "Wms Gaming Inc.",
+  "Tracer Detection Technology Corp.",
+  "Igt",
+  "Igt",
+  "Igt",
+  "Bally Gaming, Inc.",
+  "Martha Atelia Clarkson",
+  "宁波大学",
+  "Bally Gaming International, Inc.",
+  "Matthew Adam Ocko",
+  "Serena Lam",
+  "Iprd Labs Llc",
+  "Imagenext Co., Ltd.",
+  "Shuffle Master Gmbh & Co Kg.",
+  "Lennington John W",
+  "Tracer Detection Technology Corp.",
+  "Ricoh Company, Ltd.",
+  "Nidec Sankyo Corporation",
+  "Hon Hai Precision Industry Co., Ltd.",
+  "Shuffle Master, Inc.",
+  "Cfph, Llc",
+  "Appareo Systems, Llc",
+  "The United States Playing Card Company",
+  "Shuffle Master, Inc.",
+  "Savant Shuffler LLC",
+  "Shuffle Master, Inc.",
+  "Skopalík@Robert",
+  "Masahiko Kami",
+  "秦利明",
+  "Shfl Entertainment, Inc.",
+  "Savant Shuffler LLC",
+  "Texas Instruments Incorporated",
+  "Shuffle Tech International Llc",
+  "Digideal Corporation",
+  "Shuffle Master, Inc.",
+  "Taiwan Fulgent Enterprise Co., Ltd.",
+  "Shfl Entertainment, Inc.",
+  "Shuffle Master Gmbh & Co Kg.",
+  "Cfph, Llc",
+  "Fiskars Brands Finland Oy Ab",
+  "Bally Gaming, Inc.",
+  "Mladen Blazevic",
+  "Bally Gaming, Inc.",
+  "Bally Gaming, Inc.",
+  "Bally Gaming Inc.",
+  "Bally Gaming, Inc.",
+  "Shuffle Master Gmbh & Co Kg",
+  "Benjamin F Bellows",
+  "Rohm & Haas",
+  "Kopper John Stephen",
+  "Renn Cupit Ind Ltd",
+  "Welch Jr Richard",
+  "Guenther Geoffrey L",
+  "Norman R. Byrne",
+  "Lear Corporation",
+  "Bellows Novelty Company",
+  "George M Vickers Jr",
+  "Lewis Caleb Williams",
+  "Edward J Smith",
+  "Horace Hurm",
+  "George J Perret",
+  "George C Wing",
+  "Tauschek Gustav",
+  "Francis D Mccaddin",
+  "Gustav Wendorff",
+  "Robert H Plass",
+  "Robert C Mckay",
+  "Paul E Matthaey",
+  "James L Entwistle",
+  "Richard C Smith",
+  "Hammond Laurens",
+  "Robert C Mckay",
+  "Shepherd William",
+  "Western Electric Co",
+  "Gordon John Crichton Wakeford",
+  "Eugene A Roll",
+  "Wilford J Nevius",
+  "Jeannette Northrup",
+  "Fernseh Akt Ges",
+  "Gen Motors Corp",
+  "Sydney C Nott",
+  "Eastman Kodak Co",
+  "Alexander W Laing",
+  "Samuel J Cohen",
+  "Crucible Steel Co America",
+  "Josef Haendler",
+  "Floyd H Ogden",
+  "Fred H Stevens",
+  "Morgan Earl",
+  "Claude T Skillman",
+  "Rocco Products Inc",
+  "Daniel E Newcomb",
+  "William A Fonken",
+  "Floyd H Ogden",
+  "Joseph O Howard",
+  "Clifford P Sivertson",
+  "Floyd H Ogden",
+  "Mathias J Miller",
+  "Fred W Nothaft",
+  "Joseph W Droll",
+  "Jr Charles W Semisch",
+  "Robert N Brown",
+  "Loyd I Aldrich",
+  "Ibm",
+  "Josiah W Adams",
+  "Albert J Matter",
+  "Basil G Hall",
+  "Levy Maurice Moise",
+  "George M Williams",
+  "Superior Mfg Co",
+  "Liebelt Gottlieb",
+  "Heinoo Lauri",
+  "James R Stephenson",
+  "Burroughs Corp",
+  "Sjostrand Hjalmar Emanuel",
+  "Conrad D Kohler",
+  "Gronneberg Roar",
+  "Eruest T Osborn",
+  "Invac Corp",
+  "Lang William",
+  "Emil J Granius",
+  "Willard I Friedman",
+  "Carl E Gingher",
+  "Itt",
+  "George H. Britton",
+  "D Levy",
+  "Mamoru Matsuoka",
+  "Gen Electric",
+  "Pitney Bowes Inc",
+  "John P Slay",
+  "Burroughs Corp",
+  "Supreme Equip & Syst",
+  "John Cassady",
+  "David Levy",
+  "B Porter",
+  "Marlo W V Erickson",
+  "Hyman Fanselow",
+  "Burroughs Corp",
+  "Frank A Mazur",
+  "T Seifert",
+  "Automata Corp",
+  "Genevieve I. Hanscom",
+  "S I T A V S P A Societa Increm",
+  "Rubatex Corp",
+  "Hideo Watanabe",
+  "J David Erickson",
+  "Francoise Pic",
+  "Bally Manufacturing Corporation",
+  "Sharp Kabushiki Kaisha",
+  "Optron, Inc.",
+  "Lawrence L. Reiner",
+  "Sol Fineman",
+  "Xerox Corporation",
+  "Peripheral Dynamics, Inc.",
+  "Maul Lochkartengerate Gmbh",
+  "Tanaka Seiki Co",
+  "Tanaka Seiki Co",
+  "Wiggins Teape Limited",
+  "Rockwell International Corporation",
+  "Edward Lichtenberg",
+  "Burroughs Corporation",
+  "James Hill",
+  "Hugh Vincent Boughton",
+  "Walton Russell C",
+  "Leo Willette",
+  "Nippon Electric Co., Ltd.",
+  "Remote Dynamics",
+  "Hedges Richard A",
+  "Summit Systems, Inc. (Interscience Systems)",
+  "Seymour Troy",
+  "Parker Richard A",
+  "Xerox Corporation",
+  "Xerox Corporation",
+  "Xerox Corporation",
+  "Fromm Stephen J",
+  "Fromm Stephen J",
+  "Vingt-Et-Un Corporation",
+  "Scheffer Bruce A",
+  "Womako Maschinenkonstruktionen Gmbh",
+  "Delgado Pedro R",
+  "Carter Iii Bartus",
+  "Harold Lorber",
+  "Harold Lorber",
+  "American Gaming Industries, Inc.",
+  "Uhland Joseph C",
+  "Computer Gaming Systems, Inc.",
+  "Plevyak Jerome B",
+  "John Matviak",
+  "Robert Howard",
+  "Sidley Joseph D H",
+  "Tyler Griffin Company",
+  "Xerox Corporation",
+  "Morris Greitzer",
+  "General Motors Corporation",
+  "Shibuya Computer Service Kabushiki Kaisha",
+  "Churkendoose, Incorporated",
+  "Churkendoose, Incorporated",
+  "Churkendoose, Incorporated",
+  "Lorenzo Bacchi",
+  "Sanden Corporation",
+  "Ameer Mikhail G",
+  "Acticiel S.A.",
+  "Xerox Corporation",
+  "Cias Inc",
+  "Cias, Inc.",
+  "Pn Computer Gaming Systems, Inc.",
+  "Wolfe Henry S",
+  "Canon Kabushiki Kaisha",
+  "Golden Nugget, Inc.",
+  "Acticiel S.A.",
+  "Shuffle Master, Inc.",
+  "Jobst Kramer",
+  "侯有库",
+  "D & D Gaming Patents Inc",
+  "Caribbean Stud Enterprises, Inc.",
+  "D&D Gaming Patents, Inc.",
+  "D & D Gaming Patents Inc",
+  "Caribbean Stud Enterprises, Inc.",
+  "D & D Gaming Patents, Inc.",
+  "Asahi Seiko Kabushiki Kaisha",
+  "Caribbean Stud Enterprises, Inc.",
+  "A. C. Nielsen Company",
+  "Bally Manufacturing Corporation",
+  "Peripheral Dynamics, Inc.",
+  "Rizzuto Anthony B",
+  "Cheng Kuan H",
+  "Ingenieurburo Willi Schneider",
+  "Sanyo Electric Co., Ltd.",
+  "Tech Art, Inc.",
+  "Tech Art, Inc.",
+  "Tech Art, Inc.",
+  "Card-Tech, Ltd.",
+  "Technical Systems Corp.",
+  "Technical Systems Corp.",
+  "Arachnid, Inc.",
+  "Gtech Corporation",
+  "Eastman Kodak Company",
+  "Peter Eiba",
+  "Xerox Corporation",
+  "Fairform Mfg Co Ltd",
+  "No Peek 21",
+  "Sutherland; John",
+  "Lloyd Embury",
+  "Tech Art, Incorporated",
+  "Adobe Systems Incorporated",
+  "Domenick Tucci",
+  "Video Lottery Technologies, Inc.",
+  "Willard Friedman",
+  "Williams Electronics Games, Inc.",
+  "E. I. Dupont De Nemours & Co.",
+  "Stewart Lamle",
+  "Four Queens, Inc.",
+  "Roberts; Carl",
+  "Casinos Austria Aktiengesellschaft",
+  "Shuffle Master, Inc.",
+  "Albrecht; Jim",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master Inc",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Lee Rodney S",
+  "Berg Tehnology, Inc.",
+  "Xerox Corporation",
+  "At&T Corp.",
+  "Nationale Stichting Tot Exploitatie Van Casinospelen In Nederland",
+  "Basf Aktiengesellschaft",
+  "Casinos Austria Aktiengesellschaft",
+  "Basf Aktiengesellschaft",
+  "Mpc Computing, Inc",
+  "Steinbach; James R.",
+  "Steinbach; James R.",
+  "Casinovations, Inc.",
+  "Randy D. Sines",
+  "Sines; Randy D.",
+  "Casinovations, Inc.",
+  "Casinovations Inc.",
+  "Bally Gaming International, Inc.",
+  "Franchi; John Franco",
+  "Casinovations, Inc.",
+  "Bally Gaming International, Inc.",
+  "Angstrom Technologies, Inc.",
+  "Shuffle Master, Inc",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Hesse; Michael A.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Breeding John G.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Johnson; Rodney George",
+  "Gaming Products Limited",
+  "Gaming Products Limited",
+  "Strisower John M",
+  "Mikohn Gaming Corporation",
+  "Hofberg; Renee B.",
+  "Acres Gaming, Inc.",
+  "Acres Gaming Incorporated",
+  "Order; Michail",
+  "Rosewarne; Fenton",
+  "Tohoku Ricoh Co., Ltd.",
+  "Mikohn Gaming Corporation",
+  "Rolf E. Carlson",
+  "Pitney Bowes Inc.",
+  "Mao, Inc.",
+  "Harrah's Club",
+  "Mccrea, Jr.; Charles H.",
+  "Mccrea, Jr.; Charles H.",
+  "Mccrea, Jr. Charles H.",
+  "Mccrea, Jr.; Charles H.",
+  "Mccrea, Jr.; Charles H.",
+  "Mccrea, Jr.; Charles H.",
+  "Mccrea, Jr. Charles H.",
+  "Mccrea, Jr.; Charles H.",
+  "Chip Track International",
+  "Gaming Products Pty Ltd",
+  "Moody; Ernest W.",
+  "Telex Communications, Inc.",
+  "Moody Ernest W",
+  "Peripheral Dynamics, Inc.",
+  "Peripheral Dynamics, Inc.",
+  "Peripheral Dynamics, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Prime Table Games Llc",
+  "Intergame",
+  "Table Trac, Inc.",
+  "John M. Strisower",
+  "Terayon Communication Systems, Inc.",
+  "Ramton International Corporation",
+  "Grips Electronic Gmbh",
+  "Grips Electronic Ges.Mbh",
+  "Grips Electronic Gmbh",
+  "Chip Track International",
+  "Van Putten; Mauritius Hendrikus Paulus Maria",
+  "Digital Biometrics, Inc.",
+  "Digital Biometrics, Inc.",
+  "Smart Shoes, Inc.",
+  "Hill Otho Dale",
+  "Smart Shoes, Inc.",
+  "Smart Shoes, Inc.",
+  "Smart Shoes, Inc.",
+  "Shuffle Master, Inc.",
+  "Smart Shoes, Inc.",
+  "Wirth; John E.",
+  "Wirth; John E.",
+  "Walker Asset Management Limited Partnership",
+  "International Game Technology",
+  "Mag-Tek, Inc.",
+  "Magtek, Inc.",
+  "Alza Corporation",
+  "Shuffle Master, Inc.",
+  "Xerox Corporation",
+  "Stupero; John R.",
+  "Mark A. Litman",
+  "Shuffle Master, Inc.",
+  "Harrah's Operating Co.",
+  "Garner; Lee B.",
+  "Shultz; James Doouglas",
+  "Nomi; Shigehiko",
+  "Konami Co Ltd",
+  "Trilli; Pasquale",
+  "Paulson Gaming Supplies, Inc.,",
+  "Cranford Tony A",
+  "Tony A. Cranford",
+  "Tony A. Cranford",
+  "Progressive Games, Inc.",
+  "Coin Acceptors, Inc.",
+  "Advanced Casino Technologies, Inc.",
+  "Arcade Planet, Inc.",
+  "Bally Gaming International, Inc.",
+  "Bally Gaming, Inc.",
+  "Hsu; James",
+  "Jones, Ii; Griffith",
+  "The Whitaker Corporation",
+  "Casino Concepts, Inc.",
+  "Dah Yang Toy Industrial Co., Ltd.",
+  "Fm Gaming Electronics L.P.",
+  "Dp Stud, Inc.",
+  "Cash And Change Control Sweden Ab",
+  "Max Hachuel",
+  "Access Investments Pty Ltd",
+  "Access Investments Pty Ltd",
+  "Shuffle Master, Inc.",
+  "Bally Gaming, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.,",
+  "Shuffle Master Inc",
+  "Silverbrook Research Pty Ltd",
+  "John Huxley Limited",
+  "Casino Data Systems",
+  "Takamisawa Cybernetics Co Ltd",
+  "Micron Technology, Inc.",
+  "Blake Cumbers",
+  "Quixotic Solutions Inc.",
+  "Tracer Detection Technology Corp.",
+  "The Whitaker Corporation",
+  "Mikohn Gaming Corporation",
+  "Mikohn Gaming Corporation",
+  "Mikohn Gaming Corporation",
+  "General Instrument Corporation",
+  "David Warren",
+  "Rolf Carlson",
+  "Lott; A. W.",
+  "Ite, Inc.",
+  "500 Group Inc.",
+  "Smart Shoes, Inc.",
+  "Schlumberger Systems",
+  "Digideal Corporation",
+  "Sines Randy D",
+  "Digideal Corporation",
+  "Kuhn Michael J",
+  "David A Krise",
+  "Digideal Corporation",
+  "Digideal Corporation",
+  "Digideal Corporation",
+  "Johnson Rodney G",
+  "Shfl Entertainment, Inc.",
+  "Johnson Rodney G",
+  "Shuffle Master",
+  "Steven R. Pyykkonen",
+  "Attila Grauzer",
+  "Shfl Entertainment, Inc.",
+  "Shuffle Master, Inc.",
+  "Attila Grauzer",
+  "Attila Grauzer",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Attila Grauzer",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc",
+  "Attila Grauzer",
+  "Attila Grauzer",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master Gaming",
+  "Attila Grauzer",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Attila Grauzer",
+  "Attila Grauzer",
+  "Shuffle Master, Inc.",
+  "Shuffle Master Inc.",
+  "Shfl Entertainment, Inc.",
+  "Shuffle Master, Inc.",
+  "Attila Grauzer",
+  "Attila Grauzer",
+  "Attila Grauzer",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Attila Grauzer",
+  "Attila Grauzer",
+  "Tokyo Seimitsu Co. Ltd.",
+  "Taylor; Elizabeth",
+  "Namco Ltd.",
+  "Fusion Uv Systems, Inc.",
+  "3M Innovative Properties Company",
+  "Hitachi, Ltd.",
+  "Fischer Addison M",
+  "Addison M. Fischer",
+  "Hatano; Richard",
+  "Xerox Corporation",
+  "Michail Order",
+  "Nbs Technologies, Inc.",
+  "Ricoh Company, Ltd",
+  "Intermec Ip Corp.",
+  "Hitachi, Ltd.",
+  "Nobuhiro Fujinawa",
+  "Jung Ryeol Kim",
+  "Litel Instruments",
+  "Mikohn Gaming Corporation",
+  "Bob Stardust",
+  "Casino Software & Services",
+  "Shuffle Master, Inc.",
+  "Dolphin Advanced Technologies Pty Ltd.",
+  "Dolphin Advanced Technologies Pty. Limited",
+  "Dolphin Advanced Technologies Pty. Ltd.",
+  "Nippon Lsi Card Co Ltd",
+  "Grips Electronics Ges.M.B.H",
+  "Bally Gaming International, Inc.",
+  "Mindplay Llc",
+  "Bally Gaming International, Inc.",
+  "Mindplay Llc",
+  "Mindplay Llc",
+  "Mindplay Llc",
+  "Bally Gaming International, Inc.",
+  "Bally Gaming International, Inc.",
+  "Mindplay Llc",
+  "Mindplay Llc",
+  "Mindplay Llc",
+  "Mindplay Llc",
+  "Mindplay Llc",
+  "Mindplay Llc",
+  "Mindplay Llc",
+  "Mindplay Llc",
+  "Mindplay Llc",
+  "Mindplay Llc",
+  "Bally Gaming International, Inc.",
+  "Mindplay Llc",
+  "Mindplay Llc",
+  "Bally Gaming International, Inc.",
+  "Mindplay, Llcc",
+  "Unisys Corporation",
+  "Jeffeerson J. Jarvis",
+  "Venkat Easwar",
+  "Shuffle Master, Inc.",
+  "Cias, Inc.",
+  "Leonard Storch",
+  "Cias, Inc.",
+  "Jayant S. Karmarkar",
+  "Asahi Seiko Usa, Inc.",
+  "Nokia Corporation",
+  "Cross Match Technologies, Inc.",
+  "Shuffle Master, Inc.",
+  "Vendingdata Corporation",
+  "Lynn Hessing",
+  "Casinovations Incorporated",
+  "Shuffle Master, Inc.",
+  "Innovative Gaming Corporation Of America",
+  "International Game Technology",
+  "Igt",
+  "International Gaming Technology",
+  "Baccarat Plus Enterprises, Inc.",
+  "Baccarat Plus Enterprises, Inc.",
+  "Baccarat Plus Enterprises, Inc.",
+  "James Albrecht",
+  "John S. Lee",
+  "Sega Corporation",
+  "Sega Corporation",
+  "Gold Coin Gaming Inc.",
+  "International Gaming Technology",
+  "Genesis Gaming Solutions, Inc.",
+  "Angel Co.,Ltd",
+  "Etablissements Bourgogne Et Grasset",
+  "Lawrence M. Block",
+  "Mark Hamilton Jones",
+  "Sega Corp",
+  "Votehere, Inc.",
+  "Ernst Blaha",
+  "Card-Casinos Austria Research & Development-Casinos Austria Forschungs-Und Entwicklungs Gmbh",
+  "Peter Krenn",
+  "Shuffle Master Gmbh & Co Kg",
+  "Shuffle Master Gmbh & Co Kg",
+  "Shuffle Master Gmbh & Co Kg.",
+  "Hewlett-Packard Development Company, L.P.",
+  "Tracer Detection Technology Corp.",
+  "Tracer Detection Technology Corp.",
+  "Tracer Detection Technology Corp.",
+  "Tracer Detection Technology Corp.",
+  "Gabi Harkham",
+  "Blas Buono-Correa",
+  "Dolphin Advanced Technologies Pty Ltd.",
+  "Smart Shoes, Inc.",
+  "Hewlett-Packard Development Company, L.P.",
+  "Anthony Beavers",
+  "Vendingdata Corporation",
+  "Amusement Soft, Llc",
+  "Lavoie James R",
+  "Oneida Indian Nation",
+  "Shuffle Master, Inc.",
+  "Igt",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Igt",
+  "Lennington John W",
+  "Nippon Bmc:Kk",
+  "Igt",
+  "Joseph D. Robinson",
+  "Sierra Design Group",
+  "Mindplay Llc",
+  "Igt",
+  "Igt",
+  "Igt",
+  "NexRf Corporation",
+  "NexRf Corporation",
+  "NexRf Corporation",
+  "Wms Gaming Inc.",
+  "Giobbi John J.",
+  "Wms Gaming Inc.",
+  "Giobbi John J.",
+  "Sierra Design Group",
+  "Mindplay Llc",
+  "Bally Gaming International, Inc.",
+  "Mindplay Llc",
+  "Mindplay Llc",
+  "Bally Gaming International, Inc.",
+  "David J. Akers",
+  "Igt",
+  "Bartlett Lawrence E.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Demoxi, Inc.",
+  "Igt",
+  "Universal Identity Technologies, Inc.",
+  "Battelle Memorial Institute",
+  "R. Martin Oliveras",
+  "Shinji Yamakawa",
+  "Adc Telecommunications, Inc.",
+  "Igt",
+  "The United States Playing Card Company",
+  "Mindplay Llc",
+  "Arl, Inc.",
+  "Sierra Design Group",
+  "Vt Tech Corp.",
+  "Leen Fergus A",
+  "Game Account Limited",
+  "California Indian Legal Services",
+  "B.C.D. Mécanique Ltée",
+  "Igt",
+  "Hong Bui",
+  "N.V. Michel Van De Wiele",
+  "Kimberly-Clark Worldwide, Inc.",
+  "Igt",
+  "Shuffle Master, Inc",
+  "Shuffle Master, Incorporated",
+  "Shuffle Master, Inc.",
+  "Igt",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shfl Entertainment, Inc.",
+  "Shuffle Master, Inc.",
+  "Shfl Entertainment, Inc.",
+  "Attila Grauzer",
+  "Shfl Entertainment, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shfl Entertainment, Inc.",
+  "Igt",
+  "Shuffle Master, Inc.",
+  "Shfl Entertainment, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shfl Entertainment, Inc.",
+  "Bally Gaming, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master,Inc.",
+  "Shuffle Master, Inc.",
+  "International Business Machines Corporation",
+  "Shuffle Master, Inc.",
+  "Shfl Entertainment, Inc.",
+  "Attila Grauzer",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Atilla Grauzer",
+  "Shuffle Master, Inc",
+  "Zbigniew Czyzewski",
+  "Shuffle Master, Inc.",
+  "Shfl Entertainment, Inc.",
+  "Shuffle Master, Inc.",
+  "Stasson James B",
+  "SHFL entertaiment, Inc.",
+  "Igt",
+  "Card-Casinos Austria R& D-Casinos Austria Forschungs- Und Entwicklungsges, M.B.H.",
+  "Waterleaf Limited",
+  "Shuffle Master, Inc.",
+  "Shuffle Master Gmbh & Co Kg",
+  "Card-Casinos Austria R&D-Casinos Austria Forschungs-Und Entwicklungsges, M.B.H.",
+  "Cyberview Technology, Inc.",
+  "Martin Bisig",
+  "Richard Fletcher",
+  "Arl, Inc.",
+  "Vue Technology, Inc.",
+  "Mcafee, Inc.",
+  "Mcafee, Inc.",
+  "Matsui Gaming Machine:Kk",
+  "Igt",
+  "Ball Gaming International, Inc.",
+  "Shfl Entertainment, Inc.",
+  "Lynn Hessing",
+  "Shuffle Master, Inc.",
+  "Vendingdata Corporation",
+  "Coinstar, Inc.",
+  "Inco Limited",
+  "Igt",
+  "Danbonetto Systems Kk",
+  "Kabushiki Kaisha Tokyo Kikai Seisakusho",
+  "Walker Jay S.",
+  "ZF Lemförder Metallwaren AG",
+  "Shuffle Master, Inc",
+  "Ncr Corporation",
+  "First Data Corporation",
+  "Anthony Oskwarek",
+  "Thompson Baker",
+  "Elixir Gaming Technologies, Inc.",
+  "Vendingdata Corporation",
+  "Thompson Baker",
+  "Vendingdata Corporation",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Blad Steven J",
+  "Thompson Baker",
+  "Tracer Detection Technology Corp.",
+  "Igt",
+  "Igt",
+  "Nicely Mark C.",
+  "Igt",
+  "New Vision Gaming And Development, Inc.",
+  "Walker Jay S",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Roger M. Snow",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Hewlett-Packard Development Company, L.P.",
+  "Anthony F. Patroni",
+  "Kyrychenko Olexandr I",
+  "L-1 Secure Credentialing, Inc.",
+  "Emmitt Haggard",
+  "Hamman Robert D",
+  "Daniel David A",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Gametech International, Inc.",
+  "Rationel Vinduer A/S",
+  "Mike Timpano",
+  "Jose Cherem Haber",
+  "Rocco R. Promutico",
+  "Andrew Schwartz",
+  "Zih Corp., A Delaware Corporation With Its Principal Office In Hamilton, Bermuda",
+  "夏弗玛斯特公司",
+  "Tangam Gaming Technology Inc.",
+  "Prem Gururajan",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Attila Grauzer",
+  "Shuffle Master, Inc",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Schubert Oliver M",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Attila Grauzer",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc",
+  "Gallagher Thomas B",
+  "Igt",
+  "Igt",
+  "Shuffle Master, Inc.",
+  "William Wells",
+  "The Pala Band Of Mission Indians",
+  "The Pala Band Of Mission Indians",
+  "Peter Krenn",
+  "Shuffle Master Gmbh & Co. Kg",
+  "Shuffle Master Gmbh & Co Kg",
+  "Shuffle Master, Inc.",
+  "Cyberview Technology, Inc.",
+  "Bally Gaming International, Inc.",
+  "Bally Gaming International, Inc.",
+  "Igt",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Hodgson Lawrence J.",
+  "Igt",
+  "Gong Xiaoqiang D",
+  "Keith Donald Kammler",
+  "Itt Manufacturing Enterprises, Inc.",
+  "Shuffle Master, Inc.",
+  "Arl, Inc.",
+  "Arl, Inc.",
+  "Ricoh Company, Ltd.",
+  "Tain Liu G.",
+  "Douglas Joel S",
+  "Tain Liu G.",
+  "Shuffle Master, Inc.",
+  "Wright Robert J",
+  "Wright Robert J",
+  "Wright Robert J",
+  "Angel Co., Ltd.",
+  "Yasushi Shigeta",
+  "Fujinon Corporation",
+  "Image Fidelity, LLC",
+  "Louis Tran",
+  "Knust Randy L",
+  "Weike (S) Ptd Ltd",
+  "Weike (S) Pte Ltd",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Bally Gaming, Inc.",
+  "Wynn Resorts Holdings, Llc",
+  "Black Gerald R",
+  "Shfl Entertainment, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Nicholas Sorge",
+  "Shuffle Master, Inc.",
+  "Yoseloff Mark L",
+  "Attila Grauzer",
+  "Shfl Entertainment, Inc.",
+  "Shfl Entertainment, Inc.",
+  "SHFL enterainment, Inc.",
+  "General Electric Company",
+  "Konami Corporation",
+  "Ita, Inc.",
+  "Moti Shai",
+  "Igt",
+  "Igt",
+  "Igt",
+  "Iprd Labs Llc",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Attila Grauzer",
+  "Shuffle Master, Inc.",
+  "Original Deal, Inc.",
+  "Aruze Corp.",
+  "Tangam Technologies Inc.",
+  "Tangam Technologies Inc.",
+  "Louis Tran",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Gioia Systems, Llc",
+  "Gioia Systems, Llc",
+  "Gioia Systems, Llc",
+  "Gioia Systems, Llc",
+  "Beatty John A",
+  "Wms Gaming Inc.",
+  "Inag, Inc.",
+  "Bally Gaming, Inc.",
+  "Kelly Bryan M",
+  "Shuffle Master, Inc.",
+  "Aruze Corp.",
+  "Xerox Corporation",
+  "Lagare Michael E",
+  "Richard Darling",
+  "Binh Quach",
+  "Tangam Technologies Inc.",
+  "Nikon Corporation",
+  "Walker Digital, Llc",
+  "Walker Digital, Llc",
+  "肖秀萍",
+  "Igt",
+  "Raphael Mourad",
+  "Wms Gaming Inc.",
+  "Shuffle Tech International Llc",
+  "Hirohide Toyama",
+  "I-Cheng Chiu",
+  "Igt",
+  "Geoff Daly",
+  "Neal Weisman",
+  "Shuffle Master, Inc.",
+  "Shuffle Master Gmbh & Co Kg.",
+  "Shuffle Master Gmbh & Co Kg",
+  "Ernst Blaha",
+  "Shuffle Master Gmbh & Co Kg",
+  "Ruckle Clyde A",
+  "Bally Gaming, Inc.",
+  "Hofferber David A",
+  "Attila Grauzer",
+  "Larry Lambert",
+  "Shfl Entertainment, Inc.",
+  "Bally Gaming, Inc.",
+  "Bally Gaming International, Inc.",
+  "Bally Gaming, Inc.",
+  "Rynda Robert J",
+  "Shfl Entertainment, Inc.",
+  "Shfl Entertainment, Inc.",
+  "Shfl Entertainment, Inc.",
+  "Shuffle Master, Inc.",
+  "Shfl Entertainment, Inc.",
+  "Yu-Chiun Kuo",
+  "任鹏飞",
+  "Igt",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shfl Entertainment, Inc.",
+  "Shfl Entertainment, Inc.",
+  "Attila Grauzer",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Shfl Entertainment, Inc.",
+  "Shuffle Master, Inc.",
+  "Attila Grauzer",
+  "Shuffle Master, Inc.",
+  "Elixir Gaming Technologies, Inc.",
+  "Shuffle Master, Inc",
+  "Steven Laut",
+  "Ulf Abrink",
+  "盛年",
+  "Andrew Polay",
+  "Bally Gaming, Inc.",
+  "Zbigniew Czyzewski",
+  "Zbigniew Czyzewski",
+  "Alderucci Dean P",
+  "Joseph Palmer",
+  "Bob Stardust",
+  "Jeffrey Alan Miller",
+  "Nidec Sankyo Corporation",
+  "Taiwan Fulgent Enterprise Co., Ltd.",
+  "Igt",
+  "Igt",
+  "Samii Kk",
+  "Shuffle Tech International Llc",
+  "Hirohide Toyama",
+  "Shuffle Tech International Llc",
+  "Shfl Entertainment, Inc.",
+  "Attila Grauzer",
+  "Shfl Entertainment, Inc.",
+  "Attila Grauzer",
+  "Shuffle Master, Inc.",
+  "Shfl Entertainment, Inc.",
+  "International Business Machines Corporation",
+  "Wms Gaming Inc.",
+  "Katz Marcus A",
+  "French John B",
+  "French John B",
+  "John B. French",
+  "Kuo-Lung Tseng",
+  "Kuo-Lung Tseng",
+  "上海商赛科技发展有限公司",
+  "E-Synergies.Com Pty Ltd",
+  "Kevin Burman",
+  "Shuffle Master, Inc.",
+  "Elektroncek D.D.",
+  "谭钜坤",
+  "Rosh Melvin S",
+  "Lee Amaitis",
+  "Lee Amaitis",
+  "Inag, Inc.",
+  "Walker Jay S",
+  "Igt",
+  "Cai-Shiang Ho",
+  "Tracer Detection Technology Corp.",
+  "Taiwan Fulgent Enterprise Co., Ltd.",
+  "Shuffle Tech International Llc",
+  "Tzu-Hsiang Tseng",
+  "Taiwan Fulgent Enterprise Co., Ltd.",
+  "Taiwan Fulgent Enterprise Co., Ltd.",
+  "Taiwan Fulgent Enterprise Co., Ltd.",
+  "Prismaflex International",
+  "Hirohide Toyama",
+  "Shuffle Tech International Llc",
+  "Snow Roger M",
+  "Shuffle Master, Inc.",
+  "Scheper Paul K",
+  "Cfph, Llc",
+  "Aristocrat Technologies Australia Pty Limited",
+  "LPP Enterprises, LLC",
+  "Taiwan Fulgent Enterprise Co., Ltd.",
+  "Shuffle Master, Inc.",
+  "Xtale Limited",
+  "Nidec Sankyo Corporation",
+  "Robert V. Weinmann",
+  "Appareo Systems, Llc",
+  "Gavin Clarkson",
+  "Walter Szrek",
+  "Igt",
+  "Shfl Entertainment, Inc.",
+  "Newton Shuffler Llc",
+  "Shuffle Master, Inc.",
+  "Sines Randy D",
+  "Shuffle Master, Inc.",
+  "Shuffle Master, Inc.",
+  "Matthew Adam Ocko",
+  "Matthew Adam Ocko",
+  "Matthew Adam Ocko",
+  "Imagenext Co., Ltd.",
+  "Miller Mark A",
+  "Miller Mark A",
+  "Cfph, Llc",
+  "Fairplay, Inc.",
+  "Tzu-Hsiang Tseng",
+  "Bally Gaming, Inc.",
+  "Bounds Barry B",
+  "Igt",
+  "Igt",
+  "宁波大学",
+  "Igt",
+  "Igt",
+  "Martha Atelia Clarkson",
+  "Serena Lam",
+  "Masahiko Kami",
+  "Shuffle Master Gmbh & Co Kg.",
+  "Texas Instruments Incorporated",
+  "Hon Hai Precision Industry Co., Ltd.",
+  "Venkata Krishnamurty",
+  "The United States Playing Card Company",
+  "Savant Shuffler LLC",
+  "Savant Shuffler LLC",
+  "Savant Shuffler LLC",
+  "Savant Shuffler LLC",
+  "Digideal Corporation",
+  "Shuffle Master, Inc.",
+  "Bally Gaming Inc.",
+  "Taiwan Fulgent Enterprise Co., Ltd.",
+  "Skopalík@Robert",
+  "Fiskars Brands Finland Oy Ab",
+  "秦利明",
+  "Mladen Blazevic",
+  "Bally Gaming, Inc.",
+  "Bally Gaming, Inc.",
+  "Bally Gaming, Inc.",
+  "Shuffle Master Gmbh & Co Kg",
+  "Sierra Artificial Neural Networks",
+  "Sierra Artificial Neural Networks",
+  "Sierra Artificial Neural Networks",
+  "Sierra Artificial Neural Networks"
+ ],
+ "assignee_current": [
+  "LNW Gaming Inc"
+ ],
+ "application": "US14/980,381",
+ "priority_date": "2001-09-28",
+ "filing_date": "2015-12-28",
+ "publication_date": "2018-06-26",
+ "grant_date": "2018-06-26",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2022-07-19",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A multiple-mode card shuffling and/or card verification device includes a top surface, a card receiving area for receiving an initial set of playing cards, a randomizing or arranging system for the initial set of playing cards that can be disabled, a card collection surface in a card collection area for receiving randomized playing cards, the card collection surface receiving cards positioned so that all cards collected are below the top surface of the device, a card imaging system and an elevator for raising the card collection surface so that at least some randomized cards are elevated above the top surface of the device. The processor is programmed such that cards can be verified without changing an order of cards present in the card receiving area, verified during randomization, and randomized without card verification.",
+ "family": [
+  "AU2005292115A1",
+  "AU2005292115B2",
+  "CA2582914A1",
+  "CA2582914C",
+  "EP1804937A2",
+  "EP1804937A4",
+  "EP1804937B1",
+  "EP3095493A1",
+  "EP3095493B1",
+  "ES2571831T3",
+  "US10004976B2",
+  "US20050104290A1",
+  "US20100276880A1",
+  "US20130161905A1",
+  "US20150048569A1",
+  "US20160107071A1",
+  "US20180345123A1",
+  "US7753373B2",
+  "US8444147B2",
+  "US8899587B2",
+  "US9220972B2",
+  "WO2006039308A2",
+  "WO2006039308A3",
+  "ZA200703365B"
+ ],
+ "cites": [
+  {
+   "pn": "US130281A",
+   "title": "Improvement in electrical water and pressure indicators for steam-boilers"
+  },
+  {
+   "pn": "US205030A",
+   "title": "Improvement in apparatus for shuffling cards"
+  },
+  {
+   "pn": "US609730A",
+   "title": "Joseph booth"
+  },
+  {
+   "pn": "US673154A",
+   "title": "Device for shuffling playing-cards."
+  },
+  {
+   "pn": "US692389A",
+   "title": "Truck."
+  },
+  {
+   "pn": "US793489A",
+   "title": "Card-receptacle for duplicate cribbage."
+  },
+  {
+   "pn": "US1014219A",
+   "title": "Card-shuffler."
+  },
+  {
+   "pn": "US1043109A",
+   "title": "Device for shuffling and distributing cards."
+  },
+  {
+   "pn": "US1157898A",
+   "title": "Card-shuffling machine."
+  },
+  {
+   "pn": "US1556856A",
+   "title": "Device for shuffling cards"
+  },
+  {
+   "pn": "US1757553A",
+   "title": "Machine for shuffling cards"
+  },
+  {
+   "pn": "GB337147A",
+   "title": "A new or improved device for shuffling playing cards"
+  },
+  {
+   "pn": "US1850114A",
+   "title": "Machine for dealing and shuffling playing cards"
+  },
+  {
+   "pn": "US1885276A",
+   "title": "Automatic card shuffler and dealer"
+  },
+  {
+   "pn": "US1889729A",
+   "title": "Card table with automatic dealing mechanism"
+  },
+  {
+   "pn": "US1955926A",
+   "title": "Means for shuffling cards"
+  },
+  {
+   "pn": "GB414014A",
+   "title": "Improved device for shuffling playing cards"
+  },
+  {
+   "pn": "US1992085A",
+   "title": "Method of dealing playing cards"
+  },
+  {
+   "pn": "US1998690A",
+   "title": "Shuffling device"
+  },
+  {
+   "pn": "US2001220A",
+   "title": "Card dealing device"
+  },
+  {
+   "pn": "US2001918A",
+   "title": "Card table top"
+  },
+  {
+   "pn": "US2016030A",
+   "title": "Card shuffling and dealing device"
+  },
+  {
+   "pn": "US2043343A",
+   "title": "Card game apparatus"
+  },
+  {
+   "pn": "US2060096A",
+   "title": "Playing card shuffler"
+  },
+  {
+   "pn": "US2065824A",
+   "title": "Card dealing machine"
+  },
+  {
+   "pn": "DE672616C",
+   "title": "Image dismantling tube"
+  },
+  {
+   "pn": "US2159958A",
+   "title": "Device for mixing playing cards or the like"
+  },
+  {
+   "pn": "US2185474A",
+   "title": "Card shuffling and dealing device"
+  },
+  {
+   "pn": "US2254484A",
+   "title": "Temperature responsive control"
+  },
+  {
+   "pn": "US2328153A",
+   "title": "Trim tool"
+  },
+  {
+   "pn": "US2328879A",
+   "title": "isaacson"
+  },
+  {
+   "pn": "US2364413A",
+   "title": "Variable field mechanism for view finders"
+  },
+  {
+   "pn": "US2525305A",
+   "title": "Apparatus for feeding elongated stock to and from fabricating units"
+  },
+  {
+   "pn": "US2543522A",
+   "title": "Apparatus for proportioning liquids"
+  },
+  {
+   "pn": "US2588582A",
+   "title": "Card shuffling and dealing device"
+  },
+  {
+   "pn": "GB672616A",
+   "title": "Improvements in or relating to devices for shuffling playing cards"
+  },
+  {
+   "pn": "US2615719A",
+   "title": "Means for shuffling decks of playing cards"
+  },
+  {
+   "pn": "US2659607A",
+   "title": "Card shuffling device"
+  },
+  {
+   "pn": "US2661215A",
+   "title": "Card shuffler"
+  },
+  {
+   "pn": "US2676020A",
+   "title": "Card shuffling device"
+  },
+  {
+   "pn": "US2692777A",
+   "title": "Card shuffling machine"
+  },
+  {
+   "pn": "US2701720A",
+   "title": "Card shuffling device"
+  },
+  {
+   "pn": "US2705638A",
+   "title": "Device for shuffling playing cards"
+  },
+  {
+   "pn": "US2711319A",
+   "title": "Playing card shuffler"
+  },
+  {
+   "pn": "US2714510A",
+   "title": "Mechanical card shuffler"
+  },
+  {
+   "pn": "US2717782A",
+   "title": "Device for shuffling playing cards"
+  },
+  {
+   "pn": "US2727747A",
+   "title": "Card shuffling device"
+  },
+  {
+   "pn": "US2731271A",
+   "title": "Combined dealer, shuffler, and tray for playing cards"
+  },
+  {
+   "pn": "US2747877A",
+   "title": "Card shuffling mechanism"
+  },
+  {
+   "pn": "US2755090A",
+   "title": "Card shuffler"
+  },
+  {
+   "pn": "US2757005A",
+   "title": "Card shuffling device"
+  },
+  {
+   "pn": "US2760779A",
+   "title": "Card dealing mechanism"
+  },
+  {
+   "pn": "US2770459A",
+   "title": "Stopping device for card feeding machines"
+  },
+  {
+   "pn": "US2778644A",
+   "title": "Card shuffler and dealer"
+  },
+  {
+   "pn": "US2778643A",
+   "title": "Card shuffler"
+  },
+  {
+   "pn": "US2782040A",
+   "title": "Card shuffler and tray"
+  },
+  {
+   "pn": "US2790641A",
+   "title": "Card shuffling device"
+  },
+  {
+   "pn": "US2793863A",
+   "title": "Card shufflers"
+  },
+  {
+   "pn": "US2815214A",
+   "title": "Card shuffler"
+  },
+  {
+   "pn": "US2821399A",
+   "title": "Card playing machine"
+  },
+  {
+   "pn": "US2914215A",
+   "title": "Vending machine"
+  },
+  {
+   "pn": "US2937739A",
+   "title": "Conveyor system"
+  },
+  {
+   "pn": "US2950005A",
+   "title": "Card sorter"
+  },
+  {
+   "pn": "USRE24986E",
+   "title": "Card shuffler and dealer"
+  },
+  {
+   "pn": "US3067885A",
+   "title": "Automatic panel feeder"
+  },
+  {
+   "pn": "US3107096A",
+   "title": "Card shuffling device"
+  },
+  {
+   "pn": "US3124674A",
+   "title": "Edwards"
+  },
+  {
+   "pn": "US3131935A",
+   "title": "Card dealing apparatus including reciprocating pusher and cooperating rollers"
+  },
+  {
+   "pn": "US3147978A",
+   "title": "Playing card dealing devices"
+  },
+  {
+   "pn": "US3222071A",
+   "title": "Prearranged hand playing card dealing apparatus"
+  },
+  {
+   "pn": "US3235741A",
+   "title": "Switch"
+  },
+  {
+   "pn": "US3288308A",
+   "title": "Clothes hanger suspension device"
+  },
+  {
+   "pn": "US3305237A",
+   "title": "Shuffler with adjustable gates having offset playing card hold down means"
+  },
+  {
+   "pn": "US3312473A",
+   "title": "Card selecting and dealing machine"
+  },
+  {
+   "pn": "AU2383667A",
+   "title": "Improvements in or relating to devices for dealing predetermined hands of cards"
+  },
+  {
+   "pn": "US3452509A",
+   "title": "Automatic sorting system for discrete flat articles"
+  },
+  {
+   "pn": "US3530968A",
+   "title": "Ticket handling and storage mechanism especially useful in automatic fare collection systems"
+  },
+  {
+   "pn": "US3588116A",
+   "title": "Card shuffler"
+  },
+  {
+   "pn": "US3589730A",
+   "title": "Playing-card shuffler"
+  },
+  {
+   "pn": "US3595388A",
+   "title": "Random access store for cards, file folders, and the like"
+  },
+  {
+   "pn": "US3597076A",
+   "title": "Label-making system"
+  },
+  {
+   "pn": "US3618933A",
+   "title": "Card feed device"
+  },
+  {
+   "pn": "US3627331A",
+   "title": "Automatic card dealing machine"
+  },
+  {
+   "pn": "US3666270A",
+   "title": "Card dealer"
+  },
+  {
+   "pn": "US3680853A",
+   "title": "Record card reader, feeder and transport device"
+  },
+  {
+   "pn": "US3690670A",
+   "title": "Card sorting device"
+  },
+  {
+   "pn": "US3704938A",
+   "title": "Punch card viewer"
+  },
+  {
+   "pn": "US3716238A",
+   "title": "Method of prearranging playing cards for educational and entertainment purposes"
+  },
+  {
+   "pn": "US3751041A",
+   "title": "Method of utilizing standardized punch cards as punch coded and visually marked playing cards"
+  },
+  {
+   "pn": "US3761079A",
+   "title": "Document feeding mechanism"
+  },
+  {
+   "pn": "US3810627A",
+   "title": "Data-processing system for determining gains and losses from bets"
+  },
+  {
+   "pn": "US3861261A",
+   "title": "Apparatus for positioning, holding and die-cutting resilient and semi-resilient strip material"
+  },
+  {
+   "pn": "US3897954A",
+   "title": "Automatic card distributor"
+  },
+  {
+   "pn": "US3899178A",
+   "title": "Automatic game block shuffling, aligning and table top arraying machine"
+  },
+  {
+   "pn": "US3909002A",
+   "title": "Data-processing system for determining gains and losses from bets"
+  },
+  {
+   "pn": "US3929339A",
+   "title": "Device for distribution of playing-cards"
+  },
+  {
+   "pn": "US3944077A",
+   "title": "Shuffle feed sizing mechanism"
+  },
+  {
+   "pn": "US3944230A",
+   "title": "Card shuffler"
+  },
+  {
+   "pn": "US3949219A",
+   "title": "Optical micro-switch"
+  },
+  {
+   "pn": "US3968364A",
+   "title": "Height sensing device"
+  },
+  {
+   "pn": "US4023705A",
+   "title": "Dispenser for cards and the like"
+  },
+  {
+   "pn": "US4033590A",
+   "title": "Apparatus for distributing playing cards automatically"
+  },
+  {
+   "pn": "US4072930A",
+   "title": "Monitoring system for use with amusement game devices"
+  },
+  {
+   "pn": "US4088265A",
+   "title": "Adaptable mark/hole sensing arrangement for card reader apparatus"
+  },
+  {
+   "pn": "DE2757341A1",
+   "title": "DEVICE FOR SORTING INFORMATION CARDS"
+  },
+  {
+   "pn": "US4151410A",
+   "title": "Document processing, jam detecting apparatus and process"
+  },
+  {
+   "pn": "US4159581A",
+   "title": "Device for instruction in the game of bridge and method of and device for dealing predetermined bridge hands"
+  },
+  {
+   "pn": "US4162649A",
+   "title": "Sheet stack divider"
+  },
+  {
+   "pn": "US4166615A",
+   "title": "Means for determining difference in copy sheet transportation states for an electrostatic reproduction machine"
+  },
+  {
+   "pn": "AU5025479A",
+   "title": "Card shuffling machine"
+  },
+  {
+   "pn": "US4232861A",
+   "title": "Sorting method and machine"
+  },
+  {
+   "pn": "US4280690A",
+   "title": "Collator"
+  },
+  {
+   "pn": "US4283709A",
+   "title": "Cash accounting and surveillance system for games"
+  },
+  {
+   "pn": "US4310160A",
+   "title": "Card shuffling device"
+  },
+  {
+   "pn": "US4339798A",
+   "title": "Remote gaming system"
+  },
+  {
+   "pn": "US4339134A",
+   "title": "Electronic card game"
+  },
+  {
+   "pn": "US4361393A",
+   "title": "Very high speed duplicator with finishing function"
+  },
+  {
+   "pn": "US4368972A",
+   "title": "Very high speed duplicator with finishing function"
+  },
+  {
+   "pn": "US4369972A",
+   "title": "Card dealer wheel assembly with adjustable arm"
+  },
+  {
+   "pn": "US4374309A",
+   "title": "Machine control device"
+  },
+  {
+   "pn": "US4377285A",
+   "title": "Playing card dispenser"
+  },
+  {
+   "pn": "US4385827A",
+   "title": "High speed duplicator with finishing function"
+  },
+  {
+   "pn": "US4388994A",
+   "title": "Flat-article sorting apparatus"
+  },
+  {
+   "pn": "US4397469A",
+   "title": "Method of reducing predictability in card games"
+  },
+  {
+   "pn": "US4421312A",
+   "title": "Foldable board game with card shuffler"
+  },
+  {
+   "pn": "US4421501A",
+   "title": "Web folding apparatus"
+  },
+  {
+   "pn": "USD273962S",
+   "title": "Dispenser for playing cards or the like"
+  },
+  {
+   "pn": "USD274069S",
+   "title": "Dispenser for playing cards or the like"
+  },
+  {
+   "pn": "US4467424A",
+   "title": "Remote gaming system"
+  },
+  {
+   "pn": "US4494197A",
+   "title": "Automatic lottery system"
+  },
+  {
+   "pn": "US4497488A",
+   "title": "Computerized card shuffling machine"
+  },
+  {
+   "pn": "US4512580A",
+   "title": "Device for reducing predictability in card games"
+  },
+  {
+   "pn": "US4513969A",
+   "title": "Automatic card shuffler"
+  },
+  {
+   "pn": "US4515367A",
+   "title": "Card shuffler having a random ejector"
+  },
+  {
+   "pn": "US4531187A",
+   "title": "Game monitoring apparatus"
+  },
+  {
+   "pn": "US4534562A",
+   "title": "Playing card coding system and apparatus for dealing coded cards"
+  },
+  {
+   "pn": "US4549738A",
+   "title": "Swivel chip and card dispenser for game boards"
+  },
+  {
+   "pn": "US4566782A",
+   "title": "Very high speed duplicator with finishing function using dual copy set transports"
+  },
+  {
+   "pn": "US4575367A",
+   "title": "Slip speed sensor for a multiple link belt drive system"
+  },
+  {
+   "pn": "US4586712A",
+   "title": "Automatic shuffling apparatus"
+  },
+  {
+   "pn": "WO1987000764A1",
+   "title": "Method of playing a card game"
+  },
+  {
+   "pn": "US4659082A",
+   "title": "Monte verde playing card dispenser"
+  },
+  {
+   "pn": "US4662816A",
+   "title": "Method of breaking up stacks of paper sheets or the like"
+  },
+  {
+   "pn": "US4662637A",
+   "title": "Method of playing a card selection game"
+  },
+  {
+   "pn": "US4667959A",
+   "title": "Apparatus for storing and selecting cards"
+  },
+  {
+   "pn": "US4741524A",
+   "title": "Sorting apparatus"
+  },
+  {
+   "pn": "US4750743A",
+   "title": "Playing card dispenser"
+  },
+  {
+   "pn": "US4755941A",
+   "title": "System for monitoring the movement of money and chips on a gaming table"
+  },
+  {
+   "pn": "US4759448A",
+   "title": "Apparatus for identifying and storing documents"
+  },
+  {
+   "pn": "US4770412A",
+   "title": "Free standing, self-righting sculptured punching bags"
+  },
+  {
+   "pn": "US4770421A",
+   "title": "Card shuffler"
+  },
+  {
+   "pn": "US4807884A",
+   "title": "Card shuffling device"
+  },
+  {
+   "pn": "US4822050A",
+   "title": "Device for reading and distributing cards, in particular playing cards"
+  },
+  {
+   "pn": "US4832342A",
+   "title": "Computerized card shuffling machine"
+  },
+  {
+   "pn": "US4858000A",
+   "title": "Image recognition audience measurement system and method"
+  },
+  {
+   "pn": "US4861041A",
+   "title": "Methods of progressive jackpot gaming"
+  },
+  {
+   "pn": "DE3807127A1",
+   "title": "Device for detecting the value of playing cards"
+  },
+  {
+   "pn": "US4876000A",
+   "title": "Postal stamp process, apparatus, and metering device, therefor"
+  },
+  {
+   "pn": "CN2051521U",
+   "title": "Dual-purpose cards used as playing cards and mahjong"
+  },
+  {
+   "pn": "US4900009A",
+   "title": "Sorter"
+  },
+  {
+   "pn": "US4904830A",
+   "title": "Liquid shut-off system"
+  },
+  {
+   "pn": "US4921109A",
+   "title": "Card sorting method and apparatus"
+  },
+  {
+   "pn": "US4926327A",
+   "title": "Computerized gaming system"
+  },
+  {
+   "pn": "US4948134A",
+   "title": "Electronic poker game"
+  },
+  {
+   "pn": "US4951950A",
+   "title": "Manual playing card dealing appliance for the production of programmed deals"
+  },
+  {
+   "pn": "US4969648A",
+   "title": "Apparatus and method for automatically shuffling cards"
+  },
+  {
+   "pn": "US4993587A",
+   "title": "Card dispensing apparatus for card vending machine"
+  },
+  {
+   "pn": "US4995615A",
+   "title": "Method and apparatus for performing fair card play"
+  },
+  {
+   "pn": "US5000453A",
+   "title": "Method and apparatus for automatically shuffling and cutting cards and conveying shuffled cards to a card dispensing shoe while permitting the simultaneous performance of the card dispensing operation"
+  },
+  {
+   "pn": "US5039102A",
+   "title": "Card reader for blackjack table"
+  },
+  {
+   "pn": "US5067713A",
+   "title": "Coded playing cards and apparatus for dealing a set of cards"
+  },
+  {
+   "pn": "US5078405A",
+   "title": "Apparatus for progressive jackpot gaming"
+  },
+  {
+   "pn": "US5081487A",
+   "title": "Cut sheet and computer form document output tray unit"
+  },
+  {
+   "pn": "US5096197A",
+   "title": "Card deck shuffler"
+  },
+  {
+   "pn": "US5102293A",
+   "title": "Unstacking apparatus for removing a partial stack from a stack of sheets"
+  },
+  {
+   "pn": "US5118114A",
+   "title": "Method and apparatus for playing a poker type game"
+  },
+  {
+   "pn": "US5121192A",
+   "title": "Solid-state color imaging device"
+  },
+  {
+   "pn": "US5121921A",
+   "title": "Card dealing and sorting apparatus and method"
+  },
+  {
+   "pn": "US5146346A",
+   "title": "Method for displaying and printing multitone images derived from grayscale images"
+  },
+  {
+   "pn": "US5154429A",
+   "title": "Method of playing multiple action blackjack"
+  },
+  {
+   "pn": "WO1992021413A1",
+   "title": "Improved card reader for blackjack table"
+  },
+  {
+   "pn": "US5179517A",
+   "title": "Game machine data transfer system utilizing portable data units"
+  },
+  {
+   "pn": "US5197094A",
+   "title": "System for remotely crediting and billing usage of electronic entertainment machines"
+  },
+  {
+   "pn": "US5199710A",
+   "title": "Method and apparatus for supplying playing cards at random to the casino table"
+  },
+  {
+   "pn": "US5209476A",
+   "title": "Gaming machine and operating method therefor"
+  },
+  {
+   "pn": "US5224712A",
+   "title": "Card mark sensor and methods for blackjack"
+  },
+  {
+   "pn": "US5240140A",
+   "title": "Card dispenser"
+  },
+  {
+   "pn": "US5248142A",
+   "title": "Method and apparatus for a wagering game"
+  },
+  {
+   "pn": "US5257179A",
+   "title": "Audit and pricing system for coin-operated games"
+  },
+  {
+   "pn": "US5259907A",
+   "title": "Method of making coded playing cards having machine-readable coding"
+  },
+  {
+   "pn": "US5261667A",
+   "title": "Random cut apparatus for card shuffling machine"
+  },
+  {
+   "pn": "US5267248A",
+   "title": "Method and apparatus for selecting an optimum error correction routine"
+  },
+  {
+   "pn": "US5275411A",
+   "title": "Pai gow poker machine"
+  },
+  {
+   "pn": "US5276312A",
+   "title": "Wagering system using smartcards for transfer of agent terminal data"
+  },
+  {
+   "pn": "US5283422A",
+   "title": "Information transfer and use, particularly with respect to counterfeit detection"
+  },
+  {
+   "pn": "US5288081A",
+   "title": "Method of playing a wagering game"
+  },
+  {
+   "pn": "US5299089A",
+   "title": "Connector device having two storage decks and three contact arrays for one hard disk drive package or two memory cards"
+  },
+  {
+   "pn": "US5303921A",
+   "title": "Jammed shuffle detector"
+  },
+  {
+   "pn": "US5344146A",
+   "title": "Playing card shuffler"
+  },
+  {
+   "pn": "US5356145A",
+   "title": "Card shuffler"
+  },
+  {
+   "pn": "US5362053A",
+   "title": "Card reader for blackjack table"
+  },
+  {
+   "pn": "US5374061A",
+   "title": "Card dispensing shoe having a counting device and method of using the same"
+  },
+  {
+   "pn": "US5377973A",
+   "title": "Methods and apparatus for playing casino card games including a progressive jackpot"
+  },
+  {
+   "pn": "US5382024A",
+   "title": "Playing card shuffler and dispenser"
+  },
+  {
+   "pn": "US5382025A",
+   "title": "Method for playing a poker game"
+  },
+  {
+   "pn": "US5390910A",
+   "title": "Modular multifunctional mailbox unit with interchangeable sub-modules"
+  },
+  {
+   "pn": "US5397128A",
+   "title": "Casino card game"
+  },
+  {
+   "pn": "US5397133A",
+   "title": "System for playing card games remotely"
+  },
+  {
+   "pn": "US5416308A",
+   "title": "Transaction document reader"
+  },
+  {
+   "pn": "US5431407A",
+   "title": "Method of playing a casino card game"
+  },
+  {
+   "pn": "US5431399A",
+   "title": "Card shuffling and dealing apparatus"
+  },
+  {
+   "pn": "US5445377A",
+   "title": "Card shuffler apparatus"
+  },
+  {
+   "pn": "WO1995028210A1",
+   "title": "Playing card shuffling machines and methods"
+  },
+  {
+   "pn": "US5470079A",
+   "title": "Game machine accounting and monitoring system"
+  },
+  {
+   "pn": "USD365853S",
+   "title": "Plate for a gaming table"
+  },
+  {
+   "pn": "US5489101A",
+   "title": "Poker-style card game"
+  },
+  {
+   "pn": "WO1996007153A1",
+   "title": "A system for the tracking and management of transactions in a pit area of a gaming establishment"
+  },
+  {
+   "pn": "US5515477A",
+   "title": "Neural networks"
+  },
+  {
+   "pn": "US5524888A",
+   "title": "Gaming machine having electronic circuit for generating game results with non-uniform probabilities"
+  },
+  {
+   "pn": "US5531448A",
+   "title": "Poker-style card game"
+  },
+  {
+   "pn": "US5544892A",
+   "title": "Multi-tiered wagering method and game"
+  },
+  {
+   "pn": "US5586936A",
+   "title": "Automated gaming table tracking system and method therefor"
+  },
+  {
+   "pn": "US5586766A",
+   "title": "Blackjack game system and methods"
+  },
+  {
+   "pn": "US5605334A",
+   "title": "Secure multi-site progressive jackpot system for live card games"
+  },
+  {
+   "pn": "WO1997010577A1",
+   "title": "Apparatus and method for data gathering in games of chance"
+  },
+  {
+   "pn": "US5613912A",
+   "title": "Bet tracking system for gaming tables"
+  },
+  {
+   "pn": "US5632483A",
+   "title": "Blackjack scanner apparatus and method"
+  },
+  {
+   "pn": "US5636843A",
+   "title": "Methods for prop bets for blackjack and other games"
+  },
+  {
+   "pn": "EP0777514A1",
+   "title": "Card handling apparatus"
+  },
+  {
+   "pn": "US5651548A",
+   "title": "Gaming chips with electronic circuits scanned by antennas in gaming chip placement areas for tracking the movement of gaming chips within a casino apparatus and method"
+  },
+  {
+   "pn": "US5655961A",
+   "title": "Method for operating networked gaming devices"
+  },
+  {
+   "pn": "US5655966A",
+   "title": "Method and apparatus for cashless bartop gaming system operation"
+  },
+  {
+   "pn": "US5669816A",
+   "title": "Blackjack scanner apparatus and method"
+  },
+  {
+   "pn": "US5676231A",
+   "title": "Rotating bill acceptor"
+  },
+  {
+   "pn": "US5685543A",
+   "title": "Playing card holder and dispenser"
+  },
+  {
+   "pn": "US5690324A",
+   "title": "Sorter for a stencil printer and paper transport speed control device for sorter"
+  },
+  {
+   "pn": "US5692748A",
+   "title": "Card shuffling device and method"
+  },
+  {
+   "pn": "US5695189A",
+   "title": "Apparatus and method for automatically cutting and shuffling playing cards"
+  },
+  {
+   "pn": "US5701565A",
+   "title": "Web feed printer drive system"
+  },
+  {
+   "pn": "US5707287A",
+   "title": "Jackpot system for live card games based upon game play wagering and method therefore"
+  },
+  {
+   "pn": "US5707286A",
+   "title": "Universal gaming engine"
+  },
+  {
+   "pn": "US5711525A",
+   "title": "Method of playing a wagering game with built in probabilty variations"
+  },
+  {
+   "pn": "US5719288A",
+   "title": "Pyridone dyes"
+  },
+  {
+   "pn": "US5718427A",
+   "title": "High-capacity automatic playing card shuffler"
+  },
+  {
+   "pn": "US5720484A",
+   "title": "Method of playing a casino card game"
+  },
+  {
+   "pn": "US5722893A",
+   "title": "Card dispensing shoe with scanner"
+  },
+  {
+   "pn": "JPH1063933A",
+   "title": "Commodity supply device and gaming machine using the same"
+  },
+  {
+   "pn": "US5735742A",
+   "title": "Gaming table tracking system and method"
+  },
+  {
+   "pn": "US5735724A",
+   "title": "Toy assembly having moving toy elements"
+  },
+  {
+   "pn": "US5743798A",
+   "title": "Apparatus for playing a roulette game including a progressive jackpot"
+  },
+  {
+   "pn": "US5768382A",
+   "title": "Remote-auditing of computer generated outcomes and authenticated biling and access control system using cryptographic and other protocols"
+  },
+  {
+   "pn": "US5770553A",
+   "title": "Use of polyaspartic acid in detergents and cleaners"
+  },
+  {
+   "pn": "US5770533A",
+   "title": "Open architecture casino operating system"
+  },
+  {
+   "pn": "US5772505A",
+   "title": "Dual card scanner apparatus and method"
+  },
+  {
+   "pn": "US5781647A",
+   "title": "Gambling chip recognition system"
+  },
+  {
+   "pn": "US5779546A",
+   "title": "Automated gaming system and method of automated gaming"
+  },
+  {
+   "pn": "US5785321A",
+   "title": "Roulette registration system"
+  },
+  {
+   "pn": "US5788574A",
+   "title": "Method and apparatus for playing a betting game including incorporating side betting which may be selected by a game player"
+  },
+  {
+   "pn": "US5791988A",
+   "title": "Computer gaming device with playing pieces"
+  },
+  {
+   "pn": "US5802560A",
+   "title": "Multibus cached memory system"
+  },
+  {
+   "pn": "US5803808A",
+   "title": "Card game hand counter/decision counter device"
+  },
+  {
+   "pn": "WO1998040136A1",
+   "title": "Collating and sorting apparatus"
+  },
+  {
+   "pn": "US5810355A",
+   "title": "Apparatus for holding multiple decks of playing cards"
+  },
+  {
+   "pn": "US5813326A",
+   "title": "Mailing machine utilizing ink jet printer"
+  },
+  {
+   "pn": "US5814796A",
+   "title": "Terminal for issuing and processing data-bearing documents"
+  },
+  {
+   "pn": "US5813912A",
+   "title": "Tracking and credit method and apparatus"
+  },
+  {
+   "pn": "US5836775A",
+   "title": "Connector apparatus"
+  },
+  {
+   "pn": "US5839730A",
+   "title": "Consecutive card side bet method"
+  },
+  {
+   "pn": "US5845906A",
+   "title": "Method for playing casino poker game"
+  },
+  {
+   "pn": "US5851011A",
+   "title": "Multi-deck poker progressive wagering system with multiple winners and including jackpot, bust, and insurance options"
+  },
+  {
+   "pn": "US5867586A",
+   "title": "Apparatus and methods for fluorescent imaging and optical character reading"
+  },
+  {
+   "pn": "JPH1145321A",
+   "title": "Card counting machine"
+  },
+  {
+   "pn": "US5879233A",
+   "title": "Duplicate card game"
+  },
+  {
+   "pn": "US5883804A",
+   "title": "Modular digital audio system having individualized functional modules"
+  },
+  {
+   "pn": "US5890717A",
+   "title": "Interactive probe game"
+  },
+  {
+   "pn": "US5892210A",
+   "title": "Smart card reader with liquid diverter system"
+  },
+  {
+   "pn": "US5909876A",
+   "title": "Game machine wager sensor"
+  },
+  {
+   "pn": "US5919090A",
+   "title": "Apparatus and method for data gathering in games of chance"
+  },
+  {
+   "pn": "US5936222A",
+   "title": "Smart card reader having pivoting contacts"
+  },
+  {
+   "pn": "USD412723S",
+   "title": "Combined deck of cards and holder"
+  },
+  {
+   "pn": "US5941769A",
+   "title": "Gaming equipment for professional use of table games with playing cards and gaming chips, in particular for the game of \"black jack\""
+  },
+  {
+   "pn": "US5944310A",
+   "title": "Card handling apparatus"
+  },
+  {
+   "pn": "WO1999043404A1",
+   "title": "Card dispensing shoe with scanner apparatus, system and method therefor"
+  },
+  {
+   "pn": "USD414527S",
+   "title": "Device for delivering cards"
+  },
+  {
+   "pn": "US5957776A",
+   "title": "Table game control system"
+  },
+  {
+   "pn": "WO1999052610A1",
+   "title": "An apparatus for shuffling cards"
+  },
+  {
+   "pn": "WO1999052611A1",
+   "title": "Device and method for continuously shuffling cards"
+  },
+  {
+   "pn": "US5974150A",
+   "title": "System and method for authentication of goods"
+  },
+  {
+   "pn": "US5985305A",
+   "title": "Sustained delivery of an active agent using an implantable system"
+  },
+  {
+   "pn": "US5991308A",
+   "title": "Lower overhead method for data transmission using ATM and SCDMA over hybrid fiber coax cable plant"
+  },
+  {
+   "pn": "US5989122A",
+   "title": "Apparatus and process for verifying, sorting, and randomizing sets of playing cards and process for playing card games"
+  },
+  {
+   "pn": "US6015311A",
+   "title": "Contact configuration for smart card reader"
+  },
+  {
+   "pn": "US6019374A",
+   "title": "Multi-tiered wagering method and game"
+  },
+  {
+   "pn": "US6050569A",
+   "title": "Method of playing a tile-card game"
+  },
+  {
+   "pn": "US6053695A",
+   "title": "Tortilla counter-stacker"
+  },
+  {
+   "pn": "US6061449A",
+   "title": "Secure processor with external memory using block chaining and block re-ordering"
+  },
+  {
+   "pn": "US6068258A",
+   "title": "Method and apparatus for automatically cutting and shuffling playing cards"
+  },
+  {
+   "pn": "US6069564A",
+   "title": "Multi-directional RFID antenna"
+  },
+  {
+   "pn": "US6071190A",
+   "title": "Gaming device security system: apparatus and method"
+  },
+  {
+   "pn": "WO2000051076A1",
+   "title": "Inspection of playing cards"
+  },
+  {
+   "pn": "US6113101A",
+   "title": "Method and apparatus for playing casino poker game"
+  },
+  {
+   "pn": "JP2000251031A",
+   "title": "Contactless IC card reader / writer and pachinko ball rental machine incorporating it"
+  },
+  {
+   "pn": "US6126166A",
+   "title": "Card-recognition and gaming-control device"
+  },
+  {
+   "pn": "US6127447A",
+   "title": "Photopolymerization process and composition employing a charge transfer complex and cationic photoinitiator"
+  },
+  {
+   "pn": "US6131817A",
+   "title": "Plastic card transport apparatus and inspection system"
+  },
+  {
+   "pn": "USD432588S",
+   "title": "Card shuffling apparatus"
+  },
+  {
+   "pn": "US6154131A",
+   "title": "Casino table sensor alarms and method of using"
+  },
+  {
+   "pn": "US6165069A",
+   "title": "Automated system for playing live casino table games having tabletop changeable playing card displays and monitoring security features"
+  },
+  {
+   "pn": "US6165072A",
+   "title": "Apparatus and process for verifying honest gaming transactions over a communications network"
+  },
+  {
+   "pn": "US6183362B1",
+   "title": "National customer recognition system and method"
+  },
+  {
+   "pn": "US6186895B1",
+   "title": "Intelligent casino chip system and method or use thereof"
+  },
+  {
+   "pn": "US6196416B1",
+   "title": "Device for dispensing articles of value and magazine therefor"
+  },
+  {
+   "pn": "US6200218B1",
+   "title": "Gaming chip system"
+  },
+  {
+   "pn": "US6210274B1",
+   "title": "Universal gaming engine"
+  },
+  {
+   "pn": "US6213310B1",
+   "title": "Arrangement for handling banknotes"
+  },
+  {
+   "pn": "US6217447B1",
+   "title": "Method and system for generating displays in relation to the play of baccarat"
+  },
+  {
+   "pn": "US6234900B1",
+   "title": "Player tracking and identification system"
+  },
+  {
+   "pn": "US6236223B1",
+   "title": "Method and apparatus for wireless radio frequency testing of RFID integrated circuits"
+  },
+  {
+   "pn": "US6250632B1",
+   "title": "Automatic card sorter"
+  },
+  {
+   "pn": "US6254002B1",
+   "title": "Antiforgery security system"
+  },
+  {
+   "pn": "US6267671B1",
+   "title": "Game table player comp rating system and method therefor"
+  },
+  {
+   "pn": "US6267648B1",
+   "title": "Apparatus and method for chamfering wafer"
+  },
+  {
+   "pn": "WO2001056670A1",
+   "title": "Playing card identifying device"
+  },
+  {
+   "pn": "US6293546B1",
+   "title": "Remote controller device for shuffling machine"
+  },
+  {
+   "pn": "US6293864B1",
+   "title": "Method and assembly for playing a variation of the game of baccarat"
+  },
+  {
+   "pn": "US6299534B1",
+   "title": "Gaming apparatus with proximity switch"
+  },
+  {
+   "pn": "US6299167B1",
+   "title": "Playing card shuffling machine"
+  },
+  {
+   "pn": "US6308886B1",
+   "title": "Terminal for issuing and processing data-bearing documents"
+  },
+  {
+   "pn": "US20010036866A1",
+   "title": "Standard peripheral communications"
+  },
+  {
+   "pn": "US20010036231A1",
+   "title": "Digital camera device providing improved methodology for rapidly taking successive pictures"
+  },
+  {
+   "pn": "US6313871B1",
+   "title": "Apparatus and method for monitoring gambling chips"
+  },
+  {
+   "pn": "JP2001327647A",
+   "title": "Card shuffle device"
+  },
+  {
+   "pn": "WO2002005914A1",
+   "title": "System including card game dispensing shoe with barrier and scanner, and enhanced card gaming table, enabling waging by remote bettors"
+  },
+  {
+   "pn": "US6341778B1",
+   "title": "Method for playing pointspread blackjack"
+  },
+  {
+   "pn": "US6342830B1",
+   "title": "Controlled shielding of electronic tags"
+  },
+  {
+   "pn": "US6346044B1",
+   "title": "Jackpot system for live card games based upon game play wagering and method therefore"
+  },
+  {
+   "pn": "US20020017481A1",
+   "title": "Collating and sorting apparatus"
+  },
+  {
+   "pn": "US20020030425A1",
+   "title": "Rolling containers assembly"
+  },
+  {
+   "pn": "US6361044B1",
+   "title": "Card dealer for a table game"
+  },
+  {
+   "pn": "US20020045478A1",
+   "title": "Method and apparatus for monitoring casinos and gaming"
+  },
+  {
+   "pn": "US6386973B1",
+   "title": "Card revelation system"
+  },
+  {
+   "pn": "US20020063389A1",
+   "title": "Card shuffler with sequential card feeding module and method of delivering groups of cards"
+  },
+  {
+   "pn": "US20020068635A1",
+   "title": "System including card game dispensing shoe with barrier and scanner, and enhanced card gaming table, enabling waging by remote bettors"
+  },
+  {
+   "pn": "JP2002165916A",
+   "title": "Card game machine"
+  },
+  {
+   "pn": "US6403908B2",
+   "title": "Automated method and apparatus for playing card sequencing, with optional defect detection"
+  },
+  {
+   "pn": "US6402142B1",
+   "title": "Method for handling of cards in a dealer shoe, and a dealer shoe"
+  },
+  {
+   "pn": "US20020094869A1",
+   "title": "Methods and systems of providing real time on-line casino games"
+  },
+  {
+   "pn": "US20020107072A1",
+   "title": "Centralized gaming system with modifiable remote display terminals"
+  },
+  {
+   "pn": "US20020107067A1",
+   "title": "Slot reel controller as a peripheral device"
+  },
+  {
+   "pn": "US20020113368A1",
+   "title": "Remote controlled multiple mode and multi-game card shuffling device"
+  },
+  {
+   "pn": "US6446864B1",
+   "title": "System and method for managing gaming tables in a gaming facility"
+  },
+  {
+   "pn": "US6454266B1",
+   "title": "Bet withdrawal casino game with wild symbol"
+  },
+  {
+   "pn": "US20020135692A1",
+   "title": "Image reading device and storage medium storing control procedure for image reading device"
+  },
+  {
+   "pn": "US20020142820A1",
+   "title": "System and method for combining playing card values, sight unseen"
+  },
+  {
+   "pn": "US20020155869A1",
+   "title": "Method, apparatus and article for verifying card games, such as playing card distribution"
+  },
+  {
+   "pn": "US20020163125A1",
+   "title": "Device and method for continuously shuffling and monitoring cards for specialty games"
+  },
+  {
+   "pn": "US6490277B1",
+   "title": "Digital cross-connect system employing patch access locking and redundant supply power"
+  },
+  {
+   "pn": "US20020187821A1",
+   "title": "Method, apparatus and article for random sequence generation and playing card distribution"
+  },
+  {
+   "pn": "US20030003997A1",
+   "title": "Intelligent casino management system and method for managing real-time networked interactive gaming systems"
+  },
+  {
+   "pn": "US20030007143A1",
+   "title": "In-situ source metrology instrument and method of use"
+  },
+  {
+   "pn": "US6508709B1",
+   "title": "Virtual distributed multimedia gaming method and system based on actual regulated casino games"
+  },
+  {
+   "pn": "US6514140B1",
+   "title": "System for machine reading and processing information from gaming chips"
+  },
+  {
+   "pn": "AU757636B2",
+   "title": "Inspection of playing cards"
+  },
+  {
+   "pn": "US20030042673A1",
+   "title": "Device and method for forming and delivering hands from randomly arranged decks of playing cards"
+  },
+  {
+   "pn": "US6532297B1",
+   "title": "Gambling chip recognition system"
+  },
+  {
+   "pn": "US20030047870A1",
+   "title": "Card shuffling device"
+  },
+  {
+   "pn": "US20030048476A1",
+   "title": "Image-processing device processing image data by judging a detected and expanded Medium-density field as a non-character edge field"
+  },
+  {
+   "pn": "US20030052449A1",
+   "title": "Device and method for continuously shuffling and monitoring cards"
+  },
+  {
+   "pn": "US20030064798A1",
+   "title": "Method and apparatus for using upstream communication in a card shuffler"
+  },
+  {
+   "pn": "US20030067112A1",
+   "title": "Card shuffling apparatus with integral card delivery"
+  },
+  {
+   "pn": "US20030073498A1",
+   "title": "Card shuffling apparatus with automatic card size calibration"
+  },
+  {
+   "pn": "US20030071413A1",
+   "title": "Card shuffler"
+  },
+  {
+   "pn": "US20030075866A1",
+   "title": "Card shuffler"
+  },
+  {
+   "pn": "US6561897B1",
+   "title": "Casino poker game table that implements play of a casino table poker game"
+  },
+  {
+   "pn": "US6582302B2",
+   "title": "Automated baccarat gaming assembly"
+  },
+  {
+   "pn": "US6581747B1",
+   "title": "Token with an electronic chip and methods for manufacturing the same"
+  },
+  {
+   "pn": "US6585588B2",
+   "title": "Multiple play high card game with insurance bet"
+  },
+  {
+   "pn": "US6585586B1",
+   "title": "Automated baccarat gaming assembly"
+  },
+  {
+   "pn": "US6585856B2",
+   "title": "Method for controlling degree of molding in through-dried tissue products"
+  },
+  {
+   "pn": "US20030151194A1",
+   "title": "Image capturing card shuffler"
+  },
+  {
+   "pn": "US6609710B1",
+   "title": "Device for automatic detection of the number of spots on the top side of a dice for use on a professional basis"
+  },
+  {
+   "pn": "US6612928B1",
+   "title": "Player identification using biometric data in a gaming environment"
+  },
+  {
+   "pn": "US6616535B1",
+   "title": "IC card system for a game machine"
+  },
+  {
+   "pn": "JP2003250950A",
+   "title": "Playing card storage box for distribution"
+  },
+  {
+   "pn": "US6622185B1",
+   "title": "System and method for providing a real-time programmable interface to a general-purpose non-real-time computing system"
+  },
+  {
+   "pn": "US6619662B2",
+   "title": "Wager sensor and system thereof"
+  },
+  {
+   "pn": "US6629019B2",
+   "title": "Activity management system"
+  },
+  {
+   "pn": "US6626757B2",
+   "title": "Poker playing system using real cards and electronic chips"
+  },
+  {
+   "pn": "US6629591B1",
+   "title": "Smart token"
+  },
+  {
+   "pn": "US20030195025A1",
+   "title": "System including card game dispensing shoe and method"
+  },
+  {
+   "pn": "US6637622B1",
+   "title": "Card dispenser apparatus and protective guard therefor"
+  },
+  {
+   "pn": "US6645077B2",
+   "title": "Gaming terminal data repository and information distribution system"
+  },
+  {
+   "pn": "US6645068B1",
+   "title": "Profile-driven network gaming and prize redemption system"
+  },
+  {
+   "pn": "US6652379B2",
+   "title": "Method, apparatus and article for verifying card games, such as blackjack"
+  },
+  {
+   "pn": "US6651985B2",
+   "title": "Automated system for playing live casino table games having tabletop changeable playing card displays and play monitoring security features"
+  },
+  {
+   "pn": "US6658135B1",
+   "title": "Recording device"
+  },
+  {
+   "pn": "US6655690B1",
+   "title": "Method for playing a casino card game"
+  },
+  {
+   "pn": "US6659461B2",
+   "title": "Method of playing a table card game with an electronic multiplier bonus feature and apparatus for playing the game"
+  },
+  {
+   "pn": "US6659875B2",
+   "title": "Identification token"
+  },
+  {
+   "pn": "US6666768B1",
+   "title": "System and method for tracking game of chance proceeds"
+  },
+  {
+   "pn": "US6671358B1",
+   "title": "Method and system for rewarding use of a universal identifier, and/or conducting a financial transaction"
+  },
+  {
+   "pn": "US6676517B2",
+   "title": "System and method of data handling for table games"
+  },
+  {
+   "pn": "US6680843B2",
+   "title": "All-in-one personal computer with tool-less quick-release features for various elements thereof including a reusable thin film transistor monitor"
+  },
+  {
+   "pn": "US20040015423A1",
+   "title": "Method and apparatus for managing performance of multiple games"
+  },
+  {
+   "pn": "US6685567B2",
+   "title": "Process verification"
+  },
+  {
+   "pn": "US6685568B2",
+   "title": "Method, apparatus and article for evaluating card games, such as blackjack"
+  },
+  {
+   "pn": "US6690673B1",
+   "title": "Method and apparatus for a biometric transponder based activity management system"
+  },
+  {
+   "pn": "US6688597B2",
+   "title": "Casino style game of chance apparatus"
+  },
+  {
+   "pn": "US20040036214A1",
+   "title": "Automatic card shuffler"
+  },
+  {
+   "pn": "US6698759B2",
+   "title": "Player banked three card poker and associated games"
+  },
+  {
+   "pn": "US6702290B2",
+   "title": "Spanish match table and related methods of play"
+  },
+  {
+   "pn": "US6702289B1",
+   "title": "Pai Gow poker-type card game of chance using a random number generator with a side bet"
+  },
+  {
+   "pn": "US6709333B1",
+   "title": "Player identification using biometric data in a gaming environment"
+  },
+  {
+   "pn": "US20040067789A1",
+   "title": "Card shuffler with card rank and value reading capability"
+  },
+  {
+   "pn": "US6719634B2",
+   "title": "IC card, terminal device and service management server"
+  },
+  {
+   "pn": "US6726205B1",
+   "title": "Inspection of playing cards"
+  },
+  {
+   "pn": "US6732067B1",
+   "title": "System and adapter card for remote console emulation"
+  },
+  {
+   "pn": "US6733388B2",
+   "title": "Patron and croupier assessment in roulette"
+  },
+  {
+   "pn": "US6733012B2",
+   "title": "Method of playing a card game with multiple wager options"
+  },
+  {
+   "pn": "US20040100026A1",
+   "title": "Blackjack playing card system"
+  },
+  {
+   "pn": "US6747560B2",
+   "title": "System and method of detecting movement of an item"
+  },
+  {
+   "pn": "US6746333B1",
+   "title": "Game system, game machine and game data distribution device, together with computer-usable information for accessing associated data of a game over a network"
+  },
+  {
+   "pn": "US20040116179A1",
+   "title": "Interactive streak game"
+  },
+  {
+   "pn": "US6758757B2",
+   "title": "Method and apparatus for maintaining game state"
+  },
+  {
+   "pn": "US6769693B2",
+   "title": "Method and system for playing a casino game"
+  },
+  {
+   "pn": "US6774782B2",
+   "title": "Radio frequency personnel alerting security system and method"
+  },
+  {
+   "pn": "WO2004067889A1",
+   "title": "Relief fitting and hinge set with relief fitting"
+  },
+  {
+   "pn": "US6789801B2",
+   "title": "Baccarat side wager game"
+  },
+  {
+   "pn": "US6802510B1",
+   "title": "Card game"
+  },
+  {
+   "pn": "US6804763B1",
+   "title": "High performance battery backed ram interface"
+  },
+  {
+   "pn": "US6808173B2",
+   "title": "Blackjack game with side wager on displayed cards"
+  },
+  {
+   "pn": "US20040224777A1",
+   "title": "Card shuffler with reading capability integrated into multiplayer automated gaming table"
+  },
+  {
+   "pn": "US6827282B2",
+   "title": "Identifying card"
+  },
+  {
+   "pn": "US6834251B1",
+   "title": "Methods and devices for identifying, sensing and tracking objects over a surface"
+  },
+  {
+   "pn": "US20040259618A1",
+   "title": "Method, apparatus and article for random sequence generation and playing card distribution"
+  },
+  {
+   "pn": "WO2004112923A1",
+   "title": "System, apparatus and method for automatically tracking a table game"
+  },
+  {
+   "pn": "US6840517B2",
+   "title": "Poker game with bonus payouts"
+  },
+  {
+   "pn": "US6842263B1",
+   "title": "Print system and printer device facilitating reuse of print data"
+  },
+  {
+   "pn": "US6843725B2",
+   "title": "Method and apparatus for monitoring or controlling a gaming machine based on gaming machine location"
+  },
+  {
+   "pn": "US20050012671A1",
+   "title": "Vhf wave receiver antenna housed in a wristband of a portable electronic device"
+  },
+  {
+   "pn": "US6848994B1",
+   "title": "Automated wagering recognition system"
+  },
+  {
+   "pn": "US6848844B2",
+   "title": "Greeting card feeder module for inkjet printing"
+  },
+  {
+   "pn": "US6848616B2",
+   "title": "System and method for selective communication with RFID transponders"
+  },
+  {
+   "pn": "EP1502631A1",
+   "title": "Card deck reader"
+  },
+  {
+   "pn": "US20050035548A1",
+   "title": "Interactive simulated blackjack game with side bet apparatus and in method"
+  },
+  {
+   "pn": "US20050037843A1",
+   "title": "Three-dimensional image display for a gaming apparatus"
+  },
+  {
+   "pn": "US6857961B2",
+   "title": "Method, apparatus and article for evaluating card games, such as blackjack"
+  },
+  {
+   "pn": "US20050040594A1",
+   "title": "Pre-shuffler for a playing card shuffling machine"
+  },
+  {
+   "pn": "US20050051955A1",
+   "title": "Intelligent baccarat shoe"
+  },
+  {
+   "pn": "US20050062227A1",
+   "title": "Intelligent Baccarat shoe"
+  },
+  {
+   "pn": "US20050062228A1",
+   "title": "Device and method for continuously shuffling and monitoring cards"
+  },
+  {
+   "pn": "US6874784B1",
+   "title": "Method for playing a card game"
+  },
+  {
+   "pn": "US6874786B2",
+   "title": "Blackjack game with side wager on displayed cards"
+  },
+  {
+   "pn": "US6877748B1",
+   "title": "Method for playing modified blackjack with poker option"
+  },
+  {
+   "pn": "US6877657B2",
+   "title": "Methods and systems for production of transaction cards"
+  },
+  {
+   "pn": "US20050082750A1",
+   "title": "Round of play counting in playing card shuffling system"
+  },
+  {
+   "pn": "US6893347B1",
+   "title": "Method and apparatus for playing games between the clients of entities at different locations"
+  },
+  {
+   "pn": "US20050104290A1",
+   "title": "Multiple mode card shuffler and card reading device"
+  },
+  {
+   "pn": "US20050113166A1",
+   "title": "Discard rack with card reader for playing cards"
+  },
+  {
+   "pn": "US20050113171A1",
+   "title": "Games with wireless communications capabilities"
+  },
+  {
+   "pn": "US20050110210A1",
+   "title": "Method, apparatus and article for computational sequence generation and playing card distribution"
+  },
+  {
+   "pn": "US6899628B2",
+   "title": "System and method for providing game event management to a user of a gaming application"
+  },
+  {
+   "pn": "US6902167B2",
+   "title": "Method and apparatus for playing blackjack with a 3- or 5-card numerical side wager (“21+3/5 numerical”)"
+  },
+  {
+   "pn": "US6905121B1",
+   "title": "Apparatus and method for selectively permitting and restricting play in a card game"
+  },
+  {
+   "pn": "US20050137005A1",
+   "title": "Systems, methods, and devices for monitoring card games, such as Baccarat"
+  },
+  {
+   "pn": "US20050140090A1",
+   "title": "Card shuffler with jam recovery and display"
+  },
+  {
+   "pn": "US20050148391A1",
+   "title": "Poker dealing device incorporated with digital recorder system"
+  },
+  {
+   "pn": "US20050164759A1",
+   "title": "Electronic gaming machine with architecture supporting a virtual dealer and virtual cards"
+  },
+  {
+   "pn": "JP2005198668A",
+   "title": "Card shuffling apparatus"
+  },
+  {
+   "pn": "US20050164761A1",
+   "title": "Poker game managing method"
+  },
+  {
+   "pn": "US6923446B2",
+   "title": "Wagering game with table bonus"
+  },
+  {
+   "pn": "US20050192092A1",
+   "title": "Decoupling of the graphical presentation of a game from the presentation logic"
+  },
+  {
+   "pn": "US6938900B2",
+   "title": "Method of playing a poker-type wagering game with multiple betting options"
+  },
+  {
+   "pn": "US6941180B1",
+   "title": "Audio cassette emulator"
+  },
+  {
+   "pn": "US6950948B2",
+   "title": "Verifiable, secret shuffles of encrypted data, such as elgamal encrypted data for secure multi-authority elections"
+  },
+  {
+   "pn": "US6957746B2",
+   "title": "Apparatuses and methods for dispensing magnetic cards, integrated circuit cards, and other similar items"
+  },
+  {
+   "pn": "US6960134B2",
+   "title": "Alternative bonus games associated with slot machine"
+  },
+  {
+   "pn": "US6959935B2",
+   "title": "Steering triangle"
+  },
+  {
+   "pn": "US20050242500A1",
+   "title": "Unique sensing system and method for reading playing cards"
+  },
+  {
+   "pn": "US20050272501A1",
+   "title": "Automated game monitoring"
+  },
+  {
+   "pn": "US20050277463A1",
+   "title": "Method and system for monitoring and directing poker play in a casino"
+  },
+  {
+   "pn": "US20050288083A1",
+   "title": "Distributed intelligent data collection system for casino table games"
+  },
+  {
+   "pn": "US20050288086A1",
+   "title": "Hand count methods and systems for casino table games"
+  },
+  {
+   "pn": "US6986514B2",
+   "title": "Poker game played against multiple dealer hands"
+  },
+  {
+   "pn": "US6988516B2",
+   "title": "Device for driving and guiding a rapier of a weaving machine"
+  },
+  {
+   "pn": "US20060027970A1",
+   "title": "Gaming equipment for table games using playing cards and tokens, in particular for black jack"
+  },
+  {
+   "pn": "US20060033270A1",
+   "title": "Playing card dealing shoe with automated internal card feeding and card reading"
+  },
+  {
+   "pn": "US20060046853A1",
+   "title": "Off-site casino play"
+  },
+  {
+   "pn": "WO2006031472A2",
+   "title": "Magnetic jam detection in a card shuffler"
+  },
+  {
+   "pn": "US20060063577A1",
+   "title": "System for monitoring the game of baccarat"
+  },
+  {
+   "pn": "US7020307B2",
+   "title": "Rock fragmentation analysis system"
+  },
+  {
+   "pn": "US7028598B2",
+   "title": "Apparatus for longitudinally perforating a web of paper in a rotary printing press"
+  },
+  {
+   "pn": "US7046458B2",
+   "title": "Fisheye lens and imaging device using it"
+  },
+  {
+   "pn": "US7046764B1",
+   "title": "X-ray detector having an accelerometer"
+  },
+  {
+   "pn": "US7048629B2",
+   "title": "Automated system for playing casino games having changeable displays and play monitoring security features"
+  },
+  {
+   "pn": "US7068822B2",
+   "title": "System and method for sending a packet with position address and line scan data over an interface cable"
+  },
+  {
+   "pn": "US7084769B2",
+   "title": "Intelligent station using multiple RF antennae and inventory control system and method incorporating same"
+  },
+  {
+   "pn": "US7089420B1",
+   "title": "Authentication method and system"
+  },
+  {
+   "pn": "US20060183540A1",
+   "title": "Casino table gaming system with round counting system"
+  },
+  {
+   "pn": "US20060181022A1",
+   "title": "Playing card shuffler with differential hand count capability"
+  },
+  {
+   "pn": "US20060189381A1",
+   "title": "Collusion detection and control"
+  },
+  {
+   "pn": "USD527900S1",
+   "title": "Case for cards and card packs"
+  },
+  {
+   "pn": "US7106201B2",
+   "title": "Communication devices, remote intelligent communication devices, electronic communication devices, methods of forming remote intelligent communication devices and methods of forming a radio frequency identification device"
+  },
+  {
+   "pn": "US20060205508A1",
+   "title": "On-line table gaming with physical game objects"
+  },
+  {
+   "pn": "US7113094B2",
+   "title": "Applications for radio frequency identification systems"
+  },
+  {
+   "pn": "US7114718B2",
+   "title": "Smart table card hand identification method and apparatus"
+  },
+  {
+   "pn": "US20060220313A1",
+   "title": "Automatic card shuffler"
+  },
+  {
+   "pn": "EP1713026A1",
+   "title": "Game card"
+  },
+  {
+   "pn": "US7128652B1",
+   "title": "System, method, and article of manufacture for gaming from an off-site location"
+  },
+  {
+   "pn": "US20060252554A1",
+   "title": "Gaming object position analysis and tracking"
+  },
+  {
+   "pn": "US20060252521A1",
+   "title": "Table game tracking"
+  },
+  {
+   "pn": "US7139108B2",
+   "title": "Single automatic document feeder sensor for media leading edge and top cover being opened detection"
+  },
+  {
+   "pn": "US7140614B2",
+   "title": "Poker game with required dealer discard"
+  },
+  {
+   "pn": "US20060281534A1",
+   "title": "Card shuffling apparatus with automatic card size calibration during shuffling"
+  },
+  {
+   "pn": "CN2848303Y",
+   "title": "Fully automatic poker shuffling and sending out machine"
+  },
+  {
+   "pn": "CA2612138A1",
+   "title": "Manual dealing shoe with card feed limiter"
+  },
+  {
+   "pn": "US20070001395A1",
+   "title": "Card scrambling device"
+  },
+  {
+   "pn": "US7162035B1",
+   "title": "Authentication method and system"
+  },
+  {
+   "pn": "US20070006708A1",
+   "title": "Gaming device which dynamically modifies background music based on play session events"
+  },
+  {
+   "pn": "US20070015583A1",
+   "title": "Remote gaming with live table games"
+  },
+  {
+   "pn": "US7165769B2",
+   "title": "Systems and methods for card games that simulate non-card casino table games"
+  },
+  {
+   "pn": "US7165770B2",
+   "title": "Poker game with dealer disqualifying hand"
+  },
+  {
+   "pn": "US20070018389A1",
+   "title": "Card reading system employing CMOS reader"
+  },
+  {
+   "pn": "US7175522B2",
+   "title": "Combination wagering game"
+  },
+  {
+   "pn": "US20070045959A1",
+   "title": "Gaming table having an inductive interface and/or a point optical encoder"
+  },
+  {
+   "pn": "US7186181B2",
+   "title": "Wide area program distribution and game information communication system"
+  },
+  {
+   "pn": "US20070057469A1",
+   "title": "Gaming table activity sensing and communication matrix"
+  },
+  {
+   "pn": "US20070066387A1",
+   "title": "Multi-player gaming machine"
+  },
+  {
+   "pn": "US20070069462A1",
+   "title": "Card shuffler with card rank and value reading capability using CMOS sensor"
+  },
+  {
+   "pn": "US20070072677A1",
+   "title": "Systems and methods for gaming from an off-site location"
+  },
+  {
+   "pn": "US7201656B2",
+   "title": "Method and apparatus for simulating games of chance with the use of a set of cards, including a wildcard, to replace use of dice"
+  },
+  {
+   "pn": "US7202888B2",
+   "title": "Electronic imaging device resolution enhancement"
+  },
+  {
+   "pn": "US7203841B2",
+   "title": "Encryption in a secure computerized gaming system"
+  },
+  {
+   "pn": "US20070102879A1",
+   "title": "Shuffler with shuffling completion indicator"
+  },
+  {
+   "pn": "US20070111773A1",
+   "title": "Automated tracking of playing cards"
+  },
+  {
+   "pn": "US7222855B2",
+   "title": "Poker blackjack game"
+  },
+  {
+   "pn": "US7222852B2",
+   "title": "Method, apparatus and article employing multiple machine-readable indicia on playing cards"
+  },
+  {
+   "pn": "US7231812B1",
+   "title": "Conduit breach location detector"
+  },
+  {
+   "pn": "US7237969B2",
+   "title": "Dual output tray"
+  },
+  {
+   "pn": "US7243148B2",
+   "title": "System and method for network vulnerability detection and reporting"
+  },
+  {
+   "pn": "US7243698B2",
+   "title": "Pleated shade with sewn in pleats"
+  },
+  {
+   "pn": "US7246799B2",
+   "title": "Method of playing a poker-type wagering game with multiple betting options"
+  },
+  {
+   "pn": "US20070184905A1",
+   "title": "Universal game server"
+  },
+  {
+   "pn": "US7257630B2",
+   "title": "System and method for network vulnerability detection and reporting"
+  },
+  {
+   "pn": "US20070197294A1",
+   "title": "Communications interface for a gaming machine"
+  },
+  {
+   "pn": "US20070202941A1",
+   "title": "Internet remote game server"
+  },
+  {
+   "pn": "US7264243B2",
+   "title": "Six-card poker game"
+  },
+  {
+   "pn": "US7264241B2",
+   "title": "Intelligent baccarat shoe"
+  },
+  {
+   "pn": "US20070225055A1",
+   "title": "Playing card identification system & method"
+  },
+  {
+   "pn": "US20070222147A1",
+   "title": "Card shuffler with gravity feed system for playing cards"
+  },
+  {
+   "pn": "US7277570B2",
+   "title": "Method and apparatus for witness card statistical analysis using image processing techniques"
+  },
+  {
+   "pn": "US20070233567A1",
+   "title": "System and Method for Controlled Dispensing and Marketing of Potable Liquids"
+  },
+  {
+   "pn": "US7278923B2",
+   "title": "Smart discard rack for playing cards"
+  },
+  {
+   "pn": "US20070238506A1",
+   "title": "Method and apparatus for card printing"
+  },
+  {
+   "pn": "US20070259709A1",
+   "title": "System gaming"
+  },
+  {
+   "pn": "US7294056B2",
+   "title": "Enhanced gaming system"
+  },
+  {
+   "pn": "US7297062B2",
+   "title": "Modular entertainment and gaming systems configured to consume and provide network services"
+  },
+  {
+   "pn": "US7303473B2",
+   "title": "Network gaming system"
+  },
+  {
+   "pn": "US20070278739A1",
+   "title": "Card weight for gravity feed input for playing card shuffler"
+  },
+  {
+   "pn": "CN200987893Y",
+   "title": "An automatic shuffling and dealing machine"
+  },
+  {
+   "pn": "US20070287534A1",
+   "title": "Systems, methods and articles to facilitate playing card games"
+  },
+  {
+   "pn": "US7309065B2",
+   "title": "Interactive simulated baccarat side bet apparatus and method"
+  },
+  {
+   "pn": "US20080004107A1",
+   "title": "Detecting and preventing bots and cheating in online gaming"
+  },
+  {
+   "pn": "US7316609B2",
+   "title": "Reveal-hide-pick-reveal video wagering game feature"
+  },
+  {
+   "pn": "US20080006998A1",
+   "title": "Card handling devices and methods of using the same"
+  },
+  {
+   "pn": "WO2008006023A2",
+   "title": "Device for sorting playing cards and method of use"
+  },
+  {
+   "pn": "WO2008005286A2",
+   "title": "Card shuffler with adjacent card infeed and card output compartments"
+  },
+  {
+   "pn": "US20080022415A1",
+   "title": "Authority limit management method"
+  },
+  {
+   "pn": "US20080039192A1",
+   "title": "System and method for personal wagering"
+  },
+  {
+   "pn": "US20080039208A1",
+   "title": "Information updating management in a gaming system"
+  },
+  {
+   "pn": "CN101127131A",
+   "title": "Mobile type card-scanning device and ground type card-scanning device"
+  },
+  {
+   "pn": "US7338362B1",
+   "title": "Card game"
+  },
+  {
+   "pn": "USD566784S1",
+   "title": "Playing card holder"
+  },
+  {
+   "pn": "US7360094B2",
+   "title": "Verifiable secret shuffles and their application to electronic voting"
+  },
+  {
+   "pn": "US7357321B2",
+   "title": "Card stack reader, card thereof, card case, method for manufacturing card, game machine using the same, computer-readable storage medium on which game program is recorded"
+  },
+  {
+   "pn": "US20080096656A1",
+   "title": "Game development architecture that decouples the game logic from the graphics logic"
+  },
+  {
+   "pn": "US7367565B2",
+   "title": "Balance plate intelligent game apparatus"
+  },
+  {
+   "pn": "US7367563B2",
+   "title": "Interactive simulated stud poker apparatus and method"
+  },
+  {
+   "pn": "US7367884B2",
+   "title": "Photoelectric gaming token sensing apparatus with flush mounted gaming token supporter"
+  },
+  {
+   "pn": "US20080113783A1",
+   "title": "Casino table game monitoring system"
+  },
+  {
+   "pn": "US20080113700A1",
+   "title": "Methods and apparatuses for an automatic card handling device and communication networks including same"
+  },
+  {
+   "pn": "US20080111300A1",
+   "title": "Casino card shoes, systems, and methods for a no peek feature"
+  },
+  {
+   "pn": "US20080136108A1",
+   "title": "Modular gaming table"
+  },
+  {
+   "pn": "US7387300B2",
+   "title": "Player-banked four card poker game"
+  },
+  {
+   "pn": "US20080143048A1",
+   "title": "Card shooter apparatus"
+  },
+  {
+   "pn": "US7389990B2",
+   "title": "Method of playing a card game involving a dealer"
+  },
+  {
+   "pn": "US7399226B2",
+   "title": "Matching symbol game associated with slot machine"
+  },
+  {
+   "pn": "US20080176627A1",
+   "title": "Methods and apparatus for remote gaming"
+  },
+  {
+   "pn": "WO2008091809A2",
+   "title": "Method and system for tracking card play"
+  },
+  {
+   "pn": "US7407438B2",
+   "title": "Modular dealing shoe for casino table card games"
+  },
+  {
+   "pn": "US20080234046A1",
+   "title": "Centralized licensing services"
+  },
+  {
+   "pn": "US20080234047A1",
+   "title": "Wager game license management in a game table"
+  },
+  {
+   "pn": "US20080248875A1",
+   "title": "Data Warehouse for Distributed Gaming Systems"
+  },
+  {
+   "pn": "US7436957B1",
+   "title": "Audio cassette emulator with cryptographic media distribution control"
+  },
+  {
+   "pn": "JP2008246061A",
+   "title": "System for processing fraudulent putout of token, method for processing fraudulent putout of token and game machine"
+  },
+  {
+   "pn": "CN201139926Y",
+   "title": "Full-automatic shuffling and dealing machine"
+  },
+  {
+   "pn": "US7448626B2",
+   "title": "Systems, methods and articles to facilitate playing card games"
+  },
+  {
+   "pn": "US20080284096A1",
+   "title": "Apparatus and method for automatically shuffling cards"
+  },
+  {
+   "pn": "US7458582B2",
+   "title": "6-5-4 casino table poker game"
+  },
+  {
+   "pn": "US20080303210A1",
+   "title": "Apparatus, system, method, and computer-readable medium for casino card handling with multiple hand recall feature"
+  },
+  {
+   "pn": "US7464932B2",
+   "title": "Shuffler device for game pieces"
+  },
+  {
+   "pn": "US7464934B2",
+   "title": "Method of playing game"
+  },
+  {
+   "pn": "US20080315517A1",
+   "title": "Card shuffling device and method"
+  },
+  {
+   "pn": "US7472906B2",
+   "title": "Automatic card shuffler and dealer"
+  },
+  {
+   "pn": "US7478813B1",
+   "title": "Device for holding and viewing playing cards"
+  },
+  {
+   "pn": "US20090048026A1",
+   "title": "Smart card holder for automated gaming system and gaming cards"
+  },
+  {
+   "pn": "US7500672B2",
+   "title": "Automatic shuffling and dealing machine"
+  },
+  {
+   "pn": "US20090072477A1",
+   "title": "Automatic card shuffler"
+  },
+  {
+   "pn": "US7506874B2",
+   "title": "Blackjack game with press wager"
+  },
+  {
+   "pn": "US7510194B2",
+   "title": "Playing cards with separable components"
+  },
+  {
+   "pn": "US7510478B2",
+   "title": "Gaming apparatus software employing a script file"
+  },
+  {
+   "pn": "US7510186B2",
+   "title": "Systems, methods and articles to facilitate delivery of playing cards"
+  },
+  {
+   "pn": "US7510190B2",
+   "title": "High-low poker wagering games"
+  },
+  {
+   "pn": "US7513437B2",
+   "title": "Security marking and security mark"
+  },
+  {
+   "pn": "US7515718B2",
+   "title": "Secured virtual network in a gaming environment"
+  },
+  {
+   "pn": "US20090100409A1",
+   "title": "Game Design Tool"
+  },
+  {
+   "pn": "US20090104963A1",
+   "title": "Laser lot generator"
+  },
+  {
+   "pn": "US7525510B2",
+   "title": "Display and method of operation"
+  },
+  {
+   "pn": "US7523937B2",
+   "title": "Device for use in playing card handling system"
+  },
+  {
+   "pn": "US20090121429A1",
+   "title": "Card delivery shoe and methods of fabricating the card delivery shoe"
+  },
+  {
+   "pn": "WO2009067758A1",
+   "title": "Shuffling apparatus"
+  },
+  {
+   "pn": "US20090140492A1",
+   "title": "Card reading shoe with card stop feature and systems utilizing the same"
+  },
+  {
+   "pn": "US7549643B2",
+   "title": "Playing card system"
+  },
+  {
+   "pn": "US7554753B2",
+   "title": "Fish-eye lens and imaging device"
+  },
+  {
+   "pn": "US20090166970A1",
+   "title": "Card Shuffler and dealer"
+  },
+  {
+   "pn": "US20090176547A1",
+   "title": "Card Game Interface"
+  },
+  {
+   "pn": "US20090179378A1",
+   "title": "Card game with counting"
+  },
+  {
+   "pn": "US20090186676A1",
+   "title": "Game with interim betting"
+  },
+  {
+   "pn": "US20090189346A1",
+   "title": "Swivel mounted card handing device"
+  },
+  {
+   "pn": "US20090191933A1",
+   "title": "Table with sensors and smart card holder for automated gaming system and gaming cards"
+  },
+  {
+   "pn": "US20090197662A1",
+   "title": "Method and apparatus for providing an instant lottery game and a supplemental game"
+  },
+  {
+   "pn": "US20090194988A1",
+   "title": "Method and apparatus for providing a scratch-off lottery game"
+  },
+  {
+   "pn": "US7578506B2",
+   "title": "Three card blackjack"
+  },
+  {
+   "pn": "US7584966B2",
+   "title": "Four card poker and associated games"
+  },
+  {
+   "pn": "US20090227360A1",
+   "title": "Resequencing and validation of playing instruments"
+  },
+  {
+   "pn": "US20090227318A1",
+   "title": "Method and apparatus for providing an instant lottery game with an ordered assortment"
+  },
+  {
+   "pn": "US20090224476A1",
+   "title": "Card reading shoe with inventory correction feature and methods of correcting inventory"
+  },
+  {
+   "pn": "US7591728B2",
+   "title": "Online gaming system configured for remote user interaction"
+  },
+  {
+   "pn": "US20090250873A1",
+   "title": "Method for playing a game similar to craps"
+  },
+  {
+   "pn": "US20090253478A1",
+   "title": "Group session play"
+  },
+  {
+   "pn": "US20090253503A1",
+   "title": "Electronic game system with player-controllable security for display images"
+  },
+  {
+   "pn": "US20090267296A1",
+   "title": "Automatic Shuffling Machine"
+  },
+  {
+   "pn": "US20090283969A1",
+   "title": "Automatic poker shuffling machine"
+  },
+  {
+   "pn": "US20090298577A1",
+   "title": "Wager gaming network with wireless hotspots"
+  },
+  {
+   "pn": "US20090302537A1",
+   "title": "Shuffling machine with a detaching assembly for card input and output"
+  },
+  {
+   "pn": "US20090302535A1",
+   "title": "Multiple-inlet shuffling machine"
+  },
+  {
+   "pn": "US20090312093A1",
+   "title": "Method and apparatus for authenticating data relating to usage of a gaming device"
+  },
+  {
+   "pn": "CN100571826C",
+   "title": "The Multi Role Aircraft electric installation that automatically shuffling playing cards is dealt out the cards"
+  },
+  {
+   "pn": "US20090314188A1",
+   "title": "Flush mounting for card shuffler"
+  },
+  {
+   "pn": "WO2010001032A1",
+   "title": "Textile complex, communicating panel and method of displaying the textile complex"
+  },
+  {
+   "pn": "US7644923B1",
+   "title": "Automatic card shuffler with dynamic de-doubler"
+  },
+  {
+   "pn": "US20100013152A1",
+   "title": "Ergonomic Card Delivery Shoe"
+  },
+  {
+   "pn": "US20100038849A1",
+   "title": "Intelligent automatic shoe and cartridge"
+  },
+  {
+   "pn": "US7666090B2",
+   "title": "Method of leasing a gaming machine for a percentage of a net win amount"
+  },
+  {
+   "pn": "US20100048304A1",
+   "title": "Network interface, gaming system and gaming device"
+  },
+  {
+   "pn": "US7669853B2",
+   "title": "Card shuffling machine"
+  },
+  {
+   "pn": "US20100069155A1",
+   "title": "Interactive gaming system via a global network and methods thereof"
+  },
+  {
+   "pn": "WO2010055328A1",
+   "title": "Dealing apparatus and gaming system"
+  },
+  {
+   "pn": "CN1771077B",
+   "title": "Image Capture Shuffler"
+  },
+  {
+   "pn": "US7740244B2",
+   "title": "Card cartridge for a shuffling machine"
+  },
+  {
+   "pn": "US7744452B2",
+   "title": "Concurrent gaming apparatus and method"
+  },
+  {
+   "pn": "US20100178987A1",
+   "title": "Sourcing of electronic wagering games accessed through unaffiliated hosts"
+  },
+  {
+   "pn": "US7758425B2",
+   "title": "Virtual card gaming system"
+  },
+  {
+   "pn": "US7762554B2",
+   "title": "Card output device for shuffling machine"
+  },
+  {
+   "pn": "US7769853B2",
+   "title": "Method for automatic discovery of a transaction gateway daemon of specified type"
+  },
+  {
+   "pn": "US7766333B1",
+   "title": "Method and apparatus for shuffling and ordering playing cards"
+  },
+  {
+   "pn": "US7780529B2",
+   "title": "System, method and interface for monitoring player game play in real time"
+  },
+  {
+   "pn": "US20100234110A1",
+   "title": "Remote Internet Access to Certain Gaming Operations"
+  },
+  {
+   "pn": "US20100240440A1",
+   "title": "Secure Provisioning of Random Numbers to Remote Clients"
+  },
+  {
+   "pn": "US7804982B2",
+   "title": "Systems and methods for managing and detecting fraud in image databases used with identification documents"
+  },
+  {
+   "pn": "US20100244382A1",
+   "title": "Automated house way indicator and commission indicator"
+  },
+  {
+   "pn": "US20100252992A1",
+   "title": "Playing card shuffler"
+  },
+  {
+   "pn": "US20100255899A1",
+   "title": "Methods and apparatus for providing for disposition of promotional offers in a wagering environment"
+  },
+  {
+   "pn": "US7846020B2",
+   "title": "Problem gambling detection in tabletop games"
+  },
+  {
+   "pn": "US20100311493A1",
+   "title": "Interprocess communication regarding movement of game devices"
+  },
+  {
+   "pn": "US20100311494A1",
+   "title": "Amusement device including means for processing electronic data in play of a game of chance"
+  },
+  {
+   "pn": "US20110012303A1",
+   "title": "Shuffler for playing cards"
+  },
+  {
+   "pn": "US20110024981A1",
+   "title": "Automatic playing card dispensing system"
+  },
+  {
+   "pn": "US7890365B2",
+   "title": "Method of leasing a gaming machine for a flat fee amount"
+  },
+  {
+   "pn": "US20110052049A1",
+   "title": "Apparatus, method and article for evaluating a stack of objects in an image"
+  },
+  {
+   "pn": "US7900923B2",
+   "title": "Apparatus and method for automatically shuffling cards"
+  },
+  {
+   "pn": "US7908169B2",
+   "title": "Method of leasing a gaming machine for a percentage of a total coin-in amount"
+  },
+  {
+   "pn": "US20110062662A1",
+   "title": "Card issuing device"
+  },
+  {
+   "pn": "US20110078096A1",
+   "title": "Cut card advertising"
+  },
+  {
+   "pn": "US20110105208A1",
+   "title": "Managed On-Line Poker Tournaments"
+  },
+  {
+   "pn": "US20110109042A1",
+   "title": "Automatic system and methods for accurate card handling"
+  },
+  {
+   "pn": "US20110130190A1",
+   "title": "Authentication of Game Results"
+  },
+  {
+   "pn": "US20110130185A1",
+   "title": "System and method for card shoe security at a table game"
+  },
+  {
+   "pn": "US20110159953A1",
+   "title": "Network access device and method to run a game application"
+  },
+  {
+   "pn": "US20110172008A1",
+   "title": "Verifying a gaming device is in communications with a gaming server by passing an indicator between the gaming device and a verification device"
+  },
+  {
+   "pn": "US20110183748A1",
+   "title": "Wagering game with encryption and authentication"
+  },
+  {
+   "pn": "US7995196B1",
+   "title": "Authentication method and system"
+  },
+  {
+   "pn": "US20110230268A1",
+   "title": "Communication methods for networked gaming systems"
+  },
+  {
+   "pn": "US20110269529A1",
+   "title": "Systems, Apparatus and Methods for Providing Gaming Applications"
+  },
+  {
+   "pn": "US8057302B2",
+   "title": "Modular gaming machine and security system"
+  },
+  {
+   "pn": "US8062134B2",
+   "title": "Browser manager for a networked gaming system and method"
+  },
+  {
+   "pn": "US20110287829A1",
+   "title": "System and method for providing off-site online based gaming"
+  },
+  {
+   "pn": "CN101783011B",
+   "title": "Distortion correction method of fish eye lens"
+  },
+  {
+   "pn": "US8092307B2",
+   "title": "Network gaming system"
+  },
+  {
+   "pn": "US20120015725A1",
+   "title": "Embedding of games into third party websites"
+  },
+  {
+   "pn": "US20120015743A1",
+   "title": "Mobile device interface for online games"
+  },
+  {
+   "pn": "US20120021835A1",
+   "title": "Systems and methods for server based video gaming"
+  },
+  {
+   "pn": "US20120062745A1",
+   "title": "Lane departure sensing method and apparatus using images that surround a vehicle"
+  },
+  {
+   "pn": "US20120091656A1",
+   "title": "Card handling systems, devices for use in card handling systems and related methods"
+  },
+  {
+   "pn": "US20120095982A1",
+   "title": "Digital Media Recognition Apparatus and Methods"
+  },
+  {
+   "pn": "US8171567B1",
+   "title": "Authentication method and system"
+  },
+  {
+   "pn": "EP1575261B1",
+   "title": "Document collection manipulation"
+  },
+  {
+   "pn": "US8251293B2",
+   "title": "Card processing apparatus with liquid drain"
+  },
+  {
+   "pn": "US20120242782A1",
+   "title": "Image capture device and image processing method"
+  },
+  {
+   "pn": "US8287347B2",
+   "title": "Method, apparatus and system for egregious error mitigation"
+  },
+  {
+   "pn": "US8287386B2",
+   "title": "Electrical transmission among interconnected gaming systems"
+  },
+  {
+   "pn": "US8319666B2",
+   "title": "Optical image monitoring system and method for vehicles"
+  },
+  {
+   "pn": "US20120306152A1",
+   "title": "Intelligent table game system"
+  },
+  {
+   "pn": "US8342529B2",
+   "title": "Automated house way indicator and activator"
+  },
+  {
+   "pn": "US8342526B1",
+   "title": "Card shuffler"
+  },
+  {
+   "pn": "US20130020761A1",
+   "title": "Card shuffling apparatuses and related methods"
+  },
+  {
+   "pn": "CZ24952U1",
+   "title": "Device for mixing playing cards"
+  },
+  {
+   "pn": "US20130132306A1",
+   "title": "Game system, and a storage medium storing a computer program and server apparatus therefor"
+  },
+  {
+   "pn": "CN202983149U",
+   "title": "Automatic shuffling machine"
+  },
+  {
+   "pn": "US8475252B2",
+   "title": "Multi-player games with individual player decks"
+  },
+  {
+   "pn": "US8485527B2",
+   "title": "Card shuffler"
+  },
+  {
+   "pn": "US8498444B2",
+   "title": "Blob representation in video processing"
+  },
+  {
+   "pn": "US8602416B2",
+   "title": "Card shuffling device and method"
+  },
+  {
+   "pn": "US20130337922A1",
+   "title": "Playing card creation for wagering devices"
+  },
+  {
+   "pn": "US20140027979A1",
+   "title": "Batch card shuffling apparatuses including multi card storage compartments, and related methods"
+  },
+  {
+   "pn": "US8695978B1",
+   "title": "Shuffling machine"
+  },
+  {
+   "pn": "US8702100B2",
+   "title": "Playing card delivery systems for games with multiple dealing rounds"
+  },
+  {
+   "pn": "US20140145399A1",
+   "title": "Card-handling devices and systems"
+  },
+  {
+   "pn": "US8758111B2",
+   "title": "Game of chance systems and methods"
+  },
+  {
+   "pn": "US20140175724A1",
+   "title": "Chopping aid device"
+  },
+  {
+   "pn": "US8919775B2",
+   "title": "System for billing usage of an automatic card handling device"
+  },
+  {
+   "pn": "US20150069699A1",
+   "title": "Playing card imaging technology with through-the-card viewing technology"
+  },
+  {
+   "pn": "US9474957B2",
+   "title": "Playing card handling devices, systems, and methods for verifying sets of cards"
+  },
+  {
+   "pn": "US9504905B2",
+   "title": "Card shuffling device and calibration method"
+  },
+  {
+   "pn": "US9511274B2",
+   "title": "Methods for automatically generating a card deck library and master images for a deck of cards, and a related card processing apparatus"
+  },
+  {
+   "pn": "US9566501B2",
+   "title": "Hand-forming card shuffling apparatuses including multi-card storage compartments, and related methods"
+  },
+  {
+   "pn": "US20170157499A1",
+   "title": "Card handling devices and related assemblies and components"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US12272207B2",
+   "title": "Systems and methods for slot machine game development utilizing artificial intelligence game performance data analytics systems"
+  }
+ ],
+ "events": [
+  {
+   "date": "2001-09-28",
+   "type": "external-priority",
+   "title": "Priority claimed from US09/967,502"
+  },
+  {
+   "date": "2002-09-27",
+   "type": "external-priority",
+   "title": "Priority claimed from US10/261,166"
+  },
+  {
+   "date": "2003-07-17",
+   "type": "external-priority",
+   "title": "Priority claimed from US10/623,223"
+  },
+  {
+   "date": "2015-12-28",
+   "type": "priority",
+   "title": "Priority to US14/980,381"
+  },
+  {
+   "date": "2015-12-28",
+   "type": "filed",
+   "title": "Application filed by Bally Gaming Inc"
+  },
+  {
+   "date": "2016-04-21",
+   "type": "publication",
+   "title": "Publication of US20160107071A1"
+  },
+  {
+   "date": "2016-04-28",
+   "type": "reassignment",
+   "title": "Assigned to BALLY GAMING, INC."
+  },
+  {
+   "date": "2016-04-28",
+   "type": "reassignment",
+   "title": "Assigned to SHUFFLE MASTER, INC."
+  },
+  {
+   "date": "2016-04-28",
+   "type": "reassignment",
+   "title": "Assigned to SHFL ENTERTAINMENT, INC."
+  },
+  {
+   "date": "2017-12-15",
+   "type": "reassignment",
+   "title": "Assigned to DEUTSCHE BANK TRUST COMPANY AMERICAS, AS COLLATERAL AGENT"
+  },
+  {
+   "date": "2018-04-11",
+   "type": "reassignment",
+   "title": "Assigned to DEUTSCHE BANK TRUST COMPANY AMERICAS, AS COLLATERAL AGENT"
+  },
+  {
+   "date": "2018-06-25",
+   "type": "priority",
+   "title": "Priority to US16/017,864"
+  },
+  {
+   "date": "2018-06-26",
+   "type": "publication",
+   "title": "Publication of US10004976B2"
+  },
+  {
+   "date": "2018-06-26",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2020-01-18",
+   "type": "reassignment",
+   "title": "Assigned to SG GAMING, INC."
+  },
+  {
+   "date": "2022-04-22",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A."
+  },
+  {
+   "date": "2022-07-19",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  },
+  {
+   "date": "2023-03-21",
+   "type": "reassignment",
+   "title": "Assigned to SG GAMING, INC."
+  },
+  {
+   "date": "2025-05-23",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A., AS COLLATERAL AGENT"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}

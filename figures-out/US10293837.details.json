@@ -1,0 +1,324 @@
+{
+ "number": "US10293837",
+ "title": "Multi-passenger ride vehicle",
+ "inventors": [
+  "Ross Alan Osterman",
+  "Justin Michael Schwartz"
+ ],
+ "assignee_original": [
+  "Universal City Studios LLC",
+  "Disney Enterprises, Inc.",
+  "Waymo Llc",
+  "バトルカート ヨーロッパ",
+  "Mack Rides Gmbh & Co Kg",
+  "Disney Enterprises, Inc.",
+  "Disney Enterprises, Inc.",
+  "Disney Enterprises, Inc.",
+  "Universal City Studios Llc",
+  "Ford Global Technologies, Llc",
+  "Jntvr Llc",
+  "Toyota Research Institute, Inc.",
+  "Disney Enterprises, Inc.",
+  "Disney Enterprises, Inc.",
+  "ソニー株式会社",
+  "Disney Enterprises, Inc.",
+  "St Engineering Land Systems Ltd.",
+  "Universal City Studios Llc",
+  "Qualcomm Incorporated",
+  "比亚迪股份有限公司",
+  "Disney Enterprises, Inc.",
+  "Audi Ag",
+  "양동헌",
+  "Disney Enterprises, Inc.",
+  "Universal City Studios Llc",
+  "Universal City Studios Llc",
+  "Universal City Studios Llc",
+  "Mack Rides Gmbh & Co. Kg",
+  "Universal City Studios Llc",
+  "上海彩虹鱼深海装备科技有限公司",
+  "Disney Enterprises, Inc.",
+  "Disney Enterprises, Inc.",
+  "诸暨市迅翔云科技有限公司",
+  "(주)이노시뮬레이션",
+  "Disney Enterprises, Inc.",
+  "Wipro Limited",
+  "Universal City Studios Llc",
+  "Disney Enterprises, Inc.",
+  "Rovi Guides, Inc.",
+  "Waymo Llc",
+  "网易（杭州）网络有限公司",
+  "Rovi Guides, Inc.",
+  "Rovi Guides, Inc.",
+  "Universal City Studios Llc",
+  "Adeia Guides Inc.",
+  "芜湖职业技术学院",
+  "Michel Papineau",
+  "Here Global B.V.",
+  "Universal City Studios Llc",
+  "Disney Enterprises, Inc.",
+  "Rozenblum Benny",
+  "Disney Enterprises, Inc.",
+  "Disney Enterprises, Inc.",
+  "Universal City Studios Llc",
+  "Universal City Studios Llc",
+  "Disney Enterprises, Inc.",
+  "Universal City Studios Llc",
+  "Universal City Studios Llc",
+  "Disney Enterprises, Inc.",
+  "腾讯科技（深圳）有限公司",
+  "アメリカン テレフォン アンド テレグラフ カムパニー",
+  "Ryosei Denso Kk",
+  "Suzuka Saakitsuto Rand:Kk",
+  "Mitsui Miike Mach Co Ltd",
+  "김구형",
+  "Fiske Orlo J",
+  "박시우",
+  "Mattel, Inc.",
+  "Creative Kingdoms, Llc",
+  "Baur Andrew W",
+  "Disney Enterprises, Inc.",
+  "Disney Enterprises, Inc.",
+  "Disney Enterprises, Inc.",
+  "Disney Enterprises, Inc.",
+  "Game Nation, Inc.",
+  "Oceaneering International, Inc.",
+  "Disney Enterprises, Inc.",
+  "江西凯马百路佳客车有限公司",
+  "Disney Enterprises, Inc.",
+  "Disney Enterprises, Inc.",
+  "Eric Fram",
+  "금오공과대학교 산학협력단",
+  "Universal City Studios Llc",
+  "И.В.А.Р. С.П.А.",
+  "Thinkwell Group",
+  "조철호",
+  "邓志",
+  "安徽猎豹汽车有限公司",
+  "Ryosei Denso Kk",
+  "アメリカン テレフォン アンド テレグラフ カムパニー",
+  "Suzuka Saakitsuto Rand:Kk",
+  "Mitsui Miike Mach Co Ltd",
+  "Fiske Orlo J",
+  "김구형",
+  "박시우",
+  "Mattel, Inc.",
+  "Creative Kingdoms, Llc",
+  "Baur Andrew W",
+  "Disney Enterprises, Inc.",
+  "Disney Enterprises, Inc.",
+  "Disney Enterprises, Inc.",
+  "Disney Enterprises, Inc.",
+  "Oceaneering International, Inc.",
+  "Game Nation, Inc.",
+  "Disney Enterprises, Inc.",
+  "Disney Enterprises, Inc.",
+  "江西凯马百路佳客车有限公司",
+  "Disney Enterprises, Inc.",
+  "Thinkwell Group",
+  "금오공과대학교 산학협력단",
+  "Universal City Studios Llc",
+  "Eric Fram",
+  "И.В.А.Р. С.П.А.",
+  "Disney Enterprises, Inc.",
+  "Waymo Llc"
+ ],
+ "assignee_current": [
+  "Universal City Studios LLC"
+ ],
+ "application": "US15/895,514",
+ "priority_date": "2015-12-15",
+ "filing_date": "2018-02-13",
+ "publication_date": "2019-05-21",
+ "grant_date": "2019-05-21",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2035-12-15",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A control system to control a multi-passenger ride vehicle includes a controller. The controller receives a first user feedback from a first user input device and a second user feedback from a second user input device. The controller selects the first user feedback, the second user feedback, or a combination thereof for a determination of a vehicle path of the multi-passenger ride vehicle. The controller determines the vehicle path using the first user feedback, the second user feedback, or the combination thereof based on the selection. The controller controls movement of the multi-passenger ride vehicle based on the vehicle path.",
+ "family": [
+  "CA3007765A1",
+  "CA3007765C",
+  "CN108697937A",
+  "CN108697937B",
+  "CN111974001A",
+  "CN111974001B",
+  "EP3389806A2",
+  "EP3389806B1",
+  "EP3593876A1",
+  "EP3593876B1",
+  "ES2763567T3",
+  "ES2915840T3",
+  "JP2019155105A",
+  "JP2019505265A",
+  "JP6499383B2",
+  "JP6616033B2",
+  "KR101960237B1",
+  "KR101978628B1",
+  "KR20180084146A",
+  "KR20190028819A",
+  "MY196738A",
+  "RU2019100427A",
+  "RU2677844C1",
+  "SG10201912284QA",
+  "SG11201804528YA",
+  "US10293837B2",
+  "US20170166221A1",
+  "US20180170399A1",
+  "US9889860B2",
+  "WO2017106172A2",
+  "WO2017106172A3"
+ ],
+ "cites": [
+  {
+   "pn": "JPS6443986A",
+   "title": "Composite electric mutual connection medium including conductor network and product, assembly and method"
+  },
+  {
+   "pn": "JPH0143986B2",
+   "title": ""
+  },
+  {
+   "pn": "JPH02147080A",
+   "title": "Playing vehicle"
+  },
+  {
+   "pn": "JPH03193080A",
+   "title": "Two-seat game car"
+  },
+  {
+   "pn": "KR19980025230A",
+   "title": "bicycle"
+  },
+  {
+   "pn": "WO1998031444A1",
+   "title": "Amusement vehicle"
+  },
+  {
+   "pn": "KR20000008295A",
+   "title": "Mobile communication system for efficiently covering shadowy area of base station and easily able to expand area given service"
+  },
+  {
+   "pn": "US6241573B1",
+   "title": "Toy vehicle trackset having plural intersections"
+  },
+  {
+   "pn": "US6796908B2",
+   "title": "Interactive dark ride"
+  },
+  {
+   "pn": "US20090125161A1",
+   "title": "Entertainment system including a vehicle"
+  },
+  {
+   "pn": "US20110010618A1",
+   "title": "Group decision haptic feedback systems and methods"
+  },
+  {
+   "pn": "US20110312428A1",
+   "title": "Telescoping-arm round ride for amusement parks"
+  },
+  {
+   "pn": "US20120149480A1",
+   "title": "Twister ride system"
+  },
+  {
+   "pn": "US20120149479A1",
+   "title": "Rider-controlled swing ride"
+  },
+  {
+   "pn": "US20130045804A1",
+   "title": "System and method for providing a multi-player game experience"
+  },
+  {
+   "pn": "US20130144468A1",
+   "title": "Trackless dark ride vehicle, system, and method"
+  },
+  {
+   "pn": "US20130145953A1",
+   "title": "Amusement park ride with passenger loading separated from vehicle insertion into simulators"
+  },
+  {
+   "pn": "CN203186453U",
+   "title": "Double-driving-cab passenger car"
+  },
+  {
+   "pn": "US20140309035A1",
+   "title": "Interactive lean sensor for controlling a vehicle motion system and navigating virtual environments"
+  },
+  {
+   "pn": "US20150012157A1",
+   "title": "Method and system for using dynamic boundaries to manage the progression of ride vehicles that have rider control inputs"
+  },
+  {
+   "pn": "US9084941B1",
+   "title": "Combination ride for amusement park"
+  },
+  {
+   "pn": "KR101545078B1",
+   "title": "Several people-seater bicycle"
+  },
+  {
+   "pn": "US20150360127A1",
+   "title": "Interactive game floor system and method"
+  },
+  {
+   "pn": "RU158134U1",
+   "title": "REGULATING DEVICE FOR HEATING SYSTEMS"
+  },
+  {
+   "pn": "US9463379B1",
+   "title": "Ride vehicle mounted interactive game system"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US11294378B2",
+   "title": "Park attraction with collaborative passenger control of holonomic vehicles"
+  },
+  {
+   "pn": "USD985619S1",
+   "title": "Display screen or portion thereof with graphical user interface"
+  }
+ ],
+ "events": [
+  {
+   "date": "2018-02-13",
+   "type": "filed",
+   "title": "Application filed by Universal City Studios LLC"
+  },
+  {
+   "date": "2018-02-13",
+   "type": "priority",
+   "title": "Priority to US15/895,514"
+  },
+  {
+   "date": "2018-06-21",
+   "type": "publication",
+   "title": "Publication of US20180170399A1"
+  },
+  {
+   "date": "2019-05-21",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2019-05-21",
+   "type": "publication",
+   "title": "Publication of US10293837B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2035-12-15",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}

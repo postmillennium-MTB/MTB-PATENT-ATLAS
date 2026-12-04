@@ -1,0 +1,147 @@
+{
+ "number": "US1938378",
+ "title": "Vacuum cleaner",
+ "inventors": [
+  "Ell Lars"
+ ],
+ "assignee_original": [
+  "Electrolux Corp",
+  "Berry A Baxter",
+  "Electrolux Corp",
+  "P A Geier Co",
+  "Celanese Corp",
+  "Aerovap Holdings Ltd",
+  "Alexander R. Usdavin",
+  "Bryant Roy D",
+  "Ellefson Lee J",
+  "Sud Ouest Etalages Sarl",
+  "J & C Innovations, LLC",
+  "Emerson Electric Co.",
+  "Lee Vincenzo James",
+  "Lee Vincenzo James",
+  "Colgate Palmolive Co",
+  "Edward W. Wyka",
+  "Richard Feit",
+  "Nihon Naishi Co., Ltd.",
+  "Nihon Naishi Inc.",
+  "Nippon Naishi Kk",
+  "Cary Wang",
+  "李正辉",
+  "Berry A Baxter",
+  "Electrolux Corp",
+  "Celanese Corp",
+  "P A Geier Co",
+  "Aerovap Holdings Ltd",
+  "Alexander R. Usdavin",
+  "Bryant Roy D",
+  "Ellefson Lee J",
+  "Sud Ouest Etalages Sarl",
+  "J & C Innovations, LLC",
+  "J&C Innovations, Llc",
+  "Emerson Electric Co."
+ ],
+ "assignee_current": [
+  "Electrolux Corp"
+ ],
+ "application": "US431371A",
+ "priority_date": "1929-03-16",
+ "filing_date": "1930-02-26",
+ "publication_date": "1933-12-05",
+ "grant_date": "1933-12-05",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "1950-12-05",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "",
+ "family": [
+  "BE368635A",
+  "FR691975A",
+  "GB350055A",
+  "GB353120A",
+  "GB353571A",
+  "NL28968C",
+  "NL50766B",
+  "US1842900A",
+  "US1938378A",
+  "US1965765A",
+  "USRE18915E"
+ ],
+ "cites": [],
+ "cited_by": [
+  {
+   "pn": "US2450368A",
+   "title": "Filter and demother"
+  },
+  {
+   "pn": "US2477681A",
+   "title": "Electropneumatic power unit"
+  },
+  {
+   "pn": "US2574578A",
+   "title": "Crystal grinder attachment for suction cleaners"
+  },
+  {
+   "pn": "US2628786A",
+   "title": "Moving-fluid-stream pulverizing apparatus with screened discharge"
+  },
+  {
+   "pn": "US3027678A",
+   "title": "Pesticides and other volatile compounds"
+  },
+  {
+   "pn": "US3413906A",
+   "title": "Mold retardant bread box"
+  },
+  {
+   "pn": "US5040264A",
+   "title": "Deodorizing vacuum bag with static protection"
+  },
+  {
+   "pn": "US5109628A",
+   "title": "Mole and gopher control apparatus"
+  },
+  {
+   "pn": "FR2901142A1",
+   "title": "METHOD AND DEVICE FOR CONTROLLED DISTRIBUTION OF ODORS"
+  },
+  {
+   "pn": "US20130014429A1",
+   "title": "Systems and Methods for Insect Extermination"
+  },
+  {
+   "pn": "US20140041142A1",
+   "title": "Safety Apparatus and System for a Two-Stage Dust Collection Vacuum Device"
+  }
+ ],
+ "events": [
+  {
+   "date": "1930-02-26",
+   "type": "filed",
+   "title": "Application filed by Electrolux Corp"
+  },
+  {
+   "date": "1933-12-05",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1933-12-05",
+   "type": "publication",
+   "title": "Publication of US1938378A"
+  },
+  {
+   "date": "1950-12-05",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

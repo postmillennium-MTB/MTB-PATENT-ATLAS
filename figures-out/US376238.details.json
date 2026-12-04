@@ -1,0 +1,48 @@
+{
+ "number": "US376238",
+ "title": "Washing-machine",
+ "inventors": [],
+ "assignee_original": [],
+ "assignee_current": [],
+ "application": "",
+ "priority_date": "",
+ "filing_date": "",
+ "publication_date": "1888-01-10",
+ "grant_date": "1888-01-10",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "1905-01-10",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "",
+ "family": [
+  "US376238A"
+ ],
+ "cites": [],
+ "cited_by": [],
+ "events": [
+  {
+   "date": "1888-01-10",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1888-01-10",
+   "type": "publication",
+   "title": "Publication of US376238A"
+  },
+  {
+   "date": "1905-01-10",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

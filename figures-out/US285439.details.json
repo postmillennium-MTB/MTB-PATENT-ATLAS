@@ -1,0 +1,56 @@
+{
+ "number": "US285439",
+ "title": "Kitchen utensil",
+ "inventors": [],
+ "assignee_original": [
+  "Waldes Kohinoor Inc",
+  "Waldes Kohinoor Inc"
+ ],
+ "assignee_current": [],
+ "application": "",
+ "priority_date": "",
+ "filing_date": "",
+ "publication_date": "1883-09-25",
+ "grant_date": "1883-09-25",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "1900-09-25",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "",
+ "family": [
+  "US285439A"
+ ],
+ "cites": [],
+ "cited_by": [
+  {
+   "pn": "US2900107A",
+   "title": "Dispensers for spring retaining rings"
+  }
+ ],
+ "events": [
+  {
+   "date": "1883-09-25",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1883-09-25",
+   "type": "publication",
+   "title": "Publication of US285439A"
+  },
+  {
+   "date": "1900-09-25",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "number": "US1491829",
+ "title": "Rat or mouse trap",
+ "inventors": [
+  "Stoeffler Charles"
+ ],
+ "assignee_original": [
+  "Individual",
+  "William M Nickey",
+  "Albert C Patch",
+  "Robert A. Wymer",
+  "Vasile OROS",
+  "Vasile OROS",
+  "Albert C Patch",
+  "William M Nickey",
+  "Robert A. Wymer",
+  "Vasile OROS",
+  "Vasile OROS",
+  "Vasile OROS"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US628871A",
+ "priority_date": "1923-03-30",
+ "filing_date": "1923-03-30",
+ "publication_date": "1924-04-29",
+ "grant_date": "1924-04-29",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "1941-04-29",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "",
+ "family": [
+  "US1491829A"
+ ],
+ "cites": [],
+ "cited_by": [
+  {
+   "pn": "US2736985A",
+   "title": "Mouse trap"
+  },
+  {
+   "pn": "US2741064A",
+   "title": "Mouse trap"
+  },
+  {
+   "pn": "US8997696B1",
+   "title": "Pet deterrent"
+  },
+  {
+   "pn": "US20260033481A1",
+   "title": "Hand-Held Rodent Trap Setting Devices with Trap Retainer"
+  },
+  {
+   "pn": "US20260033480A1",
+   "title": "Hand-Held Rodent Trap Setting Devices"
+  }
+ ],
+ "events": [
+  {
+   "date": "1923-03-30",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "1923-03-30",
+   "type": "priority",
+   "title": "Priority to US628871A"
+  },
+  {
+   "date": "1924-04-29",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1924-04-29",
+   "type": "publication",
+   "title": "Publication of US1491829A"
+  },
+  {
+   "date": "1941-04-29",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

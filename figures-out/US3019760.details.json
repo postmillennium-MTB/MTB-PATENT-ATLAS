@@ -1,0 +1,103 @@
+{
+ "number": "US3019760",
+ "title": "Propelled surfboard",
+ "inventors": [
+  "Henry A Berliner"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Rills Nolan J",
+  "Lam; Warren",
+  "Jacob Willem Langelaan",
+  "MHL Custom, Inc.",
+  "John Stub",
+  "August E Simons",
+  "John Stub",
+  "August E Simons",
+  "Rills Nolan J",
+  "Lam; Warren",
+  "Jacob Willem Langelaan",
+  "Jacob Willem Langelaan",
+  "MHL Custom, Inc."
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US13918A",
+ "priority_date": "1960-03-09",
+ "filing_date": "1960-03-09",
+ "publication_date": "1962-02-06",
+ "grant_date": "1962-02-06",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "1979-02-06",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "",
+ "family": [
+  "US3019760A"
+ ],
+ "cites": [
+  {
+   "pn": "US839672A",
+   "title": "Swimming-machine."
+  },
+  {
+   "pn": "US2403560A",
+   "title": "Water scooter"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US4411442A",
+   "title": "Foot-powered wheeled vehicle"
+  },
+  {
+   "pn": "US6077134A",
+   "title": "Combination bicycle and boat"
+  },
+  {
+   "pn": "US9359044B2",
+   "title": "Weight-shift controlled personal hydrofoil watercraft"
+  },
+  {
+   "pn": "USD843303S1",
+   "title": "Hydrofoil board"
+  }
+ ],
+ "events": [
+  {
+   "date": "1960-03-09",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "1960-03-09",
+   "type": "priority",
+   "title": "Priority to US13918A"
+  },
+  {
+   "date": "1962-02-06",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1962-02-06",
+   "type": "publication",
+   "title": "Publication of US3019760A"
+  },
+  {
+   "date": "1979-02-06",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

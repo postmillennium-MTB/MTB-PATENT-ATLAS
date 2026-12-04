@@ -1,0 +1,120 @@
+{
+ "number": "US1509312",
+ "title": "Game board",
+ "inventors": [
+  "Phillips Elizabeth Magie"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Richard A Strehlow",
+  "Solomon Sperber",
+  "Hilton Allen L",
+  "Shershen Eugene D",
+  "David Ruggiero",
+  "Kelvin Johnson",
+  "Christopher M. Hunt, Sr.",
+  "Smart Start Entertainment LLC",
+  "Salt Capital Equity Group, LLC",
+  "Richard A Strehlow",
+  "Solomon Sperber",
+  "Hilton Allen L",
+  "Shershen Eugene D",
+  "David Ruggiero",
+  "David Ruggiero",
+  "Kelvin Johnson",
+  "Christopher M. Hunt, Sr.",
+  "Salt Capital Equity Group, LLC",
+  "Smart Start Entertainment LLC"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US635246A",
+ "priority_date": "1923-04-28",
+ "filing_date": "1923-04-28",
+ "publication_date": "1924-09-23",
+ "grant_date": "1924-09-23",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "1941-09-23",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "",
+ "family": [
+  "US1509312A"
+ ],
+ "cites": [],
+ "cited_by": [
+  {
+   "pn": "US2666644A",
+   "title": "Game board apparatus"
+  },
+  {
+   "pn": "US3643958A",
+   "title": "Game simulating aspects of society"
+  },
+  {
+   "pn": "US4456260A",
+   "title": "Property game having inner path space markers"
+  },
+  {
+   "pn": "USD297743S",
+   "title": "Playing board for a game"
+  },
+  {
+   "pn": "US20070176359A1",
+   "title": "New York mafia board game"
+  },
+  {
+   "pn": "US20070267814A1",
+   "title": "Street business board game"
+  },
+  {
+   "pn": "USD763968S1",
+   "title": "Game board"
+  },
+  {
+   "pn": "USD954842S1",
+   "title": "Game board"
+  },
+  {
+   "pn": "USD980916S1",
+   "title": "Game board"
+  }
+ ],
+ "events": [
+  {
+   "date": "1923-04-28",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "1923-04-28",
+   "type": "priority",
+   "title": "Priority to US635246A"
+  },
+  {
+   "date": "1924-09-23",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1924-09-23",
+   "type": "publication",
+   "title": "Publication of US1509312A"
+  },
+  {
+   "date": "1941-09-23",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}
