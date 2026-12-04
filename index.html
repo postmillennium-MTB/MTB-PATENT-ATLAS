@@ -495,13 +495,14 @@ button.stats-seg:focus-visible{box-shadow:inset 0 0 0 2px var(--ink)}
 /* ---------- Return-visit blocks: Recently expired, Patent of the day, What's new ---------- */
 .went-list .soon-yr{color:var(--st-expired)}
 .stats-wrap>.potd{margin-bottom:var(--sp-4)}
-@media(min-width:900px){.stats-wrap>.potd .potd-card{max-width:760px}}
 .potd-date{font-family:var(--font-mono);font-size:var(--fs-xs);font-weight:600;color:var(--ink-soft);text-transform:none;letter-spacing:0;margin-left:var(--sp-1)}
-.potd-card{display:flex;gap:var(--sp-3);width:100%;text-align:left;background:var(--surface);border:1px solid var(--card-border);border-radius:var(--radius);padding:var(--sp-2);cursor:pointer;color:inherit;font:inherit;transition:border-color .15s}
+/* Patent of the day: drawing on top on a phone, beside the text from 640px, at about twice the old 96px thumbnail. The card is see-through (surface colour at ~70%) with a light blur, so the Patent Constellation behind it shows faintly while the text stays readable. */
+.potd-card{display:flex;flex-direction:column;gap:var(--sp-3);width:100%;text-align:left;background:color-mix(in srgb,var(--surface) 70%,transparent);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);border:1px solid var(--card-border);border-radius:var(--radius);padding:var(--sp-2);cursor:pointer;color:inherit;font:inherit;transition:border-color .15s}
 .potd-card:hover,.potd-card:focus-visible{border-color:var(--primary)}
-.potd-img{flex:0 0 96px;height:96px;border-radius:6px;overflow:hidden;background:#fff;display:flex;align-items:center;justify-content:center}
+.potd-img{flex:0 0 auto;width:100%;height:150px;border-radius:6px;overflow:hidden;background:#fff;display:flex;align-items:center;justify-content:center}
 .potd-img img{max-width:100%;max-height:100%;object-fit:contain;display:block}
-.potd-body{display:flex;flex-direction:column;gap:var(--sp-1);min-width:0}
+.potd-body{display:flex;flex-direction:column;justify-content:center;gap:var(--sp-1);min-width:0;flex:1 1 auto}
+@media(min-width:640px){.potd-card{flex-direction:row;align-items:center}.potd-img{flex:0 0 clamp(200px,34%,300px);width:auto;height:190px}}
 .potd-body .yr{align-self:flex-start}
 .potd-title{font-weight:700;font-size:var(--fs-md);line-height:var(--lh-tight)}
 .potd-hook{font-size:var(--fs-sm);color:var(--ink-soft);line-height:var(--lh-ui);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
@@ -1476,9 +1477,9 @@ html[data-theme="gazette"]{
 [data-theme="gazette"] .patent-fig img,[data-theme="gazette"] .thumb img{mix-blend-mode:multiply}
 [data-theme="gazette"] .home-sec.lw{max-width:none}
 [data-theme="gazette"] .home-search{box-shadow:none}
-[data-theme="gazette"] .potd-card{background:var(--bg);border:0;border-top:0;border-bottom:1px solid var(--hair);border-radius:0;padding:var(--sp-3) 0}
+[data-theme="gazette"] .potd-card{background:color-mix(in srgb,var(--bg) 72%,transparent);border:0;border-top:0;border-bottom:1px solid var(--hair);border-radius:0;padding:var(--sp-3) 0}
 [data-theme="gazette"] .potd-card:hover,[data-theme="gazette"] .potd-card:focus-visible{background:var(--paper-2)}
-[data-theme="gazette"] .potd-img{background:var(--paper);border-radius:0;flex-basis:calc(120px*var(--gz-scale));height:calc(120px*var(--gz-scale))}
+[data-theme="gazette"] .potd-img{background:var(--paper);border-radius:0}
 [data-theme="gazette"] .potd-img img{mix-blend-mode:multiply}
 [data-theme="gazette"] .potd-title{font-family:var(--font-display);font-weight:800;letter-spacing:-.01em;font-size:var(--fs-xl)}
 [data-theme="gazette"] .potd-hook{-webkit-line-clamp:unset;color:var(--ink)}
