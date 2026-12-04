@@ -371,17 +371,20 @@ header::before{
 /* A phone tile is ~100px wide: the brand gets its own line, dot and year sit under it. */
 @media(max-width:639px){.lw-cap{flex-wrap:wrap;row-gap:2px}.lw-brand{flex:1 1 100%;order:-1}.lw-yr{margin-left:auto}}
 /* Patent Constellation hero: a live, slowly drifting preview at the top of the landing (see CONSTELLATION HERO in the script). No box: the dots are drawn straight on the page, so it follows the theme. On a phone the headline sits above the map; from 640px the map fills the band behind the headline's right side. */
-.cm-hero{position:relative;isolation:isolate;margin:0 0 var(--sp-3);display:flex;flex-direction:column;cursor:pointer}
-.cm-hero canvas{position:relative;display:block;order:2;width:100%;height:230px;opacity:0;transition:opacity .9s ease}
+.cm-hero{--cm-up:70px;--cm-down:100px;position:relative;isolation:isolate;margin:0 0 var(--sp-3);display:flex;flex-direction:column;cursor:pointer;min-height:270px}
+/* The map is drawn on a canvas taller than the band: it reaches up under the sticky top bar (z-index 30, opaque) and down under Patent of the day (raised above it in .stats-wrap>.potd). Both overlaps are hidden by the things that sit on top, so the map is only visible where those leave it open. */
+.cm-hero canvas{position:absolute;left:0;right:0;top:calc(-1*var(--cm-up));bottom:calc(-1*var(--cm-down));display:block;width:100%;height:calc(100% + var(--cm-up) + var(--cm-down));z-index:0;opacity:0;transition:opacity .9s ease}
 .cm-hero.ready canvas{opacity:1}
 .cm-hero-in{position:relative;z-index:2;display:flex;flex-direction:column;align-items:flex-start;gap:var(--sp-1);padding:var(--sp-1) 0 0;max-width:430px}
 .cm-hero-h svg{width:.7em;height:.7em;color:var(--primary);flex:0 0 auto}
 .cm-hero-k{font-family:var(--font-mono);font-size:var(--fs-2xs);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);display:flex;align-items:center;gap:var(--sp-1)}
 .cm-hero-k svg{width:15px;height:15px;color:var(--primary)}
-.cm-hero-h{display:flex;align-items:center;gap:.35em;font-family:var(--font-display);font-weight:800;font-size:clamp(28px,7vw,44px);line-height:1.02;margin:0;color:var(--ink)}
+.cm-hero-h{display:flex;align-items:center;gap:.35em;font-family:var(--font-display);font-weight:800;font-size:clamp(28px,7vw,44px);line-height:1.02;margin:0;color:var(--ink);text-shadow:0 0 10px var(--bg),0 0 4px var(--bg)}
 .cm-hero-sub{margin:0;font-size:var(--fs-base);line-height:var(--lh-ui);color:var(--ink-soft);max-width:380px}
 .cm-hero:focus-visible{outline:2px solid var(--primary);outline-offset:4px;border-radius:var(--radius)}
-@media(min-width:640px){.cm-hero-h{white-space:nowrap}.cm-hero{min-height:280px;justify-content:center}.cm-hero canvas{position:absolute;inset:0;height:100%;order:0;z-index:0}.cm-hero-in{padding:var(--sp-2) 0}}
+@media(min-width:640px){.cm-hero{--cm-up:110px;--cm-down:120px;min-height:300px;justify-content:center}.cm-hero-h{white-space:nowrap}.cm-hero-in{padding:var(--sp-2) 0}}
+.stats-wrap>.potd{position:relative;z-index:1}
+.stats-wrap>.potd .home-sec-h{text-shadow:0 0 8px var(--bg),0 0 3px var(--bg)}
 @media(prefers-reduced-motion:reduce){.cm-hero canvas{transition:none}}
 /* "See it in the constellation": the pill at the foot of a card's text that has a dot on the map. */
 .cm-see{display:inline-flex;align-items:center;gap:var(--sp-2);margin:var(--sp-3) 0 2px;padding:var(--sp-2) var(--sp-3) var(--sp-2) var(--sp-2);border-radius:999px;border:1px solid var(--card-border);background:var(--surface);color:var(--ink);font-family:var(--font-mono);font-size:var(--fs-2xs);font-weight:600;letter-spacing:.03em;cursor:pointer;min-height:34px}
@@ -1473,7 +1476,7 @@ html[data-theme="gazette"]{
 [data-theme="gazette"] .patent-fig img,[data-theme="gazette"] .thumb img{mix-blend-mode:multiply}
 [data-theme="gazette"] .home-sec.lw{max-width:none}
 [data-theme="gazette"] .home-search{box-shadow:none}
-[data-theme="gazette"] .potd-card{background:transparent;border:0;border-top:0;border-bottom:1px solid var(--hair);border-radius:0;padding:var(--sp-3) 0}
+[data-theme="gazette"] .potd-card{background:var(--bg);border:0;border-top:0;border-bottom:1px solid var(--hair);border-radius:0;padding:var(--sp-3) 0}
 [data-theme="gazette"] .potd-card:hover,[data-theme="gazette"] .potd-card:focus-visible{background:var(--paper-2)}
 [data-theme="gazette"] .potd-img{background:var(--paper);border-radius:0;flex-basis:calc(120px*var(--gz-scale));height:calc(120px*var(--gz-scale))}
 [data-theme="gazette"] .potd-img img{mix-blend-mode:multiply}
@@ -6374,12 +6377,14 @@ function constellationHeroStart(){
 function cmhMeasure(){
   const cv=CMH.cv; if(!cv||!cv.isConnected) return;
   const r=cv.getBoundingClientRect(), dpr=Math.min(window.devicePixelRatio||1,2);
+  const hr=cv.parentNode.getBoundingClientRect();
+  CMH.up=Math.max(0,hr.top-r.top); CMH.box=hr.height;       // how far the canvas reaches above the band, and the band's own height
   CMH.W=r.width; CMH.H=r.height; cv.width=Math.round(r.width*dpr); cv.height=Math.round(r.height*dpr);
   CMH.ink=getComputedStyle(document.documentElement).getPropertyValue("--ink-soft").trim()||CMH.ink;
   const rad=CITE.N.map(n=>Math.sqrt(n.x*n.x+n.y_*n.y_+n.z*n.z)+n.r).sort((a,b)=>a-b);
   const R=rad[rad.length-1]; CMH.R=R; CMH.cam=Math.max(R*CITE_CAM_FACTOR,300);
   const r95=rad[Math.floor(rad.length*CITE_FIT_QUANTILE)], near=CMH.cam/(CMH.cam-r95);
-  CMH.k=(Math.min(CMH.W,CMH.H)/2-6)/(r95*near)*1.08;
+  CMH.k=(Math.min(CMH.W*(CMH.W>=640?1:1.55),CMH.H)/2-6)/(r95*near)*1.08;
 }
 function cmhLoop(){
   if(CMH.raf) return;
@@ -6402,7 +6407,7 @@ function cmhDraw(sec){
   ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,W,H);
   const yaw=CMH.yaw+sec*CMH_DRIFT, pitch=CMH.pitch+Math.sin(sec*0.21)*0.12;
   const cy=Math.cos(yaw), sy=Math.sin(yaw), cp=Math.cos(pitch), sp=Math.sin(pitch);
-  const ox=W*(wide?0.72:0.5), oy=H*0.5, k=CMH.k*(wide?1.5:1.25), cam=CMH.cam, N=CITE.N;
+  const ox=W*(wide?0.75:0.56), oy=wide?H*0.5:(CMH.up+CMH.box*0.46), k=CMH.k*(wide?1.5:1.25), cam=CMH.cam, N=CITE.N;
   let zmin=1e9,zmax=-1e9;
   for(const n of N){
     const x1=n.x*cy+n.z*sy, z1=-n.x*sy+n.z*cy, y2=n.y_*cp-z1*sp, z2=n.y_*sp+z1*cp, s=cam/(cam+z2);
