@@ -20,5 +20,7 @@ if (!m) {
   process.exit(1);
 }
 const D = eval('let D=[' + m[1] + '\n];D');
-const firsts = D.map(d => (d.imgs && d.imgs.length ? d.imgs[0].src : d.img)).filter(Boolean);
+const nbm = html.match(/const NB = \[([\s\S]*?)\n\];/);
+const NB = nbm ? eval('let NB=[' + nbm[1] + '\n];NB') : [];
+const firsts = D.concat(NB).map(d => (d.imgs && d.imgs.length ? d.imgs[0].src : d.img)).filter(Boolean);
 console.log(JSON.stringify([...new Set(firsts)]));

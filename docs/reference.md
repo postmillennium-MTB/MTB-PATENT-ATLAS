@@ -959,3 +959,26 @@ A fifth look beside WMBC / COMBA / CAMBA / CAMBR. Everything is scoped to `html[
 - **Text-size dial:** `GAZETTE_SIZES` (script, just above "Language switch") is the one registry: key, scale, label `{en,fr}`, size of the "A" on its button. `setGazetteSize()` writes `--gz-scale` on `<html>`; Gazette multiplies every `--fs-*` token and the Constellation's px sizes by it. The dial (`#gzSize`, built by `buildGazetteDial()`) is hidden by CSS unless Gazette is on. The choice is saved in localStorage under `pmr-patent-atlas-gazette-size`; the theme choice itself is not saved by any theme.
 - **Known limits:** the Constellation's in-canvas labels and the Match/Cite canvas text are drawn at fixed pixel sizes and do not follow the dial; the title keeps one size at every step.
 - To add a size step: one line in `GAZETTE_SIZES`.
+
+## Non-bike Rabbit Hole (`NB`, added 2026-12-04)
+
+Patents from outside the bike world that Jon likes live in their own array,
+`const NB = [` (right after `D`), one strict-JSON card per line, same schema as
+`D` with `cat:"nb"`, `b:[]`, `who:[]`, plus optional `why:{en,fr}`: Jon's own
+"Why I like it" note, rendered as its own paragraph when present. Never write
+`why` for him. `w` is optional on NB cards (the "Why it matters" line is
+skipped when empty).
+
+- Drawings go in `pictures3/` (verify_data.js fails on an NB drawing elsewhere).
+  Thumbnails still go to `pictures/thumbs/`; `first_images.js` includes NB.
+- NB is not in `D`, so it stays out of the card counts / sync_counts, search,
+  chips, stats, Match, Patent of the day, What's new, the Constellation and the
+  landing wall. Don't add NB cards to WHATS_NEW.
+- Reached by the pinned RABBIT_HOLES entry with `go:{tab:"nb"}` and `strip:[…]`
+  (an invisible tab key: `#tab=nb`), and by `#p=<ref>`: jumpToCard() switches to
+  the NB list for an NB ref. Refs follow the `_REF` rule within NB.
+- `tools/entry.js add` only writes into D: add NB cards by hand (one line each).
+- verify_data.js: both languages, cat, no number shared with D, unique refs,
+  drawings exist in pictures3/, wording. smoke_test.js: the hole opens exactly
+  the NB cards, search never finds them, #p= opens one.
+- build_card_pages.js makes p/<ref>/ link pages for NB cards too.
