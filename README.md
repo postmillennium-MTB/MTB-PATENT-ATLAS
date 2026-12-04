@@ -6,7 +6,7 @@
 
 🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
 
-- **What it is:** An interactive timeline of mountain bike intellectual property: 720 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and four visual themes. One HTML file that opens in any browser.
+- **What it is:** An interactive timeline of mountain bike intellectual property: 727 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and four visual themes. One HTML file that opens in any browser.
 - **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are still in force.
 - **Languages:** English and French, switchable in the header.
 
@@ -37,10 +37,10 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 
 | | |
 |---|---|
-| **Total entries** | 720 |
+| **Total entries** | 727 |
 | **Year range** | 1869 – 2026 |
-| **Active patents** | 298 |
-| **Expired patents** | 347 |
+| **Active patents** | 300 |
+| **Expired patents** | 351 |
 | **Pending applications** | 47 |
 | **Confirmed no patent** | 12 |
 | **Litigated entries** | 31 |
@@ -48,7 +48,7 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 | **Brands** | 244 |
 | **Named inventors** | 79 |
 | **Non-US jurisdictions** | 15 (AU, BE, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 646 |
+| **Verified entries** | 653 |
 | **Medium confidence** | 39 |
 | **Draft / in progress** | 35 |
 
@@ -1158,3 +1158,4 @@ Facts, figures and quotations taken from third-party studies and sources remain 
 - 2026-12-01: Removed the "No dot in the constellation yet" line added the same day: numbered cards with no Constellation dot now show nothing in that spot, and the Constellation stays citation-only. The Peatys Ltd owner fix and the rewritten drawing descriptions on GB 2,615,585 stay.
 - 2026-12-01: Added the **Gazette** look as a fifth theme beside WMBC, COMBA, CAMBA and CAMBR (swatch in the header, `html[data-theme="gazette"]`). Newsprint paper, ink rules instead of boxes, Fraunces headlines, square corners, status shown as solid / hollow / half dot, dashed diamond and a dash plus the word. Only while Gazette is on, a "Text" dial offers five sizes (Small, Standard, Large, Extra large, Video; `GAZETTE_SIZES` in the script) and remembers the choice in the browser. The default look is unchanged. No card data changed (713).
 - 2026-12-04: Queue batch 15 (7 cards, 713 → 720): DeFreitas automatic seat adjuster US 5,826,935 (lapsed 2002), Hodaka hydraulic seat post US 9,126,647 (lapsed 2023), Shimano button-hold controller US 9,157,523 (in force to 2033), Shimano fluid flow control structure US 8,596,663 (lapsed 2026), Shimano two-ratchet seat post US 8,246,065 (in force to 2031), SRAM camshaft suspension actuator US 7,147,207 (expired 2024), Walsh air-spring seat post US 8,136,877 (lapsed 2016). All single-family, no review items except: figure numerals are read from the drawings; Shimano 9,157,523 is filed under tech although it also controls suspension and seat post. Left out for review: K2 US 5,996,745 and Bohn US 6,336,648 (continuation chains of already-carded families), Fludicon EP 1,394,439 (withdrawn European application), Shimano US 6,367,833 (Google page would not load), the 1996 filings US 5,829,733, 5,813,731 and 5,829,773 (before the 1996 cutoff), Fox US 8,936,139 (large family). Tier v (verified on Google Patents).
+- 2026-12-04: Queue batch 16 (7 cards, 720 → 727): Becker gas-spring seat mounting US 5,829,733 (lapsed 2002), HHB railway-car hydraulic parking brake US 5,813,731 (lapsed 2002; carded because bicycle patents cite it, the card says it is not a bicycle part), Tenneco cartridge-damper fork US 5,829,773 (expired 2016), Fludicon EP 1,394,439 A1 (European application deemed withdrawn September 2004, never granted, so no expiry; card says so), B-Labs seat pillar fixation US 8,950,771 (lapsed 2019), Shimano suspension setting selector US 8,781,680 (in force to 2032), Shimano low-battery shifting control US 7,874,567 (in force to 2029). The three 1996 filings and Fludicon were added on Jon's request. Review items: figure numerals are read from the drawings; HHB is filed under tech. Still tabled: K2 US 5,996,745 and Bohn US 6,336,648 (continuations of carded families), Shimano US 6,367,833 (Google page would not load), Fox US 8,936,139 (large family). Tier v (verified on Google Patents).
