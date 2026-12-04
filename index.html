@@ -1183,6 +1183,14 @@ html,body{overflow-x:hidden;max-width:100%}
   #timeline[data-view="tint"] .card-cite-btn{grid-column:2;grid-row:3}
   #timeline[data-view="plate"] .card-icon-btn,#timeline[data-view="tint"] .card-icon-btn,#timeline[data-view="grid"] .card.open .card-icon-btn{margin:var(--sp-2) var(--sp-1) 0 0}
   #timeline[data-view="plate"] .chead,#timeline[data-view="grid"] .card.open .chead{padding:var(--sp-3) var(--sp-1) var(--sp-3) var(--sp-3)}
+  /* Jon, 2026-12-04: tall figure sheets (Bryne, Trimble) shrank to slivers in the
+     84px square. On a phone the plate now takes a wider slot and stretches to the
+     full height of the row, so a portrait sheet fills the row and a landscape
+     drawing fills the width; object-fit:contain keeps every aspect ratio intact.
+     The img is absolutely placed so its height follows the stretched box. */
+  #timeline[data-view="plate"]{--plate-w:clamp(88px,28vw,120px)}
+  #timeline[data-view="plate"] .thumb{align-self:stretch;height:auto;min-height:var(--plate-w);margin:var(--sp-2) 0 var(--sp-2) var(--sp-2)}
+  #timeline[data-view="plate"] .thumb:not(.thumb-none) img{position:absolute;inset:0}
 }
 /* --- grid: tiles --- */
 #timeline[data-view="grid"] .tl{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--tile-min),1fr));gap:var(--sp-4) var(--sp-3);padding-left:0}
