@@ -6,7 +6,7 @@
 
 🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
 
-- **What it is:** An interactive timeline of mountain bike intellectual property: 748 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
+- **What it is:** An interactive timeline of mountain bike intellectual property: 752 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
 - **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are still in force.
 - **Languages:** English and French, switchable in the header.
 
@@ -37,18 +37,18 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 
 | | |
 |---|---|
-| **Total entries** | 748 |
+| **Total entries** | 752 |
 | **Year range** | 1869 – 2026 |
-| **Active patents** | 321 |
+| **Active patents** | 322 |
 | **Expired patents** | 351 |
-| **Pending applications** | 47 |
+| **Pending applications** | 48 |
 | **Confirmed no patent** | 12 |
 | **Litigated entries** | 31 |
 | **Patent Fights (named rivalries)** | 9 |
-| **Brands** | 244 |
+| **Brands** | 245 |
 | **Named inventors** | 79 |
 | **Non-US jurisdictions** | 15 (AU, BE, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 674 |
+| **Verified entries** | 678 |
 | **Medium confidence** | 39 |
 | **Draft / in progress** | 35 |
 
@@ -1163,3 +1163,5 @@ Facts, figures and quotations taken from third-party studies and sources remain 
 - 2026-12-04: Queue batch 17 (7 cards, 727 → 734): Shimano seat height method US 8,550,551 + divisional 8,833,848 (in force to 2031), Öhlins position-sensitive shock US 6,029,958 (lapsed 2012), Avid/SRAM mechanical disc brake cable feed US 6,520,297 (lapsed 2007) + continuation 6,607,057 (expired 2020), Shimano gear-ratio suspension control US 9,199,690 (in force to 2033), Maverick/Paul Turner hydraulic-lock seat post US 7,083,180 + divisional 7,306,206 (expired 2024), Shimano two-way release lever US 7,841,258 (in force to 2027), Specialized damped seat tube US 8,888,115 (in force to 2032). Review items: figure numerals are read from the drawings. Tabled: SRAM US 8,909,424 (wireless shifting protocol; may fill the num-less "SRAM eTap / AXS wireless protocol" card, Jon to confirm), GT US 6,099,010 (same family as the GT i-Drive EP 1,086,014 card; belongs in its nums), Fox US 9,556,925 (continuation-in-part chain of the 2009 Fox bypass family). Tier v (verified on Google Patents).
 - 2026-12-04: Queue batch 18 (7 cards, 734 → 741): Shimano up-shift sprocket US 6,340,338 (expired 2020), MIT segmented-chainring automatic transmission US 6,431,573 (lapsed 2006), Trek automatic drop seatpost US 8,833,786 + divisional 9,272,745 (in force to 2032), Shimano two-position shifter mount US 8,042,427 (lapsed 2023), Merida two-damper rear suspension frame US 6,170,845 (lapsed 2005), Giant wrap-around fluid regulator US 6,286,642 (lapsed 2005), SRAM lockout with blow-off US 7,163,223 (expired 2024). Review items: figure numerals are read from the drawings. Tabled: K2 US 6,026,939 (continuation-in-part chain with carded K2 6,244,398), Specialized US 8,336,683 (parent of carded 8,960,389), Sicz/Wisseman US 7,025,522 (parent of the carded Gravity Dropper 7,422,224; belongs in its nums), Shimano US 8,744,699 (derailleur chain-guide resistance; overlaps the Shadow Plus clutch card). Tier v (verified on Google Patents).
 - 2026-12-04: Queue batch 19 (7 cards, 741 → 748): Shimano in-line lockout fork US 7,722,069 (lapsed 2022, reinstated 2023, in force to 2028), Shimano low-battery suspension control US 8,458,080 (in force to 2031), Shimano shifter-on-brake-clamp mount US 8,201,476 + divisionals 8,413,543 and 8,695,454 (in force to 2030), Bill Huang twin-cam disc caliper US 6,199,669 (lapsed 2005), Öhlins nested-tube motorcycle fork leg US 7,255,210 (lapsed 2011), Shimano motor-driven ratchet seatpost US 9,511,809 (in force to 2034), Rolando Cruz Alonzo two-stage rear suspension US 7,395,892 (lapsed 2016). Review items: figure numerals are read from the drawings; Öhlins 7,255,210 is a motorcycle fork (moto suspension is in scope). Left out: Bosch US 7,931,132 (generic vehicle damper, no bicycle in the text), Öhlins US 7,975,814 (motorcycle steering damper). Tier v (verified on Google Patents).
+
+- 2026-12-04: SQlab batch (4 cards, 748 → 752): Hild saddle with two-stiffness tape patches EP 3,936,421 B1 (granted 2024, in force to 2040), Hild/Schlecht/Holz grip EP 4,516,653 A1 (pending), Hild TPU-layer saddle EP 3,441,291 A1 (withdrawn; deemed withdrawn effective 2022-03-01) and two-level saddle EP 2,965,974 A1 (withdrawn 2016-07-15). Brand SQlab added. Review items: the withdrawn applications carry st unknown, exp null (Fludicon precedent); figure numerals read from the drawings. Tier v (verified on Google Patents and the EP B1 front page).
