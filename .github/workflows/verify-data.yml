@@ -33,6 +33,8 @@ on:
       - "index.html"
       - "tools/verify_data.js"
       - "tools/sync_counts.js"
+      - "tools/apply_updates.js"
+      - "updates/**"
       - "tools/atlas_data.js"
       - "README.md"
       - "tools/smoke_test.js"
@@ -63,6 +65,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
+
+      # Lets verify_data.js see which cards this PR adds (each needs a What's
+      # new note in updates/).
+      - name: Fetch main for comparison
+        if: github.event_name == 'pull_request'
+        run: git fetch --no-tags --depth=1 origin +refs/heads/main:refs/remotes/origin/main
 
       - name: Parse, schema-integrity and bilingual-completeness check
         run: node tools/verify_data.js

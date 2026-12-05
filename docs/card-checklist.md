@@ -95,10 +95,10 @@ broken, so you don't have to police them by eye.
 
 ## Before the PR
 
-- [ ] `node tools/sync_counts.js` (all hand-written counts) **(checked)**
 - [ ] `node tools/verify_data.js` and `node tools/smoke_test.js`
-- [ ] README "Recent updates" bullet: what was added, tier, any gap.
-      `WHATS_NEW` line for every PR that adds cards (top of the array, date
-      it goes live, `{en,fr}`, `go` = a new card); `verify_data.js` fails
-      without it. Other changes: a line if readers would notice.
+- [ ] `updates/<short-name>.json`: the README bullet (what was added, tier,
+      any gap) and, when the PR adds cards, `whats_new` `{go, en, fr}`
+      (`verify_data.js` fails without it). Don't edit README's end,
+      `WHATS_NEW` or any count: they are written on `main` after merge
+      (`updates/README.md`).
 - [ ] PR, not a push to `main`; Jon merges.

@@ -131,7 +131,7 @@ switch (cmd) {
   }
   case 'pics': {
     const files = [];   // "pictures/<name>" or "pictures2/<name>"
-    ['pictures', 'pictures2'].forEach(dn => { try { fs.readdirSync(path.join(ROOT, dn)).forEach(f => files.push(dn + '/' + f)); } catch (e) {} });
+    ['pictures', 'pictures2', 'pictures3'].forEach(dn => { try { fs.readdirSync(path.join(ROOT, dn)).forEach(f => files.push(dn + '/' + f)); } catch (e) {} });
     args.forEach(num => {
       const key = norm(num.replace(/^US/i, ''));
       /* A family card answers for all its numbers: drawings Jon uploads under

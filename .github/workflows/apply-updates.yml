@@ -1,0 +1,71 @@
+# Finishes a merged pull request on main: turns its update note into the
+# README "Recent updates" bullet and the What's new line, and brings every
+# hand-written count up to date. Then it commits straight to main.
+#
+# Why this exists (2026-12-04): every card PR used to edit the same lines
+# (the end of README.md, the top of WHATS_NEW, the At-a-glance table and the
+# count strings in index.html), so any two open PRs conflicted, and every fix
+# re-ran the ~50-minute check. Now a PR adds only its own updates/<name>.json
+# and its cards; the shared lines are written here, one merge at a time.
+#
+# Runs after a change to index.html or updates/ reaches main, and on demand
+# from the Actions tab. A commit pushed with the workflow's own token does not
+# start other workflows, so this cannot loop. Before pushing it runs
+# verify_data.js with COUNTS_STRICT=1; if that fails, nothing is pushed and
+# the run shows red.
+#
+# Adds no runtime dependency to index.html. Deleting this file means the
+# notes and counts must be applied by hand:
+#   node tools/apply_updates.js && node tools/sync_counts.js
+
+name: Apply update notes and counts
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "index.html"
+      - "updates/**"
+
+concurrency:
+  group: apply-updates
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 2
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Apply notes, sync counts, verify, push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            node tools/apply_updates.js
+            node tools/sync_counts.js
+            if [ -z "$(git status --porcelain)" ]; then
+              echo "Nothing to apply."
+              exit 0
+            fi
+            COUNTS_STRICT=1 BASE_REF=HEAD node tools/verify_data.js > verify.log || { tail -40 verify.log; exit 1; }
+            git add -A README.md index.html updates
+            git commit -m "Apply update notes and sync counts"
+            if git push origin HEAD:main; then exit 0; fi
+            echo "main moved while applying; retrying ($attempt)"
+            sleep 5
+          done
+          exit 1
