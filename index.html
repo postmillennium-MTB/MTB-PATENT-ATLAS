@@ -8327,8 +8327,23 @@ function syncHash(){
     history.replaceState(history.state,"", s?("#"+s):location.pathname+location.search);
   }catch(e){ /* URL rewriting blocked (file:// or sandboxed iframe) — deep links still readable, just not written */ }
 }
+/* Friendly Constellation links: #Constellation (any case, alone or with other
+   &-params such as &lang=fr) and #tab=constellation both mean #tab=cite, the
+   Constellation's real tab key. Rewritten in the address bar before reading. */
+function normalizeHashAliases(){
+  try{
+    const raw=(location.hash||"").slice(1); if(!raw) return;
+    const p=new URLSearchParams(raw); let changed=false, alias=false;
+    [...p.keys()].forEach(k=>{ if(k.toLowerCase()==="constellation" && !p.get(k)){ p.delete(k); alias=true; } });
+    const tb=p.get("tab");
+    if(tb && tb!=="cite" && tb.toLowerCase()==="constellation"){ p.set("tab","cite"); changed=true; }
+    if(alias){ p.delete("tab"); const rest=p.toString(); const q=new URLSearchParams("tab=cite"+(rest?"&"+rest:"")); history.replaceState(history.state,"","#"+q.toString()); return; }
+    if(changed) history.replaceState(history.state,"","#"+p.toString());
+  }catch(e){ /* sandboxed iframe or malformed hash: leave it as is */ }
+}
 function initFromHash(){
   try{
+  normalizeHashAliases();
   if(!location.hash || location.hash.length<2) return;
   const p=new URLSearchParams(location.hash.slice(1));
   HASH_SETS.forEach(k=>{
