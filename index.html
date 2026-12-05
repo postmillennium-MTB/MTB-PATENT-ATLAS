@@ -8327,8 +8327,32 @@ function syncHash(){
     history.replaceState(history.state,"", s?("#"+s):location.pathname+location.search);
   }catch(e){ /* URL rewriting blocked (file:// or sandboxed iframe) — deep links still readable, just not written */ }
 }
+/* Friendly tab links (Jon, 2026-12-05): a bare tab name such as #Constellation,
+   #match, #all, #Fights or #category (any case, alone or with other &-params
+   such as &lang=fr), or #tab=<that name>, opens that tab. Rewritten in the
+   address bar to the real #tab=<key> form before the hash is read. */
+const TAB_ALIASES={constellation:"cite",cite:"cite",match:"match",all:"all",tout:"all",
+  fights:"fights",batailles:"fights",category:"cat",categories:"cat",categorie:"cat","catégorie":"cat",
+  atlas:"stats",favorites:"fav",favourites:"fav",favoris:"fav",notabike:"nb",nb:"nb",
+  status:"st",story:"badge",inventors:"inv",brands:"brand"};
+function normalizeHashAliases(){
+  try{
+    const raw=(location.hash||"").slice(1); if(!raw) return;
+    const p=new URLSearchParams(raw); let target=null;
+    [...p.keys()].forEach(k=>{
+      const key=TAB_ALIASES[k.toLowerCase()];
+      if(key && !p.get(k)){ p.delete(k); if(!target) target=key; }
+    });
+    const tb=p.get("tab"), tbKey=tb && TAB_ALIASES[tb.toLowerCase()];
+    if(tbKey && tbKey!==tb){ p.set("tab",tbKey); }
+    else if(!target) return;
+    if(target && !tb){ const rest=p.toString(); history.replaceState(history.state,"","#tab="+target+(rest?"&"+rest:"")); return; }
+    history.replaceState(history.state,"","#"+p.toString());
+  }catch(e){ /* sandboxed iframe or malformed hash: leave it as is */ }
+}
 function initFromHash(){
   try{
+  normalizeHashAliases();
   if(!location.hash || location.hash.length<2) return;
   const p=new URLSearchParams(location.hash.slice(1));
   HASH_SETS.forEach(k=>{
