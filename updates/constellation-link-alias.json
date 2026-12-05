@@ -1,3 +1,0 @@
-{
-  "readme": "Friendly tab links: a tab name after the # (any capitalisation, with or without &lang=fr), such as #Constellation, #Match, #All, #Fights or #Category, or the same name in #tab=…, now opens that tab; the address is rewritten to the standard #tab= form (for example #tab=cite for the Constellation)."
-}
