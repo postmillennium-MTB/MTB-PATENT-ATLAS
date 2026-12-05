@@ -1,0 +1,179 @@
+{
+ "number": "US2130123A",
+ "title": "Game",
+ "inventors": [
+  "Ebert Edward"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Wolgen Company",
+  "Chicago Coin Machine Co",
+  "Homer E Gillespie",
+  "Connell Edward",
+  "Metz Christopher",
+  "Metz Christopher",
+  "Buzz C Quimby",
+  "James S Hofsetz",
+  "Gene W Gray",
+  "Raymond T Moloney",
+  "George A Hatherell",
+  "John P Reynolds",
+  "Gen Patent Corp",
+  "Cusano Paul",
+  "American Nat Bank And Trust Co",
+  "Joseph E Beck",
+  "Zifferblatt Murray",
+  "Joseph R. Winkleman",
+  "Sms Manufacturing Corporation",
+  "Chicago Coin Machine Co",
+  "Wolgen Company",
+  "Metz Christopher",
+  "Metz Christopher",
+  "Connell Edward",
+  "George A Hatherell",
+  "Raymond T Moloney",
+  "Homer E Gillespie",
+  "James S Hofsetz",
+  "Gene W Gray",
+  "Buzz C Quimby",
+  "John P Reynolds",
+  "Gen Patent Corp",
+  "American Nat Bank And Trust Co",
+  "Cusano Paul",
+  "Joseph E Beck",
+  "Joseph R. Winkleman",
+  "Zifferblatt Murray",
+  "Sms Manufacturing Corporation"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US120899A",
+ "priority_date": "1937-01-16",
+ "filing_date": "1937-01-16",
+ "publication_date": "1938-09-13",
+ "grant_date": "1938-09-13",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "1955-09-13",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "",
+ "family": [
+  "US2130123A"
+ ],
+ "cites": [],
+ "cited_by": [
+  {
+   "pn": "US2435141A",
+   "title": "Amusement game"
+  },
+  {
+   "pn": "US2435880A",
+   "title": "Electronic control system"
+  },
+  {
+   "pn": "US2482336A",
+   "title": "Return playing-surface game apparatus"
+  },
+  {
+   "pn": "US2514029A",
+   "title": "Amusement game"
+  },
+  {
+   "pn": "US2530896A",
+   "title": "Magnetic disk for shuffleboard tables"
+  },
+  {
+   "pn": "US2585153A",
+   "title": "Polarized electromagnetic shuffleboard"
+  },
+  {
+   "pn": "US2591869A",
+   "title": "Electrical bingo game board"
+  },
+  {
+   "pn": "US2594434A",
+   "title": "Bingo game apparatus"
+  },
+  {
+   "pn": "US2607865A",
+   "title": "Game apparatus"
+  },
+  {
+   "pn": "US2610277A",
+   "title": "Ball game switch"
+  },
+  {
+   "pn": "US2646987A",
+   "title": "Scoring system for ball games"
+  },
+  {
+   "pn": "US2654163A",
+   "title": "Automatic indicator for television quiz shows"
+  },
+  {
+   "pn": "US2660434A",
+   "title": "Pocketed ball game apparatus"
+  },
+  {
+   "pn": "US2798723A",
+   "title": "Billiard type game boards"
+  },
+  {
+   "pn": "US2882057A",
+   "title": "Selective multi-section ball shutter"
+  },
+  {
+   "pn": "US3044778A",
+   "title": "Coin-operated game"
+  },
+  {
+   "pn": "US3384375A",
+   "title": "Game board with projectile receivers, selectively operated switches, and indicators"
+  },
+  {
+   "pn": "US3392975A",
+   "title": "Bowling alley with skill equalizing means"
+  },
+  {
+   "pn": "US5014988A",
+   "title": "Poker roll game"
+  }
+ ],
+ "events": [
+  {
+   "date": "1937-01-16",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "1937-01-16",
+   "type": "priority",
+   "title": "Priority to US120899A"
+  },
+  {
+   "date": "1938-09-13",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1938-09-13",
+   "type": "publication",
+   "title": "Publication of US2130123A"
+  },
+  {
+   "date": "1955-09-13",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

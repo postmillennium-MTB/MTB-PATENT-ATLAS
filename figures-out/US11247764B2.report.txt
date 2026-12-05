@@ -1,0 +1,170 @@
+patent: US11247764B2
+source: https://patentimages.storage.googleapis.com/c6/3d/cd/c002d45acd1719/US11247764.pdf
+pages: 15
+per-page extracted text length: {1: 2402, 2: 618, 3: 120, 4: 178, 5: 119, 6: 146, 7: 203, 8: 139, 9: 147, 10: 6765, 11: 7756, 12: 7714, 13: 7767, 14: 7148, 15: 3965}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+US011247764B2
+
+( 12 ) United States Patent
+
+( 10) Patent No .: US 11,247,764 B2
+(45 ) Date of Patent :
+Feb. 15 , 2022
+
+Lammers - Meis et al .
+
+( 54 ) BOAT STEERING AND PROPULSION
+
+( 56 )
+
+References Cited
+
+SYSTEM
+
+U.S. PATENT DOCUMENTS
+
+( 71 ) Applicant: Garmin Switzerland GmbH ,
+Schaffhausen ( CH )
+( 72 ) Inventors: David F. Lammers -Meis , Overland
+Park , KS (US ) ; Jason D. Howe , Olathe,
+KS (US )
+
+Assignee : Garmin Switzerland GmbH
+( * ) Notice: Subject to any disclaimer, the term of this
+patent is extended or adjusted under 35
+
+4,382,574 A * 5/1983 Ellestad
+
+4,688,994 A * 8/1987 Gongwer
+5,131,875 A * 7/1992 Lee
+
+( Continued )
+
+( 73 )
+
+U.S.C. 154 ( b ) by 74 days.
+( 21 ) Appl. No .: 16 /782,734
+( 22 ) Filed :
+
+KR
+
+20180001004 U
+
+lished prior to Feb. 5 , 2020 .
+
+( Continued )
+
+Aug. 6 , 2020
+
+Related U.S. Application Data
+( 60 ) Provisional application No. 62/ 801,472 , filed on Feb.
+5 , 2019 .
+Int . Cl .
+
+B63H 21/17
+B63B 34/20
+
+( 2006.01 )
+( 2020.01)
+
+B63H 25/52
+?63H 25/02
+
+(2006.01 )
+( 2006.01 )
+
+Assistant Examiner - Jovon E Hayes
+(74 ) Attorney, Agent, or Firm — Samuel M. Korte ; Max
+M. Ali
+
+connected to the boat with a propeller, and propulsion
+
+B63H 21/17 (2013.01 ) ; B63B 34/20
+
+( 2020.02 ) ; B63H 25/02 ( 2013.01 ) ; B63H
+
+25/52 (2013.01 ) ; B63B 34/26 (2020.02 )
+
+( 58 ) Field of Classification Search
+CPC
+
+Primary Examiner S. Joseph Morano
+
+ABSTRACT
+( 57 )
+Techniques are disclosed to enable a system for controlling
+the propulsion and steering of a boat by a boat operator. The
+boat has at least one propulsion and steering motor assembly
+
+( 2020.01 )
+
+B63B 34/26
+( 52 ) U.S. CI .
+CPC
+
+4/2018
+
+Printout from https://bixpy.com/bixpy-outboard-kit-for-kayaks/, pub
+
+Prior Publication Data
+
+US 2020/0247516 A1
+
+( 51 )
+
+FOREIGN PATENT DOCUMENTS
+
+OTHER PUBLICATIONS
+
+Feb. 5 , 2020
+
+( 65 )
+
+B63H 20/06
+248/641
+B63H 16/08
+416/74
+B63H 20/007
+440/7
+
+B63B 34/20 ; B63B 34/26 ; B63H 21/17 ;
+
+motor. It also has left and right pivoting pedals to provide a
+signal that controls the angle of the propeller so that if the
+left pedal is pivoted in a first pivot direction by a first
+
+percentage and the right pedal is pivoted in a second pivot
+direction by a second percentage, the boat executes a turn ,
+moves forward , or moves in reverse .
+
+B63H 25/02
+
+18 Claims , 7 Drawing Sheets
+
+See application file for complete search history.
+
+130
+
+100
+19
+
+-18
+
+18
+
+110
+12
+10
+
+14
+
+15
+
+16
+
+13
+
+11
+
+

@@ -1,0 +1,194 @@
+{
+ "number": "US11247764B2",
+ "title": "Boat steering and propulsion system",
+ "inventors": [
+  "David F. Lammers-Meis",
+  "Jason D. Howe"
+ ],
+ "assignee_original": [
+  "Garmin Switzerland GmbH",
+  "Nicholas Fenley Gibson",
+  "Randall G. Haynes",
+  "Randall G. Haynes",
+  "Julian Phox Containne",
+  "ヤンマーパワーテクノロジー株式会社",
+  "Garmin Switzerland Gmbh",
+  "Garmin Switzerland Gmbh",
+  "Hobie Cat Ip, Llc",
+  "ヤマハ発動機株式会社",
+  "Hui Zhou",
+  "Rhodan Marine Systems Of Florida, Llc",
+  "Zoom Fins Llc",
+  "Shanghai Yujet, Co. Ltd.",
+  "Shanghai Yujet, Co. Ltd.",
+  "Everett Ellestad",
+  "Innerspace Corporation",
+  "Lee Warren D",
+  "Campbell; James Stewart",
+  "Caples Sean G",
+  "Southern Marine, Inc.",
+  "Wood Scott A",
+  "Ranko Lazarevic",
+  "이정석",
+  "Brunswick Corporation",
+  "James F. Kramer",
+  "Fred Langham",
+  "Garmin Switzerland Gmbh",
+  "Everett Ellestad",
+  "Innerspace Corporation",
+  "Lee Warren D",
+  "Campbell; James Stewart",
+  "Caples Sean G",
+  "Southern Marine, Inc.",
+  "Wood Scott A",
+  "Ranko Lazarevic",
+  "Brunswick Corporation",
+  "James F. Kramer",
+  "이정석",
+  "Fred Langham",
+  "Fred Langham",
+  "Nicholas Fenley Gibson",
+  "Nicholas Fenley Gibson",
+  "Randall G. Haynes",
+  "Randall G. Haynes",
+  "Julian Phox Containne"
+ ],
+ "assignee_current": [
+  "Garmin Switzerland GmbH"
+ ],
+ "application": "US16/782,734",
+ "priority_date": "2019-02-05",
+ "filing_date": "2020-02-05",
+ "publication_date": "2022-02-15",
+ "grant_date": "2022-02-15",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2040-04-19",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "Techniques are disclosed to enable a system for controlling the propulsion and steering of a boat by a boat operator. The boat has at least one propulsion and steering motor assembly connected to the boat with a propeller, and a propulsion motor. It also has left and right pivoting pedals to provide a signal that controls the angle of the propeller so that if the left pedal is pivoted in a first pivot direction by a first percentage and the right pedal is pivoted in a second pivot direction by a second percentage, the boat executes a turn, moves forward, or moves in reverse.",
+ "family": [
+  "US11247764B2",
+  "US11608152B2",
+  "US20200247516A1",
+  "US20220126966A1"
+ ],
+ "cites": [
+  {
+   "pn": "US4382574A",
+   "title": "Motor mount for canoes"
+  },
+  {
+   "pn": "US4688994A",
+   "title": "Watercraft propulsion device"
+  },
+  {
+   "pn": "US5131875A",
+   "title": "Dual motor control and steering system for watercraft"
+  },
+  {
+   "pn": "US6132267A",
+   "title": "Propulsion system for a boat"
+  },
+  {
+   "pn": "US20070012236A1",
+   "title": "Motorized kayak"
+  },
+  {
+   "pn": "US7575491B1",
+   "title": "Controller for an electric propulsion system for watercraft"
+  },
+  {
+   "pn": "US20100009579A1",
+   "title": "Solar powered kayak outrigger"
+  },
+  {
+   "pn": "US8091501B2",
+   "title": "Amphibious boats, canoes and kayaks"
+  },
+  {
+   "pn": "KR20180001004U",
+   "title": "Kayak with motor propulsion"
+  },
+  {
+   "pn": "US10053200B1",
+   "title": "Universal propulsion systems for small boats"
+  },
+  {
+   "pn": "US20190308709A1",
+   "title": "Personal watercraft"
+  },
+  {
+   "pn": "US20190337598A1",
+   "title": "Kayak With Side Mounted Motors"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20220332402A1",
+   "title": "Motor Mount For Non-Powered Small Vessel"
+  },
+  {
+   "pn": "US11878776B1",
+   "title": "Kayak motor and motor mounting apparatus"
+  },
+  {
+   "pn": "USD1020599S1",
+   "title": "Combined kayak motor and motor mounting apparatus"
+  },
+  {
+   "pn": "US20250100665A1",
+   "title": "Modular Water Propulsion With Interchangeable Mounts and Controls"
+  }
+ ],
+ "events": [
+  {
+   "date": "2020-02-05",
+   "type": "filed",
+   "title": "Application filed by Garmin Switzerland GmbH"
+  },
+  {
+   "date": "2020-02-05",
+   "type": "priority",
+   "title": "Priority to US16/782,734"
+  },
+  {
+   "date": "2020-02-05",
+   "type": "reassignment",
+   "title": "Assigned to GARMIN SWITZERLAND GMBH"
+  },
+  {
+   "date": "2020-08-06",
+   "type": "publication",
+   "title": "Publication of US20200247516A1"
+  },
+  {
+   "date": "2022-01-06",
+   "type": "priority",
+   "title": "Priority to US17/569,968"
+  },
+  {
+   "date": "2022-02-15",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2022-02-15",
+   "type": "publication",
+   "title": "Publication of US11247764B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2040-04-19",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

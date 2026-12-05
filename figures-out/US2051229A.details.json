@@ -1,0 +1,107 @@
+{
+ "number": "US2051229A",
+ "title": "Pinball game",
+ "inventors": [
+  "Milton N Tigerman"
+ ],
+ "assignee_original": [
+  "RAYMOND T MOLONEY",
+  "David D Levitt",
+  "Douglas R Wiser",
+  "Abraham R Zaichick",
+  "Hughes Elmer",
+  "Robert J. Creely",
+  "Epoch Co., Ltd.",
+  "Williams Electronics Games, Inc.",
+  "David D Levitt",
+  "Douglas R Wiser",
+  "Abraham R Zaichick",
+  "Hughes Elmer",
+  "Robert J. Creely",
+  "Epoch Co., Ltd.",
+  "Williams Electronics Games, Inc."
+ ],
+ "assignee_current": [
+  "RAYMOND T MOLONEY"
+ ],
+ "application": "US18421A",
+ "priority_date": "1935-04-26",
+ "filing_date": "1935-04-26",
+ "publication_date": "1936-08-18",
+ "grant_date": "1936-08-18",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "1953-08-18",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "",
+ "family": [
+  "US2051229A"
+ ],
+ "cites": [],
+ "cited_by": [
+  {
+   "pn": "US2551023A",
+   "title": "Ball transfer mechanism for ball games"
+  },
+  {
+   "pn": "US2577222A",
+   "title": "Ball centering and propelling mechanism for playing boards"
+  },
+  {
+   "pn": "US2631041A",
+   "title": "Horse racing game"
+  },
+  {
+   "pn": "US2860878A",
+   "title": "Simulated baseball game"
+  },
+  {
+   "pn": "US3417995A",
+   "title": "Chance controlled electrical racing game apparatus"
+  },
+  {
+   "pn": "US4055342A",
+   "title": "Baseball game amusement device"
+  },
+  {
+   "pn": "US5350174A",
+   "title": "Below the playfield ball delivery system for a pinball game"
+  }
+ ],
+ "events": [
+  {
+   "date": "1935-04-26",
+   "type": "filed",
+   "title": "Application filed by RAYMOND T MOLONEY"
+  },
+  {
+   "date": "1935-04-26",
+   "type": "priority",
+   "title": "Priority to US18421A"
+  },
+  {
+   "date": "1936-08-18",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1936-08-18",
+   "type": "publication",
+   "title": "Publication of US2051229A"
+  },
+  {
+   "date": "1953-08-18",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}
