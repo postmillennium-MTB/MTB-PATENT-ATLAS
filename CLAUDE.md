@@ -85,17 +85,19 @@ batch* in `docs/reference.md`: present up to 10 candidates first, wait for his p
    next to related cards (`entry.js near`). Register new `who[]` names in
    `BRANDS`/`INVENTORS` first. Add with `node tools/entry.js add`.
 5. `python3 tools/make_thumbs.py pictures2/<new first drawing>` for each.
-6. `node tools/sync_counts.js` (updates all 11 hand-written counts in README
-   and index.html), then `node tools/verify_data.js` and
-   `node tools/smoke_test.js` (`cd tools && npm install` once).
-7. README "Recent updates": append one bullet (what, tier, any gap). Every
-   PR that adds cards also adds a `WHATS_NEW` line at the top of that array
-   (date = the day it goes live, `{en,fr}`, `go` = one new card's ref);
-   `verify_data.js` fails if a README card bullet is newer than the newest
-   `WHATS_NEW` date. Open the PR.
-8. After merge, GitHub opens follow-up PRs by itself: thumbnails
-   (`thumbs.yml`), card link pages (`card-pages.yml`) and the citation map
-   (`citation-map.yml`). Nothing to rebuild by hand.
+6. `node tools/verify_data.js` and `node tools/smoke_test.js`
+   (`cd tools && npm install` once).
+7. **Don't edit the shared lines**: not the end of README.md, not the top of
+   `WHATS_NEW`, not any count (don't run `sync_counts.js` in a PR). Instead
+   add one file `updates/<short-name>.json` with the README bullet (what,
+   tier, any gap) and, for new cards, the What's new line (`{go, en, fr}`);
+   format in `updates/README.md`. `verify_data.js` fails if the PR adds cards
+   without one. This keeps parallel PRs conflict-free. Open the PR.
+8. After merge, `apply-updates.yml` writes the note's bullet and What's new
+   line (dated that day) and syncs every count, straight to `main`. GitHub
+   also opens follow-up PRs: thumbnails (`thumbs.yml`), card link pages
+   (`card-pages.yml`) and the citation map (`citation-map.yml`). Nothing to
+   rebuild by hand.
 
 ## The card schema
 
@@ -150,7 +152,7 @@ egress is open.
 ```bash
 node tools/verify_data.js   # parse, schema, registries, links, wording, counts (CI runs it)
 node tools/smoke_test.js    # real browser: search, rabbit holes, views, tabs (CI runs it)
-node tools/sync_counts.js   # fix the hand-written counts it reports
+node tools/sync_counts.js   # counts; runs on main after merge, not in PRs
 ```
 
 Run both before every PR that touches `index.html`. A missing field

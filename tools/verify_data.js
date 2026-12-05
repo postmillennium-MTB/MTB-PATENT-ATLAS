@@ -377,10 +377,19 @@ try { require('./atlas_data').loadAtlas(htmlPath); }
 catch (e) { hardFailures.push(`D must hold one JSON object per line (tools/entry.js relies on it): ${e.message}`); }
 
 /* Hand-written counts (README table + intro, meta tags, share and banner
-   text) must match the data. Fix with: node tools/sync_counts.js */
+   text). Since 2026-12-04 a pull request leaves them alone: after a merge,
+   .github/workflows/apply-updates.yml runs tools/sync_counts.js on main, so
+   two open PRs no longer fight over the same lines. Here a stale count is
+   only reported, unless COUNTS_STRICT=1 (set by that workflow, which must
+   leave main with every count right). A count pattern that stops matching
+   always fails. */
 {
   const r = require('child_process').spawnSync(process.execPath, [path.join(__dirname, 'sync_counts.js'), '--check'], { encoding: 'utf8' });
-  if (r.status !== 0) hardFailures.push('hand-written counts are out of date -- run: node tools/sync_counts.js\n' + (r.stdout + r.stderr).trim());
+  const out = (r.stdout + r.stderr).trim();
+  if (/pattern not found/.test(out)) hardFailures.push('sync_counts.js: a count pattern no longer matches\n' + out);
+  else if (r.status !== 0 && process.env.COUNTS_STRICT === '1') hardFailures.push('hand-written counts are out of date -- run: node tools/sync_counts.js\n' + out);
+  else if (r.status !== 0) console.log('\ncounts: some hand-written counts differ from the data; they are synced on main after merge (informational).');
+  else console.log('\ncounts: all current.');
 }
 
 /* Brand-first titles (informational): a card tagged with a brand whose
@@ -542,6 +551,47 @@ if (orphanThumbs.length) console.log('  no longer used (' + orphanThumbs.length 
     console.error(`::error::README adds cards on ${newestCards} but the newest WHATS_NEW line is ${newestWN}: add a WHATS_NEW line (date, {en,fr}, go: a new card) at the top of the array.`);
     hardFailures.push('whats-new behind README');
   } else console.log(`\nwhat's new: newest line ${newestWN}, newest card bullet ${newestCards || 'none'}`);
+}
+
+/* Update notes (updates/*.json): one small file per PR that carries its
+   README bullet and What's new line; applied on main after merge by
+   tools/apply_updates.js. Check their shape here so a bad note fails the PR,
+   not the run on main. */
+const { checkNote, readNotes } = require('./apply_updates');
+{
+  const isRef = r => validRefs.has(r) || D.some(d => d.num && (d.num === r || (d.nums || []).includes(r))) ||
+    D.some(d => !d.num && d.t && d.t.en && d.t.en.toLowerCase()
+      .replace(/\(.*?\)/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40) === r);
+  const notes = readNotes();
+  const bad = notes.flatMap(n => n.err ? [`${n.name}: ${n.err}`] : checkNote(n.note, n.name, isRef));
+  bad.forEach(b => hardFailures.push('update note ' + b));
+  console.log(`\nupdate notes waiting to be applied: ${notes.length}${bad.length ? `, ${bad.length} problem(s)` : ''}`);
+
+  /* A PR that adds cards must say so on the What's new strip: either a new
+     note with whats_new, or (old style) a new WHATS_NEW line. Compared with
+     BASE_REF (default origin/main); skipped when git can't see it. */
+  const base = process.env.BASE_REF || 'origin/main';
+  const git = args => require('child_process').spawnSync('git', args, { cwd: repoRoot, encoding: 'utf8', maxBuffer: 64 << 20 });
+  const baseHtml = git(['show', `${base}:index.html`]);
+  if (baseHtml.status === 0) {
+    const numsOf = text => new Set(text.split('\n').map(l => {
+      try { const d = JSON.parse(l.trim().replace(/,$/, '')); return d.num || (d.t && d.t.en); } catch (e) { return null; }
+    }).filter(Boolean));
+    const lines = h => h.split('\n');
+    const dBlock = h => { const L = lines(h), a = L.indexOf('const D = ['); let b = a + 1; while (b < L.length && L[b] !== '];') b++; return L.slice(a + 1, b).join('\n'); };
+    const before = numsOf(dBlock(baseHtml.stdout)), after = numsOf(dBlock(html));
+    const added = [...after].filter(k => !before.has(k));
+    if (added.length) {
+      const baseNotes = new Set((git(['ls-tree', '--name-only', base, 'updates/']).stdout || '').split('\n').filter(Boolean));
+      const newNoteWithWN = notes.some(n => !baseNotes.has(n.name) && n.note && n.note.whats_new);
+      const wnLines = h => ((h.match(/const WHATS_NEW = \[([\s\S]*?)\n\];/) || [])[1] || '').split('\n').filter(l => l.trim()).length;
+      const newWNLine = wnLines(html) > wnLines(baseHtml.stdout);
+      if (!newNoteWithWN && !newWNLine) {
+        console.error(`::error::This change adds ${added.length} card(s) (${added.slice(0, 5).join(', ')}) but no update note with "whats_new". Add updates/<short-name>.json (see updates/README.md).`);
+        hardFailures.push('new cards without a What\'s new note');
+      } else console.log(`new cards vs ${base}: ${added.length}, What's new covered`);
+    } else console.log(`new cards vs ${base}: none`);
+  } else console.log(`new cards: ${base} not available, skipped (set BASE_REF to compare)`);
 }
 
 if (hardFailures.length) {

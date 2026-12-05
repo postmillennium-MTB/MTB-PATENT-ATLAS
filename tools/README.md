@@ -64,8 +64,10 @@ python3 tools/patent_details.py US9422993B2 --out figures-out   # needs patents.
 
 `entry.js add`/`replace` validate the card first (required fields, `{en,fr}`
 text, registered `who[]`, number format, image files exist) and refuse to
-write on a hard problem. `sync_counts.js --check` runs inside
-`verify_data.js`, so CI fails when a count drifts. `patent_details.py` runs in
+write on a hard problem. `sync_counts.js` runs on `main` after each
+merge (`apply-updates.yml`, with `apply_updates.js`, which turns the PR's
+`updates/*.json` note into the README bullet and the `WHATS_NEW` line); in a
+PR `verify_data.js` only reports stale counts. `patent_details.py` runs in
 the **Fetch patent figure** workflow after the crops and writes
 `<number>.details.md`, `.details.json` and a draft `.card.json` beside them;
 it never fails the run.

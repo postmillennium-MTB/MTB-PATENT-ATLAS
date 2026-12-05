@@ -12,6 +12,10 @@ win; a few known stale lines are corrected in place below:
   line in the batch workflow predates it.
 - The blocked-site list is from September 2026; see CLAUDE.md "What this
   container can reach" for the current state.
+- Since 2026-12-04 a PR no longer syncs counts, appends README bullets or
+  adds `WHATS_NEW` lines: it adds `updates/<name>.json` and
+  `apply-updates.yml` does the rest on `main` (see `updates/README.md`).
+  Steps below that say otherwise are superseded.
 - Count sync is now `node tools/sync_counts.js`; card wording rules are
   summarised in `docs/card-checklist.md`; expiry arithmetic is
   `node tools/patent_term.js`.
