@@ -34,6 +34,7 @@ on:
     paths:
       - "pictures/**"
       - "pictures2/**"
+      - "pictures3/**"
       - "index.html"
       - "!pictures/thumbs/**"
 

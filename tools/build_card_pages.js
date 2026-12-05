@@ -49,6 +49,10 @@ function grab(re, label) {
   return m[1];
 }
 const D = eval('let D=[' + grab(/const D = \[([\s\S]*?)\n\];/, 'the D array') + '\n];D');
+/* NB = the non-bike Rabbit Hole: its cards get link pages too, so a shared
+   card previews like any other. Its refs follow the same rule as in index.html. */
+const NB = eval('let NB=[' + grab(/const NB = \[([\s\S]*?)\n\];/, 'the NB array') + '\n];NB');
+const ALL = D.concat(NB);
 const REF_ALIASES = eval('(' + grab(/const REF_ALIASES = (\{[\s\S]*?\n\});/, 'REF_ALIASES') + ')');
 
 const txEN = f => (f == null ? '' : typeof f === 'object' ? (f.en || '') : String(f));
@@ -67,6 +71,10 @@ function computeRefs() {
       refs.push(txEN(d.t).toLowerCase().replace(/\(.*?\)/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40));
     }
   });
+  const nbCounts = {};
+  NB.forEach(d => { if (d.num) nbCounts[d.num] = (nbCounts[d.num] || 0) + 1; });
+  NB.forEach(d => refs.push(d.num ? (nbCounts[d.num] > 1 ? d.num + '-nb' : d.num)
+    : txEN(d.t).toLowerCase().replace(/\(.*?\)/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40)));
   return refs;
 }
 
@@ -221,12 +229,12 @@ const bad = [];
 const SAFE_REF = /^[A-Za-z0-9][A-Za-z0-9-]*$/;
 refs.forEach((ref, i) => {
   if (!SAFE_REF.test(ref)) { bad.push(ref); return; }
-  pages.set(ref, page(ref, D[i], ref));
+  pages.set(ref, page(ref, ALL[i], ref));
 });
 Object.entries(REF_ALIASES).forEach(([from, to]) => {
   const i = refs.indexOf(to);
   if (i < 0 || !SAFE_REF.test(from) || pages.has(from)) return;  // verify_data.js reports dead aliases
-  pages.set(from, page(from, D[i], to));
+  pages.set(from, page(from, ALL[i], to));
 });
 if (bad.length) console.warn(`::warning::No page for refs that are not URL-safe: ${bad.join(', ')}`);
 

@@ -51,15 +51,36 @@ const MIN_EXPECTED_CARDS = 1; // any of these terms returning 0 is itself suspic
   // in D on a single click, making it a stronger whole-file check than
   // any individual search term below.
   // A guided tour (.rh-tour) opens only its own stops, so the full-list
-  // check clicks the first automatic hole instead.
+  // check clicks the first automatic hole instead (not the non-bike one either).
   errors.length = 0;
-  await page.click('.rh-card:not(.rh-tour) >> nth=0');
+  await page.click('.rh-card:not(.rh-tour):not(.rh-nb) >> nth=0');
   await page.waitForTimeout(400);
   const rhCards = await page.locator('.card').count();
   console.log(`rabbit hole click: ${rhCards} cards rendered, errors: ${JSON.stringify(errors)}`);
   if (errors.length || rhCards < MIN_EXPECTED_CARDS) {
     failed = true;
     console.error('::error::Rabbit Holes click crashed or rendered too few cards.');
+  }
+
+  /* Non-bike Rabbit Hole (NB): its pinned hole opens a list of exactly the NB
+     cards, a #p= link to an NB card opens it from the bike list, and NB cards
+     never reach search, which runs over D only. */
+  {
+    errors.length = 0;
+    await page.evaluate(() => { activeTab = DEFAULT_TAB; listTheme = null; renderTabs(); render(); });
+    await page.waitForTimeout(200);
+    await page.click('.rh-card.rh-nb');
+    await page.waitForTimeout(400);
+    const nb = await page.evaluate(() => ({ tab: activeTab, n: NB.length, shown: document.querySelectorAll('#nbList .card').length, total: document.querySelectorAll('.card').length, search: countForQuery('Skurf') }));
+    await page.evaluate(() => { activeTab = 'all'; renderTabs(); render(); jumpToCard(cardRef(NB[0])); });
+    await page.waitForTimeout(500);
+    const opened = await page.evaluate(() => { const c = document.getElementById('p-' + cardRef(NB[0])); return { tab: activeTab, open: !!(c && c.classList.contains('open')) }; });
+    console.log(`non-bike rabbit hole: tab ${nb.tab}, ${nb.shown} of ${nb.n} cards, search hits ${nb.search}, #p= opens: ${JSON.stringify(opened)}, errors: ${JSON.stringify(errors)}`);
+    if (errors.length || nb.tab !== 'nb' || nb.shown !== nb.n || nb.total !== nb.n || nb.search !== 0 || !opened.open || opened.tab !== 'nb') {
+      failed = true;
+      console.error('::error::Non-bike Rabbit Hole: wrong list, leaked into search, or #p= link did not open its card.');
+    }
+    await page.evaluate(() => { activeTab = DEFAULT_TAB; listTheme = null; renderTabs(); render(); });
   }
 
   /* Guided tours: every tour opens its stops in order (count matches the
@@ -676,7 +697,7 @@ const MIN_EXPECTED_CARDS = 1; // any of these terms returning 0 is itself suspic
     const p = await browser.newPage();
     await p.goto(filePath);
     await p.waitForTimeout(400);
-    const r = await p.evaluate(() => ({ refs: D.map(cardRef), url: cardShareUrl(cardRef(D[0])) }));
+    const r = await p.evaluate(() => ({ refs: D.concat(NB).map(cardRef), url: cardShareUrl(cardRef(D[0])) }));
     const diff = r.refs.map((x, i) => x === genRefs[i] ? null : `${x} vs ${genRefs[i]}`).filter(Boolean);
     const urlOk = r.url === `https://postmillennium-mtb.github.io/MTB-PATENT-ATLAS/p/${encodeURIComponent(r.refs[0])}/`;
     console.log(`card link pages: ${r.refs.length} refs, ${diff.length} differ from build_card_pages.js; share url ${r.url}`);
