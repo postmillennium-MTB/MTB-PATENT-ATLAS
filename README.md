@@ -6,7 +6,7 @@
 
 🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
 
-- **What it is:** An interactive timeline of mountain bike intellectual property: 761 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
+- **What it is:** An interactive timeline of mountain bike intellectual property: 762 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
 - **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are still in force.
 - **Languages:** English and French, switchable in the header.
 
@@ -37,9 +37,9 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 
 | | |
 |---|---|
-| **Total entries** | 761 |
+| **Total entries** | 762 |
 | **Year range** | 1869 – 2026 |
-| **Active patents** | 326 |
+| **Active patents** | 327 |
 | **Expired patents** | 356 |
 | **Pending applications** | 48 |
 | **Confirmed no patent** | 12 |
@@ -48,7 +48,7 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 | **Brands** | 248 |
 | **Named inventors** | 79 |
 | **Non-US jurisdictions** | 15 (AU, BE, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 688 |
+| **Verified entries** | 689 |
 | **Medium confidence** | 38 |
 | **Draft / in progress** | 35 |
 
@@ -1174,3 +1174,4 @@ Facts, figures and quotations taken from third-party studies and sources remain 
 - 2026-12-04: Non-bike Rabbit Hole ("Not a bike" / "Hors vélo"): a separate `NB` array in index.html holding patents from outside the bike world, with drawings in pictures3/. First 10 non-bike patents, all tier v: Ballou dumb-bells US 113,966; Magie Phillips Landlord's Game US 1,509,312; Electrolux/Ell vacuum cleaner US 1,938,378; Senne hose-propelled vacuum US 2,632,524; Berliner propelled surfboard US 3,019,760; Guin Skurf-Board US 3,313,265; Schinke skate board US 3,399,904; Campbell snow vehicle US 4,221,394; Universal multi-passenger ride vehicle US 10,293,837 (+ parent US 9,889,860); NantG content creation US 12,179,091 B2 (granted 2024, to 2041; pending continuation US 2025/0170476 A1 and EP/JP/KR/CN members on the card). They stay out of the bike counts, search, chips, Match, Patent of the day, What's new and the Constellation; the pinned "Not a bike" rabbit hole opens #tab=nb, and #p= links open them. Optional `why:{en,fr}` field holds Jon's own "Why I like it" note (empty for now). Gaps: Lars Ell's sibling Electrolux patents US 1,842,900 and 1,965,765 (same 1929 German priority) are not on the card.
 - 2026-12-04: Not a bike Rabbit Hole, second batch: Smith kitchen utensil US 285,439; Dunning washing machine US 376,238; Whitcher plow US 1,020,240; Stoeffler mouse trap US 1,491,829; Gans play pen US 2,491,966; Chika bicycle-based car and sidecar US 4,217,970 + US 4,229,018 (one card: both continuations-in-part of the same 1974 application); Marc Sadler ski boot US 4,019,267; Shuffle Master/Bally card shuffler US 10,004,976; Apple touch-screen heuristics US 8,564,544 (granted form of US 2008/0122796 A1; continuation US 7,479,949 in nums); Mortarless Technologies fire ring design US D654,580 (family D648,428, D664,635, D699,333); Manitowoc movable-counterweight crane JP 6,869,297 B2 (US/EP family in nums); Bridgestone golf ball US 11,103,753. Drawings in pictures3/. Tier v (facts read on Google Patents and the patent PDFs). No What's new line: the non-bike cards stay off that strip.
 - 2026-12-05: Not a bike Rabbit Hole: seven more patents from Jon's list. Pottin rotating billiard table US 175,495 (1876), Staker universal game board US 1,593,146 (1926), Tigerman light-up pinball US 2,051,229 (1936, assignor to Raymond T. Moloney), Ebert linked ball-rolling game US 2,130,123 (1938), Conti field goal game toy US 3,888,485 (1975), Garmin foot-pedal kayak steering and propulsion US 11,247,764 (2022; continuation US 11,608,152 in nums; 74 days PTA, exp 2040) and Stern Pinball permanent-magnet ball lock US 12,172,091 (2024; 686 days PTA, exp 2043). Tier v (dates, inventors, assignees and PTA read from the patent PDFs and Google Patents). Drawings in pictures3/. Out of counts, search, Match, Patent of the day and the Constellation, like the rest of the hole.
+- 2026-12-05: Garmin watch and fitness-band design patents, one card: US D806,581 (filed 2016, granted 2018), D846,747 (2017/2019) and D928,147 (2019/2021), all Garmin Switzerland GmbH, active to 2033, 2034 and 2036. Tier v (verified on Google Patents and the patent PDFs). Category fixes: HHB railway parking brake US 5,813,731 moved from Cameras & Wearables to Components (next to the other brakes); Shimano US 9,157,523 and the Segway card (US 6,223,104 + 3) moved to E-MTB & Electronics.
