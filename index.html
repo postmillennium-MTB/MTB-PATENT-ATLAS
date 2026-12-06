@@ -3653,7 +3653,13 @@ function dayHash(str){
   h^=h>>>16; h=Math.imul(h,0x85ebca6b)>>>0; h^=h>>>13; h=Math.imul(h,0xc2b2ae35)>>>0; h^=h>>>16; // spread similar dates apart
   return h>>>0;
 }
+/* Editorial pins: a local date (YYYY-MM-DD) -> card ref. A pinned day shows that
+   card; every other day keeps the hash rotation. Entries here can be left in
+   place after their day passes. */
+const POTD_PINS = { "2026-12-06": "9580133" };
 function patentOfTheDay(key=localDateKey()){
+  const pinRef=POTD_PINS[key];
+  if(pinRef){ const pinned=D.find(d=>cardRef(d)===pinRef && firstImg(d)); if(pinned) return pinned; }
   const drawn=D.filter(d=>firstImg(d) && !d.np); // no-patent cards are not a "patent" of the day
   const pool=drawn.filter(d=>d.conf!=="l");
   let best=null, bestH=Infinity;
