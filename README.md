@@ -6,7 +6,7 @@
 
 🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
 
-- **What it is:** An interactive timeline of mountain bike intellectual property: 762 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
+- **What it is:** An interactive timeline of mountain bike intellectual property: 763 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
 - **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are still in force.
 - **Languages:** English and French, switchable in the header.
 
@@ -37,10 +37,10 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 
 | | |
 |---|---|
-| **Total entries** | 762 |
+| **Total entries** | 763 |
 | **Year range** | 1869 – 2026 |
 | **Active patents** | 327 |
-| **Expired patents** | 356 |
+| **Expired patents** | 357 |
 | **Pending applications** | 48 |
 | **Confirmed no patent** | 12 |
 | **Litigated entries** | 31 |
@@ -48,7 +48,7 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 | **Brands** | 248 |
 | **Named inventors** | 79 |
 | **Non-US jurisdictions** | 15 (AU, BE, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 689 |
+| **Verified entries** | 690 |
 | **Medium confidence** | 38 |
 | **Draft / in progress** | 35 |
 
@@ -1180,3 +1180,4 @@ Facts, figures and quotations taken from third-party studies and sources remain 
 - 2026-12-06: Patent of the day pinned to the RevGrips card (US 9,580,133 + EP 3,359,441) for 2026-12-06 only, via POTD_PINS; the normal rotation resumes the next day.
 - 2026-12-07: "See it move" now opens with its card: the live linkage drawing on the Split Pivot, DW-Link and Devinci SPHP cards is expanded and plays its intro as soon as the card is opened, instead of waiting for a tap on its caption. Closing the card closes it again. No data changed.
 - 2026-12-07: Devinci SPHP "See it move": the chain run from the idler down to the chainring now leaves the front of the idler and meets the top of the chainring, as Fig. 1 of US 11,845,509 draws it. It had been drawn on the rear side of both. No data or counts changed.
+- 2026-12-07: Klein downstrut design patent US D412,868 (filed 1996, granted 1999, expired 2013), new card; the Klein US 5,826,899 and US 6,109,636 cards now link to each other and to it, and say how they differ (separate applications, no priority link; 6,109,636 claims the frame layout, 5,826,899 the rigid channel). Tier v (verified on Google Patents).
