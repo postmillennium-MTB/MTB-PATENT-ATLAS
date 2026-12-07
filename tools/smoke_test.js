@@ -434,10 +434,12 @@ const MIN_EXPECTED_CARDS = 1; // any of these terms returning 0 is itself suspic
     await page.waitForTimeout(400);
     const card = page.locator(`[id="p-${ref}"]`);
     const found = await card.count();
-    let paths = 0, before = '', after = '';
+    let paths = 0, before = '', after = '', lkOpen = false;
     if (found) {
       if (!(await card.evaluate(c => c.classList.contains('open')))) await card.locator('.chead').click();
-      await card.locator('.lk-fig summary').click();
+      // the viewer opens with its card (setCardOpen); fail if it didn't
+      lkOpen = await card.evaluate(c => c.querySelector('.lk-fig details').open);
+      if (!lkOpen) await card.locator('.lk-fig summary').click();
       await page.waitForTimeout(300);
       paths = await card.locator('.lk-svg path').count();
       before = await card.locator('.lk-read').innerText();
@@ -445,8 +447,8 @@ const MIN_EXPECTED_CARDS = 1; // any of these terms returning 0 is itself suspic
       await page.waitForTimeout(100);
       after = await card.locator('.lk-read').innerText();
     }
-    console.log(`linkage viewer ${ref}: card ${found}, ${paths} paths, slider moves readout ${before !== after}, errors: ${JSON.stringify(errors)}`);
-    if (!found || errors.length || paths < 20 || before === after) {
+    console.log(`linkage viewer ${ref}: card ${found}, opened with card ${lkOpen}, ${paths} paths, slider moves readout ${before !== after}, errors: ${JSON.stringify(errors)}`);
+    if (!found || !lkOpen || errors.length || paths < 20 || before === after) {
       failed = true;
       console.error(`::error::The linkage viewer on card ${ref} did not draw or respond.`);
     }

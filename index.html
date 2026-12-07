@@ -4568,6 +4568,11 @@ function setCardOpen(card,open){
   }
   card.classList.toggle("open",open);
   if(open) paintCardNav(card);
+  /* "See it move" opens with its card, so the live drawing is in view without
+     a second tap (setting open fires the toggle that mounts it); closing the
+     card closes it too, which stops any playback. */
+  const lkDet=card.querySelector(".lk-fig details");
+  if(lkDet && lkDet.open!==open) lkDet.open=open;
   if(inGrid && !open){
     const mark=cardHome.get(card);
     if(mark && mark.parentNode===list){ list.insertBefore(card,mark); mark.remove(); }
@@ -5483,8 +5488,8 @@ function cardHTML(d,eraKey){
      long can be written as one string, same as s/w. Absent on every entry
      that doesn't set it, so this renders nothing for the ordinary case. */
   /* "See it move": cards with a LINKAGE_MODELS entry get their patent figure
-     as a live drawing, closed by default and built only when opened (see
-     LINKAGE VIEWER). Skipped in the text view, which loads no drawings. */
+     as a live drawing, built only when opened; setCardOpen opens it with
+     its card (see LINKAGE VIEWER). Skipped in the text view, which loads no drawings. */
   const lk = viewMode==="text" ? null : linkageFor(d);
   const linkHTML = lk ? `<figure class="patent-fig lk-fig" data-lk="${ref}"><details>
       <summary>${tx(lk.caption)}</summary><div class="lk-host"></div>
