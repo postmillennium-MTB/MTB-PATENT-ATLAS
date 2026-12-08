@@ -434,7 +434,7 @@ const MIN_EXPECTED_CARDS = 1; // any of these terms returning 0 is itself suspic
     await page.waitForTimeout(400);
     const card = page.locator(`[id="p-${ref}"]`);
     const found = await card.count();
-    let paths = 0, before = '', after = '', lkOpen = false;
+    let paths = 0, imgs = 0, imgsOk = true, before = '', after = '', lkOpen = false;
     if (found) {
       if (!(await card.evaluate(c => c.classList.contains('open')))) await card.locator('.chead').click();
       // the viewer opens with its card (setCardOpen); fail if it didn't
@@ -442,13 +442,20 @@ const MIN_EXPECTED_CARDS = 1; // any of these terms returning 0 is itself suspic
       if (!lkOpen) await card.locator('.lk-fig summary').click();
       await page.waitForTimeout(300);
       paths = await card.locator('.lk-svg path').count();
+      // sprite models draw the sheet's own pixels: every image must load
+      imgs = await card.locator('.lk-svg image').count();
+      if (imgs) {
+        await page.waitForTimeout(500);
+        imgsOk = await card.evaluate(c => Promise.all([...c.querySelectorAll('.lk-svg image')].map(im =>
+          new Promise(res => { const i = new Image(); i.onload = () => res(i.naturalWidth > 0); i.onerror = () => res(false); i.src = im.href.baseVal; }))).then(a => a.every(Boolean)));
+      }
       before = await card.locator('.lk-read').innerText();
       await card.locator('.lk-fig input[type=range]').fill('1000');
       await page.waitForTimeout(100);
       after = await card.locator('.lk-read').innerText();
     }
-    console.log(`linkage viewer ${ref}: card ${found}, opened with card ${lkOpen}, ${paths} paths, slider moves readout ${before !== after}, errors: ${JSON.stringify(errors)}`);
-    if (!found || !lkOpen || errors.length || paths < 20 || before === after) {
+    console.log(`linkage viewer ${ref}: card ${found}, opened with card ${lkOpen}, ${paths} paths, ${imgs} sheet images${imgs ? (imgsOk ? ' loaded' : ' NOT loaded') : ''}, slider moves readout ${before !== after}, errors: ${JSON.stringify(errors)}`);
+    if (!found || !lkOpen || errors.length || (imgs ? !imgsOk : paths < 20) || before === after) {
       failed = true;
       console.error(`::error::The linkage viewer on card ${ref} did not draw or respond.`);
     }

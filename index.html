@@ -3291,7 +3291,13 @@ const LANDING_THEMES = [
                                     // hangs from frame point `anchor` on a short link (Klein's spring on link 160)
      icFixed:"P41",                 // the axle rides the driver link, so that frame pivot is the wheel's instant center
      drawn:"compressed",            // the sheet shows the bottom of the travel; slider 0 is computed full extension
-     faces:"left"                   // the bike faces left on the sheet: flips "ahead/behind" and path-angle readouts
+     faces:"left",                  // the bike faces left on the sheet: flips "ahead/behind" and path-angle readouts
+     // Optional, to move the sheet's own drawing instead of redrawing it:
+     sprites:[{src, at:[x,y,w,h], body?}] // transparent PNG cut-outs of the sheet (tools/sprite_sheet.py), each
+                                    // placed at its sheet position and carried by one body: frame (omitted),
+                                    // driver, coupler, follower, or "slide" / "hang" (the two halves of a `slide`
+                                    // strut). With sprites the viewer draws no wheels, shapes, members, pivots,
+                                    // shock or nums; only the IC construction and axle path go on top. Use flat:true.
    }
    Numerals are reproduced only where the sheet itself prints them; the
    viewer never invents a numeral for a part the sheet leaves unlabelled. */
@@ -3463,7 +3469,7 @@ const LINKAGE_MODELS = [
   {
     card:"6109636",
     sheet:"pictures2/linkage/US6109636A_sheet1.png",
-    caption:{en:"Figure 1 in motion — drag to turn it, slide to compress",fr:"La figure 1 en mouvement — glissez pour la faire pivoter, curseur pour comprimer"},
+    caption:{en:"Figure 1 in motion — slide to compress",fr:"La figure 1 en mouvement — curseur pour comprimer"},
     note:{en:"Pivot 131, bottom bracket 150, the rear axle and pins 164 and 165 are measured off Figure 1, and the bike faces left as it does on the sheet. The rear triangle (chainstays 110, seatstays 120, pivot strut 130) carries the bottom bracket and turns about the single pivot 131. The line from the axle to pivot 131 sits 34° above horizontal here; the patent gives 33°. Spring assembly 200 is fixed to the bottom bracket and hangs at its top from link 160, so it tilts with the swing arm. Millimetres assume 26-inch tires about 680 mm across, and the 100 mm range is the patent's 10 cm minimum travel.",
           fr:"Le pivot 131, le boîtier de pédalier 150, l'axe arrière et les axes 164 et 165 sont relevés sur la figure 1, et le vélo regarde vers la gauche comme sur la planche. Le triangle arrière (bases 110, haubans 120, jambe de pivot 130) porte le boîtier de pédalier et tourne autour du pivot unique 131. La droite de l'axe au pivot 131 fait ici 34° au-dessus de l'horizontale ; le brevet donne 33°. L'ensemble ressort 200 est fixé au boîtier de pédalier et suspendu en haut à la biellette 160 : il s'incline avec le bras oscillant. Les millimètres supposent des pneus de 26 pouces d'environ 680 mm de diamètre, et la plage de 100 mm correspond au débattement minimal de 10 cm du brevet."},
     mmPerUnit:0.63, // 26 in tire drawn at r 540 px
@@ -3477,42 +3483,21 @@ const LINKAGE_MODELS = [
     slide:{base:"BB",dir:"SD",end:"P165",anchor:"P164"},
     shock:["P165","BB"],
     wheels:[{c:"AX",r:540},{c:"FA",r:535}],
-    shapes:[
-      {p:[[856,287],[1250,381],[1512,431],[1581,444],[1590,470],[1550,560],[1512,600],[1362,556],[825,437],[812,330]],fill:1} // main tube 60
+    sprites:[ // Figure 1 itself, cut into the parts that move (tools/sprite_sheet.py)
+      {src:"pictures2/linkage/US6109636A-wheel.png",at:[1609,462,1058,1073],body:"driver"},
+      {src:"pictures2/linkage/US6109636A-frame.png",at:[20,22,2436,1559]},
+      {src:"pictures2/linkage/US6109636A-swingarm.png",at:[1371,512,798,547],body:"driver"},
+      {src:"pictures2/linkage/US6109636A-spring-top.png",at:[1439,560,229,120],body:"slide"},
+      {src:"pictures2/linkage/US6109636A-link.png",at:[1647,509,28,54],body:"hang"},
+      {src:"pictures2/linkage/US6109636A-labels.png",at:[65,20,2637,1253]}
     ],
-    members:[
-      {p:["HTT","HTB"],w:50,z:0},             // head tube
-      {p:["HTB","FA"],w:30,z:52},             // fork 40
-      {p:["ST0","ST1"],w:36,z:0},             // seat tube 70
-      {p:["FL","P164"],w:20,z:0},             // flange 71
-      {p:["P164","P165"],w:16,z:24},          // link 160
-      {p:["P131","SJ","BB"],w:40,z:0},        // pivot strut 130
-      {p:["AX","SJ"],w:26,z:50},              // seatstays 120
-      {p:["AX","BB"],w:26,z:50}               // chainstays 110
-    ],
-    nums:[
-      {n:"10",at:[89,478],to:"FA",r:535},
-      {n:"40",at:[438,373],to:"HTB",tt:"FA",t:.25},
-      {n:"50",at:[522,229],to:"HTT",tt:"HTB",t:.4},
-      {n:"60",at:[1127,178],to:"MT"},
-      {n:"70",at:[1573,189],to:"ST0",tt:"ST1",t:.5},
-      {n:"71",at:[1444,322],to:"FL"},
-      {n:"160",at:[1867,333],to:"P164",tt:"P165",t:.5},
-      {n:"200",at:[1916,460],to:"SD"},
-      {n:"20",at:[2222,344],to:"AX",r:540},
-      {n:"120",at:[2511,429],to:"AX",tt:"SJ",t:.3},
-      {n:"121",at:[2667,540],to:"AX"},
-      {n:"131",at:[1244,596],to:"P131"},
-      {n:"130",at:[1289,700],to:"SJ",tt:"BB",t:.4},
-      {n:"150",at:[1344,1144],to:"BB"},
-      {n:"110",at:[1544,1251],to:"AX",tt:"BB",t:.5}
-    ],
+    flat:true,
     pathAngle:true
   },
   {
     card:"5791674",
     sheet:"pictures2/linkage/US5791674A_fig4a.png",
-    caption:{en:"Fig. 4a in motion — drag to turn it, slide to compress",fr:"La Fig. 4a en mouvement — glissez pour la faire pivoter, curseur pour comprimer"},
+    caption:{en:"Fig. 4a in motion — slide to compress",fr:"La Fig. 4a en mouvement — curseur pour comprimer"},
     note:{en:"Pivots 44, 46, 48 and 50 are measured off Fig. 4a, the zero-travel schematic, and the bike faces left as it does on the sheet. Millimetres assume the drawn 26-inch rear wheel, and the 152 mm (6.0 in) range is the patent's own full travel, Fig. 4e. The patent's IC is where two lines cross: one through pivot 48 at right angles to link 34, one through pivot 50 at right angles to link 36. Built from these pivots, that point lands within 0.15 in of every d1 and d2 in the patent's table. The dashed lines here extend links 34 and 36 themselves; where they cross is the point the swing arm turns about at that instant, which sits lower and further back than the sheet's IC. Fig. 4a leaves out the shock 38, so there is no stroke or leverage readout.",
           fr:"Les pivots 44, 46, 48 et 50 sont relevés sur la Fig. 4a, le schéma à débattement nul, et le vélo regarde vers la gauche comme sur la planche. Les millimètres supposent la roue arrière de 26 pouces dessinée, et la plage de 152 mm (6,0 po) est le débattement complet du brevet, Fig. 4e. L'IC du brevet est le croisement de deux droites : l'une passe par le pivot 48 à angle droit de la biellette 34, l'autre par le pivot 50 à angle droit de la biellette 36. Construit à partir de ces pivots, ce point tombe à 0,15 po près de chaque d1 et d2 du tableau du brevet. Les lignes pointillées prolongent ici les biellettes 34 et 36 elles-mêmes ; leur croisement est le point autour duquel le bras oscillant tourne à cet instant, plus bas et plus en arrière que l'IC de la planche. La Fig. 4a ne montre pas l'amortisseur 38 : pas de lecture de course ni de ratio de levier."},
     mmPerUnit:0.514, // 26 in wheel drawn at r 643 px
@@ -3524,34 +3509,13 @@ const LINKAGE_MODELS = [
     ground:["P44","P46"], driver:"P48", follower:"P50", axle:"AX",
     body:{driver:[],coupler:["AX"],follower:[]},
     shock:null,
-    wheels:[{c:"AX",r:643},{c:"BB",r:43,top:1}],
-    shapes:[
-      {p:[[20,53],[110,38],[200,43],[947,887],[833,993],[20,53]]},       // down tube 14 (cut off at the top, as drawn)
-      {p:[[1140,40],[1215,40],[1180,200]]}                       // seat cluster
+    sprites:[ // the sheet itself, cut into the parts that move
+      {src:"pictures2/linkage/US5791674A-frame.png",at:[20,20,2023,1684]},
+      {src:"pictures2/linkage/US5791674A-swingarm.png",at:[910,327,1476,1300],body:"coupler"},
+      {src:"pictures2/linkage/US5791674A-link34.png",at:[785,586,125,136],body:"driver"},
+      {src:"pictures2/linkage/US5791674A-link36.png",at:[918,739,103,118],body:"follower"}
     ],
-    members:[
-      {p:["TT1","TT2"],w:6,z:0},             // front top tube 17
-      {p:["TB1","TB2"],w:10,z:0},            // back top tube 18
-      {p:["M42","P44"],w:40,z:0},            // mount member 42
-      {p:["M40","P46"],w:40,z:0},            // mount member 40
-      {p:["P44","P48"],w:24,z:30},           // link 34
-      {p:["P46","P50"],w:24,z:30},           // link 36
-      {p:["P48","P50","AX"],w:14,z:60}       // swing arm 32, bent at 50
-    ],
-    nums:[
-      {n:"14",at:[640,667],to:"BB",tt:"TT1",t:.45},
-      {n:"42",at:[693,458],to:"M42",tt:"P44",t:.4},
-      {n:"44",at:[797,473],to:"P44"},
-      {n:"34",at:[907,413],to:"P44",tt:"P48",t:.6},
-      {n:"48",at:[540,873],to:"P48"},
-      {n:"50",at:[1093,733],to:"P50"},
-      {n:"36",at:[1080,880],to:"P46",tt:"P50",t:.5},
-      {n:"40",at:[720,984],to:"M40",tt:"P46",t:.4},
-      {n:"46",at:[1040,980],to:"P46"},
-      {n:"32",at:[1504,716],to:"P50",tt:"AX",t:.6},
-      {n:"60",at:[1860,1040],to:"AX"},
-      {n:"CC",at:[1040,1070],to:"BB",r:43}
-    ],
+    flat:true,
     ic:true
   },
   {
@@ -5874,7 +5838,24 @@ function lkShapePts(m,pose,sh){
   if(sh.body==="driver") return sh.p.map(p=>lkRot(p,P[g0],turn(m.driver,g0)));
   if(sh.body==="follower") return sh.p.map(p=>lkRot(p,P[g1],turn(m.follower,g1)));
   if(sh.body==="coupler") return sh.p.map(p=>lkCarry(p,P[m.driver],P[m.follower],pose[m.driver],pose[m.follower]));
+  if(sh.body==="slide"){ // the strut's sliding top: turns with the swing arm, then slides along its axis to the top eye
+    const sl=m.slide, t=turn(m.driver,g0), e=lkRot(P[sl.end],P[g0],t), d=[pose[sl.end][0]-e[0],pose[sl.end][1]-e[1]];
+    return sh.p.map(p=>{ const q=lkRot(p,P[g0],t); return [q[0]+d[0],q[1]+d[1]]; });
+  }
+  if(sh.body==="hang"){ // the short link the strut hangs from: turns about its frame pin
+    const A=P[m.slide.anchor], e=m.slide.end;
+    const t=Math.atan2(pose[e][1]-A[1],pose[e][0]-A[0])-Math.atan2(P[e][1]-A[1],P[e][0]-A[0]);
+    return sh.p.map(p=>lkRot(p,A,t));
+  }
   return sh.p;
+}
+/* `sprites`: the sheet itself, cut into one transparent image per moving part (plus the frame).
+   Each image is placed by the affine map that moves its body: three corners through lkShapePts,
+   then through the camera. Returns an SVG transform. */
+function lkSpriteMatrix(m,pose,sp,cam){
+  const [x,y,w,h]=sp.at, q=lkShapePts(m,pose,{body:sp.body,p:[[x,y],[x+w,y],[x,y+h]]}).map(p=>lkProject(p,0,cam));
+  const a=(q[1][0]-q[0][0])/w, b=(q[1][1]-q[0][1])/w, c=(q[2][0]-q[0][0])/h, d=(q[2][1]-q[0][1])/h;
+  return `matrix(${[a,b,c,d,q[0][0],q[0][1]].map(v=>v.toFixed(5)).join(" ")})`;
 }
 /* External tangent between two circles (chain runs); `side` picks which of the two. */
 function lkTangent(c1,r1,c2,r2,side){
@@ -5976,10 +5957,12 @@ function buildLinkageSVG(m,pose,cam){
   const prims=[]; // {d:depth, s:svg}
   const k=lkScale(m), ink=LK_INK*k, eyeR=LK_PIVOT_R*k;
   const push=(d,s)=>prims.push({d,s});
-  const zOf={}; m.members.forEach(mb=>mb.p.forEach(k=>{ zOf[k]=Math.max(zOf[k]||0,mb.z); }));
+  const zOf={}; (m.members||[]).forEach(mb=>mb.p.forEach(k=>{ zOf[k]=Math.max(zOf[k]||0,mb.z); }));
   const pr=(p,z)=>lkProject(p,z,cam);
+  // with `sprites`, the sheet's own pixels are the drawing: only the instant center and axle path go on top
+  const sprite=!!m.sprites;
   // tires: two concentric circles each, as the sheet draws them
-  m.wheels.forEach(w=>{
+  (sprite?[]:m.wheels).forEach(w=>{
     const c=pose[w.c];
     [1,.87].forEach(f=>{
       const ring=[]; for(let i=0;i<=LK_CIRCLE_SEGS;i++){const a=i/LK_CIRCLE_SEGS*Math.PI*2; ring.push(pr([c[0]+Math.cos(a)*w.r*f,c[1]+Math.sin(a)*w.r*f],0));}
@@ -5987,7 +5970,7 @@ function buildLinkageSVG(m,pose,cam){
     });
   });
   // traced outlines: the frame sits behind the moving parts, and a filled outline hides what is behind it
-  (m.shapes||[]).forEach(sh=>{
+  (sprite?[]:m.shapes||[]).forEach(sh=>{
     const sp=lkShapePts(m,pose,sh).map(p=>pr(p,0));
     // `holes` are cut-outs (the frame's main triangle); even-odd fill lets what is behind show through
     const cut=(sh.holes||[]).map(h=>lkTubeD(lkShapePts(m,pose,{...sh,p:h}).map(p=>pr(p,0)))+"Z").join("");
@@ -5999,7 +5982,7 @@ function buildLinkageSVG(m,pose,cam){
     push(-1,`<path d="${lkTubeD(q)}" class="lk-chain"/>`);
   });
   // tubes: outline drawn as a dark stroke with a paper-coloured core, so a nearer tube hides a farther one
-  m.members.forEach(mb=>{
+  (sprite?[]:m.members||[]).forEach(mb=>{
     const sides=mb.z>0?[-mb.z/2,mb.z/2]:[0];
     sides.forEach(z=>{
       const pts=mb.p.map(k=>pose[k]); if(mb.closed) pts.push(pts[0]);
@@ -6013,15 +5996,15 @@ function buildLinkageSVG(m,pose,cam){
     });
   });
   // pivot eyes on the near side of every member
-  const pivots=new Set(); m.members.forEach(mb=>{ if(mb.w<=26) mb.p.forEach(k=>pivots.add(k)); });
+  const pivots=new Set(); (m.members||[]).forEach(mb=>{ if(mb.w<=26) mb.p.forEach(k=>pivots.add(k)); });
   [...m.ground,m.driver,m.follower,...(m.shock||[])].filter(Boolean).forEach(k=>pivots.add(k));
-  pivots.forEach(n=>{
+  if(!sprite) pivots.forEach(n=>{
     const z=(zOf[n]||0)/2+2*k, c=pose[n], ring=[];
     for(let i=0;i<=LK_PIVOT_SEGS;i++){const a=i/LK_PIVOT_SEGS*Math.PI*2; ring.push(pr([c[0]+Math.cos(a)*eyeR,c[1]+Math.sin(a)*eyeR],z));}
     push(pr(c,z)[2]-2,`<path d="${lkTubeD(ring)}Z" class="lk-eye"/>`);
   });
   // shock: body from the lower eye, shaft from the upper eye, coil between collars
-  if(m.shock){
+  if(m.shock&&!sprite){
     const [a,b]=m.shock.map(k=>pose[k]), L0=lkDist(m.pts[m.shock[0]],m.pts[m.shock[1]]);
     const u=[(a[0]-b[0])/lkDist(a,b),(a[1]-b[1])/lkDist(a,b)];
     const bodyEnd=[b[0]+u[0]*L0*.55,b[1]+u[1]*L0*.55], shaftEnd=[a[0]-u[0]*L0*.6,a[1]-u[1]*L0*.6];
@@ -6059,7 +6042,7 @@ function buildLinkageSVG(m,pose,cam){
   }
   push(-2e5,ap);
   // reference numerals with hand-drawn-style leaders, as on the sheet
-  (m.nums||[]).concat(m.ic&&m.ic.n?[{n:m.ic.n,at:m.ic.at,icPoint:true}]:[]).forEach(nm=>{
+  (sprite?[]:m.nums||[]).concat(m.ic&&m.ic.n?[{n:m.ic.n,at:m.ic.at,icPoint:true}]:[]).forEach(nm=>{
     let tgt, z=0;
     if(nm.icPoint){ if(!pose.IC) return; tgt=pose.IC; }
     else if(nm.ic){ if(!pose.IC) return; tgt=lkLerp(nm.ic==="driver"?pose[m.driver]:pose[m.follower],pose.IC,nm.t); }
@@ -6092,9 +6075,17 @@ function mountLinkage(host,m){
     <p class="lk-note">${tx(m.note)}</p>`;
   const svg=host.querySelector("svg"), range=host.querySelector("input"), read=host.querySelector(".lk-read"), play=host.querySelector(".lk-play");
   const fmt=(n,d=0)=>n.toLocaleString(state.lang==="fr"?"fr-CA":"en-US",{maximumFractionDigits:d,minimumFractionDigits:d});
+  let sprImgs=null, sprVec=null;
   function draw(){
     const pose=lkAt(m,st.frac);
-    svg.innerHTML=buildLinkageSVG(m,pose,cam);
+    if(m.sprites){
+      if(!sprImgs){
+        svg.innerHTML=`<g class="lk-spr">${m.sprites.map(sp=>`<image href="${sp.src}" width="${sp.at[2]}" height="${sp.at[3]}" preserveAspectRatio="none"/>`).join("")}</g><g class="lk-vec"></g>`;
+        sprImgs=[...svg.querySelectorAll(".lk-spr image")]; sprVec=svg.querySelector(".lk-vec");
+      }
+      m.sprites.forEach((sp,i)=>sprImgs[i].setAttribute("transform",lkSpriteMatrix(m,pose,sp,cam)));
+      sprVec.innerHTML=buildLinkageSVG(m,pose,cam);
+    } else svg.innerHTML=buildLinkageSVG(m,pose,cam);
     const pct=Math.round(st.frac*100), rows=[];
     rows.push([t("lkTravel"), m.mmPerUnit?`${fmt(pose._travel*m.mmPerUnit)} mm`:`${pct} %`]);
     if(m.shock){
