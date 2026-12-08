@@ -14,4 +14,4 @@ names must stay unique across both folders. A card's `src` is
 `pictures2/<file>` for files here and `pictures/<file>` for the older ones.
 
 Keep each folder under about 600 files; `node tools/verify_data.js` prints a
-note when one gets close. When this one fills up, start `pictures3/` the same way.
+note when one gets close. When this one fills up, start `pictures3/` the same way (done 2026-12-08: new bike drawings go in `pictures3/`; start `pictures4/` when it nears 600).
