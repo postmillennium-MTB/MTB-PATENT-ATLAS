@@ -973,7 +973,7 @@ Patents from outside the bike world that Jon likes live in their own array,
 `why` for him. `w` is optional on NB cards (the "Why it matters" line is
 skipped when empty).
 
-- Drawings go in `pictures3/` (verify_data.js fails on an NB drawing elsewhere).
+- Drawings go in `pictures-not-a-bike/` (verify_data.js fails on an NB drawing elsewhere).
   Thumbnails still go to `pictures/thumbs/`; `first_images.js` includes NB.
 - NB is not in `D`, so it stays out of the card counts / sync_counts, search,
   chips, stats, Match, Patent of the day, What's new, the Constellation and the
@@ -983,6 +983,10 @@ skipped when empty).
   the NB list for an NB ref. Refs follow the `_REF` rule within NB.
 - `tools/entry.js add` only writes into D: add NB cards by hand (one line each).
 - verify_data.js: both languages, cat, no number shared with D, unique refs,
-  drawings exist in pictures3/, wording. smoke_test.js: the hole opens exactly
+  drawings exist in pictures-not-a-bike/, wording. smoke_test.js: the hole opens exactly
   the NB cards, search never finds them, #p= opens one.
 - build_card_pages.js makes p/<ref>/ link pages for NB cards too.
+
+### Drawing folders (2026-12-08)
+
+`pictures/` and `pictures2/` are full (~600 files). New bike drawings go in `pictures3/` (start `pictures4/` when it passes ~600). The non-bike Rabbit Hole drawings live in `pictures-not-a-bike/`. Thumbnails stay in `pictures/thumbs/`; file names must be unique across all folders.

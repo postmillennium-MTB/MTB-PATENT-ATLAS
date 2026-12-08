@@ -74,7 +74,7 @@ const hardFailures = [];
 /* The non-bike Rabbit Hole (const NB in index.html). Same card schema as D,
    but a separate array: NB cards are not counted, searched, matched, charted
    or cited with the bike patents. Checked here: both languages, required
-   fields, no number shared with D, unique refs, drawings in pictures3/ that
+   fields, no number shared with D, unique refs, drawings in pictures-not-a-bike/ that
    exist, optional `why` ({en,fr}, may be empty until Jon writes it), and the
    wording rules. */
 let NB = [];
@@ -97,7 +97,7 @@ let NB = [];
       seenRef.add(ref);
       if (!(d.imgs && d.imgs.length) && !d.img) hardFailures.push(`${id}: no drawing`);
       (d.imgs || (d.img ? [{ src: d.img }] : [])).forEach(im => {
-        if (!/^pictures3\//.test(im.src)) hardFailures.push(`${id}: drawing ${im.src} must be in pictures3/`);
+        if (!/^pictures-not-a-bike\//.test(im.src)) hardFailures.push(`${id}: drawing ${im.src} must be in pictures-not-a-bike/`);
         else if (!fs.existsSync(path.join(repoRoot, decodeURIComponent(im.src)))) hardFailures.push(`${id}: drawing ${im.src} does not exist`);
       });
       const txt = ['t', 's', 'hook', 'clever', 'w', 'why'].flatMap(f => d[f] ? ['en', 'fr'].map(l => d[f][l] || '') : []);
@@ -467,8 +467,8 @@ const IMG_EXT = /\.(png|jpe?g|webp|gif|svg)$/i;
 const picDir = path.join(repoRoot, 'pictures');
 /* Drawings live in two folders (pictures/ and pictures2/; new uploads go to
    pictures2/) so neither passes GitHub's 1,000-entry listing limit. */
-const PIC_DIRS = ['pictures', 'pictures2', 'pictures3'];  // pictures3/ = the non-bike Rabbit Hole (NB)
-const usedImgs = new Set([...html.matchAll(/pictures[23]?\/([^"'\\\s]+)/g)].map(m => m[1]));
+const PIC_DIRS = ['pictures', 'pictures2', 'pictures3', 'pictures-not-a-bike'];  // pictures-not-a-bike/ = the non-bike Rabbit Hole (NB); pictures3/ = bike drawings
+const usedImgs = new Set([...html.matchAll(/(?:pictures[0-9]*|pictures-not-a-bike)\/([^"'\\\s]+)/g)].map(m => m[1]));
 const patentKey = f => f.replace(IMG_EXT, '').replace(/\.\d+$/, '');
 const usedKeys = new Set([...usedImgs].map(patentKey));
 const orphanNone = [], orphanExtra = [];
@@ -493,7 +493,7 @@ PIC_DIRS.forEach(dn => {
      and each card's src must name the folder the file is really in. */
   const seen = new Map();
   picFiles.forEach(({ dn, f }) => { if (seen.has(f)) { console.error(`ERROR: ${f} exists in both ${seen.get(f)}/ and ${dn}/`); process.exitCode = 1; } seen.set(f, dn); });
-  [...html.matchAll(/(pictures[23]?)\/([^"'\\\s]+)/g)].forEach(m => {
+  [...html.matchAll(/(pictures[0-9]*|pictures-not-a-bike)\/([^"'\\\s]+)/g)].forEach(m => {
     let f; try { f = decodeURIComponent(m[2]); } catch (e) { f = m[2]; }
     if (/^(thumbs|placeholders)\//.test(f)) return;
     if (seen.has(f) && seen.get(f) !== m[1]) { console.error(`ERROR: index.html points at ${m[1]}/${f} but the file is in ${seen.get(f)}/`); process.exitCode = 1; }

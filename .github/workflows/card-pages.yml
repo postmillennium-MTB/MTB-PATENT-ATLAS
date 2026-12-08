@@ -29,6 +29,7 @@ on:
       - "pictures/**"
       - "pictures2/**"
       - "pictures3/**"
+      - "pictures-not-a-bike/**"
       - "!pictures/thumbs/**"
 
 permissions:

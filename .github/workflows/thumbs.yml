@@ -35,6 +35,7 @@ on:
       - "pictures/**"
       - "pictures2/**"
       - "pictures3/**"
+      - "pictures-not-a-bike/**"
       - "index.html"
       - "!pictures/thumbs/**"
 

@@ -92,7 +92,7 @@ function checkOrDie(cards, allowDupNum) {
   if (bad) console.error('(warnings only; written anyway)');
 }
 const NEXT = `next: node tools/sync_counts.js && node tools/verify_data.js
-      new drawings: python3 tools/make_thumbs.py pictures2/<file>
+      new drawings: python3 tools/make_thumbs.py pictures3/<file>
       before the PR: node tools/smoke_test.js; add a README "Recent updates" bullet and a WHATS_NEW line (required when cards are added)`;
 
 const TEMPLATE = {
@@ -105,7 +105,7 @@ const TEMPLATE = {
   s: { en: 'What it covers, filing/grant history, the mechanism.', fr: '…' },
   w: { en: 'Why it matters.', fr: '…' },
   imgs: [{
-    src: 'pictures2/US1234567B2.png',
+    src: 'pictures3/US1234567B2.png',
     alt: { en: 'Fig. 1 of US 1,234,567: what the drawing shows, with its reference numerals', fr: 'Fig. 1 de l\'US 1 234 567 : …' },
     caption: { en: 'Fig. 1 (US 1,234,567) — short label', fr: 'Fig. 1 (US 1 234 567) — légende courte' },
   }],
@@ -131,7 +131,7 @@ switch (cmd) {
   }
   case 'pics': {
     const files = [];   // "pictures/<name>" or "pictures2/<name>"
-    ['pictures', 'pictures2', 'pictures3'].forEach(dn => { try { fs.readdirSync(path.join(ROOT, dn)).forEach(f => files.push(dn + '/' + f)); } catch (e) {} });
+    ['pictures', 'pictures2', 'pictures3', 'pictures-not-a-bike'].forEach(dn => { try { fs.readdirSync(path.join(ROOT, dn)).forEach(f => files.push(dn + '/' + f)); } catch (e) {} });
     args.forEach(num => {
       const key = norm(num.replace(/^US/i, ''));
       /* A family card answers for all its numbers: drawings Jon uploads under

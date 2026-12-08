@@ -41,7 +41,7 @@ It is ~2.2 MB (~550k tokens). Every card in `D` is **one line of JSON**, so:
 node tools/entry.js find <number|brand|word>...  # duplicate check, with line numbers
 node tools/entry.js show <ref>                   # one card, readable
 node tools/entry.js near <ref>                   # neighbours, to choose placement
-node tools/entry.js pics <number>...             # drawings in pictures/ and pictures2/ for these numbers
+node tools/entry.js pics <number>...             # drawings in pictures/, pictures2/, pictures3/ and pictures-not-a-bike/ for these numbers
 node tools/entry.js template                     # blank card
 node tools/entry.js add card.json --after <ref>  # insert (validates first)
 node tools/entry.js replace <ref> card.json      # swap one card
@@ -59,7 +59,7 @@ batch* in `docs/reference.md`: present up to 10 candidates first, wait for his p
 
 0. `git fetch origin main` and start from it. Run `node tools/verify_data.js`
    and read its **unreferenced drawings** list: Jon uploads sheets to
-   `pictures2/` through the web UI without saying so.
+   `pictures3/` through the web UI without saying so.
 1. **Duplicates:** `node tools/entry.js find <number> <brand>`. A `num: null`
    placeholder for the same invention gets filled, not duplicated.
    **Families:** from one number, look up the whole family (`details.md`
@@ -86,7 +86,7 @@ batch* in `docs/reference.md`: present up to 10 candidates first, wait for his p
    (facts, brand-first title, `hook`, `clever`, `s`, `w`, images). Place it
    next to related cards (`entry.js near`). Register new `who[]` names in
    `BRANDS`/`INVENTORS` first. Add with `node tools/entry.js add`.
-5. `python3 tools/make_thumbs.py pictures2/<new first drawing>` for each.
+5. `python3 tools/make_thumbs.py pictures3/<new first drawing>` for each.
 6. `node tools/verify_data.js` and `node tools/smoke_test.js`
    (`cd tools && npm install` once).
 7. **Don't edit the shared lines**: not the end of README.md, not the top of
@@ -120,7 +120,7 @@ batch* in `docs/reference.md`: present up to 10 candidates first, wait for his p
   who: ["Trek"],      // filter tags; must be registered
   conf: "v",          // v verified | m story confirmed, number not | l draft
   hook:{en,fr}, clever:{en,fr}, s:{en,fr}, w:{en,fr},
-  imgs: [{src:"pictures2/US1234567A.png", alt:{en,fr}, caption:{en,fr}}],  // or img + imgAlt
+  imgs: [{src:"pictures3/US1234567A.png", alt:{en,fr}, caption:{en,fr}}],  // or img + imgAlt
   long:{en,fr}, searchUrl, recordUrl   // optional, rare
 }
 ```

@@ -1,8 +1,8 @@
-# Warns when a new drawing is uploaded to pictures/ instead of pictures2/.
+# Warns when a new drawing is uploaded to pictures/ instead of pictures3/.
 #
 # The drawings were split in two on 2026-11-30 because GitHub's web view
 # truncates a folder over 1,000 entries. pictures/ is closed at the 522 files
-# listed in tools/pictures_original.txt; new uploads belong in pictures2/.
+# listed in tools/pictures_original.txt; new uploads belong in pictures3/.
 # A drawing in the wrong folder still works (a card's src names the folder it
 # is in), so this only warns -- it never fails the run. The warning shows on the
 # run's Summary page and as an annotation.
@@ -33,11 +33,11 @@ jobs:
           # files directly in pictures/ (not thumbs/ or placeholders/) that are not in the original list
           NEW=$(comm -13 <(LC_ALL=C sort tools/pictures_original.txt) <(find pictures -maxdepth 1 -type f -printf '%f\n' | LC_ALL=C sort))
           if [ -n "$NEW" ]; then
-            echo "::warning title=New drawing in pictures/::New drawings belong in pictures2/. Found in pictures/: $(echo "$NEW" | tr '\n' ',' | sed 's/,$//')"
+            echo "::warning title=New drawing in pictures/::New drawings belong in pictures3/. Found in pictures/: $(echo "$NEW" | tr '\n' ',' | sed 's/,$//')"
             {
               echo "### New drawing(s) in the old pictures/ folder"
               echo
-              echo "New drawings go in **pictures2/** (see README, \"Where drawings live\"). These still work, but pictures/ is meant to stay closed:"
+              echo "New drawings go in **pictures3/** (see README, \"Where drawings live\"). These still work, but pictures/ is meant to stay closed:"
               echo
               echo "$NEW" | sed 's/^/- /'
             } >> "$GITHUB_STEP_SUMMARY"

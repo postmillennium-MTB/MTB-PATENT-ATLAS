@@ -177,7 +177,7 @@ Patent drawings are in two folders, **`pictures/`** and **`pictures2/`**. GitHub
 - **New drawings go in `pictures2/`.** A card's image path names the folder its file is in (`pictures2/US1234567A.png`).
 - A drawing uploaded to `pictures/` by mistake still works, but a check on every upload (**Drawings folder check** in the Actions tab) shows a warning so it can be moved.
 - Thumbnails stay together in `pictures/thumbs/`, named after the drawing, so a file name must be unique across both folders.
-- Each folder should stay under about 600 files; `node tools/verify_data.js` notes it when one gets close. When `pictures2/` fills up, start `pictures3/` the same way.
+- Each folder should stay under about 600 files; `node tools/verify_data.js` notes it when one gets close. `pictures2/` is full: new bike drawings go in `pictures3/` (start `pictures4/` near 600). Non-bike drawings live in `pictures-not-a-bike/`.
 
 ---
 
