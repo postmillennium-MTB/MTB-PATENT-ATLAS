@@ -1,0 +1,71 @@
+{
+ "img": "pictures2/linkage/US5791674A_fig4a.png",
+ "seg_gap": 1,
+ "prefix": "US5791674A",
+ "outdir": "pictures2/linkage",
+ "outdir_check": "/tmp/sprite-check.png",
+ "check_scale": 0.5,
+ "bodies": [
+  {
+   "name": "link34",
+   "body": "driver",
+   "lines": [
+    [
+     800,
+     601,
+     894,
+     706,
+     32
+    ]
+   ]
+  },
+  {
+   "name": "link36",
+   "body": "follower",
+   "lines": [
+    [
+     930,
+     841,
+     1008,
+     754,
+     32
+    ]
+   ]
+  },
+  {
+   "name": "swingarm",
+   "body": "coupler",
+   "lines": [
+    [
+     883,
+     693,
+     998,
+     766,
+     1745,
+     975,
+     16
+    ]
+   ],
+   "circles": [
+    [
+     883,
+     693,
+     16,
+     -1
+    ],
+    [
+     998,
+     766,
+     16,
+     -1
+    ],
+    [
+     1745,
+     975,
+     643,
+     16
+    ]
+   ]
+  }
+ ]
+}
