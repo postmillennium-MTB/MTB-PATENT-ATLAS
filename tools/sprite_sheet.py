@@ -64,6 +64,8 @@ for i,b in enumerate(S['bodies']):
       x1,y1,x2,y2=[int(v) for v in np.array(l).ravel()[:4]];cv2.line(m,(x1,y1),(x2,y2),0,9)
     print('hough lines',0 if ls is None else len(ls),file=sys.stderr)
   sel=left&m;left=left&(1-m);save(sel,b['name'],b['body'],i,fill)
+for L in S.get('frame_patch',[]): # redraw a frame edge the sheet hides behind a moving part (a straight tube edge only)
+  p=np.array(L[:-1],np.int32).reshape(-1,2);cv2.polylines(left,[p],False,1,int(L[-1]))
 ff=None
 if S.get('frame_fill'):
   ff=cv2.dilate(np.isin(lab,S['frame_fill']).astype(np.uint8),cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(2*g+3,2*g+3)))

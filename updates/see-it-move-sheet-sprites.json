@@ -1,0 +1,8 @@
+{
+  "readme": "See it move: the Trek Y-bike, Klein, Cannondale, Ellsworth ICT and Rocky Mountain viewers now move the patent sheet's own drawing, cut into its moving parts (tools/sprite_sheet.py, specs in tools/sprite-specs/), instead of redrawn straight tubes. Pivot positions and readouts are unchanged. Side view only; Ellsworth leaves out the sheet's bump and ground line.",
+  "whats_new": {
+    "go": "5685553",
+    "en": "See it move: five rear-suspension viewers now animate the patent drawing itself",
+    "fr": "Voir bouger : cinq visionneuses de suspension arrière animent désormais le dessin du brevet lui-même"
+  }
+}

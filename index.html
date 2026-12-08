@@ -3295,8 +3295,9 @@ const LANDING_THEMES = [
      // Optional, to move the sheet's own drawing instead of redrawing it:
      sprites:[{src, at:[x,y,w,h], body?}] // transparent PNG cut-outs of the sheet (tools/sprite_sheet.py), each
                                     // placed at its sheet position and carried by one body: frame (omitted),
-                                    // driver, coupler, follower, or "slide" / "hang" (the two halves of a `slide`
-                                    // strut). With sprites the viewer draws no wheels, shapes, members, pivots,
+                                    // driver, coupler, follower, "slide" / "hang" (the two halves of a `slide`
+                                    // strut), or "shockA" / "shockB" (the shock's halves on its frame eye and
+                                    // its moving eye). With sprites the viewer draws no wheels, shapes, members, pivots,
                                     // shock or nums; only the IC construction and axle path go on top. Use flat:true.
    }
    Numerals are reproduced only where the sheet itself prints them; the
@@ -3420,50 +3421,25 @@ const LINKAGE_MODELS = [
   {
     card:"5685553",
     sheet:"pictures2/linkage/US5685553A_sheet1.png",
-    caption:{en:"Fig. 1 in motion — drag to turn it, slide to compress",fr:"La Fig. 1 en mouvement — glissez pour la faire pivoter, curseur pour comprimer"},
-    note:{en:"Pivot 40, the shock connectors 46 and 48 and the axle are measured off Fig. 1. Pivot 40 sits about 3½ inches up brace 30 from the bottom bracket tube, nearly straight above it, as the patent describes. The rear triangle 14 carries the bottom bracket and turns about that single pivot, so the axle path is an arc and the instant center never moves. Millimetres assume 26-inch wheels about 680 mm across, and the 100 mm range sits in the patent's 3¼ to 4 inch travel. Frame and stays are drawn as straight tubes along the sheet's centrelines.",
-          fr:"Le pivot 40, les fixations d'amortisseur 46 et 48 et l'axe sont relevés sur la Fig. 1. Le pivot 40 se trouve à environ 3½ pouces du boîtier de pédalier le long du renfort 30, presque à sa verticale, comme le décrit le brevet. Le triangle arrière 14 porte le boîtier de pédalier et tourne autour de ce pivot unique : la trajectoire de l'axe est un arc et le centre instantané ne bouge pas. Les millimètres supposent des roues de 26 pouces d'environ 680 mm de diamètre, et la plage de 100 mm se situe dans les 3¼ à 4 pouces de débattement du brevet. Le cadre et les haubans sont tracés en tubes droits suivant les axes de la planche."},
+    caption:{en:"Fig. 1 in motion — slide to compress",fr:"La Fig. 1 en mouvement — curseur pour comprimer"},
+    note:{en:"Pivot 40, the shock connectors 46 and 48 and the axle are measured off Fig. 1. Pivot 40 sits about 3½ inches up brace 30 from the bottom bracket tube, nearly straight above it, as the patent describes. The rear triangle 14 carries the bottom bracket and turns about that single pivot, so the axle path is an arc and the instant center never moves. Millimetres assume 26-inch wheels about 680 mm across, and the 100 mm range sits in the patent's 3¼ to 4 inch travel.",
+          fr:"Le pivot 40, les fixations d'amortisseur 46 et 48 et l'axe sont relevés sur la Fig. 1. Le pivot 40 se trouve à environ 3½ pouces du boîtier de pédalier le long du renfort 30, presque à sa verticale, comme le décrit le brevet. Le triangle arrière 14 porte le boîtier de pédalier et tourne autour de ce pivot unique : la trajectoire de l'axe est un arc et le centre instantané ne bouge pas. Les millimètres supposent des roues de 26 pouces d'environ 680 mm de diamètre, et la plage de 100 mm se situe dans les 3¼ à 4 pouces de débattement du brevet."},
     mmPerUnit:0.6855, // 26 in tire drawn at r 496 px
     travel:146,       // 100 mm
-    view:[330,330,2740,1580],
+    view:[380,240,2700,1660],
     pts:{P40:[1565,1222],AX:[896,1304],S48:[1483,982],S46:[1690,881],BB:[1540,1374],BR:[1490,1225],
          FA:[2521,1297],SPT:[1225,387],SPE:[1369,825],SA0:[1345,680],SA1:[1760,725],SA2:[2010,690],HJ:[2190,590],
          HTT:[2195,470],HTB:[2265,720],DA0:[2215,705],DA1:[1590,1190],GT:[1745,760]},
     ground:["P40"], driver:"AX", follower:null, axle:"AX",
     body:{driver:["S48","BB","BR"]},
     shock:["S46","S48"],
-    wheels:[{c:"AX",r:496},{c:"FA",r:507}],
-    members:[
-      {p:["SPT","SPE"],w:28,z:0},             // seat post 27
-      {p:["SA0","SA1","SA2"],w:50,z:0},       // seat arm 20
-      {p:["SA2","HJ"],w:60,z:0},              // head leg 18
-      {p:["HTT","HTB"],w:40,z:0},             // head tube
-      {p:["DA0","DA1"],w:50,z:0},             // down arm 22
-      {p:["DA1","P40"],w:24,z:36},            // pivot plates 38
-      {p:["S46","GT"],w:30,z:0},              // shock connector 46
-      {p:["HTB","FA"],w:28,z:52},             // fork
-      {p:["AX","S48"],w:26,z:50},             // top stays 26
-      {p:["AX","BB"],w:26,z:50},              // chain stays 28
-      {p:["S48","BR","BB"],w:34,z:30}         // brace 30
+    sprites:[ // the sheet itself, cut into the parts that move
+      {src:"pictures2/linkage/US5685553A-rear.png",at:[406,748,1548,1046],body:"driver"},
+      {src:"pictures2/linkage/US5685553A-frame.png",at:[18,20,3057,2050]},
+      {src:"pictures2/linkage/US5685553A-shock-body.png",at:[1525,834,203,180],body:"shockA"},
+      {src:"pictures2/linkage/US5685553A-shock-shaft.png",at:[1444,930,105,94],body:"shockB"}
     ],
-    nums:[
-      {n:"40",at:[1531,1112],to:"P40"},
-      {n:"38",at:[1669,1250],to:"DA1",tt:"P40",t:.6},
-      {n:"46",at:[1737,750],to:"S46"},
-      {n:"48",at:[1350,925],to:"S48"},
-      {n:"44",at:[1487,890],to:"S46",tt:"S48",t:.5},
-      {n:"26",at:[1275,906],to:"AX",tt:"S48",t:.6},
-      {n:"28",at:[1331,1431],to:"AX",tt:"BB",t:.65},
-      {n:"30",at:[1537,1069],to:"S48",tt:"BR",t:.5},
-      {n:"22",at:[1712,1194],to:"DA0",tt:"DA1",t:.85},
-      {n:"20",at:[1512,606],to:"SA0",tt:"SA1",t:.45},
-      {n:"18",at:[2062,550],to:"SA2",tt:"HJ",t:.5},
-      {n:"27",at:[1158,534],to:"SPT",tt:"SPE",t:.4},
-      {n:"34",at:[706,1277],to:"AX"},
-      {n:"32",at:[1819,1331],to:"BB"},
-      {n:"14",at:[931,1144],to:"AX",tt:"S48",t:.2},
-      {n:"36",at:[763,776],to:"AX",r:496}
-    ],
+    flat:true,
     pathAngle:true
   },
   {
@@ -3521,57 +3497,33 @@ const LINKAGE_MODELS = [
   {
     card:"6471230",
     sheet:"pictures2/linkage/US6471230B2_fig1.png",
-    caption:{en:"Fig. 1 in motion — drag to turn it, slide to compress",fr:"La Fig. 1 en mouvement — glissez pour la faire pivoter, curseur pour comprimer"},
-    note:{en:"Fig. 1 draws the linkage fully compressed, so the slider starts at full extension and ends on the sheet's own pose. Pivots C, D, E, F, the axle K and shock points A and B are measured off Fig. 1. Scaled by the patent's own dimensions (11.0, 10.8 and 14.8 in), the measured links come within 0.25 in of them, and the angle at E within 1.3° of its 79.4°. The shock is not drawn in Fig. 1; it runs from A to B as the text describes, and at full compression it sits at right angles to rocker nose 12, as the patent says it should. Over the patent's 7 in of travel it uses 2.25 in of stroke, and the first quarter-inch steps of shock move the wheel 0.86 and 0.84 in, against 0.823 and 0.808 in in the patent's Fig. 3B.",
-          fr:"La Fig. 1 montre la suspension entièrement comprimée : le curseur part de la pleine extension et finit sur la pose de la planche. Les pivots C, D, E, F, l'axe K et les points d'amortisseur A et B sont relevés sur la Fig. 1. À l'échelle des cotes du brevet (11,0, 10,8 et 14,8 po), les biellettes mesurées s’en écartent de moins de 0,25 po, et l'angle en E de moins de 1,3° de ses 79,4°. L'amortisseur n'est pas dessiné sur la Fig. 1 ; il va de A à B comme le décrit le texte, et en compression complète il est à angle droit du nez de basculeur 12, comme le veut le brevet. Sur les 7 po de débattement du brevet, il utilise 2,25 po de course, et les premiers quarts de pouce d'amortisseur déplacent la roue de 0,86 et 0,84 po, contre 0,823 et 0,808 po sur la Fig. 3B du brevet."},
+    caption:{en:"Fig. 1 in motion — slide to compress",fr:"La Fig. 1 en mouvement — curseur pour comprimer"},
+    note:{en:"Fig. 1 draws the linkage fully compressed, so the slider starts at full extension and ends on the sheet's own pose. Pivots C, D, E, F, the axle K and shock points A and B are measured off Fig. 1. Scaled by the patent's own dimensions (11.0, 10.8 and 14.8 in), the measured links come within 0.25 in of them, and the angle at E within 1.3° of its 79.4°. The shock is not drawn in Fig. 1; it runs from A to B as the text describes, and at full compression it sits at right angles to rocker nose 12, as the patent says it should. Over the patent's 7 in of travel it uses 2.25 in of stroke, and the first quarter-inch steps of shock move the wheel 0.86 and 0.84 in, against 0.823 and 0.808 in in the patent's Fig. 3B. The frame holds still here while the wheel drops, so the bump and ground line under the sheet's wheels are left out.",
+          fr:"La Fig. 1 montre la suspension entièrement comprimée : le curseur part de la pleine extension et finit sur la pose de la planche. Les pivots C, D, E, F, l'axe K et les points d'amortisseur A et B sont relevés sur la Fig. 1. À l'échelle des cotes du brevet (11,0, 10,8 et 14,8 po), les biellettes mesurées s’en écartent de moins de 0,25 po, et l'angle en E de moins de 1,3° de ses 79,4°. L'amortisseur n'est pas dessiné sur la Fig. 1 ; il va de A à B comme le décrit le texte, et en compression complète il est à angle droit du nez de basculeur 12, comme le veut le brevet. Sur les 7 po de débattement du brevet, il utilise 2,25 po de course, et les premiers quarts de pouce d'amortisseur déplacent la roue de 0,86 et 0,84 po, contre 0,823 et 0,808 po sur la Fig. 3B du brevet. Le cadre reste fixe ici pendant que la roue descend : la bosse et la ligne de sol sous les roues de la planche sont donc omises."},
     mmPerUnit:0.670, // the patent's own linkage dimensions, about 37.9 px per inch
     travel:265,      // 7 in
     drawn:"compressed",
-    view:[0,0,2650,1440],
+    view:[0,0,2650,1530],
     pts:{C:[1129,843.6],D:[590,717],E:[729,323],F:[1083.5,538],B:[1228,568],A:[1177,782],K:[546.4,715],
          U9:[770.6,204.7],BB:[1154.6,903.5],FA:[2118.4,896],STT:[1030,250],STB:[1140,860],
          TT1:[1050,440],TT2:[1770,205],HTT:[1780,85],HTB:[1810,235],DT1:[1795,245]},
     ground:["C","F"], driver:"D", follower:"E", axle:"K",
     body:{driver:[],coupler:["K","U9"],follower:["B"]},
     shock:["A","B"],
-    wheels:[{c:"K",r:521},{c:"FA",r:511},{c:"BB",r:18,top:1}],
-    members:[
-      {p:["STT","STB"],w:56,z:0},             // seat tube 1
-      {p:["TT1","TT2"],w:60,z:0},             // top tube 2
-      {p:["DT1","BB"],w:60,z:0},              // down tube 3
-      {p:["HTT","HTB"],w:56,z:0},             // head tube 4
-      {p:["HTB","FA"],w:24,z:52},             // fork
-      {p:["BB","A"],w:20,z:0},                // shock mount on crank housing 5
-      {p:["C","D"],w:40,z:56},                // lower yoke 8
-      {p:["D","E","U9"],w:34,z:60},           // upright 9 (axle K rides on it)
-      {p:["E","F","B"],w:22,z:40}             // upper rocker 6 / 7, nose 12
+    sprites:[ // the sheet itself, cut into the parts that move
+      {src:"pictures2/linkage/US6471230B2-upright.png",at:[20,196,1075,1029],body:"coupler"},
+      {src:"pictures2/linkage/US6471230B2-frame.png",at:[530,20,2100,1365]},
+      {src:"pictures2/linkage/US6471230B2-fixed.png",at:[839,542,239,91]},
+      {src:"pictures2/linkage/US6471230B2-yoke.png",at:[567,650,556,298],body:"driver"},
+      {src:"pictures2/linkage/US6471230B2-rocker.png",at:[706,303,543,287],body:"follower"}
     ],
-    nums:[
-      {n:"1",at:[1015,338],to:"STT",tt:"STB",t:.2},
-      {n:"2",at:[1444,133],to:"TT1",tt:"TT2",t:.55},
-      {n:"3",at:[1533,604],to:"DT1",tt:"BB",t:.45},
-      {n:"4",at:[1907,122],to:"HTT",tt:"HTB",t:.3},
-      {n:"5",at:[1241,953],to:"BB",r:18},
-      {n:"6",at:[870,277],to:"E",tt:"F",t:.4},
-      {n:"9",at:[600,427],to:"D",tt:"E",t:.7},
-      {n:"8",at:[874,677],to:"D",tt:"C",t:.45},
-      {n:"12",at:[889,617],to:"F",tt:"B",t:.5},
-      {n:"E",at:[584,325],to:"E"},
-      {n:"F",at:[846,582],to:"F"},
-      {n:"K",at:[674,649],to:"K"},
-      {n:"D",at:[755,663],to:"D"},
-      {n:"C",at:[1298,863],to:"C"},
-      {n:"A",at:[1344,789],to:"A"},
-      {n:"B",at:[1347,493],to:"B"},
-      {n:"20",at:[1496,993],to:"FA",r:511},
-      {n:"30",at:[1011,1076],to:"K",r:521}
-    ],
+    flat:true,
     ic:true
   },
   {
     card:"7216883",
     sheet:"pictures2/linkage/US7216883B2_fig2.png",
-    caption:{en:"Fig. 2 in motion — drag to turn it, slide to compress",fr:"La Fig. 2 en mouvement — glissez pour la faire pivoter, curseur pour comprimer"},
+    caption:{en:"Fig. 2 in motion — slide to compress",fr:"La Fig. 2 en mouvement — curseur pour comprimer"},
     note:{en:"Pivots 41, 30, 27, 32, the shock ends 24 and 51 and the rear axle slot are measured off Fig. 2, which draws the frame without wheels at full extension. Swing arm 40 turns about pivot 41 alone, so the axle path is an arc about 41; link 20 and lower link 26 only drive the shock 50, which runs from link end 24 to bracket 51 on the down tube. Millimetres come from the patent's own 436.6 mm chainstay length at full extension (Fig. 6), and the 160 mm range is the span of its single-pivot curves. Over that range the shock strokes 58 mm and the chainstay grows 12 mm, against about 57 mm in Fig. 9 and about 13 mm in Fig. 6. The line from the bottom bracket through pivot 41 sits 70° above horizontal here; the patent gives about 72°.",
           fr:"Les pivots 41, 30, 27, 32, les extrémités d'amortisseur 24 et 51 et la patte de l'axe arrière sont relevés sur la Fig. 2, qui montre le cadre sans roues en pleine extension. Le bras oscillant 40 tourne autour du seul pivot 41 : la trajectoire de l'axe est un arc centré sur 41 ; la biellette 20 et la biellette inférieure 26 ne font qu'actionner l'amortisseur 50, monté de l'extrémité 24 à la patte 51 du tube diagonal. Les millimètres viennent de la longueur de base de 436,6 mm donnée par le brevet en pleine extension (Fig. 6), et la plage de 160 mm couvre ses courbes de pivot unique. Sur cette plage, l'amortisseur travaille de 58 mm et la base s'allonge de 12 mm, contre environ 57 mm sur la Fig. 9 et environ 13 mm sur la Fig. 6. La droite du boîtier de pédalier au pivot 41 fait ici 70° au-dessus de l'horizontale ; le brevet donne environ 72°."},
     mmPerUnit:0.482, // chainstay length 436.6 mm (Fig. 6) over the drawn BB-to-axle distance
@@ -3583,41 +3535,15 @@ const LINKAGE_MODELS = [
     ground:["P41","P30"], driver:"P27", follower:"P32", axle:"AX", icFixed:"P41",
     body:{driver:["AX","SL1"],coupler:[],follower:["P24"]},
     shock:["P24","P51"],
-    wheels:[{c:"BB",r:48,top:1}],
-    members:[
-      {p:["STT","STB"],w:44,z:0},             // seat tube 11
-      {p:["TT1","TT2"],w:60,z:0},             // top tube 13
-      {p:["DT1","BB"],w:70,z:0},              // down tube 15
-      {p:["HTT","HTB"],w:56,z:0},             // head tube 17
-      {p:["AX","P27"],w:34,z:60},             // swing arm 40, upper member
-      {p:["AX","SL1","P41"],w:40,z:60},       // swing arm 40, lower member 42
-      {p:["P27","P41"],w:30,z:60},            // swing arm upper end 45
-      {p:["P27","P32"],w:16,z:40},            // lower link 26
-      {p:["P30","P32","P24"],w:24,z:30}       // first link 20
+    sprites:[ // the sheet itself, cut into the parts that move
+      {src:"pictures2/linkage/US7216883B2-swingarm.png",at:[104,1118,957,430],body:"driver"},
+      {src:"pictures2/linkage/US7216883B2-shock-body.png",at:[1075,837,232,221],body:"shockA"},
+      {src:"pictures2/linkage/US7216883B2-shock-shaft.png",at:[916,1100,110,86],body:"shockB"},
+      {src:"pictures2/linkage/US7216883B2-frame.png",at:[20,20,2101,1603]},
+      {src:"pictures2/linkage/US7216883B2-link26.png",at:[819,1097,120,78],body:"coupler"},
+      {src:"pictures2/linkage/US7216883B2-link20.png",at:[854,915,122,283],body:"follower"}
     ],
-    nums:[
-      {n:"11",at:[1127,658],to:"STT",tt:"STB",t:.55},
-      {n:"12",at:[1600,682],to:"DT1",tt:"BB",t:.35},
-      {n:"13",at:[1173,364],to:"TT1",tt:"TT2",t:.4},
-      {n:"15",at:[1591,964],to:"DT1",tt:"BB",t:.65},
-      {n:"17",at:[2091,373],to:"HTT",tt:"HTB",t:.7},
-      {n:"19",at:[1282,1445],to:"BB",r:48},
-      {n:"20",at:[800,840],to:"P30",tt:"P32",t:.4},
-      {n:"22",at:[845,840],to:"P30"},
-      {n:"30",at:[1009,745],to:"P30"},
-      {n:"32",at:[664,1064],to:"P32"},
-      {n:"27",at:[527,1136],to:"P27"},
-      {n:"24",at:[855,1251],to:"P24"},
-      {n:"26",at:[718,1295],to:"P27",tt:"P32",t:.5},
-      {n:"45",at:[691,1273],to:"P27",tt:"P41",t:.3},
-      {n:"40",at:[327,1164],to:"AX",tt:"P27",t:.3},
-      {n:"41",at:[1209,1364],to:"P41"},
-      {n:"42",at:[927,1518],to:"SL1",tt:"P41",t:.2},
-      {n:"44",at:[355,1555],to:"AX",tt:"SL1",t:.15},
-      {n:"46",at:[164,1600],to:"AX"},
-      {n:"50",at:[1436,1055],to:"P24",tt:"P51",t:.55},
-      {n:"51",at:[1355,827],to:"P51"}
-    ],
+    flat:true,
     pathAngle:true
   }
 ];
@@ -5846,6 +5772,13 @@ function lkShapePts(m,pose,sh){
     const A=P[m.slide.anchor], e=m.slide.end;
     const t=Math.atan2(pose[e][1]-A[1],pose[e][0]-A[0])-Math.atan2(P[e][1]-A[1],P[e][0]-A[0]);
     return sh.p.map(p=>lkRot(p,A,t));
+  }
+  if(sh.body==="shockA"||sh.body==="shockB"){ // the shock's two halves: body on the frame eye, shaft on the moving eye
+    const mov=k=>k===m.driver||k===m.follower||Object.values(m.body||{}).some(a=>a.includes(k));
+    const [F,M]=mov(m.shock[0])?[m.shock[1],m.shock[0]]:m.shock;
+    const t=Math.atan2(pose[M][1]-P[F][1],pose[M][0]-P[F][0])-Math.atan2(P[M][1]-P[F][1],P[M][0]-P[F][0]);
+    if(sh.body==="shockA") return sh.p.map(p=>lkRot(p,P[F],t));
+    return sh.p.map(p=>{ const q=lkRot(p,P[M],t); return [q[0]+pose[M][0]-P[M][0],q[1]+pose[M][1]-P[M][1]]; });
   }
   return sh.p;
 }
