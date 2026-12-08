@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rotate a drawing in pictures/ and rebuild its thumbnail.
+"""Rotate a drawing in pictures/ or pictures2/ and rebuild its thumbnail.
 
     python3 tools/rotate_picture.py pictures/US1234567A.png          # 90 degrees clockwise
     python3 tools/rotate_picture.py pictures/US1234567A.png --ccw    # 90 degrees counter-clockwise

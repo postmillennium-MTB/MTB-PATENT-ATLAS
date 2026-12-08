@@ -80,6 +80,8 @@ batch* in `docs/reference.md`: present up to 10 candidates first, wait for his p
    is the thumbnail everywhere, so lead with the clearest figure. Figure
    choice and alt text are editorial: describe what is drawn, with its
    reference numerals, in both languages.
+   **Look at every drawing:** if a figure or its printed header sits sideways,
+   rotate it with `tools/rotate_picture.py` (see `docs/card-checklist.md`).
 4. **Write the card** from `card.json`, following `docs/card-checklist.md`
    (facts, brand-first title, `hook`, `clever`, `s`, `w`, images). Place it
    next to related cards (`entry.js near`). Register new `who[]` names in
