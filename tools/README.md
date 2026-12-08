@@ -57,6 +57,7 @@ node tools/entry.js pics 5509679              # its drawings in pictures/
 node tools/entry.js template                  # blank card
 node tools/entry.js add card.json --after 5509679
 node tools/entry.js replace 5509679 card.json
+node tools/cards_csv.js [--check]             # docs/atlas-cards.csv: one row per card (D + NB), rebuilt on main
 node tools/sync_counts.js [--check]           # README table + intro, 3 meta tags, shareText x2, mtBannerText x2
 node tools/patent_term.js --filed 2014-07-28 --granted 2016-08-23 --pta 30 [--design]
 python3 tools/patent_details.py US9422993B2 --out figures-out   # needs patents.google.com

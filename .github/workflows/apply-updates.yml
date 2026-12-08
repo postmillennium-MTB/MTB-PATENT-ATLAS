@@ -14,6 +14,9 @@
 # verify_data.js with COUNTS_STRICT=1; if that fails, nothing is pushed and
 # the run shows red.
 #
+# Also rebuilds docs/atlas-cards.csv (tools/cards_csv.js), the one-row-per-card
+# table of every card's properties.
+#
 # Adds no runtime dependency to index.html. Deleting this file means the
 # notes and counts must be applied by hand:
 #   node tools/apply_updates.js && node tools/sync_counts.js
@@ -57,12 +60,13 @@ jobs:
             git reset --hard origin/main
             node tools/apply_updates.js
             node tools/sync_counts.js
+            node tools/cards_csv.js
             if [ -z "$(git status --porcelain)" ]; then
               echo "Nothing to apply."
               exit 0
             fi
             COUNTS_STRICT=1 BASE_REF=HEAD node tools/verify_data.js > verify.log || { tail -40 verify.log; exit 1; }
-            git add -A README.md index.html updates
+            git add -A README.md index.html updates docs/atlas-cards.csv
             git commit -m "Apply update notes and sync counts"
             if git push origin HEAD:main; then exit 0; fi
             echo "main moved while applying; retrying ($attempt)"
