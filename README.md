@@ -48,8 +48,8 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 | **Brands** | 248 |
 | **Named inventors** | 79 |
 | **Non-US jurisdictions** | 15 (AU, BE, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 690 |
-| **Medium confidence** | 38 |
+| **Verified entries** | 691 |
+| **Medium confidence** | 37 |
 | **Draft / in progress** | 35 |
 
 The card total in the intro and this table is one number, rewritten from the data by `node tools/sync_counts.js`, which runs on `main` after every merge. For live, always-current numbers — plus a category breakdown and a most-patented-names leaderboard — see the **📊 Stats** tab in the tool itself, which recomputes from the data on every load.
