@@ -1,0 +1,3 @@
+{
+  "readme": "Sharper drawings for 56 more patent drawings re-cropped from the patent PDFs at 300 dpi (finer scale matching, then line-only and feature-point matching rescued images earlier passes could not verify); the image audit CSV now also lists which images are already as sharp as their PDF allows."
+}
