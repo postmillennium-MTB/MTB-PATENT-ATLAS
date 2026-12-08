@@ -166,6 +166,10 @@ Canfield (Lance & Chris) · Dave Weagle · Horst Leitner · Joe Breeze · Josh A
 
 ---
 
+## Every card in one table
+
+[`docs/atlas-cards.csv`](docs/atlas-cards.csv) lists every card, bike cards and the non-bike Rabbit Hole, one row each: ref, bike or not a bike, title, patent numbers, jurisdiction, category, status, filed, granted, expiry year, has drawing (y/n), draft (y/n), confidence, no-patent (y/n), badges and a link to the card. GitHub shows it as a sortable table, and it opens in Excel or Numbers. It is rebuilt on `main` after every card change by `tools/cards_csv.js`; don't edit it by hand.
+
 ## Where drawings live
 
 Patent drawings are in two folders, **`pictures/`** and **`pictures2/`**. GitHub's web view truncates a folder with more than 1,000 entries and stops accepting uploads to it, so on 2026-11-30 the drawings were split in two. The split is alphabetical, not by patent number, so nobody has to work out which folder a patent belongs in: `pictures/` holds the first 522 files (up to `US5550599A.png`) and `pictures2/` holds the rest.
