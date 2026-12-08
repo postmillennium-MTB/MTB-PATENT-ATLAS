@@ -1,8 +1,0 @@
-{
-  "readme": "\"See it move\" viewers on five more rear-suspension cards: Trek Y-bike US 5,685,553, Klein US 6,109,636, Cannondale US 5,791,674, Ellsworth ICT US 6,471,230 and Rocky Mountain US 7,216,883. Pivots measured on 300 dpi sheets from the patent PDFs (pictures2/linkage/, reference only). Checks against each patent's own numbers: Cannondale d1/d2 table within 0.15 in; Ellsworth link dimensions within 0.25 in and Fig. 3B wheel-per-shock steps within about 4 %; Rocky Mountain Fig. 6/9 stroke and chainstay growth; Klein 34° vs 33° pivot line; Trek pivot 40 about 3½ in up the brace. The viewer now handles single pivots, a strut hung on a frame link, sheets drawn fully compressed and left-facing sheets. Gaps: wheel sizes assumed 26 in where the patent gives no scale; Klein and Trek travel ranges illustrative within the patents' stated travel. Lesage FR 2,774,966 not built: as labelled, its linkage reaches a dead point after about 35 mm.",
-  "whats_new": {
-    "go": "5791674",
-    "en": "See it move: five more rear suspensions now animate their own patent drawings, from the Trek Y-bike to Ellsworth's ICT",
-    "fr": "Voir en mouvement : cinq suspensions arrière de plus animent leur propre dessin de brevet, du Trek Y-bike à l'ICT d'Ellsworth"
-  }
-}
