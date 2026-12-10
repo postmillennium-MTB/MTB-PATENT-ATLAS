@@ -10,8 +10,8 @@
    (postmillenniumrenaissance.com/atlas/#p=<ref>), so the reader lands in the
    real tool exactly as an old #p= link did.
 
-   index.html stays one file: nothing here is loaded by it, and the Share
-   button only builds the URL (CARD_PAGE_BASE_URL in index.html). The pages
+   index.html stays one file: nothing here is loaded by it. The Share button
+   now copies the #p= deep link instead; these pages serve link previews. The pages
    are generated, never hand-edited: .github/workflows/card-pages.yml runs
    this after a change to index.html reaches main and opens a pull request
    with whatever changed. Until that is merged a new card's link still works,

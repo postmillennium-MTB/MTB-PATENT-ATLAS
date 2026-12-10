@@ -723,9 +723,9 @@ const MIN_EXPECTED_CARDS = 1; // any of these terms returning 0 is itself suspic
     const p = await browser.newPage();
     await p.goto(filePath);
     await p.waitForTimeout(400);
-    const r = await p.evaluate(() => ({ refs: D.concat(NB).map(cardRef), url: cardShareUrl(cardRef(D[0])) }));
+    const r = await p.evaluate(() => ({ refs: D.concat(NB).map(cardRef), url: cardShareUrl(cardRef(D[0])), urlFr: (state.lang='fr', cardShareUrl(cardRef(D[0]))) }));
     const diff = r.refs.map((x, i) => x === genRefs[i] ? null : `${x} vs ${genRefs[i]}`).filter(Boolean);
-    const urlOk = r.url === `https://postmillennium-mtb.github.io/MTB-PATENT-ATLAS/p/${encodeURIComponent(r.refs[0])}/`;
+    const urlOk = r.url === `https://postmillenniumrenaissance.com/atlas/#p=${encodeURIComponent(r.refs[0])}` && r.urlFr === r.url + '&lang=fr';
     console.log(`card link pages: ${r.refs.length} refs, ${diff.length} differ from build_card_pages.js; share url ${r.url}`);
     if (diff.length || r.refs.length !== genRefs.length || !urlOk) {
       failed = true;
