@@ -6,7 +6,7 @@
 
 🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
 
-- **What it is:** An interactive timeline of mountain bike intellectual property: 764 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
+- **What it is:** An interactive timeline of mountain bike intellectual property: 765 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
 - **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are still in force.
 - **Languages:** English and French, switchable in the header.
 
@@ -37,18 +37,18 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 
 | | |
 |---|---|
-| **Total entries** | 764 |
+| **Total entries** | 765 |
 | **Year range** | 1869 – 2026 |
 | **Active patents** | 327 |
 | **Expired patents** | 358 |
-| **Pending applications** | 48 |
+| **Pending applications** | 49 |
 | **Confirmed no patent** | 12 |
 | **Litigated entries** | 31 |
 | **Patent Fights (named rivalries)** | 9 |
 | **Brands** | 248 |
 | **Named inventors** | 79 |
 | **Non-US jurisdictions** | 15 (AU, BE, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 692 |
+| **Verified entries** | 693 |
 | **Medium confidence** | 37 |
 | **Draft / in progress** | 35 |
 
@@ -1200,3 +1200,4 @@ Facts, figures and quotations taken from third-party studies and sources remain 
 - 2026-12-08: Non-bike Rabbit Hole drawings moved from pictures3/ to pictures-not-a-bike/ (pictures2/ is full); new bike drawings now go in pictures3/. No card content changed.
 - 2026-12-09: Ellsworth ICT card: US 6,361,059 removed from its patents (a separate 1999 single-pivot family with no PCT/provisional priority; it has its own card). Now 3 patents, cross-linked to the single pivot card.
 - 2026-12-09: Card Share button (paper airplane) now copies the Atlas deep link, postmillenniumrenaissance.com/atlas/#p=<ref> (&lang=fr in French), instead of the GitHub Pages p/<ref>/ page. The p/<ref>/ link-preview pages are unchanged. No card data changed.
+- 2026-12-10: Berd spoked wheel truing system, US 2026/0008301 A1 (pending application, filed 2024-10-11, published 2026-01-08; WO 2025/081036 A1 and EP 4791603 A1 counterparts). Tier v (verified on Google Patents); claims not summarised.
