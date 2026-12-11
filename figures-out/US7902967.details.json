@@ -1,0 +1,324 @@
+{
+ "number": "US7902967",
+ "title": "Bicycle control system",
+ "inventors": [
+  "Haruyuki Takebayashi"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Dt Swiss Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Tektro Technology Corporation",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "John Marking",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "耀马车业(中国)有限公司",
+  "Shimano Inc.",
+  "Shimano Inc",
+  "Shimano Inc",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Rti Sports Vertrieb Von Sportartikeln Gmbh",
+  "Campagnolo Srl",
+  "Campagnolo Srl",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "Shimano Inc.",
+  "乐视体育文化产业发展（北京）有限公司",
+  "SRAM Deutschland GmbH",
+  "Sram Deutschland Gmbh",
+  "Campagnolo Srl",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Arkade, Inc.",
+  "パナソニックＩｐマネジメント株式会社",
+  "珠海蓝图控制器科技有限公司",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "懂捷智慧科技有限公司",
+  "广东洛梵狄智能科技有限公司",
+  "Ultratec, Inc.",
+  "Matsushita Electric Industrial Co., Ltd.",
+  "Checkpoint Systems, Inc.",
+  "Echowell Electronic Ltd.",
+  "Mavic S.A.",
+  "Buchholz Dale R.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Hsueh-Chin Liao",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Ultratec, Inc.",
+  "Matsushita Electric Industrial Co., Ltd.",
+  "Mavic S.A.",
+  "Checkpoint Systems, Inc.",
+  "Echowell Electronic Ltd.",
+  "Buchholz Dale R.",
+  "Fox Factory, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Hsueh-Chin Liao",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Dt Swiss Inc.",
+  "Dt Swiss Inc.",
+  "島野股份有限公司",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "日商島野股份有限公司",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Tektro Technology Corporation"
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US11/876,817",
+ "priority_date": "2007-10-23",
+ "filing_date": "2007-10-23",
+ "publication_date": "2011-03-08",
+ "grant_date": "2011-03-08",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2028-07-17",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A bicycle control system is provided with a switch device and a cycle computer. The switch device includes a switch operation member, a sensor arranged relative to the switch operation member to detect operation of the switch operation member, a processing unit operatively coupled to the sensor and a transmitter arranged to transmit an output signal. The processing unit of the switch device includes an identification code generating member, an operating signal generating member and an output member. The identification code generating member generates identification code related to identification of the switch device. The operating signal generating member generates an operation code indicative of operation of the switch operation member. The output member combines the identification code and the operation code as the output signal to be transmitted by the transmitter of the switch device.",
+ "family": [
+  "CN101417689A",
+  "CN101417689B",
+  "EP2052960A2",
+  "EP2052960A3",
+  "EP2052960B1",
+  "TW200918401A",
+  "TWI364378B",
+  "US20090102628A1",
+  "US7902967B2"
+ ],
+ "cites": [
+  {
+   "pn": "US5327479A",
+   "title": "Telecommunication device for the deaf with interrupt and pseudo-duplex capability"
+  },
+  {
+   "pn": "US5870381A",
+   "title": "Method for transmitting signals from a plurality of transmitting units and receiving the signals"
+  },
+  {
+   "pn": "US5883582A",
+   "title": "Anticollision protocol for reading multiple RFID tags"
+  },
+  {
+   "pn": "US6192300B1",
+   "title": "Bicycle computer"
+  },
+  {
+   "pn": "US6204775B1",
+   "title": "Wireless control and/or measuring system for a cycle"
+  },
+  {
+   "pn": "US20020173299A1",
+   "title": "Multi-function, multi-state input control device"
+  },
+  {
+   "pn": "EP1314637A1",
+   "title": "Method and apparatus for shifting a bicycle transmission"
+  },
+  {
+   "pn": "EP1357678A1",
+   "title": "Bicycle control apparatus that communicates power and data over a single transmission path"
+  },
+  {
+   "pn": "US20030207731A1",
+   "title": "Electrical communication system for a bicycle"
+  },
+  {
+   "pn": "EP1391375A1",
+   "title": "Power stabilizing apparatus for a bicycle electrical component"
+  },
+  {
+   "pn": "US20040163870A1",
+   "title": "Electrically powered bicycle"
+  },
+  {
+   "pn": "US20050178235A1",
+   "title": "Bicycle computer and handlebar assembly with bicycle computer"
+  },
+  {
+   "pn": "US20070000343A1",
+   "title": "Electrical switch apparatus for a bicycle control device"
+  },
+  {
+   "pn": "EP1832504A2",
+   "title": "Electronic derailleur control system"
+  },
+  {
+   "pn": "US20070228691A1",
+   "title": "Front Bicycle Suspension Assembly With Inertia Valve"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20120221205A1",
+   "title": "Bicycle suspension control setting device"
+  },
+  {
+   "pn": "US20120221204A1",
+   "title": "Bicycle suspension control apparatus"
+  },
+  {
+   "pn": "US8825322B1",
+   "title": "Bicycle component controlling apparatus"
+  },
+  {
+   "pn": "US20150061241A1",
+   "title": "Suspension control apparatus for a bicycle and suspension control method"
+  },
+  {
+   "pn": "US9229712B2",
+   "title": "Bicycle component control apparatus"
+  },
+  {
+   "pn": "US9522714B2",
+   "title": "Bicycle operating system"
+  },
+  {
+   "pn": "US20180009508A1",
+   "title": "Bicycle controller, bicycle component, and bicycle control system"
+  },
+  {
+   "pn": "US10723413B2",
+   "title": "Bicycle manual control device and bicycle electronic system"
+  },
+  {
+   "pn": "US11332210B2",
+   "title": "Bicycle head"
+  },
+  {
+   "pn": "US20220194518A1",
+   "title": "Human-powered vehicle component, mobile electronic device, and equipment for human-powered vehicle"
+  },
+  {
+   "pn": "US11527981B2",
+   "title": "Human-powered vehicle control device, electronic device, and human-powered vehicle control system"
+  },
+  {
+   "pn": "US11527980B2",
+   "title": "Electronic device and human-powered vehicle system"
+  },
+  {
+   "pn": "US11731723B2",
+   "title": "Rider recognition device for human-powered vehicle and control system of human-powered vehicle"
+  },
+  {
+   "pn": "US11801913B2",
+   "title": "Bicycle electric component setting system"
+  }
+ ],
+ "events": [
+  {
+   "date": "2007-10-23",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2007-10-23",
+   "type": "priority",
+   "title": "Priority to US11/876,817"
+  },
+  {
+   "date": "2007-10-23",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO INC."
+  },
+  {
+   "date": "2008-03-26",
+   "type": "priority",
+   "title": "Priority to EP08005622.9A"
+  },
+  {
+   "date": "2008-04-30",
+   "type": "priority",
+   "title": "Priority to TW097115940A"
+  },
+  {
+   "date": "2008-05-28",
+   "type": "priority",
+   "title": "Priority to CN2008100989988A"
+  },
+  {
+   "date": "2009-04-23",
+   "type": "publication",
+   "title": "Publication of US20090102628A1"
+  },
+  {
+   "date": "2011-03-08",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2011-03-08",
+   "type": "publication",
+   "title": "Publication of US7902967B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2028-07-17",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

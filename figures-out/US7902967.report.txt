@@ -1,0 +1,204 @@
+patent: US7902967
+source: https://patentimages.storage.googleapis.com/ca/ff/cb/15ec114524932a/US7902967.pdf
+pages: 17
+per-page extracted text length: {1: 2853, 2: 64, 3: 56, 4: 185, 5: 128, 6: 536, 7: 801, 8: 440, 9: 7099, 10: 7672, 11: 7952, 12: 5770, 13: 5750, 14: 8063, 15: 7402, 16: 6615, 17: 5286}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+US007902967B2
+
+(12) United States Patent
+
+(10) Patent No.:
+
+Takebayashi
+(54) BICYCLE CONTROL SYSTEM
+(75) Inventor:
+
+Haruyuki Takebayashi, Osaka (JP)
+
+Subject to any disclaimer, the term of this
+
+past
+is
+.S.C. 154(b) by
+
+listed under is
+
+ayS.
+
+Oct. 23, 2007
+
+(65)
+
+2004/0163870 A1*
+
+8, 2004 Liao et al. ..................... 1807220
+
+2005/017.8235 A1
+
+8, 2005 Okada
+
+2007/0000343 A1
+
+1/2007 Ueno ......................... T4/473.12
+
+2007/0228691 Al 10/2007 Fox
+2007/0232425 A1
+
+EP
+
+10, 2007 Ichida
+
+FOREIGN
+PATENT4,DOCUMENTS
+1357 678 A1
+2003
+1 314 637 A1
+
+5.2003
+
+EP
+
+1391 375 A1
+
+2, 2004
+
+EP
+
+1832 SO4 A2
+
+9, 2007
+
+* cited by examiner
+
+Prior Publication Data
+US 2009/O1 O2628A1
+
+2002/0173299 A1* 11/2002 Buchholz et al. ............. 455,418
+2003/02O7731 A1 11/2003 OOhara
+
+EP
+
+(21) Appl. No.: 11/876,817
+
+(22) Filed:
+
+Mar. 8, 2011
+
+6,204,775 B1* 3/2001 Kubacsi ................... 340,825.72
+
+(73) Assignee: Shimano Inc., Osaka (JP)
+
+(*) Notice:
+
+US 7,902,967 B2
+
+(45) Date of Patent:
+
+Primary Examiner — Davetta W Goins
+
+Apr. 23, 2009
+
+Assistant Examiner — Fekadeselassie Girma
+
+(74) Attorney, Agent, or Firm — Global IP Counselors, LLP
+(51) Int. Cl.
+
+B62.6/00
+
+(2006.01)
+
+(57)
+
+B60O I/00
+(2006.01)
+B62H5/00
+(2006.01)
+HO3H II/26
+(2006.01)
+HO3K 5/3
+(2006.01)
+(52) U.S. Cl. ...................... 340/432: 340/425.5; 340/427;
+327/261; 327/231; 327/235
+
+(58) Field of Classification Search .................. 340/432,
+
+ABSTRACT
+
+A bicycle control system is provided with a switch device and
+a cycle computer. The Switch device includes a Switch opera
+tion member, a sensor arranged relative to the Switch opera
+tion member to detect operation of the Switch operation mem
+ber, a processing unit operatively coupled to the sensor and a
+transmitter arranged to transmit an output signal. The pro
+
+cessing unit of the switch device includes an identification
+
+340/425.5, 427,825.69. 825.72: 327/261
+s s 3271231 235 269 276
+See appl1cauon
+lication file
+f
+let searcnh historv.
+Ille Ior complete
+n1Story
+(56)
+References Cited
+
+code generating member, an operating signal generating
+member and an output member. The identification code gen
+erating member generates identification code related to iden
+tification of the Switch device. The operating signal generat
+ing member generates an operation code indicative of
+
+U.S. PATENT DOCUMENTS
+
+379,52
+
+ber combines the identification code and the operation code
+as the output signal to be transmitted by the transmitter of the
+
+370,213
+
+switch device.
+
+5,327,479 A * 7/1994 Engelke et al. ......
+5,870,381 A *
+
+5,883,582 A
+
+6, 192,300 B1
+
+2/1999 Kawasaki et al. ...
+
+3/1999 Bowers et al. 340/102
+
+operation of the Switch operation member. The output mem
+
+2/2001 Watarai et al.
+
+20 Claims, 7 Drawing Sheets
+
+16
+
+18
+
+16a1
+
+P sc
+CPuy--80
+STATUS
+NFORMATION
+DATA
+
+CONRMAON
+SIGNAL
+
+183
+SATUS
+NFORMAON
+DATA
+CONFIRMAO
+SIGNAL
+
+

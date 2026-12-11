@@ -1,0 +1,526 @@
+{
+ "number": "US10604207",
+ "title": "System and method for adjusting spring rate of a coil spring in a bike suspension",
+ "inventors": [
+  "Carl Winefordner",
+  "Frank Hermansen"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Gil Zohar",
+  "The McAlear Group, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Renault S.A.S.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Hatem Harb",
+  "张志刚",
+  "Shock Therapy Suspension, Inc.",
+  "Bernard J. Carr",
+  "Bernard J. Carr",
+  "Bernard J. Carr",
+  "Elwyne O Shreffler",
+  "Tapp Damon Lambert",
+  "Edward Granville",
+  "Damon L Tapp",
+  "Allen W Blythe",
+  "Copeland Clayton Simpson",
+  "Universal Air Lift Inc",
+  "Elwyne O Shreffler",
+  "Joseph Louis",
+  "Ernest Fred",
+  "John A Roehrig",
+  "Perfection Automotive Products",
+  "Fred W Kieffer",
+  "Dewey D Boyd",
+  "Davis Bret",
+  "Woodhead Monroe Ltd",
+  "Jamco Inc",
+  "Sturdy Products",
+  "Jamco Inc",
+  "Charles I Starnes",
+  "Fred W Kieffer",
+  "Moog Industries Inc",
+  "Angelo Lorio",
+  "Louis Joseph",
+  "Perfect Equip Corp",
+  "Crawford Howard E",
+  "Tom Lindhardt Petersen",
+  "Matsushita Electric Works Ltd",
+  "Lucien Milly",
+  "Gaylord James K",
+  "The United States Of America As Represented By The Secretary Of The Army",
+  "Ecclesfield; George",
+  "Dr. Ing. H.C.F. Porsche Ag",
+  "Patentials Incorporated",
+  "Dr. Ing. H. C. F. Porsche Ag",
+  "Rockshox, Inc.",
+  "Dr. Ing. H.C.F. Porsche Ag",
+  "James B. Klassen",
+  "Dr. Ing. H.C. F. Porsche Aktiengesellschaft",
+  "Raymond L. Emmert",
+  "Denk Engineering Gmbh",
+  "Clive Kay Schewitz",
+  "Yen-Ming Chen",
+  "Eiichi Soga",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Bayerische Motoren Werke Aktiengesellschaft",
+  "Hayes Bicycle Group, Inc.",
+  "Luis Arraiz",
+  "Edgeworth Christopher M",
+  "Pepka Charles F",
+  "Thomas Sugar",
+  "GM Global Technology Operations LLC",
+  "Bombardier Transportation Gmbh",
+  "Dale O. Cipra",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Elwyne O Shreffler",
+  "Tapp Damon Lambert",
+  "Edward Granville",
+  "Damon L Tapp",
+  "Copeland Clayton Simpson",
+  "Allen W Blythe",
+  "Elwyne O Shreffler",
+  "Joseph Louis",
+  "Universal Air Lift Inc",
+  "Ernest Fred",
+  "Perfection Automotive Products",
+  "John A Roehrig",
+  "Dewey D Boyd",
+  "Woodhead Monroe Ltd",
+  "Fred W Kieffer",
+  "Davis Bret",
+  "Sturdy Products",
+  "Jamco Inc",
+  "Jamco Inc",
+  "Charles I Starnes",
+  "Fred W Kieffer",
+  "Moog Industries Inc",
+  "Angelo Lorio",
+  "Louis Joseph",
+  "Perfect Equip Corp",
+  "Crawford Howard E",
+  "Tom Lindhardt Petersen",
+  "Lucien Milly",
+  "Matsushita Electric Works Ltd",
+  "Gaylord James K",
+  "The United States Of America As Represented By The Secretary Of The Army",
+  "Dr. Ing. H.C.F. Porsche Ag",
+  "Ecclesfield; George",
+  "James B. Klassen",
+  "Patentials Incorporated",
+  "Dr. Ing. H. C. F. Porsche Ag",
+  "Rockshox, Inc.",
+  "Dr. Ing. H.C.F. Porsche Ag",
+  "Denk Engineering Gmbh",
+  "Clive Kay Schewitz",
+  "Dr. Ing. H.C. F. Porsche Aktiengesellschaft",
+  "Raymond L. Emmert",
+  "Eiichi Soga",
+  "Yen-Ming Chen",
+  "Thomas Sugar",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Luis Arraiz",
+  "Hayes Bicycle Group, Inc.",
+  "Bayerische Motoren Werke Aktiengesellschaft",
+  "Fox Factory, Inc.",
+  "GM Global Technology Operations LLC",
+  "Pepka Charles F",
+  "Edgeworth Christopher M",
+  "Bombardier Transportation Gmbh",
+  "Dale O. Cipra",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Gil Zohar",
+  "The McAlear Group, Inc.",
+  "Renault S.A.S."
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US15/894,805",
+ "priority_date": "2018-02-12",
+ "filing_date": "2018-02-12",
+ "publication_date": "2020-03-31",
+ "grant_date": "2020-03-31",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2038-09-27",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A system for easily adjusting spring rate of a rear shock for mountain bikes or motorcycles without changing an actual overall spring length. The system may include a coil spring a body sized and structured to engage with the coil spring. The spring rate may be adjusted by selectively placing the body between adjacent coils of the spring to deactivate up to one spring coil adjacent the end of the spring.",
+ "family": [
+  "US10604207B2",
+  "US20190248440A1"
+ ],
+ "cites": [
+  {
+   "pn": "US2230340A",
+   "title": "Adjusting means for knee action mechanisms"
+  },
+  {
+   "pn": "US2621918A",
+   "title": "Means for restoring the stiffness to weakened automobile knee action coil springs"
+  },
+  {
+   "pn": "US2673084A",
+   "title": "Coil spring booster"
+  },
+  {
+   "pn": "US2703234A",
+   "title": "Means for restoring the strength to weakened coil springs"
+  },
+  {
+   "pn": "US2801841A",
+   "title": "Coil spring booster"
+  },
+  {
+   "pn": "US2807459A",
+   "title": "Resilience adjusting means for coil springs"
+  },
+  {
+   "pn": "US2832587A",
+   "title": "Spring booster assemblies"
+  },
+  {
+   "pn": "US2854231A",
+   "title": "Adjustable member for coil springs"
+  },
+  {
+   "pn": "US2904329A",
+   "title": "Spring booster"
+  },
+  {
+   "pn": "US2924447A",
+   "title": "Compensating spring devices"
+  },
+  {
+   "pn": "US3028156A",
+   "title": "Vehicle helper and stabilizing spring"
+  },
+  {
+   "pn": "US3034777A",
+   "title": "Coiled spring reinforcing clip"
+  },
+  {
+   "pn": "US3091448A",
+   "title": "Spring lifter"
+  },
+  {
+   "pn": "US3097841A",
+   "title": "Coil expander"
+  },
+  {
+   "pn": "US3132855A",
+   "title": "Compensating spring devices"
+  },
+  {
+   "pn": "US3141660A",
+   "title": "Coil springs"
+  },
+  {
+   "pn": "US3141661A",
+   "title": "Spacer for insertion between adjacent convolutions of a coil spring"
+  },
+  {
+   "pn": "US3151855A",
+   "title": "Adjustable spring booster"
+  },
+  {
+   "pn": "US3198508A",
+   "title": "Spacer for insertion between adjacent convolutions of a coil spring"
+  },
+  {
+   "pn": "US3330548A",
+   "title": "Spring lifters"
+  },
+  {
+   "pn": "US3489403A",
+   "title": "Twist-lock spring lifter"
+  },
+  {
+   "pn": "US3591161A",
+   "title": "Spring spacer"
+  },
+  {
+   "pn": "US3622142A",
+   "title": "Cushioned coil spring"
+  },
+  {
+   "pn": "US3674250A",
+   "title": "Spacer and stabilizer for insertion between adjacent convolutions of an automobile coil spring"
+  },
+  {
+   "pn": "US3773309A",
+   "title": "Coil spring spacer"
+  },
+  {
+   "pn": "US3866896A",
+   "title": "Resilient coil spring adjuster and method of fabrication"
+  },
+  {
+   "pn": "US4093198A",
+   "title": "Coil spring device"
+  },
+  {
+   "pn": "JPS57113739A",
+   "title": "Rotor for flat motor"
+  },
+  {
+   "pn": "US4348016A",
+   "title": "Process and device for suspension of vehicle wheels"
+  },
+  {
+   "pn": "US4614333A",
+   "title": "Devices for automotive vehicle coil springs"
+  },
+  {
+   "pn": "US4832321A",
+   "title": "Variable stiffness spring suspension"
+  },
+  {
+   "pn": "US5464197A",
+   "title": "Torsion spring having an adjustable spring rate"
+  },
+  {
+   "pn": "US5470049A",
+   "title": "Bearing for a spring strut of a motor vehicle"
+  },
+  {
+   "pn": "US5553836A",
+   "title": "Adjustable suspension system"
+  },
+  {
+   "pn": "US5722645A",
+   "title": "Arrangement for influencing coil spring travel"
+  },
+  {
+   "pn": "US6095541A",
+   "title": "Adjustable gas spring suspension system"
+  },
+  {
+   "pn": "US6186488B1",
+   "title": "Arrangement for blocking a spring in a spring strut"
+  },
+  {
+   "pn": "US6206397B1",
+   "title": "Bicycle wheel travel path for selectively applying chainstay lengthening effect and apparatus for providing same"
+  },
+  {
+   "pn": "US6273407B1",
+   "title": "Spring strut for a motor vehicle having a bearing for a coil spring"
+  },
+  {
+   "pn": "US6283462B1",
+   "title": "Helical spring tension adjuster"
+  },
+  {
+   "pn": "US6471197B1",
+   "title": "Spring device for shock absorber with adjuster"
+  },
+  {
+   "pn": "US6619638B1",
+   "title": "Supplementary torsion spring assembly"
+  },
+  {
+   "pn": "US20040183243A1",
+   "title": "Spring enhancer"
+  },
+  {
+   "pn": "US20050218572A1",
+   "title": "Closed end type coiled spring with reduced initial deflection"
+  },
+  {
+   "pn": "US7527252B2",
+   "title": "Spring spacer for a spring"
+  },
+  {
+   "pn": "US20100230878A1",
+   "title": "Suspension Strut With Screw Pot"
+  },
+  {
+   "pn": "US7891645B2",
+   "title": "Adjustable and progressive coil spring system for two wheeled vehicles"
+  },
+  {
+   "pn": "US7938424B2",
+   "title": "Bicycle suspension"
+  },
+  {
+   "pn": "US20120187653A1",
+   "title": "Full suspension lock-out for a mountain bike that slides in, in place of the rear shock"
+  },
+  {
+   "pn": "US20120286462A1",
+   "title": "Preloaded dual-spring assembly"
+  },
+  {
+   "pn": "US8322695B2",
+   "title": "Adjustable stiffness Jack Spring actuator"
+  },
+  {
+   "pn": "US8398060B2",
+   "title": "Vibration absorber for a vehicle suspension spring"
+  },
+  {
+   "pn": "DE102011055867A1",
+   "title": "Coil spring device for a vehicle"
+  },
+  {
+   "pn": "US20130175394A1",
+   "title": "Adjustable spring system and method of adjusting spring rate"
+  },
+  {
+   "pn": "US9186950B2",
+   "title": "Methods and apparatus for combined variable damping and variable spring rate suspension"
+  },
+  {
+   "pn": "US9744826B2",
+   "title": "Methods and apparatus for adjusting a spring pre-load"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US11300171B2",
+   "title": "Spring apparatus"
+  },
+  {
+   "pn": "US11306793B2",
+   "title": "Torque adjustment mechanism"
+  },
+  {
+   "pn": "US11413924B2",
+   "title": "Methods and apparatus for selective spring pre-load adjustment"
+  },
+  {
+   "pn": "US11619278B2",
+   "title": "Methods and apparatus for suspension adjustment"
+  },
+  {
+   "pn": "US11655873B2",
+   "title": "Methods and apparatus for suspension adjustment"
+  },
+  {
+   "pn": "US11866120B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US11897571B2",
+   "title": "Seat post"
+  },
+  {
+   "pn": "US11976706B2",
+   "title": "Remotely operated bypass for a suspension damper"
+  },
+  {
+   "pn": "US12005755B2",
+   "title": "Methods and apparatus for controlling a fluid damper"
+  },
+  {
+   "pn": "US12038062B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US12044286B2",
+   "title": "Compression isolator for a suspension damper"
+  },
+  {
+   "pn": "US20250236151A1",
+   "title": "Device for adjusting the stiffness of a suspension spring"
+  },
+  {
+   "pn": "US12377699B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US12491961B2",
+   "title": "Seat post"
+  },
+  {
+   "pn": "US12504054B2",
+   "title": "Position sensitive suspension damping with an active valve"
+  },
+  {
+   "pn": "US12539729B2",
+   "title": "Methods and apparatus for suspension set up"
+  }
+ ],
+ "events": [
+  {
+   "date": "2018-02-12",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2018-02-12",
+   "type": "priority",
+   "title": "Priority to US15/894,805"
+  },
+  {
+   "date": "2019-01-24",
+   "type": "priority",
+   "title": "Priority to US16/256,910"
+  },
+  {
+   "date": "2019-02-12",
+   "type": "priority",
+   "title": "Priority to EP19156661.1A"
+  },
+  {
+   "date": "2019-08-15",
+   "type": "publication",
+   "title": "Publication of US20190248440A1"
+  },
+  {
+   "date": "2020-03-31",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2020-03-31",
+   "type": "publication",
+   "title": "Publication of US10604207B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2038-09-27",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

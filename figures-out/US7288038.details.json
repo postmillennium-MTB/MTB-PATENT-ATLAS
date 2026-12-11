@@ -1,0 +1,301 @@
+{
+ "number": "US7288038",
+ "title": "Bicycle shift control apparatus with preferential shifting",
+ "inventors": [
+  "Kazuhiro Takeda",
+  "Tadashi Ichida"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Th Industries Co., Ltd.",
+  "Hazem Nihad Hamed",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Sram Deutschland Gmbh",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "瀑溪技术公司",
+  "Fallbrook Technologies, Inc.",
+  "Fallbrook Technologies Inc.",
+  "Pierre Burdon",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Technologies Inc.",
+  "福博科知识产权有限责任公司",
+  "Fallbrook Technologies Inc.",
+  "Fallbrook Intellectual Property Company Llc",
+  "Campagnolo S.r.l.",
+  "久鼎金屬實業股份有限公司",
+  "久鼎金属实业股份有限公司",
+  "Shimano Inc.",
+  "福博科知识产权有限责任公司",
+  "Dieter Bauer",
+  "Shimano Inc.",
+  "株式会社シマノ",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "株式会社シマノ",
+  "常博浩",
+  "Fallbrook Intellectual Property Company Llc",
+  "Shimano Inc.",
+  "Fallbrook Intellectual Property Company Llc",
+  "株式会社シマノ",
+  "Shimano Inc.",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "株式会社シマノ",
+  "Enviolo B.V.",
+  "株式会社シマノ",
+  "Colbert Ralph G",
+  "Browning Automatic Transmission",
+  "Pikoulas; George W.",
+  "Shimano, Inc.",
+  "Campagnolo S.R.L.",
+  "Societe Egs",
+  "Spencer; Marc D.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Colbert Ralph G",
+  "Browning Automatic Transmission",
+  "Shimano, Inc.",
+  "Pikoulas; George W.",
+  "Societe Egs",
+  "Campagnolo S.R.L.",
+  "Spencer; Marc D.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Th Industries Co., Ltd.",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Hazem Nihad Hamed"
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US10/708,264",
+ "priority_date": "2003-02-25",
+ "filing_date": "2004-02-20",
+ "publication_date": "2007-10-30",
+ "grant_date": "2007-10-30",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2025-12-17",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A shift control apparatus is provided for a bicycle that has a front transmission and a rear transmission, wherein each transmission has a plurality of gear steps. The apparatus comprises a travel condition sensing unit and a control unit that operates one of the front transmission and the rear transmission in priority to the other one of the front transmission and the rear transmission based on the travel condition.",
+ "family": [
+  "CN100337879C",
+  "CN1524764A",
+  "DE602004026497D1",
+  "EP1452441A2",
+  "EP1452441A3",
+  "EP1452441B1",
+  "JP2004255953A",
+  "JP3703810B2",
+  "TW200416360A",
+  "TWI225538B",
+  "US20040176896A1",
+  "US7288038B2"
+ ],
+ "cites": [
+  {
+   "pn": "US5213548A",
+   "title": "Gear shifting system for derailleur equipped bicycle"
+  },
+  {
+   "pn": "US5261858A",
+   "title": "Method and system for computer-controlled bicycle gear shifting"
+  },
+  {
+   "pn": "US5551315A",
+   "title": "Automatic gear changing system"
+  },
+  {
+   "pn": "US5577969A",
+   "title": "Shifting apparatus for operating front and rear derailleurs with a single manual level"
+  },
+  {
+   "pn": "US5865454A",
+   "title": "Electronically controlled speed change device for bicycles"
+  },
+  {
+   "pn": "US5970816A",
+   "title": "Method for selecting gears for a cycle with adequate chain alignment and associated selection device"
+  },
+  {
+   "pn": "US6047230A",
+   "title": "Automatic bicycle transmission"
+  },
+  {
+   "pn": "US6959941B2",
+   "title": "Bicycle shift control apparatus that selectively restricts speed stages"
+  },
+  {
+   "pn": "US7061228B2",
+   "title": "Apparatus for detecting rotation of a bicycle part"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20070296176A1",
+   "title": "Bicycle shift control device that responds to a manually operated switch"
+  },
+  {
+   "pn": "US9284016B2",
+   "title": "Bicycle component control apparatus"
+  },
+  {
+   "pn": "US10252772B2",
+   "title": "Electronic shifting device and bicycle using the same"
+  },
+  {
+   "pn": "US10640171B2",
+   "title": "Automatic bicycle shifter and user interface"
+  },
+  {
+   "pn": "US11021204B2",
+   "title": "Seat post"
+  },
+  {
+   "pn": "US11413924B2",
+   "title": "Methods and apparatus for selective spring pre-load adjustment"
+  },
+  {
+   "pn": "US11619278B2",
+   "title": "Methods and apparatus for suspension adjustment"
+  },
+  {
+   "pn": "US20230348019A1",
+   "title": "Electromechanical derailleur"
+  },
+  {
+   "pn": "US11866120B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US11866110B2",
+   "title": "Lever assembly for positive lock adjustable seat post"
+  },
+  {
+   "pn": "US11890908B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US11976706B2",
+   "title": "Remotely operated bypass for a suspension damper"
+  },
+  {
+   "pn": "US20240182131A1",
+   "title": "Seat post"
+  },
+  {
+   "pn": "US12005755B2",
+   "title": "Methods and apparatus for controlling a fluid damper"
+  },
+  {
+   "pn": "US12038062B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US12044286B2",
+   "title": "Compression isolator for a suspension damper"
+  },
+  {
+   "pn": "US12091122B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US12504054B2",
+   "title": "Position sensitive suspension damping with an active valve"
+  },
+  {
+   "pn": "US12539729B2",
+   "title": "Methods and apparatus for suspension set up"
+  }
+ ],
+ "events": [
+  {
+   "date": "2004-02-20",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2004-02-20",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO, INC."
+  },
+  {
+   "date": "2004-02-20",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO, INC."
+  },
+  {
+   "date": "2004-09-09",
+   "type": "publication",
+   "title": "Publication of US20040176896A1"
+  },
+  {
+   "date": "2007-10-30",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2007-10-30",
+   "type": "publication",
+   "title": "Publication of US7288038B2"
+  },
+  {
+   "date": "2025-12-17",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}
