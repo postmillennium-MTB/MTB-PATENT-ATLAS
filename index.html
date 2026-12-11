@@ -3917,7 +3917,8 @@ const ANIMATION_CLEANUP_MS = 1600;
 function confLabel(c,hasNum){
   if(c==="v") return null;
   if(c==="m") return hasNum ? t("confNumNotRechecked") : t("confUnverified");
-  return t("confDraft");
+  /* "l" with a real number or links is not an unlocated lead: say the number is unchecked. */
+  return hasNum ? t("confNumNotRechecked") : t("confDraft");
 }
 
 /* ======== LANGUAGE ========
@@ -5582,6 +5583,9 @@ function cardHTML(d,eraKey){
     gp=`<a class="gp" href="${d.recordUrl}" target="_blank" rel="noopener">${t("viewOfficialRecord")}</a>${natLink}`;
   } else if(d.searchUrl){
     gp=`<a class="gp" href="${d.searchUrl}" target="_blank" rel="noopener">${t("searchRelatedGP")}</a>`;
+  } else if(!d.num&&d.nums&&d.nums.length===1){
+    const{url,label}=numLink(d.nums[0]);
+    gp=`<a class="gp" href="${url}" target="_blank" rel="noopener">${label} →</a>`;
   } else if(d.nums&&d.nums.length>1){
     const links=d.nums.map(n=>{const{url,label}=numLink(n);return `<a class="gp gp-li" href="${url}" target="_blank" rel="noopener">${label} →</a>`;}).join("");
     gp=`<details class="gp-list"><summary>${t("allPatentsOnGP",d.nums.length)}</summary><div class="gp-links">${links}</div></details>`;
