@@ -6,7 +6,7 @@
 
 🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
 
-- **What it is:** An interactive timeline of mountain bike intellectual property: 772 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
+- **What it is:** An interactive timeline of mountain bike intellectual property: 779 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
 - **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are still in force.
 - **Languages:** English and French, switchable in the header.
 
@@ -37,10 +37,10 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 
 | | |
 |---|---|
-| **Total entries** | 772 |
+| **Total entries** | 779 |
 | **Year range** | 1869 – 2026 |
-| **Active patents** | 330 |
-| **Expired patents** | 362 |
+| **Active patents** | 334 |
+| **Expired patents** | 365 |
 | **Pending applications** | 49 |
 | **Confirmed no patent** | 12 |
 | **Litigated entries** | 31 |
@@ -48,7 +48,7 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 | **Brands** | 248 |
 | **Named inventors** | 79 |
 | **Non-US jurisdictions** | 15 (AU, BE, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 700 |
+| **Verified entries** | 707 |
 | **Medium confidence** | 37 |
 | **Draft / in progress** | 35 |
 
@@ -1204,3 +1204,4 @@ Facts, figures and quotations taken from third-party studies and sources remain 
 - 2026-12-10: Shimano Servo Wave lever cam card: added US 7,377,367 (hydraulic disc brake lever assembly; filed 2005-06-17, granted 2008-05-27, expired 2025-12-09). Verified on Google Patents. Related parent US 7,308,791 (filed 2005-02-18, Shimano) not added.
 - 2026-12-10: Fix: a card with only one extra patent number (Shimano Servo Wave lever cam, US 7,377,367) now links that patent directly instead of "Search related patents", and a tier l card that has a number no longer reads "early lead · details unconfirmed" (GoPro HERO card gets the same wording). Wording only; stored tiers unchanged.
 - 2026-12-11: Queue batch 20: 7 cards. DT Swiss electronic throttle-valve shock US 8,967,343 (in force to 2032); K2 stanchion bypass fork damper US 6,026,939 (lapsed, fees); Sicz/Wisseman spring seat post US 7,025,522 (lapsed, fees); Shimano clutch derailleur linked to a second component US 8,744,699 (to 2033); Shimano PC communication adapter US 8,868,253 (to 2033); Campagnolo electronic multiple shift US 7,373,232 (expired 2026); Pedretti floating bottom-bracket frame US 9,988,122 (lapsed, fees). Tier v. Fee-lapse dates not on the record, so exp is left blank on the three lapsed cards.
+- 2026-12-11: Queue batch 21: 7 cards. Fox two-chamber gas spring US 8,894,050 (to 2030); Shimano rear derailleur cable guide roller US 6,287,228 (lapsed, fees); Shimano brake lever with electric shift switch US 6,216,078 + 6,418,368 (expired 2017); Specialized position-sensitive shock US 7,690,666 (to 2027); Shimano shift inhibiting controller US 6,931,958 (expired 2022); Hamed automatic shifter US 10,640,171 (to 2039); Specialized cable-linked shifting and suspension US 7,552,935 (to 2027). Tier v. Fee-lapse date of US 6,287,228 is not on the record, so its exp is blank.
