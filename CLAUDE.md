@@ -35,7 +35,7 @@ Jon (PMR / RedFoxRun) has no coding background and works in GitHub's web UI.
 
 ## Don't read index.html whole
 
-It is ~2.2 MB (~550k tokens). Every card in `D` is **one line of JSON**, so:
+It is over 4 MB (about a million tokens; ~3 MB of it is the card data). Every card in `D` is **one line of JSON**, so:
 
 ```bash
 node tools/entry.js find <number|brand|word>...  # duplicate check, with line numbers
@@ -55,7 +55,8 @@ read README.md whole either (600 KB of changelog): append to its end.
 ## Adding cards (the usual job)
 
 When Jon names patents (or for a batch "add N more", see *Workflow: sourcing a
-batch* in `docs/reference.md`: present up to 10 candidates first, wait for his pick):
+batch* in `docs/reference.md`: present up to 10 candidates first, wait for his pick).
+For his usual "batches of 7" request, see *Batches of 7* below instead.
 
 0. `git fetch origin main` and start from it. Run `node tools/verify_data.js`
    and read its **unreferenced drawings** list: Jon uploads sheets to
@@ -99,7 +100,27 @@ batch* in `docs/reference.md`: present up to 10 candidates first, wait for his p
    line (dated that day) and syncs every count, straight to `main`. GitHub
    also opens follow-up PRs: thumbnails (`thumbs.yml`), card link pages
    (`card-pages.yml`) and the citation map (`citation-map.yml`). Nothing to
-   rebuild by hand.
+   rebuild by hand. These need the repo setting Settings > Actions > General >
+   "Allow GitHub Actions to create and approve pull requests"; if it is off,
+   each run fails at its last step (seen 2026-12-11) and the work piles up
+   on its `*/auto` branch with no PR.
+
+## Batches of 7 (Jon's standing batch request, since 2026-12-11)
+
+- **Source:** his citation-ranked candidate list (kept in his Patent Atlas
+  project, not in this repo; ask for it if you don't have it). Take
+  candidates in rank order.
+- **His pick rule:** US granted, priority date 1996 or later, cited by other
+  patents, bike-related, drawings clear enough to read at full size. Skip
+  anything already in `D` or listed under *Set aside from batches* in
+  `RESEARCH_QUEUE.md`.
+- **Judgment calls are set aside, not decided:** a status, date or reissue
+  question, a weak or wrong drawing, a too-general claim, a family that
+  needs untangling, a car or motorcycle patent. Add each one to
+  *Set aside from batches* with its reason and move on to the next candidate.
+- **One PR per batch of 7.** When running several batches at once, branch
+  each from the previous batch's branch (not all from `main`) so cards
+  inserted near each other don't conflict. Jon reviews before merge.
 
 ## The card schema
 
