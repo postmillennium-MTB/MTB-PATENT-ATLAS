@@ -1,0 +1,888 @@
+{
+ "number": "US9625027",
+ "title": "Sprocket",
+ "inventors": [
+  "Michael W. Pfeiffer"
+ ],
+ "assignee_original": [
+  "Wolf Tooth Components LLC",
+  "Sram, Llc",
+  "Chao-Yuan Cheng",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "株式会社岛野",
+  "Sram Deutschland Gmbh",
+  "D3 Innovation Inc.",
+  "Marcin GOLEC",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sunstar Singapore Pte. Ltd.",
+  "Gates Corporation",
+  "Eko Sport Inc.",
+  "Eko Sport, Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Miranda & Irmão Lda.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Sram Deutschland Gmbh",
+  "Sram Llc",
+  "Sram Deutschland Gmbh",
+  "Cnh Industrial America Llc",
+  "Hiram H Huntington",
+  "Kirsten Boeing Engineering Co",
+  "Joy Mfg Co",
+  "Winkelhofer & Soehne Joh",
+  "Hamilton Tool Co",
+  "Moscow K Richmond",
+  "Borg Warner",
+  "North American Rockwell",
+  "Maeda Industries, Ltd.",
+  "Gehl Company",
+  "Wada Seiko Kabushiki Kaisha (Wada Seiko Co., Ltd.)",
+  "Addicks Lyle F",
+  "Shimano Industrial Co",
+  "Willi Strohmeyer Maschinenbau",
+  "Gehl Company",
+  "Mosley Earnest D",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Matsushita Electric Works Ltd",
+  "Shimano Industrial Company Limited",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Shimano Industrial Company Limited",
+  "Canadian Foremost, Ltd.",
+  "Gauchon Ets Louis",
+  "Lapeyre Fernand S",
+  "Shimano Industrial Company Limited",
+  "Skf Kugellagerfabriken Gmbh",
+  "Caterpillar Inc.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Sachs Ind Sa",
+  "The Gates Rubber Company",
+  "American Longwall Face Conveyors, Inc.",
+  "Fichtel & Sachs Ag",
+  "Fichtel & Sachs Ag",
+  "Su; Bor-Lin",
+  "Sunstar Giken Kabushiki Kaisha",
+  "Otis Elevator Company",
+  "Toto Ltd",
+  "Cloyes Gear And Products, Inc.",
+  "Cloyes Gear And Products, Inc.",
+  "Shimano, Inc.",
+  "Cloyes Gear & Products, Inc.",
+  "Jiin-Chyr Shy",
+  "Shimano Inc",
+  "Gregory J. Ciancio",
+  "Ford Global Tech., Inc",
+  "Sunstar Eng Inc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Borgwarner Inc",
+  "Hyundai Motor Company",
+  "Caterpillar Inc.",
+  "Jeff A. Greene",
+  "Matthew C. Griffin",
+  "Cloyes Gear And Products, Inc.",
+  "Cloyes Gear And Products, Inc.",
+  "Sram Corporation",
+  "Caterpillar Inc",
+  "Sram Corporation",
+  "Shimano Inc.",
+  "Borgwarner Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Tsubakimoto Chain Co.",
+  "Campagnolo Srl",
+  "Wickliffe Christopher A",
+  "Toyota Motor Corp",
+  "Cloyes Gear And Products, Inc.",
+  "Campagnolo S.R.L.",
+  "Sram Deutschland Gmbh",
+  "Wickliffe Christopher A",
+  "Wickliffe Christopher A",
+  "Wickliffe Christopher A",
+  "Wickliffe Christopher A",
+  "Wickliffe Christopher A",
+  "Tian Hsin Inc Co Ltd",
+  "Tien Hsin Industries Co., Ltd.",
+  "Sram Deutschland Gmbh",
+  "Borgwarner Inc.",
+  "Shimano Inc.",
+  "Tien Hsin Industries Co Ltd",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Toyota Motor Corp",
+  "Shimano Inc.",
+  "Toyota Motor Corp",
+  "Shimano, Inc.",
+  "Sram Deutschland Gmbh",
+  "Tsubakimoto Chain Co.",
+  "Tsubakimoto Chain Co",
+  "Sram, Llc",
+  "Stefan Blank",
+  "Sram, Llc",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "日東電工株式会社",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Eko Sport, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Hiram H Huntington",
+  "Kirsten Boeing Engineering Co",
+  "Joy Mfg Co",
+  "Winkelhofer & Soehne Joh",
+  "Hamilton Tool Co",
+  "Moscow K Richmond",
+  "Borg Warner",
+  "North American Rockwell",
+  "Maeda Industries, Ltd.",
+  "Wada Seiko Kabushiki Kaisha (Wada Seiko Co., Ltd.)",
+  "Gehl Company",
+  "Addicks Lyle F",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Shimano Industrial Company Limited",
+  "Shimano Industrial Co",
+  "Gehl Company",
+  "Willi Strohmeyer Maschinenbau",
+  "Mosley Earnest D",
+  "Matsushita Electric Works Ltd",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Shimano Industrial Company Limited",
+  "Canadian Foremost, Ltd.",
+  "エタブリスマン・ルイ・ゴシオン",
+  "Gauchon Ets Louis",
+  "Skf Kugellagerfabriken Gmbh",
+  "Lapeyre Fernand S",
+  "Shimano Industrial Company Limited",
+  "Caterpillar Inc.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Sachs Ind Sa",
+  "Shimano Inc",
+  "The Gates Rubber Company",
+  "Fichtel & Sachs Ag",
+  "American Longwall Face Conveyors, Inc.",
+  "Fichtel & Sachs Ag",
+  "Su; Bor-Lin",
+  "Cloyes Gear And Products, Inc.",
+  "Otis Elevator Company",
+  "Cloyes Gear And Products, Inc.",
+  "Cloyes Gear & Products, Inc.",
+  "Sunstar Giken Kabushiki Kaisha",
+  "Sunstar Eng Inc",
+  "Sunstar Giken Kabushiki Kaisha",
+  "Cloyes Gear And Products, Inc.",
+  "Cloyes Gear And Products, Inc.",
+  "Cloyes Gear And Products, Inc.",
+  "Toto Ltd",
+  "Shimano, Inc.",
+  "Gregory J. Ciancio",
+  "Hyundai Motor Company",
+  "Ford Global Tech., Inc",
+  "Jiin-Chyr Shy",
+  "Jeff A. Greene",
+  "Shimano Inc.",
+  "Caterpillar Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Borgwarner Inc",
+  "Borgwarner, Inc.",
+  "Campagnolo S.R.L.",
+  "Cloyes Gear And Products, Inc.",
+  "Cloyes Gear And Products, Inc.",
+  "Matthew C. Griffin",
+  "Caterpillar Inc",
+  "Shimano, Inc.",
+  "Sram Corporation",
+  "Sram Corporation",
+  "Shimano Inc.",
+  "Borgwarner Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Tsubakimoto Chain Co.",
+  "Tsubakimoto Chain Co",
+  "Campagnolo Srl",
+  "Shimano Inc.",
+  "Toyota Motor Corp",
+  "Wickliffe Christopher A",
+  "Shimano Inc.",
+  "Tian Hsin Inc Co Ltd",
+  "Sram Deutschland Gmbh",
+  "Borgwarner Inc.",
+  "Tien Hsin Industries Co Ltd",
+  "Wickliffe Christopher A",
+  "Wickliffe Christopher A",
+  "Wickliffe Christopher A",
+  "Wickliffe Christopher A",
+  "Wickliffe Christopher A",
+  "Sram Deutschland Gmbh",
+  "Tien Hsin Industries Co., Ltd.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Stefan Blank",
+  "Toyota Motor Corp",
+  "日東電工株式会社",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Toyota Motor Corp",
+  "Tsubakimoto Chain Co",
+  "Tsubakimoto Chain Co.",
+  "Tsubakimoto Chain Co.",
+  "Tsubakimoto Chain Co.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Eko Sport, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Chao-Yuan Cheng",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "Sram Deutschland Gmbh",
+  "Marcin GOLEC",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sunstar Singapore Pte. Ltd.",
+  "Sunstar Singapore Pte. Ltd.",
+  "Gates Corporation"
+ ],
+ "assignee_current": [
+  "Wolf Tooth Components LLC"
+ ],
+ "application": "US14/601,867",
+ "priority_date": "2014-04-08",
+ "filing_date": "2015-01-21",
+ "publication_date": "2017-04-18",
+ "grant_date": "2017-04-18",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2035-07-12",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A sprocket includes a first body with a plurality of teeth radially projecting therefrom, and second bodies on and limited to alternating teeth of the plurality of teeth, with the second bodies increasing an overall axial width of the alternating teeth of the plurality of teeth.",
+ "family": [
+  "US20150285363A1",
+  "US9625027B2"
+ ],
+ "cites": [
+  {
+   "pn": "US257445A",
+   "title": "Francis m"
+  },
+  {
+   "pn": "US495584A",
+   "title": "Herbert guthrie"
+  },
+  {
+   "pn": "US536813A",
+   "title": "Sprocket-wheel"
+  },
+  {
+   "pn": "US586991A",
+   "title": "Drive-gear"
+  },
+  {
+   "pn": "US590649A",
+   "title": "Sprocket wheel and chain"
+  },
+  {
+   "pn": "US591270A",
+   "title": "Sprocket-wheel"
+  },
+  {
+   "pn": "US619537A",
+   "title": "bufford"
+  },
+  {
+   "pn": "US1482896A",
+   "title": "Sprocket wheel"
+  },
+  {
+   "pn": "US1835406A",
+   "title": "Power transmitting mechanism"
+  },
+  {
+   "pn": "US2602343A",
+   "title": "Chain drive"
+  },
+  {
+   "pn": "DE1086957B",
+   "title": "Chain drive with a roller or sleeve chain"
+  },
+  {
+   "pn": "US3391863A",
+   "title": "Data card punching device"
+  },
+  {
+   "pn": "US3654814A",
+   "title": "Sprocket"
+  },
+  {
+   "pn": "US3730009A",
+   "title": "Composite drive wheel"
+  },
+  {
+   "pn": "US3745851A",
+   "title": "Power toothed transmission device"
+  },
+  {
+   "pn": "US3956943A",
+   "title": "Bicycle sprocket wheel"
+  },
+  {
+   "pn": "US3969947A",
+   "title": "Tapered tooth sprocket"
+  },
+  {
+   "pn": "US3990136A",
+   "title": "Method for producing revolving parts"
+  },
+  {
+   "pn": "US4144773A",
+   "title": "Bicycle sprocket wheel"
+  },
+  {
+   "pn": "GB2005363A",
+   "title": "Multi-speed sprocket and bicycle with such a sprocket"
+  },
+  {
+   "pn": "DE2816137A1",
+   "title": "Pressed sheet metal chain wheel - has tooth tips formed by bending tooth profile in loop extending from plane of sheet"
+  },
+  {
+   "pn": "US4174642A",
+   "title": "Chain drive including sprocket having alternate wide and narrow teeth"
+  },
+  {
+   "pn": "US4240303A",
+   "title": "Chain sprocket with opposite frangible side guide plates"
+  },
+  {
+   "pn": "US4261214A",
+   "title": "Chain noise preventing device"
+  },
+  {
+   "pn": "JPS5642489A",
+   "title": "Multichannel remote control system"
+  },
+  {
+   "pn": "US4330286A",
+   "title": "Sprocket for bicycle and the like"
+  },
+  {
+   "pn": "US4348199A",
+   "title": "Buffer device for a roller chain and sprocket coupling"
+  },
+  {
+   "pn": "US4433963A",
+   "title": "Chain guide for a derailleur for a bicycle"
+  },
+  {
+   "pn": "US4472164A",
+   "title": "Sprocket wheel"
+  },
+  {
+   "pn": "FR2545902A1",
+   "title": "Revolving toothed member for a chain drive system, and method of manufacture"
+  },
+  {
+   "pn": "US4501575A",
+   "title": "Multi-speed transmission for BMX bicycles and the like"
+  },
+  {
+   "pn": "US4586914A",
+   "title": "Multistage front chain gear for a bicycle"
+  },
+  {
+   "pn": "US4589860A",
+   "title": "Gear and method for making the same"
+  },
+  {
+   "pn": "US4752281A",
+   "title": "Isolated tooth drive sprocket assembly"
+  },
+  {
+   "pn": "US4867733A",
+   "title": "Chain drive system"
+  },
+  {
+   "pn": "FR2657134A1",
+   "title": "Set of multiple sprockets or chain wheels especially for a cycle"
+  },
+  {
+   "pn": "US5098346A",
+   "title": "Sprocket"
+  },
+  {
+   "pn": "US5318483A",
+   "title": "Sprocket with asymmetrical teeth for mining conveyors"
+  },
+  {
+   "pn": "US5362278A",
+   "title": "Chain driving mechanism for a bicycle or the like"
+  },
+  {
+   "pn": "US5503598A",
+   "title": "Derailleur arrangement, in particular for bicycles"
+  },
+  {
+   "pn": "US5545096A",
+   "title": "Sprocket mechanism for a multistage bicycle"
+  },
+  {
+   "pn": "WO1998006962A1",
+   "title": "Sprocket"
+  },
+  {
+   "pn": "US5819910A",
+   "title": "Noise reduced step chain sprocket"
+  },
+  {
+   "pn": "JPH1171795A",
+   "title": "Split type waterproof floor pan"
+  },
+  {
+   "pn": "US5921879A",
+   "title": "Random engagement roller chain sprocket with staged meshing and flank relief to provide improved noise characteristics"
+  },
+  {
+   "pn": "US5921878A",
+   "title": "Roller chain drive system having improved noise characteristics"
+  },
+  {
+   "pn": "US6013001A",
+   "title": "Bicycle sprocket having recesses beneath chain receiving edges"
+  },
+  {
+   "pn": "US6090003A",
+   "title": "Random engagement roller chain sprocket having improved noise characteristics"
+  },
+  {
+   "pn": "USD435492S",
+   "title": "Bicycle chain ring"
+  },
+  {
+   "pn": "JP2000355295A",
+   "title": "Multi-stage sprocket device for bicycle"
+  },
+  {
+   "pn": "US6190275B1",
+   "title": "Bicycle chain anti-snare device"
+  },
+  {
+   "pn": "US6220970B1",
+   "title": "Virbration absorption assembly"
+  },
+  {
+   "pn": "JP2001187957A",
+   "title": "sprocket"
+  },
+  {
+   "pn": "US6340338B1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20020086753A1",
+   "title": "Chamfered sprocket assembly"
+  },
+  {
+   "pn": "JP2002243020A",
+   "title": "Sprockets and sprocket chain systems"
+  },
+  {
+   "pn": "US6468173B1",
+   "title": "Sprocket assembly for silent timing chain system"
+  },
+  {
+   "pn": "US6540630B1",
+   "title": "Reduced sound transmitting sprocket for track-type machines"
+  },
+  {
+   "pn": "US20030083166A1",
+   "title": "Multilayered flexible drive sprocket"
+  },
+  {
+   "pn": "USD478849S1",
+   "title": "Motorcycle sprocket"
+  },
+  {
+   "pn": "WO2003095867A1",
+   "title": "Cushioned sprocket and improved inverted tooth chain for use with same"
+  },
+  {
+   "pn": "US6761657B2",
+   "title": "Roller chain sprocket with added chordal pitch reduction"
+  },
+  {
+   "pn": "US20050079940A1",
+   "title": "Low-noise chainwheel"
+  },
+  {
+   "pn": "US6899651B2",
+   "title": "Reduced sound transmitting sprocket"
+  },
+  {
+   "pn": "US20050272546A1",
+   "title": "Riveted sprocket assembly"
+  },
+  {
+   "pn": "US20050282672A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20060073927A1",
+   "title": "Elastomer cushion ring for a random tooth roller chain sprocket"
+  },
+  {
+   "pn": "US20060128511A1",
+   "title": "Bicycle sprocket with a laterally projecting gear change tooth"
+  },
+  {
+   "pn": "US20060258498A1",
+   "title": "Bicycle chainring"
+  },
+  {
+   "pn": "US20070054768A1",
+   "title": "Sintered sprocket with protrusions"
+  },
+  {
+   "pn": "EP1764296A1",
+   "title": "Toothed wheel of a bicycle drivetrain"
+  },
+  {
+   "pn": "USD540718S1",
+   "title": "Pair of bicycle chain rings"
+  },
+  {
+   "pn": "JP2007198403A",
+   "title": "Power transmission device"
+  },
+  {
+   "pn": "US7416500B2",
+   "title": "Random engagement roller chain sprocket and timing chain system including same"
+  },
+  {
+   "pn": "US7491143B2",
+   "title": "Sprocket of a chain transmission for a bicycle"
+  },
+  {
+   "pn": "US20090082147A1",
+   "title": "Multi-Speed Sprocket Assembly"
+  },
+  {
+   "pn": "USD599255S1",
+   "title": "Medium road bike chain ring"
+  },
+  {
+   "pn": "USD599719S1",
+   "title": "Medium mountain bike chain ring"
+  },
+  {
+   "pn": "USD599716S1",
+   "title": "Large road bike chain ring"
+  },
+  {
+   "pn": "USD599717S1",
+   "title": "Large cyclocross bike chain ring"
+  },
+  {
+   "pn": "USD599718S1",
+   "title": "Large mountain bike chain ring"
+  },
+  {
+   "pn": "TWI316490B",
+   "title": ""
+  },
+  {
+   "pn": "USD607784S1",
+   "title": "Crank set"
+  },
+  {
+   "pn": "US20100075791A1",
+   "title": "Multiple Sprocket Assembly"
+  },
+  {
+   "pn": "US20100227720A1",
+   "title": "Sprocket randomization for enhanced nvh control"
+  },
+  {
+   "pn": "US7824287B2",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "TWI338655B",
+   "title": ""
+  },
+  {
+   "pn": "US20110092327A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20110105263A1",
+   "title": "Multiple Sprocket Assembly for a Bicycle"
+  },
+  {
+   "pn": "US7967709B2",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "JP2012036982A",
+   "title": "Cam sprocket and method for manufacturing the same"
+  },
+  {
+   "pn": "US20120225745A1",
+   "title": "Bicycle sprocket assembly"
+  },
+  {
+   "pn": "JP2013024307A",
+   "title": "Gear and method of manufacturing the same"
+  },
+  {
+   "pn": "US8365881B2",
+   "title": "Bicycle disk brake apparatus with laminated components"
+  },
+  {
+   "pn": "US20130072334A1",
+   "title": "Sprocket for Rear Wheel of a Bicycle"
+  },
+  {
+   "pn": "US20130109519A1",
+   "title": "Sprocket and Chain Transmission"
+  },
+  {
+   "pn": "JP2013079698A",
+   "title": "Change tooth sprocket"
+  },
+  {
+   "pn": "US20130139642A1",
+   "title": "Chainring"
+  },
+  {
+   "pn": "US20130143704A1",
+   "title": "Sprocket"
+  },
+  {
+   "pn": "US20130184110A1",
+   "title": "Chainring"
+  },
+  {
+   "pn": "US20140162821A1",
+   "title": "Jockey Wheel for a Rear Derailleur in a Bicycle Gear System and Rear Derailleur with such a Jockey Wheel"
+  },
+  {
+   "pn": "US20140335987A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20140335983A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20140338494A1",
+   "title": "Bicycle sprocket and bicycle crank assembly"
+  },
+  {
+   "pn": "US20140364259A1",
+   "title": "Chainring"
+  },
+  {
+   "pn": "JP5642489B2",
+   "title": "Heat resistant low thermal conductive foam"
+  },
+  {
+   "pn": "US20150198231A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20150203173A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20150239528A1",
+   "title": "Alternating tooth chain ring"
+  },
+  {
+   "pn": "US20150291255A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20150337943A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20150362057A1",
+   "title": "Clad Chainring"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20160215868A1",
+   "title": "Clad Chainring"
+  },
+  {
+   "pn": "US20170016524A1",
+   "title": "Bicycle sprocket wheel"
+  },
+  {
+   "pn": "US20170146109A1",
+   "title": "Sprocket wheel for a bicycle drive"
+  },
+  {
+   "pn": "US20170276229A1",
+   "title": "Chainring"
+  },
+  {
+   "pn": "USD803104S1",
+   "title": "Bicycle sprocket assembly"
+  },
+  {
+   "pn": "US20180178880A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US10247291B2",
+   "title": "Bicycle sprocket and bicycle sprocket assembly"
+  },
+  {
+   "pn": "US10378637B2",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US10385958B2",
+   "title": "Chainrings and crank assemblies"
+  },
+  {
+   "pn": "CN110525573A",
+   "title": "Bicycle multi-stage sprockets and bicycle sprockets"
+  },
+  {
+   "pn": "US10703441B2",
+   "title": "Drive arrangement for a bicycle"
+  },
+  {
+   "pn": "US11300192B2",
+   "title": "Chainring for a bicycle"
+  },
+  {
+   "pn": "US11718368B1",
+   "title": "Bicycle chainring and a bicycle comprising the bicycle chainring"
+  },
+  {
+   "pn": "US11767078B2",
+   "title": "Drive arrangement for a bicycle"
+  },
+  {
+   "pn": "USD1017475S1",
+   "title": "Bicycle sprocket assembly"
+  },
+  {
+   "pn": "USD1017476S1",
+   "title": "Bicycle sprocket assembly"
+  },
+  {
+   "pn": "USD1018381S1",
+   "title": "Bicycle sprocket assembly"
+  },
+  {
+   "pn": "US20250003476A1",
+   "title": "Sprocket"
+  },
+  {
+   "pn": "WO2025085602A1",
+   "title": "Sprocket with increased support area"
+  }
+ ],
+ "events": [
+  {
+   "date": "2015-01-21",
+   "type": "filed",
+   "title": "Application filed by Wolf Tooth Components LLC"
+  },
+  {
+   "date": "2015-01-21",
+   "type": "priority",
+   "title": "Priority to US14/601,867"
+  },
+  {
+   "date": "2015-01-26",
+   "type": "reassignment",
+   "title": "Assigned to Wolf Tooth Components, LLC"
+  },
+  {
+   "date": "2015-10-08",
+   "type": "publication",
+   "title": "Publication of US20150285363A1"
+  },
+  {
+   "date": "2017-04-18",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2017-04-18",
+   "type": "publication",
+   "title": "Publication of US9625027B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  },
+  {
+   "date": "2035-07-12",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

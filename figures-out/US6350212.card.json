@@ -1,0 +1,32 @@
+{
+  "y": 2000,
+  "g": 2002,
+  "t": {
+    "en": "TODO Brand-first title (US6350212)",
+    "fr": "TODO"
+  },
+  "a": "Valentino Campagnolo / Campagnolo SRL",
+  "num": "6350212",
+  "cat": "TODO",
+  "st": "expired",
+  "exp": 2020,
+  "b": [],
+  "who": [],
+  "conf": "v",
+  "hook": {
+    "en": "TODO",
+    "fr": "TODO"
+  },
+  "clever": {
+    "en": "TODO",
+    "fr": "TODO"
+  },
+  "s": {
+    "en": "TODO",
+    "fr": "TODO"
+  },
+  "w": {
+    "en": "TODO",
+    "fr": "TODO"
+  }
+}

@@ -1,0 +1,443 @@
+{
+ "number": "US7066856",
+ "title": "Chain ring protector",
+ "inventors": [
+  "James K. Rogers"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Corbalis Kevin P",
+  "Cannondale Bicycle Corporation",
+  "David Weagle",
+  "Degertekin F L",
+  "Eko Sport, Inc.",
+  "Shimano, Inc.",
+  "David Weagle",
+  "Richard Mark Achtner",
+  "Specialized Bicycle Components, Inc.",
+  "Eko Sport, Inc.",
+  "Shimano Inc.",
+  "Miranda & Irmao, Lda.",
+  "Curana Invest Bvba",
+  "Eko Sport, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "D3 Innovation Inc.",
+  "The Hive Global, Inc",
+  "Thomas Michael Mutch",
+  "The Hive Global, Inc",
+  "The Hive Global, Inc.",
+  "The Hive Global, Inc.",
+  "Sram, Llc",
+  "TILT Industries LLC",
+  "Honda Motor Co., Ltd.",
+  "Bikefin Ebike Inc.",
+  "Dive Xtras Inc.",
+  "The Hive Global, Inc.",
+  "The Hive Global, Inc.",
+  "The Hive Global Inc.",
+  "Eko Sport, Inc.",
+  "Bikefin Ebike Inc.",
+  "The Hive Global Inc.",
+  "Joseph Savola",
+  "Eko Sport, Inc.",
+  "Shimano Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Howard A Jones",
+  "Colson Company",
+  "Geb Van Der Woerd Will Looijen",
+  "Shimano Industrial Co",
+  "Looijen W J Van",
+  "Hubert 7961 Ebenweiler Hauke",
+  "Tishevich Boris A",
+  "Martin Eder",
+  "Bramham; Benjamin",
+  "George H Winslow",
+  "O'shei William Edward",
+  "Gen Electric Co Ltd",
+  "Carl A Swenson",
+  "Shimano Industrial Co",
+  "Case Co J I",
+  "Schwinn Bicycle Co",
+  "J Anthamatten",
+  "Shimano Industrial Co",
+  "Ford Motor Co",
+  "Juy Lucien",
+  "Shimano Industrial Company Limited",
+  "Mcgregor Sr John C",
+  "Huret Jacques",
+  "Campagnolo Tullio",
+  "Shimano Industrial Company, Limited",
+  "Shimano Industrial Co",
+  "Edward Abbo",
+  "Mosley Earnest D",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "Shimano Industrial Company Limited",
+  "本田技研工業株式会社",
+  "Huffy Corporation",
+  "General Electric Company",
+  "Ellis William L",
+  "Woerd Bv",
+  "株式会社シマノ",
+  "辻村 寛治",
+  "Schwinn Bicycle Company",
+  "Zelenetz Scott H",
+  "Hemmelskamp Fa H",
+  "Les Matson",
+  "Wald Manufacturing Co., Inc.",
+  "Wren Nicholas D",
+  "Huffy Corporation",
+  "Perry Paul L",
+  "Stern & Leonard Associates",
+  "Huffy Corporation",
+  "Greenlaw John W",
+  "Anglin Gregory V",
+  "Odin Foam Company",
+  "Robert Morales",
+  "Nec Yamagata Ltd",
+  "De Woerd B.V.",
+  "Woerd Bv",
+  "Hallock Iii Orrin S",
+  "Barnett; Robert L.",
+  "Shimano Inc., Sakai",
+  "Huffy Corporation",
+  "Calendrille, Jr.; John L.",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "Shimano, Inc.",
+  "Daniels, Iii; Vernon James",
+  "Joshua Paris",
+  "Shimano, Inc.",
+  "Evergreen Innovations, L.L.C.",
+  "Tadayoshi Kajiyama",
+  "John L. Calendrille, Jr.",
+  "Shimano, Inc.",
+  "Moxee Innovations Corporation",
+  "Melinda K. Bowman",
+  "Gregory J. Ciancio",
+  "Robert L. Barnett",
+  "Robert L. Barnett",
+  "Rixen & Kaul Gmbh",
+  "Shimano, Inc.",
+  "Jon Heim",
+  "Rogers James K",
+  "Specialized Bicycle Components",
+  "Derosa Umberto",
+  "Cannondale Bicycle Corporation",
+  "The Hive Global, Inc.",
+  "Eko Sport, Inc.",
+  "Howard A Jones",
+  "Colson Company",
+  "Geb Van Der Woerd Will Looijen",
+  "Shimano Industrial Co",
+  "Looijen W J Van",
+  "Tishevich Boris A",
+  "Hubert 7961 Ebenweiler Hauke",
+  "Martin Eder",
+  "Bramham; Benjamin",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Degertekin F L",
+  "Unisen, Inc.",
+  "Corbalis Kevin P",
+  "Cannondale Bicycle Corporation",
+  "David Weagle",
+  "The Hive Global, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "David Weagle",
+  "Richard Mark Achtner",
+  "Illinois Tool Works Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Eko Sport, Inc.",
+  "Shimano Inc.",
+  "The Hive Global, Inc",
+  "The Hive Global, Inc",
+  "Miranda & Irmao, Lda.",
+  "Miranda & Irmao, Lda.",
+  "Curana Invest Bvba",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "Shimano Inc.",
+  "The Hive Global, Inc.",
+  "The Hive Global, Inc",
+  "The Hive Global, Inc.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "The Hive Global, Inc.",
+  "Thomas Michael Mutch",
+  "Honda Motor Co., Ltd.",
+  "Honda Motor Co., Ltd.",
+  "The Hive Global, Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Bikefin Ebike Inc.",
+  "Bikefin Ebike Inc.",
+  "Bikefin Ebike Inc.",
+  "The Hive Global Inc.",
+  "Dive Xtras Inc.",
+  "Dive Xtras Inc.",
+  "Dive Xtras Inc.",
+  "The Hive Global, Inc.",
+  "TILT Industries LLC",
+  "TILT Industries LLC",
+  "The Hive Global Inc.",
+  "Eko Sport, Inc."
+ ],
+ "assignee_current": [
+  "EKO SPORT Inc dba MOUNTAIN RACING PRODUCTS"
+ ],
+ "application": "US10/236,766",
+ "priority_date": "2002-09-06",
+ "filing_date": "2002-09-06",
+ "publication_date": "2006-06-27",
+ "grant_date": "2006-06-27",
+ "status": "Ceased",
+ "expiry_events": [
+  {
+   "date": "2022-09-06",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A chain ring protector having a substantially planar mounting bracket operably secured to the bottom bracket sleeve of a vehicle with a durable semi-circumferential guard extending therefrom is disclosed. The durable guard has a substantially arcuate outer edge sized to approximate the outer diameter of a chain ring, and it is operably secured to the planar mounting bracket such that the outer edge extends slightly beyond the outer diameter of the portion of the chain ring extending below the bottom bracket sleeve.",
+ "family": [
+  "US7066856B1",
+  "USRE42436E1",
+  "USRE44379E1",
+  "USRE45508E1"
+ ],
+ "cites": [
+  {
+   "pn": "US1400131A",
+   "title": "Sprocket-guard attachment for bicycles"
+  },
+  {
+   "pn": "US1636327A",
+   "title": "Cycle"
+  },
+  {
+   "pn": "DE2058799A1",
+   "title": "Chain housing for bicycle or the like."
+  },
+  {
+   "pn": "US3835729A",
+   "title": "Means for preventing driving chain from coming off multi-speed transmission front gear for bicycle"
+  },
+  {
+   "pn": "NL7800724A",
+   "title": "Bicycle chain guard fixing bracket - has flat portion with central bore for fixing on crank bearing bush and bent ends engaging guard rim"
+  },
+  {
+   "pn": "DE3417336A1",
+   "title": "Slipping element"
+  },
+  {
+   "pn": "SU1199696A1",
+   "title": "Protective casing of single-track vehicle drive"
+  },
+  {
+   "pn": "DE4126156A1",
+   "title": "Bicycle chain guard - is fixed concentrically around pedal sprocket bearing and covers sprocket side"
+  },
+  {
+   "pn": "US6165092A",
+   "title": "Guide assembly for a bicycle"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20060003870A1",
+   "title": "Chain guard arrangement for spinning bikes"
+  },
+  {
+   "pn": "US20060199690A1",
+   "title": "Chain guide"
+  },
+  {
+   "pn": "US20070235986A1",
+   "title": "Impact protector mounting"
+  },
+  {
+   "pn": "US20080107935A1",
+   "title": "Integrated micro fuel processor and flow delivery infrastructure"
+  },
+  {
+   "pn": "US20090062049A1",
+   "title": "Combined chain ring protector and chain guide"
+  },
+  {
+   "pn": "US20090163310A1",
+   "title": "Bicycle derailleur with multiple mounting adjustments"
+  },
+  {
+   "pn": "US20090220319A1",
+   "title": "Captive fasteners for bicycle chainguides"
+  },
+  {
+   "pn": "US20090277892A1",
+   "title": "cooling of a welding implement"
+  },
+  {
+   "pn": "US20100317475A1",
+   "title": "Chain guide mount for a bicycle"
+  },
+  {
+   "pn": "USRE42436E1",
+   "title": "Chain ring protector"
+  },
+  {
+   "pn": "US8882130B2",
+   "title": "Bicycle drive assembly"
+  },
+  {
+   "pn": "US20150353155A1",
+   "title": "Sprocket cover"
+  },
+  {
+   "pn": "BE1021750B1",
+   "title": "BIKE EQUIPPED WITH A CHAIN SCREEN AND METHOD AND MEANS FOR ATTACHING A CHAIN SCREEN TO A BIKE"
+  },
+  {
+   "pn": "US9327786B2",
+   "title": "Chain guard with unitary bracket extension"
+  },
+  {
+   "pn": "US20180010653A1",
+   "title": "Rotor cover"
+  },
+  {
+   "pn": "US10099739B2",
+   "title": "Bicycle guard and drive unit equipped with bicycle guard"
+  },
+  {
+   "pn": "US20180319459A1",
+   "title": "Bicycle chain guide with height adjustment"
+  },
+  {
+   "pn": "US10221887B2",
+   "title": "Self locking bearing preload adjuster"
+  },
+  {
+   "pn": "US20190185095A1",
+   "title": "Chainring Dust Plate and Mount"
+  },
+  {
+   "pn": "US10562588B2",
+   "title": "Bicycle cassette with locking connection"
+  },
+  {
+   "pn": "US11142280B2",
+   "title": "Bicycle crank with spindle attachment structure"
+  },
+  {
+   "pn": "US11351815B2",
+   "title": "Bicycle cassette with clamping connection"
+  },
+  {
+   "pn": "US20220227442A1",
+   "title": "Bash guard device and system for bicycle components"
+  },
+  {
+   "pn": "US20230079035A1",
+   "title": "Chain separator for manual bike training"
+  },
+  {
+   "pn": "US20230084197A1",
+   "title": "Saddle-ride type vehicle"
+  },
+  {
+   "pn": "US20230312052A1",
+   "title": "Electric bicycle conversion kits"
+  },
+  {
+   "pn": "US11919592B2",
+   "title": "Devices for retaining a bicycle chain on a sprocket"
+  },
+  {
+   "pn": "US11932351B2",
+   "title": "Conical bicycle cassette sprocket structure"
+  },
+  {
+   "pn": "US12030586B2",
+   "title": "Seal for bicycle crank with differential chainring motion"
+  },
+  {
+   "pn": "US12233975B2",
+   "title": "Telescopic bicycle seatpost with adjustable height and fixed frame insertion"
+  },
+  {
+   "pn": "US20250333133A1",
+   "title": "Displaceable Bash Guard With Spring"
+  },
+  {
+   "pn": "US12539938B2",
+   "title": "Electric bicycle conversion kits"
+  },
+  {
+   "pn": "US12643343B2",
+   "title": "Hub system, method and device with adjustable deadband"
+  }
+ ],
+ "events": [
+  {
+   "date": "2002-09-06",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2002-09-06",
+   "type": "priority",
+   "title": "Priority to US10/236,766"
+  },
+  {
+   "date": "2006-06-27",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2006-06-27",
+   "type": "publication",
+   "title": "Publication of US7066856B1"
+  },
+  {
+   "date": "2006-12-19",
+   "type": "reassignment",
+   "title": "Assigned to EKO SPORT, INC., DBA MOUNTAIN RACING PRODUCTS"
+  },
+  {
+   "date": "2008-01-22",
+   "type": "priority",
+   "title": "Priority to US12/017,425"
+  },
+  {
+   "date": "2008-01-22",
+   "type": "priority",
+   "title": "Priority to US12/017,391"
+  },
+  {
+   "date": "2011-06-06",
+   "type": "priority",
+   "title": "Priority to US13/153,967"
+  },
+  {
+   "date": "2022-09-06",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Ceased"
+  }
+ ]
+}

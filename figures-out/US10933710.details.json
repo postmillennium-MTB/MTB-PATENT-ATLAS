@@ -1,0 +1,533 @@
+{
+ "number": "US10933710",
+ "title": "Modular electronic damping control",
+ "inventors": [
+  "Ivan Tong"
+ ],
+ "assignee_original": [
+  "Fox Factory Inc",
+  "Fox Factory, Inc.",
+  "Curtis Randolph",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Ming-Ta Tsai",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Fox Factory, Inc.",
+  "Polaris Industries Inc.",
+  "Motion Instruments Inc.",
+  "Fox Factory, Inc.",
+  "Arctic Cat Inc.",
+  "Ming-Ta Tsai",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Polaris Industries Inc.",
+  "Fox Factory, Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Fox Factory, Inc.",
+  "Polaris Industries Inc.",
+  "Fox Factory, Inc.",
+  "Polaris Industries Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Polaris Industries Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Wabco Gmbh",
+  "内蒙古第一机械集团股份有限公司",
+  "Autobrains Technologies Ltd",
+  "カヤバ株式会社",
+  "Fox Factory, Inc.",
+  "上海汽车集团股份有限公司",
+  "Volkswagen Aktiengesellschaft",
+  "Dr. Ing. H.C. F. Porsche Aktiengesellschaft",
+  "浙江鼎信航天科技有限公司",
+  "Fox Factory, Inc.",
+  "Goodyear Aerospace Corporation",
+  "Mts Systems Corporation",
+  "Fox Factory, Inc.",
+  "奇瑞汽车股份有限公司",
+  "Fox Factory, Inc.",
+  "Naofumi Harada",
+  "Dt Swiss Inc.",
+  "Fox Factory, Inc.",
+  "Msi Defense Solutions, Llc",
+  "Fox Factory, Inc.",
+  "Levant Power Corporation",
+  "Fox Factory, Inc.",
+  "Ronald D. Jenkins",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Weber-Hydraulik Gmbh",
+  "Bayerische Motoren Werke Aktiengesellschaft",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "北极星工业有限公司",
+  "Polaris Industries Inc.",
+  "Clearmotion, Inc.",
+  "株式会社ショーワ",
+  "Polaris Industries Inc.",
+  "Goodyear Aerospace Corporation",
+  "Mts Systems Corporation",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Naofumi Harada",
+  "奇瑞汽车股份有限公司",
+  "Dt Swiss Inc.",
+  "Msi Defense Solutions, Llc",
+  "Levant Power Corporation",
+  "Ronald D. Jenkins",
+  "Weber-Hydraulik Gmbh",
+  "Bayerische Motoren Werke Aktiengesellschaft",
+  "Fox Factory, Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Motion Instruments Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Curtis Randolph",
+  "Curtis Randolph",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Polaris Industries Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Ming-Ta Tsai",
+  "Ming-Ta Tsai",
+  "Fox Factory, Inc.",
+  "Arctic Cat Inc.",
+  "Arctic Cat Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc."
+ ],
+ "assignee_current": [
+  "Fox Factory Inc"
+ ],
+ "application": "US16/144,918",
+ "priority_date": "2017-09-29",
+ "filing_date": "2018-09-27",
+ "publication_date": "2021-03-02",
+ "grant_date": "2021-03-02",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2039-04-16",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A modular electronic damping control system is described and includes a damping component located at a vehicle suspension location. The modular electronic damping control system also includes a control system configured to control the damping component, and determine the type of damping component present. Also, the control system is configured to automatically tune a vehicle's suspension based on the type of damping component present, and automatically monitor the damping component and determine when a change has been made to the damping component so that the control system can then automatically re-tune the vehicle's suspension based on the change to the damping component.",
+ "family": [
+  "DE102018007738A1",
+  "EP3461661A2",
+  "EP3461661A3",
+  "EP3461661B1",
+  "EP3865323A1",
+  "GB2568387A",
+  "US10933710B2",
+  "US11697317B2",
+  "US12036835B2",
+  "US20190100068A1",
+  "US20210178848A1",
+  "US20210252933A1"
+ ],
+ "cites": [
+  {
+   "pn": "US3986118A",
+   "title": "Simplified wheel speed transducer"
+  },
+  {
+   "pn": "US5952823A",
+   "title": "Magnetostrictive linear displacement transducer for a shock absorber"
+  },
+  {
+   "pn": "US7374028B2",
+   "title": "Damper with pressure-sensitive compression damping"
+  },
+  {
+   "pn": "CN201784426U",
+   "title": "Electronic control system of active suspension"
+  },
+  {
+   "pn": "EP2357098A2",
+   "title": "Method and apparatus for suspension adjustment"
+  },
+  {
+   "pn": "US20110241299A1",
+   "title": "Suspension control apparatus and vehicle control apparatus"
+  },
+  {
+   "pn": "US20120186922A1",
+   "title": "Shock Absorber for a Bicycle"
+  },
+  {
+   "pn": "US8550223B2",
+   "title": "Methods and apparatus for position sensitive suspension dampening"
+  },
+  {
+   "pn": "US20130328277A1",
+   "title": "Electronically adjustable damper and system"
+  },
+  {
+   "pn": "US8627932B2",
+   "title": "Bypass for a suspension damper"
+  },
+  {
+   "pn": "US20140297117A1",
+   "title": "Distributed active suspension control system"
+  },
+  {
+   "pn": "US8857580B2",
+   "title": "Remotely operated bypass for a suspension damper"
+  },
+  {
+   "pn": "US20140375006A1",
+   "title": "Modular suspension system"
+  },
+  {
+   "pn": "US9033122B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US9239090B2",
+   "title": "Suspension damper with remotely-operable valve"
+  },
+  {
+   "pn": "US20180134107A1",
+   "title": "Suspension system for a vehicle axle"
+  },
+  {
+   "pn": "DE102016222396A1",
+   "title": "Method for controlling a vehicle chassis"
+  },
+  {
+   "pn": "US20190100068A1",
+   "title": "Modular electronic damping control"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "EP3888957A1",
+   "title": "System for vehicle suspension management"
+  },
+  {
+   "pn": "US20220032706A1",
+   "title": "Vehicle hydraulic suspension system controller"
+  },
+  {
+   "pn": "EP3995717A1",
+   "title": "Self-contained airshock assembly"
+  },
+  {
+   "pn": "EP4015264A1",
+   "title": "Sway bar system"
+  },
+  {
+   "pn": "EP4021029A1",
+   "title": "Wireless switch for an active component"
+  },
+  {
+   "pn": "EP4019304A1",
+   "title": "Wireless active suspension system"
+  },
+  {
+   "pn": "EP4046833A1",
+   "title": "Vehicle and bump sensor"
+  },
+  {
+   "pn": "EP4183604A1",
+   "title": "Plug and play suspension system"
+  },
+  {
+   "pn": "US11718137B2",
+   "title": "Shock assembly with automatically adjustable ride height"
+  },
+  {
+   "pn": "US11724769B2",
+   "title": "Bicycle suspension components and electronic control devices"
+  },
+  {
+   "pn": "EP4269137A1",
+   "title": "System and method"
+  },
+  {
+   "pn": "US11840120B2",
+   "title": "IFP shock with automatically adjustable ride height"
+  },
+  {
+   "pn": "US11879542B2",
+   "title": "Continuously variable transmission"
+  },
+  {
+   "pn": "US11878678B2",
+   "title": "Vehicle having adjustable suspension"
+  },
+  {
+   "pn": "US11884117B2",
+   "title": "Vehicle having adjustable compression and rebound damping"
+  },
+  {
+   "pn": "US20240051638A1",
+   "title": "Bicycle automatic shock absorbing device"
+  },
+  {
+   "pn": "US11904648B2",
+   "title": "Adjustable suspensions and vehicle operation for off-road recreational vehicles"
+  },
+  {
+   "pn": "US11912096B2",
+   "title": "Adjustable vehicle suspension system"
+  },
+  {
+   "pn": "US11926189B2",
+   "title": "Electronically controlled sway bar damping link"
+  },
+  {
+   "pn": "US12007014B2",
+   "title": "Continuously variable transmission"
+  },
+  {
+   "pn": "US12071193B2",
+   "title": "System for balancing dampening forces on a suspension system"
+  },
+  {
+   "pn": "US12083850B2",
+   "title": "Electronically controlled sway bar damping link"
+  },
+  {
+   "pn": "US20240300276A1",
+   "title": "Off-Road Vehicle having an Actively Adjustable Suspension"
+  },
+  {
+   "pn": "US20240343337A1",
+   "title": "Control device and method of a bicycle automatic shock absorber"
+  },
+  {
+   "pn": "US12138977B2",
+   "title": "Energy harvesting switch"
+  },
+  {
+   "pn": "US12270062B2",
+   "title": "Electronically controlled sway bar damping link"
+  },
+  {
+   "pn": "US12291069B2",
+   "title": "Vehicle having suspension with continuous damping control"
+  },
+  {
+   "pn": "US12311720B2",
+   "title": "Hydraulic cross-linked suspension"
+  },
+  {
+   "pn": "US12325432B2",
+   "title": "System and method for controlling a vehicle"
+  },
+  {
+   "pn": "US12391116B2",
+   "title": "Adjustable performance for a vehicle"
+  },
+  {
+   "pn": "US12391085B2",
+   "title": "Motorized adjustment of a damper bleed"
+  },
+  {
+   "pn": "US12397878B2",
+   "title": "Systems and methods of adjustable suspensions for off-road recreational vehicles"
+  },
+  {
+   "pn": "US12496867B2",
+   "title": "Hydraulically-adjustable preload and/or cross-over"
+  },
+  {
+   "pn": "US12504070B2",
+   "title": "Electronically-controlled continuously variable transmission for a utility vehicle"
+  },
+  {
+   "pn": "US12502923B2",
+   "title": "Hydraulic cross-linked suspension"
+  },
+  {
+   "pn": "US12522042B1",
+   "title": "Linked gas chambers for e-sway disconnect"
+  },
+  {
+   "pn": "US12545072B2",
+   "title": "Hydraulic anti-roll bar link"
+  },
+  {
+   "pn": "EP4699917A2",
+   "title": "Modifying operational aspects of a suspension control system"
+  },
+  {
+   "pn": "US12636925B2",
+   "title": "Vehicle airborne state detection and suspension and CVT compensation"
+  },
+  {
+   "pn": "US12673528B2",
+   "title": "Hydraulic cross-linked suspension"
+  },
+  {
+   "pn": "US12767269B2",
+   "title": "Valve-controlled fluid circuits"
+  }
+ ],
+ "events": [
+  {
+   "date": "2018-09-27",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INC."
+  },
+  {
+   "date": "2018-09-27",
+   "type": "priority",
+   "title": "Priority to US16/144,918"
+  },
+  {
+   "date": "2018-09-27",
+   "type": "filed",
+   "title": "Application filed by Fox Factory Inc"
+  },
+  {
+   "date": "2018-10-01",
+   "type": "priority",
+   "title": "Priority to EP20192005.5A"
+  },
+  {
+   "date": "2018-10-01",
+   "type": "priority",
+   "title": "Priority to DE102018007738.2A"
+  },
+  {
+   "date": "2018-10-01",
+   "type": "priority",
+   "title": "Priority to GB1815990.5A"
+  },
+  {
+   "date": "2018-10-01",
+   "type": "priority",
+   "title": "Priority to EP18197892.5A"
+  },
+  {
+   "date": "2019-04-04",
+   "type": "publication",
+   "title": "Publication of US20190100068A1"
+  },
+  {
+   "date": "2019-06-05",
+   "type": "reassignment",
+   "title": "Assigned to BANK OF AMERICA, N.A., AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2021-02-24",
+   "type": "priority",
+   "title": "Priority to US17/184,512"
+  },
+  {
+   "date": "2021-02-24",
+   "type": "priority",
+   "title": "Priority to US17/184,493"
+  },
+  {
+   "date": "2021-03-02",
+   "type": "publication",
+   "title": "Publication of US10933710B2"
+  },
+  {
+   "date": "2021-03-02",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2022-04-05",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "2022-04-13",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INC."
+  },
+  {
+   "date": "2025-10-27",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2039-04-16",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

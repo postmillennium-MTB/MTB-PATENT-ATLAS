@@ -1,0 +1,693 @@
+{
+ "number": "US6264575",
+ "title": "Freewheel for a bicycle",
+ "inventors": [
+  "Puat Thiam Lim",
+  "Takeshi Oi"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Yi-Hsung Hsu",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Sonnax Industries, Inc.",
+  "Campagnolo S.R.L.",
+  "Yi-De Lin",
+  "Mark Ackerman",
+  "Brian Gagnon",
+  "Shimano Inc.",
+  "D Aluisio Christopher P",
+  "Tien Hsin Industries Co., Ltd.",
+  "Douglas Chiang",
+  "Salomon S.A.S.",
+  "William Shook",
+  "Shimano Inc.",
+  "Chang Hui Lin",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Iljin Bearing",
+  "D3 Innovation Inc.",
+  "Tien Hisn Industries Co., Ltd.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "The Hive Global, Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "The Hive Global, Inc",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "SRAM Deutschland GmbH",
+  "The Hive Global, Inc.",
+  "World Bicycle Relief, NFP",
+  "Sram Deutschland Gmbh",
+  "The Hive Global, Inc.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "The Hive Global, Inc.",
+  "The Hive Global, Inc.",
+  "Sram Deutschland Gmbh",
+  "The Hive Global Inc.",
+  "Sram Deutschland Gmbh",
+  "Sun Race Sturmey-Archer Inc.",
+  "The Hive Global Inc.",
+  "日商島野股份有限公司",
+  "University of Washington",
+  "Shimano, Inc.",
+  "Gates Corp",
+  "Sram Deutschland Gmbh",
+  "Shimano, Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Campagnolo Srl",
+  "Campagnolo Srl",
+  "Campagnolo Srl",
+  "Campagnolo Srl",
+  "Douglas Chiang",
+  "Ernesto Haynes",
+  "喬紳股▲ふん▼有限公司",
+  "이광원",
+  "丰田自动车株式会社",
+  "芳明 河北",
+  "Shimano (Singapore) Pte., Ltd.",
+  "De-Hsin Lin",
+  "Sram Deutschland Gmbh",
+  "Mavic Sas",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Chosen Co. Ltd.",
+  "シマノ（シンガポール）プライベートリミテッド",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "ZUMA Innovation, S.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "日商島野股份有限公司",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "日商島野股份有限公司",
+  "Shimano Inc.",
+  "Advancing Tech B V",
+  "Classified Cycling Bv",
+  "Masakazu Ohshita Shimano Ind C",
+  "Maeda Ind",
+  "Raleigh Industries Limited",
+  "Jose Domingo Arregui Suinaga",
+  "Aeda Industries, Ltd.",
+  "Shimano, Inc.",
+  "James Kenneth W",
+  "National Science Council Of Republic Of China",
+  "Shimano (Singapore) Private, Limited",
+  "Shimano, Inc.",
+  "Zeus Ind S A",
+  "Raleigh Industries Ltd",
+  "Shimano Industrial Company Limited",
+  "Kubota, Ltd.",
+  "Campagnolo Tullio",
+  "Blankenburg, Lothar, 1000 Berlin",
+  "Liang; Tzong T.",
+  "Shimano, Inc.",
+  "Masakazu Ohshita Shimano Ind C",
+  "Jose Domingo Arregui Suinaga",
+  "Maeda Ind",
+  "Raleigh Industries Limited",
+  "Aeda Industries, Ltd.",
+  "Shimano, Inc.",
+  "James Kenneth W",
+  "Shimano, Inc.",
+  "Shimano (Singapore) Private, Limited",
+  "National Science Council Of Republic Of China",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "株式会社岛野",
+  "Shimano, Inc.",
+  "株式会社岛野",
+  "Sonnax Industries, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc., Sakai",
+  "Shimano, Inc.",
+  "Yi-Hsung Hsu",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Yi-De Lin",
+  "Mark Ackerman",
+  "Brian Gagnon",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "D Aluisio Christopher P",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Douglas Chiang",
+  "Tien Hsin Industries Co., Ltd.",
+  "Salomon S.A.S.",
+  "Mavic S.A.S.",
+  "William Shook",
+  "William Shook",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Iljin Bearing",
+  "Iljin Bearing",
+  "Chang Hui Lin",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram, Llc",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "The Hive Global, Inc",
+  "The Hive Global, Inc",
+  "Tien Hisn Industries Co., Ltd.",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "The Hive Global, Inc",
+  "The Hive Global, Inc.",
+  "The Hive Global, Inc.",
+  "The Hive Global, Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "The Hive Global, Inc.",
+  "日商島野股份有限公司",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "SRAM Deutschland GmbH",
+  "德商矢倫德國股份有限公司",
+  "日商島野股份有限公司",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "日商島野股份有限公司",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "The Hive Global, Inc.",
+  "World Bicycle Relief, NFP",
+  "World Bicycle Relief, NFP",
+  "World Bicycle Relief, NFP",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Tien Hsin Industries Co., Ltd.",
+  "Tien Hsin Industries Co., Ltd.",
+  "The Hive Global Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "The Hive Global, Inc.",
+  "The Hive Global Inc.",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sun Race Sturmey-Archer Inc."
+ ],
+ "assignee_current": [
+  "Shimano Inc",
+  "Shimano Singapore Pte Ltd"
+ ],
+ "application": "US09/288,165",
+ "priority_date": "1999-04-08",
+ "filing_date": "1999-04-08",
+ "publication_date": "2001-07-24",
+ "grant_date": "2001-07-24",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2019-04-08",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A freewheel is provided for mounting a plurality of sprockets on an axle of a bicycle. The freewheel basically includes an inner tubular body, an outer tubular body coaxially mounted on the inner tubular body with a bearing assembly rotatably coupling the inner tubular body to the outer tubular body. A one-way clutch is coupled between the inner tubular body and the outer tubular body to allow one-way rotation between the inner and outer tubular bodies. In the preferred embodiment, seven sprockets are mounted on the exterior of the outer tubular body. The bearing assembly has a pair of ball bearing races of the same diameter located at one end. An outer ball race or housing and a side plate are utilized in conjunction with the inner tubular body to fixedly secure the first and second ball bearings on the exterior surface of the inner tubular body. The inner tubular body with the bearings is then fixedly coupled to the outer tubular body so that the outer tubular body can rotate relative to the inner tubular body. The one-way clutch includes a pair of pawls attached to the inner tubular body and a set of ratchet teeth formed on the inner tubular body. The ratchet teeth are rotated b",
+ "family": [
+  "DE60022250D1",
+  "DE60022250T2",
+  "EP1043221A2",
+  "EP1043221A3",
+  "EP1043221B1",
+  "JP2000314438A",
+  "JP3563322B2",
+  "PL339482A1",
+  "SK4802000A3",
+  "US20010039224A1",
+  "US6264575B1",
+  "US6488603B2"
+ ],
+ "cites": [
+  {
+   "pn": "US3661021A",
+   "title": "Multiple free wheel for a bicycle"
+  },
+  {
+   "pn": "US3900088A",
+   "title": "Bicycle free wheel assembly"
+  },
+  {
+   "pn": "US3972245A",
+   "title": "Bicycle freewheel"
+  },
+  {
+   "pn": "US4121474A",
+   "title": "Multiple crown free wheel systems for bicycles"
+  },
+  {
+   "pn": "US4732051A",
+   "title": "Dust protective member for bicycle freewheel assembly"
+  },
+  {
+   "pn": "US5194051A",
+   "title": "Sprocket wheel mounting unit for a bicycle"
+  },
+  {
+   "pn": "US5324100A",
+   "title": "Hub assemblies"
+  },
+  {
+   "pn": "US5704859A",
+   "title": "Type of the compact freewheel body for bicycles"
+  },
+  {
+   "pn": "US5788593A",
+   "title": "Multiple sprocket assembly adapted to secure a sprocket to an outer race"
+  },
+  {
+   "pn": "US5816377A",
+   "title": "Bicycle freewheel"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20020014384A1",
+   "title": "Freewheel clutch"
+  },
+  {
+   "pn": "US6488603B2",
+   "title": "Freewheel for a bicycle"
+  },
+  {
+   "pn": "US20040142782A1",
+   "title": "Multiple level sprocket support for a bicycle"
+  },
+  {
+   "pn": "US20050029071A1",
+   "title": "Noise-free sprocket wheel"
+  },
+  {
+   "pn": "US20050119080A1",
+   "title": "Top sprocket for a rear sprocket assembly and rear sprocket assembly for a bicycle"
+  },
+  {
+   "pn": "US7011592B2",
+   "title": "Sprocket assembly for a bicycle"
+  },
+  {
+   "pn": "US20060172840A1",
+   "title": "Bicycle sprocket assembly"
+  },
+  {
+   "pn": "US7101296B1",
+   "title": "Synchronous rear belt drive system for motorcycles and method of use"
+  },
+  {
+   "pn": "US20070054770A1",
+   "title": "Sprocket support member for a bicycle sprocket assembly"
+  },
+  {
+   "pn": "US20070289836A1",
+   "title": "Bicycle hub having pawl retaining function"
+  },
+  {
+   "pn": "US20080234084A1",
+   "title": "Wheel with floating sleeve"
+  },
+  {
+   "pn": "US20080242461A1",
+   "title": "Belt and pulley drive for a personal wheeled vehicle"
+  },
+  {
+   "pn": "US20090098966A1",
+   "title": "Bicycle rear sprocket assembly"
+  },
+  {
+   "pn": "US20090191996A1",
+   "title": "Cogset assembly for a bicycle"
+  },
+  {
+   "pn": "US20090243250A1",
+   "title": "Bicycle sprocket assembly"
+  },
+  {
+   "pn": "US20100099530A1",
+   "title": "Bicycle Cogset"
+  },
+  {
+   "pn": "US20100167854A1",
+   "title": "Transmission device for a cycle"
+  },
+  {
+   "pn": "US20100224458A1",
+   "title": "Bicycle coasting mechanism"
+  },
+  {
+   "pn": "US20120225745A1",
+   "title": "Bicycle sprocket assembly"
+  },
+  {
+   "pn": "US20120322598A1",
+   "title": "Ratchet Structure of a freewheel and a hub"
+  },
+  {
+   "pn": "US20130017914A1",
+   "title": "Driver for Mounting a Multiple Sprocket Arrangement to a Bicycle Rear Axle Arrangement"
+  },
+  {
+   "pn": "DE102011107162A1",
+   "title": "Multiple sprocket assembly for a bicycle circuit with small sprockets and adapters therefor"
+  },
+  {
+   "pn": "DE102012006771A1",
+   "title": "Impeller for mounting a multi-pinion arrangement for a bicycle circuit with small pinions"
+  },
+  {
+   "pn": "US20140179474A1",
+   "title": "Sprocket Assembly"
+  },
+  {
+   "pn": "US20140183932A1",
+   "title": "Wheel Bearing Assembly"
+  },
+  {
+   "pn": "US20150080160A1",
+   "title": "Bicycle sprocket for use with a multi-gear rear cassette"
+  },
+  {
+   "pn": "US20150133249A1",
+   "title": "Bicycle drive chainwheel assembly"
+  },
+  {
+   "pn": "US20160101825A1",
+   "title": "Multi-sprocket arrangement for a bicycle"
+  },
+  {
+   "pn": "US9403578B1",
+   "title": "Bicycle sprocket assembly and bicycle rear sprocket assembly"
+  },
+  {
+   "pn": "DE102015205736A1",
+   "title": "Bicycle rear wheel and pinion assembly"
+  },
+  {
+   "pn": "US20170057598A1",
+   "title": "Bicycle cassette with locking connection"
+  },
+  {
+   "pn": "USD803104S1",
+   "title": "Bicycle sprocket assembly"
+  },
+  {
+   "pn": "US20180127057A1",
+   "title": "Bicycle crank assembly and bicycle sprocket assembly"
+  },
+  {
+   "pn": "US10053187B2",
+   "title": "Bicycle rear sprocket assembly and bicycle rear sprocket"
+  },
+  {
+   "pn": "US10093388B2",
+   "title": "Bicycle rear sprocket assembly"
+  },
+  {
+   "pn": "US20190061873A1",
+   "title": "Bicycle rear sprocket assembly"
+  },
+  {
+   "pn": "US10221887B2",
+   "title": "Self locking bearing preload adjuster"
+  },
+  {
+   "pn": "US10308316B2",
+   "title": "Rear wheel sprocket arrangement for a bicycle"
+  },
+  {
+   "pn": "US10315727B2",
+   "title": "Bicycle rear sprocket assembly"
+  },
+  {
+   "pn": "US20190225301A1",
+   "title": "Bicycle rear sprocket assembly"
+  },
+  {
+   "pn": "US10377445B2",
+   "title": "Bicycle front sprocket assembly"
+  },
+  {
+   "pn": "US10703441B2",
+   "title": "Drive arrangement for a bicycle"
+  },
+  {
+   "pn": "US10900547B2",
+   "title": "Drive arrangement for a bicycle and tool"
+  },
+  {
+   "pn": "US20210031560A1",
+   "title": "Adapter for a sprocket-carrying body for a bicycle rear wheel"
+  },
+  {
+   "pn": "US20210031876A1",
+   "title": "Sprocket-carrying body and sub- assembly of sprocket-carrying body and cogset for a bicycle rear wheel"
+  },
+  {
+   "pn": "US11008065B2",
+   "title": "Bicycle sprocket arrangement"
+  },
+  {
+   "pn": "CN112918611A",
+   "title": "Bicycle rear sprocket assembly"
+  },
+  {
+   "pn": "EP3450297B1",
+   "title": "Chain wheel holder and multiple chain wheel assembly"
+  },
+  {
+   "pn": "US11142280B2",
+   "title": "Bicycle crank with spindle attachment structure"
+  },
+  {
+   "pn": "US20220041248A1",
+   "title": "Multi-speed rear drive for a bicycle"
+  },
+  {
+   "pn": "US20220063761A1",
+   "title": "Multi-sprocket assembly and rear wheel assembly for a bicycle with a derailleur system"
+  },
+  {
+   "pn": "US11351815B2",
+   "title": "Bicycle cassette with clamping connection"
+  },
+  {
+   "pn": "US20220185013A1",
+   "title": "Transmission assembly of a bicycle"
+  },
+  {
+   "pn": "US20220348287A1",
+   "title": "Rear sprocket assembly and lock device"
+  },
+  {
+   "pn": "US20220348286A1",
+   "title": "Rear sprocket assembly and lock device"
+  },
+  {
+   "pn": "USD1017475S1",
+   "title": "Bicycle sprocket assembly"
+  },
+  {
+   "pn": "USD1017476S1",
+   "title": "Bicycle sprocket assembly"
+  },
+  {
+   "pn": "USD1018381S1",
+   "title": "Bicycle sprocket assembly"
+  },
+  {
+   "pn": "US11932351B2",
+   "title": "Conical bicycle cassette sprocket structure"
+  },
+  {
+   "pn": "US12030586B2",
+   "title": "Seal for bicycle crank with differential chainring motion"
+  },
+  {
+   "pn": "DE102015017526B4",
+   "title": "Bicycle rear wheel sprocket arrangement"
+  },
+  {
+   "pn": "US12233975B2",
+   "title": "Telescopic bicycle seatpost with adjustable height and fixed frame insertion"
+  },
+  {
+   "pn": "DE102015017533B4",
+   "title": "Bicycle rear wheel sprocket arrangement"
+  },
+  {
+   "pn": "US12539939B2",
+   "title": "Transmission device for bicycle"
+  },
+  {
+   "pn": "US12643343B2",
+   "title": "Hub system, method and device with adjustable deadband"
+  },
+  {
+   "pn": "TWI940886B",
+   "title": "Bicycle rear sprocket assembly"
+  }
+ ],
+ "events": [
+  {
+   "date": "1999-04-08",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "1999-04-08",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO (SINGAPORE) PTE. LTD."
+  },
+  {
+   "date": "1999-04-08",
+   "type": "priority",
+   "title": "Priority to US09/288,165"
+  },
+  {
+   "date": "1999-04-08",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO INC."
+  },
+  {
+   "date": "1999-07-19",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO (SINGAPORE) PTE. LTD."
+  },
+  {
+   "date": "2000-03-31",
+   "type": "priority",
+   "title": "Priority to SK480-2000A"
+  },
+  {
+   "date": "2000-04-06",
+   "type": "priority",
+   "title": "Priority to PL00339482A"
+  },
+  {
+   "date": "2000-04-06",
+   "type": "priority",
+   "title": "Priority to DE60022250T"
+  },
+  {
+   "date": "2000-04-06",
+   "type": "priority",
+   "title": "Priority to EP00302927A"
+  },
+  {
+   "date": "2000-04-10",
+   "type": "priority",
+   "title": "Priority to JP2000108184A"
+  },
+  {
+   "date": "2001-05-31",
+   "type": "priority",
+   "title": "Priority to US09/870,017"
+  },
+  {
+   "date": "2001-07-24",
+   "type": "publication",
+   "title": "Publication of US6264575B1"
+  },
+  {
+   "date": "2001-07-24",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2019-04-08",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

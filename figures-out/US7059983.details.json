@@ -1,0 +1,517 @@
+{
+ "number": "US7059983",
+ "title": "Multiple sprocket, multiple function chain guide",
+ "inventors": [
+  "Jon Heim"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Honda Motor Co., Ltd.",
+  "Shimano Inc.",
+  "Honda Motor Co., Ltd.",
+  "David Weagle",
+  "Sram Corporation",
+  "David Weagle",
+  "Jochen Klieber",
+  "Eko Sport, Inc.",
+  "Joseph Savola",
+  "Shimano, Inc.",
+  "Eko Sport, Inc.",
+  "Wick Werks, LLC",
+  "Paha Designs, Llc",
+  "Shimano Inc.",
+  "Aruanã Energia S/A",
+  "Eko Sport, Inc.",
+  "Paha Designs, Llc",
+  "Paha Designs, Llc",
+  "The Hive Global, Inc",
+  "The Hive Global, Inc",
+  "The Hive Global, Inc.",
+  "The Hive Global, Inc.",
+  "Vanmoof B.V.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "The Hive Global, Inc.",
+  "The Hive Global, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "The Hive Global Inc.",
+  "Brunault R&D",
+  "Yeti Cycling, Llc",
+  "The Hive Global Inc.",
+  "本田技研工業株式会社",
+  "Mr. Mark Zmurko",
+  "本田技研工業株式会社",
+  "Northrop Grumman Corporation",
+  "Campagnolo Srl",
+  "Franck Jean Savard",
+  "Jesús Ángel Orrio Iturbide",
+  "Rose Versand GmbH",
+  "友達光電股份有限公司",
+  "Franck Jean Savard",
+  "Shimano Inc.",
+  "Hao Meng Bicycle (Shanghai) Co., Ltd",
+  "William W. Nelson",
+  "Dive Xtras Inc.",
+  "山东玲珑轮胎股份有限公司",
+  "Hyman A Shapiro",
+  "Levi E Edmunds",
+  "Hughes John",
+  "Guibert Francis Walter",
+  "Shimano Industrial Co",
+  "Shimano Industrial Co",
+  "Case Co J I",
+  "Whirlpool Co",
+  "J Anthamatten",
+  "Ryan John W",
+  "Jensen Arthur E",
+  "Brandstetter Heinz P",
+  "Mosley Earnest D",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Werner 7560 Gaggenau Fütterer",
+  "Pattison Daniel J",
+  "Durham Roger O",
+  "Wren Nicholas D",
+  "Recreational Accessoried Corporation",
+  "Klein Bicycle Corporation",
+  "Michio Ishikawa",
+  "Pierre Blanchard",
+  "Raymer Matthew C",
+  "Nippondenso Co., Ltd.",
+  "Barnett; Robert L.",
+  "Fleischman; Daniel G.",
+  "Gilbert; Raymond D.",
+  "Joshua Paris",
+  "Poly Hi Solidur",
+  "Bramham; Benjamin",
+  "Gregory J. Ciancio",
+  "INA Wälzlager Schaeffler oHG",
+  "Moxee Innovations Corporation",
+  "Hyman A Shapiro",
+  "Levi E Edmunds",
+  "Hughes John",
+  "Guibert Francis Walter",
+  "Shimano Industrial Co",
+  "Shimano Industrial Co",
+  "Case Co J I",
+  "Whirlpool Co",
+  "J Anthamatten",
+  "Brandstetter Heinz P",
+  "Ryan John W",
+  "Jensen Arthur E",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Mosley Earnest D",
+  "Werner 7560 Gaggenau Fütterer",
+  "Pattison Daniel J",
+  "Durham Roger O",
+  "Wren Nicholas D",
+  "Recreational Accessoried Corporation",
+  "Klein Bicycle Corporation",
+  "Raymer Matthew C",
+  "Michio Ishikawa",
+  "Nippondenso Co., Ltd.",
+  "Pierre Blanchard",
+  "Barnett; Robert L.",
+  "Fleischman; Daniel G.",
+  "Gilbert; Raymond D.",
+  "Joshua Paris",
+  "Bramham; Benjamin",
+  "Gregory J. Ciancio",
+  "INA Wälzlager Schaeffler oHG",
+  "Poly Hi Solidur",
+  "Moxee Innovations Corporation",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Honda Motor Co., Ltd.",
+  "Honda Motor Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Honda Motor Co., Ltd.",
+  "David Weagle",
+  "The Hive Global, Inc.",
+  "Sram, Llc",
+  "Sram Corporation",
+  "Eko Sport, Inc.",
+  "David Weagle",
+  "Jochen Klieber",
+  "Joseph Savola",
+  "Paha Designs, Llc",
+  "Paha Designs, Llc",
+  "Paha Designs, Llc",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Eko Sport, Inc.",
+  "The Hive Global, Inc",
+  "The Hive Global, Inc",
+  "Wick Werks, LLC",
+  "Wick Werks, LLC",
+  "Aruana Energia S/A",
+  "Aruana Energia S/A",
+  "Aruanã Energia S/A",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "The Hive Global, Inc",
+  "The Hive Global, Inc.",
+  "The Hive Global, Inc.",
+  "Vanmoof B.V.",
+  "The Hive Global, Inc.",
+  "Eko Sport, Inc.",
+  "Yeti Cycling, Llc",
+  "The Hive Global, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "The Hive Global Inc.",
+  "The Hive Global, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "The Hive Global Inc.",
+  "Brunault R&D",
+  "Brunault R&D"
+ ],
+ "assignee_current": [
+  "HIVE GLOBAL"
+ ],
+ "application": "US10/394,115",
+ "priority_date": "2002-03-20",
+ "filing_date": "2003-03-20",
+ "publication_date": "2006-06-13",
+ "grant_date": "2006-06-13",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2023-06-04",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "Chain guides for the front sprockets of bicycles are disclosed. More particularly, the chain guides are adapted or configured for bicycles that have multiple (usually 2 or 3) sprockets/chain rings mounted to the crank assembly. The setup is provided to freely allow shifting between the gears. All of the chain guide variations presented are provided with an outer flange attached to a roller section so that these portions roll together with the chain they restrain. Additional optional features include aspects to do with roller positioning, bracket mounting, roller configuration and supplemental chain restrain means (including a stop/post member and inner roller flange.)",
+ "family": [
+  "US20040009835A1",
+  "US7059983B2"
+ ],
+ "cites": [
+  {
+   "pn": "US51012A",
+   "title": "Improvement in devices for controlling the motion of sewing-machines"
+  },
+  {
+   "pn": "US1181175A",
+   "title": "Sprocket-wheel flange."
+  },
+  {
+   "pn": "US1535114A",
+   "title": "Flanged sprocket wheel"
+  },
+  {
+   "pn": "US2204084A",
+   "title": "Jockey pulley"
+  },
+  {
+   "pn": "US2801547A",
+   "title": "Adjustable transmission mechanism utilizing a flexible belt provided with projections"
+  },
+  {
+   "pn": "US3398973A",
+   "title": "Driving chain tensioning device in a bicycle equipped with coaster brake and exposedspeed change mechanism"
+  },
+  {
+   "pn": "US3402942A",
+   "title": "Device for tensioning the driving chain in a bicycle equipped with coaster brake and exposed speed change gear"
+  },
+  {
+   "pn": "US3416385A",
+   "title": "Sprocket assembly"
+  },
+  {
+   "pn": "US3731550A",
+   "title": "Belt shifter for a variable speed drive"
+  },
+  {
+   "pn": "US3785219A",
+   "title": "Coaster brake system for a multi-speed bicycle"
+  },
+  {
+   "pn": "US4023424A",
+   "title": "Inboard derailleur for multispeed bicycles"
+  },
+  {
+   "pn": "US4090737A",
+   "title": "Agricultural spoke wheel"
+  },
+  {
+   "pn": "US4141245A",
+   "title": "Device for the measurement of mechanical work and power"
+  },
+  {
+   "pn": "US4240303A",
+   "title": "Chain sprocket with opposite frangible side guide plates"
+  },
+  {
+   "pn": "US4261214A",
+   "title": "Chain noise preventing device"
+  },
+  {
+   "pn": "DE3232251A1",
+   "title": "Improved gear-shift mechanism for a derailleur gear system on cycles"
+  },
+  {
+   "pn": "US4479660A",
+   "title": "Two wheel synchronously driven bicycle"
+  },
+  {
+   "pn": "US4758205A",
+   "title": "Derailleur mechanism for bicycles"
+  },
+  {
+   "pn": "US4832667A",
+   "title": "Front chain wheel chain guide"
+  },
+  {
+   "pn": "US4842569A",
+   "title": "Bicycle transmission having infinitely variable drive ratio"
+  },
+  {
+   "pn": "US4960402A",
+   "title": "Anti-chain wrap device for bicycles"
+  },
+  {
+   "pn": "JPH04154496A",
+   "title": "Device for use in place of speed changelever of bicycle"
+  },
+  {
+   "pn": "US5213549A",
+   "title": "Derailleurs for multi-speed bicycles"
+  },
+  {
+   "pn": "US5221236A",
+   "title": "Belt tensioning device for belt driven bicycle"
+  },
+  {
+   "pn": "US5243830A",
+   "title": "Air conditioning apparatus for an automobile"
+  },
+  {
+   "pn": "US5460576A",
+   "title": "Bicycle chain guide"
+  },
+  {
+   "pn": "US5613918A",
+   "title": "Bidirectional torque responsive belt tensioner"
+  },
+  {
+   "pn": "US5618240A",
+   "title": "Sprocket ratio changer"
+  },
+  {
+   "pn": "US5725450A",
+   "title": "Device for preventing derailment of a bicycle chain"
+  },
+  {
+   "pn": "US6117034A",
+   "title": "Floating flexible drive element tensioner"
+  },
+  {
+   "pn": "US6165092A",
+   "title": "Guide assembly for a bicycle"
+  },
+  {
+   "pn": "US6190275B1",
+   "title": "Bicycle chain anti-snare device"
+  },
+  {
+   "pn": "US6648783B1",
+   "title": "Tensioning device for traction means such as belts or chains"
+  },
+  {
+   "pn": "US6743131B1",
+   "title": "Single strap floating belt tensioner"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20050176538A1",
+   "title": "Chain tension structure"
+  },
+  {
+   "pn": "US20060058133A1",
+   "title": "Bicycle front derailleur"
+  },
+  {
+   "pn": "US20060240919A1",
+   "title": "Bicycle transmission"
+  },
+  {
+   "pn": "US20070235986A1",
+   "title": "Impact protector mounting"
+  },
+  {
+   "pn": "US20080252037A1",
+   "title": "Mounting System For An Internal Bicycle Transmission"
+  },
+  {
+   "pn": "US20090220319A1",
+   "title": "Captive fasteners for bicycle chainguides"
+  },
+  {
+   "pn": "US20100234154A1",
+   "title": "Apparatus for guiding a chain"
+  },
+  {
+   "pn": "USRE42436E1",
+   "title": "Chain ring protector"
+  },
+  {
+   "pn": "US20110230287A1",
+   "title": "Chain lateral travel limiter"
+  },
+  {
+   "pn": "US20130053196A1",
+   "title": "Chain guide assembly with movable member"
+  },
+  {
+   "pn": "US8491429B2",
+   "title": "Combined chain ring protector and chain guide"
+  },
+  {
+   "pn": "WO2014145415A3",
+   "title": "Single pivot front derailleur and dual-sided chain catcher"
+  },
+  {
+   "pn": "US9033833B2",
+   "title": "Gear transmission and derailleur system"
+  },
+  {
+   "pn": "US20150274253A1",
+   "title": "Bicycle crank assembly"
+  },
+  {
+   "pn": "US20150367910A1",
+   "title": "Elliptical drive mechanism and a steering mechanism, applicable to velocipedes in general"
+  },
+  {
+   "pn": "US9327786B2",
+   "title": "Chain guard with unitary bracket extension"
+  },
+  {
+   "pn": "US9327792B2",
+   "title": "Gear transmission and derailleur system"
+  },
+  {
+   "pn": "US10207772B2",
+   "title": "Gear transmission and derailleur system"
+  },
+  {
+   "pn": "US10221887B2",
+   "title": "Self locking bearing preload adjuster"
+  },
+  {
+   "pn": "US10562588B2",
+   "title": "Bicycle cassette with locking connection"
+  },
+  {
+   "pn": "US11142280B2",
+   "title": "Bicycle crank with spindle attachment structure"
+  },
+  {
+   "pn": "US11351815B2",
+   "title": "Bicycle cassette with clamping connection"
+  },
+  {
+   "pn": "US11492060B2",
+   "title": "Chain casing and chain tensioning assembly"
+  },
+  {
+   "pn": "US11524746B2",
+   "title": "Adjustable chain guide system"
+  },
+  {
+   "pn": "US11613326B2",
+   "title": "Two-piece upper chain guide"
+  },
+  {
+   "pn": "US11932351B2",
+   "title": "Conical bicycle cassette sprocket structure"
+  },
+  {
+   "pn": "US12030586B2",
+   "title": "Seal for bicycle crank with differential chainring motion"
+  },
+  {
+   "pn": "US12054223B2",
+   "title": "Slidingly-engaging two-piece upper chain guide"
+  },
+  {
+   "pn": "US12208860B2",
+   "title": "Rotationally-engaging two-piece upper chain guide"
+  },
+  {
+   "pn": "US12233975B2",
+   "title": "Telescopic bicycle seatpost with adjustable height and fixed frame insertion"
+  },
+  {
+   "pn": "US20250136243A1",
+   "title": "Bicycle chain tensioner, kit and bicycle including such a tensioner"
+  },
+  {
+   "pn": "US12403979B2",
+   "title": "6-bar vehicle suspension linkage with drive train idler"
+  },
+  {
+   "pn": "US12643343B2",
+   "title": "Hub system, method and device with adjustable deadband"
+  }
+ ],
+ "events": [
+  {
+   "date": "2003-03-20",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2003-03-20",
+   "type": "priority",
+   "title": "Priority to US10/394,115"
+  },
+  {
+   "date": "2004-01-15",
+   "type": "publication",
+   "title": "Publication of US20040009835A1"
+  },
+  {
+   "date": "2006-06-13",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2006-06-13",
+   "type": "publication",
+   "title": "Publication of US7059983B2"
+  },
+  {
+   "date": "2008-02-27",
+   "type": "reassignment",
+   "title": "Assigned to XIMPACT, INC."
+  },
+  {
+   "date": "2012-06-13",
+   "type": "reassignment",
+   "title": "Assigned to THE HIVE GLOBAL"
+  },
+  {
+   "date": "2023-06-04",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}
