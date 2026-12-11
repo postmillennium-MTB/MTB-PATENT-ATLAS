@@ -6,7 +6,7 @@
 
 🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
 
-- **What it is:** An interactive timeline of mountain bike intellectual property: 800 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
+- **What it is:** An interactive timeline of mountain bike intellectual property: 807 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
 - **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are still in force.
 - **Languages:** English and French, switchable in the header.
 
@@ -37,10 +37,10 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 
 | | |
 |---|---|
-| **Total entries** | 800 |
+| **Total entries** | 807 |
 | **Year range** | 1869 – 2026 |
-| **Active patents** | 342 |
-| **Expired patents** | 378 |
+| **Active patents** | 344 |
+| **Expired patents** | 383 |
 | **Pending applications** | 49 |
 | **Confirmed no patent** | 12 |
 | **Litigated entries** | 31 |
@@ -48,7 +48,7 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 | **Brands** | 248 |
 | **Named inventors** | 79 |
 | **Non-US jurisdictions** | 15 (AU, BE, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 728 |
+| **Verified entries** | 735 |
 | **Medium confidence** | 37 |
 | **Draft / in progress** | 35 |
 
@@ -1208,3 +1208,4 @@ Facts, figures and quotations taken from third-party studies and sources remain 
 - 2026-12-11: Batch 22 (7 cards): Winefordner coil-spring rate insert (US 10,604,207); Shimano preferential shifting (US 7,288,038); Shimano wireless switch IDs (US 7,902,967); Tien Hsin multi-position dropper (US 8,894,025); Fox adjustable internal bypass (US 9,528,565 + 2); Specialized remote-reservoir damper (US 8,336,683 + 2); Fox two-reservoir shock (US 8,807,542 + 4).
 - 2026-12-11: Seven new cards: Fox damper with a pressure-set second stage (US 8,869,959 + 5 continuations), Shimano motor-driven rear derailleur (US 6,162,140), Shimano freewheel (US 6,264,575 + 6,488,603), Lii and Chang easy-engage sprocket (US 6,139,456), Shimano chamfered sprocket (US 6,666,786), Campagnolo rear derailleur (US 6,350,212) and Jiang hollow composite crank arm (US 6,564,675). Tier v (verified on Google Patents).
 - 2026-12-11: Seven new cards: Shimano motorized derailleur with an oversized motor stroke (US 7,704,173), Barnett chain guide (US 6,354,973), Shimano low-profile pedal and C-shaped cleat (US 5,727,429 + 3 family patents), Lee fork with fiber-lined steerer and composite crown and blades (US 5,762,352), Heim chain guide for double and triple rings (US 7,059,983), Bramham and Morana chain-ring-mounted guide (US 6,165,092) and Shimano pedal with adjustable sprung clamps (US 6,014,914). Tier v (verified on Google Patents).
+- 2026-12-11: Seven new cards: Shimano motorized front derailleur (US 7,442,136), Milanowski clipless pedal adapter (US 7,013,754), Merida frame with the shock in the seat tube (US 7,374,191), Shimano sprocket with offset tooth tips (US 9,540,070), Wolf Tooth sprocket with widened alternate teeth (US 9,625,027), Giant damping-adjustable shock (US 6,491,146) and Schmider and Venier cantilever swing arm pivoting on the bottom bracket axis (US 7,104,562). Tier v (verified on Google Patents).
