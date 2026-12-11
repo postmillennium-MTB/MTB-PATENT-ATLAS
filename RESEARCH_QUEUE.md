@@ -460,3 +460,15 @@ Still open, no number found:
 - TIME Quickset (site: "another TIME patent that integrates the steering cups into the structure during the molding process"). US 7,237,787 is the nearest filing; it does not name Quickset.
 - Aktiv fork: Time says it applied for three patents. Only US 11,034,406 found.
 - Not carded, Time-assigned: WO 2000/030,923 (stem fixed on fork pivot, ceased), US 6,431,574 / WO 1999/015,395 (composite fork pivot, lapsed 2018 term end), WO 2003/051,708 (headset spacer unit, unread).
+
+## Set aside from batches (2026-12-11)
+
+Candidates skipped during the batch-of-7 runs because each needs a decision
+first. Check here before picking batch candidates; a set-aside number is not
+a dead end, just not a mechanical add.
+
+- **Families to untangle:** Fox continuations US 9,556,925 / 10,697,514 / 10,821,795; Fox 9,797,467 vs 9,186,950; Answer 6,505,719 / 6,386,567.
+- **Status, date or reissue questions:** Shimano 7,341,532; Shimano 6,409,281 (ceased, reissued as RE39,528); Shimano 8,137,223 (priority 2007 but filed 2008); Race Face 8,820,192.
+- **Drawing problems:** Woodside 5,899,478 / 6,152,472; Cannondale 7,140,628; Shimano 8,900,078 (drawings show the bike, not the derailleur).
+- **Other judgment calls:** Fox 8,464,850; Fox 9,963,181; GT i-Drive 6,099,010; SRAM eTap 8,909,424; Shimano 7,207,912; K2 6,164,424; chain ring protector 7,066,856; Fox 10,933,710 (too general).
+- **Not bike patents (skip):** Honda 6,179,098, 8,260,496, 7,340,334; Bosch 7,931,132; Öhlins 7,975,814; Fox sway bar 10,981,429; KYB 7,441,638 / 7,744,097 (motorcycle); Cloyes 6,761,657.

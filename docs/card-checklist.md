@@ -83,13 +83,13 @@ broken, so you don't have to police them by eye.
 - [ ] **Look at every new drawing before wiring it in.** A figure lying on its
       side, or a printed header ("Patented…", "Sheet 1 of 3") running up or
       down the edge, means the sheet came sideways. Fix it with
-      `python3 tools/rotate_picture.py pictures2/<file>` (90° clockwise; `--ccw`
+      `python3 tools/rotate_picture.py pictures3/<file>` (90° clockwise; `--ccw`
       or `--180` if needed; rebuilds the thumbnail), then look again.
 - [ ] `imgs[]` order: the most recognisable figure first (it becomes the
       thumbnail everywhere). Each has `alt` (what is drawn, with its reference
       numerals) and `caption`, both languages.
 - [ ] Non-patent image: caption ends "— not a patent drawing", `"link": false`.
-- [ ] `python3 tools/make_thumbs.py pictures2/<file>` for each new first drawing.
+- [ ] `python3 tools/make_thumbs.py pictures3/<file>` for each new first drawing.
 - [ ] If the thumbnail shows a printed date or patent number, add the file stem
       to `GAME_HIDDEN_DRAWINGS`.
 

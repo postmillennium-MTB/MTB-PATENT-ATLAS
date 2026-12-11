@@ -465,8 +465,8 @@ console.log('\npre-1995 patent-term mismatches (informational, not blocking):',
    US4942778A.png and US4942778A.1.png count as one patent. */
 const IMG_EXT = /\.(png|jpe?g|webp|gif|svg)$/i;
 const picDir = path.join(repoRoot, 'pictures');
-/* Drawings live in two folders (pictures/ and pictures2/; new uploads go to
-   pictures2/) so neither passes GitHub's 1,000-entry listing limit. */
+/* Drawings are split across folders so none passes GitHub's 1,000-entry
+   listing limit. pictures/ and pictures2/ are full; new uploads go to pictures3/. */
 const PIC_DIRS = ['pictures', 'pictures2', 'pictures3', 'pictures-not-a-bike'];  // pictures-not-a-bike/ = the non-bike Rabbit Hole (NB); pictures3/ = bike drawings
 const usedImgs = new Set([...html.matchAll(/(?:pictures[0-9]*|pictures-not-a-bike)\/([^"'\\\s]+)/g)].map(m => m[1]));
 const patentKey = f => f.replace(IMG_EXT, '').replace(/\.\d+$/, '');
@@ -480,11 +480,11 @@ PIC_DIRS.forEach(dn => {
   if (all.length > 600) console.log(`  NOTE: ${dn}/ holds ${all.length} entries (keep under ~600; GitHub's web view truncates at 1,000)`);
   all.filter(f => IMG_EXT.test(f)).forEach(f => picFiles.push({ dn, f }));
   if (dn === 'pictures') {
-    /* pictures/ is closed at the files in tools/pictures_original.txt; new drawings go in pictures2/. */
+    /* pictures/ is closed at the files in tools/pictures_original.txt; new drawings go in pictures3/. */
     try {
       const orig = new Set(fs.readFileSync(path.join(repoRoot, 'tools', 'pictures_original.txt'), 'utf8').split('\n').filter(Boolean));
       const added = all.filter(f => IMG_EXT.test(f) && !orig.has(f));
-      if (added.length) console.log(`  WARNING: new drawing(s) in pictures/ -- move to pictures2/: ${added.join(', ')}`);
+      if (added.length) console.log(`  WARNING: new drawing(s) in pictures/ -- move to pictures3/: ${added.join(', ')}`);
     } catch (e) { /* list missing: skip */ }
   }
 });
