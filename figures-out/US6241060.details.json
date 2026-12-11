@@ -1,0 +1,513 @@
+{
+ "number": "US6241060",
+ "title": "Oil damped fork",
+ "inventors": [
+  "Jose Gonzalez",
+  "Thomas Jesse Rogers, III"
+ ],
+ "assignee_original": [
+  "Answer Products Inc",
+  "Answer Products, Inc.",
+  "Mark A. Popjoy",
+  "Helmut Drees",
+  "Ole Gotz",
+  "Enzo Life Sciences, Inc., C/O Enzo Biochem, Inc.",
+  "Spinner Industry Co., Ltd",
+  "Enzo Life Sciences, Inc.",
+  "Mcandrews Michael",
+  "Enzo Life Sciences, Inc.",
+  "Pinyo PANICHGASEM",
+  "Hitachi Astemo, Ltd.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Progressive Suspension Inc.",
+  "Fox Factory, Inc.",
+  "Joseph Franklin",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Thyssenkrupp Bilstein Gmbh",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Sram Corporation",
+  "Michael Potas",
+  "Showa Corp",
+  "Shoei-Muh Yun",
+  "Hui-Hsiung Chen",
+  "Slam Corporation",
+  "Spinner Ind. Co., Ltd.",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "本田技研工業株式会社",
+  "Fox Factory, Incorporated",
+  "Ktm Ag",
+  "株式会社ショーワ",
+  "Hayes Bicycle Group Inc.",
+  "富鼎电子科技(嘉善)有限公司",
+  "Fox Factory, Inc.",
+  "Darrell Voss",
+  "達建工業股份有限公司",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "BikeFlights, LLC",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Driveman GmbH",
+  "Gomma Antivibranti Applic",
+  "Gerald H. Peterson",
+  "Unilan Ag",
+  "Koppers Gmbh Heinrich",
+  "Probst Kendall D",
+  "Melvin Smith",
+  "Akebono Brake Ind",
+  "Guichard Michel",
+  "Beloit Corporation",
+  "Miner Enterprises, Inc.",
+  "Kabushiki Kaisha Showa Seisakusho",
+  "Boge Ag",
+  "Moore James D",
+  "Atsugi Unisia Corporation",
+  "Cannondale Corporation",
+  "Russell Robinson",
+  "Unisia Jecs Corporation",
+  "Chang; Wu-Sung",
+  "Sr Suntour Inc.",
+  "Klein Bicycle Corporation",
+  "Barnett; Robert L.",
+  "Tokico Ltd.",
+  "Halson Designs, Inc.",
+  "Manitou Maountain Bikes, Inc.",
+  "Ricor Racing & Development, L.P.",
+  "Thomas Ashburn",
+  "Bowden Wire Ltd",
+  "Reginald Roberts",
+  "Hans Oesch",
+  "Sydney William Hardy",
+  "Hugh A Hutchins",
+  "Dunlop Rubber Co",
+  "Dunlop Rubber Co",
+  "Torre Pier Luigi",
+  "Dunlop Rubber Co",
+  "Dunlop Rubber Co",
+  "Moulton Consultants Ltd",
+  "Biasi Charles P De",
+  "F Morgan",
+  "Monroe Belgium Nv",
+  "Arces Srl",
+  "Kensei Suzuki",
+  "Kayaba Industry Co Ltd",
+  "Yamaha Motor Co Ltd",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "株式会社昭和製作所",
+  "Imperial Clevite Inc.",
+  "Gould Inc.",
+  "Pratt Thomas A",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Simons Stephen W",
+  "Motrenec Donald L",
+  "Patrick J C",
+  "Motrenec Donald L",
+  "Daimler-Benz Ag, 7000 Stuttgart",
+  "General Motors Corporation",
+  "Boge Gmbh",
+  "Showa Seisakusho Kk",
+  "株式会社ショーワ",
+  "Keith Bontrager",
+  "Koni Bv",
+  "Stabilus Gmbh",
+  "Hartmann Dirck T",
+  "Rockshox, Inc.",
+  "Knapp Thomas D",
+  "Stabilus Gmbh",
+  "Atsugi Unisia Corporation",
+  "Browning Michael R S",
+  "Suzuki Motor Co",
+  "Atsugi Unisia Corporation",
+  "Robert Reisinger",
+  "Rockshox, Inc.",
+  "Dan Ken Industrial Co., Ltd.",
+  "Cannondale Corporation",
+  "Wilson Stephen R",
+  "Wilson Stephen R",
+  "Lee Wang Industry Ltd",
+  "Rich Truchinski",
+  "Radar Engineers",
+  "Calzolari Isella",
+  "Chen Tsai L",
+  "Chen Tsai L",
+  "Manitou Mountain Bikes, Inc.",
+  "Answer Products, Inc.",
+  "Rockshox, Inc.",
+  "Rockshox, Inc.",
+  "Halson Designs, Inc.",
+  "Answer Products, Inc.",
+  "Answer Products, Inc.",
+  "Answer Products, Inc.",
+  "Answer Products, Inc.",
+  "Rockshox, Inc.",
+  "Marzocchi Spa",
+  "K2 Bike Inc.",
+  "Rockshox, Inc.",
+  "Answer Products, Inc.",
+  "Gomma Antivibranti Applic",
+  "Gerald H. Peterson",
+  "Unilan Ag",
+  "Koppers Gmbh Heinrich",
+  "Probst Kendall D",
+  "Melvin Smith",
+  "Akebono Brake Ind",
+  "Guichard Michel",
+  "Beloit Corporation",
+  "Miner Enterprises, Inc.",
+  "Kabushiki Kaisha Showa Seisakusho",
+  "Atsugi Unisia Corporation",
+  "Russell Robinson",
+  "Robinson; Russell",
+  "Boge Ag",
+  "Cannondale Corporation",
+  "Halson Designs, Inc.",
+  "Tokico Ltd.",
+  "Moore James D",
+  "Unisia Jecs Corporation",
+  "Klein Bicycle Corporation",
+  "Sr Suntour Inc.",
+  "Manitou Maountain Bikes, Inc.",
+  "Chang; Wu-Sung",
+  "Barnett; Robert L.",
+  "Ricor Racing & Development, L.P.",
+  "Answer Products, Inc.",
+  "Mark A. Popjoy",
+  "Enzo Life Sciences, Inc.",
+  "Enzo Life Sciences, Inc., C/O Enzo Biochem, Inc.",
+  "Enzo Life Sciences, Inc.",
+  "Enzo Life Sciences, Inc.",
+  "Enzo Biochem, Inc.",
+  "Enzo Life Sciences, Inc.",
+  "Enzo Life Sciences, Inc.",
+  "Thyssenkrupp Bilstein Gmbh",
+  "Helmut Drees",
+  "Ole Gotz",
+  "Thyssenkrupp Bilstein Suspension Gmbh",
+  "Spinner Industry Co., Ltd",
+  "Specialized Bicycle Components, Inc.",
+  "Mcandrews Michael",
+  "Pinyo PANICHGASEM",
+  "Hitachi Astemo, Ltd."
+ ],
+ "assignee_current": [
+  "SUNTRUST EQUITY FUNDING AS COLLATERAL AGENT LLC",
+  "Hayes Bicycle Group Inc"
+ ],
+ "application": "US09/081,157",
+ "priority_date": "1996-10-03",
+ "filing_date": "1998-05-18",
+ "publication_date": "2001-06-05",
+ "grant_date": "2001-06-05",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2016-10-03",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A damping apparatus for use in a bicycle fork includes two telescoping legs, a rebound piston and a compression piston. A damping fluid is provided in the apparatus. The pistons and legs define compression rebound and variable zones into which the fluid may flow to provide desired damping.",
+ "family": [
+  "DE19922808A1",
+  "GB2338535A",
+  "GB2338535B",
+  "GB9911552D0",
+  "IT1306140B1",
+  "ITRM990308A0",
+  "ITRM990308A1",
+  "US20010040078A1",
+  "US6241060B1",
+  "US6505719B2"
+ ],
+ "cites": [
+  {
+   "pn": "US2560627A",
+   "title": "Combination metal and rubber structure"
+  },
+  {
+   "pn": "US3380557A",
+   "title": "Variable kinetic energy absorber"
+  },
+  {
+   "pn": "US3606295A",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "FR2206723A5",
+   "title": ""
+  },
+  {
+   "pn": "US3936076A",
+   "title": "Cycle shock absorber"
+  },
+  {
+   "pn": "US4037855A",
+   "title": "Bicycle with shock absorbing front end"
+  },
+  {
+   "pn": "GB2026635A",
+   "title": "Hydraulic Disc Brake"
+  },
+  {
+   "pn": "FR2460797A1",
+   "title": "Telescopic motorcycle front suspension fork - contains additional gas damping valve above oil level in stanchion"
+  },
+  {
+   "pn": "US4464986A",
+   "title": "Device for reducing the vibration of a press section constituted by two or more rolls pressed one against the other in a paper manufacturing machine"
+  },
+  {
+   "pn": "US4756512A",
+   "title": "Heavy off-road large vehicle suspension strut"
+  },
+  {
+   "pn": "US5098120A",
+   "title": "Shock absorber for use in a vehicle"
+  },
+  {
+   "pn": "US5195766A",
+   "title": "Bicycle with front fork suspension"
+  },
+  {
+   "pn": "US5248159A",
+   "title": "Lightweight self-adjusting semihydraulic suspension system"
+  },
+  {
+   "pn": "US5277283A",
+   "title": "Variable damping-characteristics shock absorber with adjustable orifice construction variable of fluid flow restriction depending upon fluid pressure difference"
+  },
+  {
+   "pn": "US5320374A",
+   "title": "Suspension fork"
+  },
+  {
+   "pn": "US5350185A",
+   "title": "Bicycle shock absorber"
+  },
+  {
+   "pn": "US5360089A",
+   "title": "Automotive suspension control system utilizing variable damping force shock absorber"
+  },
+  {
+   "pn": "US5382037A",
+   "title": "Fork blade for a bicycle front fork"
+  },
+  {
+   "pn": "US5398954A",
+   "title": "Wheel suspension type front fork and manufacturing method of sliding tube thereof"
+  },
+  {
+   "pn": "US5405159A",
+   "title": "High efficiency bicycle suspension"
+  },
+  {
+   "pn": "US5509675A",
+   "title": "Bicycle front suspension system"
+  },
+  {
+   "pn": "US5533597A",
+   "title": "Suspension control device"
+  },
+  {
+   "pn": "USRE35401E",
+   "title": "Suspension for bicycles"
+  },
+  {
+   "pn": "US5597169A",
+   "title": "Suspension fork for bicycles"
+  },
+  {
+   "pn": "US5954167A",
+   "title": "Flow sensitive acceleration sensitive shock absorber with added flow control"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6505719B2",
+   "title": "Damping apparatus for bicycle forks"
+  },
+  {
+   "pn": "US6698729B2",
+   "title": "Gas spring having a controllable output force"
+  },
+  {
+   "pn": "US20040149530A1",
+   "title": "Assembly for a hydraulic dashpot"
+  },
+  {
+   "pn": "US20050011712A1",
+   "title": "Dashpot with amplitude-dependent shock absorption"
+  },
+  {
+   "pn": "US20050202456A1",
+   "title": "Processes for detecting or quantifying analytes of interest"
+  },
+  {
+   "pn": "US7063343B1",
+   "title": "Front fork damper for bicycle"
+  },
+  {
+   "pn": "US20070281863A1",
+   "title": "Dual polarity analysis of nucleic acids"
+  },
+  {
+   "pn": "US20080023935A1",
+   "title": "Bicycle suspension damping system"
+  },
+  {
+   "pn": "US9261460B2",
+   "title": "Real-time nucleic acid detection processes and compositions"
+  },
+  {
+   "pn": "USD774984S1",
+   "title": "Motorcycle suspension valve"
+  },
+  {
+   "pn": "US11215258B2",
+   "title": "Hydraulic shock absorber"
+  }
+ ],
+ "events": [
+  {
+   "date": "1996-10-03",
+   "type": "external-priority",
+   "title": "Priority claimed from US08/725,409"
+  },
+  {
+   "date": "1998-05-18",
+   "type": "reassignment",
+   "title": "Assigned to ANSWER PRODUCTS, INC."
+  },
+  {
+   "date": "1998-05-18",
+   "type": "priority",
+   "title": "Priority to US09/081,157"
+  },
+  {
+   "date": "1998-05-18",
+   "type": "filed",
+   "title": "Application filed by Answer Products Inc"
+  },
+  {
+   "date": "1999-05-17",
+   "type": "priority",
+   "title": "Priority to IT1999RM000308A"
+  },
+  {
+   "date": "1999-05-18",
+   "type": "priority",
+   "title": "Priority to DE19922808A"
+  },
+  {
+   "date": "1999-05-18",
+   "type": "priority",
+   "title": "Priority to GB9911552A"
+  },
+  {
+   "date": "2001-02-02",
+   "type": "priority",
+   "title": "Priority to US09/776,485"
+  },
+  {
+   "date": "2001-05-30",
+   "type": "priority",
+   "title": "Priority to US09/870,062"
+  },
+  {
+   "date": "2001-06-05",
+   "type": "publication",
+   "title": "Publication of US6241060B1"
+  },
+  {
+   "date": "2001-06-05",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2001-08-20",
+   "type": "reassignment",
+   "title": "Assigned to BANK OF AMERICA, N.A. AS AGENT"
+  },
+  {
+   "date": "2004-03-31",
+   "type": "reassignment",
+   "title": "Assigned to SUNTRUST EQUITY FUNDING LLC, AS COLLATERAL AGENT"
+  },
+  {
+   "date": "2004-04-02",
+   "type": "reassignment",
+   "title": "Assigned to ANSWER PRODUCTS, INC."
+  },
+  {
+   "date": "2004-04-12",
+   "type": "reassignment",
+   "title": "Assigned to GUARANTY BUSINESS CREDIT CORPORATION"
+  },
+  {
+   "date": "2010-03-29",
+   "type": "reassignment",
+   "title": "Assigned to ANSWER PRODUCTS, INC."
+  },
+  {
+   "date": "2010-03-29",
+   "type": "reassignment",
+   "title": "Assigned to HAYES BICYCLE GROUP, INC."
+  },
+  {
+   "date": "2010-03-29",
+   "type": "reassignment",
+   "title": "Assigned to HB BICYCLE COMPONENTS, LLC"
+  },
+  {
+   "date": "2010-03-29",
+   "type": "reassignment",
+   "title": "Assigned to HB SUSPENSION PRODUCTS, LLC"
+  },
+  {
+   "date": "2010-05-13",
+   "type": "reassignment",
+   "title": "Assigned to M&I MARSHALL & ILSLEY BANK"
+  },
+  {
+   "date": "2011-06-07",
+   "type": "reassignment",
+   "title": "Assigned to M&I MARSHALL & ILSLEY BANK"
+  },
+  {
+   "date": "2016-10-03",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "2020-05-19",
+   "type": "reassignment",
+   "title": "Assigned to TOWN BANK, N.A."
+  },
+  {
+   "date": "2020-09-03",
+   "type": "reassignment",
+   "title": "Assigned to HAYES BICYCLE GROUP, INC., HB POWERSPORTS GROUP, INC., HB PERFORMANCE SYSTEMS, INC."
+  },
+  {
+   "date": "2025-01-24",
+   "type": "reassignment",
+   "title": "Assigned to HAYES BICYCLE GROUP, INC., HB PERFORMANCE SYSTEMS, INC., HB POWERSPORTS GROUP INC."
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

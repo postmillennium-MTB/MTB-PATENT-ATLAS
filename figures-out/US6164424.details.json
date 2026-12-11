@@ -1,0 +1,582 @@
+{
+ "number": "US6164424",
+ "title": "Shock absorber with bypass damping",
+ "inventors": [
+  "Robert H. Girvin",
+  "Edward C. Jones, Jr."
+ ],
+ "assignee_original": [
+  "K2 Bike Inc",
+  "Arvinmeritor Technology, Llc.",
+  "Chung Shan Institute Of Science And Technology",
+  "Zdeb David T",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "GM Global Technology Operations LLC",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Darrell W. Voss",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Sram, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Zuma Innovation S.L.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Xiaohe Electric Technology (Tianjin) Co., Ltd.",
+  "Specialized Bicycle Components, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Robert E Kemelhor",
+  "Union Oil Co",
+  "Destech Labs Inc",
+  "Canadian Nat Railway Co",
+  "Nasa",
+  "John L Hagy",
+  "General Electric Company",
+  "Fox Jr Robert C",
+  "Kayaba Ind Co Ltd",
+  "Massachusetts Institute Of Technology",
+  "Nippon Soken, Inc.",
+  "Nihon Dempa Kogyo Co., Ltd.",
+  "Allen Dillis V",
+  "Atsugi Motor Parts, Limited",
+  "Nippondenso Co., Ltd.",
+  "Aisin Seiki",
+  "Acushnet Company",
+  "Nippondenso Co., Ltd.",
+  "Monroe Auto Equipment Company",
+  "Ohlins Racing Ab",
+  "Ford Motor Company",
+  "Component Sales & Consultants, Inc.",
+  "Richardson Technologies, Ltd.",
+  "Klein Bicycle Corporation",
+  "Manitou Mountain Bikes, Inc.",
+  "Kabushiki Kaisha Komatsu Seisakusho",
+  "Chen; Tsai-Lie",
+  "Ohlins Racing Ab",
+  "Carr; Donald W.",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Robert E Kemelhor",
+  "Union Oil Co",
+  "Destech Labs Inc",
+  "Canadian Nat Railway Co",
+  "Nasa",
+  "John L Hagy",
+  "General Electric Company",
+  "Fox Jr Robert C",
+  "Kayaba Ind Co Ltd",
+  "Massachusetts Institute Of Technology",
+  "Massachusetts Institute Of Technology",
+  "Nippon Soken, Inc.",
+  "Allen Dillis V",
+  "Nihon Dempa Kogyo Co., Ltd.",
+  "Ohlins Racing Ab",
+  "Ohlins Racing Ab",
+  "Atsugi Motor Parts, Limited",
+  "Nippondenso Co., Ltd.",
+  "Nippondenso Co., Ltd.",
+  "Aisin Seiki",
+  "Richardson Technologies, Ltd.",
+  "Monroe Auto Equipment Company",
+  "Acushnet Company",
+  "Kabushiki Kaisha Komatsu Seisakusho",
+  "Component Sales & Consultants, Inc.",
+  "Component Sales & Consultants, Inc.",
+  "Klein Bicycle Corporation",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Ford Motor Company",
+  "Manitou Mountain Bikes, Inc.",
+  "Manitou Mountain Bikes, Inc.",
+  "Chen; Tsai-Lie",
+  "Carr; Donald W.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Arvinmeritor Technology, Llc.",
+  "Chung Shan Institute Of Science And Technology",
+  "Nissan Technical Center North America, Inc.",
+  "Zdeb David T",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Darrell W. Voss",
+  "GM Global Technology Operations LLC",
+  "GM Global Technology Operations LLC",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Trvstper, Inc.",
+  "Zuma Innovation S.L.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Sram, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Xiaohe Electric Technology (Tianjin) Co., Ltd."
+ ],
+ "assignee_current": [
+  "K2 Corp",
+  "K2 Bike Inc"
+ ],
+ "application": "US08/891,528",
+ "priority_date": "1997-05-15",
+ "filing_date": "1997-07-11",
+ "publication_date": "2000-12-26",
+ "grant_date": "2000-12-26",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2017-05-15",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A shock absorber for a vehicle includes a fluid-filled cylinder having a closed end, a shaft extending partially into the cylinder, a valve attached to the first end of the shaft, and a power supply. The valve includes a valve piston and a bender. The valve piston includes at least one orifice extending therethrough. The bender is seated adjacent the orifice in the piston. The bender includes a piezoelectric material embedded therein. The piezoelectric material includes sides with conductive material disposed thereon. The power supply is attached to the conductive material across the piezoelectric material in the bender to apply a voltage across the piezoelectric material to change the stiffness of the bender. A sensor is also included for monitoring the displacement and velocity of the piston within the fluid-filled cylinder. The biasing force on the bender is changed on sensor readings according to predetermined logic sequence. In another embodiment, a dampener is provided that allows fluid bypass outside of the main fluid reservoir through a channel that leads to a valve. The valve is preferably controlled by a piezoelectric bender outside the reservoir. In various embodiments, ",
+ "family": [
+  "US6164424A"
+ ],
+ "cites": [
+  {
+   "pn": "US3059915A",
+   "title": "Unitary fluid magnetic spring, shock and lockout device"
+  },
+  {
+   "pn": "US3240295A",
+   "title": "Motion damping device"
+  },
+  {
+   "pn": "US3376031A",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US3614615A",
+   "title": "Railway vehicle speed indication system"
+  },
+  {
+   "pn": "US3874635A",
+   "title": "Ultrasonically bonded valve assembly"
+  },
+  {
+   "pn": "US3894437A",
+   "title": "Method of and means for dynamic gait analysis"
+  },
+  {
+   "pn": "US4045738A",
+   "title": "Variable reluctance speed sensor of integral construction utilizing a shielded high coercive force rare earth magnet positioned directly adjacent the sensing rotating element"
+  },
+  {
+   "pn": "US4132395A",
+   "title": "Shock absorber with improved extension damping"
+  },
+  {
+   "pn": "JPS6113041A",
+   "title": "Damping-force adjusting structure of hydraulic buffer"
+  },
+  {
+   "pn": "US4565940A",
+   "title": "Method and apparatus using a piezoelectric film for active control of vibrations"
+  },
+  {
+   "pn": "US4729459A",
+   "title": "Adjustable damping force type shock absorber"
+  },
+  {
+   "pn": "US4894577A",
+   "title": "Piezoelectric vibrator wherein the relative vibration level of unnecessary vibrations is damped, and method of damping the relative vibration level of unnecessary vibrations of the piezoelectric vibrator"
+  },
+  {
+   "pn": "US4940236A",
+   "title": "Computer golf club"
+  },
+  {
+   "pn": "US4961483A",
+   "title": "Variable damping characteristics shock absorber with feature of generation of piston stroke direction indicative signal"
+  },
+  {
+   "pn": "US5013955A",
+   "title": "Drive system of actuator having piezoelectric device for use in motor vehicle"
+  },
+  {
+   "pn": "DE4109180A1",
+   "title": "Shock-absorber with variable damping for motor vehicle - employs voltage-dependent deformation of piezoelectric discs coupled by variable-ratio lever to fluid channel"
+  },
+  {
+   "pn": "US5054785A",
+   "title": "Game ball support device and piezoelectric ball motion detector"
+  },
+  {
+   "pn": "US5097171A",
+   "title": "Piezo-actuator shock absorber damping force controlling system having abnormality detection function"
+  },
+  {
+   "pn": "US5154263A",
+   "title": "Method and apparatus for controlling the flow of damping fluid through a piston"
+  },
+  {
+   "pn": "US5201388A",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US5267589A",
+   "title": "Piezoelectric pressure control valve"
+  },
+  {
+   "pn": "US5278496A",
+   "title": "High output and environmentally impervious variable reluctance sensor"
+  },
+  {
+   "pn": "US5332068A",
+   "title": "Self contained automatic terrain condition adjusting shock absorber"
+  },
+  {
+   "pn": "US5405159A",
+   "title": "High efficiency bicycle suspension"
+  },
+  {
+   "pn": "US5445401A",
+   "title": "Suspension fork for bicycles"
+  },
+  {
+   "pn": "US5450009A",
+   "title": "Magnetic sensor and structure of its mounting"
+  },
+  {
+   "pn": "US5449189A",
+   "title": "Delayed-return suspension fork for a bicycle"
+  },
+  {
+   "pn": "US5454452A",
+   "title": "Absorber arrangement"
+  },
+  {
+   "pn": "US5590908A",
+   "title": "Sports board having a pressure sensitive panel responsive to contact between the sports board and a surface being ridden"
+  },
+  {
+   "pn": "US5593007A",
+   "title": "Shock absorber with third fluid chamber"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6883650B2",
+   "title": "Adjustable shock absorber"
+  },
+  {
+   "pn": "US6986521B1",
+   "title": "Vibration suppressed bicycle structure"
+  },
+  {
+   "pn": "US20080000738A1",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US20080007027A1",
+   "title": "Bicycle damping enhancement system"
+  },
+  {
+   "pn": "US20090001684A1",
+   "title": "Bicycle suspension assembly"
+  },
+  {
+   "pn": "US20090277732A1",
+   "title": "Bicycle damper"
+  },
+  {
+   "pn": "US20090277736A1",
+   "title": "Bicycle damper"
+  },
+  {
+   "pn": "US8960389B2",
+   "title": "Bicycle shock absorber with slidable inertia mass"
+  },
+  {
+   "pn": "US20170159742A1",
+   "title": "Variable damping system using a piezoelectric device"
+  },
+  {
+   "pn": "US10196106B1",
+   "title": "Suspension assembly for a cycle"
+  },
+  {
+   "pn": "US10300979B2",
+   "title": "Suspension assembly for a bicycle"
+  },
+  {
+   "pn": "US10308312B2",
+   "title": "Suspension assembly for a cycle"
+  },
+  {
+   "pn": "US10351206B2",
+   "title": "Vehicle terrain-tracking systems"
+  },
+  {
+   "pn": "USD859125S1",
+   "title": "Cycle suspension rebound knob"
+  },
+  {
+   "pn": "USD860061S1",
+   "title": "Cycle suspension assembly"
+  },
+  {
+   "pn": "USD860062S1",
+   "title": "Cycle suspension assembly"
+  },
+  {
+   "pn": "USD861542S1",
+   "title": "Cycle suspension assembly"
+  },
+  {
+   "pn": "US10518839B2",
+   "title": "Inline shock absorber with coil spring for a cycle wheel suspension assembly"
+  },
+  {
+   "pn": "US10518836B2",
+   "title": "Suspension assembly for a cycle"
+  },
+  {
+   "pn": "US10526039B2",
+   "title": "Suspension assembly for a cycle"
+  },
+  {
+   "pn": "US10526040B2",
+   "title": "Inline shock absorber with gas spring for a cycle wheel suspension assembly"
+  },
+  {
+   "pn": "US10549812B2",
+   "title": "Inline shock absorber with gas spring for a cycle wheel suspension assembly"
+  },
+  {
+   "pn": "US10549813B2",
+   "title": "Inline shock absorber with coil spring for a cycle wheel suspension assembly"
+  },
+  {
+   "pn": "USD880369S1",
+   "title": "Cycle suspension assembly"
+  },
+  {
+   "pn": "USD880372S1",
+   "title": "Cycle suspension assembly"
+  },
+  {
+   "pn": "USD880371S1",
+   "title": "Cycle suspension assembly"
+  },
+  {
+   "pn": "USD880370S1",
+   "title": "Cycle suspension assembly"
+  },
+  {
+   "pn": "US11040754B2",
+   "title": "Dampers for bicycle suspension components"
+  },
+  {
+   "pn": "US11084552B2",
+   "title": "Simplified gas spring setup for a trailing link cycle wheel suspension"
+  },
+  {
+   "pn": "US11208172B2",
+   "title": "Suspension pivot assemblies having a retention feature"
+  },
+  {
+   "pn": "US11230346B2",
+   "title": "Cycle wheel suspension assembly having gas pistons with unequal gas piston areas"
+  },
+  {
+   "pn": "US11230347B2",
+   "title": "Cycle wheel suspension assembly having gas pistons with unequal gas piston areas"
+  },
+  {
+   "pn": "US11230348B2",
+   "title": "Trailing link cycle wheel suspension assembly having gas pistons with unequal gas piston areas"
+  },
+  {
+   "pn": "US11273887B2",
+   "title": "Cycle suspension with travel indicator"
+  },
+  {
+   "pn": "US11312445B2",
+   "title": "Coupled suspension system for bicycles"
+  },
+  {
+   "pn": "US11345432B2",
+   "title": "Suspension assembly for a cycle having a fork arm with dual opposing tapers"
+  },
+  {
+   "pn": "US11524744B2",
+   "title": "Cycle suspension with rotation sensor"
+  },
+  {
+   "pn": "US11945539B2",
+   "title": "Dual sided suspension assembly for a cycle wheel"
+  },
+  {
+   "pn": "US20240227969A1",
+   "title": "Bicycle frame with vibration isolation"
+  },
+  {
+   "pn": "USD1064933S1",
+   "title": "Electric bicycle"
+  },
+  {
+   "pn": "US12319381B2",
+   "title": "Trailing link cycle wheel suspension assembly having gas pistons with unequal gas piston areas"
+  },
+  {
+   "pn": "US12565274B2",
+   "title": "Bicycle seat with vibration isolation"
+  },
+  {
+   "pn": "US12715531B2",
+   "title": "Bicycle saddle with spring-based vibration isolation"
+  }
+ ],
+ "events": [
+  {
+   "date": "1997-05-15",
+   "type": "external-priority",
+   "title": "Priority claimed from US08/857,125"
+  },
+  {
+   "date": "1997-07-11",
+   "type": "filed",
+   "title": "Application filed by K2 Bike Inc"
+  },
+  {
+   "date": "1997-07-11",
+   "type": "priority",
+   "title": "Priority to US08/891,528"
+  },
+  {
+   "date": "1997-11-14",
+   "type": "priority",
+   "title": "Priority to US08/970,820"
+  },
+  {
+   "date": "1997-12-19",
+   "type": "reassignment",
+   "title": "Assigned to K-2 CORPORATION"
+  },
+  {
+   "date": "1998-05-15",
+   "type": "priority",
+   "title": "Priority to DE69833372T"
+  },
+  {
+   "date": "1998-05-15",
+   "type": "priority",
+   "title": "Priority to AU75774/98A"
+  },
+  {
+   "date": "1998-05-15",
+   "type": "priority",
+   "title": "Priority to PCT/US1998/010129"
+  },
+  {
+   "date": "1998-05-15",
+   "type": "priority",
+   "title": "Priority to EP98923488A"
+  },
+  {
+   "date": "1998-09-09",
+   "type": "priority",
+   "title": "Priority to US09/152,137"
+  },
+  {
+   "date": "2000-12-26",
+   "type": "publication",
+   "title": "Publication of US6164424A"
+  },
+  {
+   "date": "2000-12-26",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2017-05-15",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "2017-07-14",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION, AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

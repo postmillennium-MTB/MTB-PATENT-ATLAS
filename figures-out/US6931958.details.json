@@ -1,0 +1,312 @@
+{
+ "number": "US6931958",
+ "title": "Apparatus for controlling first and second bicycle transmissions",
+ "inventors": [
+  "Kazuhiro Takeda"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Sram, Llc",
+  "Crown Equipment Corporation",
+  "Crown Equipment Corporation",
+  "Crown Equipment Corporation",
+  "Sram, Llc",
+  "Campagnolo S.R.L.",
+  "Hazem Nihad Hamed",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Sram Deutschland Gmbh",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Giant Mfg Co Ltd",
+  "이창용",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "J D Components Co Ltd",
+  "Campagnolo Srl",
+  "株式会社シマノ",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Cnh Industrial Canada, Ltd.",
+  "Shimano Inc.",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "Autra-Bike Co., Inc.",
+  "Colbert Ralph G",
+  "Spencer; Marc D.",
+  "Autra-Bike Co., Inc.",
+  "Browning Automatic Transmission",
+  "Ethington; Russell A.",
+  "Jeco Co Ltd",
+  "株式会社シマノ",
+  "Autra-Bike Co., Inc.",
+  "Colbert Ralph G",
+  "Spencer; Marc D.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Crown Equipment Corporation",
+  "Crown Equipment Corporation",
+  "Crown Equipment Corporation",
+  "Crown Equipment Company",
+  "Crown Equipment Corporation",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Campagnolo S.R.L.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Hazem Nihad Hamed"
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US10/227,108",
+ "priority_date": "2002-08-23",
+ "filing_date": "2002-08-23",
+ "publication_date": "2005-08-23",
+ "grant_date": "2005-08-23",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2022-08-23",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A transmission control unit that generates transmission commands for controlling the operation of the first transmission and the second transmission. The transmission control unit includes an inhibiting unit for inhibiting a second operation of the first transmission after a first operation of the first transmission.",
+ "family": [
+  "CN1328112C",
+  "CN1485245A",
+  "DE60319474D1",
+  "DE60319474T2",
+  "EP1391376A2",
+  "EP1391376A3",
+  "EP1391376B1",
+  "TW200415319A",
+  "TWI235216B",
+  "US20040035233A1",
+  "US6931958B2"
+ ],
+ "cites": [
+  {
+   "pn": "US4850939A",
+   "title": "Variable diameter sprocket assembly"
+  },
+  {
+   "pn": "US5213548A",
+   "title": "Gear shifting system for derailleur equipped bicycle"
+  },
+  {
+   "pn": "US6047230A",
+   "title": "Automatic bicycle transmission"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20040166972A1",
+   "title": "Bicycle shift control apparatus that prevents undesirable chain angles"
+  },
+  {
+   "pn": "US20050075774A1",
+   "title": "Bicycle shift control apparatus that cancels a tentative shift"
+  },
+  {
+   "pn": "US20050187051A1",
+   "title": "Apparatus for fine tuning a bicycle derailleur position"
+  },
+  {
+   "pn": "US20130061705A1",
+   "title": "Bicycles with electronic shifting systems and methods"
+  },
+  {
+   "pn": "US8694194B2",
+   "title": "Vehicular navigation control interface"
+  },
+  {
+   "pn": "US8718860B2",
+   "title": "Vehicle control limits"
+  },
+  {
+   "pn": "US9778656B2",
+   "title": "Multimode vehicular navigation control"
+  },
+  {
+   "pn": "US9944350B2",
+   "title": "Chain guide sensor and methods of controling a bicycle"
+  },
+  {
+   "pn": "US10450024B2",
+   "title": "Bicycle control lever and method for manufacturing it"
+  },
+  {
+   "pn": "US10640171B2",
+   "title": "Automatic bicycle shifter and user interface"
+  },
+  {
+   "pn": "US11021204B2",
+   "title": "Seat post"
+  },
+  {
+   "pn": "US11413924B2",
+   "title": "Methods and apparatus for selective spring pre-load adjustment"
+  },
+  {
+   "pn": "US11619278B2",
+   "title": "Methods and apparatus for suspension adjustment"
+  },
+  {
+   "pn": "US20230348019A1",
+   "title": "Electromechanical derailleur"
+  },
+  {
+   "pn": "US11866120B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US11866110B2",
+   "title": "Lever assembly for positive lock adjustable seat post"
+  },
+  {
+   "pn": "US11890908B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US11976706B2",
+   "title": "Remotely operated bypass for a suspension damper"
+  },
+  {
+   "pn": "US12005755B2",
+   "title": "Methods and apparatus for controlling a fluid damper"
+  },
+  {
+   "pn": "US12038062B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US12044286B2",
+   "title": "Compression isolator for a suspension damper"
+  },
+  {
+   "pn": "US12091122B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US12491961B2",
+   "title": "Seat post"
+  },
+  {
+   "pn": "US12504053B2",
+   "title": "Position sensitive suspension damping with an active valve"
+  },
+  {
+   "pn": "US12539729B2",
+   "title": "Methods and apparatus for suspension set up"
+  }
+ ],
+ "events": [
+  {
+   "date": "2002-08-23",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2002-08-23",
+   "type": "priority",
+   "title": "Priority to US10/227,108"
+  },
+  {
+   "date": "2002-08-23",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO, INC."
+  },
+  {
+   "date": "2003-08-19",
+   "type": "priority",
+   "title": "Priority to TW092122761A"
+  },
+  {
+   "date": "2003-08-21",
+   "type": "priority",
+   "title": "Priority to EP03019020A"
+  },
+  {
+   "date": "2003-08-21",
+   "type": "priority",
+   "title": "Priority to DE60319474T"
+  },
+  {
+   "date": "2003-08-22",
+   "type": "priority",
+   "title": "Priority to CNB031546641A"
+  },
+  {
+   "date": "2004-02-26",
+   "type": "publication",
+   "title": "Publication of US20040035233A1"
+  },
+  {
+   "date": "2005-08-23",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2005-08-23",
+   "type": "publication",
+   "title": "Publication of US6931958B2"
+  },
+  {
+   "date": "2022-08-23",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+patent: US7207912
+source: https://patentimages.storage.googleapis.com/f9/38/16/3f04bd7a292b43/US7207912.pdf
+pages: 23
+per-page extracted text length: {1: 2662, 2: 58, 3: 58, 4: 64, 5: 70, 6: 84, 7: 106, 8: 89, 9: 89, 10: 92, 11: 92, 12: 183, 13: 796, 14: 671, 15: 6730, 16: 7587, 17: 7663, 18: 7555, 19: 7613, 20: 7835, 21: 7492, 22: 7631, 23: 3261}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+USOO7207912B2
+
+(12) United States Patent
+Takeda et al.
+
+(10) Patent No.:
+
+US 7,207,912 B2
+
+(45) Date of Patent:
+
+(54) BICYCLE SHIFT CONTROL APPARATUS
+
+5,261,858 A
+
+Apr. 24, 2007
+
+11/1993 Browning
+
+THAT PREVENTS UNDESRABLE CHAN
+
+5,356,348 A * 10/1994 Bellio et al. .................. 474,70
+
+ANGLES
+
+5.483,137 A * 1/1996 Fey et al. ................... 3.18/560
+5,577,969 A
+11/1996 Watarai
+aaa
+5,865,454 A
+2/1999 Campagnolo
+6,007,441 A * 12/1999 Tysver ......................... 474,70
+
+(75) Inventors: Kazuhiro Takeda, Sakai (JP); Tadashi
+Ichida, Ikoma (JP)
+(73) Assignee: Shimano, Inc., Sakai, Osaka (JP)
+
+(*) Notice:
+
+Subject to any disclaimer, the term of this
+patent is extended or adjusted under 35
+
+4/2002 Horiuchi ..................... 280,260
+9/2002 Horiuchi ..................... 280,260
+
+6,467,786 B2 10/2002 Horiuchi ..................... 280,260
+6,634,971 B2 * 10/2003 Campagnolo ................ 474.78
+
+U.S.C. 154(b) by 652 days.
+
+... 474,78
+6,722,220 B2 * 4/2004 Takeda ..........
+6,931,958 B2* 8/2005 Takeda ........................ 474,70
+
+(21) Appl. No.: 10/708,169
+(22) Filed:
+
+6,367,833 B1
+6,454,288 B1
+
+Feb. 12, 2004
+
+(65)
+
+Prior Publication Data
+
+US 2004/0166972 A1 Aug. 26, 2004
+(30)
+Foreign Application Priority Data
+Feb. 25, 2003 (JP) ............................. 2003-0474O7
+(51) Int. Cl.
+FI6H 63/08
+
+(2006.01)
+
+B62M II/00
+B62M I/02
+
+(2006.01)
+(2006.01)
+
+(52) U.S. Cl. ............................ 474/78; 474/80; 474/81;
+474/87: 280/260
+(58) Field of Classification Search ............ 474/69 71,
+474/78–82, 87: 280/236-238, 259-261;
+318/560-646; 74/335, 336 R. 701/51-57,
+701/62, 66
+See application file for complete search history.
+(56)
+
+References Cited
+
+* cited by examiner
+Primary Examiner Marcus Charles
+(74) Attorney, Agent, or Firm—James A. Deland
+(57)
+
+ABSTRACT
+
+A shift control apparatus is provided for a bicycle having a
+plurality of front sprockets and a plurality of rear sprockets,
+wherein a front derailleur shifts a chain among the plurality
+of front sprockets and a rear derailleur shifts the chain
+among the plurality of rear sprockets. The apparatus com
+prises a shift unit that provides signals for shifting the front
+derailleur and the rear derailleur; and a prohibiting unit
+operatively coupled to the shift unit and providing signals so
+that the chain is prohibited from engaging at least one of i)
+a laterally innermost front sprocket in combination with a
+laterally outermost rear sprocket, and ii) a laterally outer
+most front sprocket in combination with a laterally inner
+most rear sprocket.
+
+U.S. PATENT DOCUMENTS
+
+5,213,548 A *
+
+5/1993 Colbert et al. ................ 474.71
+
+24 Claims, 13 Drawing Sheets
+
+

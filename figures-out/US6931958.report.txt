@@ -1,0 +1,171 @@
+patent: US6931958
+source: https://patentimages.storage.googleapis.com/e6/d2/f8/2e64a2b02645e2/US6931958.pdf
+pages: 13
+per-page extracted text length: {1: 1795, 2: 66, 3: 452, 4: 131, 5: 166, 6: 6812, 7: 7128, 8: 4875, 9: 7624, 10: 6695, 11: 7015, 12: 7543, 13: 1134}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+USOO6931958B2
+
+(12) United States Patent
+
+(10) Patent No.:
+
+Takeda
+
+US 6,931,958 B2
+
+(45) Date of Patent:
+
+(54) APPARATUS FOR CONTROLLING FIRST
+
+(56)
+
+Aug. 23, 2005
+
+References Cited
+
+AND SECOND BICYCLE TRANSMISSIONS
+
+U.S. PATENT DOCUMENTS
+
+(75) Inventor: Kazuhiro Takeda, Sakai (JP)
+(73) Assignee: Shimaro, Inc., Sakai (JP)
+(*) Notice: Subject to any disclaimer, the term of this
+patent is extended or adjusted under 35
+
+U.S.C. 154(b) by 0 days.
+
+4,850,939 A * 7/1989 Chilcote et al. .............. 474/49
+5,213,548 A * 5/1993 Colbert et al. ................ 474/71
+
+6,047.230 A * 4/2000 Spencer et al. ............... 701/57
+
+* cited by examiner
+Primary Examiner Tisha Lewis
+
+(74) Attorney, Agent, or Firm-James A. Deland
+(21) Appl. No.: 10/227,108
+(22) Filed:
+Aug. 23, 2002
+(65)
+
+(57)
+
+ABSTRACT
+
+A transmission control unit that generates transmission
+commands for controlling the operation of the first trans
+
+Prior Publication Data
+
+mission and the Second transmission. The transmission
+
+US 2004/0035233 A1 Feb. 26, 2004
+
+control unit includes an inhibiting unit for inhibiting a
+
+(51) Int. Cl." .......................... F16H59/00;
+700; G06F 17/00
+(52) U.S. Cl. .......................... 74/336 R. 474/70, 701/52
+
+Second p
+operation of the first transmission after a first p
+opera
+
+tion of the first transmission.
+
+(58) Field of Search ....................... 477/97, 15; 74/335,
+74/336 R; 474/58; 701/52, 62, 66
+
+51 Claims, 4 Drawing Sheets
+
+110
+CHER
+
+88
+FRON
+87- position
+SENSOR
+
+108
+
+REAR
+position
+SENSOR
+
+96
+
+98
+
+92
+
+g1
+
+INPUS
+
+CRANK
+SPEED
+SN
+sis
+SENSOR
+
+109
+
+106
+
+105112
+
+90
+
+103
+
+---98A
+
+NHETING
+
+102
+
+AUTOMATIC
+
+NT
+
+SHEFCON ROUNT
+
+98B
+- -- -111
+
+107
+
+84f
+70
+
+- a- - -
+
+----
+
+93
+
+78
+FRONT
+RR
+DERAEUR
+
+FRONT
+
+ERALLER
+
+74
+
+86
+
+REAR
+ERAEUR
+
+MOOR
+
+- - - - - - - - - - - ---
+
+REAR
+ERAER
+
+

@@ -1,0 +1,347 @@
+{
+ "number": "US7207912",
+ "title": "Bicycle shift control apparatus that prevents undesirable chain angles",
+ "inventors": [
+  "Kazuhiro Takeda",
+  "Tadashi Ichida"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Shimano, Inc.",
+  "Gichun Kim",
+  "Shimano Inc.",
+  "Lee Chang-Yong",
+  "Brandon Rodgers",
+  "Th Industries Co., Ltd.",
+  "Sram, Llc",
+  "Hazem Nihad Hamed",
+  "Tien Hsin Industries Co., Ltd.",
+  "Fox Factory, Inc.",
+  "Brandon Rodgers",
+  "Fox Factory, Inc.",
+  "美商速聯有限責任公司",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Mitsuboshi Belting Ltd",
+  "Sram, Llc",
+  "Campagnolo Srl",
+  "株式会社シマノ",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "Sram Deutschland Gmbh",
+  "Colbert Ralph G",
+  "Browning Automatic Transmission",
+  "E.B.T., Inc.",
+  "Fichtel & Sachs Ag",
+  "Shimano, Inc.",
+  "Campagnolo S.R.L.",
+  "Oliver Design Corp.",
+  "Shimano, Inc.",
+  "Campagnolo Srl",
+  "Shimano, Inc.",
+  "Shimaro, Inc.",
+  "Becoat Billie J",
+  "Escobedo; Francisco",
+  "Shimano Inc., Sakai",
+  "Clements; Thomas M.",
+  "株式会社シマノ",
+  "Tadashi Ichida",
+  "E.B.T., Inc.",
+  "Colbert Ralph G",
+  "Fichtel & Sachs Ag",
+  "Browning Automatic Transmission",
+  "Shimano, Inc.",
+  "Campagnolo S.R.L.",
+  "Oliver Design Corp.",
+  "Campagnolo Srl",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimaro, Inc.",
+  "Gichun Kim",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Lee Chang-Yong",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Th Industries Co., Ltd.",
+  "Brandon Rodgers",
+  "Brandon Rodgers",
+  "美商速聯有限責任公司",
+  "美商速聯有限責任公司",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Brandon Rodgers",
+  "Hazem Nihad Hamed",
+  "Tien Hsin Industries Co., Ltd.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Tien Hsin Industries Co., Ltd."
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US10/708,169",
+ "priority_date": "2003-02-25",
+ "filing_date": "2004-02-12",
+ "publication_date": "2007-04-24",
+ "grant_date": "2007-04-24",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2025-11-25",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A shift control apparatus is provided for a bicycle having a plurality of front sprockets and a plurality of rear sprockets, wherein a front derailleur shifts a chain among the plurality of front sprockets and a rear derailleur shifts the chain among the plurality of rear sprockets. The apparatus comprises a shift unit that provides signals for shifting the front derailleur and the rear derailleur; and a prohibiting unit operatively coupled to the shift unit and providing signals so that the chain is prohibited from engaging at least one of i) a laterally innermost front sprocket in combination with a laterally outermost rear sprocket, and ii) a laterally outermost front sprocket in combination with a laterally innermost rear sprocket.",
+ "family": [
+  "CN100337878C",
+  "CN1524763A",
+  "DE602004026655D1",
+  "EP1452439A2",
+  "EP1452439A3",
+  "EP1452439B1",
+  "JP2004255951A",
+  "JP3770394B2",
+  "TW200418687A",
+  "US20040166972A1",
+  "US7207912B2",
+  "USRE43562E1"
+ ],
+ "cites": [
+  {
+   "pn": "US5213548A",
+   "title": "Gear shifting system for derailleur equipped bicycle"
+  },
+  {
+   "pn": "US5261858A",
+   "title": "Method and system for computer-controlled bicycle gear shifting"
+  },
+  {
+   "pn": "US5356348A",
+   "title": "Electronic transmission control system for a bicycle or the like"
+  },
+  {
+   "pn": "US5483137A",
+   "title": "Control device"
+  },
+  {
+   "pn": "US5577969A",
+   "title": "Shifting apparatus for operating front and rear derailleurs with a single manual level"
+  },
+  {
+   "pn": "US5865454A",
+   "title": "Electronically controlled speed change device for bicycles"
+  },
+  {
+   "pn": "US6007441A",
+   "title": "Automatic gear shifting mechanism for multi-speed manually powered vehicles"
+  },
+  {
+   "pn": "US6367833B1",
+   "title": "Automatic shifting control device for a bicycle"
+  },
+  {
+   "pn": "US6634971B2",
+   "title": "Process for controlling gear shifting in a cycle, and corresponding system and components"
+  },
+  {
+   "pn": "US6722220B2",
+   "title": "Override control for a bicycle transmission"
+  },
+  {
+   "pn": "US6931958B2",
+   "title": "Apparatus for controlling first and second bicycle transmissions"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20070296176A1",
+   "title": "Bicycle shift control device that responds to a manually operated switch"
+  },
+  {
+   "pn": "US20090098964A1",
+   "title": "Transmission of bicycle"
+  },
+  {
+   "pn": "US20090127819A1",
+   "title": "Bicycle electric cable tensioning assembly"
+  },
+  {
+   "pn": "US20120283057A1",
+   "title": "Automatic transmission for a bicycle"
+  },
+  {
+   "pn": "US20180127058A1",
+   "title": "Wireless sprocket shifting control system"
+  },
+  {
+   "pn": "US10252772B2",
+   "title": "Electronic shifting device and bicycle using the same"
+  },
+  {
+   "pn": "US10370061B2",
+   "title": "Bicycle control device and system"
+  },
+  {
+   "pn": "US10640171B2",
+   "title": "Automatic bicycle shifter and user interface"
+  },
+  {
+   "pn": "US20210129939A1",
+   "title": "Rear deraileur of bicycle"
+  },
+  {
+   "pn": "US11021204B2",
+   "title": "Seat post"
+  },
+  {
+   "pn": "US11110993B2",
+   "title": "Damping device adapted for integration within a gearshifting system"
+  },
+  {
+   "pn": "US11413924B2",
+   "title": "Methods and apparatus for selective spring pre-load adjustment"
+  },
+  {
+   "pn": "TWI794826B",
+   "title": "Bicycle electrical control device and system, and related non-transitory computer readable medium and method of operation"
+  },
+  {
+   "pn": "US11619278B2",
+   "title": "Methods and apparatus for suspension adjustment"
+  },
+  {
+   "pn": "US11866110B2",
+   "title": "Lever assembly for positive lock adjustable seat post"
+  },
+  {
+   "pn": "US11866120B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US11890908B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US11976706B2",
+   "title": "Remotely operated bypass for a suspension damper"
+  },
+  {
+   "pn": "US20240182131A1",
+   "title": "Seat post"
+  },
+  {
+   "pn": "US12005755B2",
+   "title": "Methods and apparatus for controlling a fluid damper"
+  },
+  {
+   "pn": "US12038062B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US12044286B2",
+   "title": "Compression isolator for a suspension damper"
+  },
+  {
+   "pn": "US12091122B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US12504053B2",
+   "title": "Position sensitive suspension damping with an active valve"
+  },
+  {
+   "pn": "US12539729B2",
+   "title": "Methods and apparatus for suspension set up"
+  }
+ ],
+ "events": [
+  {
+   "date": "2004-02-12",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2004-02-12",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO, INC."
+  },
+  {
+   "date": "2004-02-12",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO, INC."
+  },
+  {
+   "date": "2004-08-26",
+   "type": "publication",
+   "title": "Publication of US20040166972A1"
+  },
+  {
+   "date": "2007-04-24",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2007-04-24",
+   "type": "publication",
+   "title": "Publication of US7207912B2"
+  },
+  {
+   "date": "2008-07-18",
+   "type": "priority",
+   "title": "Priority to US12/175,461"
+  },
+  {
+   "date": "2025-11-25",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

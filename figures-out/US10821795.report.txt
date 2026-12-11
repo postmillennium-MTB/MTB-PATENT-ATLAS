@@ -1,0 +1,172 @@
+patent: US10821795
+source: https://patentimages.storage.googleapis.com/2e/55/79/d3ae9d5b572a45/US10821795.pdf
+pages: 76
+per-page extracted text length: {1: 3479, 2: 5262, 3: 5017, 4: 5161, 5: 5310, 6: 5664, 7: 5645, 8: 1039, 9: 352, 10: 122, 11: 426, 12: 882, 13: 179, 14: 873, 15: 683, 16: 845, 17: 1617, 18: 729, 19: 606, 20: 190, 21: 779, 22: 1853, 23: 700, 24: 1469, 25: 450, 26: 1317, 27: 455, 28: 1314, 29: 280, 30: 1392, 31: 493, 32: 1083, 33: 319, 34: 1193, 35: 288, 36: 440, 37: 291, 38: 99, 39: 163, 40: 140, 41: 182, 42: 200, 43: 88, 44: 204, 45: 197, 46: 328, 47: 143, 48: 223, 49: 84, 50: 6774, 51: 6337, 52: 7732, 53: 7540, 54: 7727, 55: 7779, 56: 7819, 57: 7387, 58: 7793, 59: 7438, 60: 7669, 61: 7688, 62: 7196, 63: 7670, 64: 7626, 65: 6826, 66: 7544, 67: 7543, 68: 7430, 69: 7635, 70: 7017, 71: 6304, 72: 6927, 73: 7301, 74: 7309, 75: 7365, 76: 1836}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+USO10821795B2
+
+( 12) United States Patent
+
+( 10 ) Patent No.: US 10,821,795 B2
+(45 ) Date of Patent :
+Nov. 3 , 2020
+
+Ericksen et al .
+( 54 ) METHOD AND APPARATUS FOR AN
+ADJUSTABLE DAMPER
+
+( 58 ) Field of Classification Search
+CPC
+
+B60G 17/016 ; B60G 17/015 ; B60G 17/08 ;
+B60G 17/018 ; B60G 2500/10 ;
+( Continued )
+
+( 71 ) Applicant: Fox Factory , Inc. , Scotts Valley, CA
+(US )
+
+( 56 )
+
+( 72 ) Inventors : Everet Owen Ericksen , Santa Cruz,
+CA (US ); Christopher Paul Cox ,
+Capitola , CA ( US ) ; Philip Tsiaras,
+Scotts Valley, CA (US ) ; Mark Larson ,
+Santa Cruz, CA (US ); Mario Galasso ,
+Sandy Hook , CT (US ); Matt McLellan ,
+Fremont, CA (US )
+
+( 73 ) Assignee : Fox Factory, Inc. , Braselton , GA (US )
+Subject to any disclaimer, the term of this
+patent is extended or adjusted under 35
+U.S.C. 154 ( b ) by 28 days.
+( 21 ) Appl. No .: 16 /051,302
+
+References Cited
+U.S. PATENT DOCUMENTS
+9/1890 Dunlop
+435,995 A
+
+1,492,731 A
+
+( Continued )
+FOREIGN PATENT DOCUMENTS
+DE
+DE
+
+3613386 A1
+3532292 A1
+
+( * ) Notice:
+
+(22) Filed :
+
+Nov. 29 , 2018
+Related U.S. Application Data
+
+(2006.01 )
+(2006.01 )
+
+( Continued )
+CPC
+
+U.S. Appl. No. 61 / 175,422 , filed May 4 , 2009 , Mario Galasso et al . ,
+
+( 57 )
+
+( 60 ) Division of application No. 15 /275,078 , filed on Sep.
+23 , 2016 , now Pat. No. 10,040,329 , which is a
+( Continued )
+(51 ) Int. Ci.
+(52) U.S. Cl.
+
+OTHER PUBLICATIONS
+
+Primary Examiner - Yuen Wong
+
+Prior Publication Data
+
+B60G 17/016
+
+(Continued )
+
+(Continued )
+
+US 2018/0339566 A1
+
+F16F 9/512
+
+10/1986
+3/1987
+
+17 Pages.
+
+Jul . 31 , 2018
+
+(65 )
+
+5/1924 Kerr
+
+B60G 17/016 (2013.01 ) ; B60G 17/015
+
+(2013.01 ) ; B60G 17/018 ( 2013.01 ) ;
+(Continued )
+
+ABSTRACT
+
+A method for controlling vehicle motion is described . The
+method includes accessing a set of control signals including
+a measured vehicle speed value associated with a movement
+
+of a vehicle. A control signal associated with user - induced
+input is also accessed . The method compares the measured
+vehicle speed value with a predetermined vehicle speed
+threshold value to achieve a speed value threshold approach
+status, and then compares the set of values to achieve a
+user - induced input threshold value approach status. The
+method monitors a state of a valve within the vehicle
+suspension damper, and determines a control mode for the
+vehicle suspension damper. The method also regulates
+damping forces within the vehicle suspension damper.
+1 Claim , 41 Drawing Sheets
+
+1550
+1555
+
+ACCESS A SET OF CONTROL SIGNALS , WHEREIN AT LEAST A FIRST
+CONTROL SIGNAL OF THE SET OF CONTROL SIGNALS INCLUDES A
+
+MEASURED ACCELERATION VALUE ASSOCIATED WITH A MOVEMENT OF
+A VEHICLE COMPONENT OF A VEHICLE , WHEREIN THE VEHICLE
+COMPONENT IS COUPLED WITH A FRAME OF THE VEHICLE VIA AT
+LEAST ONE VEHICLE SUSPENSION DAMPER
+
+1560
+
+ACCESS A SET OF FREEFALL ACCELERATION THRESHOLD VALUES
+1565
+COMPARE THE MEASURED ACCELERATION VALUE WITH THE SET OF
+
+FREEFALL ACCELERATION THRESHOLD VALUES
+
+1570
+
+MONITOR A STATE OF AT LEAST ONE VALVE WTHIN AT LEAST ONE VEHICLE
+
+SUSPENSION DAMPER , WHEREIN THE STATE CONTROLS A DAMPING FORCE
+
+WITHIN THE AT LEAST ONE VEHICLE SUSPENSION DAMPER
+
+1575
+
+BASED ON THE COMPARING , DETERMINE A CONTROL MODE FOR THE AT
+LEAST ONE VEHICLE SUSPENSION DAMPER
+
+- 1580
+
+ACCORDING TO THE CONTROL MODE AND BASED ON HE MONITORING ,
+REGULATE DAMPING FORCES WITHIN THE AT LEAST ONE VEHICLE
+SUSPENSION DAMPER BY ACTUATING THE AT LEAST ONE VALVE TO ADJUST
+TO A DESIRED STATE , SUCH THAT A TILT OF THE FRAME IS REDUCED
+
+

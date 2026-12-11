@@ -1,0 +1,433 @@
+{
+ "number": "US10640171",
+ "title": "Automatic bicycle shifter and user interface",
+ "inventors": [
+  "Hazem Nihad Hamed"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Hazem Nihad Hamed",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Hazem Nihad Hamed",
+  "Hazem Nihad Hamed",
+  "Tien Hsin Industries Co., Ltd.",
+  "Robert Bosch Gmbh",
+  "Hazem Nihad Hamed",
+  "Hazem Nihad Hamed",
+  "Hazem Nihad Hamed",
+  "Hazem Nihad Hamed",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "John Marking",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "株式会社シマノ",
+  "Hazem Nihad Hamed",
+  "Hazem Nihad Hamed",
+  "Hazem Nihad Hamed",
+  "南京懂玫驱动技术有限公司",
+  "株式会社シマノ",
+  "兰溪市捷克运动器材制造有限公司",
+  "Sanyo Electric Co., Ltd.",
+  "E.B.T., Inc.",
+  "Colbert Ralph G",
+  "Anderson Paul M",
+  "Browning Automatic Transmission",
+  "Societa Italiana Catene Calibrate Regina S.P.A.",
+  "Fichtel & Sachs Ag",
+  "Pikoulas; George W.",
+  "Ethington; Russell A.",
+  "Spencer; Marc D.",
+  "Sram Corporation",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Campagnolo Srl",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimaro, Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Shimano, Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano, Inc.",
+  "Campagnolo Srl",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano, Inc.",
+  "Salomon S.A.S.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Campagnolo Srl",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Campagnolo Srl",
+  "Shimano, Inc.",
+  "Kwok Keung TAM",
+  "久鼎金屬實業股份有限公司",
+  "Francis Daly Ward",
+  "Praxis Works LLC",
+  "Sanyo Electric Co., Ltd.",
+  "E.B.T., Inc.",
+  "Anderson Paul M",
+  "Societa Italiana Catene Calibrate Regina S.P.A.",
+  "Colbert Ralph G",
+  "Fichtel & Sachs Ag",
+  "Browning Automatic Transmission",
+  "Pikoulas; George W.",
+  "Ethington; Russell A.",
+  "Spencer; Marc D.",
+  "Shimano Inc.",
+  "Campagnolo Srl",
+  "Shimano, Inc.",
+  "Sram Corporation",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano, Inc.",
+  "Shimaro, Inc.",
+  "Shimano, Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo Srl",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Salomon S.A.S.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Hazem Nihad Hamed",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Hazem Nihad Hamed",
+  "Hazem Nihad Hamed",
+  "Hazem Nihad Hamed",
+  "Robert Bosch Gmbh",
+  "Robert Bosch Gmbh",
+  "Hazem Nihad Hamed",
+  "Hazem Nihad Hamed",
+  "Hazem Nihad Hamed",
+  "Hazem Nihad Hamed"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US16/363,205",
+ "priority_date": "2019-03-25",
+ "filing_date": "2019-03-25",
+ "publication_date": "2020-05-05",
+ "grant_date": "2020-05-05",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2039-03-25",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "An automatic bicycle drivetrain shifting apparatus comprising a bicycle drive chain derailleur powered by a servo gearmotor slaved to an electronic control system and controlled through a highly adaptable user interface serving to automatically alternate drive chain position between available bicycle drive sprockets under user defined shifting criteria adaptable in real time to rider conditioning, comfort level and road conditions thereby alleviating manual shifting tasks and achieving optimal pedal rate and effort settings for the rider.",
+ "family": [
+  "US10640171B2",
+  "US20190263474A1",
+  "WO2020198096A1",
+  "WO2020198096A9"
+ ],
+ "cites": [
+  {
+   "pn": "US4490127A",
+   "title": "Electrically operated transmission gear system for bicycles"
+  },
+  {
+   "pn": "US5059158A",
+   "title": "Electronic transmission control system for a bicycle"
+  },
+  {
+   "pn": "US5213548A",
+   "title": "Gear shifting system for derailleur equipped bicycle"
+  },
+  {
+   "pn": "US5254044A",
+   "title": "Control system for adjusting bicycle gear ratios"
+  },
+  {
+   "pn": "US5261858A",
+   "title": "Method and system for computer-controlled bicycle gear shifting"
+  },
+  {
+   "pn": "US5266065A",
+   "title": "Automated bicycle transmission"
+  },
+  {
+   "pn": "US5357177A",
+   "title": "Electrical adjustment device"
+  },
+  {
+   "pn": "US5551315A",
+   "title": "Automatic gear changing system"
+  },
+  {
+   "pn": "US5599244A",
+   "title": "Automatic transmission shifter for velocipedes"
+  },
+  {
+   "pn": "US6047230A",
+   "title": "Automatic bicycle transmission"
+  },
+  {
+   "pn": "US6352486B1",
+   "title": "Semi-automatic shifting system"
+  },
+  {
+   "pn": "US6367833B1",
+   "title": "Automatic shifting control device for a bicycle"
+  },
+  {
+   "pn": "US6543799B2",
+   "title": "Bicycle suspension"
+  },
+  {
+   "pn": "US6634971B2",
+   "title": "Process for controlling gear shifting in a cycle, and corresponding system and components"
+  },
+  {
+   "pn": "US6682087B1",
+   "title": "Bicycle computer control arrangement and method"
+  },
+  {
+   "pn": "US6837505B2",
+   "title": "Method and apparatus for controlling a bicycle transmission"
+  },
+  {
+   "pn": "US6877755B2",
+   "title": "Shift control apparatus for a bicycle transmission that operates when signals are detected"
+  },
+  {
+   "pn": "US6884190B2",
+   "title": "Bicycle shift control device that inhibits the generation of a second shift signal after the generation of a first shift signal"
+  },
+  {
+   "pn": "US6931958B2",
+   "title": "Apparatus for controlling first and second bicycle transmissions"
+  },
+  {
+   "pn": "US6988739B2",
+   "title": "Electronically servo-assisted bicycle gearshift and related method"
+  },
+  {
+   "pn": "US7086974B2",
+   "title": "Actuator for a bicycle gear-shift"
+  },
+  {
+   "pn": "US7144027B2",
+   "title": "Bicycle control apparatus that sets a bicycle transmission to a predetermined gear ratio"
+  },
+  {
+   "pn": "US7184872B2",
+   "title": "Electronically servo-assisted bicycle gearshift and related method"
+  },
+  {
+   "pn": "US7207912B2",
+   "title": "Bicycle shift control apparatus that prevents undesirable chain angles"
+  },
+  {
+   "pn": "US7223189B2",
+   "title": "Electronically servo-assisted bicycle gearshift and related method"
+  },
+  {
+   "pn": "US7288038B2",
+   "title": "Bicycle shift control apparatus with preferential shifting"
+  },
+  {
+   "pn": "US7290458B2",
+   "title": "Bicycle derailleur with a motor disposed within a linkage mechanism"
+  },
+  {
+   "pn": "US7306531B2",
+   "title": "Electric bicycle derailleur"
+  },
+  {
+   "pn": "US7373232B2",
+   "title": "Method for carrying out a multiple gear-shifting in an electronically servo-assisted bicycle gearshift and related gearshift"
+  },
+  {
+   "pn": "US7547263B2",
+   "title": "Apparatus for adjusting a position of a bicycle control device"
+  },
+  {
+   "pn": "US7563186B2",
+   "title": "Gearshift control device for a chain and sprocket transmission system"
+  },
+  {
+   "pn": "US8360909B2",
+   "title": "Method and apparatus for shifting a bicycle transmission"
+  },
+  {
+   "pn": "US8781663B2",
+   "title": "Bicycle drive apparatus"
+  },
+  {
+   "pn": "US8874338B2",
+   "title": "Method for electronically controlling a bicycle gearshift and bicyle electronic system"
+  },
+  {
+   "pn": "US8886417B2",
+   "title": "Bicycles with electronic shifting systems and methods"
+  },
+  {
+   "pn": "US8909424B2",
+   "title": "Electronic shifting systems and methods"
+  },
+  {
+   "pn": "US8998756B2",
+   "title": "Apparatus for adjusting a position of a bicycle derailleur"
+  },
+  {
+   "pn": "US9234580B1",
+   "title": "Control device for an automatic transmission of a bicycle"
+  },
+  {
+   "pn": "US9284018B2",
+   "title": "Bicycle transmission control apparatus"
+  },
+  {
+   "pn": "US9975603B2",
+   "title": "Bicycle electronic system and related method"
+  },
+  {
+   "pn": "US10167056B2",
+   "title": "Bicycle transmission control apparatus"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US11077908B1",
+   "title": "Bicycle shifter user interface"
+  },
+  {
+   "pn": "US11459062B2",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US11554832B2",
+   "title": "Bicycle derailleur and method of controlling bicycle derailleur"
+  },
+  {
+   "pn": "US20230278666A1",
+   "title": "Rear Derailleur Electrical Actuator"
+  },
+  {
+   "pn": "US11794856B2",
+   "title": "Front derailleur electrical actuator"
+  },
+  {
+   "pn": "US20230406447A1",
+   "title": "Bicycle derailleur system"
+  },
+  {
+   "pn": "US20250033741A1",
+   "title": "Method for Controlling a Gear Shifting Means of a Bicycle"
+  },
+  {
+   "pn": "US12246797B1",
+   "title": "Front derailleur with integral cadence sensor"
+  },
+  {
+   "pn": "US12365421B1",
+   "title": "Electrical derailleur brake shifter"
+  },
+  {
+   "pn": "US12497134B1",
+   "title": "Electrical derailleur controller"
+  },
+  {
+   "pn": "US12708831B1",
+   "title": "Bicycle computer with wind and posture sensing"
+  }
+ ],
+ "events": [
+  {
+   "date": "2019-03-25",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2019-03-25",
+   "type": "priority",
+   "title": "Priority to US16/363,205"
+  },
+  {
+   "date": "2019-08-29",
+   "type": "publication",
+   "title": "Publication of US20190263474A1"
+  },
+  {
+   "date": "2020-03-17",
+   "type": "priority",
+   "title": "Priority to US16/820,710"
+  },
+  {
+   "date": "2020-03-22",
+   "type": "priority",
+   "title": "Priority to PCT/US2020/024116"
+  },
+  {
+   "date": "2020-05-05",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2020-05-05",
+   "type": "publication",
+   "title": "Publication of US10640171B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2039-03-25",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}
