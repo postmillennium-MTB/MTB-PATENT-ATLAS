@@ -1,0 +1,375 @@
+{
+ "number": "US7104562",
+ "title": "Cantilever rear suspension for a bicycle",
+ "inventors": [
+  "John Schmider",
+  "Fabio Venier"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Shimano Inc.",
+  "Ikuo Okamoto",
+  "Richard Thorpe",
+  "Frank Wadelton",
+  "Felt Racing, Llc",
+  "Felt Racing, Llc",
+  "Felt Racing, Llc",
+  "Currie Christopher S",
+  "Cannondale Bicycle Corporation",
+  "Felt Racing, Llc",
+  "Morpheus Cycles Llc",
+  "Velobility Ag",
+  "Huffy Corporation",
+  "Flow Ag",
+  "Recreation Systems, Inc.",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Swissfleet Services Gmbh",
+  "Yeti Cycling, Llc",
+  "Christian Antal",
+  "Valentin Jordanov Vodev",
+  "Newcycle, Inc.",
+  "Margolis Aleksander",
+  "Wilfried Dreyfuss",
+  "W. E. ROBERTS in St. James Square, Bristol, Grafsch. Gloucester; England",
+  "David B Shapiro",
+  "Hans Zimmer",
+  "Ferdinand Prem",
+  "Pratt Thomas A",
+  "Mert Lawwill",
+  "Mert Lawwill",
+  "Bruno Giamello",
+  "Ocean State International Inc.",
+  "Gt Bicycles, Inc.",
+  "Bell James H",
+  "Cannondale Corporation",
+  "Harrington Jeffrey M",
+  "Trek Bicycle Corp.",
+  "Brackett; Douglas C.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Jason Colwell",
+  "Yousef Daneshvar",
+  "W. E. ROBERTS in St. James Square, Bristol, Grafsch. Gloucester; England",
+  "David B Shapiro",
+  "Ferdinand Prem",
+  "Hans Zimmer",
+  "Pratt Thomas A",
+  "Mert Lawwill",
+  "Bruno Giamello",
+  "Ocean State International Inc.",
+  "Mert Lawwill",
+  "Gt Bicycles, Inc.",
+  "Bell James H",
+  "Cannondale Corporation",
+  "Harrington Jeffrey M",
+  "Trek Bicycle Corp.",
+  "Brackett; Douglas C.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Jason Colwell",
+  "Karbon Kinetics Limited",
+  "Richard Thorpe",
+  "Karbon Kinetics Limited",
+  "Richard Thorpe",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Ikuo Okamoto",
+  "Frank Wadelton",
+  "Felt Racing, Llc",
+  "Felt Racing, Llc",
+  "Felt Racing, Llc",
+  "Felt Racing, Llc",
+  "Felt Racing, Llc",
+  "Felt Racing, Llc",
+  "Timothy Saul Lane",
+  "Felt Racing, Llc",
+  "Felt Racing, Llc",
+  "Currie Christopher S",
+  "Currie Christopher S",
+  "Cannondale Bicycle Corporation",
+  "Cannondale Bicycle Corporation",
+  "Morpheus Cycles Llc",
+  "Morpheus Cycles Llc",
+  "Morpheus Cycles Llc",
+  "Morpheus Cycles",
+  "Recreation Systems, Inc.",
+  "Recreation Systems, Inc.",
+  "Velobility Ag",
+  "Velobility Ag",
+  "Huffy Corporation",
+  "Huffy Corporation",
+  "Flow Ag",
+  "Scott Sports Sa",
+  "Flow Ag",
+  "Swissfleet Services Gmbh",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Yeti Cycling, Llc"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US10/808,385",
+ "priority_date": "2003-03-26",
+ "filing_date": "2004-03-25",
+ "publication_date": "2006-09-12",
+ "grant_date": "2006-09-12",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2024-03-25",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle is equipped with a rear wheel suspension having a swing arm with one or more generally cantilevered side arms, which are capable of withstanding bending and torsional loads and isolating said loads from the rider. A bottom portion of the bicycle frame includes a pedal sleeve. A pedal or crank assembly rotates within the pedal sleeve about a rotational axis with a fixed location relative to the frame. The swing arm is pivotally secured to the frame for movement about the rotational axis. A shock-absorbing element is connected between the swing arm and the frame.",
+ "family": [
+  "CA2461766A1",
+  "CA2461766C",
+  "DE102004014730A1",
+  "US20040188978A1",
+  "US7104562B2"
+ ],
+ "cites": [
+  {
+   "pn": "DE118099C",
+   "title": ""
+  },
+  {
+   "pn": "DE58445C",
+   "title": "Equipment on bicycles to reduce the effects of substances"
+  },
+  {
+   "pn": "FR559615A",
+   "title": "Elastic articulation and suspension device for rear wheels of cycles and motorcycles"
+  },
+  {
+   "pn": "US2082147A",
+   "title": "Bicycle"
+  },
+  {
+   "pn": "DE808190C",
+   "title": "Rear suspension for bicycles and motorcycles"
+  },
+  {
+   "pn": "DE825059C",
+   "title": "bicycle"
+  },
+  {
+   "pn": "US4421337A",
+   "title": "Bicycle with resiliently yieldable wheel supports"
+  },
+  {
+   "pn": "US4789174A",
+   "title": "Suspension bicycle"
+  },
+  {
+   "pn": "US5121937A",
+   "title": "Suspension bicycle"
+  },
+  {
+   "pn": "US5133244A",
+   "title": "Radial piston hydraulic motor of variable cylinder capacity"
+  },
+  {
+   "pn": "US5217241A",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US5244224A",
+   "title": "Rocker arm rear suspension bicycle"
+  },
+  {
+   "pn": "US5316327A",
+   "title": "Chainless bicycle with dual drive shafts and floating drive train suspension system"
+  },
+  {
+   "pn": "US5413368A",
+   "title": "Bicycle with trailing arm wheel suspensions"
+  },
+  {
+   "pn": "USD368880S",
+   "title": "Rear suspension portion of a bicycle frame"
+  },
+  {
+   "pn": "US5685553A",
+   "title": "Suspension for a bicycle having a Y shaped frame"
+  },
+  {
+   "pn": "US5938224A",
+   "title": "Hydraulic bicycle with conjugate drive motors and variable stroke crankshaft"
+  },
+  {
+   "pn": "US5997022A",
+   "title": "Bicycle suspension assembly"
+  },
+  {
+   "pn": "US6149175A",
+   "title": "Bicycle suspension"
+  },
+  {
+   "pn": "US6149176A",
+   "title": "Bicycle shock absorber with multilayered shock absorbing members"
+  },
+  {
+   "pn": "US6474669B2",
+   "title": "Crank assembly for a full-suspension bicycle"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20050217914A1",
+   "title": "Bicycle drive unit"
+  },
+  {
+   "pn": "US20070007063A1",
+   "title": "Electric bicycle"
+  },
+  {
+   "pn": "US20070035106A1",
+   "title": "Bicycle"
+  },
+  {
+   "pn": "US20070194550A1",
+   "title": "Vehicle Wheel Suspension System"
+  },
+  {
+   "pn": "US20080073870A1",
+   "title": "Bicycle front fork assembly"
+  },
+  {
+   "pn": "US20080164673A1",
+   "title": "Bicycle bottom bracket assembly"
+  },
+  {
+   "pn": "US20080252039A1",
+   "title": "Aerodynamic time trial bike"
+  },
+  {
+   "pn": "US20090001686A1",
+   "title": "Rear wheel suspension system for a two-wheeled vehicle"
+  },
+  {
+   "pn": "US20090058038A1",
+   "title": "Bicycle frame and drive link case therefore"
+  },
+  {
+   "pn": "US7976045B2",
+   "title": "Bicycle front fork assembly"
+  },
+  {
+   "pn": "WO2012103185A1",
+   "title": "Bicycle frame with adjustable suspension components"
+  },
+  {
+   "pn": "CH706104A1",
+   "title": "Transmit device for bikes."
+  },
+  {
+   "pn": "WO2014179211A1",
+   "title": "Drive system for a pedaled vehicle"
+  },
+  {
+   "pn": "WO2015051472A1",
+   "title": "Two-wheeled vehicle with rear-wheel suspension"
+  },
+  {
+   "pn": "US20160280303A1",
+   "title": "Cycle and associated components"
+  },
+  {
+   "pn": "US9573646B2",
+   "title": "Electric bicycle"
+  },
+  {
+   "pn": "US9650103B2",
+   "title": "Cantilevered rear stay and suspension for a shaft driven bicycle"
+  },
+  {
+   "pn": "US10232907B2",
+   "title": "Bicycle"
+  },
+  {
+   "pn": "US12403979B2",
+   "title": "6-bar vehicle suspension linkage with drive train idler"
+  }
+ ],
+ "events": [
+  {
+   "date": "2004-03-25",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2004-03-25",
+   "type": "priority",
+   "title": "Priority to US10/808,385"
+  },
+  {
+   "date": "2004-09-30",
+   "type": "publication",
+   "title": "Publication of US20040188978A1"
+  },
+  {
+   "date": "2006-01-13",
+   "type": "reassignment",
+   "title": "Assigned to GINGL, MANFRED"
+  },
+  {
+   "date": "2006-09-12",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2006-09-12",
+   "type": "publication",
+   "title": "Publication of US7104562B2"
+  },
+  {
+   "date": "2010-03-16",
+   "type": "reassignment",
+   "title": "Assigned to MAGNA MARQUE INTERNATIONAL INC."
+  },
+  {
+   "date": "2010-03-19",
+   "type": "reassignment",
+   "title": "Assigned to MAGNA MARQUE INTERNATIONAL INC."
+  },
+  {
+   "date": "2011-05-11",
+   "type": "reassignment",
+   "title": "Assigned to BIONX INTERNATIONAL INC."
+  },
+  {
+   "date": "2013-02-25",
+   "type": "reassignment",
+   "title": "Assigned to BIONX CANADA INC."
+  },
+  {
+   "date": "2018-01-24",
+   "type": "reassignment",
+   "title": "Assigned to GINGL, MANFRED"
+  },
+  {
+   "date": "2024-03-25",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

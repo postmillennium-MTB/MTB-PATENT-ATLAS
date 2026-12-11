@@ -1,0 +1,515 @@
+{
+ "number": "US6409281",
+ "title": "Bicycle hub with spacer and detachable freewheel",
+ "inventors": [
+  "Takanori Kanehisa",
+  "Masahiro Yamanaka"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Maverick American Llc",
+  "Denby Michael L.",
+  "Campagnolo S.R.L.",
+  "Maverick American Llc",
+  "Chamberlain Jason L",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Ashman J Leonard",
+  "Sylvestor Yen",
+  "Trek Bicycle Corp.",
+  "Shimano Inc.",
+  "Eko Sport, Inc.",
+  "Trek Bicycle Corporation",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Shimano Inc.",
+  "Advancing Technologies B.V.",
+  "Raphael Schlanger",
+  "Sram Deutschland Gmbh",
+  "Specialized Bicycle Components, Inc.",
+  "Red Star Holdings, Llc",
+  "Red Star Holdings, Llc",
+  "Red Star Holdings, Llc",
+  "Red Star Holdings, Llc",
+  "Shimano Kk",
+  "Shimano Inc.",
+  "Dt Swiss Ag",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Irobot Corporation",
+  "Fabrizio Corradini",
+  "Fairly Bike Mfg Co Ltd",
+  "アシスト株式会社",
+  "Kurt Manufacturing Company, Inc.",
+  "Kurt Manufacturing Company, Inc.",
+  "Slipstream Bicycles, Llc",
+  "Shimano Inc.",
+  "Two Point Zero Usa, Inc.",
+  "Dt Swiss Ag",
+  "Birmingham Small Arms Co Ltd",
+  "Juy Lucien Charles Hippolyte",
+  "Luigi Magistroni",
+  "Millon Maurice",
+  "Fuji Shoji Kk",
+  "Bouffard Claude",
+  "Peseux Guy",
+  "Ugo Gasparetto",
+  "Societe Wolber",
+  "Claude Lehanneur",
+  "Sansin Engineering, Inc.",
+  "G. Wehmeyer Zweiradteile Gmbh, 33824 Werther",
+  "S.A.F.E.-Q.R. Corporation",
+  "Shimano Inc.",
+  "S.A.F.E.-Q.R. Corporation",
+  "Etablissement Bollini Bâtiment et Industrie",
+  "Ashman; J. Leonard",
+  "Franck Savard",
+  "Franck Savard",
+  "Rockshox, Inc.",
+  "Charles Mark Lashinske",
+  "Shimano Inc.",
+  "Fichtel & Sachs Akt Ges",
+  "Richard Henry Lea",
+  "G S P Guillemin Sergot Atel",
+  "Schwinn Bicycle Co",
+  "Fichtel & Sachs Ag, 8720 Schweinfurt",
+  "Fichtel & Sachs Ag, 8720 Schweinfurt",
+  "Huffy Corporation",
+  "Riviere Alexander",
+  "Sansin Engineering, Inc.",
+  "Maverick American Llc",
+  "Michael L. Denby",
+  "Birmingham Small Arms Co Ltd",
+  "Juy Lucien Charles Hippolyte",
+  "Luigi Magistroni",
+  "Millon Maurice",
+  "Fuji Shoji Kk",
+  "Bouffard Claude",
+  "Peseux Guy",
+  "Ugo Gasparetto",
+  "Societe Wolber",
+  "Claude Lehanneur",
+  "Sansin Engineering, Inc.",
+  "G. Wehmeyer Zweiradteile Gmbh, 33824 Werther",
+  "Shimano Inc.",
+  "S.A.F.E.-Q.R. Corporation",
+  "Ashman; J. Leonard",
+  "Etablissement Bollini Bâtiment et Industrie",
+  "S.A.F.E.-Q.R. Corporation",
+  "Franck Savard",
+  "Rockshox, Inc.",
+  "Franck Savard",
+  "Shimano Inc.",
+  "Charles Mark Lashinske",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Compagnolo S.R.L.",
+  "Campagnolo S.R.I.",
+  "Blackglass Llc",
+  "Maverick American Llc",
+  "Maverick American Llc",
+  "Maverick American Llc",
+  "Maverick American Llc",
+  "Maverick American Llc",
+  "Maverick American Llc",
+  "Maverick American Llc",
+  "Michael L. Denby",
+  "Michael L. Denby",
+  "Denby Michael L",
+  "Denby Michael L.",
+  "Chamberlain Jason L",
+  "Specialized Bicycle Components, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Trek Bicycle Corporation",
+  "Trek Bicycle Corp.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Ashman J Leonard",
+  "Ashman J Leonard",
+  "Sylvester Yen",
+  "Sylvestor Yen",
+  "Raphael Schlanger",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Shimano Inc.",
+  "Trek Bicycle Corporation",
+  "Advancing Technologies B.V.",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Specialized Bicycle Components, Inc.",
+  "Red Star Holdings, Llc",
+  "Red Star Holdings, Llc",
+  "Red Star Holdings, Llc",
+  "Red Star Holdings, Llc"
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US09/728,086",
+ "priority_date": "2000-12-04",
+ "filing_date": "2000-12-04",
+ "publication_date": "2002-06-25",
+ "grant_date": "2002-06-25",
+ "status": "Ceased",
+ "expiry_events": [
+  {
+   "date": "2021-01-23",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A bicycle hub is provided that includes a hub axle, a hub body, a sprocket support member and a spacer. The spacer is movable to allow the hub body to be axially separated from the freewheel without removing the freewheel from the rear fork of the bicycle. The hub axle has a first portion and a second portion releasably coupled to the first portion. The hub body has an outer tubular portion and an interior passageway with the first portion of the hub axle rotatably supported therein. The sprocket support member has a portion releasably and non-rotatably coupled to the outer tubular portion of the hub body. The sprocket support member is mounted on the second portion of the hub axle. The spacer is supported on the first portion of the hub axle adjacent a free end of the hub body. The spacer has a spacing portion and is configured to move in a transverse direction relative to the hub axle between a first position and a second position without removing the first portion of the hub axle from the hub body. In the first position, the spacing portion is located adjacent the hub axle. In the second position, the spacing portion is spaced from the hub axle.",
+ "family": [
+  "CN1156376C",
+  "CN1356215A",
+  "CZ20014326A3",
+  "DE60132539D1",
+  "DE60132539T2",
+  "EP1211102A2",
+  "EP1211102A3",
+  "EP1211102B1",
+  "JP2002173077A",
+  "JP3527491B2",
+  "TW550195B",
+  "US20020067068A1",
+  "US6409281B1",
+  "USRE39528E1"
+ ],
+ "cites": [
+  {
+   "pn": "GB572237A",
+   "title": "Improvements in or relating to free-wheel hubs for cycles and the like"
+  },
+  {
+   "pn": "GB668943A",
+   "title": "Free wheeling hub for bicycles and the like"
+  },
+  {
+   "pn": "FR1093378A",
+   "title": ""
+  },
+  {
+   "pn": "DE1155355B",
+   "title": "Rear wheel freewheel hub for bicycles"
+  },
+  {
+   "pn": "FR2188551A5",
+   "title": ""
+  },
+  {
+   "pn": "JPS5551601A",
+   "title": "Support mechanism for rear wheel in chain drive vehicle"
+  },
+  {
+   "pn": "FR2501124A1",
+   "title": "Bicycle wheel hub assembly - carries chain sprocket on ring which is detachable from hub using stub axles threaded into ferrule"
+  },
+  {
+   "pn": "FR2518461A1",
+   "title": "Rear wheel for cycle - comprises split hub allowing wheel to be removed without disturbing drive chain"
+  },
+  {
+   "pn": "EP0094649A2",
+   "title": "System of mounting the rear wheel on a bicycle frame"
+  },
+  {
+   "pn": "WO1989004258A1",
+   "title": "Rear bicycle hub combined with a freewheel"
+  },
+  {
+   "pn": "WO1991005694A1",
+   "title": "Adjusting and locking device for mounting a cycle wheel hub"
+  },
+  {
+   "pn": "US5215324A",
+   "title": "Removal preventing mechanism for bicycle hub assembly"
+  },
+  {
+   "pn": "DE9218358U1",
+   "title": "Drive hub for two-wheelers"
+  },
+  {
+   "pn": "US5383716A",
+   "title": "Quick-release bicycle axle fastener"
+  },
+  {
+   "pn": "US5531510A",
+   "title": "Hub mechanism for a bicycle"
+  },
+  {
+   "pn": "US5653512A",
+   "title": "Quick-release bicycle axle fastener nut"
+  },
+  {
+   "pn": "EP0835188A1",
+   "title": "Freewheel drive device, particularly for a bicycle"
+  },
+  {
+   "pn": "US5823555A",
+   "title": "Cycle wheel mounting apparatus"
+  },
+  {
+   "pn": "EP0890505A1",
+   "title": "Wheel hub mounting assembly for a two wheeler"
+  },
+  {
+   "pn": "FR2776612A1",
+   "title": "Wheel hub assembly for two=wheeled vehicle"
+  },
+  {
+   "pn": "US5984423A",
+   "title": "Wheel hub retaining device"
+  },
+  {
+   "pn": "US6290304B1",
+   "title": "Quick connect/release wheel and hub assembly"
+  },
+  {
+   "pn": "US6352314B1",
+   "title": "Bicycle hub for disc brake"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6669219B2",
+   "title": "Telescoping suspension fork having a quick release wheel axle clamp"
+  },
+  {
+   "pn": "US20040084955A1",
+   "title": "Quick release assembly"
+  },
+  {
+   "pn": "US6783192B2",
+   "title": "Wheel hub for bicycle"
+  },
+  {
+   "pn": "US20060087096A1",
+   "title": "Telescoping suspension fork having a quick release wheel component clamp"
+  },
+  {
+   "pn": "US20060189424A1",
+   "title": "Bicycle rear derailleur guard"
+  },
+  {
+   "pn": "US20060229155A1",
+   "title": "Internally geared bicycle hub"
+  },
+  {
+   "pn": "US20080185908A1",
+   "title": "Bicycle wheel securing structure"
+  },
+  {
+   "pn": "US20080197600A1",
+   "title": "Bicycle quick release adapter and bicycle fork using the same"
+  },
+  {
+   "pn": "US20080197602A1",
+   "title": "Bicycle wheel securing structure"
+  },
+  {
+   "pn": "US20080197601A1",
+   "title": "Bicycle wheel securing structure"
+  },
+  {
+   "pn": "US20090001685A1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "USD593457S1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US20090243255A1",
+   "title": "Cycle wheel mounting system"
+  },
+  {
+   "pn": "US20100133021A1",
+   "title": "Collapsible axle for velocipede"
+  },
+  {
+   "pn": "US20120280470A1",
+   "title": "Bicycle rear wheel suspension system"
+  },
+  {
+   "pn": "US8641151B2",
+   "title": "Sprocket support structure"
+  },
+  {
+   "pn": "US8820853B1",
+   "title": "Wheel axle assembly"
+  },
+  {
+   "pn": "US8820854B2",
+   "title": "Bicycle wheel quick release assembly with clockable handle"
+  },
+  {
+   "pn": "US9150272B1",
+   "title": "Folding bicycle chain stay and frame"
+  },
+  {
+   "pn": "US20160016634A1",
+   "title": "Wheel coupling"
+  },
+  {
+   "pn": "US9284015B2",
+   "title": "Folding pedal mount"
+  },
+  {
+   "pn": "US9290227B2",
+   "title": "Towable bicycle"
+  },
+  {
+   "pn": "US9346514B2",
+   "title": "Folding handlebar mount"
+  },
+  {
+   "pn": "US9359036B2",
+   "title": "Folding bicycle"
+  },
+  {
+   "pn": "US20180362108A1",
+   "title": "Bicycle hub unit"
+  },
+  {
+   "pn": "US10214051B2",
+   "title": "Rear wheel axle, as well as bicycle frame and rear wheel for a bicycle"
+  },
+  {
+   "pn": "US11001333B2",
+   "title": "Vehicle wheel axle assembly"
+  },
+  {
+   "pn": "US11260938B2",
+   "title": "Rear wheel sprocket arrangement"
+  },
+  {
+   "pn": "USD958702S1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US11975802B1",
+   "title": "Bicycle hub system, method and device including an interchangeable rear hub with a direct mount derailleur"
+  },
+  {
+   "pn": "US12059922B1",
+   "title": "Bicycle hub system, method and device including an interchangeable hub locking mechanism"
+  },
+  {
+   "pn": "US12059924B1",
+   "title": "Bicycle hub system, method and device including a front hub locking mechanism"
+  },
+  {
+   "pn": "US12059923B1",
+   "title": "Bicycle hub system, method and device including a rear hub locking mechanism"
+  }
+ ],
+ "events": [
+  {
+   "date": "2000-12-04",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2000-12-04",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO INC."
+  },
+  {
+   "date": "2000-12-04",
+   "type": "priority",
+   "title": "Priority to US09/728,086"
+  },
+  {
+   "date": "2001-09-26",
+   "type": "priority",
+   "title": "Priority to TW090123796A"
+  },
+  {
+   "date": "2001-10-11",
+   "type": "priority",
+   "title": "Priority to EP01123391A"
+  },
+  {
+   "date": "2001-10-11",
+   "type": "priority",
+   "title": "Priority to DE60132539T"
+  },
+  {
+   "date": "2001-10-31",
+   "type": "priority",
+   "title": "Priority to CNB011377054A"
+  },
+  {
+   "date": "2001-11-15",
+   "type": "priority",
+   "title": "Priority to JP2001350064A"
+  },
+  {
+   "date": "2001-12-03",
+   "type": "priority",
+   "title": "Priority to CZ20014326A"
+  },
+  {
+   "date": "2002-06-06",
+   "type": "publication",
+   "title": "Publication of US20020067068A1"
+  },
+  {
+   "date": "2002-06-25",
+   "type": "publication",
+   "title": "Publication of US6409281B1"
+  },
+  {
+   "date": "2002-06-25",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2004-08-20",
+   "type": "priority",
+   "title": "Priority to US10/922,150"
+  },
+  {
+   "date": "2021-01-23",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Ceased"
+  }
+ ]
+}
