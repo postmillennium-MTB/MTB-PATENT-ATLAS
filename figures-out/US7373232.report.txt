@@ -1,0 +1,137 @@
+patent: US7373232
+source: https://patentimages.storage.googleapis.com/d6/40/ca/7ea2a4f76b24aa/US7373232.pdf
+pages: 20
+per-page extracted text length: {1: 2599, 2: 57, 3: 198, 4: 57, 5: 105, 6: 121, 7: 113, 8: 303, 9: 106, 10: 132, 11: 0, 12: 187, 13: 7122, 14: 6970, 15: 7365, 16: 7039, 17: 7454, 18: 6895, 19: 6346, 20: 3301}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+USOO7373232B2
+
+(12) United States Patent
+
+(10) Patent No.:
+US 7,373.232 B2
+May 13, 2008
+(45) Date of Patent:
+
+GuderZ0
+(54) METHOD FOR CARRYING OUT A
+MULTIPLE GEARSHIFTING IN AN
+ELECTRONICALLY SERVO-ASSISTED
+BICYCLE GEARSHIFT AND RELATED
+GEARSHIFT
+
+(73) Assignee: Campagnolo S.r.l., Vicenza (IT)
+Subject to any disclaimer, the term of this
+patent is extended or adjusted under 35
+U.S.C. 154(b) by 685 days.
+
+(21) Appl. No.: 10/898,117
+(22) Filed:
+(65)
+
+Feb. 24, 2005
+
+(30)
+Foreign Application Priority Data
+Jul. 24, 2003 (EP) .................................. O3425495
+
+(51) Int. Cl.
+G06F 7/00
+FI6H 63/00
+FI6H 59/00
+
+(2006.01)
+(2006.01)
+(2006.01)
+
+(52) U.S. Cl. .......................... 701/51: 701/36: 474/116;
+474/78; 474/80; 74/502.2
+(58) Field of Classification Search ............ 701/51-52,
+701/57; 474/69 73, 116, 78,80; 74/89.2,
+74/89.21, 502.2: 340/.432
+See application file for complete search history.
+(56)
+
+2001/OO42767 A1
+2001/004.8211 A1
+
+References Cited
+U.S. PATENT DOCUMENTS
+
+4490,127 A * 12/1984 Matsumoto et al. ........ 474,110
+
+2/2007 Guderzo .............. ... 701,51
+5/2007 Guderzo et al. .............. 474,70
+
+11/2001 Campagnolo
+12/2001 Campagnolo
+
+FOREIGN PATENT DOCUMENTS
+39 38 454 A1
+1 103 456 A2
+1238 903 A2
+
+11F1989
+5, 2001
+9, 2002
+
+OTHER PUBLICATIONS
+
+Prior Publication Data
+
+US 2005/OO43129 A1
+
+11/1995 Romano
+
+7,184,872 B2 *
+7,223,189 B2 *
+
+DE
+EP
+EP
+
+Jul. 23, 2004
+
+11/1993 Browning
+
+5,470,277 A
+
+5,480,356 A
+1/1996 Campagnolo
+5,865,454 A
+2/1999 Campagnolo
+6,047,230 A
+4/2000 Spencer et al.
+6,634,971 B2 10/2003 Campagnolo
+6,988,739 B2 * 1/2006 Guderzo et al. ............ 280,260
+7,121.968 B2 * 10/2006 Campagnolo et al. ........ 474,80
+7,159,881 B2 * 1/2007 Guderzo et al. ............ 280,260
+
+(75) Inventor: Gianfranco Guderzo, Arzignano (IT)
+(*) Notice:
+
+5,261,858 A
+
+Campagnolo ErgoBrain Operation Manual (English pages) No
+Date.
+
+* cited by examiner
+Primary Examiner Yonel Beaulieu
+(74) Attorney, Agent, or Firm Volpe and Koenig P.C.
+(57)
+
+ABSTRACT
+
+An electronically servo-assisted gearshift actuates a multiple
+gear-shifting that moves a chain from a current toothed
+wheel to a target toothed wheel not immediately adjacent to
+the current toothed wheel in a gearshift group having at least
+three toothed wheels. Actuating the multiple gear-shifting
+takes several steps (i) actuating a single gear-shifting to
+move the chain to a toothed wheel immediately adjacent to
+the current toothed wheel in the gear-shifting direction, and
+(ii) repeating step (i) until the immediately adjacent toothed
+wheel is the target toothed wheel.
+41 Claims, 11 Drawing Sheets
+
+

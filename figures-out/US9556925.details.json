@@ -1,0 +1,692 @@
+{
+ "number": "US9556925",
+ "title": "Suspension damper with by-pass valves",
+ "inventors": [
+  "John Marking"
+ ],
+ "assignee_original": [
+  "Fox Factory Inc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Dezurik, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "RB Distribution, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Audi Ag",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Bombardier Recreational Products Inc.",
+  "AllTech Motorsports Inc.",
+  "Fox Factory, Inc.",
+  "Accutune Off-Road, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Hi Lex Cable System Company Ltd",
+  "Msi Defense Solutions, Llc",
+  "Man Truck & Bus Ag",
+  "Charles A. Leonard",
+  "Elka Suspension Inc.",
+  "Qa1 Precision Products, Inc.",
+  "Qa1 Precision Products, Inc.",
+  "Qa1 Precision Products, Inc.",
+  "Qa1 Precision Products, Inc.",
+  "Qa1 Precision Products, Inc.",
+  "Fox Factory, Inc.",
+  "Intrexon Corporation",
+  "Suspension Direct, Inc.",
+  "한화디펜스 주식회사",
+  "Tenneco Automotive Operating Company Inc.",
+  "Fox Factory, Inc.",
+  "Mark Brendan Newhan",
+  "Off-Road Research LLC",
+  "Christopher Cox Creative",
+  "Shock Therapy Suspension, Inc.",
+  "Thyssenkrupp Bilstein Of America Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Duroshox Private Limited",
+  "Duroshox Private Limited",
+  "Zf Friedrichshafen Ag",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Shock Therapy Suspension, Inc.",
+  "Gabriel Co",
+  "Hoesch Ag",
+  "Fichtel & Sachs Ag",
+  "Showa Corp.",
+  "Progressive Suspension Inc.",
+  "Nobumichi Hanawa",
+  "Showa Corporation",
+  "Kerr Benjamin",
+  "Rollin H Moulton",
+  "Onions John Henry",
+  "Minneapolis Moline Co",
+  "Spring Russell Mason",
+  "Crane Co",
+  "Applic Mach Motrices",
+  "Marlin B Rasmusson",
+  "Int Harvester Co",
+  "Gen Motors Corp",
+  "Parker Hannifin Corp",
+  "Wilbur P Kraft",
+  "Moulton Development Ltd",
+  "Fichtel & Sachs Ag",
+  "Sloan Valve Co",
+  "Jerome R Singer",
+  "Rixson Inc",
+  "Nat Water Blast Inc",
+  "G Kenworthy",
+  "Yuken Kogyo Co Ltd",
+  "Snap-Tite, Inc.",
+  "Caterpillar Tractor Co.",
+  "Blatt Leland F",
+  "Ambac Industries Incorporated",
+  "Shoketsu Kinzoku Kogyo Kabushiki Kaisha",
+  "Supalla Steven A",
+  "Itt",
+  "Honda Motor Co Ltd",
+  "Nyman Bengt E",
+  "トキコ株式会社",
+  "Ace Controls, Inc.",
+  "Laporte Yves",
+  "Fluid Controls, Inc.",
+  "The Bendix Corporation",
+  "Showa Manufacturing Co., Ltd.",
+  "American Standard Inc.",
+  "Applied Power Inc.",
+  "Atsugi Motor Parts Co., Ltd.",
+  "本田技研工業株式会社",
+  "Mannesmann Rexroth GmbH, 8770 Lohr",
+  "Lord Corporation",
+  "Nippon Soken, Inc.",
+  "Nissan Motor Co Ltd",
+  "Bayerische Motoren Werke Ag",
+  "Bosch Gmbh Robert",
+  "Bl Tech Ltd",
+  "Lizell; Magnus B.",
+  "Tokico Ltd",
+  "M & R Industries, Inc.",
+  "本田技研工業株式会社",
+  "Bilstein August Gmbh Co Kg",
+  "Boge Ag",
+  "Sirven Jacques",
+  "Aladdin Engineering & Mfg., Inc.",
+  "Trw Inc.",
+  "Nhk Spring Co Ltd",
+  "トキコ株式会社",
+  "Rexroth Mannesmann Gmbh",
+  "Atsugi Motor Parts Co., Ltd.",
+  "Sims Anthony M",
+  "Atsugi Motor Parts Co Ltd",
+  "Lemme Charles D",
+  "Atsugi Unisia Corporation",
+  "Richardson Donald G",
+  "Hare Sr Nicholas S",
+  "Costa Vince F",
+  "Stromsholmens Mek Verkstad",
+  "Boge Ag, 5208 Eitorf, De",
+  "Bosch Gmbh Robert",
+  "Daimler Benz Ag",
+  "Mazda Motor",
+  "Teves Gmbh Alfred",
+  "Hyrad Corporation",
+  "Hilti Ag",
+  "Atsugi Unisia Corporation",
+  "Mazda Motor Corp",
+  "Fichtel & Sachs Ag",
+  "Boge Ag",
+  "Vickers, Incorporated",
+  "Atsugi Unisia Corporation",
+  "Lord Corporation",
+  "トキコ株式会社",
+  "Fichtel & Sachs Ag",
+  "The Lubrizol Corporation",
+  "Fichtel & Sachs Ag",
+  "General Motors Corporation",
+  "マツダ株式会社",
+  "Fichtel & Sachs Ag",
+  "Fichtel & Sachs Ag",
+  "Tokico Ltd.",
+  "Fichtel & Sachs Ag",
+  "Liquidspring Technologies, Inc.",
+  "Ganzel; Blaise J.",
+  "Oehlins Racing Ab",
+  "Husco International, Inc.",
+  "Daimler Benz Ag",
+  "Hhb Limited, L.L.C.",
+  "Mannesmann Sachs Ag",
+  "マンネスマン ザックス アクチエンゲゼルシャフト",
+  "Donerre Amortisseur Soc",
+  "Berthold; Brian D.",
+  "Teves Gmbh Alfred",
+  "Toyota Motor Corp",
+  "株式会社日立製作所",
+  "Unisia Jecs Corp",
+  "Rockshox, Inc.",
+  "Active Control Experts, Inc.",
+  "Campbell; A. Keith",
+  "Eaton Corporation",
+  "Fox Factory, Inc.",
+  "Kenmar Company Trust",
+  "Zahnradfabrik Friedrichshafen",
+  "Specialized Bicycle Components, Inc.",
+  "Tokico Ltd., Kawasaki",
+  "Marzocchi, S.P.A.",
+  "Giant Manufacturing Co., Ltd.",
+  "Mts Systems Corporation",
+  "Borgwarner Inc.",
+  "Gkn Westland Helicopters Ltd",
+  "日立オートモティブシステムズ株式会社",
+  "株式会社アドヴィックス",
+  "Delphi Technologies, Inc.",
+  "Yohei Katayama",
+  "Shimano Inc., Sakai City",
+  "Wendell Hull",
+  "Fox Factory, Inc.",
+  "Meritor Heavy Vehicle Technology, Llc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Meritor Heavy Vehicle Technology, Llc",
+  "John A. Laplante",
+  "Victor Equipment Company",
+  "Arctic Cat Inc.",
+  "Fox Factory, Inc.",
+  "Tenneco Automotive Operating Company Inc.",
+  "Peter Russell",
+  "미츠비시 후소 트럭 앤드 버스 코포레이션",
+  "Bart Vandewal",
+  "Tan-Cheng Huang",
+  "Honda Motor Co., Ltd.",
+  "Tenneco Automotive Operating Company Inc.",
+  "Activeshock, Inc.",
+  "Thyssenkrupp Bilstein Of America, Inc.",
+  "Thyssenkrupp Bilstein Of America, Inc.",
+  "カヤバ工業株式会社",
+  "Phonak Ag",
+  "Duane Coenen",
+  "주식회사 만도",
+  "Randy Lee Tracy",
+  "Schultz, Wolfgang E., Dipl.-Ing.",
+  "Oehlins Racing Ab",
+  "Technology Investments Limited",
+  "Zf Friedrichshafen Ag",
+  "Gm Global Technology Operations, Inc.",
+  "주식회사 만도",
+  "トヨタ自動車株式会社",
+  "Specialized Bicycle Components, Inc.",
+  "カヤバ工業株式会社",
+  "本田技研工業株式会社",
+  "Continental Teves Ag & Co. Ohg",
+  "Hitachi Ltd",
+  "Penske Racing Shocks",
+  "Specialized Bicycle Components, Inc.",
+  "Eab Engineering As",
+  "Husco Automotive Holdings, LLC",
+  "Dominique Crasset",
+  "Bae Systems Haegglunds Ab",
+  "Cannondale Bicycle Corporation",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "John Marking",
+  "Specialized Bicycle Components, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Husco International, Inc.",
+  "Shimano Inc.",
+  "Univ Sheffield",
+  "Kot Norbert J",
+  "Sram, Llc",
+  "Furrer Fredrick J",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Caterpillar Inc.",
+  "Koni Bv",
+  "Fox Factory, Inc.",
+  "Beijingwest Industries Co., Ltd",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Suspa Gmbh",
+  "King Shock Technology, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Micro Matic A/S",
+  "Gabriel Co",
+  "Hoesch Ag",
+  "Fichtel & Sachs Ag",
+  "Showa Corp.",
+  "Progressive Suspension Inc.",
+  "Nobumichi Hanawa",
+  "Kayaba Industry Co., Ltd.",
+  "Showa Corporation",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Dezurik, Inc.",
+  "Dezurik, Inc.",
+  "RB Distribution, Inc.",
+  "RB Distribution, Inc.",
+  "Audi Ag",
+  "Audi Ag",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Bombardier Recreational Products Inc.",
+  "AllTech Motorsports Inc.",
+  "Accutune Off-Road, Inc."
+ ],
+ "assignee_current": [
+  "Fox Factory Inc"
+ ],
+ "application": "US13/750,336",
+ "priority_date": "2009-01-07",
+ "filing_date": "2013-01-25",
+ "publication_date": "2017-01-31",
+ "grant_date": "2017-01-31",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2033-06-12",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A vehicle damper is described. The vehicle damper includes: a cylinder; a piston within the cylinder; a working fluid within the cylinder; a reservoir in fluid communication with the cylinder via the working fluid, the reservoir operable to receive the working fluid from the cylinder in a compression stroke; a valve in a flow path between the cylinder and the reservoir; and a remotely-operable valve having a position allowing the working fluid to significantly by-pass the valve.",
+ "family": [
+  "US10556477B2",
+  "US20130228404A1",
+  "US20170136843A1",
+  "US9556925B2"
+ ],
+ "cites": [
+  {
+   "pn": "US2729308A",
+   "title": "Multiple stage shock absorber"
+  },
+  {
+   "pn": "US3202413A",
+   "title": "Fluid-pressure devices for vehicle suspensions or the like"
+  },
+  {
+   "pn": "US5372224A",
+   "title": "Oscillation damper"
+  },
+  {
+   "pn": "US5480011A",
+   "title": "Hydraulic damper"
+  },
+  {
+   "pn": "US6978872B2",
+   "title": "Hydraulic dampers with pressure regulated control valve"
+  },
+  {
+   "pn": "US20060124414A1",
+   "title": "Front fork"
+  },
+  {
+   "pn": "US8991571B2",
+   "title": "Hydraulic shock absorber"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US10036443B2",
+   "title": "Methods and apparatus for suspension adjustment"
+  },
+  {
+   "pn": "US10040329B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US10047817B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US10060499B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US10072724B2",
+   "title": "Methods and apparatus for suspension lock out and signal generation"
+  },
+  {
+   "pn": "US10086670B2",
+   "title": "Methods and apparatus for suspension set up"
+  },
+  {
+   "pn": "US10094443B2",
+   "title": "Bypass for a suspension damper"
+  },
+  {
+   "pn": "US10160511B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US20190032804A1",
+   "title": "Surge relief valve"
+  },
+  {
+   "pn": "US10330171B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US10400847B2",
+   "title": "Compression isolator for a suspension damper"
+  },
+  {
+   "pn": "US10406883B2",
+   "title": "Methods and apparatus for controlling a fluid damper"
+  },
+  {
+   "pn": "US10415662B2",
+   "title": "Remotely operated bypass for a suspension damper"
+  },
+  {
+   "pn": "USD862329S1",
+   "title": "Shift cable bushing"
+  },
+  {
+   "pn": "US10443671B2",
+   "title": "Remotely operated bypass for a suspension damper"
+  },
+  {
+   "pn": "US10556477B2",
+   "title": "Suspension damper with by-pass valves"
+  },
+  {
+   "pn": "US10591015B2",
+   "title": "Methods and apparatus for suspension adjustment"
+  },
+  {
+   "pn": "US10677309B2",
+   "title": "Methods and apparatus for position sensitive suspension damping"
+  },
+  {
+   "pn": "US10697514B2",
+   "title": "Remotely operated bypass for a suspension damper"
+  },
+  {
+   "pn": "US10731724B2",
+   "title": "Suspension system"
+  },
+  {
+   "pn": "US10737546B2",
+   "title": "Electronic compression and rebound control"
+  },
+  {
+   "pn": "US10821795B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US11021204B2",
+   "title": "Seat post"
+  },
+  {
+   "pn": "US11279199B2",
+   "title": "Suspension damper with by-pass valves"
+  },
+  {
+   "pn": "US11299233B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US11306798B2",
+   "title": "Position sensitive suspension damping with an active valve"
+  },
+  {
+   "pn": "US20220118814A1",
+   "title": "Spring damper apparatus for a vehicle, in particular for a motor vehicle, and vehicle having at least one such spring damper apparatus"
+  },
+  {
+   "pn": "US11413924B2",
+   "title": "Methods and apparatus for selective spring pre-load adjustment"
+  },
+  {
+   "pn": "US11724769B2",
+   "title": "Bicycle suspension components and electronic control devices"
+  },
+  {
+   "pn": "US11866110B2",
+   "title": "Lever assembly for positive lock adjustable seat post"
+  },
+  {
+   "pn": "US11946526B2",
+   "title": "Shock absorber for a vehicle"
+  },
+  {
+   "pn": "US12103344B2",
+   "title": "Control coil over internal bypass damper for automotive suspensions"
+  },
+  {
+   "pn": "US12122205B2",
+   "title": "Active valve for an internal bypass"
+  },
+  {
+   "pn": "US12420606B2",
+   "title": "Dual piston adjuster"
+  },
+  {
+   "pn": "US12491961B2",
+   "title": "Seat post"
+  },
+  {
+   "pn": "US12698818B2",
+   "title": "Suspension damper with remotely-operable valve"
+  }
+ ],
+ "events": [
+  {
+   "date": "2010-01-07",
+   "type": "external-priority",
+   "title": "Priority claimed from US12/684,072"
+  },
+  {
+   "date": "2011-01-20",
+   "type": "external-priority",
+   "title": "Priority claimed from US13/010,697"
+  },
+  {
+   "date": "2011-07-01",
+   "type": "external-priority",
+   "title": "Priority claimed from US13/175,244"
+  },
+  {
+   "date": "2011-07-22",
+   "type": "external-priority",
+   "title": "Priority claimed from US13/189,216"
+  },
+  {
+   "date": "2013-01-25",
+   "type": "priority",
+   "title": "Priority to US13/750,336"
+  },
+  {
+   "date": "2013-01-25",
+   "type": "filed",
+   "title": "Application filed by Fox Factory Inc"
+  },
+  {
+   "date": "2013-05-23",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INC."
+  },
+  {
+   "date": "2013-08-15",
+   "type": "reassignment",
+   "title": "Assigned to SUNTRUST BANK, AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2013-09-05",
+   "type": "publication",
+   "title": "Publication of US20130228404A1"
+  },
+  {
+   "date": "2017-01-27",
+   "type": "priority",
+   "title": "Priority to US15/418,322"
+  },
+  {
+   "date": "2017-01-31",
+   "type": "publication",
+   "title": "Publication of US9556925B2"
+  },
+  {
+   "date": "2017-01-31",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2019-06-04",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INC."
+  },
+  {
+   "date": "2019-06-05",
+   "type": "reassignment",
+   "title": "Assigned to BANK OF AMERICA, N.A., AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2020-02-10",
+   "type": "priority",
+   "title": "Priority to US16/786,316"
+  },
+  {
+   "date": "2022-03-16",
+   "type": "priority",
+   "title": "Priority to US17/696,691"
+  },
+  {
+   "date": "2022-04-05",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "2022-04-13",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INC."
+  },
+  {
+   "date": "2025-10-27",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2033-06-12",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

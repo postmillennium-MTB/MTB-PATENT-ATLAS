@@ -1,0 +1,906 @@
+{
+ "number": "US8909424",
+ "title": "Electronic shifting systems and methods",
+ "inventors": [
+  "Brian Jordan",
+  "Todd Squires"
+ ],
+ "assignee_original": [
+  "SRAM LLC",
+  "Sram, Llc",
+  "Tektro Technology Corporation",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.r.l.",
+  "Campagnolo S.r.l.",
+  "Campagnolo S.r.l.",
+  "Shimano Inc.",
+  "GM Global Technology Operations LLC",
+  "Tektro Technology Corporation",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Hazem Nihad Hamed",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Arsenal Cycling LLC",
+  "Sram, Llc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Hazem Nihad Hamed",
+  "Advancing Technologies B.V.",
+  "Advancing Technologies B.V.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Campagnolo S.R.L.",
+  "Fox Factory, Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Ad-Ii Engineering Inc.",
+  "Ad Ii Engineering Inc",
+  "艾肯运动与健康公司",
+  "Craig Miller",
+  "株式会社シマノ",
+  "Shimano Inc.",
+  "iFIT Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "株式会社シマノ",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Shimano Inc.",
+  "Shimano Kk",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "株式会社シマノ",
+  "Shimano Inc.",
+  "Wick Werks, LLC",
+  "株式会社シマノ",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Sram Deutschland Gmbh",
+  "SRAM Deutschland GmbH",
+  "Shimano Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Bikefinder As",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Campagnolo Srl",
+  "Sram, Llc",
+  "株式会社シマノ",
+  "Brandon Rodgers",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "美商愛康運動與健康公司",
+  "Icon Health & Fitness, Inc.",
+  "株式会社シマノ",
+  "美商愛康運動與健康公司",
+  "株式会社シマノ",
+  "天心工业股份有限公司",
+  "Campagnolo Srl",
+  "株式会社シマノ",
+  "Tien Hsin Industries Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "美商愛康運動與健康公司",
+  "Brandon Rodgers",
+  "Shimano Inc.",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "Shimano Inc.",
+  "Icon Health & Fitness, Inc.",
+  "彥豪金屬工業股份有限公司",
+  "Tektro Technology Corporation",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "Shimano Inc.",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "Sram Deutschland Gmbh",
+  "日商島野股份有限公司",
+  "彥豪金屬工業股份有限公司",
+  "Shimano Inc.",
+  "美商速聯有限責任公司",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "天心工業股份有限公司",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Campagnolo Srl",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Rad Power Bikes Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "株式会社シマノ",
+  "Sram, Llc",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "Dirk Pylarski",
+  "Dirk Pylarski",
+  "株式会社シマノ",
+  "Campagnolo Srl",
+  "Shimano Inc.",
+  "Classified Cycling Bv",
+  "彥豪金屬工業股份有限公司",
+  "兰溪轮峰车料有限公司",
+  "Shimano Inc.",
+  "日商島野股份有限公司",
+  "株式会社シマノ",
+  "Eto Magnetic Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "兰溪市捷克运动器材制造有限公司",
+  "Classified Cycling Bv",
+  "Classified Cycling Bv",
+  "Classified Cycling Bv",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Classified Cycling Bv",
+  "Mavic S.A.",
+  "Mavic S.A.",
+  "Mavic S.A.",
+  "Valentino Campagnolo",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "California Progressive Prod",
+  "Anderson Paul M",
+  "Anderson; Paul M.",
+  "松下電器産業株式会社",
+  "Ethington; Russell A.",
+  "Intel Corporation",
+  "Campagnolo Srl",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Campagnolo Srl",
+  "株式会社ソニー・コンピュータエンタテインメント",
+  "Unites States Of America As Represented By The Administrator Of The National Aeronautics And Space Administration",
+  "リンナイ株式会社",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "밀레니얼 넷, 인크.",
+  "Trelock Gmbh",
+  "Shimano Inc.",
+  "Campagnolo Srl",
+  "Sony Corporation",
+  "Bombardier Recreational Products Inc.",
+  "Chance Steel Mold Co Ltd",
+  "이창용",
+  "Foster Assets Corporation",
+  "Shimano Kk",
+  "Nice Spa",
+  "Menachem Haim",
+  "Lu Shu Ling",
+  "Paha Designs, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Wing Kong Low",
+  "Steven Andrew Ransom",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Koon Hang Lau",
+  "彥豪金屬工業股份有限公司",
+  "Dow Global Technologies Llc",
+  "Mavic S.A.",
+  "Mavic S.A.",
+  "Mavic S.A.",
+  "Valentino Campagnolo",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Tektro Technology Corporation",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Sram, Llc",
+  "Campagnolo S.R.L.",
+  "Arsenal Cycling LLC",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.r.l.",
+  "Campagnolo S.r.l.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.r.l.",
+  "Advancing Technologies B.V.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Tektro Technology Corporation",
+  "GM Global Technology Operations LLC",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Advancing Technologies B.V.",
+  "Advancing Technologies B.V.",
+  "Advancing Technologies B.V.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Hazem Nihad Hamed",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "日商島野股份有限公司",
+  "Shimano Inc.",
+  "日商島野股份有限公司",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Hazem Nihad Hamed",
+  "Hazem Nihad Hamed",
+  "Shimano Inc."
+ ],
+ "assignee_current": [
+  "SRAM LLC"
+ ],
+ "application": "US13/712,616",
+ "priority_date": "2012-10-11",
+ "filing_date": "2012-12-12",
+ "publication_date": "2014-12-09",
+ "grant_date": "2014-12-09",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2033-01-05",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "The invention provides a wireless control system for a bicycle, including at least one shift actuator generating an input signal when actuated and a master control unit transmitting a shift signal responsive to the input signal. At least one electromechanical gear changer is provided and includes a gear changer control unit. The gear changer control unit receives the shift signal from the master control unit and controls the at least one electromechanical gear changer corresponding to the received shift signal. The gear changer control unit listens for the shift signal during a part of an awake mode cycle time, the master control unit transmitting the shift signal for a message duration time which is greater than the awake mode cycle time.",
+ "family": [
+  "CN103723238A",
+  "CN103723238B",
+  "CN105460160A",
+  "CN105460160B",
+  "CN105501380A",
+  "CN105501380B",
+  "CN105501382A",
+  "CN105501382B",
+  "DE102013016777A1",
+  "DE102013016777B4",
+  "DE102013022553B4",
+  "DE102013022647B4",
+  "EP2719616A2",
+  "EP2719616A3",
+  "EP2719616B1",
+  "EP2719616B2",
+  "EP2902308A1",
+  "EP2902308B1",
+  "EP2905214A1",
+  "EP2905214B1",
+  "EP3925871A1",
+  "TW201420422A",
+  "TW201625464A",
+  "TW201625465A",
+  "TW201625466A",
+  "TW201823102A",
+  "TW201919947A",
+  "TW202033411A",
+  "TWI542508B",
+  "TWI600579B",
+  "TWI600580B",
+  "TWI661976B",
+  "TWI695794B",
+  "TWI695795B",
+  "TWI725841B",
+  "US10093391B2",
+  "US10392078B2",
+  "US10589822B2",
+  "US11345440B2",
+  "US11685472B2",
+  "US12227263B2",
+  "US20140102237A1",
+  "US20150073625A1",
+  "US20160339996A1",
+  "US20170001688A1",
+  "US20190002057A1",
+  "US20190329843A1",
+  "US20200172200A1",
+  "US20210163100A1",
+  "US20230278667A1",
+  "US8909424B2",
+  "US9540071B2",
+  "US9981717B2"
+ ],
+ "cites": [
+  {
+   "pn": "EP0841243A1",
+   "title": "Transmitter and receiver system, notably for the electrical control of a bicycle derailleur"
+  },
+  {
+   "pn": "US6023646A",
+   "title": "Liquid crystal display device for a bicycle"
+  },
+  {
+   "pn": "US6204775B1",
+   "title": "Wireless control and/or measuring system for a cycle"
+  },
+  {
+   "pn": "US6623389B1",
+   "title": "Gear shift device for bicycles"
+  },
+  {
+   "pn": "EP1475302A1",
+   "title": "Electronically servo-assisted bicycle gearshift"
+  },
+  {
+   "pn": "US20090102628A1",
+   "title": "Bicycle control system"
+  },
+  {
+   "pn": "US20090240858A1",
+   "title": "Wireless communication apparatus"
+  },
+  {
+   "pn": "US7623931B2",
+   "title": "Multiprocessor control system for cycles, for example for competition bicycles"
+  },
+  {
+   "pn": "US20090315692A1",
+   "title": "Wireless bicycle communication device"
+  },
+  {
+   "pn": "US20110320093A1",
+   "title": "Bicycle control system"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20150284049A1",
+   "title": "Control assembly for a wireless electromechanical bicycle shifting system"
+  },
+  {
+   "pn": "US20160272282A1",
+   "title": "Dual control lever and bicycle stem having the same"
+  },
+  {
+   "pn": "US9491788B1",
+   "title": "Bicycle wireless system"
+  },
+  {
+   "pn": "US9616964B2",
+   "title": "Bicycle wireless control system"
+  },
+  {
+   "pn": "US20170305395A1",
+   "title": "Bicycle operating device"
+  },
+  {
+   "pn": "DE102017007258A1",
+   "title": "ELECTRONIC SWITCHING SYSTEMS AND METHOD"
+  },
+  {
+   "pn": "US20180037299A1",
+   "title": "Bicycle control device"
+  },
+  {
+   "pn": "US9919616B2",
+   "title": "Control system for bicycle"
+  },
+  {
+   "pn": "DE102017008223A1",
+   "title": "Bicycle actuator"
+  },
+  {
+   "pn": "DE102017218168A1",
+   "title": "BICYCLE COMMUNICATION DEVICE AND CONNECTION METHOD"
+  },
+  {
+   "pn": "EP3343234A1",
+   "title": "Detector for a bicycle"
+  },
+  {
+   "pn": "EP3343235A1",
+   "title": "Bicycle wireless electronic derailleur"
+  },
+  {
+   "pn": "EP3385154A1",
+   "title": "Bicycle manual control device and bicycle electronic system comprising it"
+  },
+  {
+   "pn": "DE102018210149A1",
+   "title": "ELECTRIC BICYCLE COMPONENT"
+  },
+  {
+   "pn": "US20190170243A1",
+   "title": "Passive lubricant management system"
+  },
+  {
+   "pn": "TWI663492B",
+   "title": "Control device with adjustable communication period and method for adjusting communication period"
+  },
+  {
+   "pn": "US10407121B2",
+   "title": "Bicycle operating device"
+  },
+  {
+   "pn": "US10457350B2",
+   "title": "Bicycle control system"
+  },
+  {
+   "pn": "US10486658B2",
+   "title": "Bicycle operating device"
+  },
+  {
+   "pn": "US10604206B2",
+   "title": "Bicycle operating device"
+  },
+  {
+   "pn": "US10640171B2",
+   "title": "Automatic bicycle shifter and user interface"
+  },
+  {
+   "pn": "US10667316B1",
+   "title": "Wireless communication device having plural protocols and pedaling sensing device"
+  },
+  {
+   "pn": "US10759489B2",
+   "title": "Bicycle operating device"
+  },
+  {
+   "pn": "US10843763B2",
+   "title": "Bicycle operating device"
+  },
+  {
+   "pn": "US10858063B2",
+   "title": "Bicycle operating device"
+  },
+  {
+   "pn": "US10894578B2",
+   "title": "Electronic shift control device for a bicycle derailleur"
+  },
+  {
+   "pn": "US10940909B2",
+   "title": "Wireless receiving device for human powered vehicle"
+  },
+  {
+   "pn": "US11021204B2",
+   "title": "Seat post"
+  },
+  {
+   "pn": "US11103022B2",
+   "title": "Synchronized safety lighting"
+  },
+  {
+   "pn": "EP3878728A1",
+   "title": "Bicycle control system"
+  },
+  {
+   "pn": "US20220055712A1",
+   "title": "Bicycle electric telescopic apparatus"
+  },
+  {
+   "pn": "US11407473B2",
+   "title": "Operating device and assist driving system for human-powered vehicle"
+  },
+  {
+   "pn": "US11407474B2",
+   "title": "Operating device for human-powered vehicle"
+  },
+  {
+   "pn": "US11413924B2",
+   "title": "Methods and apparatus for selective spring pre-load adjustment"
+  },
+  {
+   "pn": "US11440611B2",
+   "title": "Operating apparatus for human-powered vehicle"
+  },
+  {
+   "pn": "US11465712B2",
+   "title": "Control apparatus, control system, and electric component for human-powered vehicle"
+  },
+  {
+   "pn": "US11608139B2",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US11618532B2",
+   "title": "Electromechanical control device and methods for electromechanical control of a bicycle"
+  },
+  {
+   "pn": "US11619278B2",
+   "title": "Methods and apparatus for suspension adjustment"
+  },
+  {
+   "pn": "US11697467B2",
+   "title": "Rider-posture changing device"
+  },
+  {
+   "pn": "US20230278666A1",
+   "title": "Rear Derailleur Electrical Actuator"
+  },
+  {
+   "pn": "US11760439B2",
+   "title": "Bicycle transmission wireless actuation system"
+  },
+  {
+   "pn": "US11772746B2",
+   "title": "Bicycle transmission actuation system"
+  },
+  {
+   "pn": "US11866110B2",
+   "title": "Lever assembly for positive lock adjustable seat post"
+  },
+  {
+   "pn": "US11866120B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US11890908B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US11912374B2",
+   "title": "Bicycle gear shifting system"
+  },
+  {
+   "pn": "US11964729B2",
+   "title": "Operated component and communication system for human-powered vehicle"
+  },
+  {
+   "pn": "US11976706B2",
+   "title": "Remotely operated bypass for a suspension damper"
+  },
+  {
+   "pn": "US20240182131A1",
+   "title": "Seat post"
+  },
+  {
+   "pn": "US12005755B2",
+   "title": "Methods and apparatus for controlling a fluid damper"
+  },
+  {
+   "pn": "US12038062B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US12044286B2",
+   "title": "Compression isolator for a suspension damper"
+  },
+  {
+   "pn": "US12043339B2",
+   "title": "Wireless communication device and operating system for human-powered vehicle"
+  },
+  {
+   "pn": "US12091122B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US12475748B2",
+   "title": "Operating device of human-powered vehicle"
+  },
+  {
+   "pn": "US12504054B2",
+   "title": "Position sensitive suspension damping with an active valve"
+  },
+  {
+   "pn": "US12515761B2",
+   "title": "Communication methods in a bicycle electronic system"
+  },
+  {
+   "pn": "US12539729B2",
+   "title": "Methods and apparatus for suspension set up"
+  },
+  {
+   "pn": "US12559200B2",
+   "title": "Communication methods in a bicycle electronic system"
+  },
+  {
+   "pn": "US12709350B2",
+   "title": "Communication methods in a bicycle electronic system"
+  }
+ ],
+ "events": [
+  {
+   "date": "",
+   "type": "litigation",
+   "title": "First worldwide family litigation filed"
+  },
+  {
+   "date": "2012-12-12",
+   "type": "filed",
+   "title": "Application filed by SRAM LLC"
+  },
+  {
+   "date": "2012-12-12",
+   "type": "priority",
+   "title": "Priority to US13/712,616"
+  },
+  {
+   "date": "2013-07-25",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2013-09-27",
+   "type": "priority",
+   "title": "Priority to TW105108540A"
+  },
+  {
+   "date": "2013-09-27",
+   "type": "priority",
+   "title": "Priority to TW109115709A"
+  },
+  {
+   "date": "2013-09-27",
+   "type": "priority",
+   "title": "Priority to TW105108534A"
+  },
+  {
+   "date": "2013-09-27",
+   "type": "priority",
+   "title": "Priority to TW107129331A"
+  },
+  {
+   "date": "2013-09-27",
+   "type": "priority",
+   "title": "Priority to TW102135113A"
+  },
+  {
+   "date": "2013-09-27",
+   "type": "priority",
+   "title": "Priority to TW107108307A"
+  },
+  {
+   "date": "2013-09-27",
+   "type": "priority",
+   "title": "Priority to TW105108541A"
+  },
+  {
+   "date": "2013-10-09",
+   "type": "priority",
+   "title": "Priority to EP21177010.2A"
+  },
+  {
+   "date": "2013-10-09",
+   "type": "priority",
+   "title": "Priority to EP15000425.7A"
+  },
+  {
+   "date": "2013-10-09",
+   "type": "priority",
+   "title": "Priority to DE102013022647.3A"
+  },
+  {
+   "date": "2013-10-09",
+   "type": "priority",
+   "title": "Priority to DE102013016777.9A"
+  },
+  {
+   "date": "2013-10-09",
+   "type": "priority",
+   "title": "Priority to DE102013022553.1A"
+  },
+  {
+   "date": "2013-10-09",
+   "type": "priority",
+   "title": "Priority to EP13004859.8A"
+  },
+  {
+   "date": "2013-10-09",
+   "type": "priority",
+   "title": "Priority to EP15000427.3A"
+  },
+  {
+   "date": "2013-10-11",
+   "type": "priority",
+   "title": "Priority to CN201310472777.3A"
+  },
+  {
+   "date": "2013-10-11",
+   "type": "priority",
+   "title": "Priority to CN201510861010.9A"
+  },
+  {
+   "date": "2013-10-11",
+   "type": "priority",
+   "title": "Priority to CN201510861298.XA"
+  },
+  {
+   "date": "2013-10-11",
+   "type": "priority",
+   "title": "Priority to CN201510861024.0A"
+  },
+  {
+   "date": "2014-04-17",
+   "type": "publication",
+   "title": "Publication of US20140102237A1"
+  },
+  {
+   "date": "2014-11-06",
+   "type": "priority",
+   "title": "Priority to US14/534,363"
+  },
+  {
+   "date": "2014-12-09",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2014-12-09",
+   "type": "publication",
+   "title": "Publication of US8909424B2"
+  },
+  {
+   "date": "2016-08-02",
+   "type": "priority",
+   "title": "Priority to US15/226,541"
+  },
+  {
+   "date": "2016-08-03",
+   "type": "priority",
+   "title": "Priority to US15/226,989"
+  },
+  {
+   "date": "2016-09-14",
+   "type": "priority",
+   "title": "Priority to US15/265,363"
+  },
+  {
+   "date": "2018-08-20",
+   "type": "priority",
+   "title": "Priority to US16/105,199"
+  },
+  {
+   "date": "2019-07-10",
+   "type": "priority",
+   "title": "Priority to US16/507,815"
+  },
+  {
+   "date": "2020-02-05",
+   "type": "priority",
+   "title": "Priority to US16/782,733"
+  },
+  {
+   "date": "2021-02-11",
+   "type": "priority",
+   "title": "Priority to US17/174,210"
+  },
+  {
+   "date": "2023-05-12",
+   "type": "priority",
+   "title": "Priority to US18/316,549"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2033-01-05",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

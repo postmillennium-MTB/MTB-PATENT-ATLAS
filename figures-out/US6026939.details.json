@@ -1,0 +1,720 @@
+{
+ "number": "US6026939",
+ "title": "Shock absorber with stanchion mounted bypass damping",
+ "inventors": [
+  "Robert H. Girvin",
+  "Edward C. Jones, Jr."
+ ],
+ "assignee_original": [
+  "K2 Bike Inc",
+  "Answer Products, Inc.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Answer Products, Inc.",
+  "K2 Bike, Inc.",
+  "Darrell Voss",
+  "Answer Products, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Robert C.",
+  "Fox Robert C.",
+  "Mcjunkin H. P.",
+  "Mcandrews Michael",
+  "Shimano Inc.",
+  "Arvinmeritor Technology, Llc.",
+  "Becker William M.",
+  "Motoczysz",
+  "Chung Shan Institute Of Science And Technology",
+  "Fox Factory, Inc.",
+  "Toyo Tire & Rubber Co., Ltd.",
+  "Spinner Industry Co., Ltd",
+  "Knowles Gareth J",
+  "Aircell Engineering, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Shimano, Inc.",
+  "Jose Gonzalez",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Takahiro Kitami",
+  "Martin Achenbach",
+  "Martin Achenbach",
+  "Cggveritas Services Sa",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Cycles Lapierre",
+  "Specialized Bicycle Components, Inc.",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Giant Manufacturing Co. Ltd",
+  "Giant Manufacturing Co. Ltd",
+  "Giant Manufacturing Co. Ltd",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Dt Swiss Inc.",
+  "Honda Motor Co., Ltd.",
+  "Darrell W. Voss",
+  "北京首赫防务科技有限公司",
+  "广东电网有限责任公司",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Hitachi Astemo, Ltd.",
+  "浙江钻盛科技有限公司",
+  "重庆工业职业技术学院",
+  "Robert E Kemelhor",
+  "Union Oil Co",
+  "Destech Labs Inc",
+  "Canadian Nat Railway Co",
+  "Nasa",
+  "John L Hagy",
+  "General Electric Company",
+  "Fox Jr Robert C",
+  "Massachusetts Institute Of Technology",
+  "Kayaba Ind Co Ltd",
+  "Nihon Dempa Kogyo Co., Ltd.",
+  "Allen Dillis V",
+  "Atsugi Motor Parts, Limited",
+  "Aisin Seiki",
+  "Acushnet Company",
+  "Nippondenso Co., Ltd.",
+  "Monroe Auto Equipment Company",
+  "Ohlins Racing Ab",
+  "Ford Motor Company",
+  "Component Sales & Consultants, Inc.",
+  "Klein Bicycle Corporation",
+  "Manitou Mountain Bikes, Inc.",
+  "Chen; Tsai-Lie",
+  "Kabushiki Kaisha Komatsu Seisakusho",
+  "Ohlins Racing Ab",
+  "Carr; Donald W.",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Robert E Kemelhor",
+  "Union Oil Co",
+  "Destech Labs Inc",
+  "Canadian Nat Railway Co",
+  "Nasa",
+  "John L Hagy",
+  "General Electric Company",
+  "Fox Jr Robert C",
+  "Kayaba Ind Co Ltd",
+  "Massachusetts Institute Of Technology",
+  "Massachusetts Institute Of Technology",
+  "Allen Dillis V",
+  "Nihon Dempa Kogyo Co., Ltd.",
+  "Ohlins Racing Ab",
+  "Ohlins Racing Ab",
+  "Atsugi Motor Parts, Limited",
+  "Nippondenso Co., Ltd.",
+  "Aisin Seiki",
+  "Monroe Auto Equipment Company",
+  "Acushnet Company",
+  "Kabushiki Kaisha Komatsu Seisakusho",
+  "Component Sales & Consultants, Inc.",
+  "Component Sales & Consultants, Inc.",
+  "Klein Bicycle Corporation",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Ford Motor Company",
+  "Manitou Mountain Bikes, Inc.",
+  "Manitou Mountain Bikes, Inc.",
+  "Chen; Tsai-Lie",
+  "Carr; Donald W.",
+  "Answer Products, Inc.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Answer Products, Inc.",
+  "Answer Products, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Mcandrews Michael",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Mcandrews Michael",
+  "K2 Bike, Inc.",
+  "Mcjunkin H. P.",
+  "Voss Darrell W",
+  "Darrell Voss",
+  "Fox Factory, Inc.",
+  "Becker William M.",
+  "Knowles Gareth J",
+  "Fox Factory, Inc.",
+  "Fox Factory, Incorporated",
+  "Fox Factory, Inc.",
+  "Fox Factory Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Robert C",
+  "Fox Factory, Inc.",
+  "Fox Robert C.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Robert C.",
+  "Toyo Tire & Rubber Co., Ltd.",
+  "Arvinmeritor Technology, Llc.",
+  "Motoczysz",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Aircell Engineering, Inc.",
+  "Chung Shan Institute Of Science And Technology",
+  "Spinner Industry Co., Ltd",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Takahiro Kitami",
+  "Takahiro Kitami",
+  "Specialized Bicycle Components, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Jose Gonzalez",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Martin Achenbach",
+  "Martin Achenbach",
+  "Dt Swiss Inc.",
+  "Dt Swiss Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Shimano Inc.",
+  "Cggveritas Services Sa",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "株式会社岛野",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Sram, Llc",
+  "Cycles Lapierre",
+  "Cycles Lapierre",
+  "Giant Manufacturing Co. Ltd",
+  "Dt Swiss Inc.",
+  "Darrell W. Voss",
+  "Giant Manufacturing Co. Ltd",
+  "Giant Manufacturing Co. Ltd",
+  "Honda Motor Co., Ltd.",
+  "Honda Motor Co., Ltd.",
+  "Hitachi Astemo, Ltd.",
+  "Hitachi Astemo, Ltd.",
+  "Sram, Llc",
+  "北京首赫防务科技有限公司",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "广东电网有限责任公司",
+  "浙江钻盛科技有限公司",
+  "重庆工业职业技术学院"
+ ],
+ "assignee_current": [
+  "K2 Corp"
+ ],
+ "application": "US08/970,820",
+ "priority_date": "1997-05-15",
+ "filing_date": "1997-11-14",
+ "publication_date": "2000-02-22",
+ "grant_date": "2000-02-22",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2017-05-15",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A dampener (628) for a shock absorber of a vehicle, such as a bicycle, is mounted within a telescoping front fork including a stanchion tube (116) and a coaxial slide tube (618). The dampener includes an internally received hydraulic fluid sleeve (640) that defines a hydraulic chamber (648) in which a piston assembly (732) is disposed. Movement of the piston assembly through hydraulic fluid within the hydraulic chamber is selectively adjusted by metering the flow of bypass hydraulic fluid to the back side of the piston assembly by adjusting a responsive valve assembly (670) disposed longitudinally within the stanchion tube. The responsive valve assembly includes a piezoelectric bender (702) that is controlled by circuitry (712) to change its biasing relative to a valve member (694) in response to sensed velocity and/or displacement of the piston assembly.",
+ "family": [
+  "US6026939A"
+ ],
+ "cites": [
+  {
+   "pn": "US3059915A",
+   "title": "Unitary fluid magnetic spring, shock and lockout device"
+  },
+  {
+   "pn": "US3240295A",
+   "title": "Motion damping device"
+  },
+  {
+   "pn": "US3376031A",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US3614615A",
+   "title": "Railway vehicle speed indication system"
+  },
+  {
+   "pn": "US3874635A",
+   "title": "Ultrasonically bonded valve assembly"
+  },
+  {
+   "pn": "US3894437A",
+   "title": "Method of and means for dynamic gait analysis"
+  },
+  {
+   "pn": "US4045738A",
+   "title": "Variable reluctance speed sensor of integral construction utilizing a shielded high coercive force rare earth magnet positioned directly adjacent the sensing rotating element"
+  },
+  {
+   "pn": "US4132395A",
+   "title": "Shock absorber with improved extension damping"
+  },
+  {
+   "pn": "US4565940A",
+   "title": "Method and apparatus using a piezoelectric film for active control of vibrations"
+  },
+  {
+   "pn": "JPS6113041A",
+   "title": "Damping-force adjusting structure of hydraulic buffer"
+  },
+  {
+   "pn": "US4894577A",
+   "title": "Piezoelectric vibrator wherein the relative vibration level of unnecessary vibrations is damped, and method of damping the relative vibration level of unnecessary vibrations of the piezoelectric vibrator"
+  },
+  {
+   "pn": "US4940236A",
+   "title": "Computer golf club"
+  },
+  {
+   "pn": "US4961483A",
+   "title": "Variable damping characteristics shock absorber with feature of generation of piston stroke direction indicative signal"
+  },
+  {
+   "pn": "DE4109180A1",
+   "title": "Shock-absorber with variable damping for motor vehicle - employs voltage-dependent deformation of piezoelectric discs coupled by variable-ratio lever to fluid channel"
+  },
+  {
+   "pn": "US5054785A",
+   "title": "Game ball support device and piezoelectric ball motion detector"
+  },
+  {
+   "pn": "US5097171A",
+   "title": "Piezo-actuator shock absorber damping force controlling system having abnormality detection function"
+  },
+  {
+   "pn": "US5154263A",
+   "title": "Method and apparatus for controlling the flow of damping fluid through a piston"
+  },
+  {
+   "pn": "US5201388A",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US5267589A",
+   "title": "Piezoelectric pressure control valve"
+  },
+  {
+   "pn": "US5278496A",
+   "title": "High output and environmentally impervious variable reluctance sensor"
+  },
+  {
+   "pn": "US5405159A",
+   "title": "High efficiency bicycle suspension"
+  },
+  {
+   "pn": "US5445401A",
+   "title": "Suspension fork for bicycles"
+  },
+  {
+   "pn": "US5449189A",
+   "title": "Delayed-return suspension fork for a bicycle"
+  },
+  {
+   "pn": "US5450009A",
+   "title": "Magnetic sensor and structure of its mounting"
+  },
+  {
+   "pn": "US5454452A",
+   "title": "Absorber arrangement"
+  },
+  {
+   "pn": "US5590908A",
+   "title": "Sports board having a pressure sensitive panel responsive to contact between the sports board and a surface being ridden"
+  },
+  {
+   "pn": "US5593007A",
+   "title": "Shock absorber with third fluid chamber"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6120049A",
+   "title": "Bicycle shock absorber including lockout means"
+  },
+  {
+   "pn": "US6325402B1",
+   "title": "Handlebars support structure for a motorcycle"
+  },
+  {
+   "pn": "US6360858B2",
+   "title": "Damping apparatus for bicycle forks"
+  },
+  {
+   "pn": "US6382370B1",
+   "title": "Shock absorber with an adjustable lock-out value and two-stage flow restriction"
+  },
+  {
+   "pn": "WO2002081257A2",
+   "title": "Vehicles and methods using center of gravity and mass shift control system"
+  },
+  {
+   "pn": "US6505719B2",
+   "title": "Damping apparatus for bicycle forks"
+  },
+  {
+   "pn": "US6581948B2",
+   "title": "Inertia valve shock absorber"
+  },
+  {
+   "pn": "US6604751B2",
+   "title": "Inertia valve shock absorber"
+  },
+  {
+   "pn": "US20030213662A1",
+   "title": "Inertia valve shock absorber"
+  },
+  {
+   "pn": "US20040222056A1",
+   "title": "Inertia valve shock absorber"
+  },
+  {
+   "pn": "US6837507B1",
+   "title": "Modular suspension strut assembly for bicycle pedal height adjustment"
+  },
+  {
+   "pn": "US20050023094A1",
+   "title": "Bicycle damping enhancement system"
+  },
+  {
+   "pn": "US20050035572A1",
+   "title": "Bicycle suspension assembly"
+  },
+  {
+   "pn": "US6883650B2",
+   "title": "Adjustable shock absorber"
+  },
+  {
+   "pn": "US20050087953A1",
+   "title": "Bicycle fork cartridge assembly"
+  },
+  {
+   "pn": "US6979011B2",
+   "title": "Motorcycle fork bottom having different longitudinal stiffness and adjustable lateral stiffness"
+  },
+  {
+   "pn": "US6986521B1",
+   "title": "Vibration suppressed bicycle structure"
+  },
+  {
+   "pn": "US20060065496A1",
+   "title": "Inertia valve shock absorber"
+  },
+  {
+   "pn": "US20060071380A1",
+   "title": "Vibration isolator"
+  },
+  {
+   "pn": "US7063343B1",
+   "title": "Front fork damper for bicycle"
+  },
+  {
+   "pn": "US7451966B1",
+   "title": "Isolator mount for shock and vibration"
+  },
+  {
+   "pn": "US7469914B2",
+   "title": "Control system for motorcycle fork"
+  },
+  {
+   "pn": "US20090001684A1",
+   "title": "Bicycle suspension assembly"
+  },
+  {
+   "pn": "US20090255768A1",
+   "title": "Bicycle suspension having stroke and damper adjustment"
+  },
+  {
+   "pn": "US20090267316A1",
+   "title": "Bicycle shock assemblies"
+  },
+  {
+   "pn": "US20090277732A1",
+   "title": "Bicycle damper"
+  },
+  {
+   "pn": "US20090277736A1",
+   "title": "Bicycle damper"
+  },
+  {
+   "pn": "US20100024184A1",
+   "title": "Method of changing damping characteristics of twin-tube shock absorber"
+  },
+  {
+   "pn": "US20100117321A1",
+   "title": "Suspension fork"
+  },
+  {
+   "pn": "US20100117329A1",
+   "title": "Suspension fork for a bicycle"
+  },
+  {
+   "pn": "US20120176863A1",
+   "title": "Portable device and method to generate seismic waves"
+  },
+  {
+   "pn": "EP2505469A1",
+   "title": "Bicycle component control apparatus"
+  },
+  {
+   "pn": "US8489277B2",
+   "title": "Electronic suspension control apparatus"
+  },
+  {
+   "pn": "US8607942B2",
+   "title": "Suspension damper having inertia valve and user adjustable pressure-relief"
+  },
+  {
+   "pn": "EP2712798A1",
+   "title": "Electric suspension device and motorcycle"
+  },
+  {
+   "pn": "FR3006986A1",
+   "title": "IMPROVEMENT TO A SUSPENSION SYSTEM FOR A BICYCLE"
+  },
+  {
+   "pn": "US8960389B2",
+   "title": "Bicycle shock absorber with slidable inertia mass"
+  },
+  {
+   "pn": "US8998231B2",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US20150375593A1",
+   "title": "Methods and apparatus for vehicle suspension having multiple gas volumes"
+  },
+  {
+   "pn": "US20160046339A1",
+   "title": "Apparatus for detecting riding posture"
+  },
+  {
+   "pn": "US9540067B2",
+   "title": "Automatic shock absorber system for a bicycle"
+  },
+  {
+   "pn": "US9676441B2",
+   "title": "Automatic shock absorber system for bicycle"
+  },
+  {
+   "pn": "US9688347B2",
+   "title": "Vehicle suspension damper"
+  },
+  {
+   "pn": "US9797467B2",
+   "title": "Methods and apparatus for combined variable damping and variable spring rate suspension"
+  },
+  {
+   "pn": "US10099743B2",
+   "title": "Suspension control system for a bicycle, bicycle, and suspension control method"
+  },
+  {
+   "pn": "US20190031263A1",
+   "title": "Saddle-type vehicle"
+  },
+  {
+   "pn": "US10351206B2",
+   "title": "Vehicle terrain-tracking systems"
+  },
+  {
+   "pn": "CN111174068A",
+   "title": "Support with support arm is applied to on-vehicle unmanned vehicles and is listened and defense equipment"
+  },
+  {
+   "pn": "CN112072437A",
+   "title": "Wire connecting pliers"
+  },
+  {
+   "pn": "US10900539B2",
+   "title": "Fluid damper having a damping profile favorable for absorbing the full range of compression forces, including low- and high-speed compression forces"
+  },
+  {
+   "pn": "US11040754B2",
+   "title": "Dampers for bicycle suspension components"
+  },
+  {
+   "pn": "EP3895966A1",
+   "title": "Integrated active valve assembly"
+  },
+  {
+   "pn": "US20210354523A1",
+   "title": "Suspension control device"
+  },
+  {
+   "pn": "CN116658561A",
+   "title": "Damping adjustable shock absorber"
+  },
+  {
+   "pn": "CN119510001A",
+   "title": "A testing device and a testing method for a variable damping shock absorber of a vehicle"
+  }
+ ],
+ "events": [
+  {
+   "date": "1997-05-15",
+   "type": "external-priority",
+   "title": "Priority claimed from US08/857,125"
+  },
+  {
+   "date": "1997-07-11",
+   "type": "external-priority",
+   "title": "Priority claimed from US08/891,528"
+  },
+  {
+   "date": "1997-11-14",
+   "type": "filed",
+   "title": "Application filed by K2 Bike Inc"
+  },
+  {
+   "date": "1997-11-14",
+   "type": "priority",
+   "title": "Priority to US08/970,820"
+  },
+  {
+   "date": "1998-05-15",
+   "type": "priority",
+   "title": "Priority to DE69833372T"
+  },
+  {
+   "date": "1998-05-15",
+   "type": "priority",
+   "title": "Priority to AU75774/98A"
+  },
+  {
+   "date": "1998-05-15",
+   "type": "priority",
+   "title": "Priority to PCT/US1998/010129"
+  },
+  {
+   "date": "1998-05-15",
+   "type": "reassignment",
+   "title": "Assigned to K2 BIKE INC."
+  },
+  {
+   "date": "1998-05-15",
+   "type": "priority",
+   "title": "Priority to EP98923488A"
+  },
+  {
+   "date": "1998-09-09",
+   "type": "priority",
+   "title": "Priority to US09/152,137"
+  },
+  {
+   "date": "1998-11-13",
+   "type": "priority",
+   "title": "Priority to CA002310103A"
+  },
+  {
+   "date": "1998-11-13",
+   "type": "priority",
+   "title": "Priority to DE69813001T"
+  },
+  {
+   "date": "1998-11-13",
+   "type": "priority",
+   "title": "Priority to PCT/US1998/024312"
+  },
+  {
+   "date": "1998-11-13",
+   "type": "priority",
+   "title": "Priority to AT98957946T"
+  },
+  {
+   "date": "1998-11-13",
+   "type": "priority",
+   "title": "Priority to AU14083/99A"
+  },
+  {
+   "date": "1998-11-13",
+   "type": "priority",
+   "title": "Priority to EP98957946A"
+  },
+  {
+   "date": "2000-02-22",
+   "type": "publication",
+   "title": "Publication of US6026939A"
+  },
+  {
+   "date": "2000-02-22",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2006-05-08",
+   "type": "reassignment",
+   "title": "Assigned to K-2 CORPORATION"
+  },
+  {
+   "date": "2017-05-15",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}

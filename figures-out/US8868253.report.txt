@@ -1,0 +1,223 @@
+patent: US8868253
+source: https://patentimages.storage.googleapis.com/68/08/ac/4f8d0b775b308e/US8868253.pdf
+pages: 11
+per-page extracted text length: {1: 3105, 2: 0, 3: 57, 4: 83, 5: 57, 6: 57, 7: 7028, 8: 7301, 9: 7732, 10: 6938, 11: 1686}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+USOO8868253B2
+
+(12) United States Patent
+
+(10) Patent No.:
+
+Hashimoto et al.
+(54)
+
+(56)
+
+BICYCLE COMMUNICATION ADAPTER
+
+References Cited
+
+2006/0226879 A1 * 10, 2006 Kitamura ........................ 327.94
+
+(73) Assignee: Shimano Inc., Osaka (JP)
+Subject to any disclaimer, the term of this
+patent is extended or adjusted under 35
+U.S.C. 154(b) by 183 days.
+
+2007/0149258 A1*
+
+6/2007 Tokunaga ......
+
+2011/0267.178 A1*
+2011/0310519 A1*
+2012fO253600 A1*
+2012fO253.601 A1*
+2012fO25.3606 A1*
+
+11/2011
+12/2011
+10/2012
+10/2012
+10/2012
+
+Prior Publication Data
+
+US 2013/OO3O603 A1
+
+(30)
+
+(52)
+
+9, 2003
+10/2003
+4/2005
+11, 2004
+10, 2010
+
+OTHER PUBLICATIONS
+
+European Search Report of corresponding EP Application. No. 1217
+4803.2 dated Oct. 24, 2012.
+
+(JP) ................................. 2011-167758
+
+Int. C.
+G06F 9/00
+GOSC 9/16
+H02.4/00
+B60L. I5/00
+H4B 3/54
+B60L 3/00
+B62M 25/08
+U.S. C.
+
+(2011.01)
+(2006.01)
+(2006.01)
+(2006.01)
+(2006.01)
+(2006.01)
+(2006.01)
+
+* cited by examiner
+Primary Examiner — Behrang Badii
+Assistant Examiner — Demetra Smith-Stewart
+
+(74) Attorney, Agent, or Firm — Global IP Counselors
+(57)
+
+CPC ........... B60L 3/0084 (2013.01); B60L 2200/12
+
+(2013.01); B60L 15/00 (2013.01); Y02T 90/16
+(2013.01); H04B 2203/5454 (2013.01); H04B
+2203/547 (2013.01); H04B 3/548 (2013.01);
+B62M 25/08 (2013.01)
+USPC .............. 701/1; 307/38; 307/116:340/12.32:
+
+340/12.39:455/574
+
+(58)
+
+1343.253 A1
+1357 678 A1
+1520 773 A1
+2004-336483
+10-098.9678
+
+Jan. 31, 2013
+
+Foreign Application Priority Data
+
+Jul. 29, 2011
+
+(51)
+
+EP
+EP
+EP
+JP
+KR
+
+Jul. 12, 2012
+
+(65)
+
+... 455,574
+
+Nishihara et al.
+340, 12.39
+Baba et al. .........
+... 361 (91.1
+Ichida et al. .................... 7O1/37
+Ichida et al. .................... 7O1/37
+Takamoto et al. .............. TO1/48
+
+FOREIGN PATENT DOCUMENTS
+
+(21) Appl. No.: 13/547,673
+(22) Filed:
+
+Oct. 21, 2014
+
+U.S. PATENT DOCUMENTS
+
+(75) Inventors: Akinori Hashimoto, Osaka (JP);
+Tetsuya Matsumoto, Osaka (JP)
+(*) Notice:
+
+US 8,868,253 B2
+
+(45) Date of Patent:
+
+Field of Classification Search
+None
+
+See application file for complete search history.
+
+ABSTRACT
+
+A bicycle communication adapter is provided with a Voltage
+converting component, a signal converting component and a
+Superimposing component. The Voltage converting compo
+nent is configured to converta received Voltage Supplied from
+a bicycle electrical management system to a converted Volt
+age suitable for at least one of a plurality of electric devices of
+a bicycle electrical system. The signal converting component
+is configured to convert a received signal outputted from a
+bicycle electrical management system into a converted signal
+compliant with a standard for powerline communication. The
+Superimposing component is configured to Superimpose the
+converted signal converted by the signal converting compo
+nent onto the converted Voltage converted by the Voltage
+converting component.
+9 Claims, 5 Drawing Sheets
+26 26
+
+26 26
+
+2
+
+14
+
+OECHANGING
+
+N
+
+BATERYNT
+
+2
+16r
+
+25
+
+252
+
+26
+FirsTST
+OERANGEVICE
+
+25
+
+S.R
+ST-R)
+
+SWICY
+BCYCE
+ANAGEMENT
+SYSTER
+
+CONCATION
+ADAPER
+
+SECONSHIFT
+OPERANGEVICE
+
+(ST
+SCX
+SWTCY
+
+6F
+
+

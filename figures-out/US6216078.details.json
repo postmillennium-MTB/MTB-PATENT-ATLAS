@@ -1,0 +1,653 @@
+{
+ "number": "US6216078",
+ "title": "Electrical operating device for bicycles",
+ "inventors": [
+  "Masahiko Jinbo",
+  "Masahiko Fukuda",
+  "Takeo Abe"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Mikko Saarisalo",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Oliver Gerundt",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Fox Factory, Inc",
+  "Classified Cycling BV",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Sram Deutschland Gmbh",
+  "ヴアブコ・ゲゼルシヤフト・ミツト・ベシユレンクテル・ハフツング",
+  "Shimano Inc",
+  "L A M S R L",
+  "Gustav Magenwirth Gmbh & Co. Kg",
+  "株式会社シマノ",
+  "ブリヂストンサイクル株式会社",
+  "公二 宇野",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "久鼎金属实业股份有限公司",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "彥豪金屬工業股份有限公司",
+  "Campagnolo Srl",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "Shimano Inc.",
+  "Classified Cycling Bv",
+  "广东高标智能科技股份有限公司",
+  "Mcculloch Corp",
+  "Lucas Industries Limited",
+  "Claude Genzling",
+  "Campagnolo S.P.A.",
+  "Campagnolo S.R.L.",
+  "Mc Govern; James Robert",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Electric Transportation Company, Llc",
+  "ミノルタ株式会社",
+  "株式会社シマノ",
+  "E.B.T., Inc.",
+  "Fichtel & Sachs Ag",
+  "Cable Ready, Inc.",
+  "Antonio Romano",
+  "Akebono Brake Ind Co Ltd",
+  "株式会社シマノ",
+  "Mcculloch Corp",
+  "Lucas Industries Limited",
+  "Claude Genzling",
+  "Campagnolo S.P.A.",
+  "Campagnolo S.R.L.",
+  "Shimano, Inc.",
+  "Mc Govern; James Robert",
+  "Electric Transportation Company, Llc",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Mikko Saarisalo",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc",
+  "Shimano Inc.",
+  "Oliver Gerundt",
+  "Robert Bosch Gmbh",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Classified Cycling BV",
+  "Sram Deutschland Gmbh"
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US08/991,260",
+ "priority_date": "1996-12-20",
+ "filing_date": "1997-12-16",
+ "publication_date": "2001-04-10",
+ "grant_date": "2001-04-10",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2017-12-16",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "An electrical operating device for a bicycle includes a brake control device adapted to be mounted to a handlebar of the bicycle and a switching device integrated with the brake control device. The brake control device includes a first operating member that moves along a first path for controlling the operation of a brake, and the switching device outputs electrical signals in response to movement of the switching device along a second path different from the first path.",
+ "family": [
+  "CN1094863C",
+  "CN1185397A",
+  "CN1265998C",
+  "CN1496920A",
+  "DE69732472D1",
+  "DE69732472T2",
+  "DE69739365D1",
+  "EP0849159A2",
+  "EP0849159A3",
+  "EP0849159B1",
+  "EP1473221A2",
+  "EP1473221A3",
+  "EP1473221B1",
+  "JP3321045B2",
+  "JPH10230888A",
+  "TW345555B",
+  "US20010012978A1",
+  "US6216078B1",
+  "US6418368B2"
+ ],
+ "cites": [
+  {
+   "pn": "US3921745A",
+   "title": "Electric bicycle"
+  },
+  {
+   "pn": "US4044852A",
+   "title": "Electrically assisted cycle"
+  },
+  {
+   "pn": "US4071892A",
+   "title": "Bicycle and information-producing assembly carried thereby"
+  },
+  {
+   "pn": "US4859984A",
+   "title": "Device for displaying the gear parameters of a bicycle or the like"
+  },
+  {
+   "pn": "US5479776A",
+   "title": "Control device of a bicycle gear change"
+  },
+  {
+   "pn": "US5662187A",
+   "title": "Electrically assisted pedalled bicycle"
+  },
+  {
+   "pn": "US5732598A",
+   "title": "Shifting apparatus for a bicycle"
+  },
+  {
+   "pn": "US5775168A",
+   "title": "Combined brake and shifting device"
+  },
+  {
+   "pn": "US5842535A",
+   "title": "Electric drive assembly for bicycles"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6418368B2",
+   "title": "Electrical operating device for bicycles"
+  },
+  {
+   "pn": "US20030197600A1",
+   "title": "Electrical communication system for a bicycle"
+  },
+  {
+   "pn": "US20030197427A1",
+   "title": "Power control apparatus for a bicycle"
+  },
+  {
+   "pn": "US6647823B2",
+   "title": "Bicycle control device"
+  },
+  {
+   "pn": "US6691591B2",
+   "title": "Bicycle control device"
+  },
+  {
+   "pn": "US20040089092A1",
+   "title": "Electrical control device for motor driven derailleur for bicycle"
+  },
+  {
+   "pn": "US20040102269A1",
+   "title": "Combined analog and digital derailleur position processing apparatus"
+  },
+  {
+   "pn": "US20040237697A1",
+   "title": "Bicycle shift operating device"
+  },
+  {
+   "pn": "US20050067203A1",
+   "title": "Apparatus for providing electrical signals to bicycle components"
+  },
+  {
+   "pn": "US20050109577A1",
+   "title": "Electrical shift and brake control device"
+  },
+  {
+   "pn": "US6941834B2",
+   "title": "Bicycle component operating device"
+  },
+  {
+   "pn": "US20050211014A1",
+   "title": "Electrical bicycle shift control device"
+  },
+  {
+   "pn": "US20050229735A1",
+   "title": "Electrical bicycle shift control device"
+  },
+  {
+   "pn": "US20060086588A1",
+   "title": "Shift and brake control device"
+  },
+  {
+   "pn": "US7100471B2",
+   "title": "Bicycle control device"
+  },
+  {
+   "pn": "US20060213311A1",
+   "title": "Bicycle control device"
+  },
+  {
+   "pn": "EP1724189A2",
+   "title": "Position control mechanism for bicycle control device"
+  },
+  {
+   "pn": "EP1728714A2",
+   "title": "Bicycle control device"
+  },
+  {
+   "pn": "US20070017316A1",
+   "title": "Bicycle shift position control mechanism"
+  },
+  {
+   "pn": "US20070068313A1",
+   "title": "Bicycle shift control mechanism"
+  },
+  {
+   "pn": "US20070068316A1",
+   "title": "Bicycle shift operating device with a multi-direction operating member"
+  },
+  {
+   "pn": "US20070137361A1",
+   "title": "Bicycle operating component with electrical shift control switch"
+  },
+  {
+   "pn": "US20070178715A1",
+   "title": "Bicycle control device"
+  },
+  {
+   "pn": "US20070193390A1",
+   "title": "Bicycle shift control device"
+  },
+  {
+   "pn": "US20070193389A1",
+   "title": "Bicycle shift control device"
+  },
+  {
+   "pn": "US20070263560A1",
+   "title": "Push-to-talk over cellular group set-up and handling using near field communication (NFC)"
+  },
+  {
+   "pn": "US20080022803A1",
+   "title": "Bicycle shift control device"
+  },
+  {
+   "pn": "US20080087126A1",
+   "title": "Bicycle shifting control apparatus"
+  },
+  {
+   "pn": "US20080087131A1",
+   "title": "Bicycle handlebar assembly and bicycle brake/derailleur operating unit"
+  },
+  {
+   "pn": "US20080168856A1",
+   "title": "Bicycle brake and shift operating device"
+  },
+  {
+   "pn": "US20080210046A1",
+   "title": "Control device for a bicycle and bicycle comprising same"
+  },
+  {
+   "pn": "US20080210043A1",
+   "title": "Control device for a bicycle and bicycle comprising same"
+  },
+  {
+   "pn": "US20080210045A1",
+   "title": "Control device for a bicycle and bicycle comprising same"
+  },
+  {
+   "pn": "US20080257098A1",
+   "title": "Bicycle operating device"
+  },
+  {
+   "pn": "US20090031841A1",
+   "title": "Bicycle control device"
+  },
+  {
+   "pn": "US20090054182A1",
+   "title": "Bicycle component with position sensing"
+  },
+  {
+   "pn": "US20090188340A1",
+   "title": "Bicycle control device"
+  },
+  {
+   "pn": "US20090235772A1",
+   "title": "Bar end electric shifter"
+  },
+  {
+   "pn": "US20090291789A1",
+   "title": "Motion resisting apparatus for a bicycle derailleur"
+  },
+  {
+   "pn": "US7628095B2",
+   "title": "Bicycle shifting mechanism"
+  },
+  {
+   "pn": "EP2210804A2",
+   "title": "Bicycle control device"
+  },
+  {
+   "pn": "US20100269623A1",
+   "title": "Bicycle component operating device"
+  },
+  {
+   "pn": "US20100294068A1",
+   "title": "Electrical bicycle shift control device"
+  },
+  {
+   "pn": "US20110011197A1",
+   "title": "Bar end electric shifter for bicycle"
+  },
+  {
+   "pn": "USRE43501E1",
+   "title": "Electric control device for a motor-driven derailleur for bicycles"
+  },
+  {
+   "pn": "DE102013013342A1",
+   "title": "Bicycle control device"
+  },
+  {
+   "pn": "DE102013013043A1",
+   "title": "Bicycle control device"
+  },
+  {
+   "pn": "US20140224055A1",
+   "title": "Method for electronically controlling a bicycle gearshift and electronically servo-assisted bicycle gearshift"
+  },
+  {
+   "pn": "US20140229054A1",
+   "title": "Method and device for detecting wear on an electric bicycle"
+  },
+  {
+   "pn": "DE102015100784A1",
+   "title": "BIKE CONTROL DEVICE"
+  },
+  {
+   "pn": "US9233730B2",
+   "title": "Bicycle control device"
+  },
+  {
+   "pn": "US10479438B2",
+   "title": "Bicycle brake and shift operating device"
+  },
+  {
+   "pn": "US20200262512A1",
+   "title": "Bicycle control system"
+  },
+  {
+   "pn": "US20210070387A1",
+   "title": "Lever assembly for positive lock adjustable seat post"
+  },
+  {
+   "pn": "EP4313745A2",
+   "title": "Control device for a bicycle"
+  },
+  {
+   "pn": "US11897571B2",
+   "title": "Seat post"
+  },
+  {
+   "pn": "US11964731B2",
+   "title": "Bicycle control system"
+  },
+  {
+   "pn": "US12038062B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US12103349B2",
+   "title": "Methods and apparatus for selective spring pre-load adjustment"
+  },
+  {
+   "pn": "US12163569B2",
+   "title": "Methods and apparatus for suspension adjustment"
+  },
+  {
+   "pn": "US12263911B2",
+   "title": "Bicycle control system"
+  },
+  {
+   "pn": "US12371122B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US12377699B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "DE102013001525C5",
+   "title": "Bicycle control device for controlling an electrical device"
+  },
+  {
+   "pn": "US12491961B2",
+   "title": "Seat post"
+  },
+  {
+   "pn": "US12539729B2",
+   "title": "Methods and apparatus for suspension set up"
+  },
+  {
+   "pn": "US12715545B2",
+   "title": "Methods for controlling shifting of a bicycle"
+  }
+ ],
+ "events": [
+  {
+   "date": "",
+   "type": "litigation",
+   "title": "First worldwide family litigation filed"
+  },
+  {
+   "date": "1997-12-16",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "1998-08-04",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO, INC."
+  },
+  {
+   "date": "1998-08-04",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO, INC."
+  },
+  {
+   "date": "1998-08-04",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO, INC."
+  },
+  {
+   "date": "2001-03-16",
+   "type": "priority",
+   "title": "Priority to US09/811,858"
+  },
+  {
+   "date": "2001-04-10",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2001-04-10",
+   "type": "publication",
+   "title": "Publication of US6216078B1"
+  },
+  {
+   "date": "2017-12-16",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

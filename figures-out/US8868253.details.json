@@ -1,0 +1,404 @@
+{
+ "number": "US8868253",
+ "title": "Bicycle communication adapter",
+ "inventors": [
+  "Akinori Hashimoto",
+  "Tetsuya Matsumoto"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Ford Global Technologies, Llc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Microchip Technology Incorporated",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo Srl",
+  "株式会社シマノ",
+  "Campagnolo Srl",
+  "株式会社シマノ",
+  "Shimano Inc.",
+  "Campagnolo Srl",
+  "Valeo Comfort & Driving Assistance",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "Panasonic Intellectual Property Management Co., Ltd.",
+  "Sram, Llc",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "Alps Electric Co., Ltd.",
+  "Shimano Inc.",
+  "Nippon Soken Inc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Matsushita Electric Industrial Co., Ltd.",
+  "주식회사 위트콤",
+  "Shimano Inc.",
+  "Panasonic Corporation",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Smith Lawrence C",
+  "Yazaki Corp",
+  "Inari, Inc.",
+  "住友電気工業株式会社",
+  "Sunstar Eng Inc",
+  "株式会社デンソー",
+  "株式会社シマノ",
+  "株式会社オートネットワーク技術研究所",
+  "Auto Network Gijutsu Kenkyusho:Kk",
+  "Mitsubishi Materials Corp",
+  "株式会社アウトスタンディングテクノロジー",
+  "パナソニック株式会社",
+  "Panasonic Electric Works Co Ltd",
+  "Alps Electric Co., Ltd.",
+  "Shimano Inc.",
+  "Nippon Soken Inc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Matsushita Electric Industrial Co., Ltd.",
+  "주식회사 위트콤",
+  "Shimano Inc.",
+  "Panasonic Corporation",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factoory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Fox Factory, Inc."
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US13/547,673",
+ "priority_date": "2011-07-29",
+ "filing_date": "2012-07-12",
+ "publication_date": "2014-10-21",
+ "grant_date": "2014-10-21",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2033-01-11",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A bicycle communication adapter is provided with a voltage converting component, a signal converting component and a superimposing component. The voltage converting component is configured to convert a received voltage supplied from a bicycle electrical management system to a converted voltage suitable for at least one of a plurality of electric devices of a bicycle electrical system. The signal converting component is configured to convert a received signal outputted from a bicycle electrical management system into a converted signal compliant with a standard for power line communication. The superimposing component is configured to superimpose the converted signal converted by the signal converting component onto the converted voltage converted by the voltage converting component.",
+ "family": [
+  "CN102897279A",
+  "CN102897279B",
+  "EP2551183A1",
+  "EP2551183B1",
+  "JP2013034038A",
+  "JP5159928B2",
+  "TW201312959A",
+  "TWI462505B",
+  "US20130030603A1",
+  "US8868253B2"
+ ],
+ "cites": [
+  {
+   "pn": "EP1343253A1",
+   "title": "Power line communication modem"
+  },
+  {
+   "pn": "EP1357678A1",
+   "title": "Bicycle control apparatus that communicates power and data over a single transmission path"
+  },
+  {
+   "pn": "JP2004336483A",
+   "title": "External device connection method, in-vehicle communication system, external device"
+  },
+  {
+   "pn": "EP1520773A1",
+   "title": "Electrical component holder for bicycle"
+  },
+  {
+   "pn": "US20060226879A1",
+   "title": "Bicycle electric power unit"
+  },
+  {
+   "pn": "US20070149258A1",
+   "title": "Power supplying apparatus, power line communication apparatus, power line communication system, and power supplying method"
+  },
+  {
+   "pn": "KR100989678B1",
+   "title": "Bicycle rack and terminal for bicycle, and power charge apparatus"
+  },
+  {
+   "pn": "US20110267178A1",
+   "title": "Bicycle electrical system"
+  },
+  {
+   "pn": "US20110310519A1",
+   "title": "Communication device, power supplying method therefor, and power supply system"
+  },
+  {
+   "pn": "US20120253600A1",
+   "title": "Bicycle component control apparatus"
+  },
+  {
+   "pn": "US20120253606A1",
+   "title": "Bicycle component control apparatus"
+  },
+  {
+   "pn": "US20120253601A1",
+   "title": "Bicycle component control apparatus"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20160244005A1",
+   "title": "Wheel rim-mounted regeneration coil-magnet system"
+  },
+  {
+   "pn": "US10029172B2",
+   "title": "Methods and apparatus for virtual competition"
+  },
+  {
+   "pn": "US10036443B2",
+   "title": "Methods and apparatus for suspension adjustment"
+  },
+  {
+   "pn": "US10086892B2",
+   "title": "Lever assembly for positive lock adjustable seat post"
+  },
+  {
+   "pn": "US10336149B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US10414236B2",
+   "title": "Methods and apparatus for selective spring pre-load adjustment"
+  },
+  {
+   "pn": "US10472013B2",
+   "title": "Seat post"
+  },
+  {
+   "pn": "US10550909B2",
+   "title": "Methods and apparatus for suspension lock out and signal generation"
+  },
+  {
+   "pn": "US10591015B2",
+   "title": "Methods and apparatus for suspension adjustment"
+  },
+  {
+   "pn": "US10670106B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US10677309B2",
+   "title": "Methods and apparatus for position sensitive suspension damping"
+  },
+  {
+   "pn": "US10723409B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US10759247B2",
+   "title": "Methods and apparatus for suspension set up"
+  },
+  {
+   "pn": "US10781879B2",
+   "title": "Bypass for a suspension damper"
+  },
+  {
+   "pn": "US10821795B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US10859133B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US11168758B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US11279199B2",
+   "title": "Suspension damper with by-pass valves"
+  },
+  {
+   "pn": "US11279198B2",
+   "title": "Methods and apparatus for controlling a fluid damper"
+  },
+  {
+   "pn": "US11299233B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US11306798B2",
+   "title": "Position sensitive suspension damping with an active valve"
+  },
+  {
+   "pn": "US11472252B2",
+   "title": "Electronic compression and rebound control"
+  },
+  {
+   "pn": "US11499601B2",
+   "title": "Remotely operated bypass for a suspension damper"
+  },
+  {
+   "pn": "US11519477B2",
+   "title": "Compression isolator for a suspension damper"
+  },
+  {
+   "pn": "US11708878B2",
+   "title": "Remotely operated bypass for a suspension damper"
+  },
+  {
+   "pn": "US11859690B2",
+   "title": "Suspension system"
+  },
+  {
+   "pn": "US12122205B2",
+   "title": "Active valve for an internal bypass"
+  },
+  {
+   "pn": "US12491961B2",
+   "title": "Seat post"
+  }
+ ],
+ "events": [
+  {
+   "date": "2012-07-12",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2012-07-26",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO INC."
+  },
+  {
+   "date": "2013-01-31",
+   "type": "publication",
+   "title": "Publication of US20130030603A1"
+  },
+  {
+   "date": "2014-10-21",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2014-10-21",
+   "type": "publication",
+   "title": "Publication of US8868253B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2033-01-11",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

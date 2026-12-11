@@ -1,0 +1,615 @@
+{
+ "number": "US7025522",
+ "title": "Adjustable bicycle seat post assembly",
+ "inventors": [
+  "Wayne Sicz",
+  "Arlen Wisseman"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Associated Spring Raymond",
+  "Shimano Inc.",
+  "Yamakoshi Cozy J",
+  "Marti Michael A",
+  "Look Cycle International",
+  "Fabrizio Pirovano",
+  "Hon Hai Precision Industry Co., Ltd.",
+  "Douglas Chiang",
+  "Mark Johnson",
+  "Chosen Co., Ltd.",
+  "Specialized Bicycle Components, Inc.",
+  "Lammhults Mobel Ab",
+  "Jochen Klieber",
+  "Henry Cienfuegos",
+  "Jung-Yu Hsu",
+  "Grand Rapids Controls Co., Llc",
+  "Brennan James S",
+  "Jeramie Cooper",
+  "Kalloy Industrial Co., Ltd.",
+  "Brian T Myers",
+  "V & M Deutschland Gmbh",
+  "Durashox Technology Co., Ltd.",
+  "Han-Ching Huang",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Ching-Tsang Wu",
+  "Radio Flyer Inc.",
+  "Shimano Kk",
+  "Radio Flyer Inc.",
+  "Shimano Inc.",
+  "Nine Point Eight Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Wonderland Switzerland Ag",
+  "Taiwan Hodaka Industrial Co., Ltd.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Humanchine Company",
+  "D3 Innovation Inc.",
+  "Lupaan Gmbh",
+  "Fox Factory, Inc.",
+  "Jung-Yu Hsu",
+  "C & M Machines LLC",
+  "D3 Innovation Inc.",
+  "Phoenix Contact Gmbh & Co. Kg",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "Fox Factory, Inc.",
+  "D3 Innovation Inc.",
+  "Fox Factory, Inc.",
+  "Kimir Seatpost",
+  "Maverick American Llc",
+  "Kuo Hai P",
+  "Kuo Hai P",
+  "John Fisher",
+  "Savannah River Nuclear Solutions, Llc",
+  "Expresso Fitness Corporation",
+  "Brick Raymond P",
+  "Interactive Fitness Holdings, LLC",
+  "John Fisher",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "John Marking",
+  "Fox Factory, Inc.",
+  "Expresso Fitness Corp.",
+  "David M Haugen",
+  "Espresso Fitness Corp.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Michel Georges Isnard",
+  "김춘추",
+  "Fox Factory, Inc.",
+  "B-Labs AG",
+  "Fox Factory, Inc.",
+  "Zawione Gmbh",
+  "Crank Brothers, Inc",
+  "Decathlon Sa",
+  "Isnard Michel",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "昆山山下贸易有限公司",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Edward Villaume",
+  "南京德朔实业有限公司",
+  "Ford Global Technologies, Llc",
+  "Lukas Eberlberger",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Bmc Switzerland Ag",
+  "太原工业学院",
+  "深圳市创新维自行车有限公司",
+  "William R Bowerman",
+  "Cramer Industries, Inc.",
+  "Henry Cienfuegos",
+  "Peter Bernard Walters",
+  "Excelsior Fitness Equipment Co.",
+  "Richards Roger C",
+  "Henry Cienfuegos",
+  "The United States Of America As Represented By The Administrator Of The National Aeronautics And Space Administration",
+  "Masami Kaido",
+  "Mas-Hamilton Group",
+  "Japan Skyrobot Co., Ltd",
+  "Zurfluh; Louis",
+  "Allen G. Duncan",
+  "Austin A. Walsh",
+  "Allen Gary Duncan",
+  "Trask Brian C.",
+  "Allen Gary Duncan",
+  "John Philip Faltings",
+  "Leslie C. Hoffman",
+  "Salim Khan Mohammad",
+  "William R Bowerman",
+  "Cramer Industries, Inc.",
+  "Henry Cienfuegos",
+  "Peter Bernard Walters",
+  "Excelsior Fitness Equipment Co.",
+  "Richards Roger C",
+  "Henry Cienfuegos",
+  "The United States Of America As Represented By The Administrator Of The National Aeronautics And Space Administration",
+  "Masami Kaido",
+  "Mas-Hamilton Group",
+  "Zurfluh; Louis",
+  "Japan Skyrobot Co., Ltd",
+  "John Philip Faltings",
+  "Allen G. Duncan",
+  "Leslie C. Hoffman",
+  "Austin A. Walsh",
+  "Allen Gary Duncan",
+  "Trask Brian C.",
+  "Allen Gary Duncan",
+  "Associated Spring Raymond",
+  "Associated Spring Raymond",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Look Cycle International",
+  "Look Cycle International",
+  "Yamakoshi Cozy J",
+  "Marti Michael A",
+  "Brennan James S",
+  "Fabrizio Pirovano",
+  "Hon Hai Precision Industry Co., Ltd.",
+  "Hon Hai Precision Industry Co., Ltd.",
+  "Douglas Chiang",
+  "Tien Hsin Indistries Co., Ltd.",
+  "Chosen Co., Ltd.",
+  "Radio Flyer Inc.",
+  "Mark Johnson",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Lammhults Mobel Ab",
+  "Lammhults Mobel Ab",
+  "V & M Deutschland Gmbh",
+  "Vallourec Deutschland Gmbh",
+  "Jochen Klieber",
+  "Jochen Klieber",
+  "Brian T Myers",
+  "Shimano Kk",
+  "Jung-Yu Hsu",
+  "Jung-Yu Hsu",
+  "Henry Cienfuegos",
+  "Specialized Bicycle Components, Inc.",
+  "Grand Rapids Controls Co., Llc",
+  "Jeramie Cooper",
+  "L&P Property Management Company",
+  "Kalloy Industrial Co., Ltd.",
+  "Durashox Technology Co., Ltd.",
+  "Durashox Technology Co., Ltd.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Han-Ching Huang",
+  "Han-Ching Huang",
+  "Nine Point Eight Inc.",
+  "Nine Point Eight Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Ching-Tsang Wu",
+  "Ching-Tsang Wu",
+  "Wonderland Switzerland Ag",
+  "Radio Flyer Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Radio Flyer Inc.",
+  "Humanchine Company",
+  "Taiwan Hodaka Industrial Co., Ltd.",
+  "加拿大商Ｄ３創新公司",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "Lupaan Gmbh",
+  "Lupaan Gmbh",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "D3 Innovation Inc.",
+  "C & M Machines LLC",
+  "Phoenix Contact Gmbh & Co. Kg",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "Jung-Yu Hsu",
+  "Jung-Yu Hsu"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US10/823,464",
+ "priority_date": "2003-04-18",
+ "filing_date": "2004-04-13",
+ "publication_date": "2006-04-11",
+ "grant_date": "2006-04-11",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2024-04-13",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "An adjustable height bicycle seat post assembly comprises a hollow seat post for supporting a bicycle seat slidably supported on plastic shims inside a hollow tube. The hollow tube clamps into the frame of a bicycle. A main spring forces the post upward, but a locking mechanism interconnects the post with the tube in various fixed positions relative to the tube. The locking mechanism includes a foundation and a projection extending from the foundation having a counterbore for guiding a plunger into holes on the post. The locking mechanism adheres to the outside of the tube to bear shearing forces on the plunger. An endcap on the locking mechanism and a top cap on the tube protect the assembly from foreign debris. The locking mechanism may be manipulated remotely using a magnetic switch assembly or manually using a manual assembly.",
+ "family": [
+  "EP1618033A2",
+  "EP1618033A4",
+  "US20040208687A1",
+  "US7025522B2",
+  "WO2004094216A2",
+  "WO2004094216A3"
+ ],
+ "cites": [
+  {
+   "pn": "US510993A",
+   "title": "Mechanism for automatically operating the adjustable saddles of bicycles"
+  },
+  {
+   "pn": "US578011A",
+   "title": "Pieree louis girardet"
+  },
+  {
+   "pn": "US3596958A",
+   "title": "Magnetic lock"
+  },
+  {
+   "pn": "US4113221A",
+   "title": "Locking device"
+  },
+  {
+   "pn": "US4150851A",
+   "title": "Seat for bicycles and the like"
+  },
+  {
+   "pn": "GB2116128A",
+   "title": "Saddle height-adjusting means for a cycle"
+  },
+  {
+   "pn": "EP0148979A2",
+   "title": "Locking attachment for adjustable height bicycle type saddle assembly"
+  },
+  {
+   "pn": "US4919464A",
+   "title": "Magnetically operated latch"
+  },
+  {
+   "pn": "US5044592A",
+   "title": "Adjustable seat for bicycles and the like"
+  },
+  {
+   "pn": "US5061112A",
+   "title": "Method and apparatus for releasably connecting first and second objects"
+  },
+  {
+   "pn": "JPH04362482A",
+   "title": "Saddle device of bicycle"
+  },
+  {
+   "pn": "US5271253A",
+   "title": "Electronic combination lock with magnetic anti-attack interlock"
+  },
+  {
+   "pn": "US5660495A",
+   "title": "Locking-unlocking mechanism for telescopic device"
+  },
+  {
+   "pn": "US5713555A",
+   "title": "Saddle support especially for a bicycle"
+  },
+  {
+   "pn": "US6202971B1",
+   "title": "Adjustable height seat support"
+  },
+  {
+   "pn": "US6354557B1",
+   "title": "Adjustable bicycles seat height assembly"
+  },
+  {
+   "pn": "US6478278B1",
+   "title": "Seat support with adjustable height"
+  },
+  {
+   "pn": "US20020185581A1",
+   "title": "Bicycle seat elevation adjuster"
+  },
+  {
+   "pn": "US6585215B2",
+   "title": "Adjustable height seat support with suspension"
+  },
+  {
+   "pn": "US6631947B2",
+   "title": "Shock-absorbing bicycle seat mount system"
+  },
+  {
+   "pn": "US6640398B2",
+   "title": "Magnetic clasp for jewelry"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20060070832A1",
+   "title": "Hood lift system"
+  },
+  {
+   "pn": "US20060157956A1",
+   "title": "Bicycle seat post fixing structure"
+  },
+  {
+   "pn": "US20070132203A1",
+   "title": "Height adjusting device for a bike seat"
+  },
+  {
+   "pn": "US20080038161A1",
+   "title": "Method For Producing A Catalyst And The Catalyst Made Therefrom"
+  },
+  {
+   "pn": "US20080258517A1",
+   "title": "Saddle Post Supporting Device"
+  },
+  {
+   "pn": "US20090066124A1",
+   "title": "Seat supporting assembly of bicycle"
+  },
+  {
+   "pn": "US20090121099A1",
+   "title": "Height adjusting apparatus"
+  },
+  {
+   "pn": "US20090121451A1",
+   "title": "Seat support structure of a bicycle"
+  },
+  {
+   "pn": "US20090160150A1",
+   "title": "Folding scooter"
+  },
+  {
+   "pn": "US7621595B1",
+   "title": "Bicycle seat having position and angle adjustment functions"
+  },
+  {
+   "pn": "US20090324327A1",
+   "title": "Vertically adjustable bicycle assembly"
+  },
+  {
+   "pn": "US20100196088A1",
+   "title": "Furniture unit"
+  },
+  {
+   "pn": "US20100207351A1",
+   "title": "Adjustable-Length Seat Post"
+  },
+  {
+   "pn": "US7828313B1",
+   "title": "Adjustable bicycle seat"
+  },
+  {
+   "pn": "US20110097139A1",
+   "title": "Longitudinally adjustable assembly for a bicycle seat"
+  },
+  {
+   "pn": "US20110303818A1",
+   "title": "Lift strut with mechanical spring element"
+  },
+  {
+   "pn": "US8079772B1",
+   "title": "Multi-position bicycle seat post assembly"
+  },
+  {
+   "pn": "US20120018475A1",
+   "title": "Mounting device"
+  },
+  {
+   "pn": "US20120027510A1",
+   "title": "Seat post assembly"
+  },
+  {
+   "pn": "USD653997S1",
+   "title": "Coupling plate"
+  },
+  {
+   "pn": "US20120067841A1",
+   "title": "Traction rod for bracing a crane jib"
+  },
+  {
+   "pn": "US20120098175A1",
+   "title": "Bicycle seat post"
+  },
+  {
+   "pn": "US20140133899A1",
+   "title": "Automatically Extensible Telescopic Apparatus"
+  },
+  {
+   "pn": "US8888115B2",
+   "title": "Bicycle seat tube"
+  },
+  {
+   "pn": "US8926216B2",
+   "title": "Adjustable assembly for a bicycle"
+  },
+  {
+   "pn": "US20150034779A1",
+   "title": "Saddle adjustment system"
+  },
+  {
+   "pn": "US20150093182A1",
+   "title": "Fixing device for adjusting a telescoping arrangement"
+  },
+  {
+   "pn": "USD736861S1",
+   "title": "Scooter"
+  },
+  {
+   "pn": "TWI508886B",
+   "title": "Bicycle seat height adjustment method"
+  },
+  {
+   "pn": "USD756465S1",
+   "title": "Scooter"
+  },
+  {
+   "pn": "US20160236739A1",
+   "title": "Bicycle seatpost assembly with cable connecting device"
+  },
+  {
+   "pn": "US9429172B2",
+   "title": "Telescopic position adjustment mechanism"
+  },
+  {
+   "pn": "US9616954B2",
+   "title": "Saddle adjustment system"
+  },
+  {
+   "pn": "US9883750B2",
+   "title": "Frame height adjusting mechanism and frame therewith"
+  },
+  {
+   "pn": "US10005509B2",
+   "title": "Bicycle seat cushion lifting and adjusting device"
+  },
+  {
+   "pn": "US20180334212A1",
+   "title": "Saddle adjustment system"
+  },
+  {
+   "pn": "US10246155B2",
+   "title": "Adjustable assembly for a bicycle"
+  },
+  {
+   "pn": "US10351193B2",
+   "title": "Holding device for positional control of a shaft"
+  },
+  {
+   "pn": "US11364963B2",
+   "title": "Bicycle seat post travel adjustment assembly"
+  },
+  {
+   "pn": "US20220266937A1",
+   "title": "Telescopic seatpost"
+  },
+  {
+   "pn": "US11745817B2",
+   "title": "Offset bushings and alignment features of a dropper seatpost assembly"
+  },
+  {
+   "pn": "US20230348003A1",
+   "title": "Device for Adjusting Seat Height"
+  },
+  {
+   "pn": "US11927012B2",
+   "title": "One piece molded post-tension tendon pocket former with push in retention tabs and method of use thereof"
+  },
+  {
+   "pn": "US11964722B2",
+   "title": "Dropper post assembly for a bicycle"
+  },
+  {
+   "pn": "US20240170900A1",
+   "title": "Electrical connector with magnetic locking of a pivot joint between two housing parts"
+  },
+  {
+   "pn": "US12024253B2",
+   "title": "Spring cartridge assembly with low oil level for bicycle dropper post"
+  },
+  {
+   "pn": "US12208850B2",
+   "title": "Bicycle dropper seat post assembly with a bottom mounted gas spring cartridge"
+  },
+  {
+   "pn": "US12246788B2",
+   "title": "Bicycle dropper seat post assembly with a narrow gas spring cartridge"
+  },
+  {
+   "pn": "US12269548B2",
+   "title": "Travel adjust system for dropper seatposts"
+  },
+  {
+   "pn": "US12275476B2",
+   "title": "Bicycle dropper seat post assembly with a locking spring cartridge"
+  },
+  {
+   "pn": "US12735133B2",
+   "title": "Travel adjust features for a dropper seatpost assembly"
+  }
+ ],
+ "events": [
+  {
+   "date": "2004-04-13",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2004-04-13",
+   "type": "priority",
+   "title": "Priority to US10/823,464"
+  },
+  {
+   "date": "2004-04-14",
+   "type": "priority",
+   "title": "Priority to EP04750081A"
+  },
+  {
+   "date": "2004-04-14",
+   "type": "priority",
+   "title": "Priority to PCT/US2004/011423"
+  },
+  {
+   "date": "2004-10-21",
+   "type": "publication",
+   "title": "Publication of US20040208687A1"
+  },
+  {
+   "date": "2006-04-07",
+   "type": "priority",
+   "title": "Priority to US11/279,014"
+  },
+  {
+   "date": "2006-04-11",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2006-04-11",
+   "type": "publication",
+   "title": "Publication of US7025522B2"
+  },
+  {
+   "date": "2024-04-13",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}

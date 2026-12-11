@@ -1,0 +1,1180 @@
+{
+ "number": "US8464850",
+ "title": "Gas spring curve control in an adjustable-volume gas-pressurized device",
+ "inventors": [
+  "Robert C. Fox"
+ ],
+ "assignee_original": [
+  "Fox Factory Inc",
+  "Joshua Benjamin Yablon",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Vorsprung Technologies, Ltd.",
+  "Kintec-Solution Gmbh",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "John Marking",
+  "David M Haugen",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Casa Dell Ammortizzatore Bitubo Di Mardollo Scipione & C S N C Con Sigla C D A Bitubo Di Mardollo Sc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Trek Bicycle Corp.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Fox Factory, Inc.",
+  "Knoll, Inc.",
+  "Trek Bicycle Corp.",
+  "Fox Factory, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Msi Defense Solutions, Llc",
+  "株式会社ショーワ",
+  "Hamilton Sundstrand Corporation",
+  "Knoll, Inc.",
+  "Hwg Horst Weidner Gmbh",
+  "Ｋｙｂ株式会社",
+  "Ｋｙｂモーターサイクルサスペンション株式会社",
+  "Ｋｙｂモーターサイクルサスペンション株式会社",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "김원봉",
+  "常州市莱特气弹簧有限公司",
+  "Thyssenkrupp Ag",
+  "宁波麦高家具有限公司",
+  "绍兴市亿跃智能科技有限公司",
+  "Suspension Direct Inc.",
+  "Fox Factory, Inc.",
+  "Ｋｙｂモーターサイクルサスペンション株式会社",
+  "David Dan",
+  "中山市法斯特精密五金有限公司",
+  "Push Industries Incorporated",
+  "Dt Swiss Ag",
+  "Int Harvester Co",
+  "Josef Hofmann",
+  "Detroit Lubricator Co",
+  "Laugaudin Eugene",
+  "Firestone Tire & Rubber Co",
+  "Gelsenberg Benzin Ag",
+  "Ernest A Dunn",
+  "Knorr Bremse Gmbh",
+  "Adolphe C Peterson",
+  "Manning Maxwell & Moore Inc",
+  "Adolphe C Peterson",
+  "Maschf Augsburg Nuernberg Ag",
+  "Grumman Flexible Corporation",
+  "Peter Ginzler",
+  "Duncan Ronnie J",
+  "Daimler-Benz Ag, 7000 Stuttgart",
+  "Dec International, Inc.",
+  "Krueger Wallace F",
+  "Mitsubishi Jidosha Kogyo Kabushiki Kaisha",
+  "Varian Associates, Inc.",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Fiat Auto Spa",
+  "Mitsubishi Jidosha Kogyo K.K.",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "The Goodyear Tire & Rubber Company",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Rensburg Gert N J Van",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Tokico Ltd.",
+  "Kayaba Kogyo Kabushiki Kaisha",
+  "Nhk Spring Co., Ltd.",
+  "van Rensburg, Gert Nel Janse",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "J. Wagner Gmbh",
+  "Aladdin Engineering & Mfg., Inc.",
+  "Aisin Seiki Kabushiki Kaisha",
+  "Deutsche Forschungsanstalt Fur Luft- Und Raumfahrt E.V",
+  "Ting Chih Liu",
+  "Ransburg Corporation",
+  "Bosch Gmbh Robert",
+  "Iveco Magirus Aktiengesellschaft",
+  "Beloit Corporation",
+  "J. Wagner Gmbh",
+  "Showa Corporation",
+  "Lee Wang Industry Ltd",
+  "Bridgestone/Firestone, Inc.",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Showa Corporation",
+  "Manitou Mountain Bikes, Inc.",
+  "Tullis; Jay K.",
+  "Renault",
+  "Englund; Arlo C.",
+  "Suspa Compart Aktiengesellschaft",
+  "Outback Bicycles, Inc.",
+  "Berthold; Brian D.",
+  "Che Hsing Co., Ltd.",
+  "Bohn; David D.",
+  "Cannondale Corporation",
+  "Rockshox, Inc.",
+  "Rockshox, Inc.",
+  "Fox Factory, Inc.",
+  "Lenko L. Nilsson",
+  "Giant Manufacturing Co., Ltd.",
+  "Fox Factory, Inc.",
+  "General Dynamics Advanced Technology Systems, Inc.",
+  "Answer Products, Inc.",
+  "Continental Aktiengesellschaft",
+  "Continental Aktiengesellschaft",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Fox Robert C.",
+  "Maverick American Llc",
+  "Andreas Felsl",
+  "Bfs Diversified Products, Llc",
+  "Bfs Diversified Products, Llc",
+  "Daimlerchrysler Ag",
+  "Sram Corporation",
+  "Mark Andrew Jensen",
+  "Volvo Trucks North America, Inc.",
+  "Hyundai Motor Company",
+  "Kinzler Frederick W.",
+  "Peter Denk",
+  "Sram Corporation",
+  "Dt Swiss Inc.",
+  "Arvinmeritor Technology, Llc.",
+  "Progressive Suspension Inc.",
+  "Karl Storz Gmbh & Co. Kg",
+  "Dt Swiss Inc.",
+  "Tenneco Automotive Operating Company Inc.",
+  "Vincenzo F Costa",
+  "Continental Ag",
+  "Sram Corporation",
+  "Carl Freudenberg KG",
+  "Continental Aktiengesellschaft",
+  "Willard T Sears",
+  "James S Lang",
+  "Mercier Jean",
+  "Gen Motors Corp",
+  "Universal Hydraulic Corp",
+  "Monroe Auto Equipment Co",
+  "Dana Corp",
+  "Stabilus Ind Und Handelsgesell",
+  "Clifford T Hultin",
+  "William T Blake",
+  "Rech S Etudes",
+  "Dust Control Processes Ltd",
+  "Boge Gmbh",
+  "Daimler Benz Ag",
+  "Gen Motors Corp",
+  "Bendix Corp",
+  "Taccone Corp",
+  "Fichtel & Sachs Ag",
+  "Girling Ltd",
+  "W E Hennells Company Inc",
+  "Frank H. Speckhart",
+  "Bauer Fritz",
+  "Girling Ltd",
+  "Us Air Force",
+  "Maremont Corp",
+  "Stabilus Gmbh",
+  "Hoesch Werke Ag, 4600 Dortmund",
+  "Houdaille Industries Inc",
+  "Peugeot & Renault",
+  "山之内製薬株式会社",
+  "Showa Mfg",
+  "Arces Srl",
+  "Московское Ордена Ленина И Ордена Трудового Красного Знамени Высшее Техническое Училище Им.Н.Э.Баумана",
+  "Autoipari Kutato Intezet",
+  "Ace Controls, Inc.",
+  "Fox Jr Robert C",
+  "Uhls Jimmie J",
+  "Messier Hispano Sa",
+  "Stabilus Gmbh",
+  "Kayaba K.K.",
+  "Bouvier Robert A",
+  "Kayaba Industry Co Ltd",
+  "Tokico Ltd",
+  "Tom Mcguane Industries, Inc.",
+  "Fiat Auto Spa",
+  "Enertrols, Inc.",
+  "Roberto Perlini",
+  "Fritz Bauer + Söhne oHG, 8503 Altdorf",
+  "Fuji Heavy Ind Ltd",
+  "The United States Of America As Represented By The Secretary Of The Army",
+  "株式会社昭和製作所",
+  "Matsushita Electric Ind Co Ltd",
+  "Atsugi Motor Parts Co., Ltd.",
+  "Rockwell International Corporation",
+  "Atsugi Motor Parts Co., Ltd.",
+  "Messier Hispano Sa",
+  "Hino Motors Ltd",
+  "Imperial Clevite Inc.",
+  "本田技研工業株式会社",
+  "Maremont Corporation",
+  "Nissan Motor Co Ltd",
+  "Nissan Motor Co Ltd",
+  "トキコ株式会社",
+  "Nissan Motor Co Ltd",
+  "Toyota Motor Corp",
+  "Nissan Motor Co Ltd",
+  "Toyota Motor Corp",
+  "General Motors Corporation",
+  "General Motors Corporation",
+  "General Motors Corporation",
+  "Toyota Motor Corp",
+  "Hiraoka & Co., Ltd.",
+  "Mazda Motor Corporation",
+  "Nippon Denso Co Ltd",
+  "Robert Bosch Gmbh, 7000 Stuttgart",
+  "Robert Bosch Gmbh, 7000 Stuttgart",
+  "Hughes Aircraft Company",
+  "日産自動車株式会社",
+  "Massachusetts Institute Of Technology",
+  "Mitsubishi Motors Corp",
+  "日産自動車株式会社",
+  "Enrico Ceriani",
+  "Suzuki Sogyo Kabushiki Kaisha",
+  "General Motors Corporation",
+  "Bendix Espana",
+  "Kayaba Kogyo Kabushiki Kaisha",
+  "Hermann Hemscheidt Maschinenfabrik GmbH &amp; Co.",
+  "Dorma Gmbh & Co Kg",
+  "General Motors Corporation",
+  "Stabilus Gmbh, 5400 Koblenz",
+  "Ohlins Racing Ab",
+  "Robert Bosch Gmbh",
+  "Richardson Donald G",
+  "Lord Corporation",
+  "Toyota Motor Corp",
+  "Costa Vince F",
+  "Browning Michael R S",
+  "Richardson Technologies, Ltd.",
+  "株式会社ユニシアジェックス",
+  "General Motors Corporation",
+  "General Motors Corporation",
+  "Peter Kleinbreuer",
+  "Nissan Research & Development, Inc.",
+  "Rockshox, Inc.",
+  "Aerospatiale Ste Nationale Indle",
+  "General Motors Company",
+  "Bridgestone/Firestone, Inc.",
+  "Teves Gmbh Alfred",
+  "General Motors Corporation",
+  "Lord Corporation",
+  "Calzolari Isabella",
+  "General Motors Corporation",
+  "Lin Norman R M",
+  "トキコ株式会社",
+  "Messier Bugatti",
+  "General Motors Corporation",
+  "Ricor Racing & Development, L.P.",
+  "Richardson Technologies, Ltd.",
+  "Peter Wolschke",
+  "株式会社ユニシアジェックス",
+  "Calzolari Isella",
+  "Ricor Racing & Development, L.P.",
+  "Air Log Ltd",
+  "Mark A. Popjoy",
+  "Toyota Motor Corp",
+  "Daikin Mfg Co Ltd",
+  "リカール，アンドレ",
+  "Monroe Auto Equipment Co",
+  "Rockshox, Inc.",
+  "Aimrite Systems International, Inc.",
+  "Fichtel & Sachs Ag",
+  "Stefan Maier",
+  "Pariente Antonio Cabrerizo",
+  "Gluck Jean",
+  "Ricor Racing & Development, L.P.",
+  "Fuji Photo Optical Co Ltd",
+  "Peugeot",
+  "전성원",
+  "Oehlins Racing Ab",
+  "Huang; Chen-Tan",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "S I P M",
+  "Answer Products, Inc.",
+  "Answer Products, Inc.",
+  "K2 Bike Inc.",
+  "Mannesmann Boge Gmbh",
+  "Hunger Walter Dr Ing E H",
+  "Rockshox, Inc.",
+  "Rockshox, Inc.",
+  "Rockshox, Inc.",
+  "Suspa Compart Ag",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Marzocchi, S.P.A.",
+  "Delta Tooling Co Ltd",
+  "Tenneco Automotive Operating Company, Inc.",
+  "Lars Dernebo",
+  "Ld Design Electronics Ab",
+  "Continental Ag",
+  "Bayerische Motoren Werke Ag",
+  "Romain Alain Venchiarutti",
+  "A-Pro Cycles, Inc.",
+  "Kayaba Industry Co Ltd",
+  "Shimano Inc.",
+  "The Boler Company.",
+  "Kendall Torry Peter",
+  "Trw Inc.",
+  "Multimatic Inc.",
+  "Andreas Felsl",
+  "Chen-Shing Yi",
+  "Meritor Heavy Vehicle Technology, Llc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Meritor Heavy Vehicle Technology, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Voith Turbo Gmbh & Co. Kg",
+  "Joseph Franklin",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Arvinmeritor Technology, Llc.",
+  "Arctic Cat Inc.",
+  "Giant Manufacturing Co., Ltd.",
+  "Zf Sachs Ag",
+  "Fox Factory, Inc.",
+  "Fox Robert C",
+  "Tenneco Automotive Operating Company Inc.",
+  "Sram Corporation",
+  "Dt Swiss Ag",
+  "Rexam Cosmetic Closures",
+  "Kayaba Industry Co., Ltd.",
+  "Hui-Hsiung Chen",
+  "Sram, Llc",
+  "Int Harvester Co",
+  "Josef Hofmann",
+  "Detroit Lubricator Co",
+  "Firestone Tire & Rubber Co",
+  "Laugaudin Eugene",
+  "Gelsenberg Benzin Ag",
+  "Ernest A Dunn",
+  "Knorr Bremse Gmbh",
+  "Manning Maxwell & Moore Inc",
+  "Adolphe C Peterson",
+  "Adolphe C Peterson",
+  "Maschf Augsburg Nuernberg Ag",
+  "Grumman Flexible Corporation",
+  "Peter Ginzler",
+  "Krueger Wallace F",
+  "Duncan Ronnie J",
+  "Dec International, Inc.",
+  "Dec International, Inc.",
+  "Daimler-Benz Ag, 7000 Stuttgart",
+  "Mitsubishi Jidosha Kogyo Kabushiki Kaisha",
+  "Mitsubishi Jidosha Kogyo K.K.",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "van Rensburg, Gert Nel Janse",
+  "Fiat Auto Spa",
+  "FIAT AUTO S.p.A.",
+  "The Goodyear Tire & Rubber Company",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Varian Associates, Inc.",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Tokico Ltd.",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Rensburg Gert N J Van",
+  "Kayaba Kogyo Kabushiki Kaisha",
+  "Nhk Spring Co., Ltd.",
+  "J. Wagner Gmbh",
+  "Aisin Seiki Kabushiki Kaisha",
+  "Aladdin Engineering & Mfg., Inc.",
+  "Deutsche Forschungsanstalt Fur Luft- Und Raumfahrt E.V",
+  "J. Wagner Gmbh",
+  "Bosch Gmbh Robert",
+  "Bosch Gmbh Robert",
+  "Iveco Magirus Aktiengesellschaft",
+  "Ting Chih Liu",
+  "Beloit Corporation",
+  "Ransburg Corporation",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Lee Wang Industry Ltd",
+  "Showa Corporation",
+  "Showa Corporation",
+  "Manitou Mountain Bikes, Inc.",
+  "Bridgestone/Firestone, Inc.",
+  "Renault",
+  "Englund; Arlo C.",
+  "Tullis; Jay K.",
+  "Suspa Compart Aktiengesellschaft",
+  "Berthold; Brian D.",
+  "Lenko L. Nilsson",
+  "Bohn; David D.",
+  "Bohn; David D.",
+  "Cannondale Corporation",
+  "Rockshox, Inc.",
+  "Rockshox, Inc.",
+  "Outback Bicycles, Inc.",
+  "Che Hsing Co., Ltd.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Giant Manufacturing Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Andreas Felsl",
+  "Continental Aktiengesellschaft",
+  "Continental Aktiengesellschaft",
+  "General Dynamics Advanced Technology Systems, Inc.",
+  "Answer Products, Inc.",
+  "Dt Swiss Inc.",
+  "Dt Swiss Inc.",
+  "Fox Factory, Inc.",
+  "Bfs Diversified Products, Llc",
+  "Hyundai Motor Company",
+  "Karl Storz Gmbh & Co. Kg",
+  "Maverick American Llc",
+  "Maverick American Llc",
+  "Progressive Suspension Inc.",
+  "Mark Andrew Jensen",
+  "Fox Robert C.",
+  "Daimlerchrysler Ag",
+  "Bfs Diversified Products, Llc",
+  "Peter Denk",
+  "Volvo Trucks North America, Inc.",
+  "Volvo Trucks North America, Inc.",
+  "Sram Corporation",
+  "Carl Freudenberg KG",
+  "Kinzler Frederick W.",
+  "Arvinmeritor Technology, Llc.",
+  "Sram Corporation",
+  "Continental Ag",
+  "Tenneco Automotive Operating Company Inc.",
+  "Continental Aktiengesellschaft",
+  "Vincenzo F Costa",
+  "Sram Corporation",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Joshua Benjamin Yablon",
+  "Fox Factory, Inc.",
+  "Fox Factory, Incorporated",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Vorsprung Technologies, Ltd.",
+  "Eko Sport, Inc."
+ ],
+ "assignee_current": [
+  "Fox Factory Inc"
+ ],
+ "application": "US11/560,403",
+ "priority_date": "2006-11-16",
+ "filing_date": "2006-11-16",
+ "publication_date": "2013-06-18",
+ "grant_date": "2013-06-18",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2030-08-24",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A gas spring curve control valve for a adjustable-volume gas-pressurized device is described. The valve allows for selection from among at least four spring curves and can be packaged in small spaces/devices. In an exemplary embodiment of the invention, a rotary cam having grooves and lobes that interact with spring loaded ball bearings and an external adjuster knob are used to easily change the gas spring curve “on-the-fly” and with minimal user effort.",
+ "family": [
+  "US10421518B2",
+  "US20080116622A1",
+  "US20110204549A1",
+  "US20150158547A1",
+  "US20180057100A1",
+  "US8464850B2",
+  "US9796447B2",
+  "US9802670B2"
+ ],
+ "cites": [
+  {
+   "pn": "US865151A",
+   "title": "Force-pump."
+  },
+  {
+   "pn": "US1094567A",
+   "title": "Pneumatic spring for vehicles."
+  },
+  {
+   "pn": "US1946882A",
+   "title": "Valve"
+  },
+  {
+   "pn": "US1984144A",
+   "title": "Pneumatic shock absorber"
+  },
+  {
+   "pn": "US1992490A",
+   "title": "Nozzle"
+  },
+  {
+   "pn": "DE725659C",
+   "title": "Device for transferring pressurized gases or liquid gases"
+  },
+  {
+   "pn": "US2528822A",
+   "title": "Automatic shutoff valve"
+  },
+  {
+   "pn": "FR1174491A",
+   "title": "Air suspension for vehicles"
+  },
+  {
+   "pn": "US2894742A",
+   "title": "Automotive air spring means"
+  },
+  {
+   "pn": "US3001538A",
+   "title": "Error detector for pneumatic transmission system"
+  },
+  {
+   "pn": "US3085771A",
+   "title": "Yieldable support means for land and air vehicles"
+  },
+  {
+   "pn": "DE1455159A1",
+   "title": "Adjustable gas suspension for laterally movable brackets"
+  },
+  {
+   "pn": "USRE29055E",
+   "title": "Pump and method of driving same"
+  },
+  {
+   "pn": "US4206934A",
+   "title": "Control valve mechanism for an air spring vehicle suspension"
+  },
+  {
+   "pn": "US4273310A",
+   "title": "Device for blocking or releasing fluid flow"
+  },
+  {
+   "pn": "US4390159A",
+   "title": "Snap-on shut off valve"
+  },
+  {
+   "pn": "DE3233160A1",
+   "title": "Device for providing suspension for and stabilising vehicles, in particular motor vehicles"
+  },
+  {
+   "pn": "US4452177A",
+   "title": "Valve for use in a suction line"
+  },
+  {
+   "pn": "US4457340A",
+   "title": "Power-assisted valve, particularly for systems handling viscous materials"
+  },
+  {
+   "pn": "US4534580A",
+   "title": "Suspension system for vehicles"
+  },
+  {
+   "pn": "US4558587A",
+   "title": "Ball-type vacuum valve for leak detection apparatus"
+  },
+  {
+   "pn": "US4592540A",
+   "title": "Damping capacity adjusting mechanism for an air suspension"
+  },
+  {
+   "pn": "ES8608123A1",
+   "title": "Variable-stiffnes air spring, particularly for motor vehicle suspensions."
+  },
+  {
+   "pn": "US4598929A",
+   "title": "Vehicle suspension system"
+  },
+  {
+   "pn": "US4613116A",
+   "title": "Air suspension"
+  },
+  {
+   "pn": "US4616811A",
+   "title": "Air suspension"
+  },
+  {
+   "pn": "US4629170A",
+   "title": "Dual chamber air spring"
+  },
+  {
+   "pn": "US4635906A",
+   "title": "Suspension for vehicle"
+  },
+  {
+   "pn": "US4651977A",
+   "title": "Coupling construction of shock absorber"
+  },
+  {
+   "pn": "US4653735A",
+   "title": "Suspension for vehicle"
+  },
+  {
+   "pn": "US4659070A",
+   "title": "Air suspension"
+  },
+  {
+   "pn": "US4660810A",
+   "title": "Change-over valve for air suspension"
+  },
+  {
+   "pn": "US4666135A",
+   "title": "Air suspension"
+  },
+  {
+   "pn": "US4667696A",
+   "title": "Flow valve"
+  },
+  {
+   "pn": "US4673171A",
+   "title": "Air suspension"
+  },
+  {
+   "pn": "US4697796A",
+   "title": "Suspension device"
+  },
+  {
+   "pn": "US4735401A",
+   "title": "Switching valve device in an air suspension"
+  },
+  {
+   "pn": "US4746106A",
+   "title": "Car suspension system"
+  },
+  {
+   "pn": "EP0164189B1",
+   "title": "Flow rate control valve"
+  },
+  {
+   "pn": "US4768758A",
+   "title": "Support structure for air suspension mechanism"
+  },
+  {
+   "pn": "US4773635A",
+   "title": "Suspension for vehicle"
+  },
+  {
+   "pn": "US4828464A",
+   "title": "Diaphragm pump device"
+  },
+  {
+   "pn": "US4838306A",
+   "title": "Pneumatic locking valve with manual override"
+  },
+  {
+   "pn": "US4844428A",
+   "title": "Air spring assembly"
+  },
+  {
+   "pn": "US5037062A",
+   "title": "Quick acting ball valve"
+  },
+  {
+   "pn": "US5067517A",
+   "title": "Quantitative liquid level controlling device"
+  },
+  {
+   "pn": "US5067518A",
+   "title": "Pressure feed paint cup valve"
+  },
+  {
+   "pn": "DE4018712A1",
+   "title": "Air spring with variable stiffness for motor vehicle - has rigid-walled auxiliary air chamber surrounding main air chamber adjusted by level of liq. filling"
+  },
+  {
+   "pn": "EP0474171A1",
+   "title": "Multi-level air spring, particularly for the pneumaticcaly suspended axle of a commercial vehicle"
+  },
+  {
+   "pn": "US5111735A",
+   "title": "Air spring with quick release valve"
+  },
+  {
+   "pn": "IT1237933B",
+   "title": "SINGLE-ACTING CYLINDER IN PARTICULAR FOR USE IN A MACHINE WITH A FIRST AND A SECOND PART EQUIPPED WITH A MUTUAL ALTERNATIVE MOVEMENT"
+  },
+  {
+   "pn": "US5306122A",
+   "title": "Diaphragm pump construction"
+  },
+  {
+   "pn": "US5346236A",
+   "title": "Suspension device for bicycle"
+  },
+  {
+   "pn": "GB2265435B",
+   "title": "A cushion device"
+  },
+  {
+   "pn": "US5413316A",
+   "title": "Adjustable rate air spring"
+  },
+  {
+   "pn": "US5428533A",
+   "title": "Suspension control system with variable damp and spring coefficients"
+  },
+  {
+   "pn": "US5449188A",
+   "title": "Bicycle front wheel suspension"
+  },
+  {
+   "pn": "US5470090A",
+   "title": "Precision suspension fork for bicylces"
+  },
+  {
+   "pn": "US5538276A",
+   "title": "Tunable air spring"
+  },
+  {
+   "pn": "FR2728948B1",
+   "title": "TWO-CHAMBER PNEUMATIC SPRING WITH INDEPENDENT POWER SUPPLY, MOTOR VEHICLE WITH SUSPENSION COMPRISING SUCH A SPRING AND SPRING-SHOCK ABSORBER ASSEMBLY"
+  },
+  {
+   "pn": "US5775677A",
+   "title": "Air or gas sprung and dampened shock absorber"
+  },
+  {
+   "pn": "US5915674A",
+   "title": "Adjustable-length gas spring"
+  },
+  {
+   "pn": "US5921572A",
+   "title": "Continuously compensating bicycle suspension system"
+  },
+  {
+   "pn": "US5957252A",
+   "title": "Hydraulic suspension unit"
+  },
+  {
+   "pn": "US6010119A",
+   "title": "Adjustable pneumatically operated cylinder"
+  },
+  {
+   "pn": "US6050583A",
+   "title": "Electronically controlled bicycle suspension apparatus"
+  },
+  {
+   "pn": "US6073736A",
+   "title": "Valve assembly for a suspension system for a wheeled vehicle"
+  },
+  {
+   "pn": "US6095541A",
+   "title": "Adjustable gas spring suspension system"
+  },
+  {
+   "pn": "US6105988A",
+   "title": "Adjustable suspension system having positive and negative springs"
+  },
+  {
+   "pn": "US6135434A",
+   "title": "Shock absorber with positive and negative gas spring chambers"
+  },
+  {
+   "pn": "US6149125A",
+   "title": "Positively controlled ball valve"
+  },
+  {
+   "pn": "US6254067B1",
+   "title": "Fluid regulating device for use with a hydraulic cylinder to obtain a variable shock absorbing effect"
+  },
+  {
+   "pn": "US6311962B1",
+   "title": "Shock absorber with external air cylinder spring"
+  },
+  {
+   "pn": "US6340153B1",
+   "title": "Shock and acoustic mount"
+  },
+  {
+   "pn": "US6343807B1",
+   "title": "Multi-travel suspension fork for cycles"
+  },
+  {
+   "pn": "US6464201B2",
+   "title": "Valve for a motor vehicle air spring having an ancillary volume"
+  },
+  {
+   "pn": "US6508460B2",
+   "title": "Motor vehicle air spring having an ancillary volume"
+  },
+  {
+   "pn": "US6543799B2",
+   "title": "Bicycle suspension"
+  },
+  {
+   "pn": "US6592136B2",
+   "title": "Bicycle fork cartridge assembly"
+  },
+  {
+   "pn": "US20030234144A1",
+   "title": "On-the-fly adjustable air spring"
+  },
+  {
+   "pn": "US6669219B2",
+   "title": "Telescoping suspension fork having a quick release wheel axle clamp"
+  },
+  {
+   "pn": "US6688626B2",
+   "title": "Bicycle"
+  },
+  {
+   "pn": "WO2004016966A1",
+   "title": "Variable rate air spring assembly"
+  },
+  {
+   "pn": "US6698730B2",
+   "title": "Dual rate air spring"
+  },
+  {
+   "pn": "DE10236621A1",
+   "title": "Air spring system for McPherson suspension strut for automobile has air spring head provided with separate chambers selectively coupled for determining spring characteristics"
+  },
+  {
+   "pn": "US6708999B1",
+   "title": "Indicator for a bicycle suspension system for indicating travel of the suspension system"
+  },
+  {
+   "pn": "US6708803B2",
+   "title": "Self-leveling dual spring rate strut"
+  },
+  {
+   "pn": "WO2004041563A1",
+   "title": "Air spring stiffness controller"
+  },
+  {
+   "pn": "US6824146B2",
+   "title": "Air suspension system of a vehicle"
+  },
+  {
+   "pn": "US20040262879A1",
+   "title": "Adjustable length suspension fork for a bicycle"
+  },
+  {
+   "pn": "US20050012255A1",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US20050116399A1",
+   "title": "Adjustable gas spring suspension system"
+  },
+  {
+   "pn": "US6938887B2",
+   "title": "Suspension system for bicycles"
+  },
+  {
+   "pn": "US6974001B2",
+   "title": "Temperature compensating gas spring"
+  },
+  {
+   "pn": "US6978872B2",
+   "title": "Hydraulic dampers with pressure regulated control valve"
+  },
+  {
+   "pn": "US6991621B2",
+   "title": "Medical instrument for irrigation and/or suction"
+  },
+  {
+   "pn": "US7000907B2",
+   "title": "Spring system for bicycles"
+  },
+  {
+   "pn": "US7011193B2",
+   "title": "Rod guide and seal system for gas filled shock absorbers"
+  },
+  {
+   "pn": "US7017893B1",
+   "title": "Pull-type suspension"
+  },
+  {
+   "pn": "FR2863328B1",
+   "title": "PNEUMATIC SPRING AND DAMPER UNIT, ESPECIALLY R FOR A MOTOR VEHICLE COMPRISING A PISTON UNIT WITH TWO SEPARATING PISTONS, EMBEDDED IN A CYLINDRE BOX"
+  },
+  {
+   "pn": "US20070057420A1",
+   "title": "Gas Spring Suspension System"
+  },
+  {
+   "pn": "EP1464866B1",
+   "title": "Air spring assembly"
+  },
+  {
+   "pn": "DE102004021586B4",
+   "title": "air spring"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20100044975A1",
+   "title": "Vehicle suspension damper"
+  },
+  {
+   "pn": "US20130134686A1",
+   "title": "Methods and apparatus for selective stiffness of vehicle suspension"
+  },
+  {
+   "pn": "US9186950B2",
+   "title": "Methods and apparatus for combined variable damping and variable spring rate suspension"
+  },
+  {
+   "pn": "US9341226B2",
+   "title": "Methods and apparatus for managing pressurized gas in fluid dampers"
+  },
+  {
+   "pn": "US9415653B2",
+   "title": "Gas spring with travel control"
+  },
+  {
+   "pn": "US9567029B2",
+   "title": "Integrated and self-contained suspension assembly having an on-the-fly adjustable air spring"
+  },
+  {
+   "pn": "US9802670B2",
+   "title": "Gas spring curve control in an adjustable volume gas pressurized device"
+  },
+  {
+   "pn": "US9855812B2",
+   "title": "Methods and apparatus for vehicle suspension having multiple gas volumes"
+  },
+  {
+   "pn": "US9884664B2",
+   "title": "Methods and apparatus for selective stiffness of vehicle suspension"
+  },
+  {
+   "pn": "US10018239B2",
+   "title": "Travel control for a gas spring and gas spring having very short travel modes"
+  },
+  {
+   "pn": "US10145436B2",
+   "title": "Rear suspension having an air component and an oil component"
+  },
+  {
+   "pn": "US10435105B2",
+   "title": "Ramp control for a front fork of a bicycle"
+  },
+  {
+   "pn": "US10941828B2",
+   "title": "Gas spring with travel control"
+  },
+  {
+   "pn": "US10953716B2",
+   "title": "Methods and apparatus for managing pressurized gas in fluid dampers"
+  },
+  {
+   "pn": "US11008062B2",
+   "title": "Suspension including coil spring and ambient air cushion"
+  },
+  {
+   "pn": "US20240383562A1",
+   "title": "Adjustable air pressure chamber"
+  },
+  {
+   "pn": "US12442429B2",
+   "title": "High dynamic range suspension apparatus with selective fluid pressure communication"
+  }
+ ],
+ "events": [
+  {
+   "date": "2006-11-16",
+   "type": "filed",
+   "title": "Application filed by Fox Factory Inc"
+  },
+  {
+   "date": "2006-11-16",
+   "type": "priority",
+   "title": "Priority to US11/560,403"
+  },
+  {
+   "date": "2006-12-05",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INC"
+  },
+  {
+   "date": "2008-02-12",
+   "type": "reassignment",
+   "title": "Assigned to COMPASS GROUP DIVERSIFIED HOLDINGS LLC"
+  },
+  {
+   "date": "2008-05-22",
+   "type": "publication",
+   "title": "Publication of US20080116622A1"
+  },
+  {
+   "date": "2008-07-18",
+   "type": "priority",
+   "title": "Priority to US12/176,160"
+  },
+  {
+   "date": "2011-05-03",
+   "type": "priority",
+   "title": "Priority to US13/100,129"
+  },
+  {
+   "date": "2013-06-18",
+   "type": "publication",
+   "title": "Publication of US8464850B2"
+  },
+  {
+   "date": "2013-06-18",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2013-08-14",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INC."
+  },
+  {
+   "date": "2013-08-15",
+   "type": "reassignment",
+   "title": "Assigned to SUNTRUST BANK, AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2013-08-22",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INC."
+  },
+  {
+   "date": "2014-07-21",
+   "type": "priority",
+   "title": "Priority to US14/336,929"
+  },
+  {
+   "date": "2015-02-13",
+   "type": "priority",
+   "title": "Priority to US14/621,905"
+  },
+  {
+   "date": "2015-11-02",
+   "type": "priority",
+   "title": "Priority to US14/929,765"
+  },
+  {
+   "date": "2016-08-15",
+   "type": "priority",
+   "title": "Priority to US15/237,371"
+  },
+  {
+   "date": "2017-10-27",
+   "type": "priority",
+   "title": "Priority to US15/796,564"
+  },
+  {
+   "date": "2018-10-19",
+   "type": "priority",
+   "title": "Priority to US16/165,875"
+  },
+  {
+   "date": "2019-06-04",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INC."
+  },
+  {
+   "date": "2019-06-05",
+   "type": "reassignment",
+   "title": "Assigned to BANK OF AMERICA, N.A., AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2021-03-08",
+   "type": "priority",
+   "title": "Priority to US17/195,216"
+  },
+  {
+   "date": "2022-04-05",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "2022-04-13",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INC."
+  },
+  {
+   "date": "2025-10-27",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2030-08-24",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

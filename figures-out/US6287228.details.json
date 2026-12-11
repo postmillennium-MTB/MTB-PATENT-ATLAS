@@ -1,0 +1,578 @@
+{
+ "number": "US6287228",
+ "title": "Rear derailleur with cable guide roller",
+ "inventors": [
+  "Tadashi Ichida"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Shimano (Singapore) Private Limited",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Masashi Nagano",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Honda Motor Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Yi-Ling Wen",
+  "Chamberlain Jason L",
+  "Shimano, Inc.",
+  "Honda Motor Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Trek Bicycle Corporation",
+  "The Provost, Fellows And Scholars Of The College",
+  "Chi Jung Li",
+  "Zike Llc.",
+  "Trek Bicycle Corporation",
+  "Paha Designs, Llc",
+  "Paha Designs, Llc",
+  "Campagnolo S.R.L.",
+  "The Cycle Group",
+  "Universidad Tecnológica De Panamá",
+  "Paha Designs, Llc",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Ad-Ii Engineering Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Sram Deutschland Gmbh",
+  "株式会社岛野",
+  "Sram Deutschland Gmbh",
+  "德商矢倫德國股份有限公司",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "李明东",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "島野股份有限公司",
+  "Sram, Llc",
+  "珠海蓝图控制器科技有限公司",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "彥豪金屬工業股份有限公司",
+  "Sram Deutschland Gmbh",
+  "天津富士达自行车工业股份有限公司",
+  "Alex Kebsch",
+  "Shimano Industrial Company, Limited",
+  "Shimano Industrial Company Limited",
+  "Shimano Industrial Company Limited",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Avid Enterprises, Inc.",
+  "Shimano, Inc.",
+  "M Morse",
+  "Fichtel & Sachs Ag",
+  "Shimano Industrial Company Limited",
+  "Sram Corporation",
+  "Wayne R. Lumpkin",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano (Singapore) Private Limited",
+  "Alex Kebsch",
+  "Shimano Industrial Company, Limited",
+  "Shimano Industrial Company Limited",
+  "Shimano Industrial Company Limited",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Avid Enterprises, Inc.",
+  "Shimano, Inc.",
+  "Shimano (Singapore) Private Limited",
+  "Masashi Nagano",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "The Provost, Fellows And Scholars Of The College",
+  "Specialized Bicycle Components, Inc.",
+  "Chamberlain Jason L",
+  "Honda Motor Co., Ltd.",
+  "Honda Motor Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Yi-Ling Wen",
+  "Shimano, Inc.",
+  "Honda Motor Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Trek Bicycle Corporation",
+  "Specialized Bicycle Components, Inc.",
+  "Trek Bicycle Corporation",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Chi Jung Li",
+  "Zike, Llc",
+  "Zike Llc.",
+  "Paha Designs, Llc",
+  "Paha Designs, Llc",
+  "Paha Designs, Llc",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "The Cycle Group",
+  "Shimano Inc.",
+  "Ad-Ii Engineering Inc.",
+  "Sram Deutschland Gmbh",
+  "Universidad Tecnológica De Panamá",
+  "Sram Deutschland Gmbh",
+  "德商矢倫德國股份有限公司",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Specialized Bicycle Components, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "日商島野股份有限公司",
+  "株式会社岛野",
+  "Shimano Inc."
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US09/439,224",
+ "priority_date": "1999-11-12",
+ "filing_date": "1999-11-12",
+ "publication_date": "2001-09-11",
+ "grant_date": "2001-09-11",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2019-11-12",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle derailleur assembly includes a base member, an intermediate member, and a movable member supporting a chain guide. The intermediate member is coupled to the base member for pivoting relative to the base member around a pivot area defining a pivot axis, and the movable member is coupled for movement relative to the intermediate member. A cable guide roller having a cable guide surface is provided to the derailleur assembly, wherein the cable guide surface intersects the pivot area when viewed in a direction of the pivot axis.",
+ "family": [
+  "CN1144726C",
+  "CN1295957A",
+  "DE60016544D1",
+  "DE60016544T2",
+  "DE60026385D1",
+  "DE60026385T2",
+  "DE60027797D1",
+  "DE60027797T2",
+  "EP1099620A2",
+  "EP1099620A3",
+  "EP1099620B1",
+  "EP1475300A2",
+  "EP1475300A3",
+  "EP1475300B1",
+  "EP1475301A2",
+  "EP1475301A3",
+  "EP1475301B1",
+  "JP2001163285A",
+  "JP3373195B2",
+  "PL343749A1",
+  "RU2248296C2",
+  "SK16362000A3",
+  "TW546228B",
+  "US6287228B1"
+ ],
+ "cites": [
+  {
+   "pn": "US3979962A",
+   "title": "Bicycle gear shift derailleur"
+  },
+  {
+   "pn": "US4306871A",
+   "title": "Rear derailleur and control wire guide"
+  },
+  {
+   "pn": "US4437848A",
+   "title": "Derailleur for a bicycle"
+  },
+  {
+   "pn": "US4470823A",
+   "title": "Speed-changing device for a bicycle"
+  },
+  {
+   "pn": "US5421786A",
+   "title": "Rear derailleur bracket"
+  },
+  {
+   "pn": "US5624335A",
+   "title": "Rear derailleur for a bicycle"
+  },
+  {
+   "pn": "US5624334A",
+   "title": "Low-friction derailleur cable router"
+  },
+  {
+   "pn": "US5904629A",
+   "title": "Rear derailleur with a cable guide roller and a pivoting cable casing support"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6419602B1",
+   "title": "Derailleur cable router with a cable housing support that pivots in multiple directions"
+  },
+  {
+   "pn": "US20030171175A1",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US20030171177A1",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US20040106482A1",
+   "title": "Rear derailleur"
+  },
+  {
+   "pn": "US20040110587A1",
+   "title": "Rear derailleur with a shock absorber disposed between a base member and a mounting member"
+  },
+  {
+   "pn": "US20040110586A1",
+   "title": "Bicycle derailleur with protective support"
+  },
+  {
+   "pn": "US20040116222A1",
+   "title": "Rear derailleur with a threaded member for mounting the derailleur to a bicycle frame"
+  },
+  {
+   "pn": "US20040127314A1",
+   "title": "Top pull type front derailleur"
+  },
+  {
+   "pn": "US20050176536A1",
+   "title": "Drive sprocket wheel slide restricting structure of bicycle transmission"
+  },
+  {
+   "pn": "US20050192141A1",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US20050218623A1",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US20060058135A1",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US20060172831A1",
+   "title": "Holding device for a rear derailleur of a bicycle"
+  },
+  {
+   "pn": "US20060189424A1",
+   "title": "Bicycle rear derailleur guard"
+  },
+  {
+   "pn": "US20060194660A1",
+   "title": "Bicycle derailleur with a motion limiting structure"
+  },
+  {
+   "pn": "US20060240919A1",
+   "title": "Bicycle transmission"
+  },
+  {
+   "pn": "US20070026985A1",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US20070202978A1",
+   "title": "Low profile rear derailleur"
+  },
+  {
+   "pn": "US20070202977A1",
+   "title": "Low profile rear derailleur"
+  },
+  {
+   "pn": "US20070207886A1",
+   "title": "Low profile rear derailleur with cable guide"
+  },
+  {
+   "pn": "US20080051237A1",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US20080064544A1",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US20080081716A1",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US20080096706A1",
+   "title": "Low profile rear derailleur with a chain receiving space"
+  },
+  {
+   "pn": "US20080125259A1",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US20090137354A1",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "USD593457S1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US20090163310A1",
+   "title": "Bicycle derailleur with multiple mounting adjustments"
+  },
+  {
+   "pn": "US20090247334A1",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US20100160099A1",
+   "title": "Bicycle Derailleur System"
+  },
+  {
+   "pn": "US20100304136A1",
+   "title": "Product"
+  },
+  {
+   "pn": "US20110185841A1",
+   "title": "Cable adjustment device for bicycle rear derailleur system"
+  },
+  {
+   "pn": "US20120088618A1",
+   "title": "Derailleur"
+  },
+  {
+   "pn": "US8882127B2",
+   "title": "Bicycle rear wheel suspension system"
+  },
+  {
+   "pn": "US9033833B2",
+   "title": "Gear transmission and derailleur system"
+  },
+  {
+   "pn": "US9327792B2",
+   "title": "Gear transmission and derailleur system"
+  },
+  {
+   "pn": "US20180170481A1",
+   "title": "Rear derailleur of a bicycle"
+  },
+  {
+   "pn": "USD827504S1",
+   "title": "Rear derailleur"
+  },
+  {
+   "pn": "WO2018163143A3",
+   "title": "Modular mobile table for prestressing"
+  },
+  {
+   "pn": "US10207772B2",
+   "title": "Gear transmission and derailleur system"
+  },
+  {
+   "pn": "US10315728B2",
+   "title": "Bicycle rear derailleur with a motion resisting structure"
+  },
+  {
+   "pn": "US10464634B2",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US10486769B2",
+   "title": "Bicycle gearshift"
+  },
+  {
+   "pn": "US10894576B2",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US11230350B2",
+   "title": "Derailleur hanger"
+  },
+  {
+   "pn": "US20220204134A1",
+   "title": "Rear derailleur"
+  },
+  {
+   "pn": "USD958702S1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US20220363339A1",
+   "title": "Bicycle bracket element"
+  },
+  {
+   "pn": "CN115675720A",
+   "title": "Stand device"
+  },
+  {
+   "pn": "US20240034433A1",
+   "title": "Bicycle rear derailleur and frame connection"
+  },
+  {
+   "pn": "TWI831935B",
+   "title": "Rear gearshift mechanism and bicycle with a rear gearshift mechanism"
+  },
+  {
+   "pn": "US11981398B2",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US20250042505A1",
+   "title": "Bicycle rear derailleur and frame connection"
+  },
+  {
+   "pn": "US12552493B2",
+   "title": "Derailleur hanger"
+  }
+ ],
+ "events": [
+  {
+   "date": "1999-11-12",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "1999-11-12",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO, INC."
+  },
+  {
+   "date": "1999-11-12",
+   "type": "priority",
+   "title": "Priority to US09/439,224"
+  },
+  {
+   "date": "2000-03-21",
+   "type": "priority",
+   "title": "Priority to TW089105133A"
+  },
+  {
+   "date": "2000-03-30",
+   "type": "priority",
+   "title": "Priority to CNB001049100A"
+  },
+  {
+   "date": "2000-10-27",
+   "type": "priority",
+   "title": "Priority to EP04018901A"
+  },
+  {
+   "date": "2000-10-27",
+   "type": "priority",
+   "title": "Priority to DE60027797T"
+  },
+  {
+   "date": "2000-10-27",
+   "type": "priority",
+   "title": "Priority to DE60016544T"
+  },
+  {
+   "date": "2000-10-27",
+   "type": "priority",
+   "title": "Priority to SK1636-2000A"
+  },
+  {
+   "date": "2000-10-27",
+   "type": "priority",
+   "title": "Priority to EP00309461A"
+  },
+  {
+   "date": "2000-10-27",
+   "type": "priority",
+   "title": "Priority to EP04018902A"
+  },
+  {
+   "date": "2000-10-27",
+   "type": "priority",
+   "title": "Priority to DE60026385T"
+  },
+  {
+   "date": "2000-11-08",
+   "type": "priority",
+   "title": "Priority to JP2000340514A"
+  },
+  {
+   "date": "2000-11-08",
+   "type": "priority",
+   "title": "Priority to PL00343749A"
+  },
+  {
+   "date": "2000-11-13",
+   "type": "priority",
+   "title": "Priority to RU2000128212/11A"
+  },
+  {
+   "date": "2001-09-11",
+   "type": "publication",
+   "title": "Publication of US6287228B1"
+  },
+  {
+   "date": "2001-09-11",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2019-11-12",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}

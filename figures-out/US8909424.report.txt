@@ -1,0 +1,176 @@
+patent: US8909424
+source: https://patentimages.storage.googleapis.com/31/5c/f1/bd4ab70c522567/US8909424.pdf
+pages: 18
+per-page extracted text length: {1: 2692, 2: 339, 3: 0, 4: 56, 5: 64, 6: 63, 7: 177, 8: 333, 9: 290, 10: 0, 11: 6846, 12: 7722, 13: 7640, 14: 7708, 15: 7481, 16: 3160, 17: 2366, 18: 2192}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+USOO8909424B2
+
+(12) United States Patent
+(54)
+
+ELECTRONIC SHIFTING SYSTEMS AND
+METHODS
+
+USPC ............ 701/36, 51; 710/104-106, 15, 18, 19;
+
+482/8, 57:280/210, 251, 260, 261
+
+See application file for complete search history.
+
+(73) Assignee: SRAM, LLC, Chicago, IL (US)
+(*) Notice: Subject to any disclaimer, the term of this
+patent is extended or adjusted under 35
+U.S.C. 154(b) by 24 days.
+
+(56)
+
+6,023,646 A
+
+FOREIGN PATENT DOCUMENTS
+
+Prior Publication Data
+
+EP
+EP
+
+Apr. 17, 2014
+
+Related U.S. Application Data
+(60) Provisional application No. 61/712.636, filed on Oct.
+
+(52)
+
+(57)
+
+Int. C.
+
+(2006.01)
+(2010.01)
+(2010.01)
+(2006.01)
+(2006.01)
+(2009.01)
+
+ABSTRACT
+
+The invention provides a wireless control system for a
+bicycle, including at least one shift actuator generating an
+input signal when actuated and a master control unit trans
+mitting a shift signal responsive to the input signal. At least
+one electromechanical gear changer is provided and includes
+a gear changer control unit. The gear changer control unit
+receives the shift signal from the master control unit and
+controls the at least one electromechanical gear changer cor
+responding to the received shift signal. The gear changer
+control unit listens for the shift signal during a part of an
+awake mode cycle time, the master control unit transmitting
+the shift signal for a message duration time which is greater
+than the awake mode cycle time.
+
+U.S. C.
+
+CPC ............. FI6H59/044 (2013.01); B62M 9/122
+
+(2013.01); B62M 9/132 (2013.01); B62M 25/08
+(2013.01); B62K 23/02 (2013.01); H04W 74/08
+(2013.01)
+USPC ................................ 701/36; 701/51; 280/261
+
+(58)
+
+5, 1998
+7/2007
+
+O841243
+14753O2
+
+Primary Examiner — Richard Camby
+(74) Attorney, Agent, or Firm — Milan Milosevic: Lisa
+Serdynski; Steven Courtright
+
+11, 2012.
+FI6H59/04
+B62M 9/22
+B62M 9/132
+B62M 25/08
+B62K 23/02
+HO4W 74/08
+
+2/2000 Kubacsi et al.
+
+(Continued)
+
+Dec. 12, 2012
+
+US 2014/O102237 A1
+
+(51)
+
+References Cited
+U.S. PATENT DOCUMENTS
+
+(21) Appl. No.: 13/712,616
+(65)
+
+Dec. 9, 2014
+
+: B62K 3/00; B62K 23/00; B62K 23/02:
+B62K 23/2207; G06F 3/00; G06F 7700;
+G06F 13/00; G06F 13/14: G06F 13/16;
+G06F 3/002; G06F 3/01; F16H59/00; F16H
+59/04; A63B 22/08
+
+(71) Applicant: SRAM, LLC, Chicago, IL (US)
+(72) Inventors: Brian Jordan, Chicago, IL (US); Todd
+Squires, Bull Valley, IL (US)
+
+(22) Filed:
+
+US 8,909,424 B2
+
+(10) Patent No.:
+(45) Date of Patent:
+
+Jordan et al.
+
+Field of Classification Search
+
+CPC ...... B62M 1/00; B62M 9/122; B62M 9/1242:
+
+18 Claims, 8 Drawing Sheets
+
+B62M 9/125; B62M 9/135; B62M 9/16
+
+104
+28
+
+FRONT
+DERALLEUR
+
+DERAILLEUR
+
+JUNCTION BOX
+
+200 SCU
+
+\
+102
+
+194
+
+30
+REAR
+DERALLEUR
+
+FUNCTION
+SWITCH
+196
+192
+
+190
+BATTERY
+
+64
+
+

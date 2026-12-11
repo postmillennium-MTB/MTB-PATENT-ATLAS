@@ -1,0 +1,874 @@
+{
+ "number": "US6099010",
+ "title": "Bicycle with crank assembly suspension system",
+ "inventors": [
+  "James S. Busby"
+ ],
+ "assignee_original": [
+  "GT Bicycles Inc",
+  "Maverick American Llc",
+  "Shimano, Inc.",
+  "Promiles",
+  "Miller Larry D.",
+  "Gary Klein",
+  "Learned Rachel E.",
+  "Saiki Neal Tate",
+  "Merida Industry Co., Ltd.",
+  "Specialized Bicycle Components, Inc.",
+  "James Colegrove",
+  "Currie Christopher S",
+  "Niner, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Craig Calfee",
+  "Niner, Inc.",
+  "Sotto Group, Llc",
+  "Cmh Plus Holdings Ltd.",
+  "Hudak Boris",
+  "Industries Rad Inc.",
+  "Trek Bicycle Corporation",
+  "Christopher Hudec",
+  "Specialized Bicycle Components, Inc.",
+  "Sram, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Suspension Formulas, LLC",
+  "Vitamin I Factory Co., Ltd.",
+  "Joshua Jorgensen",
+  "Vitamin I Factory Co., Ltd.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Scheffer Design & Engineering",
+  "Yeti Cycling LLC",
+  "Cycles Lapierre",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cyclying, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, LLC",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Virgel H Mills",
+  "Louis Guetton Dangon",
+  "Edward H Leet",
+  "Lucien Vergnes",
+  "Minneapolis Motor Company",
+  "William Douglas",
+  "Alfred Kuehn",
+  "Claudius William Pidcock",
+  "Andrew Strand",
+  "William Johnston",
+  "Bruno Carlo",
+  "Harry Topham Short",
+  "Tanner William Mostyn",
+  "Battery Patents Corp",
+  "Finlay Albert Daley",
+  "Wheler John Ross",
+  "William G Spencer",
+  "Illinois Railway Equipment Co",
+  "Gen Precision Inc",
+  "Korber Et Fils S A",
+  "Frank Topor",
+  "Bultaco Compania Espanola Espa",
+  "Rolf Bock",
+  "Macdonald John M",
+  "Yamaha, Hatsudoki Kabushiki Kaisha",
+  "Kenzo Okazima",
+  "Mcgonegle James C",
+  "James Michael Morrison Taylor",
+  "Kensei Suzuki",
+  "Buell Erik F",
+  "Kuniyoshi Kanazawa",
+  "Bernery Roger",
+  "Uhls Jimmie J",
+  "Michel Houze",
+  "Alberto Martorellas Barcelona Pous Quilez",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Interieur Form Sa",
+  "Battelle Memorial Institute",
+  "Showa Manufacturing Co., Ltd.",
+  "Pratt Thomas A",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "The Boeing Company",
+  "Honda Motor Co Ltd",
+  "Aakac Industries Inc.",
+  "Ceske Zavody Motocyklove, Narodni Podnik",
+  "Harley-Davidson Motor Co., Inc.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Shuler Jerry N",
+  "Hawkins Robert W",
+  "Coetzee Abel O",
+  "Burton John E",
+  "Mert Lawwill",
+  "Greendale Bicycle Company",
+  "Hartmann Dirck T",
+  "Belil Creixelli Jose L",
+  "Shultz G Merle",
+  "Kent International, Inc.",
+  "Savard Frank J",
+  "Greendale Bicycle Company",
+  "Jones Gwyndaf M",
+  "Mert Lawwill",
+  "Denley Instruments Limited",
+  "Schwinn Bicycle Company",
+  "Bridgestone Cycle Co",
+  "Schwinn Bicycle Company",
+  "Horst Leitner",
+  "Miner Enterprises, Inc.",
+  "Gt Bicycles, Inc.",
+  "Gt Bicycles, Inc.",
+  "Gt Bicycles, Inc.",
+  "Western States Import Company, Inc.",
+  "Buell Motor Company, Inc.",
+  "Buell Motor Company, Inc.",
+  "Miyata Industry Co., Ltd.",
+  "Otto Gally",
+  "Bridgestone Cycle Co., Ltd.",
+  "Gt Bicycles, Inc.",
+  "Gt Bicycles, Inc.",
+  "Euwe Eugen Wexler Gmbh",
+  "Hwang; Chiuon T.",
+  "Outland Design Technologies, Inc.",
+  "Ambrose Benjamin Anzi",
+  "Albert Klein",
+  "Dunlop Rubber Co",
+  "I M Haga & Cie",
+  "Schieberle, Werner, 80997 München",
+  "John P Castellano",
+  "Rockshox, Inc.",
+  "Yamaha Motor Co Ltd",
+  "Miyata Ind Co Ltd",
+  "Zedler, Dirk, Dipl.-Ing., 71634 Ludwigsburg",
+  "Walter Straubhaar",
+  "Cannondale Corporation",
+  "Busby; James S.",
+  "Virgel H Mills",
+  "Louis Guetton Dangon",
+  "Edward H Leet",
+  "Lucien Vergnes",
+  "Minneapolis Motor Company",
+  "Bruno Carlo",
+  "Alfred Kuehn",
+  "William Douglas",
+  "Andrew Strand",
+  "Claudius William Pidcock",
+  "William Johnston",
+  "Harry Topham Short",
+  "Tanner William Mostyn",
+  "Battery Patents Corp",
+  "Finlay Albert Daley",
+  "Wheler John Ross",
+  "William G Spencer",
+  "Illinois Railway Equipment Co",
+  "Gen Precision Inc",
+  "Korber Et Fils S A",
+  "Frank Topor",
+  "Kenzo Okazima",
+  "Rolf Bock",
+  "Bultaco Compania Espanola Espa",
+  "Yamaha, Hatsudoki Kabushiki Kaisha",
+  "Macdonald John M",
+  "Kensei Suzuki",
+  "Kuniyoshi Kanazawa",
+  "James Michael Morrison Taylor",
+  "Buell Erik F",
+  "Mcgonegle James C",
+  "Michel Houze",
+  "Bernery Roger",
+  "Uhls Jimmie J",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Alberto Martorellas Barcelona Pous Quilez",
+  "Battelle Memorial Institute",
+  "Interieur Form Sa",
+  "Showa Manufacturing Co., Ltd.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Honda Motor Co Ltd",
+  "Pratt Thomas A",
+  "The Boeing Company",
+  "Ceske Zavody Motocyklove, Narodni Podnik",
+  "Aakac Industries Inc.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Harley-Davidson Motor Co., Inc.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Coetzee Abel O",
+  "Burton John E",
+  "Hawkins Robert W",
+  "Shuler Jerry N",
+  "Savard Frank J",
+  "Belil Creixelli Jose L",
+  "Mert Lawwill",
+  "Greendale Bicycle Company",
+  "Hartmann Dirck T",
+  "Shultz G Merle",
+  "Kent International, Inc.",
+  "Greendale Bicycle Company",
+  "Jones Gwyndaf M",
+  "Mert Lawwill",
+  "Otto Gally",
+  "Denley Instruments Limited",
+  "Schwinn Bicycle Company",
+  "Schwinn Bicycle Company",
+  "Bridgestone Cycle Co",
+  "Bridgestone Cycle Co., Ltd.",
+  "Miner Enterprises, Inc.",
+  "Horst Leitner",
+  "Buell Motor Company, Inc.",
+  "Gt Bicycles, Inc.",
+  "Buell Motor Company, Inc.",
+  "Miyata Industry Co., Ltd.",
+  "Euwe Eugen Wexler Gmbh",
+  "Gt Bicycles, Inc.",
+  "Western States Import Company, Inc.",
+  "Gt Bicycles, Inc.",
+  "Gt Bicycles, Inc.",
+  "Gt Bicycles, Inc.",
+  "Gt Bicycles, Inc.",
+  "Hwang; Chiuon T.",
+  "Outland Design Technologies, Inc.",
+  "Shimano, Inc.",
+  "Maverick American Llc",
+  "Promiles",
+  "Promiles",
+  "Promiles",
+  "戴卡特隆有限公司",
+  "Miller Larry D.",
+  "Larry D. Miller",
+  "Trek Bicycle Corporation",
+  "Gary Klein",
+  "Learned Rachel E.",
+  "Neal Tate Saiki",
+  "Saiki Neal Tate",
+  "Specialized Bicycle Components, Inc.",
+  "Merida Industry Co., Ltd.",
+  "James Colegrove",
+  "Trek Bicycle Corporation",
+  "Trek Bicycle Corporation",
+  "Trek Bicycle Corporation",
+  "Craig Calfee",
+  "Currie Christopher S",
+  "Currie Christopher S",
+  "Specialized Bicycle Components, Inc.",
+  "Niner, Inc.",
+  "Niner, Inc.",
+  "Niner, Inc.",
+  "Niner, Inc.",
+  "Sotto Group, Llc",
+  "Christopher Hudec",
+  "Christopher Hudec",
+  "Cmh Plus Holdings Ltd.",
+  "Hudak Boris",
+  "Trek Bicycle Corporation",
+  "Industries Rad Inc.",
+  "Industries Rad Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Sram, Llc",
+  "Vitamin I Factory Co., Ltd.",
+  "Vitamin I Factory Co., Ltd.",
+  "Specialized Bicycle Components, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Suspension Formulas, LLC",
+  "Joshua Jorgensen",
+  "Vitamin I Factory Co., Ltd.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc."
+ ],
+ "assignee_current": [
+  "Pacific Cycle LLC"
+ ],
+ "application": "US09/098,087",
+ "priority_date": "1997-10-28",
+ "filing_date": "1998-06-16",
+ "publication_date": "2000-08-08",
+ "grant_date": "2000-08-08",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2017-10-28",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle having an independent equilibrium sensing suspension system for its crank assembly. The bicycle comprises a main frame having a rear assembly pivotally connected thereto. Rotatably connected to the rear assembly is an eccentric link, while attached to and extending between the eccentric link and the main frame is a sensing link. Rotatably connected to the eccentric link is the crank assembly of the bicycle which is mechanically coupled to the rear wheel via a chain extending therebetween.",
+ "family": [
+  "ATE396911T1",
+  "CA2335953A1",
+  "CA2335953C",
+  "DE69938831D1",
+  "EP1086014A1",
+  "EP1086014A4",
+  "EP1086014B1",
+  "US6099010A",
+  "WO1999065760A1"
+ ],
+ "cites": [
+  {
+   "pn": "US439095A",
+   "title": "Hugo auguste becker"
+  },
+  {
+   "pn": "US578615A",
+   "title": "Bicycle"
+  },
+  {
+   "pn": "US603418A",
+   "title": "Velocipede"
+  },
+  {
+   "pn": "US606323A",
+   "title": "wronski"
+  },
+  {
+   "pn": "US618627A",
+   "title": "Bicycle"
+  },
+  {
+   "pn": "US657667A",
+   "title": "Bicycle-frame."
+  },
+  {
+   "pn": "FR356881A",
+   "title": "Soft frame for bicycles, motorcycles, etc."
+  },
+  {
+   "pn": "US944795A",
+   "title": "Frame for motor-cycles, bicycles, and the like."
+  },
+  {
+   "pn": "GB191124918A",
+   "title": "Improvements in Incandescent Gas Lamps."
+  },
+  {
+   "pn": "US1047430A",
+   "title": "Motor-cycle frame."
+  },
+  {
+   "pn": "GB191317336A",
+   "title": "Improvements in or relating to Spring Frames for Cycles and Motor Cycles."
+  },
+  {
+   "pn": "US1130828A",
+   "title": "Spring-mounting for bicycle-wheels."
+  },
+  {
+   "pn": "GB191515332A",
+   "title": "Improvements in Shock-absorbing Devices for the Frames of Motor-cycles and the like."
+  },
+  {
+   "pn": "US1257761A",
+   "title": "Motor-cycle frame."
+  },
+  {
+   "pn": "US1298958A",
+   "title": "Bicycle-frame."
+  },
+  {
+   "pn": "US1412012A",
+   "title": "Springing suspension device for cycles"
+  },
+  {
+   "pn": "GB220760A",
+   "title": "Improvements in or relating to the rear spring suspension of motor cycles, cycles and the like"
+  },
+  {
+   "pn": "US1594079A",
+   "title": "Resilient suspension means for motor cycles"
+  },
+  {
+   "pn": "US2132317A",
+   "title": "Bicycle frame or the like"
+  },
+  {
+   "pn": "US2283671A",
+   "title": "Spring suspension device for cycles and motorcycles"
+  },
+  {
+   "pn": "FR923235A",
+   "title": "Improvements to cycles"
+  },
+  {
+   "pn": "US2446731A",
+   "title": "Bicycle"
+  },
+  {
+   "pn": "US2550876A",
+   "title": "Bicycle fork mechanism"
+  },
+  {
+   "pn": "US2587882A",
+   "title": "Lading tie fastener"
+  },
+  {
+   "pn": "US3290949A",
+   "title": "Flexural pivot"
+  },
+  {
+   "pn": "CH434883A",
+   "title": "Swivel connection"
+  },
+  {
+   "pn": "US3522957A",
+   "title": "Saddle mounting arrangement"
+  },
+  {
+   "pn": "US3917313A",
+   "title": "Motorcycle suspension system"
+  },
+  {
+   "pn": "US3942821A",
+   "title": "Bicycle suspension"
+  },
+  {
+   "pn": "US3948543A",
+   "title": "Motorcycle suspension system"
+  },
+  {
+   "pn": "US3982770A",
+   "title": "Bicycle suspension"
+  },
+  {
+   "pn": "US3984119A",
+   "title": "Suspension for two-wheeled vehicle"
+  },
+  {
+   "pn": "US4039200A",
+   "title": "Rear wheel suspension system for a motorcycle"
+  },
+  {
+   "pn": "US4046396A",
+   "title": "Heavy duty dirt bicycle and frame therefor"
+  },
+  {
+   "pn": "US4057264A",
+   "title": "Front fork for suspending a front wheel of a motorcycle"
+  },
+  {
+   "pn": "US4058181A",
+   "title": "Motorcycle suspension systems"
+  },
+  {
+   "pn": "US4118045A",
+   "title": "Bicycle"
+  },
+  {
+   "pn": "FR2395879A1",
+   "title": "Universal frame for motorcycle - has single damper girder front fork and triangulated Vincent type mono-shock rear suspension"
+  },
+  {
+   "pn": "US4153266A",
+   "title": "Air shock apparatus for motorcycles"
+  },
+  {
+   "pn": "US4186936A",
+   "title": "Front suspension, in particular for a vehicle having two wheels and vehicle provided with said suspension"
+  },
+  {
+   "pn": "DE3033294A1",
+   "title": "BICYCLE"
+  },
+  {
+   "pn": "US4322088A",
+   "title": "Rear wheel suspension for a motorcycle"
+  },
+  {
+   "pn": "GB2084456A",
+   "title": "Reclinable seat"
+  },
+  {
+   "pn": "US4367882A",
+   "title": "Suspension apparatus"
+  },
+  {
+   "pn": "US4392664A",
+   "title": "Front fork of motorcycle"
+  },
+  {
+   "pn": "US4421337A",
+   "title": "Bicycle with resiliently yieldable wheel supports"
+  },
+  {
+   "pn": "US4433850A",
+   "title": "Front wheel suspension system for motorcycles"
+  },
+  {
+   "pn": "US4507011A",
+   "title": "Reinforced elastomer attachment joint"
+  },
+  {
+   "pn": "US4506755A",
+   "title": "Rear suspension system for motorcycles"
+  },
+  {
+   "pn": "US4524844A",
+   "title": "Anti-dive front wheel suspension suitable for motorcycle"
+  },
+  {
+   "pn": "US4529056A",
+   "title": "Mechanism for the spring-cushioning of a vehicle wheel"
+  },
+  {
+   "pn": "US4568101A",
+   "title": "Automatic suspension system"
+  },
+  {
+   "pn": "US4609202A",
+   "title": "Telescopic front suspension"
+  },
+  {
+   "pn": "US4673053A",
+   "title": "Frame-rear suspension assembly for a motorcycle and the like"
+  },
+  {
+   "pn": "US4679811A",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "US4721322A",
+   "title": "Anti-dive braking apparatus"
+  },
+  {
+   "pn": "US4732404A",
+   "title": "Bicycle"
+  },
+  {
+   "pn": "US4735276A",
+   "title": "Apparatus for front suspension of motorcycle"
+  },
+  {
+   "pn": "US4789174A",
+   "title": "Suspension bicycle"
+  },
+  {
+   "pn": "US4792150A",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US4815763A",
+   "title": "Shock absorber for mountain bicycles"
+  },
+  {
+   "pn": "US4951791A",
+   "title": "Rear wheel suspension mechanism for motorcycles and the like vehicles"
+  },
+  {
+   "pn": "US4997197A",
+   "title": "Soft suspension bicycle"
+  },
+  {
+   "pn": "US5000470A",
+   "title": "Bicycle having rear shock absorbing arrangement and improved shock absorber for bicycles"
+  },
+  {
+   "pn": "US5014808A",
+   "title": "Two wheeled vehicle having an adjustable castor and castor angle"
+  },
+  {
+   "pn": "US5080384A",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US5098114A",
+   "title": "Pivotless human-powered vehicle suspension system"
+  },
+  {
+   "pn": "US5121937A",
+   "title": "Suspension bicycle"
+  },
+  {
+   "pn": "WO1992012371A1",
+   "title": "Non-return valve"
+  },
+  {
+   "pn": "US5205572A",
+   "title": "Cycle rear suspension system"
+  },
+  {
+   "pn": "JPH05105168A",
+   "title": "Buffering device for frame for bicycle"
+  },
+  {
+   "pn": "US5226674A",
+   "title": "Cycle rear suspension system"
+  },
+  {
+   "pn": "WO1993013974A1",
+   "title": "Rear suspension for bicycles"
+  },
+  {
+   "pn": "US5240269A",
+   "title": "Bike suspension"
+  },
+  {
+   "pn": "US5244224A",
+   "title": "Rocker arm rear suspension bicycle"
+  },
+  {
+   "pn": "US5259637A",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "US5269552A",
+   "title": "Bicycle frame composition"
+  },
+  {
+   "pn": "US5284354A",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US5295702A",
+   "title": "Single sided cycle rear suspension system"
+  },
+  {
+   "pn": "US5332246A",
+   "title": "Single sided cycle rear suspension system with vertical wheel mounting means"
+  },
+  {
+   "pn": "US5335929A",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US5354085A",
+   "title": "Sprung bicycle"
+  },
+  {
+   "pn": "US5370411A",
+   "title": "Bicycle frame assembly"
+  },
+  {
+   "pn": "US5409249A",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "US5441292A",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "US5445471A",
+   "title": "Plastic joint for articulating two components"
+  },
+  {
+   "pn": "US5498013A",
+   "title": "Bicycle frame having shock absorbing device"
+  },
+  {
+   "pn": "US5553881A",
+   "title": "Bicycle rear suspension system"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6450521B1",
+   "title": "Suspension system for a vehicle"
+  },
+  {
+   "pn": "US6481700B1",
+   "title": "Bicycle shock absorber with elastic members closely fitted between first and second rotating members"
+  },
+  {
+   "pn": "FR2827831A1",
+   "title": "REAR SUSPENSION TWO WHEEL VEHICLE"
+  },
+  {
+   "pn": "US20040069073A1",
+   "title": "Anti-bob system for cycles"
+  },
+  {
+   "pn": "US20040145148A1",
+   "title": "Ultra lightweight, high efficiency bicycle suspension"
+  },
+  {
+   "pn": "US20050018793A1",
+   "title": "Hybrid turbo-mud for multiple access systems"
+  },
+  {
+   "pn": "US20050057018A1",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "US7374191B1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US7377535B2",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US20080252040A1",
+   "title": "Bicycle rear wheel suspension system"
+  },
+  {
+   "pn": "US20090001686A1",
+   "title": "Rear wheel suspension system for a two-wheeled vehicle"
+  },
+  {
+   "pn": "US20090026728A1",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "USD593457S1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US7591475B1",
+   "title": "Simplified rear suspension for a bicycle or the like"
+  },
+  {
+   "pn": "US20110233892A1",
+   "title": "Bicycle Rear Suspension"
+  },
+  {
+   "pn": "US8201841B2",
+   "title": "Bicycle rear suspension linkage"
+  },
+  {
+   "pn": "WO2012122634A1",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "WO2013028138A2",
+   "title": "The bicycle, modifiable for uphill, downhill and/or trail conditions"
+  },
+  {
+   "pn": "US20130214507A1",
+   "title": "Bicycle frame with adjustable geometry"
+  },
+  {
+   "pn": "US8851498B2",
+   "title": "Adjustable geometry bicycle rear wheel suspension system"
+  },
+  {
+   "pn": "US9216791B2",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US10689048B2",
+   "title": "Bicycle with suspended crank and saddle"
+  },
+  {
+   "pn": "US11040754B2",
+   "title": "Dampers for bicycle suspension components"
+  },
+  {
+   "pn": "USD958702S1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US20230063529A1",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "US20230271666A1",
+   "title": "Training bicycle and bicycle frame"
+  },
+  {
+   "pn": "WO2023172149A3",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US20240083535A1",
+   "title": "Bicycle for ride practice and bike frame therefor"
+  },
+  {
+   "pn": "US20240227969A1",
+   "title": "Bicycle frame with vibration isolation"
+  },
+  {
+   "pn": "US12565274B2",
+   "title": "Bicycle seat with vibration isolation"
+  },
+  {
+   "pn": "US12715531B2",
+   "title": "Bicycle saddle with spring-based vibration isolation"
+  }
+ ],
+ "events": [
+  {
+   "date": "1997-10-28",
+   "type": "external-priority",
+   "title": "Priority claimed from US08/959,377"
+  },
+  {
+   "date": "1998-06-16",
+   "type": "priority",
+   "title": "Priority to US09/098,087"
+  },
+  {
+   "date": "1998-06-16",
+   "type": "filed",
+   "title": "Application filed by GT Bicycles Inc"
+  },
+  {
+   "date": "1998-07-02",
+   "type": "reassignment",
+   "title": "Assigned to GT BICYCLES, INC."
+  },
+  {
+   "date": "1999-06-15",
+   "type": "priority",
+   "title": "Priority to DE69938831T"
+  },
+  {
+   "date": "1999-06-15",
+   "type": "priority",
+   "title": "Priority to CA2335953A"
+  },
+  {
+   "date": "1999-06-15",
+   "type": "priority",
+   "title": "Priority to AT99930274T"
+  },
+  {
+   "date": "1999-06-15",
+   "type": "priority",
+   "title": "Priority to PCT/US1999/013465"
+  },
+  {
+   "date": "1999-06-15",
+   "type": "priority",
+   "title": "Priority to EP99930274A"
+  },
+  {
+   "date": "2000-08-08",
+   "type": "publication",
+   "title": "Publication of US6099010A"
+  },
+  {
+   "date": "2000-08-08",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2000-08-09",
+   "type": "reassignment",
+   "title": "Assigned to GT BICYCLES, INC."
+  },
+  {
+   "date": "2001-10-01",
+   "type": "reassignment",
+   "title": "Assigned to GMAC BUSINESS CREDIT, LLC"
+  },
+  {
+   "date": "2003-12-18",
+   "type": "reassignment",
+   "title": "Assigned to SCHWINN ACQUISTION LLC"
+  },
+  {
+   "date": "2003-12-30",
+   "type": "reassignment",
+   "title": "Assigned to PACIFIC CYCLE, LLC"
+  },
+  {
+   "date": "2017-10-28",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}
