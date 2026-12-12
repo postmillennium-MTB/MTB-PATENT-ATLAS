@@ -1,0 +1,992 @@
+{
+ "number": "US3359678",
+ "title": "Flying saucer",
+ "inventors": [
+  "Edward E Headrick"
+ ],
+ "assignee_original": [
+  "Wham O Manufacturing Co",
+  "Wilson Henry A",
+  "American Molded Products Ltd",
+  "Raphael Farhi",
+  "Brooklyn Prod Inc",
+  "Wham O Mfg Co",
+  "R English",
+  "M Margolis",
+  "R Hotchkiss",
+  "E Geiger",
+  "W Hynds",
+  "Molded Foam Industries, Inc.",
+  "Michael Henry G",
+  "Lawrence Peska Associates, Inc.",
+  "Jose Ponciano",
+  "Hiner William D",
+  "Strawick Raymond L",
+  "Positive Pyramids, Inc.",
+  "Klahn Dale H",
+  "A. D. Design Services, Inc.",
+  "Sullivan Richard A",
+  "Custom Concepts, Incorporated",
+  "Amsun Corporation",
+  "Everett Robert A",
+  "Aldo De Martino",
+  "Hembree Charles B",
+  "Harrington Richard H",
+  "Bloeme Peter R",
+  "Psyras Louis G",
+  "Sullivan Richard A",
+  "Bayless Mark S",
+  "Nicholl Thomas H",
+  "WHAM-O MFG. Co.",
+  "R Harrington",
+  "Mark R. Kutnyak",
+  "Adler Alan John",
+  "Williams Teresa E",
+  "Pircher Donna S",
+  "Tom Fields",
+  "Lombard Paul W",
+  "Rodarte Michael R",
+  "Parker Brothers Division Of Kenner Parker Toys Inc.",
+  "Sandeen Michael W",
+  "Cunningham Paul E",
+  "Mineart Michael V",
+  "Ettore Marcotti",
+  "Axelrod Herbert R",
+  "Lueschen Jeffrey D",
+  "Franker Kevin R",
+  "Rapid Mounting And Finishing Co.-Cadaco Division",
+  "Nottingham-Spirk Design Associates, Inc.",
+  "Nottingham-Spirk Design Associates, Inc.",
+  "Leary Michael J O",
+  "Charles Viola",
+  "Imagination Factory, Inc.",
+  "Marvlee, Inc.",
+  "Gould John C",
+  "Killion Darryl B",
+  "Bacon Jerry R",
+  "Mitch Smith",
+  "Kransco",
+  "Lance L. Dean",
+  "Innova Champion Discs, Inc.",
+  "Innova Champion Discs, Inc.",
+  "Mattel, Inc.",
+  "Vannatter, Iii; Charlie H.",
+  "Mattel, Inc.",
+  "Ybanez Steven R",
+  "Champion Discs, Inc.",
+  "Robert C. Noyes",
+  "Innova Champion Discs, Inc.",
+  "Fi-Shock, Inc.",
+  "Harned William D",
+  "Forti; William M.",
+  "Lechtenberg; William Francis",
+  "Champion Discs, Inc.",
+  "Champion Discs, Inc.",
+  "Innova Champion Discs, Inc.",
+  "Carrera; Carlos",
+  "Alan J. Adler",
+  "Lawrence Huset",
+  "Joseph J. Vodhanel, Jr.",
+  "Shannon Morris",
+  "Gabriel Beged-Dov",
+  "Go-Whiz-It, Inc.",
+  "Charles A. Viola",
+  "Mcclung Karen Therese",
+  "Mcclung John Michael",
+  "Hartman William V",
+  "Flügge, Erhardt J.",
+  "Stanley Persall",
+  "Stanley Edwin Persall",
+  "Adam Cohen",
+  "Holgate Inc.",
+  "National Polymers Llc",
+  "Savvier Lp",
+  "Progressive International Corporation",
+  "Norberto Jorge Garcia",
+  "Sowinski Thomas D",
+  "Southwest Research Institute",
+  "Perry-Smith Randolph T",
+  "Michael Cheshire",
+  "Alana Fields",
+  "Gregory Sean Elias",
+  "Hawkeye Steel Products, Inc.",
+  "Lang Exterior, Inc.",
+  "Ebsco Industries, Inc.",
+  "Scott C. Thompson",
+  "Scott C. Thompson",
+  "Daniel M Vogel",
+  "Jeremy A. Nienke",
+  "Kan Jam, LLC",
+  "Steven M. Hoffberg",
+  "Wild Sales, Llc",
+  "New Pelvic Pain Technologies Inc.",
+  "Joel Brown",
+  "Matthew Zerebny",
+  "Alain Gary Mazer",
+  "Mike Cope",
+  "Mike Cope",
+  "Mike Cope",
+  "Safestix Ltd",
+  "William Wheelwright Miller",
+  "Apple Inc.",
+  "Apple Inc.",
+  "Brandon Mulhern",
+  "Hakari BV",
+  "P&P Imports LLC",
+  "Jlaser Llc",
+  "Ba.Ma. S.P.A.",
+  "Silver Fox L.L.C.",
+  "Steven M. Hoffberg",
+  "David Laemle",
+  "Silver Fox L.L.C.",
+  "Chi Cheung Ng",
+  "Bala Bangles, Inc.",
+  "Innovation",
+  "Wrobertz LLC",
+  "Carroll H Van Hartesveldt",
+  "Chester F Dame",
+  "Carroll H Van Hartesveldt",
+  "Chester F Dame",
+  "American Molded Products Ltd",
+  "Wilson Henry A",
+  "R English",
+  "Brooklyn Prod Inc",
+  "Wham O Mfg Co",
+  "Raphael Farhi",
+  "M Margolis",
+  "E Geiger",
+  "R Hotchkiss",
+  "W Hynds",
+  "Michael Henry G",
+  "Lawrence Peska Associates, Inc.",
+  "Molded Foam Industries, Inc.",
+  "Jose Ponciano",
+  "Klahn Dale H",
+  "Hembree Charles B",
+  "Strawick Raymond L",
+  "A. D. Design Services, Inc.",
+  "Custom Concepts, Incorporated",
+  "Amsun Corporation",
+  "Hiner William D",
+  "Psyras Louis G",
+  "Positive Pyramids, Inc.",
+  "Everett Robert A",
+  "Harrington Richard H",
+  "Aldo De Martino",
+  "Sullivan Richard A",
+  "Bloeme Peter R",
+  "Adler Alan John",
+  "Bayless Mark S",
+  "Nicholl Thomas H",
+  "Sullivan Richard A",
+  "WHAM-O MFG. Co.",
+  "R Harrington",
+  "Williams Teresa E",
+  "Mark R. Kutnyak",
+  "Tom Fields",
+  "Rodarte Michael R",
+  "Pircher Donna S",
+  "Lombard Paul W",
+  "Parker Brothers Division Of Kenner Parker Toys Inc.",
+  "Cunningham Paul E",
+  "Sandeen Michael W",
+  "Axelrod Herbert R",
+  "Mineart Michael V",
+  "Ettore Marcotti",
+  "Lueschen Jeffrey D",
+  "Franker Kevin R",
+  "Forti; William M.",
+  "Nottingham-Spirk Design Associates, Inc.",
+  "Nottingham-Spirk Design Associates, Inc.",
+  "Charles Viola",
+  "Rapid Mounting And Finishing Co.-Cadaco Division",
+  "Marvlee, Inc.",
+  "Killion Darryl B",
+  "Imagination Factory, Inc.",
+  "Mitch Smith",
+  "Leary Michael J O",
+  "Bacon Jerry R",
+  "Gould John C",
+  "Innova Champion Discs, Inc.",
+  "Innova Champion Discs, Inc.",
+  "Kransco",
+  "Ybanez Steven R",
+  "Lance L. Dean",
+  "Mattel, Inc.",
+  "Vannatter, Iii; Charlie H.",
+  "Mcclung John Michael",
+  "Mcclung, Iii; Guy L.",
+  "Go-Whiz-It, Inc.",
+  "Charlie Van Natter",
+  "Alan J. Adler",
+  "Innova Champion Discs, Inc.",
+  "Innova Champion Discs, Inc.",
+  "Champion Discs, Inc.",
+  "Robert C. Noyes",
+  "Mattel, Inc.",
+  "Fi-Shock, Inc.",
+  "Shannon Morris",
+  "Champion Discs, Inc.",
+  "Champion Discs, Inc.",
+  "Harned William D",
+  "Lechtenberg; William Francis",
+  "Carrera; Carlos",
+  "Lawrence Huset",
+  "Joseph J. Vodhanel, Jr.",
+  "Stanley Edwin Persall",
+  "Stanley Persall",
+  "Go-Whiz-It, Inc.",
+  "Mcclung Karen Therese",
+  "Mcclung John Michael",
+  "Gabriel Beged-Dov",
+  "Hartman William V",
+  "Adam Cohen",
+  "Holgate Inc.",
+  "Charles A. Viola",
+  "Flügge, Erhardt J.",
+  "Savvier Lp",
+  "Norberto Jorge Garcia",
+  "National Polymers Llc",
+  "Progressive International Corporation",
+  "Southwest Research Institute",
+  "Perry-Smith Randolph T",
+  "Perry-Smith Randolph T",
+  "Perry-Smith Randolph T",
+  "Sowinski Thomas D",
+  "Hawkeye Steel Products, Inc.",
+  "Michael Cheshire",
+  "Alana Fields",
+  "Lang Exterior, Inc.",
+  "Apple Inc.",
+  "Apple Inc.",
+  "Apple Inc.",
+  "Apple Inc.",
+  "Apple Inc.",
+  "Apple Inc.",
+  "Gregory Sean Elias",
+  "Ebsco Industries, Inc.",
+  "Scott C. Thompson",
+  "Scott C. Thompson",
+  "Kan Jam, LLC",
+  "Wild Sales, Llc",
+  "Daniel M Vogel",
+  "Jeremy A. Nienke",
+  "Steven M. Hoffberg",
+  "Steven M. Hoffberg",
+  "Matthew Zerebny",
+  "Alain Gary Mazer",
+  "Alain Gary Mazer",
+  "New Pelvic Pain Technologies Inc.",
+  "New Pelvic Pain Technologies Inc.",
+  "New Pelvic Pain Technologies Inc.",
+  "New Pelvic Pain Technologies Inc.",
+  "New Pelvic Pain Technologies Inc.",
+  "Joel Brown",
+  "William Wheelwright Miller",
+  "Steven M. Hoffberg",
+  "Steven M. Hoffberg",
+  "Mike Cope",
+  "Safestix Ltd",
+  "Mike Cope",
+  "Mike Cope",
+  "Brandon Mulhern",
+  "P&P Imports LLC",
+  "Hakari BV",
+  "Bala Bangles, Inc.",
+  "Silver Fox L.L.C.",
+  "Jlaser, Llc",
+  "Jlaser Llc",
+  "Jlaser Llc",
+  "Silver Fox L.L.C.",
+  "Ba.Ma. S.P.A.",
+  "Wrobertz LLC",
+  "David Laemle",
+  "Innovation",
+  "Innovation",
+  "Chi Cheung Ng"
+ ],
+ "assignee_current": [
+  "Kransco Manufacturing Inc"
+ ],
+ "application": "US505864A",
+ "priority_date": "1965-11-01",
+ "filing_date": "1965-11-01",
+ "publication_date": "1967-12-26",
+ "grant_date": "1967-12-26",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "1984-12-26",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "",
+ "family": [
+  "BE706943A",
+  "CH462018A",
+  "DE1578679A1",
+  "DE1578679B2",
+  "DE6601650U",
+  "FR1515917A",
+  "GB1127470A",
+  "NL6615113A",
+  "US3359678A"
+ ],
+ "cites": [
+  {
+   "pn": "US356929A",
+   "title": "Flying target"
+  },
+  {
+   "pn": "US2659178A",
+   "title": "Toy flying saucer"
+  },
+  {
+   "pn": "US2835073A",
+   "title": "Rotor-type flying device"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US3571811A",
+   "title": "Toy hat"
+  },
+  {
+   "pn": "US3573869A",
+   "title": "Playing disc with tacky surface"
+  },
+  {
+   "pn": "US3673731A",
+   "title": "Reversible aerodynamic disc and gyroscopic toy"
+  },
+  {
+   "pn": "US3710505A",
+   "title": "Aerodynamic toy"
+  },
+  {
+   "pn": "US3724122A",
+   "title": "Flying saucer"
+  },
+  {
+   "pn": "US3765122A",
+   "title": "Flying toy"
+  },
+  {
+   "pn": "US3767043A",
+   "title": "Package for products"
+  },
+  {
+   "pn": "US3784200A",
+   "title": "Projectile including a cylindrical body with one flanged end and a target board"
+  },
+  {
+   "pn": "US3828466A",
+   "title": "Flying saucer"
+  },
+  {
+   "pn": "US3855728A",
+   "title": "Aerodynamic toy"
+  },
+  {
+   "pn": "US3930650A",
+   "title": "Throwing device"
+  },
+  {
+   "pn": "US3948523A",
+   "title": "Lighted rotating flying body"
+  },
+  {
+   "pn": "US3959916A",
+   "title": "Whistling scaling toy"
+  },
+  {
+   "pn": "US4031655A",
+   "title": "Aerodynamic sound-emitting amusement device"
+  },
+  {
+   "pn": "US4080753A",
+   "title": "Signal generating flying saucer with thin central vibratile portion"
+  },
+  {
+   "pn": "US4086723A",
+   "title": "Chemi-luminescent flying saucer toy"
+  },
+  {
+   "pn": "US4132029A",
+   "title": "Pyramid flyer"
+  },
+  {
+   "pn": "US4151674A",
+   "title": "Flying cylinder"
+  },
+  {
+   "pn": "US4151997A",
+   "title": "Hydroplaning disc"
+  },
+  {
+   "pn": "US4153252A",
+   "title": "Aerodynamic disc"
+  },
+  {
+   "pn": "US4152863A",
+   "title": "Popper toy"
+  },
+  {
+   "pn": "USD251927S",
+   "title": "Aerial toy"
+  },
+  {
+   "pn": "US4157632A",
+   "title": "Aerial toy"
+  },
+  {
+   "pn": "US4174834A",
+   "title": "Stick-propelled disk game"
+  },
+  {
+   "pn": "US4196540A",
+   "title": "Aerodynamic toy"
+  },
+  {
+   "pn": "US4204357A",
+   "title": "Flying disc"
+  },
+  {
+   "pn": "US4205484A",
+   "title": "Aerodynamic toy"
+  },
+  {
+   "pn": "US4216611A",
+   "title": "Aerodynamic toy"
+  },
+  {
+   "pn": "US4253269A",
+   "title": "Reversible flexible aerodynamic disc"
+  },
+  {
+   "pn": "US4265454A",
+   "title": "Disc shaped projectile having notched portion"
+  },
+  {
+   "pn": "US4288942A",
+   "title": "Aerodynamic device"
+  },
+  {
+   "pn": "EP0040656A1",
+   "title": "Flying disc and method of attaching a disc to a ring"
+  },
+  {
+   "pn": "WO1981003433A1",
+   "title": "Flying disc"
+  },
+  {
+   "pn": "US4431196A",
+   "title": "Lighting adapter kit and method for installing lights in a flying disc"
+  },
+  {
+   "pn": "US4456265A",
+   "title": "Gliding ring"
+  },
+  {
+   "pn": "USD275976S",
+   "title": "Aerial toy"
+  },
+  {
+   "pn": "US4516947A",
+   "title": "Discoidal amusement device"
+  },
+  {
+   "pn": "USD286657S",
+   "title": "Lighted aerial toy"
+  },
+  {
+   "pn": "US4669995A",
+   "title": "Flying toy"
+  },
+  {
+   "pn": "US4681553A",
+   "title": "Aerodynamic throwing implement"
+  },
+  {
+   "pn": "US4737128A",
+   "title": "Flexible unitary circular air foil"
+  },
+  {
+   "pn": "USD295429S",
+   "title": "Flying disc toy"
+  },
+  {
+   "pn": "US4802875A",
+   "title": "Tethered flying disc with two-piece bearing means"
+  },
+  {
+   "pn": "US4889347A",
+   "title": "Flying disk with flexible center"
+  },
+  {
+   "pn": "DE3942185A1",
+   "title": "FLYING SAUCER WITH OPERATING DEVICE"
+  },
+  {
+   "pn": "USD310691S",
+   "title": "Aerial toy"
+  },
+  {
+   "pn": "US5009623A",
+   "title": "Surfing saucer"
+  },
+  {
+   "pn": "USD337623S",
+   "title": "Flying disk"
+  },
+  {
+   "pn": "US5232226A",
+   "title": "Apparatus and method for propelling and retrieving a disk"
+  },
+  {
+   "pn": "US5254077A",
+   "title": "Tethered ring-shaped toy"
+  },
+  {
+   "pn": "USD341390S",
+   "title": "Flying toy"
+  },
+  {
+   "pn": "US5263819A",
+   "title": "Paired flying disks"
+  },
+  {
+   "pn": "US5269716A",
+   "title": "Flying toy with radial airfoils"
+  },
+  {
+   "pn": "US5290184A",
+   "title": "Illuminated flying disk having balanced housing for split circuitry"
+  },
+  {
+   "pn": "USD346413S",
+   "title": "Toy discus"
+  },
+  {
+   "pn": "US5326110A",
+   "title": "Combined hollow container and detachably secured tossable saucer shaped disc"
+  },
+  {
+   "pn": "USD349930S",
+   "title": "Disc for tossing games"
+  },
+  {
+   "pn": "USD350783S",
+   "title": "Lighted flying disk"
+  },
+  {
+   "pn": "USD356717S",
+   "title": "Pizza container"
+  },
+  {
+   "pn": "US5423705A",
+   "title": "Flying disc with laminate surfacing"
+  },
+  {
+   "pn": "US5484159A",
+   "title": "Covered flying object"
+  },
+  {
+   "pn": "USD369191S",
+   "title": "Flying disc"
+  },
+  {
+   "pn": "US5531624A",
+   "title": "Flying disc"
+  },
+  {
+   "pn": "US5540610A",
+   "title": "Flying disc water toy"
+  },
+  {
+   "pn": "US5553570A",
+   "title": "Disc-shaped animal retrieval toy having treat container"
+  },
+  {
+   "pn": "USD386223S",
+   "title": "High performance flying disc"
+  },
+  {
+   "pn": "USD386221S",
+   "title": "Illuminated disc flyer"
+  },
+  {
+   "pn": "USD386222S",
+   "title": "Flying disc"
+  },
+  {
+   "pn": "USD387817S",
+   "title": "Flying disc toy with dimple pattern"
+  },
+  {
+   "pn": "USD388134S",
+   "title": "Flying disc"
+  },
+  {
+   "pn": "USD390282S",
+   "title": "Lighted throwing disc"
+  },
+  {
+   "pn": "USD398939S",
+   "title": "Disc-shaped flyer having octopus-like tentacles"
+  },
+  {
+   "pn": "US5816880A",
+   "title": "Gyroscopic flying device"
+  },
+  {
+   "pn": "US5829714A",
+   "title": "Aerolift mechanism"
+  },
+  {
+   "pn": "USD401288S",
+   "title": "Flying disc"
+  },
+  {
+   "pn": "USD401289S",
+   "title": "Flying disc"
+  },
+  {
+   "pn": "USD402318S",
+   "title": "Flying disc"
+  },
+  {
+   "pn": "US5964636A",
+   "title": "Balloon toy"
+  },
+  {
+   "pn": "US6179737B1",
+   "title": "Flying disc"
+  },
+  {
+   "pn": "WO2001049385A1",
+   "title": "Circular flying disk toy"
+  },
+  {
+   "pn": "USD445461S1",
+   "title": "Flying disc"
+  },
+  {
+   "pn": "US20020066676A1",
+   "title": "Method and apparatus for jewelry organization"
+  },
+  {
+   "pn": "US20030022586A1",
+   "title": "Gyroscopically stabilized throwable implement"
+  },
+  {
+   "pn": "US6585551B2",
+   "title": "Flyer discs"
+  },
+  {
+   "pn": "US6672253B1",
+   "title": "Flying disk toy with rope"
+  },
+  {
+   "pn": "US6755711B2",
+   "title": "Box games and activities"
+  },
+  {
+   "pn": "US20040132561A1",
+   "title": "Disc activities & discs for them"
+  },
+  {
+   "pn": "US6764371B2",
+   "title": "Aerodynamic sound-emitting amusement device"
+  },
+  {
+   "pn": "DE10321945A1",
+   "title": "play equipment"
+  },
+  {
+   "pn": "US20040259460A1",
+   "title": "Throw toy for pets"
+  },
+  {
+   "pn": "US6918809B2",
+   "title": "Multipurpose disc toy"
+  },
+  {
+   "pn": "US6971940B2",
+   "title": "Illuminated flying disc"
+  },
+  {
+   "pn": "US7081032B1",
+   "title": "Flying disc having contoured features"
+  },
+  {
+   "pn": "US7217169B1",
+   "title": "Dimensionally stable flying disc toy construction"
+  },
+  {
+   "pn": "USD562918S1",
+   "title": "Exercise disk"
+  },
+  {
+   "pn": "USD564877S1",
+   "title": "Universal lid"
+  },
+  {
+   "pn": "USD568091S1",
+   "title": "Cooking pot"
+  },
+  {
+   "pn": "USD572315S1",
+   "title": "Flying disk with remote"
+  },
+  {
+   "pn": "US20080254705A1",
+   "title": "Dispensing Device"
+  },
+  {
+   "pn": "US20080293523A1",
+   "title": "Disc launching and catching device"
+  },
+  {
+   "pn": "US20120225739A1",
+   "title": "Flying disc toy, accessories and games"
+  },
+  {
+   "pn": "USD674657S1",
+   "title": "Flexible sleeve for a plate"
+  },
+  {
+   "pn": "USD683516S1",
+   "title": "Edible flying disc dog treat"
+  },
+  {
+   "pn": "USD687193S1",
+   "title": "Combination feeder and pesticide applicator"
+  },
+  {
+   "pn": "US8678873B2",
+   "title": "Dog disk"
+  },
+  {
+   "pn": "USD704386S1",
+   "title": "Game feeder lid"
+  },
+  {
+   "pn": "USD725197S1",
+   "title": "Flying disc toy"
+  },
+  {
+   "pn": "USD725713S1",
+   "title": "Flying disc toy"
+  },
+  {
+   "pn": "US9259661B2",
+   "title": "Mounting clamp for flying disc"
+  },
+  {
+   "pn": "US9568287B2",
+   "title": "Recoverable and reusable aerial target"
+  },
+  {
+   "pn": "US9827474B2",
+   "title": "Disc throwing game having illumination and flotation means"
+  },
+  {
+   "pn": "US10118696B1",
+   "title": "Steerable rotating projectile"
+  },
+  {
+   "pn": "US10137360B2",
+   "title": "Tabletop disc game assembly"
+  },
+  {
+   "pn": "USD844796S1",
+   "title": "Trigger point therapy device"
+  },
+  {
+   "pn": "USD851338S1",
+   "title": "Adjustable receptacle for pet foods and beverages"
+  },
+  {
+   "pn": "USD852628S1",
+   "title": "Bottle support shoe"
+  },
+  {
+   "pn": "US20190255625A1",
+   "title": "Hole saw guide"
+  },
+  {
+   "pn": "USD859536S1",
+   "title": "Flying spinning toy"
+  },
+  {
+   "pn": "USD860332S1",
+   "title": "Flying spinning toy"
+  },
+  {
+   "pn": "USD873924S1",
+   "title": "Flying spinning toy"
+  },
+  {
+   "pn": "USD890453S1",
+   "title": "Animal toy"
+  },
+  {
+   "pn": "US10881978B2",
+   "title": "Ergonomic flying disc"
+  },
+  {
+   "pn": "USD922978S1",
+   "title": "Headset"
+  },
+  {
+   "pn": "USD928734S1",
+   "title": "Headset"
+  },
+  {
+   "pn": "USD932568S1",
+   "title": "Exercise hoop"
+  },
+  {
+   "pn": "USD935728S1",
+   "title": "Mini urn"
+  },
+  {
+   "pn": "USD954872S1",
+   "title": "Shuffleboard disc"
+  },
+  {
+   "pn": "US11577134B2",
+   "title": "Spring ring device"
+  },
+  {
+   "pn": "USD985861S1",
+   "title": "Toy for animals"
+  },
+  {
+   "pn": "USD987202S1",
+   "title": "Pet lick apparatus for liquid consumables"
+  },
+  {
+   "pn": "US11712637B1",
+   "title": "Steerable disk or ball"
+  },
+  {
+   "pn": "USD1006892S1",
+   "title": "Flying disc"
+  },
+  {
+   "pn": "US12144328B2",
+   "title": "Pet lick apparatus for liquid consumables"
+  },
+  {
+   "pn": "USD1057845S1",
+   "title": "Flying disc"
+  },
+  {
+   "pn": "USD1062923S1",
+   "title": "Concentric ring-shaped free weights set"
+  },
+  {
+   "pn": "DK202430173A1",
+   "title": "Golf disc"
+  },
+  {
+   "pn": "USD1124142S1",
+   "title": "Circular lid game apparatus"
+  }
+ ],
+ "events": [
+  {
+   "date": "",
+   "type": "litigation",
+   "title": "First worldwide family litigation filed"
+  },
+  {
+   "date": "",
+   "type": "litigation",
+   "title": "US case filed in California Central District Court"
+  },
+  {
+   "date": "",
+   "type": "litigation",
+   "title": "US case filed in Court of Appeals for the Federal Circuit"
+  },
+  {
+   "date": "1965-11-01",
+   "type": "priority",
+   "title": "Priority to US505864A"
+  },
+  {
+   "date": "1965-11-01",
+   "type": "filed",
+   "title": "Application filed by Wham O Manufacturing Co"
+  },
+  {
+   "date": "1966-09-07",
+   "type": "priority",
+   "title": "Priority to DE6601650U"
+  },
+  {
+   "date": "1966-09-08",
+   "type": "priority",
+   "title": "Priority to DE1578679A"
+  },
+  {
+   "date": "1966-09-22",
+   "type": "priority",
+   "title": "Priority to FR77306A"
+  },
+  {
+   "date": "1966-10-04",
+   "type": "priority",
+   "title": "Priority to GB44187/66A"
+  },
+  {
+   "date": "1966-10-25",
+   "type": "priority",
+   "title": "Priority to NL6615113A"
+  },
+  {
+   "date": "1967-11-23",
+   "type": "priority",
+   "title": "Priority to BE706943D"
+  },
+  {
+   "date": "1967-12-12",
+   "type": "priority",
+   "title": "Priority to CH1736767A"
+  },
+  {
+   "date": "1967-12-26",
+   "type": "publication",
+   "title": "Publication of US3359678A"
+  },
+  {
+   "date": "1967-12-26",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1983-09-16",
+   "type": "reassignment",
+   "title": "Assigned to KRANSCO MANUFACTURING, INC., A CORP. OF CA"
+  },
+  {
+   "date": "1984-04-26",
+   "type": "reassignment",
+   "title": "Assigned to KRANSCO"
+  },
+  {
+   "date": "1984-12-26",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}
