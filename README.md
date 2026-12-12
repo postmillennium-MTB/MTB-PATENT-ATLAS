@@ -6,7 +6,7 @@
 
 🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
 
-- **What it is:** An interactive timeline of mountain bike intellectual property: 807 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
+- **What it is:** An interactive timeline of mountain bike intellectual property: 856 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
 - **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are still in force.
 - **Languages:** English and French, switchable in the header.
 
@@ -37,18 +37,18 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 
 | | |
 |---|---|
-| **Total entries** | 807 |
+| **Total entries** | 856 |
 | **Year range** | 1869 – 2026 |
-| **Active patents** | 344 |
-| **Expired patents** | 383 |
+| **Active patents** | 373 |
+| **Expired patents** | 403 |
 | **Pending applications** | 49 |
 | **Confirmed no patent** | 12 |
 | **Litigated entries** | 31 |
 | **Patent Fights (named rivalries)** | 9 |
-| **Brands** | 248 |
+| **Brands** | 253 |
 | **Named inventors** | 79 |
 | **Non-US jurisdictions** | 15 (AU, BE, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 735 |
+| **Verified entries** | 784 |
 | **Medium confidence** | 37 |
 | **Draft / in progress** | 35 |
 
@@ -1209,3 +1209,10 @@ Facts, figures and quotations taken from third-party studies and sources remain 
 - 2026-12-11: Seven new cards: Fox damper with a pressure-set second stage (US 8,869,959 + 5 continuations), Shimano motor-driven rear derailleur (US 6,162,140), Shimano freewheel (US 6,264,575 + 6,488,603), Lii and Chang easy-engage sprocket (US 6,139,456), Shimano chamfered sprocket (US 6,666,786), Campagnolo rear derailleur (US 6,350,212) and Jiang hollow composite crank arm (US 6,564,675). Tier v (verified on Google Patents).
 - 2026-12-11: Seven new cards: Shimano motorized derailleur with an oversized motor stroke (US 7,704,173), Barnett chain guide (US 6,354,973), Shimano low-profile pedal and C-shaped cleat (US 5,727,429 + 3 family patents), Lee fork with fiber-lined steerer and composite crown and blades (US 5,762,352), Heim chain guide for double and triple rings (US 7,059,983), Bramham and Morana chain-ring-mounted guide (US 6,165,092) and Shimano pedal with adjustable sprung clamps (US 6,014,914). Tier v (verified on Google Patents).
 - 2026-12-11: Seven new cards: Shimano motorized front derailleur (US 7,442,136), Milanowski clipless pedal adapter (US 7,013,754), Merida frame with the shock in the seat tube (US 7,374,191), Shimano sprocket with offset tooth tips (US 9,540,070), Wolf Tooth sprocket with widened alternate teeth (US 9,625,027), Giant damping-adjustable shock (US 6,491,146) and Schmider and Venier cantilever swing arm pivoting on the bottom bracket axis (US 7,104,562). Tier v (verified on Google Patents).
+- 2026-12-11: Seven patent cards (batch 26): Shimano automatic shifting in rider-picked ranges (US 6,367,833), Shimano hydraulic shifter (US 7,032,475), Öhlins position-dependent fork damper (US 11,473,644), SRAM shock piston with separate adjustable orifices (US 11,040,754), Shimano wide-narrow chainring with shifting areas (US 9,701,364), Serotta spring seat stays (US 6,109,637) and a modular frame with a removable junction (US 11,052,964). Tier v (verified on Google Patents).
+- 2026-12-11: Seven patent cards (batch 27): SRAM thin-thick-thin cassette sprocket (US 9,873,481), Shimano sprocket with taller wide teeth (US 9,964,196), Evergreen Innovations one-piece inner chain guide (US 5,782,714), Shimano rear suspension pivoting on the crank axle (US 6,149,175), Specialized compression valve with a pressure-balancing groove (US 7,878,310), Shimano bottom-bracket seal (US 6,988,427) and Specialized head tube with internal ledges (US 8,167,327). Tier v (verified on Google Patents).
+- 2026-12-11: Seven patent cards (batch 28): SRAM handlebar pumps that switch both suspensions hydraulically (US 8,998,231), Fox (Race Face) Cinch direct-mount double chainring (US 11,014,628), Honda swing-arm gearbox bicycle (US 7,097,190), a servo automatic derailleur with a coasting chain driver (US 10,569,836), Shimano cable shifter with a second control (US 9,950,764), Ezryd bicycle with a sprung seat-and-crank tube (US 6,206,396) and a seat post that changes saddle tilt and height on the move (US 10,450,022). Tier v (verified on Google Patents).
+- 2026-12-11: Seven patent cards (batch 29): Specialized frame with an offset shock-to-pivot strut (US 10,661,855), Hayes air fork spring with a volume compensator (US 8,123,006), D3 Innovation dropper post with a bottom-latched gas cartridge (US 11,834,121), a single-pivot frame with a chain idler on the pivot pin (US 5,762,353), a motorized derailleur with upper and lower alignment assemblies (US 10,793,222), SRAM shock with a motor-driven reservoir valve (US 11,724,769) and Craig Calfee's pivotless rear end with a sliding seatstay guide (US 7,591,475). Tier v (verified on Google Patents).
+- 2026-12-11: Seven patent cards (batch 30): MZ long-travel rear suspension with a lifting main pivot (US 8,919,799), SRAM dropper that connects to power as it slides into the frame (US 12,269,547), D3 Innovation long-travel dropper with a locking cartridge (US 11,767,073), Fox mechanical blow-off bypass around an electronic valve (US 11,602,971), Specialized detachable shock mount on wide-set seatstays (US 8,403,350), a rear suspension with a shock fixed at one end (US 11,440,613) and Shimano narrow-wide chainring with chamfered teeth (US 10,295,041). Tier v (verified on Google Patents).
+- 2026-12-11: Seven patent cards (batch 31): a clip-on rear derailleur guard with a curved lower shield (US 7,066,857), Fox switch that picks between stored suspension tunes (US 11,975,792), Shimano hydraulic lever whose piston is pulled, not pushed (US 10,589,819), Hive Global pedal with a removable platform held by stepped pins (US 9,003,921), Shimano cassette sprocket with three upshift teeth in a row (US 9,463,844), Specialized derailleur guard carried on the rear axle (US 7,033,294) and Shimano sprocket with short, clearance-cut second teeth (US 10,359,106). Tier v (verified on Google Patents).
+- 2026-12-11: Seven patent cards (batch 32): SRAM dropper post with a valve that vents its hydraulic chamber (US 10,549,803), a self-shifting bicycle that holds the rider's chosen power output (US 10,941,857), Shimano sprocket with second teeth set off-center from the first (US 10,358,186), a zip-up removable cover for a bike's chain and derailleurs (US 6,332,853), Shimano chain guide with a springy, replaceable contact strip (US 8,968,129), Trek frame with a seat tube that pivots at the top tube (US 8,857,841) and Answer Products inverted fork clamped on a non-round axle (US 6,412,803). Tier v (verified on Google Patents).
