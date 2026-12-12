@@ -1,0 +1,625 @@
+{
+ "number": "US11724769",
+ "title": "Bicycle suspension components and electronic control devices",
+ "inventors": [
+  "Mark Santurbane",
+  "Geoff Nichols",
+  "Christopher Shipman",
+  "Jeffrey John Baltes"
+ ],
+ "assignee_original": [
+  "SRAM LLC",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Know Fast Smart Technology Co., Ltd.",
+  "Motion Instruments Inc.",
+  "Shock Therapy Suspension, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Smart Commute B.V.",
+  "Shenzhen Kixin Electronics Co., Ltd",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Paul Gallagher",
+  "Shock Therapy Suspension, Inc.",
+  "Atsugi Motor Parts Co., Ltd.",
+  "Tokico Ltd.",
+  "Rockshox, Inc.",
+  "Bohn; David D.",
+  "Mannesmann Sachs Ag",
+  "Turturiello George A.",
+  "Sram Corporation",
+  "Spinner Industry Co Ltd",
+  "Magenwirth Gmbh & Co Kg Gustav",
+  "Mcandrews Michael",
+  "北京理工大学",
+  "Magneti Marelli Copaf Companhia Fabricadora De Peças",
+  "株式会社岛野",
+  "Becker William M",
+  "Martin Achenbach",
+  "Mario Galasso",
+  "奥林斯赛车公司",
+  "Shimano Inc.",
+  "Thomas Ripa",
+  "Mario Galasso",
+  "Shimano Kk",
+  "Dt Swiss, Inc.",
+  "Sram, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "David M Haugen",
+  "萱场工业株式会社",
+  "Showa Corporation",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Dt Swiss Inc.",
+  "Dt Swiss Inc.",
+  "Shimano Inc.",
+  "Befra Electronic, S.R.O",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Cycling Sports Group, Inc.",
+  "天津市天鹿自行车有限公司",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Randall Wayne Ashdown",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "东莞市霸哥减震技术有限公司",
+  "James M. Curry",
+  "Sram, Llc",
+  "什拉姆有限责任公司",
+  "Sram, Llc",
+  "開發工業股份有限公司",
+  "深圳市永鼎宏科技有限公司",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Mf Ip Holding, Llc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Polaris Industries Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Showa Corp.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "N10Z Performance Shocks LLC",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Extreme Biomec S.r.l.",
+  "Atsugi Motor Parts Co., Ltd.",
+  "Tokico Ltd.",
+  "Bohn; David D.",
+  "Rockshox, Inc.",
+  "Mannesmann Sachs Ag",
+  "Turturiello George A.",
+  "Sram Corporation",
+  "Gustav Magenwirth Gmbh & Co. Kg",
+  "Magenwirth Gmbh & Co Kg Gustav",
+  "Mcandrews Michael",
+  "Spinner Industry Co Ltd",
+  "Hui-Hsiung Chen",
+  "玛涅蒂玛瑞利可发普零部件制造公司",
+  "Magneti Marelli Copaf Companhia Fabricadora De Peças",
+  "奥林斯赛车公司",
+  "Shimano Kk",
+  "Shimano Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Fox Factory, Inc.",
+  "史比塞自行車組件公司",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Becker William M",
+  "David M Haugen",
+  "David Haugen",
+  "北京理工大学",
+  "Martin Achenbach",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Mario Galasso",
+  "Mario Galasso",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Thomas Ripa",
+  "Fox Factory, Inc.",
+  "萱场工业株式会社",
+  "Kyb Corporation",
+  "Dt Swiss, Inc.",
+  "Sram, Llc",
+  "Befra Electronic, S.R.O",
+  "Showa Corporation",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Dt Swiss Inc.",
+  "Dt Swiss Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Cycling Sports Group, Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "天津市天鹿自行车有限公司",
+  "Fox Factory, Inc.",
+  "Randall Wayne Ashdown",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "James M. Curry",
+  "Sram, Llc",
+  "什拉姆有限责任公司",
+  "Sram, Llc",
+  "Sram, Llc",
+  "美商速聯有限責任公司",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "东莞市霸哥减震技术有限公司",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Mf Ip Holding, Llc",
+  "Fox Factory, Inc.",
+  "深圳市永鼎宏科技有限公司",
+  "開發工業股份有限公司",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Polaris Industries Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Know Fast Smart Technology Co., Ltd."
+ ],
+ "assignee_current": [
+  "SRAM LLC"
+ ],
+ "application": "US16/717,141",
+ "priority_date": "2019-12-17",
+ "filing_date": "2019-12-17",
+ "publication_date": "2023-08-15",
+ "grant_date": "2023-08-15",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2039-12-17",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "Example bicycle suspension components and control devices are described herein. An example shock absorber includes a damper body defining a first chamber and a reservoir defining a second chamber. A flow path is defined between the first chamber and the second chamber. The example shock absorber also includes a flow control member disposed in the flow path and a motor to operate the flow control member to affect fluid flow between the first chamber and the second chamber.",
+ "family": [
+  "CN112984020A",
+  "CN117329252A",
+  "CN117329252B",
+  "DE102020133551A1",
+  "DE202020006149U1",
+  "DE202020006154U1",
+  "TW202132135A",
+  "TWI775239B",
+  "US11724769B2",
+  "US12128985B2",
+  "US20210179226A1",
+  "US20230339567A1",
+  "US20250010938A1"
+ ],
+ "cites": [
+  {
+   "pn": "US4527676A",
+   "title": "Variable-damping-force shock absorber"
+  },
+  {
+   "pn": "US4596320A",
+   "title": "Hydraulic damper"
+  },
+  {
+   "pn": "US6105987A",
+   "title": "Valve mechanism for damping system"
+  },
+  {
+   "pn": "US6149174A",
+   "title": "Electronically controlled bicycle suspension apparatus"
+  },
+  {
+   "pn": "US20010032462A1",
+   "title": "Suspension system for motor vehicles"
+  },
+  {
+   "pn": "US20040262859A1",
+   "title": "Suspension system for a powered wheelchair"
+  },
+  {
+   "pn": "US20060091345A1",
+   "title": "Actuator apparatus for controlling a valve mechanism of a suspension system"
+  },
+  {
+   "pn": "TWM317987U",
+   "title": "Front fork apparatus capable of being installed photoelectric warning device or used for storing space"
+  },
+  {
+   "pn": "TW200744883A",
+   "title": "Spring deflection adjustment"
+  },
+  {
+   "pn": "US20080023935A1",
+   "title": "Bicycle suspension damping system"
+  },
+  {
+   "pn": "CN101392810A",
+   "title": "External adjustable damping valve for oil and gas suspension"
+  },
+  {
+   "pn": "WO2009066155A1",
+   "title": "Hydraulic variable shock absorber with flow control valve"
+  },
+  {
+   "pn": "CN101596922A",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US20090322054A1",
+   "title": "Methods and apparatus for suspension damping with reduced cavitation and effects"
+  },
+  {
+   "pn": "US20100117322A1",
+   "title": "Suspension fork for a bicycle"
+  },
+  {
+   "pn": "US20100276906A1",
+   "title": "Suspension system for a vehicle"
+  },
+  {
+   "pn": "CN101903678A",
+   "title": "Shock absorber with twin pistons"
+  },
+  {
+   "pn": "US20110121525A1",
+   "title": "Bicycle suspension-setting adjustor assembly"
+  },
+  {
+   "pn": "US20110147148A1",
+   "title": "Hydropneumatic telescopic strut for a bicycle"
+  },
+  {
+   "pn": "US20110202236A1",
+   "title": "Methods and apparatus for suspension adjustment"
+  },
+  {
+   "pn": "TWI351365B",
+   "title": "Bicycle suspension having stroke and damper adjust"
+  },
+  {
+   "pn": "US20120166044A1",
+   "title": "Suspension system for a bicycle and method of controlling a suspension system"
+  },
+  {
+   "pn": "US20120235332A1",
+   "title": "Control Assembly For A Bicycle Shock Absorber"
+  },
+  {
+   "pn": "US8336683B2",
+   "title": "Bicycle damper"
+  },
+  {
+   "pn": "US8393446B2",
+   "title": "Methods and apparatus for suspension lock out and signal generation"
+  },
+  {
+   "pn": "CN103069191A",
+   "title": "Damper"
+  },
+  {
+   "pn": "US20140083093A1",
+   "title": "Vehicle height adjusting device for motorcycle"
+  },
+  {
+   "pn": "US20140316652A1",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US20140345411A1",
+   "title": "Bicycle component actuation apparatus"
+  },
+  {
+   "pn": "US20150061241A1",
+   "title": "Suspension control apparatus for a bicycle and suspension control method"
+  },
+  {
+   "pn": "US20150175236A1",
+   "title": "Suspension control system for a bicycle, bicycle, and suspension control method"
+  },
+  {
+   "pn": "US20150183486A1",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US20150197308A1",
+   "title": "Electronically Controlled Suspension System, Method for Controlling a Suspension System and Computer Program"
+  },
+  {
+   "pn": "US9156520B2",
+   "title": "Control assembly for a bicycle shock absorber"
+  },
+  {
+   "pn": "US9194456B2",
+   "title": "Suspension system"
+  },
+  {
+   "pn": "US20160046346A1",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "CN205220956U",
+   "title": "Bicycle front fork with locate function"
+  },
+  {
+   "pn": "US20160178026A1",
+   "title": "Methods and apparatus for position sensitive suspension damping"
+  },
+  {
+   "pn": "US9422018B2",
+   "title": "Seat post"
+  },
+  {
+   "pn": "US20160257370A1",
+   "title": "Bicycle electric component setting system"
+  },
+  {
+   "pn": "US9528565B2",
+   "title": "Adjustable internal bypass"
+  },
+  {
+   "pn": "US9556925B2",
+   "title": "Suspension damper with by-pass valves"
+  },
+  {
+   "pn": "US20170259876A1",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US20170291466A1",
+   "title": "Electronic compression and rebound control"
+  },
+  {
+   "pn": "US20170369119A1",
+   "title": "Motorcycle Absolute Ride-Height Controller"
+  },
+  {
+   "pn": "US20180011122A1",
+   "title": "Pedal activity sensor and methods of pedaling analysis"
+  },
+  {
+   "pn": "US20180010666A1",
+   "title": "Remotely operated bypass for a suspension damper"
+  },
+  {
+   "pn": "US20180257737A1",
+   "title": "Bicycle electric telescopic apparatus, bicycle power supply system, and bicycle electric component system"
+  },
+  {
+   "pn": "CN207879964U",
+   "title": "A kind of damper valve system"
+  },
+  {
+   "pn": "US20180304982A1",
+   "title": "Aircraft plug door with in-plane load transfer capacity and methods of use"
+  },
+  {
+   "pn": "US20180304952A1",
+   "title": "Bicycle suspension component and analysis device"
+  },
+  {
+   "pn": "CN109466664A",
+   "title": "Seat post assemblies"
+  },
+  {
+   "pn": "US20190092421A1",
+   "title": "Controllable cycle suspension"
+  },
+  {
+   "pn": "TWM576631U",
+   "title": "Damping adjustable shock absorber"
+  },
+  {
+   "pn": "CN209067749U",
+   "title": "A kind of shock-absorption adjusting device for bicycle"
+  },
+  {
+   "pn": "US20190300092A1",
+   "title": "Electric component for human powered vehicle and control system for human powered vehicle"
+  },
+  {
+   "pn": "EP3663605A1",
+   "title": "Position sensitive suspension damping with an active valve"
+  },
+  {
+   "pn": "US10689059B2",
+   "title": "Control devices for operating bicycle components"
+  },
+  {
+   "pn": "US10774897B2",
+   "title": "Electronic damper control"
+  },
+  {
+   "pn": "US10933710B2",
+   "title": "Modular electronic damping control"
+  },
+  {
+   "pn": "US20210061405A1",
+   "title": "Smart device application with customizable tunes for active valve control"
+  },
+  {
+   "pn": "US10960955B2",
+   "title": "Bicycle electrical control device and system"
+  },
+  {
+   "pn": "US10981429B2",
+   "title": "Electronically controlled sway bar damping link"
+  },
+  {
+   "pn": "US20210155313A1",
+   "title": "Selecting different suspension tunes via a manually operated switch"
+  },
+  {
+   "pn": "US20210268860A1",
+   "title": "Ifp shock with automatically adjustable ride height"
+  },
+  {
+   "pn": "US20210268857A1",
+   "title": "Shock assembly with automatically adjustable ride height"
+  },
+  {
+   "pn": "US20210300140A1",
+   "title": "Integrated active valve assembly"
+  },
+  {
+   "pn": "US20210309063A1",
+   "title": "Vehicle suspension management via an in-vehicle infotainment (ivi) system"
+  },
+  {
+   "pn": "US20210362806A1",
+   "title": "Systems and methods of adjustable suspensions for off-road recreational vehicles"
+  },
+  {
+   "pn": "US20210381574A1",
+   "title": "Electronic external bypass"
+  },
+  {
+   "pn": "EP3939812A1",
+   "title": "Rough road detection"
+  },
+  {
+   "pn": "US20220025954A1",
+   "title": "Active valve customizable tune application"
+  },
+  {
+   "pn": "US11306798B2",
+   "title": "Position sensitive suspension damping with an active valve"
+  },
+  {
+   "pn": "US20220134830A1",
+   "title": "Self-contained airshock assembly"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20230264771A1",
+   "title": "Seat post assembly with an adjustable stroke"
+  },
+  {
+   "pn": "US20250010938A1",
+   "title": "Bicycle suspension components and electronic control devices"
+  },
+  {
+   "pn": "US20250229863A1",
+   "title": "Shock absorber control system used in shock absorber"
+  }
+ ],
+ "events": [
+  {
+   "date": "2019-12-17",
+   "type": "filed",
+   "title": "Application filed by SRAM LLC"
+  },
+  {
+   "date": "2019-12-17",
+   "type": "priority",
+   "title": "Priority to US16/717,141"
+  },
+  {
+   "date": "2020-12-10",
+   "type": "priority",
+   "title": "Priority to TW109143700A"
+  },
+  {
+   "date": "2020-12-15",
+   "type": "priority",
+   "title": "Priority to DE202020006154.9U"
+  },
+  {
+   "date": "2020-12-15",
+   "type": "priority",
+   "title": "Priority to DE102020133551.2A"
+  },
+  {
+   "date": "2020-12-15",
+   "type": "priority",
+   "title": "Priority to DE202020006149.2U"
+  },
+  {
+   "date": "2020-12-16",
+   "type": "priority",
+   "title": "Priority to CN202011488766.0A"
+  },
+  {
+   "date": "2020-12-16",
+   "type": "priority",
+   "title": "Priority to CN202311286560.3A"
+  },
+  {
+   "date": "2021-02-15",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2021-06-17",
+   "type": "publication",
+   "title": "Publication of US20210179226A1"
+  },
+  {
+   "date": "2023-06-28",
+   "type": "priority",
+   "title": "Priority to US18/343,699"
+  },
+  {
+   "date": "2023-08-15",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2023-08-15",
+   "type": "publication",
+   "title": "Publication of US11724769B2"
+  },
+  {
+   "date": "2024-09-19",
+   "type": "priority",
+   "title": "Priority to US18/889,715"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2039-12-17",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}

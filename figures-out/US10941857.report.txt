@@ -1,0 +1,211 @@
+patent: US10941857
+source: https://patentimages.storage.googleapis.com/71/38/85/19b750fc7365bf/US10941857.pdf
+pages: 14
+per-page extracted text length: {1: 3063, 2: 448, 3: 97, 4: 112, 5: 269, 6: 78, 7: 251, 8: 847, 9: 264, 10: 6343, 11: 7317, 12: 7325, 13: 6436, 14: 848}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+US010941857B2
+
+( 12 ) Sonenthal
+United States Patent
+
+( 10 ) Patent No.: US 10,941,857 B2
+(45 ) Date of Patent :
+Mar. 9 , 2021
+
+( 54 ) SELF- SHIFTING BICYCLE THAT SHIFTS AS
+A FUNCTION OF POWER OUTPUT
+
+( 58 ) Field of Classification Search
+CPC
+B62M 25/00 ; B62M 25/08 ; B62M 11/04 ;
+
+( 71 ) Applicant: Avraham Sonenthal , Baltimore , MD
+
+See application file for complete search history .
+
+B62M 9/04 ; B62M 9/06
+
+(US )
+
+( 56 )
+
+(72) Inventor: Avraham Sonenthal , Baltimore , MD
+( US )
+
+( * ) Notice:
+
+Subject to any disclaimer, the term of this
+
+patent is extended or adjusted under 35
+U.S.C. 154 ( b ) by 114 days .
+( 21 ) Appl . No .: 16 / 210,666
+Dec. 5 , 2018
+(22 ) Filed :
+( 65 )
+
+References Cited
+U.S. PATENT DOCUMENTS
+4/1901 Seymour
+672,962 A
+2/1983 Fullerton
+4,373,926 A
+5,599,244 A * 2/1997 Ethington
+6,015,159 A * 1/2000 Matsuo
+3/2002 Grant
+6,354,980 B1
+7,547,021 B2 6/2009 Bon
+
+B62M 9/122
+280/261
+B62M 25/00
+280/236
+
+(Continued )
+FOREIGN PATENT DOCUMENTS
+
+Prior Publication Data
+US 2019/0301598 A1 Oct. 3 , 2019
+
+DE
+
+102013201101 A1 * 7/2014
+
+B62M 6/45
+
+OTHER PUBLICATIONS
+
+Related U.S. Application Data
+( 60 ) Provisional application No. 62 / 649,292 , filed on Mar.
+
+Harmony / Harmony H?Sync— Fallsbrook Technologies -https://
+www.fallbrooktech.com/cycling/harmony-Last visited Mar. 3 , 2019 .
+
+28 , 2018 .
+( 51 ) Int . Ci.
+
+Primary Examiner — Tisha D Lewis
+( 74 ) Attorney , Agent, or Firm — Royal W. Craig ; Gordon
+
+B62M 25/00
+
+( 2006.01 )
+
+B62M 25/08
+B62M 11/04
+
+( 2006.01 )
+
+( 57 )
+
+( 2006.01 )
+( 2006.01 )
+( 2006.01 )
+( 2006.01 )
+
+A self - shifting bicycle that shifts intelligently as a function
+
+B62M 9/04
+
+B62M 9/06
+F16H 61/02
+B62M 9/10
+F16H 61/66
+
+Feinblatt LLC
+
+( 2006.01 )
+
+of power output. The bicycle uses a computer control system
+mounted to the handlebar, a power meter attached to the
+front gearwheel, and an actuator module for adjusting the
+transmission . The computer control system software
+changes output gear ratio in accordance with load encoun
+tered as the cyclist rides. This allows the rider to set a
+preferred power output and to maintain that preferred power
+output very closely .
+26 Claims , 7 Drawing Sheets
+
+( 2006.01 )
+
+( 52) U.S. Cl.
+???
+
+F16H 61/0213 ( 2013.01 ) ; B62M 9/10
+( 2013.01 ) ; B62M 11/04 ( 2013.01 ) ; B62M
+25/08 ( 2013.01 ) ; F16H 61/66 ( 2013.01 ) ;
+F16H 2061/022 (2013.01 )
+200
+Power
+meter 98
+
+ABSTRACT
+
+8
+210
+
+220
+
+Ignore measurement below 10W threshold
+
+output
+
+Measure
+
+received
+
+Create a 5 - sec moving average of output
+
+230
+
+power
+
+-240
+
+Graphical User Interface
+
+display of rider output power moving average ;
+12:Creates
+parameter
+
+250
+
+Stepper Motor Control Module
+
+1. Compute difference between actual rider power output moving average and
+
+user power set point
+2. Send difference to decision module for clockwise or counterclockwise rotation
+
+3. Pertom compute cycle once per second
+
+260
+
+Counterclockwise
+
+Decision
+
+Module
+
+Clockwise
+270
+
+Send appropriate control signals to the stepper driver
+?
+“
+
+DRV8825 stopper
+
+280
+
+motor driver
+
+12 VDC
+
+Stopper motor
+Bicycle transmission
+assembly
+
+290
+
+

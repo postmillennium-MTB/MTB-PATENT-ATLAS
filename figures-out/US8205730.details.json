@@ -1,0 +1,257 @@
+{
+ "number": "US8205730",
+ "title": "Shock absorber with pressure-controlled damping",
+ "inventors": [
+  "Dustin F. Janes"
+ ],
+ "assignee_original": [
+  "Fox Factory Inc",
+  "Janes Dustin F",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Fox Factory, Inc.",
+  "Bill J. Gartner",
+  "Penske Racing Shocks",
+  "Jose Gonzalez",
+  "John Marking",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Icon Vehicle Dynamics Llc",
+  "Thyssenkrupp Ag",
+  "Qa1 Precision Products, Inc.",
+  "Qa1 Precision Products, Inc.",
+  "Qa1 Precision Products, Inc.",
+  "Qa1 Precision Products, Inc.",
+  "Qa1 Precision Products, Inc.",
+  "Fox Factory, Inc.",
+  "Ronald D. Shaw",
+  "Mark Brendan Newhan",
+  "天纳克汽车经营有限公司",
+  "广州多耐减震科技有限公司",
+  "Domin Fluid Power Ltd",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "山东航空学院",
+  "Jingjing Xu",
+  "美商福克斯制造有限公司",
+  "Yonghua Liu",
+  "Supalla Steven A",
+  "Ford Motor Company",
+  "Charles Curnutt",
+  "Ricor Racing & Development, L.P.",
+  "Giant Manufacturing Co., Ltd.",
+  "Donerre Amortisseur",
+  "Mannesmann Sachs Ag",
+  "The Goodyear Tire & Rubber Company",
+  "Koni Bv",
+  "Boge Ag, 5208 Eitorf, De",
+  "Westinghouse Air Brake Company",
+  "Ralph Roper",
+  "Specialized Bicycle Components, Inc.",
+  "Arturo Salice S.P.A., Novedrate, Como",
+  "Fox Factory, Inc. (Dba Fox Racing Shox)",
+  "Supalla Steven A",
+  "Ford Motor Company",
+  "Charles Curnutt",
+  "Ricor Racing & Development, L.P.",
+  "Donerre Amortisseur",
+  "Mannesmann Sachs Ag",
+  "Giant Manufacturing Co., Ltd.",
+  "Janes Dustin F",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Yamaha Hatsudoki Kabushiki Kaisha"
+ ],
+ "assignee_current": [
+  "Fox Factory Inc"
+ ],
+ "application": "US10/595,423",
+ "priority_date": "2003-07-08",
+ "filing_date": "2004-12-10",
+ "publication_date": "2012-06-26",
+ "grant_date": "2012-06-26",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2026-10-30",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A damper ( 400 ) including a pressure-sensitive damping control circuit that selectively permits fluid flow from a first chamber ( 406 a ) to a second chamber ( 448 ). A piston ( 410 ) is supported for reciprocation to vary a volume of the first chamber. A blow-off piston ( 429 ) is movable between a closed position, wherein fluid flow through the control circuit is substantially prevented, and an open position, wherein fluid flow through the control circuit is permitted. The damper also includes a first source of pressure. A fluid pressure created by compression of the damper applies an opening force to the blow-off piston tending to move the blow-off piston in a direction toward the open position against a resistance force provided by the first source of pressure. The resistance force is greater than the opening force until the pressure created by forces tending to insert the piston rod into the first fluid chamber exceeds the pressure in the first source of pressure by a predetermined amount.",
+ "family": [
+  "US10371227B2",
+  "US11143263B2",
+  "US20090200127A1",
+  "US20120305353A1",
+  "US20150192186A1",
+  "US20170227083A1",
+  "US20190353220A1",
+  "US20220025953A1",
+  "US8205730B2",
+  "US9010504B2",
+  "US9644702B2",
+  "WO2006065235A2",
+  "WO2006065235A3"
+ ],
+ "cites": [
+  {
+   "pn": "US4153237A",
+   "title": "Hydrapneumatic suspension unit and valving structure"
+  },
+  {
+   "pn": "US4683992A",
+   "title": "Vehicle suspension damper with remote control"
+  },
+  {
+   "pn": "US5190126A",
+   "title": "Shock absorber with air cavity controlled orifices"
+  },
+  {
+   "pn": "US5954167A",
+   "title": "Flow sensitive acceleration sensitive shock absorber with added flow control"
+  },
+  {
+   "pn": "US6254067B1",
+   "title": "Fluid regulating device for use with a hydraulic cylinder to obtain a variable shock absorbing effect"
+  },
+  {
+   "pn": "US6286641B1",
+   "title": "Oil brake"
+  },
+  {
+   "pn": "US6305512B1",
+   "title": "Valve which reacts as a function of pressure, especially for a vibration damper"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20120305353A1",
+   "title": "Shock Absorber with Pressure-Controlled Damping"
+  },
+  {
+   "pn": "US8770594B2",
+   "title": "Electric suspension device and motorcycle"
+  }
+ ],
+ "events": [
+  {
+   "date": "2004-12-10",
+   "type": "filed",
+   "title": "Application filed by Fox Factory Inc"
+  },
+  {
+   "date": "2004-12-10",
+   "type": "priority",
+   "title": "Priority to US10/595,423"
+  },
+  {
+   "date": "2006-10-17",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INC."
+  },
+  {
+   "date": "2008-02-12",
+   "type": "reassignment",
+   "title": "Assigned to COMPASS GROUP DIVERSIFIED HOLDINGS LLC"
+  },
+  {
+   "date": "2009-08-13",
+   "type": "publication",
+   "title": "Publication of US20090200127A1"
+  },
+  {
+   "date": "2012-06-26",
+   "type": "publication",
+   "title": "Publication of US8205730B2"
+  },
+  {
+   "date": "2012-06-26",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2013-08-14",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INC."
+  },
+  {
+   "date": "2013-08-15",
+   "type": "reassignment",
+   "title": "Assigned to SUNTRUST BANK, AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2013-08-22",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INC."
+  },
+  {
+   "date": "2017-04-21",
+   "type": "priority",
+   "title": "Priority to US15/493,934"
+  },
+  {
+   "date": "2019-06-04",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INC."
+  },
+  {
+   "date": "2019-06-05",
+   "type": "reassignment",
+   "title": "Assigned to BANK OF AMERICA, N.A., AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2019-07-30",
+   "type": "priority",
+   "title": "Priority to US16/526,848"
+  },
+  {
+   "date": "2021-10-04",
+   "type": "priority",
+   "title": "Priority to US17/493,640"
+  },
+  {
+   "date": "2022-04-05",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "2022-04-13",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INC."
+  },
+  {
+   "date": "2025-10-27",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "2026-10-30",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

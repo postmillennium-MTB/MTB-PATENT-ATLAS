@@ -1,0 +1,268 @@
+{
+ "number": "US11602971",
+ "title": "Mechanical bypass of electronic valve body",
+ "inventors": [
+  "Rick STRICKLAND",
+  "Jeff HALPER",
+  "Mike Labbe"
+ ],
+ "assignee_original": [
+  "Fox Factory Inc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Kyb Motorcycle Suspension Co., Ltd.",
+  "Car Sound Exhaust System, Inc.",
+  "Car Sound Exhaust System, Inc.",
+  "Motion Instruments Inc.",
+  "Shock Therapy Suspension, Inc.",
+  "Fox Factory, Inc.",
+  "Advanced Suspension Technology Llc",
+  "Westcott Designs Inc.",
+  "Wheel Pros, Llc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Shock Therapy Suspension, Inc.",
+  "Goodyear Aerospace Corporation",
+  "Mts Systems Corporation",
+  "Ohlins Racing Ab",
+  "öHLINS RACING AB",
+  "Sram Corporation",
+  "Fox Factory, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "John Marking",
+  "Kayaba Industry Co. Ltd",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Oshkosh Corporation",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Levant Power Corporation",
+  "Fox Factory, Inc.",
+  "N10Z Performance Shocks LLC",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Brandon Aymar",
+  "Specialized Bicycle Components, Inc.",
+  "Tenneco Automotive Operating Company Inc.",
+  "株式会社ショーワ",
+  "Fox Factory, Inc.",
+  "Goodyear Aerospace Corporation",
+  "Mts Systems Corporation",
+  "Ohlins Racing Ab",
+  "öHLINS RACING AB",
+  "Fox Factory, Inc.",
+  "Sram Corporation",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "John Marking",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Kayaba Industry Co. Ltd",
+  "Oshkosh Corporation",
+  "Levant Power Corporation",
+  "Fox Factory, Inc.",
+  "N10Z Performance Shocks LLC",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Kyb Motorcycle Suspension Co., Ltd.",
+  "Kyb Motorcycle Suspension Co., Ltd.",
+  "Car Sound Exhaust System, Inc.",
+  "Car Sound Exhaust System, Inc.",
+  "Car Sound Exhaust System, Inc."
+ ],
+ "assignee_current": [
+  "Fox Factory Inc"
+ ],
+ "application": "US16/798,171",
+ "priority_date": "2019-02-22",
+ "filing_date": "2020-02-21",
+ "publication_date": "2023-03-14",
+ "grant_date": "2023-03-14",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2040-09-20",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A mechanical bypass for a shock assembly is disclosed herein. The assembly has a damper chamber having a compression portion and a rebound portion. There is further an external reservoir in fluid communication with the rebound portion of the damper chamber via a flow path. A valve is coupled with the flow path, the valve to meter a flow of the working fluid through the flow path. A bypass port to the external reservoir is provided in the flow path and bypasses the valve. A mechanical relief valve is provided in the bypass port to block a fluid flow though the bypass port until a blow-off pressure that is higher than a normal operating pressure and less than a burst pressure of the damping chamber is provided thereon.",
+ "family": [
+  "US11602971B2",
+  "US11884122B2",
+  "US20200269647A1",
+  "US20230226873A1"
+ ],
+ "cites": [
+  {
+   "pn": "US3986118A",
+   "title": "Simplified wheel speed transducer"
+  },
+  {
+   "pn": "US5952823A",
+   "title": "Magnetostrictive linear displacement transducer for a shock absorber"
+  },
+  {
+   "pn": "US6029958A",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US6446771B1",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US20050104320A1",
+   "title": "Lockout mechanism for a suspension system"
+  },
+  {
+   "pn": "US7374028B2",
+   "title": "Damper with pressure-sensitive compression damping"
+  },
+  {
+   "pn": "US20110067965A1",
+   "title": "Bicycle shock absorber with slidable inertia mass"
+  },
+  {
+   "pn": "US20110315494A1",
+   "title": "Bypass for a suspension damper"
+  },
+  {
+   "pn": "US20120255822A1",
+   "title": "Adjuster and shock absorber"
+  },
+  {
+   "pn": "US20130228404A1",
+   "title": "Suspension damper with by-pass valves"
+  },
+  {
+   "pn": "US8550223B2",
+   "title": "Methods and apparatus for position sensitive suspension dampening"
+  },
+  {
+   "pn": "US20140265203A1",
+   "title": "Load dependent damper for a vehicle suspension system"
+  },
+  {
+   "pn": "US8857580B2",
+   "title": "Remotely operated bypass for a suspension damper"
+  },
+  {
+   "pn": "US9033122B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US9239090B2",
+   "title": "Suspension damper with remotely-operable valve"
+  },
+  {
+   "pn": "US20160059664A1",
+   "title": "Active suspension with structural actuator"
+  },
+  {
+   "pn": "US20180216692A1",
+   "title": "Twin tube shock with adjustable pressure regulation"
+  },
+  {
+   "pn": "US20190390730A1",
+   "title": "Shock Absorber Assembly"
+  },
+  {
+   "pn": "US20210088100A1",
+   "title": "Dual live valve shock having main damper and base valve actively controlled"
+  },
+  {
+   "pn": "US11306798B2",
+   "title": "Position sensitive suspension damping with an active valve"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20210088100A1",
+   "title": "Dual live valve shock having main damper and base valve actively controlled"
+  },
+  {
+   "pn": "US20230226873A1",
+   "title": "Mechanical bypass of a valve body"
+  },
+  {
+   "pn": "US20240125372A1",
+   "title": "Valve adjustment device and shock absorber"
+  },
+  {
+   "pn": "US12611907B1",
+   "title": "Vehicle lift spacer apparatus"
+  },
+  {
+   "pn": "US12611906B1",
+   "title": "External bypass apparatus for vehicle shock absorbers"
+  }
+ ],
+ "events": [
+  {
+   "date": "2020-02-21",
+   "type": "filed",
+   "title": "Application filed by Fox Factory Inc"
+  },
+  {
+   "date": "2020-02-21",
+   "type": "priority",
+   "title": "Priority to US16/798,171"
+  },
+  {
+   "date": "2020-03-26",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INC."
+  },
+  {
+   "date": "2020-08-27",
+   "type": "publication",
+   "title": "Publication of US20200269647A1"
+  },
+  {
+   "date": "2022-04-05",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "2023-02-27",
+   "type": "priority",
+   "title": "Priority to US18/114,750"
+  },
+  {
+   "date": "2023-03-14",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2023-03-14",
+   "type": "publication",
+   "title": "Publication of US11602971B2"
+  },
+  {
+   "date": "2025-10-27",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2040-09-20",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

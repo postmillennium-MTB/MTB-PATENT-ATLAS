@@ -1,0 +1,551 @@
+{
+ "number": "US8857841",
+ "title": "Bicycle frame with passive seat tube pivot joint",
+ "inventors": [
+  "Reggie Lund",
+  "Christopher Pomering"
+ ],
+ "assignee_original": [
+  "Trek Bicycle Corp",
+  "Specialized Bicycle Components, Inc.",
+  "Cycling Sports Group, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Trek Bicycle Corporation",
+  "Trek Bicycle Corporation",
+  "Martin G. Leon",
+  "Specialized Bicycle Components, Inc.",
+  "Volagi, LLC",
+  "Diamant S R L",
+  "Huber Chris",
+  "Chang Hui Lin",
+  "Guo-Pin You",
+  "Canyon Bicycles Gmbh",
+  "浙江海洋大学",
+  "Woom Gmbh",
+  "Shenzhen Sailvan Network Technology Co., Ltd.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Shenzhen Sailvan Network Technology Co., Ltd.",
+  "Shenzhen Sailvan Network Technology Co., Ltd.",
+  "Shenzhen Sailvan Network Technology Co., Ltd.",
+  "John S Hull",
+  "Louis Guetton Dangon",
+  "James H Sager",
+  "Roberto Incerti",
+  "Finlay Albert Daley",
+  "American Mach & Foundry",
+  "Teledyne, Inc.",
+  "The Murray Ohio Manufacturing Company",
+  "Vereyken Franciscus A",
+  "GT BMX Products, Inc.",
+  "American Bicycle Manufacturing Company",
+  "Uni-Bmx, Inc.",
+  "Huffy Corporation",
+  "Equi-Cycle Corporation",
+  "The Murray Ohio Manufacturing Company",
+  "Miyata Industry Co., Ltd.",
+  "Corniglion Louis",
+  "Hwang; Chiuon T.",
+  "Trek Bicycle Corporation",
+  "Gt Bicycles, Inc.",
+  "Gt Bicycles, Inc.",
+  "Gt Bicycles, Inc.",
+  "Huffy Corporation",
+  "Hsiung; Kao Fu",
+  "Schonfeld; Carl W.",
+  "Murray, Inc.",
+  "Murray, Inc.",
+  "Murray, Inc.",
+  "James Wayne Spriggs",
+  "Schwinn Cycling & Fitness Inc.",
+  "Great American Bicycle Co., Llc",
+  "Ezryd, Llc",
+  "Donald Eugene Lester",
+  "Wu-Chung Jung",
+  "Tony S. Raco",
+  "Paul Muser",
+  "Ricardo Perez",
+  "Magic Cycle Industrial Co., Ltd.",
+  "Ole Martin Noer",
+  "Specialized Bicycle Components, Inc.",
+  "D Aluisio Christopher P",
+  "Currie Technologies, Inc.",
+  "Chun-Hung Lin",
+  "Yu-Tu Hsu",
+  "Merida & Centurion Germany Gmbh",
+  "Storck Bicycle Gmbh",
+  "Emmanuel Antonot",
+  "Craig Calfee",
+  "Giant Manufacturing Co., Ltd.",
+  "David Earle",
+  "Trek Bicycle Corporation",
+  "Volagi, LLC",
+  "Volagi, LLC",
+  "William Walker Reid",
+  "Jörg Ziegler",
+  "Lai; Yen-Pin",
+  "Jeffery Ernest Amos",
+  "本田技研工業株式会社",
+  "Bentley Beal",
+  "Huber Chris",
+  "John S Hull",
+  "Louis Guetton Dangon",
+  "James H Sager",
+  "Roberto Incerti",
+  "Finlay Albert Daley",
+  "American Mach & Foundry",
+  "Teledyne, Inc.",
+  "The Murray Ohio Manufacturing Company",
+  "Vereyken Franciscus A",
+  "GT BMX Products, Inc.",
+  "American Bicycle Manufacturing Company",
+  "Uni-Bmx, Inc.",
+  "Huffy Corporation",
+  "Equi-Cycle Corporation",
+  "The Murray Ohio Manufacturing Company",
+  "Miyata Industry Co., Ltd.",
+  "Corniglion Louis",
+  "Hwang; Chiuon T.",
+  "Gt Bicycles, Inc.",
+  "Gt Bicycles, Inc.",
+  "Gt Bicycles, Inc.",
+  "Trek Bicycle Corporation",
+  "Hsiung; Kao Fu",
+  "Huffy Corporation",
+  "Schonfeld; Carl W.",
+  "Carl W. Schonfeld",
+  "Great American Bicycle Co., Llc",
+  "Donald Eugene Lester",
+  "Paul Muser",
+  "Schwinn Cycling & Fitness Inc.",
+  "Ezryd, Llc",
+  "James Wayne Spriggs",
+  "Murray, Inc.",
+  "Murray, Inc.",
+  "Murray, Inc.",
+  "Wu-Chung Jung",
+  "Storck Bicycle Gmbh",
+  "Ole Martin Noer",
+  "Tony S. Raco",
+  "Ricardo Perez",
+  "Ricardo Perez",
+  "Ricardo Perez",
+  "Magic Cycle Industrial Co., Ltd.",
+  "Specialized Bicycle Components, Inc.",
+  "D Aluisio Christopher P",
+  "Yu-Tu Hsu",
+  "Emmanuel Antonot",
+  "Chun-Hung Lin",
+  "Currie Technologies, Inc.",
+  "Trek Bicycle Corporation",
+  "Craig Calfee",
+  "Merida & Centurion Germany Gmbh",
+  "Giant Manufacturing Co., Ltd.",
+  "David Earle",
+  "Volagi, LLC",
+  "Volagi, LLC",
+  "Volagi, LLC",
+  "Cycling Sports Group, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Trek Bicycle Corporation",
+  "Trek Bicycle Corporation",
+  "Trek Bicycle Corporation",
+  "Trek Bicycle Corporation",
+  "Trek Bicycle Corporation",
+  "Trek Bicycle Corporation",
+  "Trek Bicycle Corporation",
+  "Martin G. Leon",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc."
+ ],
+ "assignee_current": [
+  "Trek Bicycle Corp"
+ ],
+ "application": "US13/342,615",
+ "priority_date": "2011-01-05",
+ "filing_date": "2012-01-03",
+ "publication_date": "2014-10-14",
+ "grant_date": "2014-10-14",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2032-02-16",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A bicycle frame assembly that includes an upper frame member and a lower frame member that each extend between a head tube and a dropout. A seat tube extends between the upper frame member and the lower frame member. The seat tube is preferably connected to a bottom bracket of the lower frame member and is connected by a pivot to the upper frame member so that the seat tube can deflect from a rest position without altering an orientation of a top tube to a bottom tube of the upper and lower frame members, respectively.",
+ "family": [
+  "DK2474465T3",
+  "EP2474465A1",
+  "EP2474465B1",
+  "ES2533182T3",
+  "PL2474465T3",
+  "US10328991B2",
+  "US20120169028A1",
+  "US20150123377A1",
+  "US20160194047A1",
+  "US20180257734A1",
+  "US8857841B2",
+  "US9278724B2",
+  "US9789925B2"
+ ],
+ "cites": [
+  {
+   "pn": "US499707A",
+   "title": "Prank h"
+  },
+  {
+   "pn": "US527404A",
+   "title": "Charles byrne"
+  },
+  {
+   "pn": "US640913A",
+   "title": "Device for capping cans."
+  },
+  {
+   "pn": "FR356881A",
+   "title": "Soft frame for bicycles, motorcycles, etc."
+  },
+  {
+   "pn": "US973217A",
+   "title": "Shock-absorber."
+  },
+  {
+   "pn": "US1148170A",
+   "title": "Frame for cycles and the like."
+  },
+  {
+   "pn": "US2283671A",
+   "title": "Spring suspension device for cycles and motorcycles"
+  },
+  {
+   "pn": "FR1062770A",
+   "title": "Improvements to bicycle frames"
+  },
+  {
+   "pn": "US3030124A",
+   "title": "Bond joints for a bicycle frame"
+  },
+  {
+   "pn": "US3966230A",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "USD244593S",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US4577879A",
+   "title": "Bicycle"
+  },
+  {
+   "pn": "USD284646S",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "USD292074S",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "USD308500S",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "USD311508S",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US5188003A",
+   "title": "Power assist device for a drive mechanism"
+  },
+  {
+   "pn": "USD343147S",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US5335929A",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "FR2704826A1",
+   "title": "Deformable bicycle frame with articulations and suspensions"
+  },
+  {
+   "pn": "US5498013A",
+   "title": "Bicycle frame having shock absorbing device"
+  },
+  {
+   "pn": "USD384307S",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US5797613A",
+   "title": "Bicycle flex joint"
+  },
+  {
+   "pn": "US5803476A",
+   "title": "Composite bicycle frame and method of manufacturing"
+  },
+  {
+   "pn": "US5876054A",
+   "title": "Composite bicycle frame and method of manufacture"
+  },
+  {
+   "pn": "USD411145S",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US5971416A",
+   "title": "Bicycle shock absorbing arrangement"
+  },
+  {
+   "pn": "US5975550A",
+   "title": "Torsional shock absorber for bicycle"
+  },
+  {
+   "pn": "USD418778S",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "USD419110S",
+   "title": "Design for bicycle frame"
+  },
+  {
+   "pn": "USD419111S",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "USD420310S",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US6076845A",
+   "title": "Rear suspension for a bicycle having a flexible chain stay"
+  },
+  {
+   "pn": "US6109637A",
+   "title": "Bicycle frame with self-damped spring action seat stays"
+  },
+  {
+   "pn": "US6206396B1",
+   "title": "Cycle incorporating shock absorber"
+  },
+  {
+   "pn": "US6318744B1",
+   "title": "Trianglar bicycle frame"
+  },
+  {
+   "pn": "US20020125679A1",
+   "title": "Device disposed on a bicycle for generating an alerting light when the wheels of the bicycle rotate"
+  },
+  {
+   "pn": "US6659487B1",
+   "title": "Flexible bike frame"
+  },
+  {
+   "pn": "US6755432B2",
+   "title": "Suspension system for bicycle"
+  },
+  {
+   "pn": "US20040160036A1",
+   "title": "Bicycle frame with rear passive suspension"
+  },
+  {
+   "pn": "USD503662S1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US6948731B2",
+   "title": "Anti-theft bicycle"
+  },
+  {
+   "pn": "WO2005108196A1",
+   "title": "Seatpost with vibration isolation member"
+  },
+  {
+   "pn": "US20060119069A1",
+   "title": "Bicycle wheel support with vibration isolation"
+  },
+  {
+   "pn": "USD548141S1",
+   "title": "Mountain electric bicycle"
+  },
+  {
+   "pn": "US20070228689A1",
+   "title": "Bicycle frame tube structure for enhancing the rigidity of the bicycle frame"
+  },
+  {
+   "pn": "US7314226B2",
+   "title": "Folding bicycle"
+  },
+  {
+   "pn": "DE202007014551U1",
+   "title": "bicycle frame"
+  },
+  {
+   "pn": "US7516971B2",
+   "title": "Bicycle fork, bicycle frame and method for producing a bicycle frame"
+  },
+  {
+   "pn": "US20090102158A1",
+   "title": "Bicycle Rear Suspension"
+  },
+  {
+   "pn": "US7591475B1",
+   "title": "Simplified rear suspension for a bicycle or the like"
+  },
+  {
+   "pn": "US20090267317A1",
+   "title": "Shock absorbing frame for a bicycle"
+  },
+  {
+   "pn": "US20100007113A1",
+   "title": "Rear suspension system for bicycles"
+  },
+  {
+   "pn": "US7837213B2",
+   "title": "Bicycle rear wheel suspension system"
+  },
+  {
+   "pn": "USD637526S1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US20120061941A1",
+   "title": "Bicycle frames and bicycles"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "USD719880S1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "USD724498S1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "USD726075S1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "USD734218S1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "USD734692S1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "USD774970S1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US10086899B2",
+   "title": "Adjustable compliance bicycle"
+  },
+  {
+   "pn": "US10150530B2",
+   "title": "Rigid frame with high-compliance seat tube and internal cable routing"
+  },
+  {
+   "pn": "US10252760B1",
+   "title": "Bicycle seat suspension systems"
+  },
+  {
+   "pn": "US10919592B2",
+   "title": "Bicycle with compliant seat post interface"
+  }
+ ],
+ "events": [
+  {
+   "date": "2012-01-03",
+   "type": "reassignment",
+   "title": "Assigned to TREK BICYCLE CORPORATION"
+  },
+  {
+   "date": "2012-01-03",
+   "type": "priority",
+   "title": "Priority to US13/342,615"
+  },
+  {
+   "date": "2012-01-03",
+   "type": "filed",
+   "title": "Application filed by Trek Bicycle Corp"
+  },
+  {
+   "date": "2012-01-05",
+   "type": "priority",
+   "title": "Priority to PL12150237T"
+  },
+  {
+   "date": "2012-01-05",
+   "type": "priority",
+   "title": "Priority to DK12150237.1T"
+  },
+  {
+   "date": "2012-01-05",
+   "type": "priority",
+   "title": "Priority to ES12150237.1T"
+  },
+  {
+   "date": "2012-01-05",
+   "type": "priority",
+   "title": "Priority to EP20120150237"
+  },
+  {
+   "date": "2012-07-05",
+   "type": "publication",
+   "title": "Publication of US20120169028A1"
+  },
+  {
+   "date": "2014-02-21",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A., AS COLLATERAL AGENT"
+  },
+  {
+   "date": "2014-10-13",
+   "type": "priority",
+   "title": "Priority to US14/513,000"
+  },
+  {
+   "date": "2014-10-14",
+   "type": "publication",
+   "title": "Publication of US8857841B2"
+  },
+  {
+   "date": "2014-10-14",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2015-10-08",
+   "type": "priority",
+   "title": "Priority to US14/878,658"
+  },
+  {
+   "date": "2017-10-17",
+   "type": "priority",
+   "title": "Priority to US15/786,592"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2032-02-16",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

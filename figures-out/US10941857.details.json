@@ -1,0 +1,191 @@
+{
+ "number": "US10941857",
+ "title": "Self-shifting bicycle that shifts as a function of power output",
+ "inventors": [
+  "Avraham Sonenthal"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Sram, Llc",
+  "Gates Corporation",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "John Marking",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Rosario Aliperti",
+  "Hazem Nihad Hamed",
+  "Dudley S Seymour",
+  "Fullerton Robert L",
+  "Ethington; Russell A.",
+  "Shimano, Inc.",
+  "Frederic Francis Grant",
+  "Nirve Sports, Ltd.",
+  "Kwok Keung TAM",
+  "Robert Bosch Gmbh",
+  "Francis Daly Ward",
+  "Campagnolo S.R.L.",
+  "Garmin Switzerland Gmbh",
+  "Lsp Innovative Automotive Systems Gmbh",
+  "Omata, Inc.",
+  "Sram, Llc",
+  "Thomas Andrew Payne",
+  "Dudley S Seymour",
+  "Fullerton Robert L",
+  "Ethington; Russell A.",
+  "Shimano, Inc.",
+  "Frederic Francis Grant",
+  "Nirve Sports, Ltd.",
+  "Kwok Keung TAM",
+  "Robert Bosch Gmbh",
+  "Francis Daly Ward",
+  "Lsp Innovative Automotive Systems Gmbh",
+  "Campagnolo S.R.L.",
+  "Garmin Switzerland Gmbh",
+  "Omata, Inc.",
+  "Sram, Llc",
+  "Thomas Andrew Payne",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Gates Corporation"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US16/210,666",
+ "priority_date": "2018-03-28",
+ "filing_date": "2018-12-05",
+ "publication_date": "2021-03-09",
+ "grant_date": "2021-03-09",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2039-03-29",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A self-shifting bicycle that shifts intelligently as a function of power output. The bicycle uses a computer control system mounted to the handlebar, a power meter attached to the front gearwheel, and an actuator module for adjusting the transmission. The computer control system software changes output gear ratio in accordance with load encountered as the cyclist rides. This allows the rider to set a preferred power output and to maintain that preferred power output very closely.",
+ "family": [
+  "US10941857B2",
+  "US20190301598A1"
+ ],
+ "cites": [
+  {
+   "pn": "US672962A",
+   "title": "Variable-speed device."
+  },
+  {
+   "pn": "US4373926A",
+   "title": "Automatic transmission having a continuously variable drive ratio"
+  },
+  {
+   "pn": "US5599244A",
+   "title": "Automatic transmission shifter for velocipedes"
+  },
+  {
+   "pn": "US6015159A",
+   "title": "Method and apparatus for shifting a bicycle transmission"
+  },
+  {
+   "pn": "US6354980B1",
+   "title": "Automatic transmission systems for humanly powered vehicles"
+  },
+  {
+   "pn": "US7547021B2",
+   "title": "Propelled bicycle with automatic transmission"
+  },
+  {
+   "pn": "US8512182B2",
+   "title": "Torque-driven automatic transmission device for bicycle"
+  },
+  {
+   "pn": "DE102013201101A1",
+   "title": "Method for controlling a motor of electric bicycle, involves performing control process of motor drive power based on time course of rider power size which represents driving power of rider of bicycle"
+  },
+  {
+   "pn": "US8900087B2",
+   "title": "Multi-speed inline automatic bicycle transmission"
+  },
+  {
+   "pn": "US20160031527A1",
+   "title": "Bicycle electronic system and related method"
+  },
+  {
+   "pn": "US20160041051A1",
+   "title": "Method and apparatus for determining and displaying force applied by cyclist"
+  },
+  {
+   "pn": "US20160325802A1",
+   "title": "Electric propulsion system for a vehicle, particularly a battery-powered e-bike, s-pedelac, e-bike with control in different modes"
+  },
+  {
+   "pn": "US20180099718A1",
+   "title": "Gauge Type Bicycle Computer"
+  },
+  {
+   "pn": "US20180111661A1",
+   "title": "Bicycle control device and system"
+  },
+  {
+   "pn": "US20180134341A1",
+   "title": "Modular cycle transmission structure including torque modifying components and other accessories"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20230092352A1",
+   "title": "Bicycle control system"
+  },
+  {
+   "pn": "WO2025072255A1",
+   "title": "Continuously variable transmission system"
+  }
+ ],
+ "events": [
+  {
+   "date": "2018-12-05",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2018-12-05",
+   "type": "priority",
+   "title": "Priority to US16/210,666"
+  },
+  {
+   "date": "2019-10-03",
+   "type": "publication",
+   "title": "Publication of US20190301598A1"
+  },
+  {
+   "date": "2021-03-09",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2021-03-09",
+   "type": "publication",
+   "title": "Publication of US10941857B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2039-03-29",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

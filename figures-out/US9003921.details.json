@@ -1,0 +1,862 @@
+{
+ "number": "US9003921",
+ "title": "Removable pedal platform",
+ "inventors": [
+  "David Weagle"
+ ],
+ "assignee_original": [
+  "HIVE GLOBAL",
+  "Fly Pedals LLC",
+  "Shano Group, LLC",
+  "Fly Pedals LLC",
+  "Chin-Long Hsieh",
+  "K88 ehf.",
+  "The Hive Global, Inc",
+  "Michael A. Rector",
+  "台萬工業股份有限公司",
+  "The Hive Global, Inc.",
+  "The Hive Global, Inc.",
+  "Chin-Long Hsieh",
+  "Shimano Inc.",
+  "The Hive Global, Inc.",
+  "Shimano Inc.",
+  "Chin-Long Hsieh",
+  "The Hive Global, Inc.",
+  "The Hive Global Inc.",
+  "Sorensen Engineering Pty Ltd",
+  "The Hive Global Inc.",
+  "Crank Brothers, Inc.",
+  "John Dale",
+  "Specialized Bicycle Components, Inc.",
+  "阿里·巴尔吉丝特",
+  "Ali Barjesteh",
+  "Chain Reaction Cycles Ltd",
+  "Polspoel, Luc Yves",
+  "株式会社ミツバ",
+  "无锡恒腾精密机械有限公司",
+  "Andrew McKee",
+  "株式会社マルイ",
+  "Sport Import GmbH",
+  "Cyclingdeal Usa, Inc.",
+  "Marcin Golec",
+  "Stearns Bicycle Agency",
+  "Robert Todd Lowd",
+  "James H Graham",
+  "Baron Johannes",
+  "Rieger Mfg Company",
+  "Gerner Willi",
+  "Darwin Products Inc",
+  "Motobecane Ateliers",
+  "Ashtabula Bow Socket Company",
+  "Raleigh Industries Ltd",
+  "Ashtabula Bow Socket Co",
+  "Union Sils Van De Loo & Co",
+  "Ashtabula Bow Socket Co",
+  "Union Sils Van De Loo & Co",
+  "Lauterbach James H",
+  "Claude Genzling",
+  "Shimano Industrial Company, Limited",
+  "Jacques Lotteau",
+  "Shimano Industrial Company, Limited",
+  "Sarragan S.A.",
+  "Senkichiro Kimura",
+  "Shimano Industrial Company Limited",
+  "Shimano Industrial Company Limited",
+  "Patrick S.A.",
+  "Drugeon Jean Francois",
+  "Adidas Fabrique De Chassures De Sport",
+  "Shimano Industrial Company Limited",
+  "Trindle James J",
+  "Howell Richard J",
+  "Antonio Rapisarda",
+  "Jakob Lassche",
+  "Ste Look",
+  "John Winkie",
+  "Collins Roy S",
+  "The Shelburne Corporation",
+  "Sampson Sports, Inc.",
+  "Feldstein Frank I",
+  "Shimano Industrial Company Limited",
+  "Shimano Industrial Company Limited",
+  "Shimano Industrial Company Limited",
+  "Beyl Jean J",
+  "Lennon Dan C",
+  "Sampson Sports, Inc.",
+  "Shimano Industrial Company Limited",
+  "Dennis Ramos",
+  "BG Innovations (Societe a Responsabilite Limitee de Droit Francais)",
+  "Shimano Industrial Co., Ltd.",
+  "Geze Sport International Gmbh",
+  "Steinberg John D",
+  "Chen Chung I",
+  "Shimano Industrial Co., Ltd.",
+  "Shimano Inc.",
+  "Mathieu Francis X",
+  "Shimano, Inc.",
+  "Chen Chung I",
+  "Lin Wen Hwa",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Look S.A.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Bryne; Richard M.",
+  "Shimano, Inc.",
+  "Kruger; Andre L.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Jackson; Emmitt K.",
+  "Shimano Inc.",
+  "Holtrop; Perryn H. J.",
+  "Yang Ta Hsin",
+  "Shimano Inc.",
+  "Lowe Michael R.",
+  "Shuman Derek Barnet",
+  "Chung-I Chen",
+  "Shimano Inc.",
+  "Chung-I Chen",
+  "Shimano, Inc.",
+  "David Albert Bremer",
+  "Chung-I Chen",
+  "Bryne Richard M.",
+  "Chung-I Chen",
+  "Chung-I Chen",
+  "Chung-I Chen",
+  "Hervig Dana P",
+  "Todd Milanowski",
+  "Chin-He Hsiao",
+  "Shimano Inc.",
+  "Chung-I Chen",
+  "Pedalite Limited",
+  "Speedplay, Inc.",
+  "Frank Hermansen",
+  "Chung-I Chen",
+  "Time Sport International",
+  "Poyzer Michael J",
+  "George French",
+  "Campagnolo S.R.L.",
+  "Eko Sport, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Stearns Bicycle Agency",
+  "Robert Todd Lowd",
+  "James H Graham",
+  "Baron Johannes",
+  "Rieger Mfg Company",
+  "Gerner Willi",
+  "Darwin Products Inc",
+  "Motobecane Ateliers",
+  "Raleigh Industries Ltd",
+  "Ashtabula Bow Socket Company",
+  "Ashtabula Bow Socket Co",
+  "Ashtabula Bow Socket Co",
+  "Union Sils Van De Loo & Co",
+  "Union Sils Van De Loo & Co",
+  "Claude Genzling",
+  "Lauterbach James H",
+  "Shimano Industrial Company, Limited",
+  "Shimano Industrial Company Limited",
+  "Shimano Industrial Company, Limited",
+  "Jacques Lotteau",
+  "Sarragan S.A.",
+  "Senkichiro Kimura",
+  "Shimano Industrial Company Limited",
+  "Shimano Industrial Company Limited",
+  "Drugeon Jean Francois",
+  "Patrick S.A.",
+  "Adidas Fabrique De Chassures De Sport",
+  "Jakob Lassche",
+  "Trindle James J",
+  "John Winkie",
+  "Ste Look",
+  "The Shelburne Corporation",
+  "Howell Richard J",
+  "Beyl Jean J",
+  "Antonio Rapisarda",
+  "Shimano Industrial Company Limited",
+  "Feldstein Frank I",
+  "Collins Roy S",
+  "Sampson Sports, Inc.",
+  "Sampson Sports, Inc.",
+  "Shimano Industrial Company Limited",
+  "Shimano Industrial Company Limited",
+  "Shimano Industrial Company Limited",
+  "Lennon Dan C",
+  "BG Innovations (Societe a Responsabilite Limitee de Droit Francais)",
+  "Shimano Industrial Co., Ltd.",
+  "Shimano Industrial Co",
+  "Shimano Industrial Co., Ltd.",
+  "Geze Sport International Gmbh",
+  "Dennis Ramos",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Steinberg John D",
+  "Chen Chung I",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Mathieu Francis X",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Look S.A.",
+  "Chen Chung I",
+  "Campagnolo S.R.L.",
+  "Lin Wen Hwa",
+  "Bryne; Richard M.",
+  "Kruger; Andre L.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Jackson; Emmitt K.",
+  "Holtrop; Perryn H. J.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Lowe Michael R.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Chung-I Chen",
+  "Time Sport International",
+  "Yang Ta Hsin",
+  "Shuman Derek Barnet",
+  "Todd Milanowski",
+  "Shimano Inc.",
+  "David Albert Bremer",
+  "Shimano Inc.",
+  "Chung-I Chen",
+  "Bryne Richard M.",
+  "Chin-He Hsiao",
+  "Chung-I Chen",
+  "Chung-I Chen",
+  "Chung-I Chen",
+  "Chung-I Chen",
+  "Hervig Dana P",
+  "Pedalite Limited",
+  "Chung-I Chen",
+  "Speedplay, Inc.",
+  "Speedplay, Inc.",
+  "Frank Hermansen",
+  "Chung-I Chen",
+  "Poyzer Michael J",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "George French",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "The Hive Global, Inc",
+  "Fly Pedals LLC",
+  "Fly Pedals LLC",
+  "The Hive Global, Inc.",
+  "Shano Group, LLC",
+  "Chin-Long Hsieh",
+  "Chin-Long Hsieh",
+  "K88 ehf.",
+  "The Hive Global, Inc.",
+  "台萬工業股份有限公司",
+  "Michael A. Rector",
+  "The Hive Global, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "The Hive Global Inc.",
+  "The Hive Global, Inc.",
+  "Chin-Long Hsieh",
+  "Chin-Long Hsieh",
+  "The Hive Global Inc.",
+  "Sorensen Engineering Pty Ltd"
+ ],
+ "assignee_current": [
+  "HIVE GLOBAL"
+ ],
+ "application": "US11/973,873",
+ "priority_date": "2007-10-10",
+ "filing_date": "2007-10-10",
+ "publication_date": "2015-04-14",
+ "grant_date": "2015-04-14",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2028-08-20",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "The invention relates to a bicycle pedal which comprises a body, a platform, and a pin, where the pin comprises a traction spike, a thread, a shoulder and a head. The platform is removable, and the platform is constrained in relation to the body by the pin, where the shoulder and head are used to locate the platform away from the body during tightening.",
+ "family": [
+  "US20090095122A1",
+  "US9003921B2"
+ ],
+ "cites": [
+  {
+   "pn": "US512729A",
+   "title": "Harry lucas and james archer"
+  },
+  {
+   "pn": "US527384A",
+   "title": "Bicycle-pedal"
+  },
+  {
+   "pn": "US527520A",
+   "title": "copeland"
+  },
+  {
+   "pn": "US547639A",
+   "title": "Bicycle-pedal"
+  },
+  {
+   "pn": "US575712A",
+   "title": "Richard f"
+  },
+  {
+   "pn": "US576548A",
+   "title": "Bicycle-pedal"
+  },
+  {
+   "pn": "US579479A",
+   "title": "E morris petehs co"
+  },
+  {
+   "pn": "US590685A",
+   "title": "Half to agnes jardine"
+  },
+  {
+   "pn": "US595388A",
+   "title": "Bicycle-pedal attachment"
+  },
+  {
+   "pn": "US598325A",
+   "title": "Gomeey mcintyre"
+  },
+  {
+   "pn": "US614900A",
+   "title": "Velocipede-pedal"
+  },
+  {
+   "pn": "US616167A",
+   "title": "James ernest a"
+  },
+  {
+   "pn": "US620266A",
+   "title": "Julius wodiska"
+  },
+  {
+   "pn": "US666679A",
+   "title": "Velocipede-pedal."
+  },
+  {
+   "pn": "US1070971A",
+   "title": "Pedal."
+  },
+  {
+   "pn": "US1535601A",
+   "title": "Pedal for bicycles"
+  },
+  {
+   "pn": "US2024499A",
+   "title": "Bicycle pedal"
+  },
+  {
+   "pn": "US2567785A",
+   "title": "Pedal for bicycles or the like"
+  },
+  {
+   "pn": "US2568443A",
+   "title": "Bicycle pedal"
+  },
+  {
+   "pn": "US2751797A",
+   "title": "Built-up pedal construction"
+  },
+  {
+   "pn": "US3303720A",
+   "title": "Folding pedal for bicycles and the like"
+  },
+  {
+   "pn": "US3382734A",
+   "title": "Bicycle pedal"
+  },
+  {
+   "pn": "US3485113A",
+   "title": "Pedals"
+  },
+  {
+   "pn": "US3592076A",
+   "title": "Plastic bicycle pedal with a foot strap means"
+  },
+  {
+   "pn": "US3760653A",
+   "title": "Pedal for bicycles"
+  },
+  {
+   "pn": "US3807255A",
+   "title": "Plastic bicycle pedal"
+  },
+  {
+   "pn": "US3811339A",
+   "title": "Pedal for bicycles and similar vehicles"
+  },
+  {
+   "pn": "US3964343A",
+   "title": "Combination means for rigidly attaching shoe to a pedal for a foot-driven crank-operated machine"
+  },
+  {
+   "pn": "US4089236A",
+   "title": "Safety connection between bicycle pedal and shoe"
+  },
+  {
+   "pn": "US4269084A",
+   "title": "Toe clip for a bicycle pedal"
+  },
+  {
+   "pn": "US4298210A",
+   "title": "Device allowing a safety connection between the pedal of a bicycle and the shoe worn by the cyclist"
+  },
+  {
+   "pn": "US4302987A",
+   "title": "Pedal for bicycle"
+  },
+  {
+   "pn": "US4377952A",
+   "title": "Pedal block for a cycle shoe"
+  },
+  {
+   "pn": "US4398434A",
+   "title": "Force-saving high speed pedal"
+  },
+  {
+   "pn": "US4442732A",
+   "title": "Pedal for a bicycle"
+  },
+  {
+   "pn": "US4445397A",
+   "title": "Foot conforming pedal for a bicycle"
+  },
+  {
+   "pn": "US4445289A",
+   "title": "Plastic spike for sports shoe"
+  },
+  {
+   "pn": "US4488453A",
+   "title": "Bicycle pedal for coupling a shoe in preset position, and a cyclist's shoe fitted to said pedal"
+  },
+  {
+   "pn": "US4506463A",
+   "title": "Pedal block for cycle shoes"
+  },
+  {
+   "pn": "US4523492A",
+   "title": "Pedal for a bicycle"
+  },
+  {
+   "pn": "US4538480A",
+   "title": "Bicycle pedal and shoe"
+  },
+  {
+   "pn": "US4640151A",
+   "title": "Bicycle pedalling apparatus"
+  },
+  {
+   "pn": "US4646586A",
+   "title": "Device for connecting a bicycle pedal to a cycling shoe"
+  },
+  {
+   "pn": "US4665767A",
+   "title": "Bicycle pedal with foot holder"
+  },
+  {
+   "pn": "US4686867A",
+   "title": "Bicycle pedal and shoe fastening combination"
+  },
+  {
+   "pn": "US4735107A",
+   "title": "Pedal arrangement"
+  },
+  {
+   "pn": "US4791692A",
+   "title": "Studs for articles of footwear"
+  },
+  {
+   "pn": "US4803894A",
+   "title": "Bicycle pedalling apparatus"
+  },
+  {
+   "pn": "US4815333A",
+   "title": "Integrated bicycle pedal with self centering and lateral release capabilities"
+  },
+  {
+   "pn": "US4827633A",
+   "title": "Retractable bicycle shoe cleat"
+  },
+  {
+   "pn": "US4838115A",
+   "title": "Pedal for a bicycle"
+  },
+  {
+   "pn": "US4840085A",
+   "title": "Pedal for a bicycle"
+  },
+  {
+   "pn": "US4873890A",
+   "title": "Pedal for a bicycle"
+  },
+  {
+   "pn": "US4882946A",
+   "title": "Pedal for a bicycle or similar device"
+  },
+  {
+   "pn": "US4893523A",
+   "title": "Bicycle and pedal system"
+  },
+  {
+   "pn": "US4898063A",
+   "title": "Integrated bicycle pedal with self centering and lateral release capabilities"
+  },
+  {
+   "pn": "US4928549A",
+   "title": "Pedal for a bicycle"
+  },
+  {
+   "pn": "US4932287A",
+   "title": "Combined shoe and pedal for sports bicycle"
+  },
+  {
+   "pn": "US4947708A",
+   "title": "Bicycle pedal"
+  },
+  {
+   "pn": "US5003841A",
+   "title": "Bicycle pedal"
+  },
+  {
+   "pn": "US5014571A",
+   "title": "Bicycle pedal with a releasable binding"
+  },
+  {
+   "pn": "US5046382A",
+   "title": "Clipless bicycle pedal system"
+  },
+  {
+   "pn": "US5048369A",
+   "title": "Clipless pedal with fastening means"
+  },
+  {
+   "pn": "US5060537A",
+   "title": "Bicycle pedal and clamping device therefor"
+  },
+  {
+   "pn": "US5115692A",
+   "title": "Bicycle pedal"
+  },
+  {
+   "pn": "US5121935A",
+   "title": "Readily removable and collapsible bicycle fender"
+  },
+  {
+   "pn": "US5195397A",
+   "title": "Bicycle pedal having two surfaces for fixing a cleat"
+  },
+  {
+   "pn": "US5203229A",
+   "title": "Quick-release clipless pedal with two cleat engaging sides"
+  },
+  {
+   "pn": "US5259270A",
+   "title": "Bicycle pedal"
+  },
+  {
+   "pn": "US5379665A",
+   "title": "Bicycle pedal"
+  },
+  {
+   "pn": "US5419218A",
+   "title": "Safety pedal for bicycles and the like"
+  },
+  {
+   "pn": "US5423233A",
+   "title": "Device for attaching a shoe on a bicycle"
+  },
+  {
+   "pn": "US5497680A",
+   "title": "Apparatus for securing a shoe to a bicycle pedal"
+  },
+  {
+   "pn": "US5505111A",
+   "title": "Connecting structure between bicycle pedal and cleat, bicycle pedal and cleat"
+  },
+  {
+   "pn": "US5687619A",
+   "title": "Clipless bicycle pedal"
+  },
+  {
+   "pn": "US5727429A",
+   "title": "Low profile bicycle pedal and cleat assembly"
+  },
+  {
+   "pn": "US5765450A",
+   "title": "Bicycle pedal"
+  },
+  {
+   "pn": "US5771757A",
+   "title": "Clipless bicycle pedal with large shoe-contacting area"
+  },
+  {
+   "pn": "US5806379A",
+   "title": "Bicycle pedal system having variable tread surfaces"
+  },
+  {
+   "pn": "US5927155A",
+   "title": "Bicycle pedal"
+  },
+  {
+   "pn": "US6014914A",
+   "title": "Bicycle pedal"
+  },
+  {
+   "pn": "US6060982A",
+   "title": "Bicycle anti-theft alarm system"
+  },
+  {
+   "pn": "US20020170382A1",
+   "title": "Safety cycle pedal"
+  },
+  {
+   "pn": "US6490948B2",
+   "title": "Bicycle pedal"
+  },
+  {
+   "pn": "US20020194951A1",
+   "title": "Snap clip-in bicycle pedal system"
+  },
+  {
+   "pn": "US20030029271A1",
+   "title": "Convertible clipless binding/unbound bicycle pedal"
+  },
+  {
+   "pn": "US6520048B2",
+   "title": "Bicycle pedal assembly provided with front side stop elements for preventing lateral movement of a cleat"
+  },
+  {
+   "pn": "US20030051576A1",
+   "title": "Bicycle pedal assembly"
+  },
+  {
+   "pn": "US6612201B1",
+   "title": "Bicycle pedal assembly with adjustable anti-slip members"
+  },
+  {
+   "pn": "US6647826B2",
+   "title": "Bicycle pedal"
+  },
+  {
+   "pn": "US6725742B2",
+   "title": "Use of studs in a bicycle shoe and pedal system"
+  },
+  {
+   "pn": "US6729204B1",
+   "title": "Bicycle pedal assembly with a cleat adapted to be connected fixedly to a shoe"
+  },
+  {
+   "pn": "US20040187635A1",
+   "title": "Pedal and related pedal/cleat assembly"
+  },
+  {
+   "pn": "US20050005729A1",
+   "title": "Bicycle pedal assembly having a pedal body that is formed with an integral front cleat-retaining member"
+  },
+  {
+   "pn": "US20050081679A1",
+   "title": "Bicycle pedal assembly with a cleat"
+  },
+  {
+   "pn": "US20050252337A1",
+   "title": "Bicycle pedal assembly with an adjustable cleat-pushing member"
+  },
+  {
+   "pn": "US20050284253A1",
+   "title": "Bicycle pedal"
+  },
+  {
+   "pn": "US7013754B2",
+   "title": "Bicycle pedal adapter"
+  },
+  {
+   "pn": "US7024961B2",
+   "title": "Pedal structure for a bicycle"
+  },
+  {
+   "pn": "US20060081088A1",
+   "title": "Bicycle pedal"
+  },
+  {
+   "pn": "USD522414S1",
+   "title": "Bicycle pedal"
+  },
+  {
+   "pn": "USD524195S1",
+   "title": "Pedal"
+  },
+  {
+   "pn": "US20060236809A1",
+   "title": "Pedal/cleat assembly"
+  },
+  {
+   "pn": "US20060266154A1",
+   "title": "Bicycle pedal"
+  },
+  {
+   "pn": "US20070137432A1",
+   "title": "Foldable pedal assembly"
+  },
+  {
+   "pn": "US7240587B2",
+   "title": "Bicycle pedal and fastening shoe assembly and pedal and cleat for same"
+  },
+  {
+   "pn": "US20070204720A1",
+   "title": "Bicycle Pedal"
+  },
+  {
+   "pn": "US20090078081A1",
+   "title": "Bicycle pedal"
+  },
+  {
+   "pn": "US7886947B2",
+   "title": "Electronic control containment unit for bicycles"
+  },
+  {
+   "pn": "US8235849B2",
+   "title": "Combined chain ring protector and chain guide"
+  },
+  {
+   "pn": "US20130053195A1",
+   "title": "Chain guide assembly with deflectable contact member"
+  },
+  {
+   "pn": "US20130053196A1",
+   "title": "Chain guide assembly with movable member"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "USD755684S1",
+   "title": "Bicycle clipless pedal platform adapter"
+  },
+  {
+   "pn": "US20170275151A1",
+   "title": "Ridding stirrups with detachable foot beds"
+  },
+  {
+   "pn": "USD798776S1",
+   "title": "Bicycle pedal platform adapter"
+  },
+  {
+   "pn": "US20180015984A1",
+   "title": "Pedal for bicycle or exercise bike"
+  },
+  {
+   "pn": "US10252771B2",
+   "title": "Clipless bicycle pedal adapter with living hinges"
+  },
+  {
+   "pn": "US10480571B2",
+   "title": "Self locking bearing preload adjuster"
+  },
+  {
+   "pn": "US10532245B1",
+   "title": "Orthotic foot rest for a pedaling machine"
+  },
+  {
+   "pn": "TWI707947B",
+   "title": "Anti-skid pedal"
+  },
+  {
+   "pn": "US11351815B2",
+   "title": "Bicycle cassette with clamping connection"
+  },
+  {
+   "pn": "US11485449B2",
+   "title": "Bicycle cassette with locking connection"
+  },
+  {
+   "pn": "USD995368S1",
+   "title": "Bicycle pedal"
+  },
+  {
+   "pn": "US11858587B2",
+   "title": "Bicycle pedal"
+  },
+  {
+   "pn": "US11932351B2",
+   "title": "Conical bicycle cassette sprocket structure"
+  },
+  {
+   "pn": "US11939027B2",
+   "title": "Bicycle pedal"
+  },
+  {
+   "pn": "USD1023844S1",
+   "title": "Bicycle pedal"
+  },
+  {
+   "pn": "US12030586B2",
+   "title": "Seal for bicycle crank with differential chainring motion"
+  },
+  {
+   "pn": "US12233975B2",
+   "title": "Telescopic bicycle seatpost with adjustable height and fixed frame insertion"
+  },
+  {
+   "pn": "AU2026201658B1",
+   "title": "Improvements pedal pins and pedal pin capture arrangements for a bicycle pedal"
+  },
+  {
+   "pn": "US12643343B2",
+   "title": "Hub system, method and device with adjustable deadband"
+  }
+ ],
+ "events": [
+  {
+   "date": "2007-10-10",
+   "type": "filed",
+   "title": "Application filed by HIVE GLOBAL"
+  },
+  {
+   "date": "2007-10-10",
+   "type": "priority",
+   "title": "Priority to US11/973,873"
+  },
+  {
+   "date": "2008-08-23",
+   "type": "priority",
+   "title": "Priority to US12/229,610"
+  },
+  {
+   "date": "2009-04-16",
+   "type": "publication",
+   "title": "Publication of US20090095122A1"
+  },
+  {
+   "date": "2012-06-13",
+   "type": "reassignment",
+   "title": "Assigned to THE HIVE GLOBAL"
+  },
+  {
+   "date": "2015-04-14",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2015-04-14",
+   "type": "publication",
+   "title": "Publication of US9003921B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2028-08-20",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

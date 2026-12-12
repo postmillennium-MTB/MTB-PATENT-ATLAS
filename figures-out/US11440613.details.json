@@ -1,0 +1,191 @@
+{
+ "number": "US11440613",
+ "title": "Bicycle suspension",
+ "inventors": [
+  "Timothy Saul Lane"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Jon Yuk Chun Chan",
+  "Suspension Formulas, LLC",
+  "Sanchez Soler Francisco",
+  "Fantic Motor S P A",
+  "Matthias Blümel",
+  "Charles E Pierce",
+  "Miyata Industry Co., Ltd.",
+  "89908, Inc.",
+  "Maverick American Llc",
+  "Cyril Beaulieu",
+  "David Earle",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Darrell W. Voss",
+  "Samuel Hu",
+  "Cmh Plus Holdings Ltd.",
+  "Yeti Cycling, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Darrell W. Voss",
+  "William S Harley",
+  "Williams; Richard L.",
+  "Beyond Beryllium Fabrications",
+  "Xtension Sports Design Inc.",
+  "Decathlon Sa",
+  "一级工程有限责任公司",
+  "Charles E Pierce",
+  "89908, Inc.",
+  "Miyata Industry Co., Ltd.",
+  "Maverick American Llc",
+  "Cyril Beaulieu",
+  "David Earle",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Darrell W. Voss",
+  "Samuel Hu",
+  "Cmh Plus Holdings Ltd.",
+  "Darrell W. Voss",
+  "Yeti Cycling, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Jon Yuk Chun Chan"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US16/886,783",
+ "priority_date": "2019-05-29",
+ "filing_date": "2020-05-29",
+ "publication_date": "2022-09-13",
+ "grant_date": "2022-09-13",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2040-08-28",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A bicycle rear suspension in which a link extends between a front frame and a rear frame, and a shock absorber between a front frame and a rear frame is provided with a pivot connection and a fixed connection.",
+ "family": [
+  "EP4161823A1",
+  "EP4161823A4",
+  "US11440613B2",
+  "US20200377169A1",
+  "US20230032001A1",
+  "WO2021242564A1"
+ ],
+ "cites": [
+  {
+   "pn": "US723486A",
+   "title": "Bicycle."
+  },
+  {
+   "pn": "US5335929A",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US5509679A",
+   "title": "Rear suspension for bicycles"
+  },
+  {
+   "pn": "US6450521B1",
+   "title": "Suspension system for a vehicle"
+  },
+  {
+   "pn": "US20080217882A1",
+   "title": "Two-wheeled vehicle with rear suspension"
+  },
+  {
+   "pn": "US20100059965A1",
+   "title": "Bicycle suspension system employing highly predictable pedalling characteristics"
+  },
+  {
+   "pn": "US20100327556A1",
+   "title": "Bicycle assembly with rear shock"
+  },
+  {
+   "pn": "US20140015220A1",
+   "title": "Bicycle shock with extension arms"
+  },
+  {
+   "pn": "US20140265208A1",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "US20150054250A1",
+   "title": "One-piece connector for a shock-absorbing frame of a bicycle"
+  },
+  {
+   "pn": "US20180194428A1",
+   "title": "Rear suspension system for a bicycle"
+  },
+  {
+   "pn": "US20190039682A1",
+   "title": "Vehicle Suspension Linkage"
+  },
+  {
+   "pn": "US20190300096A1",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "US20200031426A1",
+   "title": "Vehicle"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "USD1093216S1",
+   "title": "Bicycle frame"
+  }
+ ],
+ "events": [
+  {
+   "date": "2020-05-29",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2020-05-29",
+   "type": "priority",
+   "title": "Priority to US16/886,783"
+  },
+  {
+   "date": "2020-12-03",
+   "type": "publication",
+   "title": "Publication of US20200377169A1"
+  },
+  {
+   "date": "2021-05-18",
+   "type": "priority",
+   "title": "Priority to PCT/US2021/032865"
+  },
+  {
+   "date": "2021-05-18",
+   "type": "priority",
+   "title": "Priority to EP21814105.9A"
+  },
+  {
+   "date": "2022-08-08",
+   "type": "priority",
+   "title": "Priority to US17/818,335"
+  },
+  {
+   "date": "2022-09-13",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2022-09-13",
+   "type": "publication",
+   "title": "Publication of US11440613B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2040-08-28",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

@@ -1,0 +1,383 @@
+{
+ "number": "US11975792",
+ "title": "Selecting different suspension tunes via a manually operated switch",
+ "inventors": [
+  "Everet Owen Ericksen",
+  "Andrew DIAO",
+  "Mike FRAGUGLIA",
+  "Evan Peterson",
+  "James T. Pickett"
+ ],
+ "assignee_original": [
+  "Fox Factory Inc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Motion Instruments Inc.",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "トヨタ自動車株式会社",
+  "Textron Inc.",
+  "Goodyear Aerospace Corporation",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Atsugi Motor Parts Company, Limited",
+  "Witte Don C",
+  "Nippondenso Co., Ltd.",
+  "The University Of Toledo",
+  "Mts Systems Corporation",
+  "K2 Bike Inc.",
+  "Active Control Experts, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Larry D. Miller",
+  "Fox Factory, Inc.",
+  "Cannondale Bicycle Corporation",
+  "Apple Inc.",
+  "Shimano, Inc.",
+  "Dt Swiss, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Msi Defense Solutions, Llc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Inventus Engineering Gmbh",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Ronald D. Shaw",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Continental Teves Ag & Co. Ohg",
+  "Dt Swiss Ag",
+  "Shimano Inc.",
+  "Polaris Industries Inc.",
+  "Bayerische Motoren Werke Aktiengesellschaft",
+  "Bayerische Motoren Werke Ag",
+  "Dt Swiss Ag",
+  "Detroit Electric Ev Ltd",
+  "Fox Factory, Inc.",
+  "Goodyear Aerospace Corporation",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Atsugi Motor Parts Company, Limited",
+  "Witte Don C",
+  "Nippondenso Co., Ltd.",
+  "The University Of Toledo",
+  "Mts Systems Corporation",
+  "K2 Bike Inc.",
+  "Active Control Experts, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Larry D. Miller",
+  "Fox Factory, Inc.",
+  "Cannondale Bicycle Corporation",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Apple Inc.",
+  "Shimano, Inc.",
+  "Fox Factory, Inc.",
+  "Dt Swiss, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Shimano, Inc.",
+  "Msi Defense Solutions, Llc",
+  "Shimano Inc.",
+  "Inventus Engineering Gmbh",
+  "Shimano Inc.",
+  "Shaw Ronald D",
+  "Ronald D. Shaw",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc."
+ ],
+ "assignee_current": [
+  "Fox Factory Inc"
+ ],
+ "application": "US17/103,483",
+ "priority_date": "2019-11-26",
+ "filing_date": "2020-11-24",
+ "publication_date": "2024-05-07",
+ "grant_date": "2024-05-07",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2042-09-26",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A system and method to select and implement a suspension tune is disclosed. The system includes a memory configured to store a plurality of suspension tunes. A suspension controller configured to implement one of the plurality of suspension tunes for at least one suspension component of a vehicle. A manually operated switch to receive a user input, the manually operated switch configured to navigate between the plurality of suspension tunes, and, based on the user input, designate a different one of the plurality of suspension tunes to be implemented by the suspension controller.",
+ "family": [
+  "EP3828016A1",
+  "EP3828016B1",
+  "EP4717479A2",
+  "EP4717479A3",
+  "US11975792B2",
+  "US12447789B1",
+  "US20210155313A1",
+  "US20250326266A1",
+  "US20260008312A1"
+ ],
+ "cites": [
+  {
+   "pn": "US3986118A",
+   "title": "Simplified wheel speed transducer"
+  },
+  {
+   "pn": "US4773671A",
+   "title": "Method of controlling damping force of damper"
+  },
+  {
+   "pn": "US4984819A",
+   "title": "Automotive suspension system and shock absorber therefor"
+  },
+  {
+   "pn": "US5027303A",
+   "title": "Measuring apparatus for pedal-crank assembly"
+  },
+  {
+   "pn": "US5105918A",
+   "title": "Detection of damping force for shock absorber control"
+  },
+  {
+   "pn": "US5390949A",
+   "title": "Active suspension systems and components using piezoelectric sensing and actuation devices"
+  },
+  {
+   "pn": "US5952823A",
+   "title": "Magnetostrictive linear displacement transducer for a shock absorber"
+  },
+  {
+   "pn": "US6244398B1",
+   "title": "Shock absorber with variable bypass damping"
+  },
+  {
+   "pn": "US6427812B2",
+   "title": "Damper and valve"
+  },
+  {
+   "pn": "US6734376B2",
+   "title": "Electrical switch device for bicycle"
+  },
+  {
+   "pn": "US6863291B2",
+   "title": "Bicycle suspension"
+  },
+  {
+   "pn": "US6935157B2",
+   "title": "Anti-bob system for cycles"
+  },
+  {
+   "pn": "US7374028B2",
+   "title": "Damper with pressure-sensitive compression damping"
+  },
+  {
+   "pn": "US20100010709A1",
+   "title": "Bicycle distributed computing arrangement and method of operation"
+  },
+  {
+   "pn": "US20100198453A1",
+   "title": "Systems and Methods for Integrating a Portable Electronic Device with a Bicycle"
+  },
+  {
+   "pn": "US20100327542A1",
+   "title": "Apparatus for controlling a bicycle suspension element"
+  },
+  {
+   "pn": "US20120166044A1",
+   "title": "Suspension system for a bicycle and method of controlling a suspension system"
+  },
+  {
+   "pn": "US20120221203A1",
+   "title": "Bicycle suspension control apparatus"
+  },
+  {
+   "pn": "US20120253601A1",
+   "title": "Bicycle component control apparatus"
+  },
+  {
+   "pn": "US20130090195A1",
+   "title": "Apparatus for controlling multiple bicycle operating characteristics"
+  },
+  {
+   "pn": "US20130144489A1",
+   "title": "Methods and apparatus for suspension set up"
+  },
+  {
+   "pn": "US8627932B2",
+   "title": "Bypass for a suspension damper"
+  },
+  {
+   "pn": "US8655548B2",
+   "title": "Bicycle component control apparatus"
+  },
+  {
+   "pn": "US8781680B2",
+   "title": "Bicycle suspension control setting device"
+  },
+  {
+   "pn": "US8857580B2",
+   "title": "Remotely operated bypass for a suspension damper"
+  },
+  {
+   "pn": "US20140345411A1",
+   "title": "Bicycle component actuation apparatus"
+  },
+  {
+   "pn": "US9027937B2",
+   "title": "Electronically adjustable damper and system"
+  },
+  {
+   "pn": "US9033122B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US9239090B2",
+   "title": "Suspension damper with remotely-operable valve"
+  },
+  {
+   "pn": "US9284016B2",
+   "title": "Bicycle component control apparatus"
+  },
+  {
+   "pn": "DE102015107738A1",
+   "title": "Two- or three-wheeled component, two- or three-wheeler and method"
+  },
+  {
+   "pn": "US20160355226A1",
+   "title": "Seat post"
+  },
+  {
+   "pn": "US9650094B2",
+   "title": "Lever assembly for positive lock adjustable seatpost"
+  },
+  {
+   "pn": "US20190184782A1",
+   "title": "Off-road vehicle suspension monitoring and adjustment system"
+  },
+  {
+   "pn": "US10336148B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US10556638B2",
+   "title": "Electronic device and method for controlling electronic device"
+  },
+  {
+   "pn": "US10689059B2",
+   "title": "Control devices for operating bicycle components"
+  },
+  {
+   "pn": "US11459050B2",
+   "title": "Connected component platform"
+  },
+  {
+   "pn": "US11713093B2",
+   "title": "Smart device application with customizable tunes for active valve control"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20250153789A1",
+   "title": "Remote electronic shock adjuster"
+  },
+  {
+   "pn": "US12447789B1",
+   "title": "Selecting different suspension tunes via a manually operated switch"
+  }
+ ],
+ "events": [
+  {
+   "date": "2020-11-24",
+   "type": "priority",
+   "title": "Priority to US17/103,483"
+  },
+  {
+   "date": "2020-11-24",
+   "type": "filed",
+   "title": "Application filed by Fox Factory Inc"
+  },
+  {
+   "date": "2020-11-24",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INC."
+  },
+  {
+   "date": "2020-11-26",
+   "type": "priority",
+   "title": "Priority to EP26152380.7A"
+  },
+  {
+   "date": "2020-11-26",
+   "type": "priority",
+   "title": "Priority to EP20210102.8A"
+  },
+  {
+   "date": "2021-05-27",
+   "type": "publication",
+   "title": "Publication of US20210155313A1"
+  },
+  {
+   "date": "2022-04-05",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "2024-04-18",
+   "type": "priority",
+   "title": "Priority to US18/639,382"
+  },
+  {
+   "date": "2024-05-07",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2024-05-07",
+   "type": "publication",
+   "title": "Publication of US11975792B2"
+  },
+  {
+   "date": "2025-09-10",
+   "type": "priority",
+   "title": "Priority to US19/325,313"
+  },
+  {
+   "date": "2025-10-27",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2042-09-26",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

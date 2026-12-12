@@ -1,0 +1,32 @@
+{
+  "y": 2018,
+  "g": 2020,
+  "t": {
+    "en": "TODO Brand-first title (US10549803)",
+    "fr": "TODO"
+  },
+  "a": "Christopher Shipman, Brian Jordan, Kevin Wesling, Rafer Chambers, Jesse Jakomait / SRAM LLC",
+  "num": "10549803",
+  "cat": "TODO",
+  "st": "active",
+  "exp": 2038,
+  "b": [],
+  "who": [],
+  "conf": "v",
+  "hook": {
+    "en": "TODO",
+    "fr": "TODO"
+  },
+  "clever": {
+    "en": "TODO",
+    "fr": "TODO"
+  },
+  "s": {
+    "en": "TODO",
+    "fr": "TODO"
+  },
+  "w": {
+    "en": "TODO",
+    "fr": "TODO"
+  }
+}

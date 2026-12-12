@@ -1,0 +1,254 @@
+{
+ "number": "US10589819",
+ "title": "Bicycle operating device",
+ "inventors": [
+  "Yasuyuki KOMADA",
+  "Takuro JINBU",
+  "Tatsuya Matsushita"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Gustav Magenwirth Gmbh & Co. Kg",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Trickstuff Gmbh",
+  "Trickstuff Gmbh",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Decathlon",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "重庆科朗机动车制动器有限公司",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Gerald Nutland Burgess",
+  "Automotive Prod Co Ltd",
+  "Automotive Prod Co Ltd",
+  "Automotive Products, Plc",
+  "Automotive Products Plc",
+  "Spiegler Bremstechnik GmbH",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Formula S.R.L.",
+  "Shimano Kk",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Sram Corporation",
+  "Shimano Inc.",
+  "永克達工業股份有限公司",
+  "Gerald Nutland Burgess",
+  "Automotive Prod Co Ltd",
+  "Automotive Prod Co Ltd",
+  "Automotive Products, Plc",
+  "Automotive Products Plc",
+  "Spiegler Bremstechnik GmbH",
+  "Formula S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Shimano Kk",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Kk",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Gustav Magenwirth Gmbh & Co. Kg",
+  "Gustav Magenwirth Gmbh & Co.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Trickstuff Gmbh",
+  "Trickstuff Gmbh"
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US15/191,970",
+ "priority_date": "2015-09-30",
+ "filing_date": "2016-06-24",
+ "publication_date": "2020-03-17",
+ "grant_date": "2020-03-17",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2036-10-16",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A bicycle operating device comprises a base member, an operating member, and a hydraulic unit. The base member comprises a first end portion, a second end portion, and a gripping portion. The gripping portion is provided between the first end portion and the second end portion. The operating member is movably mounted to the base member from a rest position toward an operated position. The hydraulic unit is provided at one of the base member and the operating member. The hydraulic unit comprises a hydraulic cylinder and a piston. The hydraulic cylinder includes a cylinder bore. The piston is arranged in the cylinder bore. The piston is configured to be pulled from an initial position to an actuated position in response to a movement of the operating member from the rest position toward the operated position to supply a hydraulic pressure toward at least one bicycle component.",
+ "family": [
+  "CN106553739A",
+  "CN106553739B",
+  "DE102016118503A1",
+  "IT201600096854A1",
+  "TW201713549A",
+  "TWI688507B",
+  "US10589819B2",
+  "US20170088234A1"
+ ],
+ "cites": [
+  {
+   "pn": "GB800196A",
+   "title": "Fluid braking systems for vehicles"
+  },
+  {
+   "pn": "GB1536353A",
+   "title": "Hydraulic brake actuator"
+  },
+  {
+   "pn": "GB1590861A",
+   "title": "Hydraulic actuators"
+  },
+  {
+   "pn": "US5636518A",
+   "title": "Operating mechanism for a hydraulic master cyclinder"
+  },
+  {
+   "pn": "GB2321682B",
+   "title": "A braking system"
+  },
+  {
+   "pn": "EP1398259A2",
+   "title": "Operating lever"
+  },
+  {
+   "pn": "CN102101516A",
+   "title": "Bicycle Hydraulic Brake Actuator"
+  },
+  {
+   "pn": "US20140144275A1",
+   "title": "Bicycle control device"
+  },
+  {
+   "pn": "US8764125B2",
+   "title": "Hydraulic pump"
+  },
+  {
+   "pn": "TWM494742U",
+   "title": "Manual operating device"
+  },
+  {
+   "pn": "DE102015100784A1",
+   "title": "BIKE CONTROL DEVICE"
+  },
+  {
+   "pn": "US20160264213A1",
+   "title": "Bicycle Control Device"
+  },
+  {
+   "pn": "US9643682B2",
+   "title": "Hydraulic operating device"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20200354015A1",
+   "title": "Hydraulic master apparatus for a hydraulic brake or clutch of handlebar-guided vehicles and hydraulic brake of a handlebar-guided vehicle"
+  },
+  {
+   "pn": "US11401007B2",
+   "title": "Hydraulic device"
+  },
+  {
+   "pn": "EP4137397A1",
+   "title": "Control device for a bicycle"
+  },
+  {
+   "pn": "US20230257062A1",
+   "title": "Control device for a bicycle"
+  },
+  {
+   "pn": "US12698053B2",
+   "title": "Wheel component for an at least partially muscle-powered bicycle and method of manufacturing a brake arrangement"
+  },
+  {
+   "pn": "US12780347B2",
+   "title": "Hydraulic brake arrangement for an at least partially muscle-powered bicycle"
+  }
+ ],
+ "events": [
+  {
+   "date": "2016-06-24",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2016-06-24",
+   "type": "priority",
+   "title": "Priority to US15/191,970"
+  },
+  {
+   "date": "2016-06-24",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO INC."
+  },
+  {
+   "date": "2016-08-23",
+   "type": "priority",
+   "title": "Priority to TW105126909A"
+  },
+  {
+   "date": "2016-08-31",
+   "type": "priority",
+   "title": "Priority to CN201610773949.4A"
+  },
+  {
+   "date": "2016-09-27",
+   "type": "priority",
+   "title": "Priority to IT102016000096854A"
+  },
+  {
+   "date": "2016-09-29",
+   "type": "priority",
+   "title": "Priority to DE102016118503.5A"
+  },
+  {
+   "date": "2017-03-30",
+   "type": "publication",
+   "title": "Publication of US20170088234A1"
+  },
+  {
+   "date": "2020-03-17",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2020-03-17",
+   "type": "publication",
+   "title": "Publication of US10589819B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2036-10-16",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

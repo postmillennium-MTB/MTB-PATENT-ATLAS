@@ -1,0 +1,333 @@
+{
+ "number": "US10359106",
+ "title": "Bicycle sprocket and bicycle sprocket assembly",
+ "inventors": [
+  "Kenichi AKANISHI"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "D3 Innovation Inc.",
+  "MIRANDA & IRMAO, LDa",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Marcin GOLEC",
+  "Sram Deutschland Gmbh",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "日商島野股份有限公司",
+  "Maeda Industries, Ltd.",
+  "Gehl Company",
+  "Gehl Company",
+  "Tsubakimoto Chain Co.",
+  "Tsubakimoto Chain Co.",
+  "Tsubakimoto Chain Co.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Cloyes Gear And Products, Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Wolf Tooth Components, LLC",
+  "Eko Sport, Inc.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Fichtel & Sachs Ag",
+  "Campagnolo S.R.L.",
+  "株式会社椿本チエイン",
+  "Wick Werks, LLC",
+  "Borgwarner Inc.",
+  "Shimano Inc.",
+  "Maeda Industries, Ltd.",
+  "Gehl Company",
+  "Gehl Company",
+  "Tsubakimoto Chain Co.",
+  "Tsubakimoto Chain Co.",
+  "Cloyes Gear And Products, Inc.",
+  "Tsubakimoto Chain Co.",
+  "Tsubakimoto Chain Co.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Wolf Tooth Components, LLC",
+  "Eko Sport, Inc.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "MIRANDA & IRMAO, LDa",
+  "MIRANDA & IRMAO, LDa",
+  "MIRANDA & IRMAO, LDa",
+  "MIRANDA & IRMAO, LDa",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Sram Deutschland Gmbh",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Marcin GOLEC"
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US15/192,028",
+ "priority_date": "2016-06-24",
+ "filing_date": "2016-06-24",
+ "publication_date": "2019-07-23",
+ "grant_date": "2019-07-23",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2036-06-24",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle sprocket comprises a sprocket body and a plurality of chain-driving teeth. The plurality of chain-driving teeth comprises a first tooth and a second tooth. The first tooth has a first radial length radially defined from a reference line to a first radially outermost end. The second tooth has a second radial length radially defined from the reference line to a second radially outermost end. The second radial length is in a range of 1.5 mm to 2.9 mm. A shortest distance is defined between the downstream circumferential surface and a first intersection point of the circumferential center plane and an additional reference line. The shortest distance is equal to or larger than 2.0 mm. The additional reference line is defined at a reference position radially outward spaced apart from the reference line by 1.5 mm.",
+ "family": [
+  "CN107539417A",
+  "CN107539417B",
+  "DE102017005440A1",
+  "DE102017005440B4",
+  "TW201800686A",
+  "TWI697636B",
+  "US10359106B2",
+  "US20170370460A1"
+ ],
+ "cites": [
+  {
+   "pn": "US586991A",
+   "title": "Drive-gear"
+  },
+  {
+   "pn": "US3956943A",
+   "title": "Bicycle sprocket wheel"
+  },
+  {
+   "pn": "US3969947A",
+   "title": "Tapered tooth sprocket"
+  },
+  {
+   "pn": "US4174642A",
+   "title": "Chain drive including sprocket having alternate wide and narrow teeth"
+  },
+  {
+   "pn": "US20070054768A1",
+   "title": "Sintered sprocket with protrusions"
+  },
+  {
+   "pn": "US20070087878A1",
+   "title": "Standard sprocket for chain"
+  },
+  {
+   "pn": "US20130109519A1",
+   "title": "Sprocket and Chain Transmission"
+  },
+  {
+   "pn": "US20130139642A1",
+   "title": "Chainring"
+  },
+  {
+   "pn": "US20130184110A1",
+   "title": "Chainring"
+  },
+  {
+   "pn": "US8641565B2",
+   "title": "Inverted tooth chain sprocket with frequency modulated meshing"
+  },
+  {
+   "pn": "US20140338494A1",
+   "title": "Bicycle sprocket and bicycle crank assembly"
+  },
+  {
+   "pn": "US20140364259A1",
+   "title": "Chainring"
+  },
+  {
+   "pn": "US20150198231A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20150203173A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20150226306A1",
+   "title": "Sprocket"
+  },
+  {
+   "pn": "US20150239528A1",
+   "title": "Alternating tooth chain ring"
+  },
+  {
+   "pn": "US20150291255A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "CN105083461A",
+   "title": "bicycle sprocket"
+  },
+  {
+   "pn": "US9540070B2",
+   "title": "Bicycle sprocket and bicycle crank assembly"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20180170480A1",
+   "title": "Multi-sprocket assembly for a bicycle"
+  },
+  {
+   "pn": "US20190017586A1",
+   "title": "Bicycle sprocket assembly"
+  },
+  {
+   "pn": "US20190277386A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US10800482B2",
+   "title": "Bicycle crank arm and insert therefore"
+  },
+  {
+   "pn": "US11009112B2",
+   "title": "Bicycle front sprocket"
+  },
+  {
+   "pn": "US11014628B2",
+   "title": "Cinch direct mount 2X ring system"
+  },
+  {
+   "pn": "US11300192B2",
+   "title": "Chainring for a bicycle"
+  },
+  {
+   "pn": "US11339865B2",
+   "title": "Narrow—wide teeth chainring"
+  },
+  {
+   "pn": "US11359709B2",
+   "title": "Chainring"
+  },
+  {
+   "pn": "US11680633B2",
+   "title": "Chainring"
+  },
+  {
+   "pn": "US11718368B1",
+   "title": "Bicycle chainring and a bicycle comprising the bicycle chainring"
+  },
+  {
+   "pn": "US11767078B2",
+   "title": "Drive arrangement for a bicycle"
+  },
+  {
+   "pn": "US12145691B2",
+   "title": "Crank impact and wear protection article"
+  },
+  {
+   "pn": "US12227262B2",
+   "title": "Mid-sprocket assembly"
+  }
+ ],
+ "events": [
+  {
+   "date": "2016-06-24",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2016-06-24",
+   "type": "priority",
+   "title": "Priority to US15/192,028"
+  },
+  {
+   "date": "2016-06-24",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO INC."
+  },
+  {
+   "date": "2017-06-09",
+   "type": "priority",
+   "title": "Priority to DE102017005440.1A"
+  },
+  {
+   "date": "2017-06-16",
+   "type": "priority",
+   "title": "Priority to CN201710454787.2A"
+  },
+  {
+   "date": "2017-06-23",
+   "type": "priority",
+   "title": "Priority to TW106120985A"
+  },
+  {
+   "date": "2017-12-28",
+   "type": "publication",
+   "title": "Publication of US20170370460A1"
+  },
+  {
+   "date": "2019-07-23",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2019-07-23",
+   "type": "publication",
+   "title": "Publication of US10359106B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2036-06-24",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}

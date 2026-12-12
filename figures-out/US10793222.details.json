@@ -1,0 +1,626 @@
+{
+ "number": "US10793222",
+ "title": "Bicycle derailleur having upper and lower alignment assemblies",
+ "inventors": [
+  "Jonathan K. Harris"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Tektro Technology Corporation",
+  "Sram Deutschland Gmbh",
+  "Campagnolo S.R.L.",
+  "Tien Hsin Industries Co., Ltd",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "The Cycle Group",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Hazem Nihad Hamed",
+  "Sram, Llc",
+  "Sram Deutschland Gmbh",
+  "Campagnolo S.R.L.",
+  "Sram Deutschland Gmbh",
+  "彥豪金屬工業股份有限公司",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Milton Morse",
+  "Jack Myles",
+  "Darby Jack B",
+  "Sram Corporation",
+  "Sram Corporation",
+  "Carmichael George H",
+  "Bebop Incorporated",
+  "Shimano, Inc.",
+  "Sram Corporation",
+  "Sram Corporation",
+  "Shimano, Inc.",
+  "Gustav Magenwirth Gmbh & Co.",
+  "Shimano Inc.",
+  "Jung-Te Lin",
+  "Frederic Francis Grant",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Ferrero S.P.A.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano (Singapore) Pte, Ltd.",
+  "Shimano (Singapore ) Pte., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano (Singapore) Pte. Ltd.",
+  "Shimano Inc.",
+  "Zike Llc.",
+  "Shimano Inc.",
+  "Zike, Llc",
+  "Chang Hui Lin",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Paha Designs, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Donchenko Iurii Viktorovych",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "刘春生",
+  "刘春生",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Rotor Componentes Tecnológicos S.L.",
+  "Sram Deutschland Gmbh",
+  "Wick Werks, LLC",
+  "Shimano Inc.",
+  "Milton Morse",
+  "Jack Myles",
+  "Darby Jack B",
+  "Sram Corp",
+  "Sram Corporation",
+  "Sram Corporation",
+  "Carmichael George H",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Bebop Incorporated",
+  "Sram Corp",
+  "Sram Corporation",
+  "Sram Corporation",
+  "Gustav Magenwirth Gmbh & Co.",
+  "Shimano Inc.",
+  "Frederic Francis Grant",
+  "Ferrero S.P.A.",
+  "Shimano Inc.",
+  "Jung-Te Lin",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano (Singapore) Pte, Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano (Singapore ) Pte., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano (Singapore) Pte. Ltd.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Zike Llc.",
+  "Zike, Llc",
+  "Paha Designs, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Rotor Componentes Tecnológicos S.L.",
+  "Chang Hui Lin",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Donchenko Iurii Viktorovych",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "刘春生",
+  "刘春生",
+  "Sram Deutschland Gmbh",
+  "Wick Werks, LLC",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Tektro Technology Corporation",
+  "Sram Deutschland Gmbh",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Tien Hsin Industries Co., Ltd",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "The Cycle Group",
+  "The Cycle Group",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Hazem Nihad Hamed",
+  "Hazem Nihad Hamed",
+  "彥豪金屬工業股份有限公司",
+  "Shimano Inc."
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US15/464,486",
+ "priority_date": "2017-03-21",
+ "filing_date": "2017-03-21",
+ "publication_date": "2020-10-06",
+ "grant_date": "2020-10-06",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2037-12-30",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A rear derailleur is provided for a bicycle. The rear derailleur has an upper alignment assembly and a lower alignment assembly pivotally connected via a linkage assembly. The upper alignment assembly is pivotally attached to the bicycle along a b-knuckle mounting axis, and the upper alignment assembly includes a motor assembly to pivot the upper alignment assembly along an upper rotatable axis that is generally perpendicular to the b-knuckle mounting axis. The lower alignment assembly is pivotally attached to a pulley assembly along a p-knuckle mounting axis, and the lower alignment assembly includes a motor assembly to pivot the lower alignment assembly along a lower rotatable axis that is generally perpendicular to the p-knuckle mounting axis.",
+ "family": [
+  "US10793222B1"
+ ],
+ "cites": [
+  {
+   "pn": "US3583249A",
+   "title": "Chain shifting means for derailleur speed changing devices"
+  },
+  {
+   "pn": "US4201095A",
+   "title": "Semi-automatic gearshift for dual derailleur bicycle"
+  },
+  {
+   "pn": "US4412828A",
+   "title": "Control means for shifting gears on dual shift bicycles"
+  },
+  {
+   "pn": "US4900291A",
+   "title": "Bicycle gear shifting method and apparatus"
+  },
+  {
+   "pn": "US4938733A",
+   "title": "Bicycle gear shifting method and apparatus"
+  },
+  {
+   "pn": "US5350339A",
+   "title": "Derailleur pulley for use with bicycle derailleur systems"
+  },
+  {
+   "pn": "US5466194A",
+   "title": "Jockey wheel assembly"
+  },
+  {
+   "pn": "US5518456A",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US5533937A",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US5620383A",
+   "title": "Bicycle derailleur and actuating system"
+  },
+  {
+   "pn": "US5624335A",
+   "title": "Rear derailleur for a bicycle"
+  },
+  {
+   "pn": "US5803848A",
+   "title": "Gear change system"
+  },
+  {
+   "pn": "US5836844A",
+   "title": "Rear derailleur for a bicycle"
+  },
+  {
+   "pn": "US6352131B1",
+   "title": "Bicycle's power train"
+  },
+  {
+   "pn": "US6354980B1",
+   "title": "Automatic transmission systems for humanly powered vehicles"
+  },
+  {
+   "pn": "US6394921B1",
+   "title": "Cage plate adjusting mechanism for a bicycle rear derailleur"
+  },
+  {
+   "pn": "US20030092519A1",
+   "title": "Motorized bicycle actuator assembly"
+  },
+  {
+   "pn": "US6648686B2",
+   "title": "Electrical connector"
+  },
+  {
+   "pn": "US6714849B1",
+   "title": "System and a method for the control of variable-ratio transmissions"
+  },
+  {
+   "pn": "US6767308B2",
+   "title": "Method of controlling bicycle assembly"
+  },
+  {
+   "pn": "US6902504B2",
+   "title": "Cage plate adjusting mechanism for a bicycle rear derailleur"
+  },
+  {
+   "pn": "US20050192138A1",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US20050215368A1",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US6979009B2",
+   "title": "Motorized bicycle derailleur assembly"
+  },
+  {
+   "pn": "US7013751B2",
+   "title": "Bicycle shift control device"
+  },
+  {
+   "pn": "US20060172840A1",
+   "title": "Bicycle sprocket assembly"
+  },
+  {
+   "pn": "US20060189422A1",
+   "title": "Bicycle derailleur motor unit assembly"
+  },
+  {
+   "pn": "US7152498B2",
+   "title": "Bicycle control cable fixing device"
+  },
+  {
+   "pn": "US20070173360A1",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US20070207885A1",
+   "title": "Electronic derailleur control system"
+  },
+  {
+   "pn": "US7306531B2",
+   "title": "Electric bicycle derailleur"
+  },
+  {
+   "pn": "US20080026891A1",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US20080026890A1",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US7341532B2",
+   "title": "Electric derailleur motor unit"
+  },
+  {
+   "pn": "US20080188336A1",
+   "title": "Bicycle sprocket apparatus with a chain support structure"
+  },
+  {
+   "pn": "US7442136B2",
+   "title": "Motorized bicycle derailleur assembly"
+  },
+  {
+   "pn": "US7585237B2",
+   "title": "Bicycle component with axle fixing structure"
+  },
+  {
+   "pn": "US20090275429A1",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US7614972B2",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US20100186538A1",
+   "title": "Bicycle control device"
+  },
+  {
+   "pn": "US7805268B2",
+   "title": "Bicycle component calibration device"
+  },
+  {
+   "pn": "US7824285B2",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US8025597B2",
+   "title": "Bicycle component position correcting device"
+  },
+  {
+   "pn": "US20120088618A1",
+   "title": "Derailleur"
+  },
+  {
+   "pn": "US8181553B2",
+   "title": "Position control mechanism for bicycle control device"
+  },
+  {
+   "pn": "US20130252772A1",
+   "title": "Derailleur"
+  },
+  {
+   "pn": "US20130281237A1",
+   "title": "Rear Derailleur"
+  },
+  {
+   "pn": "US20140070930A1",
+   "title": "Bicycle shift notification apparatus"
+  },
+  {
+   "pn": "US20140121047A1",
+   "title": "Electric derailleur motor unit and motorized derailleur"
+  },
+  {
+   "pn": "US20140148287A1",
+   "title": "Front derailleur"
+  },
+  {
+   "pn": "US20140155206A1",
+   "title": "Gear transmission and derailleur system"
+  },
+  {
+   "pn": "US20140162818A1",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US20140162817A1",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US20140213397A1",
+   "title": "Rear derailleur"
+  },
+  {
+   "pn": "US20140296009A1",
+   "title": "Rear derailleur"
+  },
+  {
+   "pn": "WO2014158120A1",
+   "title": "Stepped mechanical transmission"
+  },
+  {
+   "pn": "CN104097739A",
+   "title": "Bicycle derailleur adjusting apparatus"
+  },
+  {
+   "pn": "US8882122B2",
+   "title": "Bicycle gear changing apparatus"
+  },
+  {
+   "pn": "US20140371013A1",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "CN104260821A",
+   "title": "Back derailleur of bicycle"
+  },
+  {
+   "pn": "CN204279863U",
+   "title": "A kind of bicycle derailleur"
+  },
+  {
+   "pn": "US20150111675A1",
+   "title": "Electromechanical rear derailleur"
+  },
+  {
+   "pn": "US9150281B2",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US9216793B2",
+   "title": "Bicycle single-acted gear-shifting device and its unidirectional operator mechanism"
+  },
+  {
+   "pn": "DE202016001048U1",
+   "title": "Drive assembly for a bicycle rear sprocket assembly and Einstellhilfe for it"
+  },
+  {
+   "pn": "US20160288877A1",
+   "title": "Bicycle derailleur with automatic alignment, and methods for automatic derailleur alignment"
+  },
+  {
+   "pn": "US20180244345A1",
+   "title": "Bicycle rear derailleur"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20210070395A1",
+   "title": "Rear gearshift mechanism for coaxial installation"
+  },
+  {
+   "pn": "US10981626B2",
+   "title": "Drive arrangement for a bicycle"
+  },
+  {
+   "pn": "US20210188396A1",
+   "title": "Bicycle rear derailleur and frame connection"
+  },
+  {
+   "pn": "US11230349B2",
+   "title": "Derailleur assembly"
+  },
+  {
+   "pn": "US11230350B2",
+   "title": "Derailleur hanger"
+  },
+  {
+   "pn": "US11433972B2",
+   "title": "Bicycle gearshift with high-precision control and method for carrying out gearshifting in a bicycle gearshift"
+  },
+  {
+   "pn": "US11472509B2",
+   "title": "Rear deraileur of bicycle"
+  },
+  {
+   "pn": "US20220355899A1",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US11498643B2",
+   "title": "Bicycle electric derailleur"
+  },
+  {
+   "pn": "US11572134B2",
+   "title": "cycle derailleur with setting indicator"
+  },
+  {
+   "pn": "WO2023086115A1",
+   "title": "Rear derailleur with one-piece chain cage"
+  },
+  {
+   "pn": "US20230166813A1",
+   "title": "Bracket apparatus and bracket assembly"
+  },
+  {
+   "pn": "US20230182860A1",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US11731732B2",
+   "title": "Rear derailleur"
+  },
+  {
+   "pn": "US20230278666A1",
+   "title": "Rear Derailleur Electrical Actuator"
+  },
+  {
+   "pn": "US20230312054A1",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US11866127B2",
+   "title": "Electromechanical rear derailleur for coaxial mounting"
+  },
+  {
+   "pn": "US11919594B2",
+   "title": "Bicycle equipment provided with an electric power supply unit"
+  },
+  {
+   "pn": "US20240092457A1",
+   "title": "Electromechanical rear derailleur for coaxial mounting"
+  },
+  {
+   "pn": "TWI866722B",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US12296911B2",
+   "title": "Bicycle electronic equipment"
+  },
+  {
+   "pn": "US12304593B2",
+   "title": "Derailleur for human-powered vehicle"
+  },
+  {
+   "pn": "US12545363B2",
+   "title": "Bicycle component"
+  }
+ ],
+ "events": [
+  {
+   "date": "2017-03-21",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2017-03-21",
+   "type": "priority",
+   "title": "Priority to US15/464,486"
+  },
+  {
+   "date": "2020-10-06",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2020-10-06",
+   "type": "publication",
+   "title": "Publication of US10793222B1"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  },
+  {
+   "date": "2037-12-30",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

@@ -1,0 +1,485 @@
+{
+ "number": "US10549803",
+ "title": "Seat post assembly",
+ "inventors": [
+  "Christopher Shipman",
+  "Brian Jordan",
+  "Kevin Wesling",
+  "Rafer Chambers",
+  "Jesse Jakomait"
+ ],
+ "assignee_original": [
+  "SRAM LLC",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "Sram, Llc",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "H. Rottländer & A.Seuthe GbR (vertretungsberechtiger Gesellschafter Hendrik Rottländer, Langenberger",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "J.D Components Co., Ltd.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "有限会社藤原ホイル",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "久鼎金属实业股份有限公司",
+  "立盟金屬股份有限公司",
+  "凱薩克科技股份有限公司",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Thomas F Lewis",
+  "Electro Hydraulics Ltd",
+  "Stabilus Ind Handels Gmbh",
+  "Reinhard Hornlein K G",
+  "Suspa Federungstech",
+  "Suspa Federungstech",
+  "Robert Bosch G.M.B.H.",
+  "Stabilus Gmbh",
+  "Stabilus Gmbh",
+  "Licentia Patent-Verwaltungs-Gmbh, 6000 Frankfurt",
+  "Stabilus Gmbh",
+  "Jidosha Kiki Co., Ltd.",
+  "Linval Rodney",
+  "Petroleo Brasileiro S.A.",
+  "Stabilus Gmbh",
+  "Mannesmann Sachs AG",
+  "Suspa Compart Gmbh",
+  "Suspa Holding Gmbh",
+  "Suspa Holding Gmbh",
+  "Suspa Gmbh",
+  "Durashox Technology Co., Ltd.",
+  "Eaton Corporation",
+  "Kind Shock Hi Tech Co Ltd",
+  "Nine Point Eight Inc.",
+  "Taiwan Hodaka Industrial Co., Ltd.",
+  "久鼎金属实业股份有限公司",
+  "聚伸企業有限公司",
+  "羯奇有限公司",
+  "羯奇有限公司",
+  "Cranking Solutions Co Ltd",
+  "Sram, Llc.",
+  "TH. RODE in Düddingen, Grofsherzogthum Luxemburg",
+  "Arces Srl",
+  "株式会社昭和製作所",
+  "郑卫中",
+  "Honda Motor Co Ltd",
+  "Ilan Silberstein",
+  "Charles Curnutt",
+  "Ralph Roper",
+  "Lord Corporation",
+  "Chen Bo Yi",
+  "Dld Internat",
+  "Ralph Roper",
+  "Andreas Felsl",
+  "Yevgeny Antonovsky",
+  "Spinner Industry Co., Ltd.",
+  "Sram, Llc",
+  "Fox Factory, Incorporated",
+  "カヤバ工業株式会社",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "大行实业股份有限公司",
+  "カヤバ工業株式会社",
+  "Fox Factory, Inc.",
+  "Trek Bicycle Corp.",
+  "Ｋｙｂ株式会社",
+  "Fox Factory, Inc.",
+  "Compagnie Plastic Omnium",
+  "郑汉水",
+  "Lisega SE",
+  "Nine Point Eight Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "久鼎金属实业股份有限公司",
+  "Fox Factory, Inc. (Scotts V)",
+  "东莞元渝机械有限公司",
+  "Shimano Inc.",
+  "Taiwan Hodaka Industrial Co., Ltd.",
+  "Eko Sport, Inc.",
+  "Shimano Inc.",
+  "Stabilus Ind Handels Gmbh",
+  "Electro Hydraulics Ltd",
+  "Thomas F Lewis",
+  "Reinhard Hornlein K G",
+  "Reinhard Hoernlein Kg Holz Und",
+  "Robert Bosch G.M.B.H.",
+  "Suspa Federungstech",
+  "Suspa Federungstech",
+  "Stabilus Gmbh",
+  "Stabilus Gmbh",
+  "Licentia Patent-Verwaltungs-Gmbh, 6000 Frankfurt",
+  "Stabilus Gmbh",
+  "Jidosha Kiki Co., Ltd.",
+  "Stabilus Gmbh",
+  "Petroleo Brasileiro S.A.",
+  "Linval Rodney",
+  "Mannesmann Sachs AG",
+  "Suspa Compart Gmbh",
+  "Suspa Holding Gmbh",
+  "Suspa Holding Gmbh",
+  "Eaton Corporation",
+  "Suspa Gmbh",
+  "Durashox Technology Co., Ltd.",
+  "Durashox Technology Co., Ltd.",
+  "Kind Shock Hi Tech Co Ltd",
+  "Nine Point Eight Inc.",
+  "Taiwan Hodaka Industrial Co., Ltd.",
+  "久鼎金属实业股份有限公司",
+  "羯奇有限公司",
+  "羯奇有限公司",
+  "聚伸企業有限公司",
+  "Sram, Llc.",
+  "Cranking Solutions Co Ltd",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "H. Rottländer & A.Seuthe GbR (vertretungsberechtiger Gesellschafter Hendrik Rottländer, Langenberger",
+  "H. Rottländer & A. Seuthe GbR (vertretungsberechtiger Gesellschafter Hendrik Rottländer, Langenberger",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "J.D Components Co., Ltd."
+ ],
+ "assignee_current": [
+  "SRAM LLC"
+ ],
+ "application": "US16/017,277",
+ "priority_date": "2017-06-30",
+ "filing_date": "2018-06-25",
+ "publication_date": "2020-02-04",
+ "grant_date": "2020-02-04",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2038-07-31",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A fluid device for a bicycle may be provided to vent fluid from a hydraulic chamber of a seating component such as an adjustable seating assembly for a bicycle. The fluid device may be operable to vent a compressible fluid or a mixed combination flow of compressible and non-compressible fluids in a metered volume. The fluid device may recycle fluids preferentially.",
+ "family": [
+  "CN109466665A",
+  "CN109466665B",
+  "CN113184087A",
+  "CN113184087B",
+  "CN113212610A",
+  "CN113212610B",
+  "DE102018005179A1",
+  "EP3421344A1",
+  "EP3421344B1",
+  "TW201904802A",
+  "TW202112600A",
+  "TW202337753A",
+  "TWI713859B",
+  "TWI789646B",
+  "TWI846197B",
+  "US10549803B2",
+  "US11987312B2",
+  "US20190002051A1",
+  "US20200122799A1"
+ ],
+ "cites": [
+  {
+   "pn": "US3081788A",
+   "title": "Air bleeder valve for hydraulic systems"
+  },
+  {
+   "pn": "US3083000A",
+   "title": "Shock absorbers"
+  },
+  {
+   "pn": "GB951775A",
+   "title": "Hydraulic shock absorber with pneumatic pressure compensation"
+  },
+  {
+   "pn": "US3415159A",
+   "title": "Fluid-operated extendable and contractable arrangement"
+  },
+  {
+   "pn": "DE2253269A1",
+   "title": "HYDROPNEUMATICALLY ACTING PISTON CYLINDER ARRANGEMENT"
+  },
+  {
+   "pn": "DE2408055A1",
+   "title": "Hydraulically operated length of height adjustable unit - where an inner cylinder acts as shut off and as actuator"
+  },
+  {
+   "pn": "US3948147A",
+   "title": "Hydraulic system with air-venting arrangement"
+  },
+  {
+   "pn": "US4245826A",
+   "title": "Resilient column of adjustable length"
+  },
+  {
+   "pn": "US4257582A",
+   "title": "Support column of adjustable length"
+  },
+  {
+   "pn": "DE3040481A1",
+   "title": "Foldable hair drying hood - has protective scarf covering user's neck, shoulders and chest, releasably coupled to hair drier hood"
+  },
+  {
+   "pn": "US4445671A",
+   "title": "Gas spring including hydraulic locking means"
+  },
+  {
+   "pn": "US4664451A",
+   "title": "Air bleeder for fluid system"
+  },
+  {
+   "pn": "WO1992001171A2",
+   "title": "Spring device"
+  },
+  {
+   "pn": "US5135366A",
+   "title": "Selective valve to pass fluids"
+  },
+  {
+   "pn": "US5332260A",
+   "title": "Telescopically length variable steering column arrangement"
+  },
+  {
+   "pn": "EP1054185A2",
+   "title": "Vibration damper"
+  },
+  {
+   "pn": "US20040061266A1",
+   "title": "Adjustable-length compression spring"
+  },
+  {
+   "pn": "DE102007003407B3",
+   "title": "damper"
+  },
+  {
+   "pn": "DE102007012838B3",
+   "title": "Gas spring e.g. for office seating, has stop piston positioned between valve unit and guide-piston"
+  },
+  {
+   "pn": "DE102010029180A1",
+   "title": "damper"
+  },
+  {
+   "pn": "US20120098175A1",
+   "title": "Bicycle seat post"
+  },
+  {
+   "pn": "US8333217B2",
+   "title": "Fault-tolerant bleed valve assembly"
+  },
+  {
+   "pn": "TWI385094B",
+   "title": "Adjustable bicycle seat tube oil circuit structure"
+  },
+  {
+   "pn": "US20140174286A1",
+   "title": "Telescopic position adjustment mechanism"
+  },
+  {
+   "pn": "US20150300382A1",
+   "title": "Bicycle Seat Post Height Adjustment Mechanism"
+  },
+  {
+   "pn": "CN205524616U",
+   "title": "Pneumatic oil pressure drop seat tube assembly of bicycle"
+  },
+  {
+   "pn": "TWM531424U",
+   "title": "Lifting device"
+  },
+  {
+   "pn": "TWM538106U",
+   "title": "Oil and gas mixing and resetting structure of gas oil pressure lifting device"
+  },
+  {
+   "pn": "TWM546161U",
+   "title": "Oil and gas mixing and resetting structure of gas oil pressure lifting device"
+  },
+  {
+   "pn": "TWM555818U",
+   "title": "Improved valve structure of adjustable seatpost of bike"
+  },
+  {
+   "pn": "EP3345817A1",
+   "title": "Adjustable seat post"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US10787215B1",
+   "title": "Dropper post assembly for a bicycle"
+  },
+  {
+   "pn": "US10974781B2",
+   "title": "Bicycle seat post travel adjustment assembly"
+  },
+  {
+   "pn": "US11364963B2",
+   "title": "Bicycle seat post travel adjustment assembly"
+  },
+  {
+   "pn": "US20230264771A1",
+   "title": "Seat post assembly with an adjustable stroke"
+  },
+  {
+   "pn": "US11767073B2",
+   "title": "Bicycle dropper seat post assembly with a locking spring cartridge"
+  },
+  {
+   "pn": "US11780520B1",
+   "title": "Bicycle dropper seat post assembly with a narrow gas spring cartridge"
+  },
+  {
+   "pn": "US20230349400A1",
+   "title": "Locking system"
+  },
+  {
+   "pn": "US11834121B2",
+   "title": "Bicycle dropper seat post assembly with a bottom mounted gas spring cartridge"
+  },
+  {
+   "pn": "US12024253B2",
+   "title": "Spring cartridge assembly with low oil level for bicycle dropper post"
+  },
+  {
+   "pn": "US12269547B2",
+   "title": "Seat post assembly with automatic power connector"
+  },
+  {
+   "pn": "US12291297B2",
+   "title": "Height adjustable seat posts for bicycles"
+  },
+  {
+   "pn": "US20250223000A1",
+   "title": "Dropper seatpost capable of adjusting maximum upward stroke"
+  },
+  {
+   "pn": "US12589818B2",
+   "title": "Rider-posture changing assembly for human-powered vehicle"
+  },
+  {
+   "pn": "US12703448B2",
+   "title": "Height adjustable seat posts for bicycles"
+  },
+  {
+   "pn": "US12815274B2",
+   "title": "Height adjustable seat posts for bicycles"
+  }
+ ],
+ "events": [
+  {
+   "date": "2018-06-25",
+   "type": "filed",
+   "title": "Application filed by SRAM LLC"
+  },
+  {
+   "date": "2018-06-25",
+   "type": "priority",
+   "title": "Priority to US16/017,277"
+  },
+  {
+   "date": "2018-06-28",
+   "type": "priority",
+   "title": "Priority to TW111147369A"
+  },
+  {
+   "date": "2018-06-28",
+   "type": "priority",
+   "title": "Priority to TW109140537A"
+  },
+  {
+   "date": "2018-06-28",
+   "type": "priority",
+   "title": "Priority to TW107122349A"
+  },
+  {
+   "date": "2018-06-29",
+   "type": "priority",
+   "title": "Priority to EP18180830.4A"
+  },
+  {
+   "date": "2018-06-29",
+   "type": "priority",
+   "title": "Priority to DE102018005179.0A"
+  },
+  {
+   "date": "2018-07-02",
+   "type": "priority",
+   "title": "Priority to CN201810705716.XA"
+  },
+  {
+   "date": "2018-07-02",
+   "type": "priority",
+   "title": "Priority to CN202110533333.0A"
+  },
+  {
+   "date": "2018-07-02",
+   "type": "priority",
+   "title": "Priority to CN202110534042.3A"
+  },
+  {
+   "date": "2018-08-28",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2019-01-03",
+   "type": "publication",
+   "title": "Publication of US20190002051A1"
+  },
+  {
+   "date": "2019-12-20",
+   "type": "priority",
+   "title": "Priority to US16/723,476"
+  },
+  {
+   "date": "2020-02-04",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2020-02-04",
+   "type": "publication",
+   "title": "Publication of US10549803B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2038-07-31",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}
