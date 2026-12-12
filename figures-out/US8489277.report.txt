@@ -1,0 +1,290 @@
+patent: US8489277
+source: https://patentimages.storage.googleapis.com/41/02/68/4a777b7ce14a84/US8489277.pdf
+pages: 17
+per-page extracted text length: {1: 3160, 2: 496, 3: 65, 4: 335, 5: 57, 6: 57, 7: 40, 8: 57, 9: 57, 10: 0, 11: 0, 12: 6779, 13: 8046, 14: 8094, 15: 8027, 16: 8058, 17: 2384}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+US008489277B2
+
+(12) United States Patent
+
+(10) Patent No.:
+
+Hara et al.
+
+(54) ELECTRONIC SUSPENSION CONTROL
+
+-- -
+
+(75) Inventors: Nobukatsu Hara, Osaka (JP); Satoshi
+(73) Assignee: Shimano Inc., Osaka (JP)
+
+(21) Appl. No.: 12/759,937
+
+5, 2004 Ichida et al.
+5, 2004 Kitamura
+
+6,835,069 B2
+
+12/2004 Kitamura et al.
+
+7,163,222 B2
+7,325,661 B2
+7.350,787 B2
+
+6,964,203 B2
+
+11/2005 C
+
+7,434,823 B2
+
+10/2008 Robinson
+
+O
+
+t
+
+1/2007 E. et al.
+2/2008 Chen
+4/2008 Voss
+
+US 2011/0257841 A1
+(51) Int. Cl
+C.
+
+2003/0020252 A1
+
+1/2003 Stanfield ................ 280/124.161
+
+2003/002O255 A1
+
+1/2003 Felslet al.
+
+2003/0132600 A1*
+
+Prior Publication Data
+
+Oct. 20, 2011
+
+7/2003 Miyoshi ........................ 280/276
+
+2005/0280244 A1
+
+12/2005 Watarai
+
+2006, OO64223 A1
+
+3/2006 Voss
+
+2007/0007743 A1
+2008. O116622 A1
+
+1/2007 Becker et al. ................. 280/276
+5, 2008 Fox
+
+(2006.01)
+
+(Continued)
+FOREIGN PATENT DOCUMENTS
+
+USPC ............................................. 701/37; 280/283
+
+(58) Field of Classification Search
+
+USPC 74,500 52s.3. 2.5
+
+5. fi.
+
+280/261,275,276, 279, 284, 286, 5.514,
+
+280/283, 282; 188/275,314, 322.13. 282.1
+See application file for complete search history.
+(56)
+
+3/2005 Miyoshi
+
+2003/0094784 A1* 5/2003 Miyoshi ........................ 280/284
+
+O
+
+B62K 25/04
+(52) U.S. Cl.
+
+6,734,376 B2
+6,741,045 B2
+
+2001/0030408 A1* 10/2001 Miyoshi ........................ 280/276
+
+Apr. 14, 2010
+
+(65)
+
+9/2003 Miyoshi
+9/2003 Miyoshi ........................ 280/283
+
+6,863,291 B2
+
+Subject to any disclaimer, the term of this
+patent is extended or adjusted under 35
+U.S.C. 154(b) by 477 days.
+
+(22) Filed:
+
+iyosni
+
+6,612,599 B2
+6,619,684 B2 *
+
+6,641,155 B2 * 1 1/2003 Stanfield ................ 280/124.159
+
+Kitamura, Nara (JP)
+
+1-1.
+
+Jul. 16, 2013
+
+52 E: 28 ME
+
+APPARATUS
+
+(*) Notice:
+
+US 8,489,277 B2
+
+(45) Date of Patent:
+
+References Cited
+
+DE
+
+19532 088 A1
+
+3, 1997
+
+EP
+
+1129.937 A2
+
+9, 2001
+
+Primary Examiner — Marthe Marc-Coleman
+(74) Attorney, Agent, or Firm — Global IP Counselors
+
+(57)
+ABSTRACT
+An electronic Suspension control apparatus is provided with a
+signal receiving section, a suspension lockout determination
+
+U.S. PATENT DOCUMENTS
+5,324,058 A
+6, 1994 Massaro
+
+10/1994 Gally
+
+section and a signal output section. The signal receiving sec
+tion selectively receives input signals. The Suspension lock
+out determination section determines a Suspension lockout
+state. The signal output section outputs a temporary lockout
+
+5,791.674. A
+
+8, 1998 DAluisio et al.
+
+release signal in response to the signal receiving section
+
+5,921,572 A
+
+7, 1999 Brad et al.
+
+receiving a suspension height adjustment signal as one of the
+
+E. A
+6,145.74 A
+
+3.38 S.s et al.
+1 1/2000 Bohn
+
+input signals while the Suspension lockout determination sec
+tion determines that a Suspension lockout state exists.
+
+6,244,398 B1
+
+6, 2001 Girvin et al.
+
+6,336,648 B1
+
+1/2002 Bohn
+
+5,354,085. A
+
+7 Claims, 9 Drawing Sheets
+
+8
+
+-12
+6
+
+88-
+
+50a
+
+50
+F-SUS CONTROUN
+
+2O
+
+t
+
+50b
+
+t
+
+-24
+
+LOCKOUT CONTROL CERCUIT
+---O
+
+78
+
+--
+
+F-SUSOCKOUT CONROLER
+
+f
+
+MOOR DRIVER
+
+86
+
+76
+
+C
+&
+
+13
+
+{
+
+--84
+
+O
+
+| 6
+
+26
+
+HEIGHT CONTROL CRCUIT
+
+F-SUS HEIGHT CONTROLER
+
+MOTORDRIVER
+
+--
+
+52
+
+52b
+
+90
+
+

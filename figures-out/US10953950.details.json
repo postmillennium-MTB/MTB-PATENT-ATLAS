@@ -1,0 +1,186 @@
+{
+ "number": "US10953950",
+ "title": "Bicycle electric device and bicycle wireless control system",
+ "inventors": [
+  "Atsushi Komatsu",
+  "Takafumi Nishino",
+  "Yuta Kurokawa"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "William Lurie",
+  "Sram, Llc",
+  "Sram, Llc",
+  "株式会社シマノ",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Advancing Technologies B.V.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Advancing Technologies B.V.",
+  "九号智能(常州)科技有限公司",
+  "北京致行慕远科技有限公司",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "天心工業股份有限公司",
+  "Shimano Inc.",
+  "彥豪金屬工業股份有限公司",
+  "株式会社シマノ",
+  "Sram, Llc",
+  "Campagnolo Srl",
+  "Campagnolo Srl",
+  "Campagnolo Srl",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Francesco Becocci",
+  "Shimano Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "William Lurie"
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US15/453,830",
+ "priority_date": "2017-03-08",
+ "filing_date": "2017-03-08",
+ "publication_date": "2021-03-23",
+ "grant_date": "2021-03-23",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2037-11-25",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A bicycle electric device comprises an electric actuator, a controller, and a switch. The electric actuator is configured to be operated in response to an operation of a bicycle electric operating device. The controller has a pairing mode in which the controller receives identification information of at least one electric telescopic apparatus. The switch is electrically connected to the controller to set the controller to the pairing mode based on a user input received by the switch.",
+ "family": [
+  "DE102018104181A1",
+  "TW201832988A",
+  "TWI733991B",
+  "US10953950B2",
+  "US20180257736A1"
+ ],
+ "cites": [
+  {
+   "pn": "US8550551B2",
+   "title": "Bicycle seat height adjustment method"
+  },
+  {
+   "pn": "US20140088828A1",
+   "title": "Bicycle suspension"
+  },
+  {
+   "pn": "US20140087901A1",
+   "title": "Rear derailleur"
+  },
+  {
+   "pn": "US8925933B2",
+   "title": "Methods and apparatus for suspension lock out and signal generation"
+  },
+  {
+   "pn": "US20160311499A1",
+   "title": "Bicycle wireless control system"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US12269547B2",
+   "title": "Seat post assembly with automatic power connector"
+  },
+  {
+   "pn": "US12291297B2",
+   "title": "Height adjustable seat posts for bicycles"
+  },
+  {
+   "pn": "US12703448B2",
+   "title": "Height adjustable seat posts for bicycles"
+  },
+  {
+   "pn": "US12746436B1",
+   "title": "Exercise equipment with personalized and automated adjustment of ergonomic features"
+  },
+  {
+   "pn": "US12815274B2",
+   "title": "Height adjustable seat posts for bicycles"
+  }
+ ],
+ "events": [
+  {
+   "date": "2017-03-08",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2017-03-08",
+   "type": "priority",
+   "title": "Priority to US15/453,830"
+  },
+  {
+   "date": "2017-03-29",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO INC."
+  },
+  {
+   "date": "2018-02-23",
+   "type": "priority",
+   "title": "Priority to DE102018104181.0A"
+  },
+  {
+   "date": "2018-03-02",
+   "type": "priority",
+   "title": "Priority to TW107106961A"
+  },
+  {
+   "date": "2018-09-13",
+   "type": "publication",
+   "title": "Publication of US20180257736A1"
+  },
+  {
+   "date": "2021-03-23",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2021-03-23",
+   "type": "publication",
+   "title": "Publication of US10953950B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2037-11-25",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

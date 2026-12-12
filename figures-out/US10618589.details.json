@@ -1,0 +1,251 @@
+{
+ "number": "US10618589",
+ "title": "Bicycle seatpost assembly",
+ "inventors": [
+  "Nobukatsu Hara",
+  "Hiroshi Matsuda"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "日商島野股份有限公司",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "懂捷智慧科技有限公司",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Shang-Hua Lai",
+  "Nine Point Eight Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Crank Brothers, Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Lupaan Gmbh",
+  "Specialized Bicycle Components, Inc.",
+  "Jung Yu Hsu",
+  "Durashox Technology Co Ltd",
+  "山东电子职业技术学院",
+  "J D Components Co Ltd",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Nine Point Eight Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Crank Brothers, Inc.",
+  "Lupaan Gmbh",
+  "Shang-Hua Lai",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "日商島野股份有限公司",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram, Llc"
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US15/851,688",
+ "priority_date": "2017-12-21",
+ "filing_date": "2017-12-21",
+ "publication_date": "2020-04-14",
+ "grant_date": "2020-04-14",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2037-12-21",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle seatpost assembly comprises an electric actuator and a seatpost controller. The electric actuator is to change a state of the bicycle seatpost assembly between a lock state where a total length of the bicycle seatpost assembly is invariable, and an adjustable state where the total length of the bicycle seatpost assembly is variable. The seatpost controller is configured to control the electric actuator to maintain the adjustable state during an adjustment period selectable from a plurality of predetermined adjustment periods.",
+ "family": [
+  "CN109969301A",
+  "CN109969301B",
+  "DE102018132296A1",
+  "TW201927618A",
+  "TWI823884B",
+  "US10618589B2",
+  "US20190193802A1"
+ ],
+ "cites": [
+  {
+   "pn": "US20130138302A1",
+   "title": "Bicycle seat position indicator"
+  },
+  {
+   "pn": "US20130221713A1",
+   "title": "Seat post"
+  },
+  {
+   "pn": "EP2657113A2",
+   "title": "Seat post"
+  },
+  {
+   "pn": "US9540063B1",
+   "title": "Bicycle actuation structure and bicycle seatpost assembly"
+  },
+  {
+   "pn": "US20170096186A1",
+   "title": "Height adjustment device for bicycle saddle"
+  },
+  {
+   "pn": "US20170274949A1",
+   "title": "Systems and methods for supporting telescoping elements"
+  },
+  {
+   "pn": "US20170341705A1",
+   "title": "Bicycle control device and bicycle control system"
+  },
+  {
+   "pn": "US20170341692A1",
+   "title": "Bicycle seatpost assembly"
+  },
+  {
+   "pn": "US20180001953A1",
+   "title": "Adjustable height seat post"
+  },
+  {
+   "pn": "US20180079462A1",
+   "title": "Bicycle Telescopic Apparatus"
+  },
+  {
+   "pn": "US20180186419A1",
+   "title": "Adjustable seatpost"
+  },
+  {
+   "pn": "US20180194418A1",
+   "title": "Bicycle seat post with adjustable height"
+  },
+  {
+   "pn": "US20180244330A1",
+   "title": "Bicycle telescopic apparatus"
+  },
+  {
+   "pn": "US20180257737A1",
+   "title": "Bicycle electric telescopic apparatus, bicycle power supply system, and bicycle electric component system"
+  },
+  {
+   "pn": "US20180274562A1",
+   "title": "Hydraulic bicycle component control device"
+  },
+  {
+   "pn": "US20180273123A1",
+   "title": "Positioning device having a telescoping element and a supporting element for seat posts"
+  },
+  {
+   "pn": "US20180334212A1",
+   "title": "Saddle adjustment system"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US12269547B2",
+   "title": "Seat post assembly with automatic power connector"
+  },
+  {
+   "pn": "US12291297B2",
+   "title": "Height adjustable seat posts for bicycles"
+  },
+  {
+   "pn": "US12589818B2",
+   "title": "Rider-posture changing assembly for human-powered vehicle"
+  },
+  {
+   "pn": "TWI924691B",
+   "title": "Operated component and communication system for human-powered vehicle"
+  },
+  {
+   "pn": "US12703448B2",
+   "title": "Height adjustable seat posts for bicycles"
+  },
+  {
+   "pn": "US12815274B2",
+   "title": "Height adjustable seat posts for bicycles"
+  }
+ ],
+ "events": [
+  {
+   "date": "2017-12-21",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2017-12-21",
+   "type": "priority",
+   "title": "Priority to US15/851,688"
+  },
+  {
+   "date": "2017-12-21",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO INC."
+  },
+  {
+   "date": "2018-12-14",
+   "type": "priority",
+   "title": "Priority to DE102018132296.8A"
+  },
+  {
+   "date": "2018-12-20",
+   "type": "priority",
+   "title": "Priority to TW107146120A"
+  },
+  {
+   "date": "2018-12-21",
+   "type": "priority",
+   "title": "Priority to CN201811570271.5A"
+  },
+  {
+   "date": "2019-06-27",
+   "type": "publication",
+   "title": "Publication of US20190193802A1"
+  },
+  {
+   "date": "2020-04-14",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2020-04-14",
+   "type": "publication",
+   "title": "Publication of US10618589B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2037-12-21",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}

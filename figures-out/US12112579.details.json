@@ -1,0 +1,394 @@
+{
+ "number": "US12112579",
+ "title": "Connected component platform",
+ "inventors": [
+  "Wesley E. Allinger",
+  "Paul W. STECHER"
+ ],
+ "assignee_original": [
+  "Fox Factory Inc",
+  "Fox Factory, Inc.",
+  "Indian Motorcycle International, LLC",
+  "Indian Motorcycle International, LLC",
+  "Motion Instruments Inc.",
+  "Third Eye Design, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "BOMAG GmbH",
+  "Fox Factory, Inc.",
+  "Zf Friedrichshafen Ag",
+  "Bayerische Motoren Werke Aktiengesellschaft",
+  "Goodyear Aerospace Corporation",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Atsugi Motor Parts Company, Limited",
+  "Witte Don C",
+  "Nippondenso Co., Ltd.",
+  "The University Of Toledo",
+  "Mts Systems Corporation",
+  "K2 Bike Inc.",
+  "Active Control Experts, Inc.",
+  "Shimano, Inc.",
+  "Larry D. Miller",
+  "Darrell Voss",
+  "Fox Factory, Inc.",
+  "Mario Galasso",
+  "Dt Swiss, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Civilized Cycles Incorporated",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "巨大機械工業股▲分▼有限公司",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Showa Corporation",
+  "Civilized Cycles Incorporated",
+  "Polaris Industries, Inc.",
+  "Indian Motorcycle International, LLC",
+  "Fallbrook Intellectual Property Company LLC",
+  "Sram, Llc",
+  "Arnott T&P Holding, Llc",
+  "株式会社シマノ",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Carla Marie Montez",
+  "Motion Instruments Inc.",
+  "VergeIQ, LLC",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Goodyear Aerospace Corporation",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Atsugi Motor Parts Company, Limited",
+  "Witte Don C",
+  "Nippondenso Co., Ltd.",
+  "The University Of Toledo",
+  "Mts Systems Corporation",
+  "K2 Bike Inc.",
+  "Active Control Experts, Inc.",
+  "Shimano, Inc.",
+  "Larry D. Miller",
+  "Fox Factory, Inc.",
+  "Darrell Voss",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Mario Galasso",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Dt Swiss, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Civilized Cycles Incorporated",
+  "Polaris Industries, Inc.",
+  "巨大機械工業股▲分▼有限公司",
+  "Civilized Cycles Incorporated",
+  "Civilized Cycles Incorporated",
+  "Civilized Cycles Incorporated",
+  "Civilized Cycles Incorporated",
+  "Showa Corporation",
+  "Indian Motorcycle International, LLC",
+  "Arnott T&P Holding, Llc",
+  "Sram, Llc",
+  "Fallbrook Intellectual Property Company LLC",
+  "Sram, Llc",
+  "Carla Marie Montez",
+  "株式会社シマノ",
+  "Motion Instruments Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "VergeIQ, LLC",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc."
+ ],
+ "assignee_current": [
+  "Fox Factory Inc"
+ ],
+ "application": "US17/011,228",
+ "priority_date": "2019-09-03",
+ "filing_date": "2020-09-03",
+ "publication_date": "2024-10-08",
+ "grant_date": "2024-10-08",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2041-12-22",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A connected component platform (CCP) is disclosed. The CCP receives user information and sensor derived data. The system also includes an overall data evaluator to access a performance database and use the user information in conjunction with information from the performance database to evaluate the received user information as a method to develop user guidance data in the area of suspension tuning and suspension maintenance recommendations. The system further includes a data evaluation results formator to receive the user guidance data from the overall data evaluator, format the user guidance data into a user accessible digital format, and output the user guidance data in the user accessible digital format.",
+ "family": [
+  "EP4025487A1",
+  "EP4025487A4",
+  "US12112579B2",
+  "US20210065467A1",
+  "US20250014393A1",
+  "US20260134721A1",
+  "WO2021046240A1"
+ ],
+ "cites": [
+  {
+   "pn": "US3986118A",
+   "title": "Simplified wheel speed transducer"
+  },
+  {
+   "pn": "US4773671A",
+   "title": "Method of controlling damping force of damper"
+  },
+  {
+   "pn": "US4984819A",
+   "title": "Automotive suspension system and shock absorber therefor"
+  },
+  {
+   "pn": "US5027303A",
+   "title": "Measuring apparatus for pedal-crank assembly"
+  },
+  {
+   "pn": "US5105918A",
+   "title": "Detection of damping force for shock absorber control"
+  },
+  {
+   "pn": "US5390949A",
+   "title": "Active suspension systems and components using piezoelectric sensing and actuation devices"
+  },
+  {
+   "pn": "US5952823A",
+   "title": "Magnetostrictive linear displacement transducer for a shock absorber"
+  },
+  {
+   "pn": "US6244398B1",
+   "title": "Shock absorber with variable bypass damping"
+  },
+  {
+   "pn": "US6427812B2",
+   "title": "Damper and valve"
+  },
+  {
+   "pn": "US6863291B2",
+   "title": "Bicycle suspension"
+  },
+  {
+   "pn": "US6935157B2",
+   "title": "Anti-bob system for cycles"
+  },
+  {
+   "pn": "US20060064223A1",
+   "title": "Vehicle systems and method"
+  },
+  {
+   "pn": "US7374028B2",
+   "title": "Damper with pressure-sensitive compression damping"
+  },
+  {
+   "pn": "US20110202236A1",
+   "title": "Methods and apparatus for suspension adjustment"
+  },
+  {
+   "pn": "US20120166044A1",
+   "title": "Suspension system for a bicycle and method of controlling a suspension system"
+  },
+  {
+   "pn": "US20120221202A1",
+   "title": "Bicycle suspension control apparatus"
+  },
+  {
+   "pn": "US20120221203A1",
+   "title": "Bicycle suspension control apparatus"
+  },
+  {
+   "pn": "EP2567839A2",
+   "title": "Methods and apparatus for suspension set up"
+  },
+  {
+   "pn": "US8627932B2",
+   "title": "Bypass for a suspension damper"
+  },
+  {
+   "pn": "US20140032042A1",
+   "title": "Straddle type vehicle"
+  },
+  {
+   "pn": "US8738212B1",
+   "title": "Versatile electric bicycle systems"
+  },
+  {
+   "pn": "US8857580B2",
+   "title": "Remotely operated bypass for a suspension damper"
+  },
+  {
+   "pn": "US8936139B2",
+   "title": "Methods and apparatus for suspension adjustment"
+  },
+  {
+   "pn": "JP2015093671A",
+   "title": "Automatic shock absorber system for bicycles"
+  },
+  {
+   "pn": "US9033122B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US9239090B2",
+   "title": "Suspension damper with remotely-operable valve"
+  },
+  {
+   "pn": "US20160288866A1",
+   "title": "Reaction force adjustment support device, method thereof and non-transitory computer readable medium"
+  },
+  {
+   "pn": "US20170106866A1",
+   "title": "Electric bicycle transmission systems, methods, and devices"
+  },
+  {
+   "pn": "US20170205246A1",
+   "title": "Recreational vehicle interactive telemetry, mapping, and trip planning system"
+  },
+  {
+   "pn": "US20170334500A1",
+   "title": "Display systems and methods for a recreational vehicle"
+  },
+  {
+   "pn": "EP3392128A1",
+   "title": "Components, systems and methods of bicycle-based network connectivity and methods for controlling a bicycle having network connectivity"
+  },
+  {
+   "pn": "US20180304952A1",
+   "title": "Bicycle suspension component and analysis device"
+  },
+  {
+   "pn": "US10189535B1",
+   "title": "Motorcycle display unit system and method"
+  },
+  {
+   "pn": "JP2019018587A",
+   "title": "Bicycle control device and bicycle suspension system including the same"
+  },
+  {
+   "pn": "US20210061405A1",
+   "title": "Smart device application with customizable tunes for active valve control"
+  },
+  {
+   "pn": "US20210065467A1",
+   "title": "Connected component platform"
+  },
+  {
+   "pn": "US20210197913A1",
+   "title": "Handlebar systems and method"
+  },
+  {
+   "pn": "US11117635B2",
+   "title": "System for balancing dampening forces on a suspension system"
+  },
+  {
+   "pn": "US20220083790A1",
+   "title": "Monitoring system"
+  },
+  {
+   "pn": "US20220266946A1",
+   "title": "Automatic control of a motor-assisted bicycle to achieve a desired ride objective of a rider"
+  },
+  {
+   "pn": "US11459050B2",
+   "title": "Connected component platform"
+  },
+  {
+   "pn": "EP4125068A1",
+   "title": "Connected component platform"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20250153789A1",
+   "title": "Remote electronic shock adjuster"
+  }
+ ],
+ "events": [
+  {
+   "date": "2020-09-03",
+   "type": "priority",
+   "title": "Priority to US17/011,228"
+  },
+  {
+   "date": "2020-09-03",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INC."
+  },
+  {
+   "date": "2020-09-03",
+   "type": "filed",
+   "title": "Application filed by Fox Factory Inc"
+  },
+  {
+   "date": "2021-03-04",
+   "type": "publication",
+   "title": "Publication of US20210065467A1"
+  },
+  {
+   "date": "2021-07-29",
+   "type": "priority",
+   "title": "Priority to US17/388,401"
+  },
+  {
+   "date": "2022-04-05",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "2022-09-22",
+   "type": "priority",
+   "title": "Priority to US17/950,624"
+  },
+  {
+   "date": "2024-09-23",
+   "type": "priority",
+   "title": "Priority to US18/893,791"
+  },
+  {
+   "date": "2024-10-08",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2024-10-08",
+   "type": "publication",
+   "title": "Publication of US12112579B2"
+  },
+  {
+   "date": "2025-10-27",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "2025-12-23",
+   "type": "priority",
+   "title": "Priority to US19/431,936"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2041-12-22",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

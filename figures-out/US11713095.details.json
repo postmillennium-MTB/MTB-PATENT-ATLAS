@@ -1,0 +1,314 @@
+{
+ "number": "US11713095",
+ "title": "Bicycle derailleur",
+ "inventors": [
+  "Christopher Shipman",
+  "Sage Hahn"
+ ],
+ "assignee_original": [
+  "SRAM LLC",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Sram, Llc",
+  "Ojmar Sa",
+  "Zwift, Inc.",
+  "珠海蓝图运动科技股份有限公司",
+  "Brian J Stuhlmuller",
+  "Stefan E Metzner",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Xinet Bike Engineering Srl",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Brandon Rodgers",
+  "Fox Factory, Inc.",
+  "彦豪金属工业股份有限公司",
+  "Shimano Inc.",
+  "日商島野股份有限公司",
+  "Villiger Soehne Ag",
+  "Anderson; Paul M.",
+  "Edco Engineering S.A.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Darrell Voss",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc",
+  "Shimano Inc.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Tektro Technology Corporation",
+  "Campagnolo Srl",
+  "Campagnolo Srl",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Hans-Peter Blatt",
+  "Shimano Inc.",
+  "Campagnolo Srl",
+  "Sram, Llc",
+  "Campagnolo Srl",
+  "Jonathan K. Harris",
+  "Th Industries Co., Ltd.",
+  "鄭仲瑞",
+  "Sram, Llc",
+  "Hazem Nihad Hamed",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "天心工業股份有限公司",
+  "天心工業股份有限公司",
+  "天心工業股份有限公司",
+  "Zuma Innovation S L",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo Srl",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "SRAM Deutschland GmbH",
+  "Shimano (Singapore) Pte. Ltd.",
+  "Campagnolo Srl",
+  "彥豪金屬工業股份有限公司",
+  "彥豪金屬工業股份有限公司",
+  "Brian J Stuhlmuller",
+  "Stefan E Metzner",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Xinet Bike Engineering Srl",
+  "Shimano Inc.",
+  "Brandon Rodgers",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "彦豪金属工业股份有限公司",
+  "日商島野股份有限公司",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Tien Hsin Industries Co., Ltd."
+ ],
+ "assignee_current": [
+  "SRAM LLC"
+ ],
+ "application": "US17/314,949",
+ "priority_date": "2021-05-07",
+ "filing_date": "2021-05-07",
+ "publication_date": "2023-08-01",
+ "grant_date": "2023-08-01",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2041-07-17",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A bicycle derailleur includes a base member mountable to a bicycle frame and a cage assembly moveably coupled to the base member. One or both of a motor and/or electrical generator system may be coupled to and moveable with the cage assembly. The motor is operable to move the cage assembly. The electrical generator system includes a generator and a generator drive system.",
+ "family": [
+  "CN115303406A",
+  "CN115303406B",
+  "CN118004324A",
+  "CN118004324B",
+  "DE102022111279A1",
+  "EP4086153A2",
+  "EP4086153A3",
+  "EP4086153B1",
+  "TW202243953A",
+  "TW202348491A",
+  "TW202430426A",
+  "TWI843089B",
+  "TWI882418B",
+  "US11713095B2",
+  "US12420890B2",
+  "US20220355900A1",
+  "US20230312054A1"
+ ],
+ "cites": [
+  {
+   "pn": "US3919891A",
+   "title": "Electrical gear changer for chain driven vehicle"
+  },
+  {
+   "pn": "DE4109006A1",
+   "title": "Chain driven bicycle dynamo - is connected to guide pinion with dynamo shaft and armature rotated by chain movement and rotation of guide, pinion to induce continuous current in stator windings"
+  },
+  {
+   "pn": "US5470277A",
+   "title": "Power operated gear change assembly for bicycles"
+  },
+  {
+   "pn": "US5480356A",
+   "title": "Speed change device for bicycles"
+  },
+  {
+   "pn": "EP2535257A1",
+   "title": "Rear derailleur and gear shift system"
+  },
+  {
+   "pn": "US20150111675A1",
+   "title": "Electromechanical rear derailleur"
+  },
+  {
+   "pn": "WO2015068125A1",
+   "title": "Self-powered gear shift device for bicycles"
+  },
+  {
+   "pn": "US20180354586A1",
+   "title": "Electric bicycle derailleur"
+  },
+  {
+   "pn": "US10220913B2",
+   "title": "Bicycle chain tensioner device"
+  },
+  {
+   "pn": "US20190100279A1",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US20190233054A1",
+   "title": "Damping Device Adapted for Integration within a Gearshifting System"
+  },
+  {
+   "pn": "US20200166089A1",
+   "title": "Suspension enhancing hub and rear derailleur assembly"
+  },
+  {
+   "pn": "CN210822628U",
+   "title": "Rear speed variator for bicycle"
+  },
+  {
+   "pn": "US20200269954A1",
+   "title": "Bicycle electric derailleur"
+  },
+  {
+   "pn": "TW202108439A",
+   "title": "Bicycle derailleur"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20220355899A1",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US20230227123A1",
+   "title": "Rear derailleur"
+  },
+  {
+   "pn": "US20250074544A1",
+   "title": "Bicycle motor unit and bicycle derailleur"
+  },
+  {
+   "pn": "US20250377027A1",
+   "title": "Suspension enhancing hub and rear derailleur assembly"
+  },
+  {
+   "pn": "US12617492B1",
+   "title": "Electronic derailleur"
+  }
+ ],
+ "events": [
+  {
+   "date": "2021-05-07",
+   "type": "filed",
+   "title": "Application filed by SRAM LLC"
+  },
+  {
+   "date": "2021-05-07",
+   "type": "priority",
+   "title": "Priority to US17/314,949"
+  },
+  {
+   "date": "2022-04-19",
+   "type": "priority",
+   "title": "Priority to TW113115114A"
+  },
+  {
+   "date": "2022-04-19",
+   "type": "priority",
+   "title": "Priority to TW111114868A"
+  },
+  {
+   "date": "2022-04-19",
+   "type": "priority",
+   "title": "Priority to TW112131705A"
+  },
+  {
+   "date": "2022-05-05",
+   "type": "priority",
+   "title": "Priority to CN202410341831.9A"
+  },
+  {
+   "date": "2022-05-05",
+   "type": "priority",
+   "title": "Priority to CN202210478949.7A"
+  },
+  {
+   "date": "2022-05-06",
+   "type": "priority",
+   "title": "Priority to EP22172003.0A"
+  },
+  {
+   "date": "2022-05-06",
+   "type": "priority",
+   "title": "Priority to DE102022111279.9A"
+  },
+  {
+   "date": "2022-07-18",
+   "type": "priority",
+   "title": "Priority to US17/867,127"
+  },
+  {
+   "date": "2022-11-10",
+   "type": "publication",
+   "title": "Publication of US20220355900A1"
+  },
+  {
+   "date": "2023-05-31",
+   "type": "priority",
+   "title": "Priority to US18/326,454"
+  },
+  {
+   "date": "2023-08-01",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2023-08-01",
+   "type": "publication",
+   "title": "Publication of US11713095B2"
+  },
+  {
+   "date": "2024-02-01",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2041-07-17",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

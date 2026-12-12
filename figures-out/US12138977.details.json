@@ -1,0 +1,285 @@
+{
+ "number": "US12138977",
+ "title": "Energy harvesting switch",
+ "inventors": [
+  "Robert Stanford",
+  "Nobuhiko Negishi"
+ ],
+ "assignee_original": [
+  "Fox Factory Inc",
+  "Icon Vehicle Dynamics Llc",
+  "Icon Vehicle Dynamics Llc",
+  "The Raymond Corporation",
+  "Eleszto Genetika, Inc.",
+  "Christopher Cox Creative",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Ford Global Technologies, Llc",
+  "Arctic Cat Inc.",
+  "GM Global Technology Operations LLC",
+  "公信電子股份有限公司",
+  "Ford Global Technologies, Llc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Volvo Car Corporation",
+  "Bae Systems Controls Inc.",
+  "Textron Inc.",
+  "Otto Engineering, Inc.",
+  "General Motors Corporation",
+  "Fujitsu Ten Limited",
+  "Lear Corporation",
+  "Daimlerchrysler Ag",
+  "Lear Corporation",
+  "Enocean Gmbh",
+  "John Marking",
+  "Apple Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Rockwell Automation Technologies, Inc.",
+  "Qualcomm Incorporated",
+  "Smarthud, Inc.",
+  "Fox Factory, Inc.",
+  "George Stantchev",
+  "Fox Factory, Inc.",
+  "Philips Lighting Holding B.V.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Harley-Davidson Motor Company Group, LLC",
+  "Fox Factory, Inc.",
+  "John Joseph Girard",
+  "Fox Factory, Inc.",
+  "DRiV Automotive Inc.",
+  "Otto Engineering, Inc.",
+  "Fujitsu Ten Limited",
+  "General Motors Corporation",
+  "Lear Corporation",
+  "Lear Corporation",
+  "Enocean Gmbh",
+  "Daimlerchrysler Ag",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "John Marking",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Rockwell Automation Technologies, Inc.",
+  "Apple Inc.",
+  "Philips Lighting Holding B.V.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "George Stantchev",
+  "Qualcomm Incorporated",
+  "Smarthud, Inc.",
+  "Harley-Davidson Motor Company Group, LLC",
+  "Fox Factory, Inc.",
+  "John Joseph Girard",
+  "DRiV Automotive Inc.",
+  "Icon Vehicle Dynamics Llc",
+  "Icon Vehicle Dynamics Llc",
+  "The Raymond Corporation"
+ ],
+ "assignee_current": [
+  "Fox Factory Inc"
+ ],
+ "application": "US17/531,394",
+ "priority_date": "2020-11-19",
+ "filing_date": "2021-11-19",
+ "publication_date": "2024-11-12",
+ "grant_date": "2024-11-12",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2042-11-02",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "An energy harvesting switch is disclosed. The energy harvesting switch includes a magnet, a coil, and a mechanical switch. The manipulation of the mechanical switch causes the magnet to move with respect to the coil and generate an amount of energy. The energy harvesting switch also includes a transmitter configured to use the generated amount of energy to transmit a signal to at least one component coupled with a vehicle, the signal configured to cause a change to at least one characteristic of the at least one component.",
+ "family": [
+  "US12138977B2",
+  "US20220242190A1"
+ ],
+ "cites": [
+  {
+   "pn": "US4929808A",
+   "title": "Electrical switch component and switches formed thereby"
+  },
+  {
+   "pn": "US5856710A",
+   "title": "Inductively coupled energy and communication apparatus"
+  },
+  {
+   "pn": "US6154635A",
+   "title": "Antenna driving device for transponder"
+  },
+  {
+   "pn": "US6700310B2",
+   "title": "Self-powered wireless switch"
+  },
+  {
+   "pn": "US20050115761A1",
+   "title": "Device for the wireless transmission of electrical signals from a vehicle steering wheel"
+  },
+  {
+   "pn": "US6933655B2",
+   "title": "Self-powered wireless switch"
+  },
+  {
+   "pn": "US7019241B2",
+   "title": "Energy-autonomous electromechanical wireless switch"
+  },
+  {
+   "pn": "US20110214956A1",
+   "title": "Remotely operated bypass for a suspension damper"
+  },
+  {
+   "pn": "US8177182B1",
+   "title": "Wireless remote control device for a portable media device"
+  },
+  {
+   "pn": "US8627932B2",
+   "title": "Bypass for a suspension damper"
+  },
+  {
+   "pn": "US8838335B2",
+   "title": "Methods and apparatus for suspension set up"
+  },
+  {
+   "pn": "US8892055B2",
+   "title": "Wireless user interface system performance monitoring"
+  },
+  {
+   "pn": "US20140370803A1",
+   "title": "Methods and apparatus for improving remote nfc device detection using a low power oscillator circuit"
+  },
+  {
+   "pn": "US20150054760A1",
+   "title": "Vehicle use portable heads-up display"
+  },
+  {
+   "pn": "US9033122B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US9159221B1",
+   "title": "Steering wheel with remote control capabilities"
+  },
+  {
+   "pn": "US9239090B2",
+   "title": "Suspension damper with remotely-operable valve"
+  },
+  {
+   "pn": "US9552937B2",
+   "title": "Electro-mechanical energy harvesting switch"
+  },
+  {
+   "pn": "US9623716B2",
+   "title": "Suspension with hydraulic preload adjust"
+  },
+  {
+   "pn": "US9682604B2",
+   "title": "Methods and apparatus for selective spring pre-load adjustment"
+  },
+  {
+   "pn": "US9797467B2",
+   "title": "Methods and apparatus for combined variable damping and variable spring rate suspension"
+  },
+  {
+   "pn": "US9813119B1",
+   "title": "Passive wireless accessory switch pack"
+  },
+  {
+   "pn": "US10036443B2",
+   "title": "Methods and apparatus for suspension adjustment"
+  },
+  {
+   "pn": "US20200080375A1",
+   "title": "Gate-Operated Kinetic Energy Switches"
+  },
+  {
+   "pn": "US10933710B2",
+   "title": "Modular electronic damping control"
+  },
+  {
+   "pn": "US20210070127A1",
+   "title": "Shock absorber"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "USD1089257S1",
+   "title": "Display screen with graphical user interface"
+  },
+  {
+   "pn": "USD1089253S1",
+   "title": "Display screen with graphical user interface"
+  },
+  {
+   "pn": "US12780632B2",
+   "title": "Remote control systems and methods for a material handling vehicle"
+  }
+ ],
+ "events": [
+  {
+   "date": "2021-11-19",
+   "type": "filed",
+   "title": "Application filed by Fox Factory Inc"
+  },
+  {
+   "date": "2021-11-19",
+   "type": "priority",
+   "title": "Priority to US17/531,394"
+  },
+  {
+   "date": "2021-11-19",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INC."
+  },
+  {
+   "date": "2022-04-05",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "2022-08-04",
+   "type": "publication",
+   "title": "Publication of US20220242190A1"
+  },
+  {
+   "date": "2024-11-12",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2024-11-12",
+   "type": "publication",
+   "title": "Publication of US12138977B2"
+  },
+  {
+   "date": "2025-10-27",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2042-11-02",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

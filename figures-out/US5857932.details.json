@@ -1,0 +1,343 @@
+{
+ "number": "US5857932",
+ "title": "Cable operated control apparatus",
+ "inventors": [
+  "Masanori Sugimoto"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Sran Corporation",
+  "L & P Property Management Company",
+  "Ching-Huan Tseng",
+  "Masashi Nagano",
+  "Shimano, Inc.",
+  "Szu-Fang Tsai",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "衢州市中安建筑工程设备有限公司",
+  "Shimano Inc.",
+  "Ad-Ii Engineering Inc.",
+  "Pacific Cycle, Llc",
+  "Sram Deutschland Gmbh",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Knute Berger",
+  "Continental Engineering Corp",
+  "Alex Kebsch",
+  "Shimano Industrial Company, Limited",
+  "Shimano Industrial Company Limited",
+  "Bridgestone Cycle Co., Ltd.",
+  "Hsu Yi Hsung",
+  "Sram Corporation",
+  "Avid Enterprises, Inc.",
+  "Shimano, Inc.",
+  "Maurice Frederick Perry",
+  "Mario De Bernardi",
+  "Etat Francais Represente Par",
+  "John F Morse",
+  "M Morse",
+  "Bonneau Gabriel",
+  "Shimano Industrial Co",
+  "Fichtel & Sachs Ag",
+  "Gerd 3000 Hannover Weißenborn",
+  "Konbi Kk",
+  "Alain Neycken",
+  "Siemens Ag",
+  "Johannes Schmid",
+  "Otto Weiss",
+  "Shimano, Inc.",
+  "Knute Berger",
+  "Continental Engineering Corp",
+  "Alex Kebsch",
+  "Shimano Industrial Company, Limited",
+  "Shimano Industrial Company Limited",
+  "Bridgestone Cycle Co., Ltd.",
+  "Hsu Yi Hsung",
+  "Shimano, Inc.",
+  "Sram Corporation",
+  "Avid Enterprises, Inc.",
+  "Sran Corporation",
+  "L & P Property Management Company",
+  "Ching-Huan Tseng",
+  "Masashi Nagano",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Tektro Technology Corporation",
+  "Szu-Fang Tsai",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "衢州市中安建筑工程设备有限公司",
+  "吴仁渭",
+  "Shimano Inc.",
+  "Ad-Ii Engineering Inc.",
+  "Pacific Cycle, Llc",
+  "Sram Deutschland Gmbh"
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US08/855,886",
+ "priority_date": "1997-05-14",
+ "filing_date": "1997-05-14",
+ "publication_date": "1999-01-12",
+ "grant_date": "1999-01-12",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2017-05-14",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A cable operated control device includes a movable control member, a frame coupled to the movable control member, and a cable guide member mounted to the frame for rotation around a guide member axis. The cable guide member includes a curved outer peripheral cable guide surface disposed radially outwardly from the guide member axis for guiding the cable. A bearing having a cable guide surface is disposed radially outwardly from the outer peripheral cable guide surface. When the cable guide member has a small radius of curvature, the cable may contact the bearing and thus avoid the excessive friction encountered in the prior art.",
+ "family": [
+  "CN1120107C",
+  "CN1199002A",
+  "CZ148398A3",
+  "CZ291822B6",
+  "DE69829706D1",
+  "DE69829706T2",
+  "EP0878387A2",
+  "EP0878387A3",
+  "EP0878387B1",
+  "PL190241B1",
+  "PL326284A1",
+  "RU2222456C2",
+  "SK284415B6",
+  "SK63698A3",
+  "TW402568B",
+  "US5857932A"
+ ],
+ "cites": [
+  {
+   "pn": "GB577113A",
+   "title": "Pin retainer latch"
+  },
+  {
+   "pn": "US3008343A",
+   "title": "Sealed bearing"
+  },
+  {
+   "pn": "US3979962A",
+   "title": "Bicycle gear shift derailleur"
+  },
+  {
+   "pn": "US4306871A",
+   "title": "Rear derailleur and control wire guide"
+  },
+  {
+   "pn": "US4437848A",
+   "title": "Derailleur for a bicycle"
+  },
+  {
+   "pn": "US5012900A",
+   "title": "Brake for bicycle"
+  },
+  {
+   "pn": "US5346434A",
+   "title": "Rear derailleur mechanism for a bicycle"
+  },
+  {
+   "pn": "US5620383A",
+   "title": "Bicycle derailleur and actuating system"
+  },
+  {
+   "pn": "US5624334A",
+   "title": "Low-friction derailleur cable router"
+  },
+  {
+   "pn": "US5732598A",
+   "title": "Shifting apparatus for a bicycle"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6279688B1",
+   "title": "Control cable sealing quick release"
+  },
+  {
+   "pn": "US6349611B1",
+   "title": "Cable operated actuator assembly"
+  },
+  {
+   "pn": "US6471610B1",
+   "title": "Front derailleur for a bicycle"
+  },
+  {
+   "pn": "US20040106482A1",
+   "title": "Rear derailleur"
+  },
+  {
+   "pn": "US20060022425A1",
+   "title": "Bicycle electrical wiring support apparatus"
+  },
+  {
+   "pn": "US20060169547A1",
+   "title": "Bicycle handbrake operating device"
+  },
+  {
+   "pn": "US20070026985A1",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US20070202977A1",
+   "title": "Low profile rear derailleur"
+  },
+  {
+   "pn": "US20070202978A1",
+   "title": "Low profile rear derailleur"
+  },
+  {
+   "pn": "US20070207886A1",
+   "title": "Low profile rear derailleur with cable guide"
+  },
+  {
+   "pn": "US20080081716A1",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US20080096706A1",
+   "title": "Low profile rear derailleur with a chain receiving space"
+  },
+  {
+   "pn": "US20080125259A1",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US20080300076A1",
+   "title": "Bicycle front derailleur assembly"
+  },
+  {
+   "pn": "US20140243130A1",
+   "title": "Bicycle gearshift with improved precision control"
+  },
+  {
+   "pn": "US20160229488A1",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "CN106515910A",
+   "title": "Electric car tilting prevention auxiliary device"
+  },
+  {
+   "pn": "US10501147B2",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US10894576B2",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US11377168B2",
+   "title": "Brake caliper"
+  },
+  {
+   "pn": "US11401006B2",
+   "title": "Rear derailleur"
+  }
+ ],
+ "events": [
+  {
+   "date": "1997-05-14",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "1997-05-14",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO, INC."
+  },
+  {
+   "date": "1997-05-14",
+   "type": "priority",
+   "title": "Priority to US08/855,886"
+  },
+  {
+   "date": "1998-05-11",
+   "type": "priority",
+   "title": "Priority to TW087107215A"
+  },
+  {
+   "date": "1998-05-13",
+   "type": "priority",
+   "title": "Priority to CZ19981483A"
+  },
+  {
+   "date": "1998-05-13",
+   "type": "priority",
+   "title": "Priority to EP98303740A"
+  },
+  {
+   "date": "1998-05-13",
+   "type": "priority",
+   "title": "Priority to SK636-98A"
+  },
+  {
+   "date": "1998-05-13",
+   "type": "priority",
+   "title": "Priority to DE69829706T"
+  },
+  {
+   "date": "1998-05-14",
+   "type": "priority",
+   "title": "Priority to RU98109152/11A"
+  },
+  {
+   "date": "1998-05-14",
+   "type": "priority",
+   "title": "Priority to PL98326284A"
+  },
+  {
+   "date": "1998-05-14",
+   "type": "priority",
+   "title": "Priority to CN98108357A"
+  },
+  {
+   "date": "1999-01-12",
+   "type": "publication",
+   "title": "Publication of US5857932A"
+  },
+  {
+   "date": "1999-01-12",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2017-05-14",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}

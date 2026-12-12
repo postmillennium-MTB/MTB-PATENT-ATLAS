@@ -1,0 +1,216 @@
+{
+ "number": "US6375210",
+ "title": "Head tube junction on a bicycle",
+ "inventors": [
+  "Duhane Lam"
+ ],
+ "assignee_original": [
+  "Procycle Group Inc",
+  "Chamberlain Jason L.",
+  "Chamberlain Jason L",
+  "Honda Motor Co., Ltd.",
+  "O'connor D Arcy",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "O'connor D Arcy",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Trek Bicycle Corporation",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Taichung Trading, LLC",
+  "Taichung Trading, LLC",
+  "Win & Win Co., Ltd.",
+  "The Recycle Cycles LLC",
+  "Arthur Junior Enterprises Co., Ltd.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Cannondale Corporation",
+  "Moore James D",
+  "Moore James D",
+  "Cannondale Corporation",
+  "Chamberlain Jason L.",
+  "Specialized Bicycle Components, Inc.",
+  "Chamberlain Jason L",
+  "Chamberlain Jason L",
+  "Specialized Bicycle Components, Inc.",
+  "Honda Motor Co., Ltd.",
+  "O'connor D Arcy",
+  "Rocky Mountain Bicycles - A Division Of Procycle Group Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "O'connor D Arcy",
+  "Trek Bicycle Corporation",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Taichung Trading, LLC",
+  "Specialized Bicycle Components, Inc.",
+  "The Recycle Cycles LLC",
+  "Taichung Trading, LLC",
+  "Win & Win Co., Ltd.",
+  "Win & Win Co., Ltd",
+  "Specialized Bicycle Components, Inc.",
+  "Arthur Junior Enterprises Co., Ltd.",
+  "Specialized Bicycle Components, Inc."
+ ],
+ "assignee_current": [
+  "Procycle Group Inc"
+ ],
+ "application": "US09/567,213",
+ "priority_date": "1999-05-11",
+ "filing_date": "2000-05-09",
+ "publication_date": "2002-04-23",
+ "grant_date": "2002-04-23",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2020-05-09",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A junction for the head tube of a bicycle frame with top tube and down tube members is fabricated in such a way that the top tube and down tube members are jointed. The method of mitering the top tube and down tube members to form the requested joint is cutting off a portion of walls of both the top tube and down tube members at the head ends to form a miter joint. The method of mitering provides for optimum contact area and ease of manufacturing, especially for tubes with non-traditional cross-sectional shapes.",
+ "family": [
+  "CA2307983A1",
+  "CA2307983C",
+  "US6375210B1"
+ ],
+ "cites": [
+  {
+   "pn": "US5249818A",
+   "title": "Method of making frames from tubular members and frames made by the method"
+  },
+  {
+   "pn": "US5255932A",
+   "title": "Superefficient bicycle structure"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20050046145A1",
+   "title": "Frame assembly for a bicycle"
+  },
+  {
+   "pn": "US20060273542A1",
+   "title": "Head tube for bicycle frame"
+  },
+  {
+   "pn": "US7316410B2",
+   "title": "Frame structure of small vehicle"
+  },
+  {
+   "pn": "US20080303242A1",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "US20090001685A1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "USD593457S1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US20100156066A1",
+   "title": "Mountain bicycle having improved frame geometry"
+  },
+  {
+   "pn": "US20110049832A1",
+   "title": "Bicycle frame with improved weld joint"
+  },
+  {
+   "pn": "US8167327B2",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "USD662011S1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US8210554B2",
+   "title": "Bicycle frame having a multiple step and lap joint"
+  },
+  {
+   "pn": "US8579316B2",
+   "title": "Bicycle frame with improved weld joint"
+  },
+  {
+   "pn": "US8684388B1",
+   "title": "Head tube weld joint"
+  },
+  {
+   "pn": "USD722285S1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "USD738261S1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US20150344095A1",
+   "title": "Body frame for bicycle"
+  },
+  {
+   "pn": "USD759549S1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "USD805001S1",
+   "title": "Frame for an electric bicycle"
+  },
+  {
+   "pn": "US10184522B2",
+   "title": "Bottom bracket assembly and bicycle"
+  },
+  {
+   "pn": "USD958702S1",
+   "title": "Bicycle frame"
+  }
+ ],
+ "events": [
+  {
+   "date": "2000-05-09",
+   "type": "filed",
+   "title": "Application filed by Procycle Group Inc"
+  },
+  {
+   "date": "2000-05-09",
+   "type": "priority",
+   "title": "Priority to US09/567,213"
+  },
+  {
+   "date": "2000-05-09",
+   "type": "reassignment",
+   "title": "Assigned to ROCKY MOUNTAIN BICYCLES, A DIVISION OF PROCYCLE GROUP INC."
+  },
+  {
+   "date": "2002-04-23",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2002-04-23",
+   "type": "publication",
+   "title": "Publication of US6375210B1"
+  },
+  {
+   "date": "2006-06-28",
+   "type": "reassignment",
+   "title": "Assigned to GMAC COMMERCIAL FINANCE CORPORATION - CANADA / SOCIETE FINANCIERE COMMERCIALE GMAC-CANADA"
+  },
+  {
+   "date": "2020-05-09",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}

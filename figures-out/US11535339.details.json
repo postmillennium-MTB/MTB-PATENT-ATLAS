@@ -1,0 +1,628 @@
+{
+ "number": "US11535339",
+ "title": "Bicycle derailleur",
+ "inventors": [
+  "Tadashi Ichida",
+  "Toshio Tetsuka",
+  "Hiroshi Matsumoto",
+  "Naoshi Fujita"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Hazem Nihad Hamed",
+  "Campagnolo S.R.L.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Sram, Llc",
+  "Tien Hsin Industries Co., Ltd.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Campagnolo Srl",
+  "Campagnolo Srl",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Hazem Nihad Hamed",
+  "Bolt Vehicles, Incorporated",
+  "Yazaki Corporation",
+  "Colbert Ralph G",
+  "Campagnolo S.R.L.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Valentino Campagnolo",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Microsoft Corporation",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Salomon S.A.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Nokia Corporation",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Craig M. Miller",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Th Industries Co., Ltd.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Seb Sa",
+  "Shimano, Inc.",
+  "株式会社シマノ",
+  "Campagnolo Srl",
+  "Shimano Inc.",
+  "刘洪明",
+  "株式会社シマノ",
+  "Campagnolo Srl",
+  "Shimano Inc.",
+  "日商島野股份有限公司",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo Srl",
+  "西北工业大学",
+  "Campagnolo Srl",
+  "Campagnolo Srl",
+  "Advancing Technologies B.V.",
+  "Shimano Inc.",
+  "本田技研工業株式会社",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "东台市康隆车业有限公司",
+  "Shimano Inc.",
+  "Bolt Vehicles, Incorporated",
+  "Yazaki Corporation",
+  "Colbert Ralph G",
+  "Shimano, Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Valentino Campagnolo",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Salomon S.A.",
+  "Campagnolo S.R.L.",
+  "Microsoft Corporation",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Nokia Corporation",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Craig M. Miller",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Th Industries Co., Ltd.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Campagnolo S.R.L.",
+  "Hazem Nihad Hamed",
+  "Hazem Nihad Hamed",
+  "Tien Hsin Industries Co., Ltd."
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US16/556,241",
+ "priority_date": "2019-08-30",
+ "filing_date": "2019-08-30",
+ "publication_date": "2022-12-27",
+ "grant_date": "2022-12-27",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2040-10-15",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A bicycle derailleur comprises a unit mounting portion, a wireless communicator, an electrical connector receiving portion, and a power supply portion. The wireless communicator is disposed at the unit mounting portion. The electrical connector receiving portion is configured to receive a connector. The power supply portion is configured to receive electricity from a battery disposed at a location apart from the bicycle derailleur.",
+ "family": [
+  "CN112441186A",
+  "CN112441186B",
+  "CN116788419A",
+  "DE102020008404B4",
+  "DE102020122226A1",
+  "TW202108439A",
+  "TW202421498A",
+  "TWI834898B",
+  "TWI920511B",
+  "US11535339B2",
+  "US12077244B2",
+  "US12539941B2",
+  "US20210061413A1",
+  "US20230090059A1",
+  "US20240391558A1",
+  "US20260084783A1"
+ ],
+ "cites": [
+  {
+   "pn": "US4077485A",
+   "title": "Vehicle battery mounting apparatus"
+  },
+  {
+   "pn": "US5211583A",
+   "title": "Connector"
+  },
+  {
+   "pn": "US5213548A",
+   "title": "Gear shifting system for derailleur equipped bicycle"
+  },
+  {
+   "pn": "US5480356A",
+   "title": "Speed change device for bicycles"
+  },
+  {
+   "pn": "US5577969A",
+   "title": "Shifting apparatus for operating front and rear derailleurs with a single manual level"
+  },
+  {
+   "pn": "US6162140A",
+   "title": "Motor driven derailleur"
+  },
+  {
+   "pn": "US6244415B1",
+   "title": "Motor controlled shift control device including an idler gear for a bicycle transmission"
+  },
+  {
+   "pn": "US6423443B1",
+   "title": "Battery mounting structure in power assisted bicycle"
+  },
+  {
+   "pn": "US6453262B1",
+   "title": "Method and apparatus for selecting a processing mode for a bicycle computer"
+  },
+  {
+   "pn": "US20020190173A1",
+   "title": "Bell crank assembly and mounting bracket for a bicycle hub transmission"
+  },
+  {
+   "pn": "US6558180B2",
+   "title": "Waterproof electrical connector"
+  },
+  {
+   "pn": "US6600411B2",
+   "title": "Bicycle electrical connector cord"
+  },
+  {
+   "pn": "US6623389B1",
+   "title": "Gear shift device for bicycles"
+  },
+  {
+   "pn": "US6648686B2",
+   "title": "Electrical connector"
+  },
+  {
+   "pn": "US6761655B2",
+   "title": "Motion sensor for use with a bicycle sprocket assembly"
+  },
+  {
+   "pn": "US20050170889A1",
+   "title": "Game controller that converts between wireless operation and wired operation"
+  },
+  {
+   "pn": "US20050187051A1",
+   "title": "Apparatus for fine tuning a bicycle derailleur position"
+  },
+  {
+   "pn": "US6979009B2",
+   "title": "Motorized bicycle derailleur assembly"
+  },
+  {
+   "pn": "US20060058134A1",
+   "title": "Gearshift control apparatus for a bicycle and a bicycle equipped with such apparatus"
+  },
+  {
+   "pn": "US20060186631A1",
+   "title": "Bicycle control apparatus"
+  },
+  {
+   "pn": "US20070037645A1",
+   "title": "Bicycle derailleur apparatus with a supported power supply"
+  },
+  {
+   "pn": "US7306531B2",
+   "title": "Electric bicycle derailleur"
+  },
+  {
+   "pn": "US7341532B2",
+   "title": "Electric derailleur motor unit"
+  },
+  {
+   "pn": "US7373232B2",
+   "title": "Method for carrying out a multiple gear-shifting in an electronically servo-assisted bicycle gearshift and related gearshift"
+  },
+  {
+   "pn": "US7442136B2",
+   "title": "Motorized bicycle derailleur assembly"
+  },
+  {
+   "pn": "US20080312799A1",
+   "title": "Method for electronically controlling a bicycle gearshift and bicycle electronic system"
+  },
+  {
+   "pn": "US20090098963A1",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US7553247B2",
+   "title": "Electronically servo-assisted bicycle gearshift and related method"
+  },
+  {
+   "pn": "US7704173B2",
+   "title": "Motorized bicycle derailleur assembly"
+  },
+  {
+   "pn": "US7762916B2",
+   "title": "Front derailleur for bicycle"
+  },
+  {
+   "pn": "US7980974B2",
+   "title": "Apparatus for mounting a bicycle electrical component"
+  },
+  {
+   "pn": "US8025597B2",
+   "title": "Bicycle component position correcting device"
+  },
+  {
+   "pn": "US20110320093A1",
+   "title": "Bicycle control system"
+  },
+  {
+   "pn": "US20120221205A1",
+   "title": "Bicycle suspension control setting device"
+  },
+  {
+   "pn": "US20120253601A1",
+   "title": "Bicycle component control apparatus"
+  },
+  {
+   "pn": "US20120322591A1",
+   "title": "Rear derailleur and gear shift system"
+  },
+  {
+   "pn": "US20130061705A1",
+   "title": "Bicycles with electronic shifting systems and methods"
+  },
+  {
+   "pn": "US20130151073A1",
+   "title": "Bicycle component operating device"
+  },
+  {
+   "pn": "US20130192405A1",
+   "title": "Bicycle electric actuator unit"
+  },
+  {
+   "pn": "US20130194384A1",
+   "title": "Method and apparatus for video coding"
+  },
+  {
+   "pn": "US20140058578A1",
+   "title": "Bicycle control device"
+  },
+  {
+   "pn": "US20140070930A1",
+   "title": "Bicycle shift notification apparatus"
+  },
+  {
+   "pn": "US20140087901A1",
+   "title": "Rear derailleur"
+  },
+  {
+   "pn": "US20140114538A1",
+   "title": "Front gear changer"
+  },
+  {
+   "pn": "US20140214285A1",
+   "title": "Control device for bicycle and methods"
+  },
+  {
+   "pn": "US20140290412A1",
+   "title": "Bicycle gear changing apparatus"
+  },
+  {
+   "pn": "US20140290411A1",
+   "title": "Bicycle gear changing apparatus"
+  },
+  {
+   "pn": "US8864611B2",
+   "title": "Front derailleur"
+  },
+  {
+   "pn": "US8888620B2",
+   "title": "Front derailleur"
+  },
+  {
+   "pn": "US20140371953A1",
+   "title": "Bicycle system utilizing wireless technology and method of using the same"
+  },
+  {
+   "pn": "US20150073656A1",
+   "title": "Bicycle component control apparatus"
+  },
+  {
+   "pn": "US20150111675A1",
+   "title": "Electromechanical rear derailleur"
+  },
+  {
+   "pn": "US9037368B2",
+   "title": "Method for electronically controlling a bicycle gearshift and electronically servo-assisted bicycle gearshift"
+  },
+  {
+   "pn": "US20150329161A1",
+   "title": "Bicycle Shift Notification Apparatus"
+  },
+  {
+   "pn": "US9381974B2",
+   "title": "Electric derailleur motor unit and motorized derailleur"
+  },
+  {
+   "pn": "US20160221640A1",
+   "title": "Electric bicycle component"
+  },
+  {
+   "pn": "CN105936324A",
+   "title": "Bicycle electric component assembly"
+  },
+  {
+   "pn": "US20160311499A1",
+   "title": "Bicycle wireless control system"
+  },
+  {
+   "pn": "US9573652B2",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US20170101162A1",
+   "title": "Bicycle electrical component"
+  },
+  {
+   "pn": "US20170101155A1",
+   "title": "Bicycle electrical component"
+  },
+  {
+   "pn": "US20170120983A1",
+   "title": "Bicycle electrical component assembly"
+  },
+  {
+   "pn": "US9676446B2",
+   "title": "Bicycle derailleur gear, particularly a front derailleur gear, with improved reliability"
+  },
+  {
+   "pn": "US20170203814A1",
+   "title": "Electrical bicycle operating system, electrical derailleur, and electrical seatpost assembly"
+  },
+  {
+   "pn": "US9873482B2",
+   "title": "Bicycle front derailleur"
+  },
+  {
+   "pn": "US20180043968A1",
+   "title": "Electronic shifting device and bicycle using the same"
+  },
+  {
+   "pn": "US20180237104A1",
+   "title": "Bicycle electric rear derailleur"
+  },
+  {
+   "pn": "US20180257737A1",
+   "title": "Bicycle electric telescopic apparatus, bicycle power supply system, and bicycle electric component system"
+  },
+  {
+   "pn": "US20190100280A1",
+   "title": "Bicycle rear derailleur"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20230278666A1",
+   "title": "Rear Derailleur Electrical Actuator"
+  },
+  {
+   "pn": "US12537348B2",
+   "title": "Bicycle equipment provided with an electric power supply unit"
+  },
+  {
+   "pn": "US12617492B1",
+   "title": "Electronic derailleur"
+  }
+ ],
+ "events": [
+  {
+   "date": "",
+   "type": "litigation",
+   "title": "First worldwide family litigation filed"
+  },
+  {
+   "date": "2019-08-30",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2019-08-30",
+   "type": "priority",
+   "title": "Priority to US16/556,241"
+  },
+  {
+   "date": "2019-10-18",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO INC."
+  },
+  {
+   "date": "2020-06-30",
+   "type": "priority",
+   "title": "Priority to CN202010616168.0A"
+  },
+  {
+   "date": "2020-06-30",
+   "type": "priority",
+   "title": "Priority to CN202311001819.5A"
+  },
+  {
+   "date": "2020-07-22",
+   "type": "priority",
+   "title": "Priority to TW109124681A"
+  },
+  {
+   "date": "2020-07-22",
+   "type": "priority",
+   "title": "Priority to TW113104459A"
+  },
+  {
+   "date": "2020-08-25",
+   "type": "priority",
+   "title": "Priority to DE102020122226.2A"
+  },
+  {
+   "date": "2020-08-25",
+   "type": "priority",
+   "title": "Priority to DE102020008404.4A"
+  },
+  {
+   "date": "2021-03-04",
+   "type": "publication",
+   "title": "Publication of US20210061413A1"
+  },
+  {
+   "date": "2022-11-23",
+   "type": "priority",
+   "title": "Priority to US17/993,849"
+  },
+  {
+   "date": "2022-12-27",
+   "type": "publication",
+   "title": "Publication of US11535339B2"
+  },
+  {
+   "date": "2022-12-27",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2024-07-31",
+   "type": "priority",
+   "title": "Priority to US18/791,386"
+  },
+  {
+   "date": "2025-12-01",
+   "type": "priority",
+   "title": "Priority to US19/404,005"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2040-10-15",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

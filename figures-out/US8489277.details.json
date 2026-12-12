@@ -1,0 +1,348 @@
+{
+ "number": "US8489277",
+ "title": "Electronic suspension control apparatus",
+ "inventors": [
+  "Nobukatsu Hara",
+  "Satoshi Kitamura"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Sram, Llc",
+  "Freedom Concepts Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc",
+  "Shimano Inc.",
+  "Befra Electronic, S.R.O",
+  "befra electronic , s.r.o.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Kk",
+  "Bae Systems Haegglunds Ab",
+  "Gebrüder Ahle Gmbh & Co. Kg",
+  "株式会社シマノ",
+  "Öhlins Racing AB",
+  "樹德科技大學",
+  "Sram, Llc",
+  "光陽工業股份有限公司",
+  "Massaro Bruce A",
+  "Otto Gally",
+  "Dietrich Gerhard Ellsaeser",
+  "Cannondale Corporation",
+  "Outback Bicycles, Inc.",
+  "K2 Bike Inc.",
+  "Bohn; David D.",
+  "K2 Bike Inc.",
+  "Shimano Inc.",
+  "Hiroyuki Miyoshi",
+  "David D. Bohn",
+  "Andreas Felsl",
+  "Stanfield Glenn H.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Dominique Crasset",
+  "Shimano, Inc.",
+  "Darrell Voss",
+  "Fox Factory, Inc.",
+  "Spinner Industry Co., Ltd.",
+  "Voss Darrell W",
+  "Fox Factory, Inc.",
+  "Edwin Robinson",
+  "Shimano Inc.",
+  "Oshkosh Corporation",
+  "Shimano Inc.",
+  "Cannondale Bicycle Corporation",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Gaiser Karin S",
+  "重庆宗申技术开发研究有限公司",
+  "Shimano Kk",
+  "Honda Motor Co Ltd",
+  "Otto Gally",
+  "Massaro Bruce A",
+  "Dietrich Gerhard Ellsaeser",
+  "Bohn; David D.",
+  "Bohn; David D.",
+  "Cannondale Corporation",
+  "K2 Bike Inc.",
+  "K2 Bike Inc.",
+  "Outback Bicycles, Inc.",
+  "David D. Bohn",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Hiroyuki Miyoshi",
+  "Shimano Inc.",
+  "Andreas Felsl",
+  "Dominique Crasset",
+  "Voss Darrell W",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Caterpillar Inc",
+  "Stanfield Glenn H.",
+  "Shimano, Inc.",
+  "Edwin Robinson",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Darrell Voss",
+  "Spinner Industry Co., Ltd.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Gaiser Karin S",
+  "Oshkosh Corporation",
+  "Cannondale Bicycle Corporation",
+  "Cycling Sports Group, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Freedom Concepts Inc.",
+  "Freedom Concepts Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc."
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US12/759,937",
+ "priority_date": "2010-04-14",
+ "filing_date": "2010-04-14",
+ "publication_date": "2013-07-16",
+ "grant_date": "2013-07-16",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2031-08-04",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "An electronic suspension control apparatus is provided with a signal receiving section, a suspension lockout determination section and a signal output section. The signal receiving section selectively receives input signals. The suspension lockout determination section determines a suspension lockout state. The signal output section outputs a temporary lockout release signal in response to the signal receiving section receiving a suspension height adjustment signal as one of the input signals while the suspension lockout determination section determines that a suspension lockout state exists.",
+ "family": [
+  "CN102219039A",
+  "CN102219039B",
+  "DE102011001517A1",
+  "DE102011001517B4",
+  "TW201144630A",
+  "TWI453349B",
+  "US20110257841A1",
+  "US8489277B2"
+ ],
+ "cites": [
+  {
+   "pn": "US5324058A",
+   "title": "Bicycle seat shock absorbing apparatus"
+  },
+  {
+   "pn": "US5354085A",
+   "title": "Sprung bicycle"
+  },
+  {
+   "pn": "DE19532088A1",
+   "title": "Suspension characteristics adjusting device for front wheel of bicycles"
+  },
+  {
+   "pn": "US5791674A",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US5921572A",
+   "title": "Continuously compensating bicycle suspension system"
+  },
+  {
+   "pn": "US6026939A",
+   "title": "Shock absorber with stanchion mounted bypass damping"
+  },
+  {
+   "pn": "US6050583A",
+   "title": "Electronically controlled bicycle suspension apparatus"
+  },
+  {
+   "pn": "US6244398B1",
+   "title": "Shock absorber with variable bypass damping"
+  },
+  {
+   "pn": "EP1129937A2",
+   "title": "Bicycle shift control device"
+  },
+  {
+   "pn": "US20010030408A1",
+   "title": "Bicycle suspension"
+  },
+  {
+   "pn": "US6336648B1",
+   "title": "Electronically controlled anti-dive suspension apparatus for two-wheeled vehicles"
+  },
+  {
+   "pn": "US20030020255A1",
+   "title": "Bicycle"
+  },
+  {
+   "pn": "US20030020252A1",
+   "title": "Suspension control system and a method of operation therefor"
+  },
+  {
+   "pn": "US6734376B2",
+   "title": "Electrical switch device for bicycle"
+  },
+  {
+   "pn": "US6741045B2",
+   "title": "Bicycle control apparatus that communicates power and data over a single transmission path"
+  },
+  {
+   "pn": "US6835069B2",
+   "title": "Apparatus for wiring bicycle electrical components"
+  },
+  {
+   "pn": "US6964203B2",
+   "title": "Pedalling force or chain tension detector and devices using said detector"
+  },
+  {
+   "pn": "US20050280244A1",
+   "title": "Bicycle control apparatus mountable in a seat tube"
+  },
+  {
+   "pn": "US20060064223A1",
+   "title": "Vehicle systems and method"
+  },
+  {
+   "pn": "US20070007743A1",
+   "title": "Bicycle Fork Having Lock-out, Blow-off, and Adjustable Blow-off Threshold"
+  },
+  {
+   "pn": "US7325661B2",
+   "title": "Hydraulic front fork with lockout function"
+  },
+  {
+   "pn": "US7350787B2",
+   "title": "Vehicles and methods using center of gravity and mass shift control system"
+  },
+  {
+   "pn": "US20080116622A1",
+   "title": "Gas spring curve control in an adjustable-volume gas-pressurized device"
+  },
+  {
+   "pn": "US7434823B2",
+   "title": "Suspension system for vehicles"
+  },
+  {
+   "pn": "US20080282830A1",
+   "title": "Bicycle component actuating device"
+  },
+  {
+   "pn": "US20090033044A1",
+   "title": "Ride-height control system"
+  },
+  {
+   "pn": "US20090064813A1",
+   "title": "Bicycle component actuating device"
+  },
+  {
+   "pn": "US20090192673A1",
+   "title": "Bicycle user interface system and method of operation thereof"
+  },
+  {
+   "pn": "US20090255768A1",
+   "title": "Bicycle suspension having stroke and damper adjustment"
+  },
+  {
+   "pn": "US20090308194A1",
+   "title": "Bicycle control device"
+  },
+  {
+   "pn": "US20110062629A1",
+   "title": "Apparatus and methods for modular preform mold system"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20140088828A1",
+   "title": "Bicycle suspension"
+  },
+  {
+   "pn": "US20160229482A1",
+   "title": "Variable Height Infinitely Adjustable Fork Adaptable to Various Wheel Sizes"
+  },
+  {
+   "pn": "DE102017213606A1",
+   "title": "A bicycle control device and an electric bicycle assistance unit including the bicycle control device"
+  },
+  {
+   "pn": "US11584473B2",
+   "title": "Suspension control device for a human-powered vehicle"
+  },
+  {
+   "pn": "US11697467B2",
+   "title": "Rider-posture changing device"
+  }
+ ],
+ "events": [
+  {
+   "date": "2010-04-14",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2010-04-14",
+   "type": "priority",
+   "title": "Priority to US12/759,937"
+  },
+  {
+   "date": "2010-04-14",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO INC."
+  },
+  {
+   "date": "2010-12-22",
+   "type": "priority",
+   "title": "Priority to TW099145361A"
+  },
+  {
+   "date": "2011-01-25",
+   "type": "priority",
+   "title": "Priority to CN201110026440.0A"
+  },
+  {
+   "date": "2011-03-24",
+   "type": "priority",
+   "title": "Priority to DE102011001517A"
+  },
+  {
+   "date": "2011-10-20",
+   "type": "publication",
+   "title": "Publication of US20110257841A1"
+  },
+  {
+   "date": "2013-07-16",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2013-07-16",
+   "type": "publication",
+   "title": "Publication of US8489277B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2031-08-04",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

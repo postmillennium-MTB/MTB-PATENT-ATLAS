@@ -1,0 +1,246 @@
+{
+ "number": "US5911428",
+ "title": "Bicycle suspension fork",
+ "inventors": [
+  "Atsushi Ueda",
+  "Minoru Abe",
+  "Naoki Tomiyama"
+ ],
+ "assignee_original": [
+  "Exedy Corp",
+  "Trek Bicycle Corporation",
+  "Trek Bicycle Corporation",
+  "Eko Sport, Inc.",
+  "Andreas Felsl",
+  "Time Sport International",
+  "Sram Corporation",
+  "Heinz Kettler Gmbh & Co. Kg",
+  "Hitachi Koki Co., Ltd.",
+  "Koninklijke Philips N.V.",
+  "Suzuki Motor Corporation",
+  "Specialized Bicycle Components, Inc.",
+  "Darrell W. Voss",
+  "Kettler International, Inc.",
+  "Hiride Suspension S.r.l.",
+  "Moulton Consultants Ltd",
+  "Probst Kendall D",
+  "Hartmann Dirck T",
+  "Rich Truchinski",
+  "Browning Michael R S",
+  "Robinson; Russell",
+  "Cannondale Corporation",
+  "Moulton Consultants Ltd",
+  "Probst Kendall D",
+  "Hartmann Dirck T",
+  "Browning Michael R S",
+  "Robinson; Russell",
+  "Cannondale Corporation",
+  "Rich Truchinski",
+  "Trek Bicycle Corporation",
+  "Trek Bicycle Corporation",
+  "Heinz Kettler Gmbh & Co. Kg",
+  "Kettler International, Inc.",
+  "Kettler International, Inc.",
+  "Kettler International, Inc.",
+  "Kettler International, Inc.",
+  "Kettler International, Inc.",
+  "Andreas Felsl",
+  "Andreas Felsl",
+  "Eko Sport, Inc.",
+  "Time Sport International",
+  "Time Sport International",
+  "Sram, Llc",
+  "Sram Corporation",
+  "Hitachi Koki Co., Ltd.",
+  "Hitachi Koki Co., Ltd.",
+  "Koninklijke Philips N.V.",
+  "Koninklijke Philips N.V.",
+  "Darrell W. Voss",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Suzuki Motor Corporation",
+  "Hiride Suspension S.r.l.",
+  "Hiride Suspension S.r.l."
+ ],
+ "assignee_current": [
+  "Exedy Corp"
+ ],
+ "application": "US08/798,687",
+ "priority_date": "1996-02-19",
+ "filing_date": "1997-02-12",
+ "publication_date": "1999-06-15",
+ "grant_date": "1999-06-15",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2017-02-12",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A suspension fork 10 for a bicycle is provided with a fork portion 40 for supporting a front wheel 12, a sleeve-like first fork stem 41, a sleeve-like second fork stem 42, a coil spring 43, an adjustment bolt 44, and a coupling portion 45. The first fork stem 41 is rotatably supported by a head portion 21, and the second fork stem 42 extends from the fork portion into an interior of the first fork stem 41. The coil spring 43 biases the first fork stem 41 and the second fork stem 42 away from each other. The coupling portion 45 includes a rotation preventing key 51 and an oblong slit 52 for coupling the first fork stem 41 and the second fork stem 42, and allows the first and second fork stems to be movable in an axial direction relative to each other but unrotatable relative to each other.",
+ "family": [
+  "US5911428A"
+ ],
+ "cites": [
+  {
+   "pn": "US352090A",
+   "title": "Thomas humber"
+  },
+  {
+   "pn": "US353904A",
+   "title": "Bicycle"
+  },
+  {
+   "pn": "US3208767A",
+   "title": "Telescopic spring suspension systems for the front wheel of a two-wheeled cycle vehicle"
+  },
+  {
+   "pn": "US3936076A",
+   "title": "Cycle shock absorber"
+  },
+  {
+   "pn": "US4881750A",
+   "title": "ATB shock absorber"
+  },
+  {
+   "pn": "US5301973A",
+   "title": "Exterior adjustable suspension precompression fork cap mechanism for two wheeled vehicles"
+  },
+  {
+   "pn": "US5308099A",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US5380026A",
+   "title": "Bicycle shock absorber"
+  },
+  {
+   "pn": "US5494302A",
+   "title": "Suspension assembly for a vehicle"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6164676A",
+   "title": "Variable reduction cross-linkage for rear suspension bicycle"
+  },
+  {
+   "pn": "US6203042B1",
+   "title": "Bicycle rear suspension system providing relative rearward motion of rear axle"
+  },
+  {
+   "pn": "US6631915B2",
+   "title": "Bicycle fork travel limiter"
+  },
+  {
+   "pn": "US20040061303A1",
+   "title": "Bicycle"
+  },
+  {
+   "pn": "US20060107783A1",
+   "title": "Assembly comprising a bicycle fork and a headset on a bicycle frame and fork for one such assembly"
+  },
+  {
+   "pn": "US20080006496A1",
+   "title": "Bicycle Suspension System"
+  },
+  {
+   "pn": "US20090108558A1",
+   "title": "Vehicle steering head"
+  },
+  {
+   "pn": "US20110000949A1",
+   "title": "Fastener-Driving Tool"
+  },
+  {
+   "pn": "US20160290325A1",
+   "title": "A fluid pump"
+  },
+  {
+   "pn": "US9981710B2",
+   "title": "Suspension structure of saddle-ride type vehicle"
+  },
+  {
+   "pn": "US9994279B2",
+   "title": "Suspension assembly and bicycle having a suspension assembly"
+  },
+  {
+   "pn": "US10351206B2",
+   "title": "Vehicle terrain-tracking systems"
+  },
+  {
+   "pn": "US10494049B2",
+   "title": "Vehicle steering head"
+  },
+  {
+   "pn": "US20210316812A1",
+   "title": "A suspension system for arrangement within a steering head tube of a bicycle"
+  }
+ ],
+ "events": [
+  {
+   "date": "1996-02-19",
+   "type": "external-priority",
+   "title": "Priority claimed from JP8030581A"
+  },
+  {
+   "date": "1996-02-19",
+   "type": "external-priority",
+   "title": "Priority claimed from JP8030580A"
+  },
+  {
+   "date": "1996-02-19",
+   "type": "external-priority",
+   "title": "Priority claimed from JP8030582A"
+  },
+  {
+   "date": "1996-04-23",
+   "type": "external-priority",
+   "title": "Priority claimed from JP8101393A"
+  },
+  {
+   "date": "1996-04-23",
+   "type": "external-priority",
+   "title": "Priority claimed from JP8101391A"
+  },
+  {
+   "date": "1996-04-23",
+   "type": "external-priority",
+   "title": "Priority claimed from JP8101392A"
+  },
+  {
+   "date": "1997-02-12",
+   "type": "filed",
+   "title": "Application filed by Exedy Corp"
+  },
+  {
+   "date": "1997-02-12",
+   "type": "reassignment",
+   "title": "Assigned to EXEDY CORPORATION"
+  },
+  {
+   "date": "1999-06-15",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1999-06-15",
+   "type": "publication",
+   "title": "Publication of US5911428A"
+  },
+  {
+   "date": "2017-02-12",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}
