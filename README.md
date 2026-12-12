@@ -39,9 +39,9 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 |---|---|
 | **Total entries** | 891 |
 | **Year range** | 1869 – 2026 |
-| **Active patents** | 384 |
-| **Expired patents** | 427 |
-| **Pending applications** | 49 |
+| **Active patents** | 364 |
+| **Expired patents** | 449 |
+| **Pending applications** | 47 |
 | **Confirmed no patent** | 12 |
 | **Litigated entries** | 31 |
 | **Patent Fights (named rivalries)** | 9 |
