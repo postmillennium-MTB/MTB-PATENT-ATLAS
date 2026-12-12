@@ -6,7 +6,7 @@
 
 🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
 
-- **What it is:** An interactive timeline of mountain bike intellectual property: 856 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
+- **What it is:** An interactive timeline of mountain bike intellectual property: 870 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
 - **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are still in force.
 - **Languages:** English and French, switchable in the header.
 
@@ -37,10 +37,10 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 
 | | |
 |---|---|
-| **Total entries** | 856 |
+| **Total entries** | 870 |
 | **Year range** | 1869 – 2026 |
-| **Active patents** | 373 |
-| **Expired patents** | 403 |
+| **Active patents** | 379 |
+| **Expired patents** | 411 |
 | **Pending applications** | 49 |
 | **Confirmed no patent** | 12 |
 | **Litigated entries** | 31 |
@@ -48,7 +48,7 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 | **Brands** | 253 |
 | **Named inventors** | 79 |
 | **Non-US jurisdictions** | 15 (AU, BE, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 784 |
+| **Verified entries** | 798 |
 | **Medium confidence** | 37 |
 | **Draft / in progress** | 35 |
 
@@ -1217,3 +1217,6 @@ Facts, figures and quotations taken from third-party studies and sources remain 
 - 2026-12-11: Seven patent cards (batch 31): a clip-on rear derailleur guard with a curved lower shield (US 7,066,857), Fox switch that picks between stored suspension tunes (US 11,975,792), Shimano hydraulic lever whose piston is pulled, not pushed (US 10,589,819), Hive Global pedal with a removable platform held by stepped pins (US 9,003,921), Shimano cassette sprocket with three upshift teeth in a row (US 9,463,844), Specialized derailleur guard carried on the rear axle (US 7,033,294) and Shimano sprocket with short, clearance-cut second teeth (US 10,359,106). Tier v (verified on Google Patents).
 - 2026-12-11: Seven patent cards (batch 32): SRAM dropper post with a valve that vents its hydraulic chamber (US 10,549,803), a self-shifting bicycle that holds the rider's chosen power output (US 10,941,857), Shimano sprocket with second teeth set off-center from the first (US 10,358,186), a zip-up removable cover for a bike's chain and derailleurs (US 6,332,853), Shimano chain guide with a springy, replaceable contact strip (US 8,968,129), Trek frame with a seat tube that pivots at the top tube (US 8,857,841) and Answer Products inverted fork clamped on a non-round axle (US 6,412,803). Tier v (verified on Google Patents).
 - 2026-12-11: Not a bike: five new cards, White Motor's cam-shaft truck transmission (US 1,928,782), Monopoly (US 2,026,082), the Slinky (US 2,415,012), Twister (US 3,454,279) and Rubik's spatial logical toy (US 4,378,116, which draws a 3×3×2 block). Tier v (verified on Google Patents and the patent scans).
+- 2026-12-11: Seven patent cards (batch 33): a full-suspension frame design hung from a long curved top beam (US D398,267), Fox wireless active suspension fed by low-power wheel sensors (US 12,065,214), RockShox arched one-piece fork crown by Paul Turner (US D406,083), Fox phone app that tailors stored active-valve tunes to the rider (US 11,713,093), Archer Components electronic derailleur moved by a linear actuator (US 11,560,199), SRAM shock end mount with an elastomer outside the frame points (US 11,884,359) and Shimano clip-on mud cover for a front derailleur (US 5,676,616). Tier v (verified on Google Patents).
+- 2026-12-11: Seven patent cards (batch 34): SRAM travel-adjustable air fork whose spring rate follows the travel (US 7,195,234), SRAM handlebar pump that switches a fork's setting through a hydraulic line (US 7,988,173), Specialized suspension seatpost that softens its damping over rough ground (US 10,150,526), Falcon self-shifting rear derailleur driven by spinning weights (US 6,015,360), Shimano tube with a sealed inner channel for wiring (US 7,147,238), Porsche full-suspension frame assembly design (US D402,926) and Shimano drop-bar lever with a shift paddle that swings clear without shifting (US 8,393,244). Tier v (verified on Google Patents).
+- 2026-12-11: Not a bike: five new cards, Zamboni's ice rink resurfacing machine (US 2,642,679), the Wham-O Frisbee (US 3,359,678), the Brunswick Snurfer (US 3,378,274), Headrick's disc golf basket (US 4,039,189) and Lonnie Johnson's Super Soaker squirt gun (US 4,591,071). Tier v (verified on Google Patents and the patent scans).
