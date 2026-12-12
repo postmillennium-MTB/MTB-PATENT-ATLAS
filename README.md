@@ -6,7 +6,7 @@
 
 🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
 
-- **What it is:** An interactive timeline of mountain bike intellectual property: 870 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
+- **What it is:** An interactive timeline of mountain bike intellectual property: 877 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
 - **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are still in force.
 - **Languages:** English and French, switchable in the header.
 
@@ -37,10 +37,10 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 
 | | |
 |---|---|
-| **Total entries** | 870 |
+| **Total entries** | 877 |
 | **Year range** | 1869 – 2026 |
-| **Active patents** | 379 |
-| **Expired patents** | 411 |
+| **Active patents** | 380 |
+| **Expired patents** | 417 |
 | **Pending applications** | 49 |
 | **Confirmed no patent** | 12 |
 | **Litigated entries** | 31 |
@@ -48,7 +48,7 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 | **Brands** | 253 |
 | **Named inventors** | 79 |
 | **Non-US jurisdictions** | 15 (AU, BE, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 798 |
+| **Verified entries** | 805 |
 | **Medium confidence** | 37 |
 | **Draft / in progress** | 35 |
 
@@ -1220,3 +1220,4 @@ Facts, figures and quotations taken from third-party studies and sources remain 
 - 2026-12-11: Seven patent cards (batch 33): a full-suspension frame design hung from a long curved top beam (US D398,267), Fox wireless active suspension fed by low-power wheel sensors (US 12,065,214), RockShox arched one-piece fork crown by Paul Turner (US D406,083), Fox phone app that tailors stored active-valve tunes to the rider (US 11,713,093), Archer Components electronic derailleur moved by a linear actuator (US 11,560,199), SRAM shock end mount with an elastomer outside the frame points (US 11,884,359) and Shimano clip-on mud cover for a front derailleur (US 5,676,616). Tier v (verified on Google Patents).
 - 2026-12-11: Seven patent cards (batch 34): SRAM travel-adjustable air fork whose spring rate follows the travel (US 7,195,234), SRAM handlebar pump that switches a fork's setting through a hydraulic line (US 7,988,173), Specialized suspension seatpost that softens its damping over rough ground (US 10,150,526), Falcon self-shifting rear derailleur driven by spinning weights (US 6,015,360), Shimano tube with a sealed inner channel for wiring (US 7,147,238), Porsche full-suspension frame assembly design (US D402,926) and Shimano drop-bar lever with a shift paddle that swings clear without shifting (US 8,393,244). Tier v (verified on Google Patents).
 - 2026-12-11: Not a bike: five new cards, Zamboni's ice rink resurfacing machine (US 2,642,679), the Wham-O Frisbee (US 3,359,678), the Brunswick Snurfer (US 3,378,274), Headrick's disc golf basket (US 4,039,189) and Lonnie Johnson's Super Soaker squirt gun (US 4,591,071). Tier v (verified on Google Patents and the patent scans).
+- 2026-12-11: Seven patent cards (batch 35): Shimano fork crown that holds an electrical connector (US 6,609,722), Giant full-suspension frame design (US D390,506), Shimano rear derailleur with a sprung, swinging base (US 5,961,409), RockShox fork that lubricates its sliders with a small oil bath (US 5,934,697), Fox shock travel spacer the rider can fit (US 12,234,879), a low-riding two-piece frame sprung at one pivot (US 7,234,718) and Shimano top-pull front derailleur with a cable roller (US 7,014,584). Tier v (verified on Google Patents).
