@@ -1,0 +1,734 @@
+{
+ "number": "US11884359",
+ "title": "Bicycle suspension components",
+ "inventors": [
+  "Timothy Lynch"
+ ],
+ "assignee_original": [
+  "SRAM LLC",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Frederick Nourse",
+  "John G Funk Air Spring Company",
+  "Norman Tuckwood Downs",
+  "John James Richardson",
+  "Norman Dean Willoughby",
+  "Fritz Faudi",
+  "Chrysler Corp",
+  "Daimler Benz Ag",
+  "Daimler Benz Ag",
+  "Zuendapp Werke Gmbh",
+  "Deutsche Bundesbahn",
+  "Koning Arie Adrianus De",
+  "Daimler Benz Ag",
+  "Itt Ind Gmbh Deutsche",
+  "Bayerische Motoren Werke AG, 8000 München",
+  "株式会社昭和製作所",
+  "Fichtel & Sachs Industries, Inc., Colmar, Pa.",
+  "General Motors Corporation",
+  "Stabilus Gmbh",
+  "Nsk Warner Kk",
+  "Boge Ag",
+  "Stabilus Gmbh",
+  "Nec Ic Microcomput Syst Ltd",
+  "カヤバ工業株式会社",
+  "カヤバ工業株式会社",
+  "Takenaka Komuten Co Ltd",
+  "Chang; Wu-Sung",
+  "カヤバ工業株式会社",
+  "Kayaba Ind Co Ltd",
+  "カヤバ工業株式会社",
+  "Toyota Motor Corp",
+  "Stabilus Gmbh",
+  "Fried. Krupp Ag Hoesch-Krupp",
+  "Gt Bicycles, Inc.",
+  "Tokiko Fukushima Kk",
+  "Müller Technik GmbH, 86529 Schrobenhausen",
+  "Basf Ag, 67063 Ludwigshafen",
+  "Rockshox, Inc.",
+  "Kayaba Ind Co Ltd",
+  "Answer Products, Inc.",
+  "Kayaba Ind Co Ltd",
+  "Answer Products, Inc.",
+  "Kayaba Ind Co Ltd",
+  "Basf Ag, 67063 Ludwigshafen",
+  "Rene Lemieux",
+  "Mannesmann Sachs Ag",
+  "Continental Aktiengesellschaft",
+  "Grätz, Michael",
+  "Aisin Seiki Co Ltd",
+  "Kayaba Ind Co Ltd",
+  "什拉姆公司",
+  "Juan Lorenzo Real Rebollo",
+  "Thyssenkrupp Bilstein Gmbh",
+  "Quinn Shawn G",
+  "Sram Corporation",
+  "Toyota Motor Corp",
+  "Thyssenkrupp Bilstein Gmbh",
+  "Yamaha Motor Co Ltd",
+  "Shimano Kk",
+  "Hitachi Ltd",
+  "Shimano Kk",
+  "Martin Achenbach",
+  "Fumihiko Sato",
+  "Showa Corp",
+  "Lord Corporation",
+  "Sram Llc",
+  "Sram Llc",
+  "Contitech Vibration Control Gmbh",
+  "Hayes Bicycle Group, Inc.",
+  "Iko Sportartikel",
+  "Iko Sportartikel-Handels-Gmbh",
+  "Showa Corporation",
+  "株式会社岛野",
+  "Fox Factory, Inc.",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Gustav Magenwirth Gmbh & Co. Kg",
+  "Continental Teves Ag & Co. Ohg",
+  "Showa Corporation",
+  "Fox Factory, Inc.",
+  "株式会社ショーワ",
+  "Hayes Bicyle Group Inc",
+  "Zf Friedrichshafen Ag",
+  "Dt Swiss Inc.",
+  "Fox Factory, Inc.",
+  "DT Swiss AG",
+  "Firestone Industrial Products Company, Llc",
+  "Eko Sport, Inc.",
+  "什拉姆有限责任公司",
+  "常州协力汽车零部件有限公司",
+  "北京京西重工有限公司",
+  "Continental Teves Ag & Co. Ohg",
+  "Hitachi Astemo, Ltd.",
+  "Safran Landing Systems",
+  "Hyundai Motor Company",
+  "Woodhead Monroe Ltd",
+  "大日本印刷株式会社",
+  "十條キンバリー株式会社",
+  "General Motors Corporation",
+  "Howard Hoose",
+  "本田技研工業株式会社",
+  "トヨタ自動車株式会社",
+  "WP Performance Systems GmbH",
+  "Fox Factory, Incorporated",
+  "Christopher Hudec",
+  "Honda Motor Co., Ltd.",
+  "前田道路株式会社",
+  "Darrell W. Voss",
+  "楽天株式会社",
+  "Sram, Llc",
+  "D3 Innovation Inc.",
+  "Trvstper, Inc.",
+  "Fox Factory, Inc.",
+  "Tenneco Automotive Operating Company Inc.",
+  "Suspension Formulas, LLC",
+  "Sram, Llc",
+  "Yeti Cycling, Llc",
+  "Fox Factory, Inc.",
+  "Pole Bicycle Company Oy",
+  "株式会社シマノ",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Frederick Nourse",
+  "John G Funk Air Spring Company",
+  "Norman Tuckwood Downs",
+  "John James Richardson",
+  "Norman Dean Willoughby",
+  "Fritz Faudi",
+  "Chrysler Corp",
+  "Daimler Benz Ag",
+  "Daimler Benz Ag",
+  "Zuendapp Werke Gmbh",
+  "Koning Arie Adrianus De",
+  "Koning Arie Adrianus De",
+  "Deutsche Bundesbahn",
+  "Daimler Benz Ag",
+  "Itt Ind Gmbh Deutsche",
+  "Nissan Motor Co. Ltd.",
+  "Bayerische Motoren Werke AG, 8000 München",
+  "株式会社昭和製作所",
+  "Fichtel & Sachs Industries, Inc., Colmar, Pa.",
+  "カヤバ工業株式会社",
+  "カヤバ工業株式会社",
+  "カヤバ工業株式会社",
+  "カヤバ工業株式会社",
+  "General Motors Corporation",
+  "Stabilus Gmbh",
+  "Boge Ag",
+  "Nsk Warner Kk",
+  "Stabilus Gmbh",
+  "Nec Ic Microcomput Syst Ltd",
+  "Takenaka Komuten Co Ltd",
+  "Kayaba Ind Co Ltd",
+  "Chang; Wu-Sung",
+  "Toyota Motor Corp",
+  "Fried. Krupp Ag Hoesch-Krupp",
+  "Stabilus Gmbh",
+  "Gt Bicycles, Inc.",
+  "Rockshox, Inc.",
+  "Tokiko Fukushima Kk",
+  "Answer Products, Inc.",
+  "Müller Technik GmbH, 86529 Schrobenhausen",
+  "Kayaba Ind Co Ltd",
+  "Mannesmann Sachs Ag",
+  "Kayaba Ind Co Ltd",
+  "Basf Ag, 67063 Ludwigshafen",
+  "Answer Products, Inc.",
+  "Kayaba Ind Co Ltd",
+  "Rene Lemieux",
+  "Continental Aktiengesellschaft",
+  "Basf Ag, 67063 Ludwigshafen",
+  "Thyssenkrupp Bilstein Gmbh",
+  "什拉姆公司",
+  "Aisin Seiki Co Ltd",
+  "Thyssenkrupp Bilstein Gmbh",
+  "Grätz, Michael",
+  "Kayaba Ind Co Ltd",
+  "Juan Lorenzo Real Rebollo",
+  "Quinn Shawn G",
+  "Toyota Motor Corp",
+  "Sram Corporation",
+  "Yamaha Motor Co Ltd",
+  "Shimano Kk",
+  "Hitachi Ltd",
+  "Shimano Kk",
+  "Fox Factory, Inc.",
+  "Martin Achenbach",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fumihiko Sato",
+  "Sram Llc",
+  "Showa Corp",
+  "Lord Corporation",
+  "Sram Llc",
+  "Contitech Vibration Control Gmbh",
+  "Showa Corporation",
+  "Hayes Bicycle Group, Inc.",
+  "Hayes Bicycle Group, Inc.",
+  "Hayes Bicycle Group, Inc.",
+  "海斯自行車集團股份有限公司",
+  "Hayes Bicycle Group Inc.",
+  "Iko Sportartikel",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Hayes Bicyle Group Inc",
+  "Iko Sportartikel Handels-Gmbh",
+  "Iko Sportartikel-Handels-Gmbh",
+  "Showa Corporation",
+  "Shimano Kk",
+  "株式会社岛野",
+  "Dt Swiss Inc.",
+  "Firestone Industrial Products Company, Llc",
+  "Gustav Magenwirth Gmbh & Co. Kg",
+  "Continental Teves Ag & Co. Ohg",
+  "株式会社ショーワ",
+  "Continental Teves Ag & Co. Ohg",
+  "Fox Factory, Inc.",
+  "Zf Friedrichshafen Ag",
+  "Dt Swiss Inc.",
+  "Dt Swiss Inc.",
+  "DT Swiss AG",
+  "DT Swiss AG",
+  "Eko Sport, Inc.",
+  "什拉姆有限责任公司",
+  "常州协力汽车零部件有限公司",
+  "Hitachi Astemo, Ltd.",
+  "Safran Landing Systems",
+  "北京京西重工有限公司",
+  "Hyundai Motor Company",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc"
+ ],
+ "assignee_current": [
+  "SRAM LLC"
+ ],
+ "application": "US17/680,574",
+ "priority_date": "2022-02-25",
+ "filing_date": "2022-02-25",
+ "publication_date": "2024-01-30",
+ "grant_date": "2024-01-30",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2042-02-25",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "Example bicycle suspension components are described herein. An example suspension component includes a spring and a damper configured in a telescoping arrangement. The shock absorber has a first end and a second end opposite the first end. The second end has an eyelet. The example suspension component also includes a shock end mount coupled to the first end of the shock absorber. The shock end mount includes a frame bracket. The frame bracket includes a first frame attachment portion to be coupled to a frame of the bicycle. The eyelet on the second end of the shock absorber defines a second frame attachment portion to be coupled to the frame of the bicycle. The shock end mount includes an elastomeric member to enable relative movement between the shock absorber and the first frame attachment portion. The elastomeric member is disposed outside of a region between the first frame attachment portion and the second frame attachment portion.",
+ "family": [
+  "CN116654157A",
+  "DE102023104426A1",
+  "TW202411109A",
+  "TWI863142B",
+  "US11884359B2",
+  "US12698052B2",
+  "US20230271672A1",
+  "US20240116597A1"
+ ],
+ "cites": [
+  {
+   "pn": "BE425983A",
+   "title": ""
+  },
+  {
+   "pn": "GB191029850A",
+   "title": "Improvements in Spring Forks for Motor-cycles and other Vehicles."
+  },
+  {
+   "pn": "US1200446A",
+   "title": "Air-spring."
+  },
+  {
+   "pn": "GB104022A",
+   "title": "Improvements in Spring-frames for Motor Cycles and the like."
+  },
+  {
+   "pn": "GB116153A",
+   "title": "Improvements in Spring Frames for Cycles and the like."
+  },
+  {
+   "pn": "GB155973A",
+   "title": "Improvements in shock-absorbing devices for the frames of motor-cycles"
+  },
+  {
+   "pn": "GB408592A",
+   "title": "An improved suspension for motor bicycles, light cars and similar vehicles"
+  },
+  {
+   "pn": "US2212759A",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "CH289869A",
+   "title": "Liquid shock absorbers, in particular for motor vehicles."
+  },
+  {
+   "pn": "GB693660A",
+   "title": "Improvements relating to shock absorbers"
+  },
+  {
+   "pn": "GB752284A",
+   "title": "Improvements relating to wheel suspensions in motor cycles, motor scooters, or other light vehicles"
+  },
+  {
+   "pn": "DE1264165B",
+   "title": "Hydraulic vibration damper"
+  },
+  {
+   "pn": "DE1292018B",
+   "title": "Hydraulic steering shock absorber"
+  },
+  {
+   "pn": "DE1937147A1",
+   "title": "Device for attaching a telescopic shock absorber to the sprung vehicle body"
+  },
+  {
+   "pn": "DE2504202A1",
+   "title": "ELASTIC FASTENING FOR A SUPPORT SYSTEM"
+  },
+  {
+   "pn": "JPS5753139U",
+   "title": ""
+  },
+  {
+   "pn": "DE3301707A1",
+   "title": "HYDRAULIC TELESCOPIC SHOCK ABSORBER FOR A MOTOR VEHICLE, ESPECIALLY FOR A MOTORCYCLE"
+  },
+  {
+   "pn": "JPS604478A",
+   "title": "Front fork"
+  },
+  {
+   "pn": "DE3600845A1",
+   "title": "GAS SPRING BALANCER"
+  },
+  {
+   "pn": "US4791712A",
+   "title": "Modular piston with high strength tensile joint and method of manufacture"
+  },
+  {
+   "pn": "JPH0335334U",
+   "title": ""
+  },
+  {
+   "pn": "DE4032398A1",
+   "title": "Chair or recliner structure - is made in two parts movable by fluid pump arrangement with fluid pressure storage device and adjustment"
+  },
+  {
+   "pn": "JPH0526263A",
+   "title": "Side plate for one-way clutch"
+  },
+  {
+   "pn": "US5195766A",
+   "title": "Bicycle with front fork suspension"
+  },
+  {
+   "pn": "DE4212079A1",
+   "title": "Piston in fluid pressure spring - has valve plate and valve ring controlling flow of fluid through and past piston"
+  },
+  {
+   "pn": "JPH05315967A",
+   "title": "Decode circuit"
+  },
+  {
+   "pn": "JPH069996B2",
+   "title": "Front wheel shock absorber for motorcycles"
+  },
+  {
+   "pn": "JPH069995B2",
+   "title": "Front wheel shock absorber for motorcycles"
+  },
+  {
+   "pn": "JPH06322781A",
+   "title": "Two-stage construction method for large scale lng underground tank and composite underground tank structure"
+  },
+  {
+   "pn": "US5367918A",
+   "title": "Bicycle front fork shock absorbing device"
+  },
+  {
+   "pn": "JPH0649507Y2",
+   "title": "Front fork"
+  },
+  {
+   "pn": "JPH0791475A",
+   "title": "Stay damper piston structure"
+  },
+  {
+   "pn": "JPH0774024B2",
+   "title": "Front fork"
+  },
+  {
+   "pn": "JPH08300928A",
+   "title": "Suspension device for vehicle and electric control device for the device"
+  },
+  {
+   "pn": "JPH09119466A",
+   "title": "A pillar that carries an object"
+  },
+  {
+   "pn": "US5628388A",
+   "title": "Hydraulic shock absorber or spring leg for motor vehicles"
+  },
+  {
+   "pn": "US5649693A",
+   "title": "Position sensitive friction damper"
+  },
+  {
+   "pn": "JP2000009168A",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "DE29920363U1",
+   "title": "Damper rod for motorcycle shock absorbers"
+  },
+  {
+   "pn": "DE20100117U1",
+   "title": "Spring element"
+  },
+  {
+   "pn": "US6217049B1",
+   "title": "Bicycle suspension system with spring preload adjuster and hydraulic lockout device"
+  },
+  {
+   "pn": "JP2001241506A",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US6343807B1",
+   "title": "Multi-travel suspension fork for cycles"
+  },
+  {
+   "pn": "JP2002130354A",
+   "title": "Front fork"
+  },
+  {
+   "pn": "US6505719B2",
+   "title": "Damping apparatus for bicycle forks"
+  },
+  {
+   "pn": "JP2003014025A",
+   "title": "Front fork"
+  },
+  {
+   "pn": "DE20219730U1",
+   "title": "Spring structure for the suspension system of a vehicle, comprises a piston rod with at least one insert element whose rim is surrounded by a damping element bounded by at least two sides of the pot and/or a disk"
+  },
+  {
+   "pn": "US20030051957A1",
+   "title": "Shock absorber with a floating piston"
+  },
+  {
+   "pn": "US6651787B2",
+   "title": "Vibration damper"
+  },
+  {
+   "pn": "DE10229287A1",
+   "title": "Damper bearing with contoured end face for shock absorbers in motor vehicles"
+  },
+  {
+   "pn": "DE202004013640U1",
+   "title": "Sprung bicycle frame has deflection lever rotatably fastened on upper tube, swinging upwards to direct movement from rear wheel through spring strut to rear region of frame, to connection of upper tube and saddle tube"
+  },
+  {
+   "pn": "JP2005180615A",
+   "title": "Air spring device and suspension device"
+  },
+  {
+   "pn": "JP2006090381A",
+   "title": "Mounting structure to the vehicle body in the hydraulic shock absorber"
+  },
+  {
+   "pn": "CN1784337A",
+   "title": "Adjustable gas spring suspension system"
+  },
+  {
+   "pn": "WO2006095032A1",
+   "title": "Suspension system for motorcycle front forks"
+  },
+  {
+   "pn": "US7201260B2",
+   "title": "Subassembly for the amplitude-dependent absorption of shock"
+  },
+  {
+   "pn": "US20070119671A1",
+   "title": "Decoupled mono tube damper assembly"
+  },
+  {
+   "pn": "US20080041681A1",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "JP2008045604A",
+   "title": "Suspension coupling device"
+  },
+  {
+   "pn": "US7451860B2",
+   "title": "Shock absorber with amplitude damping"
+  },
+  {
+   "pn": "JP2009108916A",
+   "title": "vehicle"
+  },
+  {
+   "pn": "TW200942443A",
+   "title": "Bicycle suspension having stroke and damper adjustment"
+  },
+  {
+   "pn": "JP2009264500A",
+   "title": "Gas spring device"
+  },
+  {
+   "pn": "TW201004834A",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US20100117322A1",
+   "title": "Suspension fork for a bicycle"
+  },
+  {
+   "pn": "JP2011163550A",
+   "title": "Suspension"
+  },
+  {
+   "pn": "JP2012092945A",
+   "title": "Front fork"
+  },
+  {
+   "pn": "WO2012075236A1",
+   "title": "Frequency-dependent damper and rotary wing system"
+  },
+  {
+   "pn": "TW201228873A",
+   "title": "Travel adjustment mechanism for a suspension system"
+  },
+  {
+   "pn": "TW201241336A",
+   "title": "Control assembly for a bicycle shock absorber"
+  },
+  {
+   "pn": "DE102012012902A1",
+   "title": "Leveling Module"
+  },
+  {
+   "pn": "US20130313803A1",
+   "title": "Rubber isolation system incorporated between the compression rod and the gas spring assembly of a bicycle fork"
+  },
+  {
+   "pn": "WO2014009019A1",
+   "title": "Bicycle frame with pivotally mounted rear section"
+  },
+  {
+   "pn": "WO2015028510A1",
+   "title": "Suspension arrangement and bicycle comprising said suspension arrangement"
+  },
+  {
+   "pn": "US20150091271A1",
+   "title": "Suspension apparatus and suspension system"
+  },
+  {
+   "pn": "CN104648585A",
+   "title": "Bicycle suspension"
+  },
+  {
+   "pn": "US20160040741A1",
+   "title": "Suspension system"
+  },
+  {
+   "pn": "US9452651B2",
+   "title": "Suspension mount"
+  },
+  {
+   "pn": "DE102015115678A1",
+   "title": "fork"
+  },
+  {
+   "pn": "DE102015219168A1",
+   "title": "Damper bearings for motor vehicles"
+  },
+  {
+   "pn": "US9630679B2",
+   "title": "Spring leg of front fork"
+  },
+  {
+   "pn": "US20170167563A1",
+   "title": "Methods and apparatus for lubricating suspension components"
+  },
+  {
+   "pn": "JP2017180683A",
+   "title": "Front fork"
+  },
+  {
+   "pn": "US20170334504A1",
+   "title": "Suspension system"
+  },
+  {
+   "pn": "DE102017207523B3",
+   "title": "Piston-cylinder unit with blocking function"
+  },
+  {
+   "pn": "US10099743B2",
+   "title": "Suspension control system for a bicycle, bicycle, and suspension control method"
+  },
+  {
+   "pn": "US20180313423A1",
+   "title": "Multi-mode air shock"
+  },
+  {
+   "pn": "EP3403910A1",
+   "title": "Ram drive, in particular for a motor vehicle"
+  },
+  {
+   "pn": "US10166832B2",
+   "title": "Performance-variable bushings as well as gas spring and damper assemblies including same"
+  },
+  {
+   "pn": "US20190054973A1",
+   "title": "Suspension Including Coil Spring and Ambient Air Cushion"
+  },
+  {
+   "pn": "CN109572905A",
+   "title": "Controllable bicycle suspension"
+  },
+  {
+   "pn": "CN209705168U",
+   "title": "A kind of adjustable automobile seat damper"
+  },
+  {
+   "pn": "CN111043221A",
+   "title": "Damper Assembly"
+  },
+  {
+   "pn": "US10703158B2",
+   "title": "Air spring cover"
+  },
+  {
+   "pn": "US20220252126A1",
+   "title": "Assembly, shock absorber, and method for manufacturing assembly"
+  },
+  {
+   "pn": "US20220364626A1",
+   "title": "Diaphragm holder for an oleo-pneumatic-type shock absorber"
+  },
+  {
+   "pn": "US20230055754A1",
+   "title": "Fluid mount device for vehicle"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20240116595A1",
+   "title": "Bicycle suspension components"
+  },
+  {
+   "pn": "US20240116597A1",
+   "title": "Bicycle suspension components"
+  }
+ ],
+ "events": [
+  {
+   "date": "2022-02-25",
+   "type": "filed",
+   "title": "Application filed by SRAM LLC"
+  },
+  {
+   "date": "2022-02-25",
+   "type": "priority",
+   "title": "Priority to US17/680,574"
+  },
+  {
+   "date": "2023-02-18",
+   "type": "priority",
+   "title": "Priority to TW112105979A"
+  },
+  {
+   "date": "2023-02-23",
+   "type": "priority",
+   "title": "Priority to DE102023104426.5A"
+  },
+  {
+   "date": "2023-02-23",
+   "type": "priority",
+   "title": "Priority to CN202310160652.0A"
+  },
+  {
+   "date": "2023-08-31",
+   "type": "publication",
+   "title": "Publication of US20230271672A1"
+  },
+  {
+   "date": "2023-12-18",
+   "type": "priority",
+   "title": "Priority to US18/543,493"
+  },
+  {
+   "date": "2024-01-30",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2024-01-30",
+   "type": "publication",
+   "title": "Publication of US11884359B2"
+  },
+  {
+   "date": "2024-07-26",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2042-02-25",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}

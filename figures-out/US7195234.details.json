@@ -1,0 +1,364 @@
+{
+ "number": "US7195234",
+ "title": "Adjustable gas spring suspension system",
+ "inventors": [
+  "Brian T. Jordan",
+  "Christopher A. Shipman",
+  "John D. Cheever",
+  "Steven J. Olds"
+ ],
+ "assignee_original": [
+  "SRAM LLC",
+  "Hui-Hsiung Chen",
+  "Sram Corporation",
+  "Sram Corporation",
+  "Jose Gonzalez",
+  "Trek Bicycle Corporation",
+  "Mario Galasso",
+  "Penske Racing Shocks",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "ChangZhou Lant Gas Spring Co., Ltd.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Vorsprung Technologies, Ltd.",
+  "Dt Swiss Inc.",
+  "Hayes Bicycle Group, Inc.",
+  "比亚迪股份有限公司",
+  "ヤマハ発動機株式会社",
+  "주식회사 한국가스스프링",
+  "祁成",
+  "Anthony Diaz",
+  "Sram, Llc",
+  "Decathlon Sa",
+  "江苏捷尔特智能气动系统有限公司",
+  "Sram, Llc",
+  "徐州东宏机械制造有限公司",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Rockshox, Inc.",
+  "Chin-Song Tsai",
+  "Answer Products, Inc.",
+  "Bai, Kuo-An, Tai-Ping, Taichung",
+  "Fox Factory, Inc.",
+  "Biedermann Motech GmbH, 78054 Villingen-Schwenningen",
+  "東海ゴム工業株式会社",
+  "福隆尖端科技股份有限公司",
+  "Kazuo Yamaguchi",
+  "Kayaba Ind Co Ltd",
+  "Rockshox, Inc.",
+  "Chin-Song Tsai",
+  "Answer Products, Inc.",
+  "Fox Factory, Inc.",
+  "Bai, Kuo-An, Tai-Ping, Taichung",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Hui-Hsiung Chen",
+  "Hui-Hsiung Chen",
+  "Sram, Llc",
+  "Sram Corporation",
+  "Sram Corporation",
+  "Sram, Llc",
+  "Penske Racing Shocks",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Mario Galasso",
+  "Fox Factory, Inc.",
+  "Jose Gonzalez",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Trek Bicycle Corporation",
+  "Trek Bicycle Corp.",
+  "Trek Bicycle Corporation",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "ChangZhou Lant Gas Spring Co., Ltd.",
+  "Vorsprung Technologies, Ltd."
+ ],
+ "assignee_current": [
+  "SRAM LLC"
+ ],
+ "application": "US10/724,279",
+ "priority_date": "2003-11-28",
+ "filing_date": "2003-11-28",
+ "publication_date": "2007-03-27",
+ "grant_date": "2007-03-27",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2024-12-07",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A gas spring suspension system that adjusts the spring rate as the travel is adjusted. The suspension system includes a frame, a pressure chamber, a compression piston assembly, an adjustment assembly, a piston tube, and a shaft. The piston tube is operatively connected to the adjustment assembly and the compression piston assembly, and the compression piston assembly is configured to slidably displace along the piston tube to change the pressure in the pressure chamber. The adjustment assembly is associated with the frame and is operable to axially position the piston tube and, in turn the compression piston assembly, relative to the frame to adjust the travel of the suspension system. The shaft is configured to be variably positionable within the pressure chamber in response to axial displacement of the piston tube and the compression piston assembly by the adjustment assembly, the variable positioning of the shaft within the pressure chamber changing the pressure therein.",
+ "family": [
+  "CN100422036C",
+  "CN1784337A",
+  "DE602004006018D1",
+  "DE602004006018T2",
+  "EP1687197A1",
+  "EP1687197B1",
+  "TW200517298A",
+  "TWI243780B",
+  "US20050116399A1",
+  "US7195234B2",
+  "WO2005054046A1"
+ ],
+ "cites": [
+  {
+   "pn": "US6095541A",
+   "title": "Adjustable gas spring suspension system"
+  },
+  {
+   "pn": "EP1079139A1",
+   "title": "Adjustable pneumatic shock absorber for use with the front fork of a bicycle"
+  },
+  {
+   "pn": "US6343807B1",
+   "title": "Multi-travel suspension fork for cycles"
+  },
+  {
+   "pn": "DE20120257U1",
+   "title": "Pneumatic damping device for bicycles with adjustment facility"
+  },
+  {
+   "pn": "US6592136B2",
+   "title": "Bicycle fork cartridge assembly"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20070090624A1",
+   "title": "Travel adjustable front suspension fork"
+  },
+  {
+   "pn": "US20070262501A1",
+   "title": "Valve mechanism for a gas suspension system"
+  },
+  {
+   "pn": "US20080041681A1",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US20090267316A1",
+   "title": "Bicycle shock assemblies"
+  },
+  {
+   "pn": "US20110187076A1",
+   "title": "Bicycle Air Shock Assemblies With Tunable Suspension Performance"
+  },
+  {
+   "pn": "US20110215551A1",
+   "title": "Methods and apparatus for vehicle suspension having multiple gas volumes"
+  },
+  {
+   "pn": "US8403115B2",
+   "title": "Dual rate gas spring shock absorber"
+  },
+  {
+   "pn": "US20130134686A1",
+   "title": "Methods and apparatus for selective stiffness of vehicle suspension"
+  },
+  {
+   "pn": "US20140224607A1",
+   "title": "Bicycle fork having lock-out, blow-off, and adjustable blow-off threshold"
+  },
+  {
+   "pn": "US9186950B2",
+   "title": "Methods and apparatus for combined variable damping and variable spring rate suspension"
+  },
+  {
+   "pn": "US9188188B2",
+   "title": "Vehicle suspension damper"
+  },
+  {
+   "pn": "US9415653B2",
+   "title": "Gas spring with travel control"
+  },
+  {
+   "pn": "US9567029B2",
+   "title": "Integrated and self-contained suspension assembly having an on-the-fly adjustable air spring"
+  },
+  {
+   "pn": "US9656531B2",
+   "title": "Methods and apparatus for suspending vehicles"
+  },
+  {
+   "pn": "US9802670B2",
+   "title": "Gas spring curve control in an adjustable volume gas pressurized device"
+  },
+  {
+   "pn": "US9884664B2",
+   "title": "Methods and apparatus for selective stiffness of vehicle suspension"
+  },
+  {
+   "pn": "US10018239B2",
+   "title": "Travel control for a gas spring and gas spring having very short travel modes"
+  },
+  {
+   "pn": "US10288141B2",
+   "title": "Pressure-adjustable gas spring"
+  },
+  {
+   "pn": "US10723408B2",
+   "title": "Compression sensitive suspension dampening"
+  },
+  {
+   "pn": "US10941828B2",
+   "title": "Gas spring with travel control"
+  },
+  {
+   "pn": "US12442429B2",
+   "title": "High dynamic range suspension apparatus with selective fluid pressure communication"
+  }
+ ],
+ "events": [
+  {
+   "date": "2003-11-28",
+   "type": "filed",
+   "title": "Application filed by SRAM LLC"
+  },
+  {
+   "date": "2003-11-28",
+   "type": "priority",
+   "title": "Priority to US10/724,279"
+  },
+  {
+   "date": "2004-03-12",
+   "type": "reassignment",
+   "title": "Assigned to SRAM CORPORATION"
+  },
+  {
+   "date": "2004-11-16",
+   "type": "priority",
+   "title": "Priority to TW093135100A"
+  },
+  {
+   "date": "2004-11-29",
+   "type": "priority",
+   "title": "Priority to CNB2004800118370A"
+  },
+  {
+   "date": "2004-11-29",
+   "type": "priority",
+   "title": "Priority to DE602004006018T"
+  },
+  {
+   "date": "2004-11-29",
+   "type": "priority",
+   "title": "Priority to EP04812422A"
+  },
+  {
+   "date": "2004-11-29",
+   "type": "priority",
+   "title": "Priority to PCT/US2004/039890"
+  },
+  {
+   "date": "2005-06-02",
+   "type": "publication",
+   "title": "Publication of US20050116399A1"
+  },
+  {
+   "date": "2007-03-27",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2007-03-27",
+   "type": "publication",
+   "title": "Publication of US7195234B2"
+  },
+  {
+   "date": "2007-11-14",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK N.A., AS AGENT"
+  },
+  {
+   "date": "2008-10-01",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2008-10-01",
+   "type": "reassignment",
+   "title": "Assigned to SRAM CORPORATION"
+  },
+  {
+   "date": "2008-10-03",
+   "type": "reassignment",
+   "title": "Assigned to GENERAL ELECTRIC CAPITAL CORPORATION, AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2011-06-30",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2011-09-02",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A. AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2011-09-02",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A., AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2013-04-19",
+   "type": "reassignment",
+   "title": "Assigned to COMPOSITECH, INC., SRAM, LLC"
+  },
+  {
+   "date": "2024-12-07",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

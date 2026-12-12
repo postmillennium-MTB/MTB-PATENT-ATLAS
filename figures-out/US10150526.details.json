@@ -1,0 +1,240 @@
+{
+ "number": "US10150526",
+ "title": "Bicycle saddle post suspension",
+ "inventors": [
+  "Michael McAndrews",
+  "Brian Lampman"
+ ],
+ "assignee_original": [
+  "Specialized Bicycle Components Inc",
+  "Sram, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Michal KRISLO",
+  "Sram, Llc",
+  "Lord Corporation",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Yep Components Sagl",
+  "有限会社藤原ホイル",
+  "Markus Liebl",
+  "Knapp Thomas D",
+  "Hartway James W",
+  "Becker; William R.",
+  "Svendsen; Mark G.",
+  "Outback Bicycles, Inc.",
+  "Newman; William Michael",
+  "Rockshox, Inc.",
+  "Rockshox, Inc.",
+  "Fox Factory, Inc.",
+  "Yu-Jen Wang",
+  "Ezryd, Llc",
+  "Barefoot Darek C.",
+  "Dt Swiss Inc.",
+  "Mckinnon Paul G",
+  "Jung Yu Hsu",
+  "Specialized Bicycle Components, Inc.",
+  "Durashox Technology Co., Ltd.",
+  "Fox Factory, Inc.",
+  "Befra Electronic, S.R.O",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Knapp Engineering",
+  "Knapp Thomas D",
+  "Hartway James W",
+  "Newman; William Michael",
+  "Svendsen; Mark G.",
+  "Becker; William R.",
+  "Rockshox, Inc.",
+  "Outback Bicycles, Inc.",
+  "Rockshox, Inc.",
+  "Fox Factory, Inc.",
+  "Ezryd, Llc",
+  "Yu-Jen Wang",
+  "Dt Swiss Inc.",
+  "Barefoot Darek C.",
+  "Eko Sport, Inc.",
+  "Mckinnon Paul G",
+  "Fox Factory, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Durashox Technology Co., Ltd.",
+  "Jung Yu Hsu",
+  "Befra Electronic, S.R.O",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Michal KRISLO",
+  "Specialized Bicycle Components, Inc.",
+  "Sram, Llc",
+  "Sram, Llc"
+ ],
+ "assignee_current": [
+  "Specialized Bicycle Components Holding Co Inc"
+ ],
+ "application": "US14/885,067",
+ "priority_date": "2015-10-16",
+ "filing_date": "2015-10-16",
+ "publication_date": "2018-12-11",
+ "grant_date": "2018-12-11",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2036-06-22",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A bicycle saddle suspension assembly comprises a body configured to couple to a bicycle frame; a saddle support mechanism configured to couple to a bicycle saddle; a suspension spring that biases the saddle support mechanism in a first direction with respect to the body; and a damping apparatus configured to damp motion of the saddle support mechanism with respect to the body, the damping apparatus configured to reduce a level of damping responsive to a terrain-induced force.",
+ "family": [
+  "US10150526B2",
+  "US20170106927A1"
+ ],
+ "cites": [
+  {
+   "pn": "US5044648A",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US5094424A",
+   "title": "Bicycle seat post shock absorber assembly"
+  },
+  {
+   "pn": "US5829733A",
+   "title": "Adjustable height shock absorbing bicycle seat mounting assembly"
+  },
+  {
+   "pn": "US5855363A",
+   "title": "Spring and rebound support for bicycle seat"
+  },
+  {
+   "pn": "US5921572A",
+   "title": "Continuously compensating bicycle suspension system"
+  },
+  {
+   "pn": "US6070895A",
+   "title": "High efficiency bicycle seat suspension"
+  },
+  {
+   "pn": "US6095541A",
+   "title": "Adjustable gas spring suspension system"
+  },
+  {
+   "pn": "US6105987A",
+   "title": "Valve mechanism for damping system"
+  },
+  {
+   "pn": "US6135434A",
+   "title": "Shock absorber with positive and negative gas spring chambers"
+  },
+  {
+   "pn": "US6176476B1",
+   "title": "Suspension seatpost for the seat of a bicycle"
+  },
+  {
+   "pn": "US6349957B2",
+   "title": "Shock absorber for cycle and methodology incorporating the same"
+  },
+  {
+   "pn": "US20030034596A1",
+   "title": "Shock absorbing seat post"
+  },
+  {
+   "pn": "US6938887B2",
+   "title": "Suspension system for bicycles"
+  },
+  {
+   "pn": "US7025367B2",
+   "title": "Adjustable air cushion bicycle seat"
+  },
+  {
+   "pn": "US8398104B2",
+   "title": "Bicycle seat adjustable device"
+  },
+  {
+   "pn": "US8480064B2",
+   "title": "Bicycle with suspension"
+  },
+  {
+   "pn": "US8511655B2",
+   "title": "Bicycle seat post"
+  },
+  {
+   "pn": "US20130221713A1",
+   "title": "Seat post"
+  },
+  {
+   "pn": "US20150197308A1",
+   "title": "Electronically Controlled Suspension System, Method for Controlling a Suspension System and Computer Program"
+  },
+  {
+   "pn": "US20160355225A1",
+   "title": "Bicycle seatpost assembly"
+  },
+  {
+   "pn": "US20170096185A1",
+   "title": "Electrical seatpost assembly"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20210001941A1",
+   "title": "Adjustable seatpost"
+  },
+  {
+   "pn": "USD908046S1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US20210031852A1",
+   "title": "Bicycle seat suspension assembly and corresponding bicycle seat"
+  },
+  {
+   "pn": "US20230192207A1",
+   "title": "Pneumatic only height adjust seat post assembly"
+  }
+ ],
+ "events": [
+  {
+   "date": "2015-10-16",
+   "type": "filed",
+   "title": "Application filed by Specialized Bicycle Components Inc"
+  },
+  {
+   "date": "2015-10-16",
+   "type": "priority",
+   "title": "Priority to US14/885,067"
+  },
+  {
+   "date": "2015-11-30",
+   "type": "reassignment",
+   "title": "Assigned to SPECIALIZED BICYCLE COMPONENTS, INC."
+  },
+  {
+   "date": "2017-04-20",
+   "type": "publication",
+   "title": "Publication of US20170106927A1"
+  },
+  {
+   "date": "2018-12-11",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2018-12-11",
+   "type": "publication",
+   "title": "Publication of US10150526B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2036-06-22",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

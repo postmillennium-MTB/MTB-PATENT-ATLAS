@@ -1,0 +1,241 @@
+{
+ "number": "US12234879",
+ "title": "User accessible shock travel spacer",
+ "inventors": [
+  "Damon GILBERT",
+  "Andrew Laird",
+  "Bryan Wesley Anderson",
+  "William M. Becker",
+  "William O. Brown, IV"
+ ],
+ "assignee_original": [
+  "Fox Factory Inc",
+  "Fox Factory, Inc.",
+  "Motion Instruments Inc.",
+  "Sram, Llc",
+  "DRiV Automotive Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "美商賀氏精密機械",
+  "Goodyear Aerospace Corporation",
+  "Lord Corporation",
+  "Mts Systems Corporation",
+  "Lorin Robbins",
+  "Delphi Technologies Inc.",
+  "Akihiko Okimura",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Steven David Lee",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Incorporated",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Chun Po Huang",
+  "Suspa Gmbh",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Goodyear Aerospace Corporation",
+  "Lord Corporation",
+  "Mts Systems Corporation",
+  "Lorin Robbins",
+  "Fox Factory, Inc.",
+  "Akihiko Okimura",
+  "Delphi Technologies Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Incorporated",
+  "Steven David Lee",
+  "Fox Factory, Inc.",
+  "Chun Po Huang",
+  "Fox Factory, Inc.",
+  "Suspa Gmbh",
+  "Fox Factory, Inc."
+ ],
+ "assignee_current": [
+  "Fox Factory Inc"
+ ],
+ "application": "US17/225,942",
+ "priority_date": "2020-04-09",
+ "filing_date": "2021-04-08",
+ "publication_date": "2025-02-25",
+ "grant_date": "2025-02-25",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2042-09-19",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A user accessible shock travel spacer assembly is disclosed herein. The system is used on a shock assembly having a shaft with an initial predefined stroke length. A retaining cap having a retaining cap thickness and a retaining cap opening therethrough. The retaining cap opening having a diameter that is larger than an outer diameter (OD) of a shaft of a shock assembly. At least one fastener to fasten the retaining cap with a portion of the shock assembly about the shaft, such that the retaining cap reduces a stroke length of the shaft of the shock assembly by the retaining cap thickness.",
+ "family": [
+  "US12234879B2",
+  "US20210317891A1",
+  "US20250180089A1"
+ ],
+ "cites": [
+  {
+   "pn": "US3986118A",
+   "title": "Simplified wheel speed transducer"
+  },
+  {
+   "pn": "US5535861A",
+   "title": "Dual-rate linear damper"
+  },
+  {
+   "pn": "US5952823A",
+   "title": "Magnetostrictive linear displacement transducer for a shock absorber"
+  },
+  {
+   "pn": "US20030132074A1",
+   "title": "Adjustable suspension device for vehicles"
+  },
+  {
+   "pn": "US20040124051A1",
+   "title": "Vehicle suspension damper having a bouyant sleeve for limiting rebound"
+  },
+  {
+   "pn": "US20050087414A1",
+   "title": "Friction damper"
+  },
+  {
+   "pn": "US7374028B2",
+   "title": "Damper with pressure-sensitive compression damping"
+  },
+  {
+   "pn": "US7484603B2",
+   "title": "Shock absorber with electronic control"
+  },
+  {
+   "pn": "US20130221626A1",
+   "title": "Device for adjusting the height of a vehicle"
+  },
+  {
+   "pn": "US8627932B2",
+   "title": "Bypass for a suspension damper"
+  },
+  {
+   "pn": "US8838335B2",
+   "title": "Methods and apparatus for suspension set up"
+  },
+  {
+   "pn": "US8857580B2",
+   "title": "Remotely operated bypass for a suspension damper"
+  },
+  {
+   "pn": "US8955653B2",
+   "title": "Methods and apparatus for controlling a fluid damper"
+  },
+  {
+   "pn": "US9033122B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US9239090B2",
+   "title": "Suspension damper with remotely-operable valve"
+  },
+  {
+   "pn": "US9303712B2",
+   "title": "Methods and apparatus for position sensitive suspension damping"
+  },
+  {
+   "pn": "US20170184173A1",
+   "title": "Oil seal holder for shock absorber"
+  },
+  {
+   "pn": "US20170356520A1",
+   "title": "Guide/damping unit and piston housing unit"
+  },
+  {
+   "pn": "US10060499B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US10443671B2",
+   "title": "Remotely operated bypass for a suspension damper"
+  },
+  {
+   "pn": "US10737546B2",
+   "title": "Electronic compression and rebound control"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US12722442B2",
+   "title": "User accessible shock travel spacer"
+  }
+ ],
+ "events": [
+  {
+   "date": "2021-04-08",
+   "type": "filed",
+   "title": "Application filed by Fox Factory Inc"
+  },
+  {
+   "date": "2021-04-08",
+   "type": "priority",
+   "title": "Priority to US17/225,942"
+  },
+  {
+   "date": "2021-10-14",
+   "type": "publication",
+   "title": "Publication of US20210317891A1"
+  },
+  {
+   "date": "2022-04-05",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "2024-05-08",
+   "type": "priority",
+   "title": "Priority to US18/658,835"
+  },
+  {
+   "date": "2025-01-17",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INC."
+  },
+  {
+   "date": "2025-02-06",
+   "type": "priority",
+   "title": "Priority to US19/047,487"
+  },
+  {
+   "date": "2025-02-25",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2025-02-25",
+   "type": "publication",
+   "title": "Publication of US12234879B2"
+  },
+  {
+   "date": "2025-10-27",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2042-09-19",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

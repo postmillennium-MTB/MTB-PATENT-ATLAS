@@ -1,0 +1,206 @@
+{
+ "number": "US6471610",
+ "title": "Front derailleur for a bicycle",
+ "inventors": [
+  "Ching-Huan Tseng",
+  "Yu-Jen Chien"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Wickliffe Christopher Alan",
+  "Shimano Inc.",
+  "Darrell Voss",
+  "Shimano Inc.",
+  "Darrell Voss",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Paha Designs, Llc",
+  "Shimano Inc.",
+  "Paha Designs, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo Srl",
+  "Paha Designs, Llc",
+  "Huret Et Ses Fils",
+  "Sram Corporation",
+  "Shimano, Inc.",
+  "Huret Et Ses Fils",
+  "Sram Corporation",
+  "Shimano, Inc.",
+  "Wickliffe Christopher Alan",
+  "Christopher Alan Wickliffe",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Darrell Voss",
+  "Darrell Voss",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Paha Designs, Llc",
+  "Paha Designs, Llc",
+  "Paha Designs, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo Srl",
+  "Campagnolo S.r.l.",
+  "坎培诺洛有限公司",
+  "Campagnolo S.R.L."
+ ],
+ "assignee_current": [
+  "National Science and Technology Council"
+ ],
+ "application": "US09/589,208",
+ "priority_date": "2000-06-07",
+ "filing_date": "2000-06-07",
+ "publication_date": "2002-10-29",
+ "grant_date": "2002-10-29",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2020-07-14",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "The present invention discloses a front derailleur for a bicycle to shift a chain via a chain guide between at least two sprockets which are attached on a frame of the bicycle. The front derailleur includes a wire extending through a stopper which is attached on the frame of the bicycle for transmitting a tension. An actuating link is connected to the wire in response to the tension for driving the chain guide to shift the chain between the sprockets. A wire guide is mounted on a seat tube of the frame and connected with the wire between the stopper and the actuating link for straightening the wire substantially parallel to the seat tube, thereby reducing a friction between the wire and the stopper.",
+ "family": [
+  "US6471610B1"
+ ],
+ "cites": [
+  {
+   "pn": "US4452593A",
+   "title": "Guiding and actuating mechanism in particular for a bicycle derailleur"
+  },
+  {
+   "pn": "US5649877A",
+   "title": "Linear derailleur"
+  },
+  {
+   "pn": "US5857932A",
+   "title": "Cable operated control apparatus"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20020177498A1",
+   "title": "Front derailleur with annular chain guide, bicycle and method of operation"
+  },
+  {
+   "pn": "US20040127314A1",
+   "title": "Top pull type front derailleur"
+  },
+  {
+   "pn": "US20060063624A1",
+   "title": "Transmission systems and methods"
+  },
+  {
+   "pn": "US20070135249A1",
+   "title": "Top/bottom pull bicycle front derailleur"
+  },
+  {
+   "pn": "WO2006034213A3",
+   "title": "Transmission systems and methods"
+  },
+  {
+   "pn": "US20080300076A1",
+   "title": "Bicycle front derailleur assembly"
+  },
+  {
+   "pn": "US20130029795A1",
+   "title": "Bicycle Derailleur and Method"
+  },
+  {
+   "pn": "US20140128189A1",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "CN104176195A",
+   "title": "Bicycle front derailleur"
+  },
+  {
+   "pn": "US9033833B2",
+   "title": "Gear transmission and derailleur system"
+  },
+  {
+   "pn": "US20160068225A1",
+   "title": "Bicycle front derailleur"
+  },
+  {
+   "pn": "US9327792B2",
+   "title": "Gear transmission and derailleur system"
+  },
+  {
+   "pn": "US9334018B2",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US20170001685A1",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "IT201700015324A1",
+   "title": "Front derailleur for bicycle"
+  },
+  {
+   "pn": "US10207772B2",
+   "title": "Gear transmission and derailleur system"
+  }
+ ],
+ "events": [
+  {
+   "date": "2000-06-07",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2000-06-07",
+   "type": "priority",
+   "title": "Priority to US09/589,208"
+  },
+  {
+   "date": "2000-06-07",
+   "type": "reassignment",
+   "title": "Assigned to TSENG, CHING-HUAN"
+  },
+  {
+   "date": "2002-10-29",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2002-10-29",
+   "type": "publication",
+   "title": "Publication of US6471610B1"
+  },
+  {
+   "date": "2004-04-15",
+   "type": "reassignment",
+   "title": "Assigned to NATIONAL SCIENCE COUNCIL"
+  },
+  {
+   "date": "2020-07-14",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

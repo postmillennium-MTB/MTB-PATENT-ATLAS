@@ -1,0 +1,381 @@
+{
+ "number": "US12065214",
+ "title": "Wireless active suspension system",
+ "inventors": [
+  "Everet Owen Ericksen",
+  "Andrew DIAO",
+  "Mike FRAGUGLIA",
+  "Evan Peterson",
+  "James T. Pickett",
+  "Christian Jonathan Steven WRIGHT",
+  "Dean Armstrong"
+ ],
+ "assignee_original": [
+  "Fox Factory Inc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "惠州市德赛西威智能交通技术研究院有限公司",
+  "江西科技学院",
+  "Motorola, Inc.",
+  "Cannondale Corporation",
+  "Narad Networks, Inc.",
+  "The Goodyear Tire & Rubber Company",
+  "Cheng Alexander L",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Universidade De Tras-Os-Montes E Alto Douro",
+  "Microsoft Corporation",
+  "Adam E. Newham",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Allflex Usa, Inc.",
+  "Fox Factory, Incorporated",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "American Vehicular Sciences Llc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Dolby Laboratories Licensing Corporation",
+  "Cisco Technology, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Saint-Gobain Performance Plastics Pampus Gmbh",
+  "Ronald D. Shaw",
+  "Fedex Corporate Services, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Joshua Viner",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Motorola, Inc.",
+  "American Vehicular Sciences Llc",
+  "Cannondale Corporation",
+  "Cheng Alexander L",
+  "Narad Networks, Inc.",
+  "Fox Factory, Inc.",
+  "The Goodyear Tire & Rubber Company",
+  "Fox Factory, Inc.",
+  "Microsoft Corporation",
+  "Universidade De Tras-Os-Montes E Alto Douro",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Incorporated",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Adam E. Newham",
+  "Allflex Usa, Inc.",
+  "Fox Factory, Inc.",
+  "Dolby Laboratories Licensing Corporation",
+  "Cisco Technology, Inc.",
+  "Shimano Inc.",
+  "Saint-Gobain Performance Plastics Pampus Gmbh",
+  "Fox Factory, Inc.",
+  "Ronald D. Shaw",
+  "Fedex Corporate Services, Inc.",
+  "Joshua Viner",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc."
+ ],
+ "assignee_current": [
+  "Fox Factory Inc"
+ ],
+ "application": "US17/561,035",
+ "priority_date": "2020-12-28",
+ "filing_date": "2021-12-23",
+ "publication_date": "2024-08-20",
+ "grant_date": "2024-08-20",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2042-07-27",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A wireless active suspension system is disclosed. The system includes at least one sensor mounted to an unsprung mass of a vehicle, the sensor having a low power wireless communication capability, the at least one sensor to send a sensor data transmission. The system also includes a controller in wireless communication with the at least one sensor, wherein the controller receives the sensor data from the at least one sensor and communicates an adjustment command to modify at least one damping characteristic of at least one damper.",
+ "family": [
+  "EP4019304A1",
+  "EP4019304B1",
+  "EP4588771A2",
+  "EP4588771A3",
+  "US12065214B2",
+  "US12428098B2",
+  "US20220204121A1",
+  "US20240367748A1"
+ ],
+ "cites": [
+  {
+   "pn": "US5432790A",
+   "title": "Method for allocating internodal link bandwidth in a packet oriented communication network to guarantee delay quality-of-service"
+  },
+  {
+   "pn": "US5971116A",
+   "title": "Electronic suspension system for a wheeled vehicle"
+  },
+  {
+   "pn": "US20020075875A1",
+   "title": "Broadband system with transmission scheduling and flow control"
+  },
+  {
+   "pn": "US6498967B1",
+   "title": "Tire initiated vehicle control system"
+  },
+  {
+   "pn": "US7002984B1",
+   "title": "Method and apparatus for parallel operation in a multiple access network"
+  },
+  {
+   "pn": "US7374028B2",
+   "title": "Damper with pressure-sensitive compression damping"
+  },
+  {
+   "pn": "US7484603B2",
+   "title": "Shock absorber with electronic control"
+  },
+  {
+   "pn": "US20100211253A1",
+   "title": "Intelligent continuous monitoring system for application in shock absorbers"
+  },
+  {
+   "pn": "US7995034B2",
+   "title": "Input device having a presence sensor"
+  },
+  {
+   "pn": "US20130316649A1",
+   "title": "Smart pairing using bluetooth® technology"
+  },
+  {
+   "pn": "US8627932B2",
+   "title": "Bypass for a suspension damper"
+  },
+  {
+   "pn": "US8838335B2",
+   "title": "Methods and apparatus for suspension set up"
+  },
+  {
+   "pn": "US8857580B2",
+   "title": "Remotely operated bypass for a suspension damper"
+  },
+  {
+   "pn": "US20140336524A1",
+   "title": "Animal health monitoring system"
+  },
+  {
+   "pn": "US8955653B2",
+   "title": "Methods and apparatus for controlling a fluid damper"
+  },
+  {
+   "pn": "US9033122B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "EP2905157A1",
+   "title": "Apparatus for suspension adjustment"
+  },
+  {
+   "pn": "US9239090B2",
+   "title": "Suspension damper with remotely-operable valve"
+  },
+  {
+   "pn": "US9303712B2",
+   "title": "Methods and apparatus for position sensitive suspension damping"
+  },
+  {
+   "pn": "US9452654B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US9593521B2",
+   "title": "Vehicle component control methods and systems"
+  },
+  {
+   "pn": "US9623716B2",
+   "title": "Suspension with hydraulic preload adjust"
+  },
+  {
+   "pn": "US9682604B2",
+   "title": "Methods and apparatus for selective spring pre-load adjustment"
+  },
+  {
+   "pn": "US9797467B2",
+   "title": "Methods and apparatus for combined variable damping and variable spring rate suspension"
+  },
+  {
+   "pn": "US20180054688A1",
+   "title": "Personal Audio Lifestyle Analytics and Behavior Modification Feedback"
+  },
+  {
+   "pn": "US20180152487A1",
+   "title": "Predicting utilization of a shared collaboration resource"
+  },
+  {
+   "pn": "US10036443B2",
+   "title": "Methods and apparatus for suspension adjustment"
+  },
+  {
+   "pn": "US10047817B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US10060499B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US20190092116A1",
+   "title": "Suspension assembly and method of making and using the same"
+  },
+  {
+   "pn": "US20190184782A1",
+   "title": "Off-road vehicle suspension monitoring and adjustment system"
+  },
+  {
+   "pn": "US20190287063A1",
+   "title": "Methods of Performing a Dispatched Consumer-to-Store Logistics Operation Related to an Item Being Replaced Using a Modular Autonomous Bot Apparatus Assembly and a Dispatch Server"
+  },
+  {
+   "pn": "US10443671B2",
+   "title": "Remotely operated bypass for a suspension damper"
+  },
+  {
+   "pn": "US10737546B2",
+   "title": "Electronic compression and rebound control"
+  },
+  {
+   "pn": "US20200298925A1",
+   "title": "Safety integrated personal mobility vehicle"
+  },
+  {
+   "pn": "US10933710B2",
+   "title": "Modular electronic damping control"
+  },
+  {
+   "pn": "US10988198B2",
+   "title": "Bicycle electric suspension"
+  },
+  {
+   "pn": "US20220210650A1",
+   "title": "Wireless switch for an active component"
+  },
+  {
+   "pn": "US20220266939A1",
+   "title": "Orientationally flexible bump sensor"
+  },
+  {
+   "pn": "US20230081873A1",
+   "title": "Wireless active suspension system with at least one wireless sensor coupled with at least one unsprung mass"
+  },
+  {
+   "pn": "US11840310B2",
+   "title": "Control device for human-powered vehicle"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20250269696A1",
+   "title": "Tire pressure inclusive semi-active damping"
+  }
+ ],
+ "events": [
+  {
+   "date": "2021-12-23",
+   "type": "filed",
+   "title": "Application filed by Fox Factory Inc"
+  },
+  {
+   "date": "2021-12-23",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INC."
+  },
+  {
+   "date": "2021-12-23",
+   "type": "priority",
+   "title": "Priority to US17/561,035"
+  },
+  {
+   "date": "2021-12-28",
+   "type": "priority",
+   "title": "Priority to EP25177994.8A"
+  },
+  {
+   "date": "2021-12-28",
+   "type": "priority",
+   "title": "Priority to EP21218025.1A"
+  },
+  {
+   "date": "2022-04-05",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "2022-06-30",
+   "type": "publication",
+   "title": "Publication of US20220204121A1"
+  },
+  {
+   "date": "2024-07-18",
+   "type": "priority",
+   "title": "Priority to US18/777,417"
+  },
+  {
+   "date": "2024-08-20",
+   "type": "publication",
+   "title": "Publication of US12065214B2"
+  },
+  {
+   "date": "2024-08-20",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2025-10-27",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2042-07-27",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

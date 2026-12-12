@@ -1,0 +1,338 @@
+{
+ "number": "US11713093",
+ "title": "Smart device application with customizable tunes for active valve control",
+ "inventors": [
+  "Everet Owen Ericksen",
+  "Evan Peterson",
+  "Nobuhiko Negishi",
+  "James T. Pickett",
+  "Andrew DIAO",
+  "Mike FRAGUGLIA"
+ ],
+ "assignee_original": [
+  "Fox Factory Inc",
+  "Fox Factory, Inc.",
+  "Harley-Davidson Motor Company Group, LLC",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Motion Instruments Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Renault Sas",
+  "Fox Factory, Inc.",
+  "Land Energy, Inc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Goodyear Aerospace Corporation",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Atsugi Motor Parts Company, Limited",
+  "Witte Don C",
+  "Nippondenso Co., Ltd.",
+  "The University Of Toledo",
+  "Mts Systems Corporation",
+  "Bohn; David D.",
+  "K2 Bike Inc.",
+  "Active Control Experts, Inc.",
+  "Shimano, Inc.",
+  "Larry D. Miller",
+  "Fox Factory, Inc.",
+  "Jri Development Group, Llc",
+  "Shimano, Inc.",
+  "Mario Galasso",
+  "Shimano, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "At&T Intellectual Property I, L.P.",
+  "Giant Manufacturing Co. Ltd",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Cycles Lapierre",
+  "Inventus Engineering Gmbh",
+  "Saint-Gobain Performance Plastics Pampus Gmbh",
+  "Fox Factory, Inc.",
+  "Dt Swiss Ag",
+  "Goodyear Aerospace Corporation",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Atsugi Motor Parts Company, Limited",
+  "Witte Don C",
+  "Nippondenso Co., Ltd.",
+  "The University Of Toledo",
+  "Mts Systems Corporation",
+  "Bohn; David D.",
+  "K2 Bike Inc.",
+  "Active Control Experts, Inc.",
+  "Shimano, Inc.",
+  "Larry D. Miller",
+  "Fox Factory, Inc.",
+  "Jri Development Group, Llc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Mario Galasso",
+  "Shimano, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Shimano, Inc.",
+  "Cycles Lapierre",
+  "At&T Intellectual Property I, L.P.",
+  "Giant Manufacturing Co. Ltd",
+  "Shimano Inc.",
+  "Inventus Engineering Gmbh",
+  "Saint-Gobain Performance Plastics Pampus Gmbh",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Harley-Davidson Motor Company Group, LLC",
+  "Harley-Davidson Motor Company, Inc.",
+  "Harley-Davidson Motor Company, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc."
+ ],
+ "assignee_current": [
+  "Fox Factory Inc"
+ ],
+ "application": "US17/005,174",
+ "priority_date": "2019-08-29",
+ "filing_date": "2020-08-27",
+ "publication_date": "2023-08-01",
+ "grant_date": "2023-08-01",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2041-06-10",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A system and method for utilizing an active valve customizable tune application is disclosed. The system includes a mobile device having a memory, an active valve tune application, and at least one processor. The processor initiates the active valve tune application, receives, from a database, an active valve suspension tune having a number of performance range adjustable settings, and receives user related input information. At least one of the performance range adjustable settings is modified based on the received input information to generate a modified active valve suspension tune. The system includes an active suspension of a vehicle, wherein the modified active valve suspension tune is implemented by the active suspension.",
+ "family": [
+  "EP4021743A1",
+  "US11713093B2",
+  "US12151771B2",
+  "US12497125B2",
+  "US20210061405A1",
+  "US20230356801A1",
+  "US20250187697A1",
+  "WO2021041950A1"
+ ],
+ "cites": [
+  {
+   "pn": "US3986118A",
+   "title": "Simplified wheel speed transducer"
+  },
+  {
+   "pn": "US4773671A",
+   "title": "Method of controlling damping force of damper"
+  },
+  {
+   "pn": "US4984819A",
+   "title": "Automotive suspension system and shock absorber therefor"
+  },
+  {
+   "pn": "US5027303A",
+   "title": "Measuring apparatus for pedal-crank assembly"
+  },
+  {
+   "pn": "US5105918A",
+   "title": "Detection of damping force for shock absorber control"
+  },
+  {
+   "pn": "US5390949A",
+   "title": "Active suspension systems and components using piezoelectric sensing and actuation devices"
+  },
+  {
+   "pn": "US5952823A",
+   "title": "Magnetostrictive linear displacement transducer for a shock absorber"
+  },
+  {
+   "pn": "US6149174A",
+   "title": "Electronically controlled bicycle suspension apparatus"
+  },
+  {
+   "pn": "US6244398B1",
+   "title": "Shock absorber with variable bypass damping"
+  },
+  {
+   "pn": "US6427812B2",
+   "title": "Damper and valve"
+  },
+  {
+   "pn": "US6863291B2",
+   "title": "Bicycle suspension"
+  },
+  {
+   "pn": "US6935157B2",
+   "title": "Anti-bob system for cycles"
+  },
+  {
+   "pn": "US7374028B2",
+   "title": "Damper with pressure-sensitive compression damping"
+  },
+  {
+   "pn": "US20090171532A1",
+   "title": "Method, system, and device for optimizing a vehicle's suspension"
+  },
+  {
+   "pn": "US20100327542A1",
+   "title": "Apparatus for controlling a bicycle suspension element"
+  },
+  {
+   "pn": "US20110202236A1",
+   "title": "Methods and apparatus for suspension adjustment"
+  },
+  {
+   "pn": "US20130090195A1",
+   "title": "Apparatus for controlling multiple bicycle operating characteristics"
+  },
+  {
+   "pn": "US20130144489A1",
+   "title": "Methods and apparatus for suspension set up"
+  },
+  {
+   "pn": "US8627932B2",
+   "title": "Bypass for a suspension damper"
+  },
+  {
+   "pn": "US8857580B2",
+   "title": "Remotely operated bypass for a suspension damper"
+  },
+  {
+   "pn": "US20150112512A1",
+   "title": "Mobile device intermediary for vehicle adaptation"
+  },
+  {
+   "pn": "US20150130153A1",
+   "title": "Automatic shock absorber system for bicycle"
+  },
+  {
+   "pn": "US9033122B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US9199690B2",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US9239090B2",
+   "title": "Suspension damper with remotely-operable valve"
+  },
+  {
+   "pn": "EP3010793A1",
+   "title": "Suspension system for a bicycle"
+  },
+  {
+   "pn": "DE102015107738A1",
+   "title": "Two- or three-wheeled component, two- or three-wheeler and method"
+  },
+  {
+   "pn": "US20190092116A1",
+   "title": "Suspension assembly and method of making and using the same"
+  },
+  {
+   "pn": "WO2021041950A1",
+   "title": "Smart device application with customizable tunes for active valve control"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20210155313A1",
+   "title": "Selecting different suspension tunes via a manually operated switch"
+  },
+  {
+   "pn": "US20220266647A1",
+   "title": "Vehicle adaptive ride height system and method of controlling a vehicle"
+  },
+  {
+   "pn": "US20240227485A1",
+   "title": "Rough road detection"
+  },
+  {
+   "pn": "US20250153789A1",
+   "title": "Remote electronic shock adjuster"
+  }
+ ],
+ "events": [
+  {
+   "date": "2020-08-27",
+   "type": "priority",
+   "title": "Priority to US17/005,174"
+  },
+  {
+   "date": "2020-08-27",
+   "type": "filed",
+   "title": "Application filed by Fox Factory Inc"
+  },
+  {
+   "date": "2020-08-27",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INC."
+  },
+  {
+   "date": "2020-08-28",
+   "type": "priority",
+   "title": "Priority to PCT/US2020/048591"
+  },
+  {
+   "date": "2020-08-28",
+   "type": "priority",
+   "title": "Priority to EP20768853.2A"
+  },
+  {
+   "date": "2021-03-04",
+   "type": "publication",
+   "title": "Publication of US20210061405A1"
+  },
+  {
+   "date": "2022-04-05",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "2023-07-20",
+   "type": "priority",
+   "title": "Priority to US18/224,431"
+  },
+  {
+   "date": "2023-08-01",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2023-08-01",
+   "type": "publication",
+   "title": "Publication of US11713093B2"
+  },
+  {
+   "date": "2024-10-24",
+   "type": "priority",
+   "title": "Priority to US18/926,151"
+  },
+  {
+   "date": "2025-10-27",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2041-06-10",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}
