@@ -1,0 +1,59 @@
+# One-off data collection for the card-by-card review (branch only, never
+# merged). Runs on push to claude/card-review-data.
+name: Card review data
+on:
+  push:
+    branches: [claude/card-review-data]
+    paths: [".github/workflows/card-review.yml", "tools/card_review/**"]
+permissions:
+  contents: write
+jobs:
+  shard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        k: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+          python -m pip install --quiet opencv-python-headless numpy
+      - run: cd tools/citation_map && node extract.js
+      - run: python3 tools/card_review/collect.py ${{ matrix.k }} 4
+      - run: tar czf raw-${{ matrix.k }}.tgz -C out raw && rm -rf out/raw
+        if: always()
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "shard-${{ matrix.k }}", path: "out/" }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "raw-${{ matrix.k }}", path: "raw-${{ matrix.k }}.tgz" }
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/card_review/links.py
+      - uses: actions/upload-artifact@v4
+        with: { name: "links", path: "out/" }
+  commit:
+    needs: [shard, links]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: "shard-*", path: "review-data", merge-multiple: true }
+      - uses: actions/download-artifact@v4
+        with: { name: links, path: "review-data" }
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          mkdir -p tools/card_review/data && cp review-data/*.json tools/card_review/data/
+          git add tools/card_review/data
+          git commit -m "Card review: collected records" && git push origin HEAD:claude/card-review-data
