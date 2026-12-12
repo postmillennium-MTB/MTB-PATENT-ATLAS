@@ -39,9 +39,9 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 |---|---|
 | **Total entries** | 891 |
 | **Year range** | 1869 – 2026 |
-| **Active patents** | 364 |
-| **Expired patents** | 449 |
-| **Pending applications** | 47 |
+| **Active patents** | 371 |
+| **Expired patents** | 450 |
+| **Pending applications** | 40 |
 | **Confirmed no patent** | 12 |
 | **Litigated entries** | 31 |
 | **Patent Fights (named rivalries)** | 9 |
@@ -1223,3 +1223,4 @@ Facts, figures and quotations taken from third-party studies and sources remain 
 - 2026-12-11: Seven patent cards (batch 35): Shimano fork crown that holds an electrical connector (US 6,609,722), Giant full-suspension frame design (US D390,506), Shimano rear derailleur with a sprung, swinging base (US 5,961,409), RockShox fork that lubricates its sliders with a small oil bath (US 5,934,697), Fox shock travel spacer the rider can fit (US 12,234,879), a low-riding two-piece frame sprung at one pivot (US 7,234,718) and Shimano top-pull front derailleur with a cable roller (US 7,014,584). Tier v (verified on Google Patents).
 - 2026-12-11: Seven patent cards (batch 36): Specialized air shock that lowers its pressure by venting a second chamber (US 8,740,237), a roller beside the chain ring that stops a bouncing chain from snaring (US 6,190,275), Hodaka suspension seatpost with an elastic insert in an air chamber (US 9,957,008), Shimano cassette with spacer studs between neighboring sprockets (US 7,585,240), Shimano top-pull front derailleur (US 5,779,581), a one-piece rubber boot that seals a rear derailleur's linkage (US 6,203,459) and Procycle mitered head tube junction (US 6,375,210). Tier v (verified on Google Patents).
 - 2026-12-11: Seven patent cards (batch 37): Shimano electronic suspension that briefly unlocks to change ride height (US 8,489,277), SRAM chainring with teeth clad in a harder outer layer (US 9,328,814), Exedy suspension fork sprung inside the steerer tube (US 5,911,428), a hitch rack that hangs bicycles by their wheels through the spokes (US 9,102,280), Specialized rear dropouts with lipped slots for the hub's end caps (US 8,075,010), Klein rear dropout with a size-set seat stay angle (US 5,906,385) and Shimano bottom bracket unit that springs a rear frame around the crank axle (US 7,222,870). Tier v (verified on Google Patents).
+- 2026-12-11: Card review: eight cards for published applications updated to the patents they became. Sotto Group Turntable is now US 8,430,415 (granted 2013, since lapsed for unpaid fees); Norco HVP6 is US 12,715,539 and 12,715,540; Fox multiple gas volumes is US 11,951,793 (plus 12,709,127); Fox integrated active valve is US 12,715,257; TQ HPR's EP 3,163,122 is granted; Saris MHS is US 12,807,077; Nicolai's clutch and shifting method are US 12,612,947 and 12,612,132; Lauf's rear-suspension filing is US 12,275,485. Grant dates and expiry from each patent's Google Patents record; old card links forward to the new numbers.
