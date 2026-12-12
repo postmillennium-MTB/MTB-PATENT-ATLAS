@@ -1,0 +1,636 @@
+{
+ "number": "US9873481",
+ "title": "Multi-sprocket arrangement for a bicycle",
+ "inventors": [
+  "Henrik Braedt"
+ ],
+ "assignee_original": [
+  "SRAM Deutschland GmbH",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "D3 Innovation Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Marcin GOLEC",
+  "Sunstar Singapore Pte. Ltd.",
+  "Zuma Innovation S L",
+  "ZUMA Innovation, S.L.",
+  "ZUMA Innovation, S.L.",
+  "株式会社シマノ",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "SRAM Deutschland GmbH",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "SRAM Deutschland GmbH",
+  "Sram Deutschland Gmbh",
+  "Maeda Industries, Ltd.",
+  "Gehl Company",
+  "Gehl Company",
+  "エタブリスマン・ルイ・ゴシオン",
+  "Shimano Industrial Company Limited",
+  "Shimano Industrial Company Limited",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Campagnolo Srl",
+  "Fichtel & Sachs Ag",
+  "Shimano Inc.",
+  "Liou; Yan-Shing",
+  "Su; Bor-Lin",
+  "Tracer Company, Ltd.",
+  "Industrial Development Bureau",
+  "Fichtel & Sachs Ag",
+  "Industrial Technology Research Institute",
+  "Tracer Company, Ltd.",
+  "Leng; Chi Chih",
+  "Sram Deutschland Gmbh",
+  "Shimano, Inc.",
+  "National Science Council",
+  "Lii; Jia-Miin",
+  "Shimano Inc",
+  "Sunstar Giken Kabushiki Kaisha",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Wigsten Mark Macdonald",
+  "Apex Bicycle Components Corporation Ltd.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Sram Corporation",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Tsubakimoto Chain Co.",
+  "Campagnolo S.R.L.",
+  "Toyota Motor Corp",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Wick Werks, LLC",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Wick Werks, LLC",
+  "Ad Ii Engineering Inc",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Juy Lucien",
+  "Nippon Steel Corporation",
+  "松下電工株式会社",
+  "株式会社シマノ",
+  "Maeda Industries, Ltd.",
+  "Mori San Tsuaa:Kk",
+  "陈俊雄",
+  "Fichtel & Sachs Ag",
+  "株式会社小松製作所",
+  "株式会社シマノ",
+  "Chalin Cluster Corporation",
+  "株式会社椿本チエイン",
+  "Nobuo Ozaki",
+  "Shimano, Inc.",
+  "Sram Deutschland Gmbh",
+  "CAMPAGNOLO S.r.l.",
+  "Zf Friedrichshafen Ag",
+  "Sen-Biao Lai",
+  "森標 ▲ライ▼",
+  "Choi Yun Seok",
+  "中山新宝精密科技有限公司",
+  "Shimano Inc.",
+  "Wolf Tooth Components, LLC",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Maeda Industries, Ltd.",
+  "Gehl Company",
+  "Gehl Company",
+  "Shimano Industrial Company Limited",
+  "エタブリスマン・ルイ・ゴシオン",
+  "Shimano Industrial Company Limited",
+  "Shimano Industrial Co",
+  "Shimano Industrial Co",
+  "Shimano Inc.",
+  "Shimano Corporation",
+  "Shimano, Inc.",
+  "Shimano Inc",
+  "Shimano Kk",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Campagnolo Srl",
+  "Fichtel & Sachs Ag",
+  "Fichtel & Sachs Ag",
+  "Fichtel & Sachs Ag",
+  "Tracer Company, Ltd.",
+  "Liou; Yan-Shing",
+  "Su; Bor-Lin",
+  "Industrial Development Bureau",
+  "Sunstar Giken Kabushiki Kaisha",
+  "Sram Deutschland Gmbh",
+  "Industrial Technology Research Institute",
+  "Tracer Company, Ltd.",
+  "Leng; Chi Chih",
+  "National Science Council",
+  "Shimano, Inc.",
+  "Lii; Jia-Miin",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Wigsten Mark Macdonald",
+  "Apex Bicycle Components Corporation Ltd.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Sram Corporation",
+  "Sram Deutschland Gmbh",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Wick Werks, LLC",
+  "Tsubakimoto Chain Co.",
+  "Campagnolo S.R.L.",
+  "Wick Werks, LLC",
+  "Wick Werks, LLC",
+  "Toyota Motor Corp",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram Deutschland Gmbh",
+  "Ad Ii Engineering Inc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "Shimano Inc.",
+  "Marcin GOLEC",
+  "Sunstar Singapore Pte. Ltd.",
+  "Sunstar Singapore Pte. Ltd."
+ ],
+ "assignee_current": [
+  "SRAM Deutschland GmbH"
+ ],
+ "application": "US14/883,564",
+ "priority_date": "2014-10-14",
+ "filing_date": "2015-10-14",
+ "publication_date": "2018-01-23",
+ "grant_date": "2018-01-23",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2036-03-28",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A multi-sprocket arrangement for a rear wheel hub of a bicycle may have improved gearshift characteristics, reduced vibrations during skewed running, and improved wear characteristics. The multi-sprocket arrangement includes a multiplicity of sprockets of different diameters, wherein at least one of the sprockets has a multiplicity of teeth. Also on the circumference of said sprocket, as viewed in a circumferential direction, at least one sequence of teeth is provided in which, with regard to their material thickness, a thin tooth is followed by a thick tooth which is followed in turn by another thin tooth. The sprocket has an impression and/or a passage recess which form at least one gearshift path and permit a shift between two adjacent sprockets.",
+ "family": [
+  "CN105644700A",
+  "CN105644700B",
+  "CN110901823A",
+  "CN110901823B",
+  "CN113212633A",
+  "CN113212633B",
+  "DE102015219522A1",
+  "DE102015219522B4",
+  "EP3009339A1",
+  "EP3009339B1",
+  "EP3770054A1",
+  "EP3770054B1",
+  "TW201623084A",
+  "TW202028055A",
+  "TW202321106A",
+  "TWI688514B",
+  "TWI773985B",
+  "TWI805497B",
+  "US10800488B2",
+  "US11866126B2",
+  "US20160101825A1",
+  "US20180170480A1",
+  "US20210053651A1",
+  "US9873481B2"
+ ],
+ "cites": [
+  {
+   "pn": "US590649A",
+   "title": "Sprocket wheel and chain"
+  },
+  {
+   "pn": "US3956943A",
+   "title": "Bicycle sprocket wheel"
+  },
+  {
+   "pn": "US3969947A",
+   "title": "Tapered tooth sprocket"
+  },
+  {
+   "pn": "US4174642A",
+   "title": "Chain drive including sprocket having alternate wide and narrow teeth"
+  },
+  {
+   "pn": "JPS5642489U",
+   "title": ""
+  },
+  {
+   "pn": "JPS60104866A",
+   "title": "Rotary toothed wheel gearing for chain driving system"
+  },
+  {
+   "pn": "US4598608A",
+   "title": "Gear crank for a bicycle"
+  },
+  {
+   "pn": "JPH01171795U",
+   "title": ""
+  },
+  {
+   "pn": "US4889521A",
+   "title": "Multistage sprocket assembly for a bicycle"
+  },
+  {
+   "pn": "EP0444556A1",
+   "title": "Multi-stage sprocket assembly for bicycle"
+  },
+  {
+   "pn": "US5192249A",
+   "title": "Multi-stage sprocket assembly for bicycle"
+  },
+  {
+   "pn": "US5192248A",
+   "title": "Multi-stage sprocket assembly for bicycle"
+  },
+  {
+   "pn": "DE4418407A1",
+   "title": "Chain sprocket arrangement for bicycles"
+  },
+  {
+   "pn": "DE4330989A1",
+   "title": "Derailleur gears, especially for bicycles"
+  },
+  {
+   "pn": "US5413534A",
+   "title": "Chain shift aiding structure for bicycle sprocket"
+  },
+  {
+   "pn": "US5514042A",
+   "title": "Multistage sprocket mechanism for a bicycle"
+  },
+  {
+   "pn": "US5545096A",
+   "title": "Sprocket mechanism for a multistage bicycle"
+  },
+  {
+   "pn": "US5609536A",
+   "title": "Bicycle freewheel gear cluster gear-shifting mechanism"
+  },
+  {
+   "pn": "US5690570A",
+   "title": "Multistage sprocket assembly for a bicycle"
+  },
+  {
+   "pn": "US5738603A",
+   "title": "Derailleur"
+  },
+  {
+   "pn": "US5876296A",
+   "title": "Gear shifting sprocket set for bicycle chain wheel"
+  },
+  {
+   "pn": "US5935033A",
+   "title": "Multi-stage sprocket assembly for bicycle"
+  },
+  {
+   "pn": "US5971878A",
+   "title": "Multiple sprocket assembly for bicycle"
+  },
+  {
+   "pn": "US6007442A",
+   "title": "Multiple sprocket for a bicycle gear shifting mechanism"
+  },
+  {
+   "pn": "US6013001A",
+   "title": "Bicycle sprocket having recesses beneath chain receiving edges"
+  },
+  {
+   "pn": "US6045472A",
+   "title": "Integrated up-and downshifting configuration of a multistage sprocket assembly for a bicycle"
+  },
+  {
+   "pn": "US6139456A",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "JP2000355295A",
+   "title": "Multi-stage sprocket device for bicycle"
+  },
+  {
+   "pn": "US6203462B1",
+   "title": "Sprocket"
+  },
+  {
+   "pn": "US6264575B1",
+   "title": "Freewheel for a bicycle"
+  },
+  {
+   "pn": "US6340338B1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20020098934A1",
+   "title": "Sprocket system for inverted tooth chain"
+  },
+  {
+   "pn": "US20030073530A1",
+   "title": "Tooth contour structure for large sprocket set of bicycle"
+  },
+  {
+   "pn": "US6666786B2",
+   "title": "Chamfered sprocket assembly"
+  },
+  {
+   "pn": "US20040009838A1",
+   "title": "Sprocket of a chain transmission for a bicycle"
+  },
+  {
+   "pn": "US20040043855A1",
+   "title": "Top sprocket for a rear sprocket assembly and rear sprocket assembly for a bicycle"
+  },
+  {
+   "pn": "US6860171B1",
+   "title": "Drive mechanism for a bicycle transmission assist mechanism"
+  },
+  {
+   "pn": "US20050079940A1",
+   "title": "Low-noise chainwheel"
+  },
+  {
+   "pn": "US20050282671A1",
+   "title": "Shift assist projection for bicycle sprocket"
+  },
+  {
+   "pn": "US20060128511A1",
+   "title": "Bicycle sprocket with a laterally projecting gear change tooth"
+  },
+  {
+   "pn": "US20060154767A1",
+   "title": "Bicycle sprocket tooth with a shift assist radius greater than a reference tooth radius"
+  },
+  {
+   "pn": "US20070054768A1",
+   "title": "Sintered sprocket with protrusions"
+  },
+  {
+   "pn": "US20070060428A1",
+   "title": "Toothed wheel of a bicycle drivetrain"
+  },
+  {
+   "pn": "JP2007198403A",
+   "title": "Power transmission device"
+  },
+  {
+   "pn": "US20090098966A1",
+   "title": "Bicycle rear sprocket assembly"
+  },
+  {
+   "pn": "US7883437B2",
+   "title": "Sprocket"
+  },
+  {
+   "pn": "US20110092327A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US8092329B2",
+   "title": "Bicycle chain rings with ramps"
+  },
+  {
+   "pn": "US20130139642A1",
+   "title": "Chainring"
+  },
+  {
+   "pn": "US20130184110A1",
+   "title": "Chainring"
+  },
+  {
+   "pn": "US8617015B2",
+   "title": "Bicycle chain rings"
+  },
+  {
+   "pn": "TW201404658A",
+   "title": "Winding mechanism of bicycle and sprocket wheel set using same"
+  },
+  {
+   "pn": "US8882619B2",
+   "title": "Sprocket for rear wheel of a bicycle"
+  },
+  {
+   "pn": "US20140338494A1",
+   "title": "Bicycle sprocket and bicycle crank assembly"
+  },
+  {
+   "pn": "DE102014007274A1",
+   "title": "Bicycle sprocket and bike crank assembly"
+  },
+  {
+   "pn": "DE102014019528A1",
+   "title": "Bicycle crank assembly"
+  },
+  {
+   "pn": "US9316302B2",
+   "title": "Jockey wheel for a rear derailleur in a bicycle gear system and rear derailleur with such a jockey wheel"
+  },
+  {
+   "pn": "US9328814B2",
+   "title": "Clad chainring"
+  },
+  {
+   "pn": "US9334014B2",
+   "title": "Bicycle sprocket and bicycle sprocket assembly"
+  },
+  {
+   "pn": "US9463844B2",
+   "title": "Bicycle sprocket and bicycle sprocket assembly"
+  },
+  {
+   "pn": "US9540070B2",
+   "title": "Bicycle sprocket and bicycle crank assembly"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20180127057A1",
+   "title": "Bicycle crank assembly and bicycle sprocket assembly"
+  },
+  {
+   "pn": "US20180178880A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20190017586A1",
+   "title": "Bicycle sprocket assembly"
+  },
+  {
+   "pn": "US10247291B2",
+   "title": "Bicycle sprocket and bicycle sprocket assembly"
+  },
+  {
+   "pn": "US10252773B2",
+   "title": "Bicycle front derailleur"
+  },
+  {
+   "pn": "US10295041B2",
+   "title": "Bicycle sprocket and bicycle sprocket assembly"
+  },
+  {
+   "pn": "US10358186B2",
+   "title": "Bicycle sprocket and bicycle sprocket assembly"
+  },
+  {
+   "pn": "US10378637B2",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US10451166B2",
+   "title": "Chain ring with teeth oppositely laterally engaging a drive chain"
+  },
+  {
+   "pn": "US10563746B2",
+   "title": "Alternating tooth chain ring"
+  },
+  {
+   "pn": "US11028916B2",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US11260938B2",
+   "title": "Rear wheel sprocket arrangement"
+  },
+  {
+   "pn": "US11300192B2",
+   "title": "Chainring for a bicycle"
+  },
+  {
+   "pn": "US11338886B2",
+   "title": "Bicycle multiple sprocket and bicycle sprocket"
+  },
+  {
+   "pn": "US11338887B2",
+   "title": "Bicycle rear sprocket"
+  },
+  {
+   "pn": "US11718368B1",
+   "title": "Bicycle chainring and a bicycle comprising the bicycle chainring"
+  },
+  {
+   "pn": "US20250003476A1",
+   "title": "Sprocket"
+  }
+ ],
+ "events": [
+  {
+   "date": "2015-10-14",
+   "type": "filed",
+   "title": "Application filed by SRAM Deutschland GmbH"
+  },
+  {
+   "date": "2016-04-14",
+   "type": "publication",
+   "title": "Publication of US20160101825A1"
+  },
+  {
+   "date": "2017-09-26",
+   "type": "reassignment",
+   "title": "Assigned to SRAM DEUTSCHLAND GMBH"
+  },
+  {
+   "date": "2017-10-24",
+   "type": "reassignment",
+   "title": "Assigned to SRAM DEUTSCHLAND GMBH"
+  },
+  {
+   "date": "2017-12-15",
+   "type": "priority",
+   "title": "Priority to US15/844,070"
+  },
+  {
+   "date": "2018-01-23",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2018-01-23",
+   "type": "publication",
+   "title": "Publication of US9873481B2"
+  },
+  {
+   "date": "2020-09-09",
+   "type": "priority",
+   "title": "Priority to US17/015,851"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2036-03-28",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

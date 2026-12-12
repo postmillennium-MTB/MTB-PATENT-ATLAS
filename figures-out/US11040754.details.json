@@ -1,0 +1,339 @@
+{
+ "number": "US11040754",
+ "title": "Dampers for bicycle suspension components",
+ "inventors": [
+  "Timothy Lynch"
+ ],
+ "assignee_original": [
+  "SRAM LLC",
+  "Sram, Llc",
+  "Giant Manufacturing Co., Ltd.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Общество с ограниченной ответственностью \"СААЗ Комплект\"",
+  "Fox Factory, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Öhlins Group AB",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "临海市鹿城机车部件有限公司",
+  "Fox Factory, Inc.",
+  "黄震",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Thyssenkrupp Bilstein Of America Inc.",
+  "Interpart Corporation",
+  "Robert Bosch Gmbh",
+  "Moore James D",
+  "Richardson Technologies, Ltd.",
+  "Gt Bicycles, Inc.",
+  "Koni B.V.",
+  "Ricor Racing & Development, L.P.",
+  "Tsai; Chin-Sung",
+  "Cannondale Corporation",
+  "K2 Bike Inc.",
+  "Rockshox, Inc.",
+  "Gt Bicycles, Inc.",
+  "Rockshox, Inc.",
+  "Ricor Racing & Development, Lp",
+  "K2 Bike Inc.",
+  "Jeff Wilson",
+  "Delphi Technologies, Inc.",
+  "Tokico Ltd.",
+  "Anthony S. Ellsworth",
+  "Maverick American Llc",
+  "Tenneco Automotive Inc.",
+  "Answer Products, Inc.",
+  "Duhane Lam",
+  "Fox Robert C.",
+  "Specialized Bicycle Components, Inc.",
+  "Fox Factory, Inc.",
+  "Barefoot Darek C",
+  "Jung Yu Hsu",
+  "David Earle",
+  "Sram, Llc",
+  "Koni B.V.",
+  "Black Tsai",
+  "B-Labs Ag",
+  "Fox Factory, Inc.",
+  "Interpart Corporation",
+  "Robert Bosch Gmbh",
+  "Richardson Technologies, Ltd.",
+  "Cannondale Corporation",
+  "Moore James D",
+  "Ricor Racing & Development, L.P.",
+  "Ricor Racing & Development, Lp",
+  "Koni B.V.",
+  "Gt Bicycles, Inc.",
+  "Tsai; Chin-Sung",
+  "K2 Bike Inc.",
+  "K2 Bike Inc.",
+  "Rockshox, Inc.",
+  "Gt Bicycles, Inc.",
+  "Rockshox, Inc.",
+  "Anthony S. Ellsworth",
+  "Answer Products, Inc.",
+  "Jeff Wilson",
+  "Tokico Ltd.",
+  "Maverick American Llc",
+  "Delphi Technologies, Inc.",
+  "Tenneco Automotive Inc.",
+  "Duhane Lam",
+  "Fox Robert C.",
+  "Fox Factory, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Barefoot Darek C",
+  "Jung Yu Hsu",
+  "David Earle",
+  "Koni B.V.",
+  "Sram, Llc",
+  "B-Labs Ag",
+  "Black Tsai",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Giant Manufacturing Co., Ltd.",
+  "Giant Manufacturing Co., Ltd.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Fox Factory, Inc.",
+  "Öhlins Group AB",
+  "Öhlins Group Ab",
+  "Общество с ограниченной ответственностью \"СААЗ Комплект\""
+ ],
+ "assignee_current": [
+  "SRAM LLC"
+ ],
+ "application": "US16/251,734",
+ "priority_date": "2019-01-18",
+ "filing_date": "2019-01-18",
+ "publication_date": "2021-06-22",
+ "grant_date": "2021-06-22",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2039-01-18",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "Example dampers for bicycle suspension components are described herein. An example damper includes a damper body defining a chamber, a shaft extending into the chamber of the damper body, and an adjustable piston system having a piston body coupled to the shaft. The adjustable piston system controls a flow of fluid between the first and second chambers. The adjustable piston system includes an adjustable rebound orifice forming part of a rebound flow path to control the flow of fluid from the first chamber to the second chamber across the piston body, an adjustable compression orifice forming part of a low flow compression flow path to control the flow of fluid from the second chamber to the first chamber across the piston body, an isolation member to separate the rebound flow path and the low flow compression flow path.",
+ "family": [
+  "US11040754B2",
+  "US20200231245A1"
+ ],
+ "cites": [
+  {
+   "pn": "US4305486A",
+   "title": "Dual damping control valve shock absorber"
+  },
+  {
+   "pn": "US5139119A",
+   "title": "Apparatus for damping resilient vehicle wheel suspension systems"
+  },
+  {
+   "pn": "US5248159A",
+   "title": "Lightweight self-adjusting semihydraulic suspension system"
+  },
+  {
+   "pn": "US5332068A",
+   "title": "Self contained automatic terrain condition adjusting shock absorber"
+  },
+  {
+   "pn": "US5409249A",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "US5566796A",
+   "title": "One-pipe shock absorber"
+  },
+  {
+   "pn": "US5598903A",
+   "title": "Acceleration sensitive flow sensitive mcpherson strut"
+  },
+  {
+   "pn": "US5820114A",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US5924714A",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US6026939A",
+   "title": "Shock absorber with stanchion mounted bypass damping"
+  },
+  {
+   "pn": "US6095541A",
+   "title": "Adjustable gas spring suspension system"
+  },
+  {
+   "pn": "US6099010A",
+   "title": "Bicycle with crank assembly suspension system"
+  },
+  {
+   "pn": "US6105987A",
+   "title": "Valve mechanism for damping system"
+  },
+  {
+   "pn": "US6119830A",
+   "title": "Flow sensitive, acceleration sensitive shock absorber"
+  },
+  {
+   "pn": "US6164424A",
+   "title": "Shock absorber with bypass damping"
+  },
+  {
+   "pn": "US6244609B1",
+   "title": "Front wheel suspension fork for two wheeled vehicles and method"
+  },
+  {
+   "pn": "US6318523B1",
+   "title": "Flexible monotube valve with digressive performance and independent low speed orifice"
+  },
+  {
+   "pn": "US6371262B1",
+   "title": "Damping force control type hydraulic shock absorber"
+  },
+  {
+   "pn": "US6378885B1",
+   "title": "Bicycle suspension apparatus and related method"
+  },
+  {
+   "pn": "US6450521B1",
+   "title": "Suspension system for a vehicle"
+  },
+  {
+   "pn": "US6460664B1",
+   "title": "Independently tunable variable bleed orifice"
+  },
+  {
+   "pn": "US6505719B2",
+   "title": "Damping apparatus for bicycle forks"
+  },
+  {
+   "pn": "US20030038450A1",
+   "title": "Rear suspension system for two-wheeled vehicles, particularly bicycles"
+  },
+  {
+   "pn": "US20040222056A1",
+   "title": "Inertia valve shock absorber"
+  },
+  {
+   "pn": "US6866281B2",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "US20060065496A1",
+   "title": "Inertia valve shock absorber"
+  },
+  {
+   "pn": "US20070034464A1",
+   "title": "Magnetic valve for shock absorbers"
+  },
+  {
+   "pn": "US7673936B2",
+   "title": "Adjustable bicycle seat assembly"
+  },
+  {
+   "pn": "US20100059965A1",
+   "title": "Bicycle suspension system employing highly predictable pedalling characteristics"
+  },
+  {
+   "pn": "US20120235332A1",
+   "title": "Control Assembly For A Bicycle Shock Absorber"
+  },
+  {
+   "pn": "US8950559B2",
+   "title": "Adjustable shock absorber"
+  },
+  {
+   "pn": "US20150183487A1",
+   "title": "Control Device for the Rear Shock Absorber of a Bicycle"
+  },
+  {
+   "pn": "US9273746B2",
+   "title": "Suspension damper device for a bicycle"
+  },
+  {
+   "pn": "US20160377141A1",
+   "title": "Dual piston system"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20210214041A1",
+   "title": "Bicycle suspension components"
+  },
+  {
+   "pn": "US20240010297A1",
+   "title": "Bicycle shock absorber structure and bicycle"
+  },
+  {
+   "pn": "US20240227969A1",
+   "title": "Bicycle frame with vibration isolation"
+  },
+  {
+   "pn": "RU231882U1",
+   "title": "TWO-PISTON SHOCK ABSORBER"
+  },
+  {
+   "pn": "US20250313055A1",
+   "title": "Valve-controlled fluid circuits for rebound damping adjustment"
+  },
+  {
+   "pn": "US12565274B2",
+   "title": "Bicycle seat with vibration isolation"
+  },
+  {
+   "pn": "EP4737759A1",
+   "title": "Shim controlled bi-directional bleed"
+  },
+  {
+   "pn": "US12715531B2",
+   "title": "Bicycle saddle with spring-based vibration isolation"
+  }
+ ],
+ "events": [
+  {
+   "date": "2019-01-18",
+   "type": "filed",
+   "title": "Application filed by SRAM LLC"
+  },
+  {
+   "date": "2019-01-18",
+   "type": "priority",
+   "title": "Priority to US16/251,734"
+  },
+  {
+   "date": "2019-01-18",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2020-07-23",
+   "type": "publication",
+   "title": "Publication of US20200231245A1"
+  },
+  {
+   "date": "2021-06-22",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2021-06-22",
+   "type": "publication",
+   "title": "Publication of US11040754B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2039-01-18",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}

@@ -1,0 +1,283 @@
+{
+ "number": "US9950764",
+ "title": "Bicycle operating device",
+ "inventors": [
+  "Kazutaka FUKAO",
+  "Yasuhisa Watanabe"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Shimano Inc.",
+  "Ming-Ta Tsai",
+  "Fox Factory, Inc.",
+  "John Marking",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "David M Haugen",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Juy Lucien Charles Hippolyte",
+  "Showa Mfg",
+  "Gary Teckenbrock",
+  "Gill G Herbert",
+  "Musto Mario S",
+  "Scott Ganaja",
+  "Becker; William R.",
+  "Wang; Chin-Feng",
+  "Kenji Ose",
+  "Campagnolo S.R.L.",
+  "Kimir Seatpost",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo Srl",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Juy Lucien Charles Hippolyte",
+  "Showa Mfg",
+  "Gary Teckenbrock",
+  "Gill G Herbert",
+  "Musto Mario S",
+  "Scott Ganaja",
+  "Becker; William R.",
+  "Wang; Chin-Feng",
+  "Kenji Ose",
+  "Shimano Kk",
+  "Kimir Seatpost",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Ming-Ta Tsai"
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US14/608,104",
+ "priority_date": "2014-04-09",
+ "filing_date": "2015-01-28",
+ "publication_date": "2018-04-24",
+ "grant_date": "2018-04-24",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2034-04-09",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle operating device comprises a base member, an operating member, an operating structure, and an operating unit. The operating structure includes a take-up member movable relative to the base member to move a first operation cable in a pulling direction and a releasing direction. The take-up member is configured to move the first operation cable in the pulling direction to operate a first bicycle component in response to a movement of the operating member from a rest position to an operated position. The take-up member is configured such that the first operation cable is movable in the releasing direction in response to a release of the operating member from the operated position. The operating unit is configured to operate a second bicycle component in response to an input operation from a user.",
+ "family": [
+  "US10696352B2",
+  "US20150291248A1",
+  "US20180118302A1",
+  "US9950764B2"
+ ],
+ "cites": [
+  {
+   "pn": "US3181391A",
+   "title": "Control lever devices"
+  },
+  {
+   "pn": "US3861740A",
+   "title": "Saddle position adjusting device for a vehicle such as bicycle"
+  },
+  {
+   "pn": "US4807856A",
+   "title": "Adjustable bicycle seat post"
+  },
+  {
+   "pn": "US4872696A",
+   "title": "Remote release saddle post clamp"
+  },
+  {
+   "pn": "US5007675A",
+   "title": "Fore-and-aft adjuster for bicycle seat"
+  },
+  {
+   "pn": "US5149034A",
+   "title": "Saddle positioning device for bicycles"
+  },
+  {
+   "pn": "US5829733A",
+   "title": "Adjustable height shock absorbing bicycle seat mounting assembly"
+  },
+  {
+   "pn": "US6161448A",
+   "title": "Brake cable adjusting device for a bicycle"
+  },
+  {
+   "pn": "US20020033064A1",
+   "title": "Switch style bicycle shift control device"
+  },
+  {
+   "pn": "US20080098848A1",
+   "title": "Control device for a bicycle and related kit of parts"
+  },
+  {
+   "pn": "US7422224B2",
+   "title": "Adjustable bicycle seat post assembly"
+  },
+  {
+   "pn": "US20080257098A1",
+   "title": "Bicycle operating device"
+  },
+  {
+   "pn": "US20090158881A1",
+   "title": "Bicycle control device"
+  },
+  {
+   "pn": "US7806022B2",
+   "title": "Bicycle component actuating device"
+  },
+  {
+   "pn": "US20110204201A1",
+   "title": "Height adjustable seatpost assembly"
+  },
+  {
+   "pn": "US8065932B2",
+   "title": "Bicycle component actuating device"
+  },
+  {
+   "pn": "US8246065B1",
+   "title": "Height adjustable seatpost assembly"
+  },
+  {
+   "pn": "US20120253606A1",
+   "title": "Bicycle component control apparatus"
+  },
+  {
+   "pn": "US8550551B2",
+   "title": "Bicycle seat height adjustment method"
+  },
+  {
+   "pn": "US20140137696A1",
+   "title": "Adjustable bicycle electric control device"
+  },
+  {
+   "pn": "US20150009019A1",
+   "title": "Bicycle control system"
+  },
+  {
+   "pn": "US20150073656A1",
+   "title": "Bicycle component control apparatus"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20180118302A1",
+   "title": "Bicycle operating device"
+  },
+  {
+   "pn": "US20240343337A1",
+   "title": "Control device and method of a bicycle automatic shock absorber"
+  }
+ ],
+ "events": [
+  {
+   "date": "2014-04-09",
+   "type": "external-priority",
+   "title": "Priority claimed from US14/249,300"
+  },
+  {
+   "date": "2015-01-28",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2015-01-28",
+   "type": "priority",
+   "title": "Priority to US14/608,104"
+  },
+  {
+   "date": "2015-02-12",
+   "type": "priority",
+   "title": "Priority to TW104104732A"
+  },
+  {
+   "date": "2015-03-13",
+   "type": "priority",
+   "title": "Priority to DE102015204533.1A"
+  },
+  {
+   "date": "2015-04-07",
+   "type": "priority",
+   "title": "Priority to CN201510160679.5A"
+  },
+  {
+   "date": "2015-10-15",
+   "type": "publication",
+   "title": "Publication of US20150291248A1"
+  },
+  {
+   "date": "2017-12-28",
+   "type": "priority",
+   "title": "Priority to US15/857,481"
+  },
+  {
+   "date": "2018-04-24",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2018-04-24",
+   "type": "publication",
+   "title": "Publication of US9950764B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2034-04-09",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}

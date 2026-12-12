@@ -1,0 +1,404 @@
+{
+ "number": "US6149175",
+ "title": "Bicycle suspension",
+ "inventors": [
+  "Kazuhiro Fujii"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Giant Manufacturing Co., Ltd.",
+  "John Schmider",
+  "Kerr Daniel C.",
+  "Shimano Inc.",
+  "Rhodes And Bragg Llc",
+  "Recreation Systems, Inc.",
+  "Yoichiro Hamamoto",
+  "Cornelis Jan Versluijs",
+  "Cornelis Jan Versluijs",
+  "Campagnolo Srl",
+  "ブラザー工業株式会社",
+  "Ford Global Technologies, Llc",
+  "Jörn GmbH",
+  "楼蕾",
+  "Frederick Diepenhorst",
+  "Andrew Strand",
+  "Transit Res Corp",
+  "Baldwin Montrose Chemical Comp",
+  "Rolf Bock",
+  "H. Neil Paton",
+  "Lockheed Corporation",
+  "Indespension Limited",
+  "Mert Lawwill",
+  "Schwinn Bicycle Company",
+  "Ocean State International Inc.",
+  "Schwinn Bicycle Company",
+  "Gt Bicycles, Inc.",
+  "Bike Rack, Inc.",
+  "Gt Bicycles, Inc.",
+  "Western States Import Company, Inc.",
+  "Richard Kapp",
+  "Bell James H",
+  "Buell Motor Company, Inc.",
+  "Otto Gally",
+  "Bridgestone Cycle Co., Ltd.",
+  "De Bei; Claudio",
+  "Gt Bicycles, Inc.",
+  "Gt Bicycles, Inc.",
+  "Rockshox, Inc.",
+  "Roadmaster Corporation",
+  "Castellano; John P.",
+  "Hwang; Chiuon T.",
+  "89908, Inc.",
+  "Yamaha Motor Co Ltd",
+  "Bridgestone Cycle Co",
+  "Collins; Benjamin C.",
+  "Chou; Chi-Nan",
+  "Farris; Mark S.",
+  "Miyata Ind Co Ltd",
+  "Miyata Ind Co Ltd",
+  "Miyata Ind Co Ltd",
+  "Shimano Inc.",
+  "Richard G Domnik Jun",
+  "Phaenomen Werke Gustav Hiller",
+  "Roth Walter",
+  "Schull, J.L.",
+  "Takenaka Komuten Co Ltd",
+  "Frederick Diepenhorst",
+  "Andrew Strand",
+  "Transit Res Corp",
+  "Baldwin Montrose Chemical Comp",
+  "Rolf Bock",
+  "H. Neil Paton",
+  "Lockheed Corporation",
+  "Indespension Limited",
+  "Ocean State International Inc.",
+  "Mert Lawwill",
+  "Otto Gally",
+  "Collins; Benjamin C.",
+  "Schwinn Bicycle Company",
+  "Schwinn Bicycle Company",
+  "Bridgestone Cycle Co., Ltd.",
+  "De Bei; Claudio",
+  "89908, Inc.",
+  "Gt Bicycles, Inc.",
+  "Buell Motor Company, Inc.",
+  "Bike Rack, Inc.",
+  "Richard Kapp",
+  "Western States Import Company, Inc.",
+  "Gt Bicycles, Inc.",
+  "Gt Bicycles, Inc.",
+  "Roadmaster Corporation",
+  "Bell James H",
+  "Gt Bicycles, Inc.",
+  "Castellano; John P.",
+  "Gt Bicycles, Inc.",
+  "John P Castellano",
+  "Farris; Mark S.",
+  "Rockshox, Inc.",
+  "Hwang; Chiuon T.",
+  "Yamaha Motor Co Ltd",
+  "Bridgestone Cycle Co",
+  "Chou; Chi-Nan",
+  "Miyata Ind Co Ltd",
+  "Miyata Ind Co Ltd",
+  "Miyata Ind Co Ltd",
+  "Shimano Inc.",
+  "John Schmider",
+  "Manfred Gingl",
+  "Giant Manufacturing Co., Ltd.",
+  "Kerr Daniel C.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Rhodes And Bragg Llc",
+  "Rhodes And Bragg Llc",
+  "Recreation Systems, Inc.",
+  "Recreation Systems, Inc.",
+  "Yoichiro Hamamoto"
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US09/215,315",
+ "priority_date": "1998-12-18",
+ "filing_date": "1998-12-18",
+ "publication_date": "2000-11-21",
+ "grant_date": "2000-11-21",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2018-12-18",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A suspension assembly for a bicycle frame which elastically supports a rear frame member, which in turn rotatably supports the rear wheel. The suspension assembly is positioned around the bottom bracket such that the rear frame member pivots about the axis of the bicycle crank axle of the bottom bracket. This arrangement allows the rear wheel and rear frame member to move relative to the main frame, without any adverse affects to the drive train assembly. In the preferred embodiments, drive train assembly can be either a chain drive or a shaft drive. The suspension assembly includes an inner suspension member with the crank axle mounted therein, an intermediate suspension member surrounding the inner suspension member with at least one shock-absorbing element interposed therebetween, and an outer suspension member surrounding the intermediate suspension member with at least one shock-absorbing element interposed therebetween. In the preferred embodiment, each of the shock-absorbing elements includes a plurality of biasing members.",
+ "family": [
+  "CN1132754C",
+  "CN1257804A",
+  "DE69924216D1",
+  "DE69924216T2",
+  "EP1010610A2",
+  "EP1010610A3",
+  "EP1010610B1",
+  "JP2000177670A",
+  "TW452553B",
+  "US6149175A"
+ ],
+ "cites": [
+  {
+   "pn": "DE175976C",
+   "title": ""
+  },
+  {
+   "pn": "US1071892A",
+   "title": "Cycle-frame."
+  },
+  {
+   "pn": "US1257761A",
+   "title": "Motor-cycle frame."
+  },
+  {
+   "pn": "FR559615A",
+   "title": "Elastic articulation and suspension device for rear wheels of cycles and motorcycles"
+  },
+  {
+   "pn": "FR723467A",
+   "title": "Elastic suspension for bicycles, motorcycles and other vehicles"
+  },
+  {
+   "pn": "US2216455A",
+   "title": "Torsion suspension"
+  },
+  {
+   "pn": "FR1061547A",
+   "title": "Front and rear wheel elastic suspension bicycle frame"
+  },
+  {
+   "pn": "US3113769A",
+   "title": "Torsion mounting"
+  },
+  {
+   "pn": "US3942821A",
+   "title": "Bicycle suspension"
+  },
+  {
+   "pn": "US4475722A",
+   "title": "Suspension strut"
+  },
+  {
+   "pn": "US4796862A",
+   "title": "Winch compensator"
+  },
+  {
+   "pn": "EP0404530A1",
+   "title": "Suspension unit"
+  },
+  {
+   "pn": "US5121937A",
+   "title": "Suspension bicycle"
+  },
+  {
+   "pn": "US5205572A",
+   "title": "Cycle rear suspension system"
+  },
+  {
+   "pn": "US5217241A",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US5226674A",
+   "title": "Cycle rear suspension system"
+  },
+  {
+   "pn": "US5244224A",
+   "title": "Rocker arm rear suspension bicycle"
+  },
+  {
+   "pn": "US5259636A",
+   "title": "Bicycle frame having triangular reinforcement"
+  },
+  {
+   "pn": "US5259637A",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "US5284354A",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "DE4233596A1",
+   "title": "Bicycle rear wheel spring suspension - has bearing shell secured on seat tube and coupled to lower frame tube via stiffening strut."
+  },
+  {
+   "pn": "US5316327A",
+   "title": "Chainless bicycle with dual drive shafts and floating drive train suspension system"
+  },
+  {
+   "pn": "US5332246A",
+   "title": "Single sided cycle rear suspension system with vertical wheel mounting means"
+  },
+  {
+   "pn": "US5354085A",
+   "title": "Sprung bicycle"
+  },
+  {
+   "pn": "US5370411A",
+   "title": "Bicycle frame assembly"
+  },
+  {
+   "pn": "US5385361A",
+   "title": "Shock absorber device placed in the rear part of a bicycle"
+  },
+  {
+   "pn": "US5409249A",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "US5441292A",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "US5452910A",
+   "title": "Rear wheel suspension for a bicycle and bicycle equipped therewith"
+  },
+  {
+   "pn": "US5460396A",
+   "title": "Derailleur mounting assembly for a bicycle"
+  },
+  {
+   "pn": "US5474318A",
+   "title": "Long-travel rear suspension system for bicycles"
+  },
+  {
+   "pn": "US5498013A",
+   "title": "Bicycle frame having shock absorbing device"
+  },
+  {
+   "pn": "US5509679A",
+   "title": "Rear suspension for bicycles"
+  },
+  {
+   "pn": "JPH08253188A",
+   "title": "Bicycle rear wheel suspension"
+  },
+  {
+   "pn": "JPH08258781A",
+   "title": "bicycle"
+  },
+  {
+   "pn": "US5570896A",
+   "title": "Bicycle rear wheel suspension"
+  },
+  {
+   "pn": "US5593168A",
+   "title": "Bicycle shock absorbing assembly"
+  },
+  {
+   "pn": "US5611557A",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "JPH09109973A",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "JPH09109974A",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "JPH09290790A",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US5997022A",
+   "title": "Bicycle suspension assembly"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6793230B1",
+   "title": "Shock absorbing frame assembly for a bicycle"
+  },
+  {
+   "pn": "US20040188978A1",
+   "title": "Cantilever rear suspension for a bicycle"
+  },
+  {
+   "pn": "US20050167801A1",
+   "title": "Structure and method for improved heat conduction for semiconductor devices"
+  },
+  {
+   "pn": "US20060108769A1",
+   "title": "Bicycle suspension assembly"
+  },
+  {
+   "pn": "US20070108681A1",
+   "title": "Bicycle rear suspension and damping system"
+  },
+  {
+   "pn": "US20160280303A1",
+   "title": "Cycle and associated components"
+  },
+  {
+   "pn": "US20190162287A1",
+   "title": "Rotation transmission mechanism, bicycle provided with rotation transmission mechanism, and elastically-deformable body used in rotation transmission mechanism"
+  }
+ ],
+ "events": [
+  {
+   "date": "1998-12-18",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "1998-12-18",
+   "type": "priority",
+   "title": "Priority to US09/215,315"
+  },
+  {
+   "date": "1999-09-08",
+   "type": "priority",
+   "title": "Priority to JP11253773A"
+  },
+  {
+   "date": "1999-09-27",
+   "type": "priority",
+   "title": "Priority to CN99120722.XA"
+  },
+  {
+   "date": "1999-10-06",
+   "type": "priority",
+   "title": "Priority to TW088117253A"
+  },
+  {
+   "date": "1999-12-01",
+   "type": "priority",
+   "title": "Priority to DE69924216T"
+  },
+  {
+   "date": "1999-12-01",
+   "type": "priority",
+   "title": "Priority to EP99309648A"
+  },
+  {
+   "date": "2000-11-21",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2000-11-21",
+   "type": "publication",
+   "title": "Publication of US6149175A"
+  },
+  {
+   "date": "2018-12-18",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}

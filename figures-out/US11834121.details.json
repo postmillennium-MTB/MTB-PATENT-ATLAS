@@ -1,0 +1,718 @@
+{
+ "number": "US11834121",
+ "title": "Bicycle dropper seat post assembly with a bottom mounted gas spring cartridge",
+ "inventors": [
+  "Jonathan Staples"
+ ],
+ "assignee_original": [
+  "D3 Innovation Inc",
+  "Sram, Llc",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "Fox Factory, Inc.",
+  "D3 Innovation Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "久鼎金屬實業股份有限公司",
+  "C Ballard",
+  "Laprade Usines Sa",
+  "P. L. Porter Co.",
+  "Shimano Industrial Company Limited",
+  "Gary Teckenbrock",
+  "Okamura Corporation",
+  "Thurston, Inc.",
+  "Jane K. Kingsbery",
+  "Kurke Martin I",
+  "Hsin Lung Accessories Co. Ltd.",
+  "L.H. Thomson Company, Inc.",
+  "L.H. Thomson Company, Inc.",
+  "Catamount Cycles Ii Llc",
+  "Becker; William R.",
+  "Sugan Co., Ltd.",
+  "Kalloy Industrial Co., Ltd.",
+  "Global Upholstery Company",
+  "Sachs; Gregory D.",
+  "Advanced Composites, Inc.",
+  "Ingeborg Wandschneider",
+  "Samhongsa Co. Ltd.",
+  "Trask Brian C.",
+  "Chen Chao Ken",
+  "Roizen Forrest L.",
+  "Suspa Incorporated",
+  "Maverick American Llc",
+  "Sam Hong Sa Co., Ltd.",
+  "Shimano Inc.",
+  "Shook William B",
+  "Hsin Lung Accessories Co., Ltd.",
+  "Korea Gas Spring Co., Ltd.",
+  "Campagnolo S.R.L.",
+  "Fabrizio Pirovano",
+  "Giant Manufacturing Co., Ltd.",
+  "Samhongsa Co., Ltd.",
+  "Primos, Inc.",
+  "Jung-Yu Hsu",
+  "Vincent Bourgeois",
+  "Brennan James S",
+  "Durashox Technology Co., Ltd.",
+  "Knoll, Inc.",
+  "Shimano Inc.",
+  "Jung Yu Hsu",
+  "Giant Manufacturing Co., Ltd.",
+  "Jung Yu Hsu",
+  "Shimano Inc.",
+  "Honda Motor Co., Ltd.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Kevin Christopher Tisue",
+  "Giant Manufacturing Co., Ltd.",
+  "Specialized Bicycle Components, Inc.",
+  "Rase Components, LLC",
+  "Jung Yu Hsu",
+  "Kind Shock Hi-Tech Co., Ltd.",
+  "Roy Quinton Bouse",
+  "Shimano Inc.",
+  "J D Components Co Ltd",
+  "J D Components Co Ltd",
+  "Nine Point Eight Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Shimano Inc.",
+  "Chien Hao Lee",
+  "Kind Shock Hi-Tech Co., Ltd.",
+  "Taiwan Hodaka Industrial Co Ltd",
+  "凱薩克科技股份有限公司",
+  "Selle Royal S.P.A.",
+  "Giant Manufacturing Co., Ltd.",
+  "Taiwan Hodaka Industrial Co., Ltd.",
+  "Kalloy Industrial Co., Ltd.",
+  "台灣穗高工業股份有限公司",
+  "信隆車料工業股份有限公司",
+  "D3 Innovation Inc.",
+  "Sram, Llc",
+  "Wolf Tooth Components, LLC",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "D3 Innovation Inc.",
+  "Sram, Llc",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "Hsin Lung Accessories Co., Ltd.",
+  "D3 Innovation Inc.",
+  "Turnon Components Co., Ltd.",
+  "Fox Factory, Inc.",
+  "Moulton Consultants Ltd",
+  "Knapp Thomas D",
+  "Bosch Gmbh Robert",
+  "Fox Factory, Inc.",
+  "Mckinnon Paul G",
+  "Wayne Sicz",
+  "Jung Yu Hsu",
+  "株式会社ショーワ",
+  "株式会社ショーワ",
+  "Specialized Bicycle Components, Inc.",
+  "Showa Corporation",
+  "Kalloy Industrial Co., Ltd.",
+  "Crank Brothers, Inc",
+  "Fox Factory, Incorporated",
+  "Durashox Technology Co Ltd",
+  "Durashox Technology Co Ltd",
+  "Taiwan Hodaka Ind Co Ltd",
+  "Brompton Bicycle Ltd",
+  "株式会社ショーワ",
+  "Shimano Inc.",
+  "J D Components Co Ltd",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "东莞元渝机械有限公司",
+  "Shimano Inc.",
+  "天津市美伊斯特科技有限公司",
+  "Specialized Bicycle Components, Inc.",
+  "Joshua J. Angell",
+  "David Watson",
+  "Shimano Inc.",
+  "久鼎金屬實業股份有限公司",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "C Ballard",
+  "Laprade Usines Sa",
+  "P. L. Porter Co.",
+  "Shimano Industrial Company Limited",
+  "Okamura Corporation",
+  "Gary Teckenbrock",
+  "Thurston, Inc.",
+  "Jane K. Kingsbery",
+  "Kurke Martin I",
+  "Hsin Lung Accessories Co. Ltd.",
+  "L.H. Thomson Company, Inc.",
+  "L.H. Thomson Company, Inc.",
+  "Global Upholstery Company",
+  "Catamount Cycles Ii Llc",
+  "Advanced Composites, Inc.",
+  "Ingeborg Wandschneider",
+  "Sachs; Gregory D.",
+  "Becker; William R.",
+  "Sugan Co., Ltd.",
+  "Kalloy Industrial Co., Ltd.",
+  "Samhongsa Co. Ltd.",
+  "Trask Brian C.",
+  "Chen Chao Ken",
+  "Sam Hong Sa Co., Ltd.",
+  "Suspa Incorporated",
+  "Roizen Forrest L.",
+  "Korea Gas Spring Co., Ltd.",
+  "Maverick American Llc",
+  "Maverick American Llc",
+  "Shimano Inc.",
+  "Shook William B",
+  "Hsin Lung Accessories Co., Ltd.",
+  "Primos, Inc.",
+  "Campagnolo S.R.L.",
+  "Samhongsa Co., Ltd.",
+  "Brennan James S",
+  "Fabrizio Pirovano",
+  "Knoll, Inc.",
+  "Giant Manufacturing Co., Ltd.",
+  "Vincent Bourgeois",
+  "Jung Yu Hsu",
+  "Shimano Inc.",
+  "Jung-Yu Hsu",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Durashox Technology Co., Ltd.",
+  "Jung Yu Hsu",
+  "Giant Manufacturing Co., Ltd.",
+  "Specialized Bicycle Components, Inc.",
+  "Jung Yu Hsu",
+  "Honda Motor Co., Ltd.",
+  "Fox Factory, Inc.",
+  "Roy Quinton Bouse",
+  "Kevin Christopher Tisue",
+  "Giant Manufacturing Co., Ltd.",
+  "Rase Components, LLC",
+  "Kind Shock Hi-Tech Co., Ltd.",
+  "Shimano Inc.",
+  "Nine Point Eight Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Selle Royal S.P.A.",
+  "J D Components Co Ltd",
+  "J D Components Co Ltd",
+  "Chien Hao Lee",
+  "Shimano Inc.",
+  "Kind Shock Hi-Tech Co., Ltd.",
+  "Taiwan Hodaka Industrial Co Ltd",
+  "Taiwan Hodaka Industrial Co., Ltd.",
+  "凱薩克科技股份有限公司",
+  "Giant Manufacturing Co., Ltd.",
+  "Taiwan Hodaka Industrial Co., Ltd.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Kalloy Industrial Co., Ltd.",
+  "D3 Innovation Inc.",
+  "台灣穗高工業股份有限公司",
+  "Wolf Tooth Components, LLC",
+  "Wolf Tooth Components, LLC",
+  "D3 Innovation Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "D3 Innovation Inc.",
+  "Sram, Llc",
+  "信隆車料工業股份有限公司",
+  "Fox Factory, Inc.",
+  "D3 Innovation Inc.",
+  "Hsin Lung Accessories Co., Ltd.",
+  "D3 Innovation Inc.",
+  "Turnon Components Co., Ltd.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Fox Factory, Inc."
+ ],
+ "assignee_current": [
+  "D3 Innovation Inc"
+ ],
+ "application": "US17/959,090",
+ "priority_date": "2022-04-10",
+ "filing_date": "2022-10-03",
+ "publication_date": "2023-12-05",
+ "grant_date": "2023-12-05",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2042-10-03",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A dropper post assembly can include an outer tube and an inner tube with a lower end that is within the outer tube and include a tube engagement. A spring cartridge assembly can include: a cartridge tube providing a cylinder; a piston movably received within the cylinder to provide a first chamber a lower side of the piston and a second chamber between the piston; a cartridge rod; and a second engagement member configured to releasably engage the tube engagement member thereby fastening the cartridge tube to the lower end of the inner tube so that the cartridge tube is axially fixed to the inner tube and movable with the inner tube relative to the outer tube.",
+ "family": [
+  "CA3178599A1",
+  "DE102022125941A1",
+  "TW202340009A",
+  "US11834121B2",
+  "US12208850B2",
+  "US20230322320A1",
+  "US20240116587A1"
+ ],
+ "cites": [
+  {
+   "pn": "US3730019A",
+   "title": "Aircraft seat lock actuator"
+  },
+  {
+   "pn": "FR2409182A1",
+   "title": "Saddle support for bicycle - has tubular body flattened at one end to form seating for jaw type clamp which is secured by bolt"
+  },
+  {
+   "pn": "US4354398A",
+   "title": "Control mechanism for hydraulic locking device"
+  },
+  {
+   "pn": "US4421357A",
+   "title": "Saddle support device for a bicycle"
+  },
+  {
+   "pn": "US4807856A",
+   "title": "Adjustable bicycle seat post"
+  },
+  {
+   "pn": "US4916968A",
+   "title": "Device for mounting an operating lever for a gas spring"
+  },
+  {
+   "pn": "US4995753A",
+   "title": "Saddle support for bicycles, motorcycles, and the like"
+  },
+  {
+   "pn": "US5226624A",
+   "title": "Adjustable support for bicycle seats"
+  },
+  {
+   "pn": "US5244301A",
+   "title": "Bicycle seat mount"
+  },
+  {
+   "pn": "US5466042A",
+   "title": "Bicycle seat post with an adjusting mechanism"
+  },
+  {
+   "pn": "US5649738A",
+   "title": "Lightweight high strength bicycle seat post and associated clamp"
+  },
+  {
+   "pn": "US5664829A",
+   "title": "Lightweight high strength bicycle seat post and associated clamp including seat angle indicating indicia"
+  },
+  {
+   "pn": "US5722718A",
+   "title": "Seat mounting assembly"
+  },
+  {
+   "pn": "US5829733A",
+   "title": "Adjustable height shock absorbing bicycle seat mounting assembly"
+  },
+  {
+   "pn": "US5857657A",
+   "title": "Stand for medical instruments"
+  },
+  {
+   "pn": "US5881988A",
+   "title": "Non-rotatable seat assembly"
+  },
+  {
+   "pn": "US5899530A",
+   "title": "Control mechanism for a chair"
+  },
+  {
+   "pn": "US5909890A",
+   "title": "Device for locking and unlocking bicycle suspension systems"
+  },
+  {
+   "pn": "US5979978A",
+   "title": "Adjustable seat post clamp assembly for human-powered vehicles"
+  },
+  {
+   "pn": "US6220582B1",
+   "title": "Device for triggering a gas spring"
+  },
+  {
+   "pn": "US6276756B1",
+   "title": "Height adjusting assembly for a chair"
+  },
+  {
+   "pn": "US20020185581A1",
+   "title": "Bicycle seat elevation adjuster"
+  },
+  {
+   "pn": "US20040065238A1",
+   "title": "Elevational adjusting device using air pressure rod to lift object"
+  },
+  {
+   "pn": "US20050067863A1",
+   "title": "Bicycle seat rail clamping shafts and mounting systems"
+  },
+  {
+   "pn": "US7007587B2",
+   "title": "Snap-in rotatable cylinder control"
+  },
+  {
+   "pn": "US20060066074A1",
+   "title": "Adjustable bicycle seat assemblies and methods of use"
+  },
+  {
+   "pn": "US7059592B2",
+   "title": "Gas cylinder"
+  },
+  {
+   "pn": "US20060152045A1",
+   "title": "Bicycle seat post"
+  },
+  {
+   "pn": "US20070046081A1",
+   "title": "Bicycle seat post"
+  },
+  {
+   "pn": "US20070063554A1",
+   "title": "Bike seat adjustment"
+  },
+  {
+   "pn": "US7231866B2",
+   "title": "Opening and closing switch structure for valve pin control of gas cylinder"
+  },
+  {
+   "pn": "US20070286671A1",
+   "title": "Bicycle seat post"
+  },
+  {
+   "pn": "US20090066124A1",
+   "title": "Seat supporting assembly of bicycle"
+  },
+  {
+   "pn": "US20100052377A1",
+   "title": "Positioning device for mounting a seat on a seat tube of a bicycle"
+  },
+  {
+   "pn": "US7721640B2",
+   "title": "Cable operated gas cylinder"
+  },
+  {
+   "pn": "US7845602B1",
+   "title": "Telescoping support stand apparatus"
+  },
+  {
+   "pn": "US20110097139A1",
+   "title": "Longitudinally adjustable assembly for a bicycle seat"
+  },
+  {
+   "pn": "US20110291446A1",
+   "title": "Anchor means and seatpost for a bicycle saddle"
+  },
+  {
+   "pn": "US8079772B1",
+   "title": "Multi-position bicycle seat post assembly"
+  },
+  {
+   "pn": "US20120098175A1",
+   "title": "Bicycle seat post"
+  },
+  {
+   "pn": "US8167373B2",
+   "title": "Height adjustment mechanism for a chair"
+  },
+  {
+   "pn": "US8177251B2",
+   "title": "Bicycle seatpost assembly"
+  },
+  {
+   "pn": "US8191964B2",
+   "title": "Adjustment device for bicycle seat"
+  },
+  {
+   "pn": "US20120181824A1",
+   "title": "Seat adjusting module"
+  },
+  {
+   "pn": "US8308124B2",
+   "title": "Control device for adjustable bicycle seat"
+  },
+  {
+   "pn": "US8550551B2",
+   "title": "Bicycle seat height adjustment method"
+  },
+  {
+   "pn": "US20130269655A1",
+   "title": "Working machine"
+  },
+  {
+   "pn": "EP2657113A2",
+   "title": "Seat post"
+  },
+  {
+   "pn": "US8814109B2",
+   "title": "Positive lock adjustable seat post"
+  },
+  {
+   "pn": "US20140239682A1",
+   "title": "Bicycle seat clamp"
+  },
+  {
+   "pn": "US20140305253A1",
+   "title": "Adjusting structure for seatpost of bicycle"
+  },
+  {
+   "pn": "US8926216B2",
+   "title": "Adjustable assembly for a bicycle"
+  },
+  {
+   "pn": "US20150145294A1",
+   "title": "Adjustable cycle seat"
+  },
+  {
+   "pn": "US9073592B2",
+   "title": "Height adjustable seat tube with oil storage unit"
+  },
+  {
+   "pn": "US20150191208A1",
+   "title": "Cable-control seat stem adjustment device"
+  },
+  {
+   "pn": "US20150232158A1",
+   "title": "Strap-Supported Cup and Article Holder"
+  },
+  {
+   "pn": "US20150232142A1",
+   "title": "Bicycle seatpost assembly"
+  },
+  {
+   "pn": "TWM513153U",
+   "title": "Adjustable seat tube assembly for bicycle"
+  },
+  {
+   "pn": "TWM517710U",
+   "title": "Bicycle gas hydraulic seat tube assembly"
+  },
+  {
+   "pn": "WO2016029301A1",
+   "title": "Systems and methods for supporting telescoping elements"
+  },
+  {
+   "pn": "TWI562922B",
+   "title": ""
+  },
+  {
+   "pn": "US20170166275A1",
+   "title": "Saddle adjustment system"
+  },
+  {
+   "pn": "US9688331B1",
+   "title": "Bicycle adjustable seat post assembly"
+  },
+  {
+   "pn": "EP3196107A1",
+   "title": "Securing device for securing seat to seat post"
+  },
+  {
+   "pn": "US20170225731A1",
+   "title": "Mechanical adjustment device for bicycle seat"
+  },
+  {
+   "pn": "TW201730032A",
+   "title": "Raising control unit of mechanism that adjusts bicycle seat post height characterized in that the raising control unit simply comprises a main body, a control arm, and a pivot interconnecting the main body and the control arm"
+  },
+  {
+   "pn": "TW201801969A",
+   "title": "Bicycle seat tube casing gap filling structure providing automatic filling function and compatible with the lifting seat tube and the suspension seat tube"
+  },
+  {
+   "pn": "US20180015976A1",
+   "title": "Seat post"
+  },
+  {
+   "pn": "US20180057087A1",
+   "title": "Adjustable seat tube structure and bicycle"
+  },
+  {
+   "pn": "US20180127041A1",
+   "title": "Bicycle Seat Cushion Lifting and Adjusting Device"
+  },
+  {
+   "pn": "US9969448B1",
+   "title": "Bicycle seat adjustment device"
+  },
+  {
+   "pn": "TWM562805U",
+   "title": "Bicycle seat tube lifting device"
+  },
+  {
+   "pn": "TWM575784U",
+   "title": "Seat tube height adjustment device"
+  },
+  {
+   "pn": "US20190263464A1",
+   "title": "Bicycle seat attachment assembly"
+  },
+  {
+   "pn": "US20190283827A1",
+   "title": "Adjustable seatpost"
+  },
+  {
+   "pn": "US20190300088A1",
+   "title": "Height-adjustable seat post"
+  },
+  {
+   "pn": "US20200023918A1",
+   "title": "Fluid flow control structure for a telescopic apparatus of a human powered vehicle"
+  },
+  {
+   "pn": "US10549803B2",
+   "title": "Seat post assembly"
+  },
+  {
+   "pn": "US20200070913A1",
+   "title": "Bicycle seat post travel adjustment assembly"
+  },
+  {
+   "pn": "US20200140029A1",
+   "title": "Seat post control system"
+  },
+  {
+   "pn": "US10787215B1",
+   "title": "Dropper post assembly for a bicycle"
+  },
+  {
+   "pn": "US10974781B2",
+   "title": "Bicycle seat post travel adjustment assembly"
+  },
+  {
+   "pn": "US20210214031A1",
+   "title": "Adjustable shock-absorbing seat tube"
+  },
+  {
+   "pn": "US20220111919A1",
+   "title": "Bicycle dropper seat post assembly with a locking spring cartridge"
+  },
+  {
+   "pn": "US20220153371A1",
+   "title": "Dropper seatpost with double gas chamber"
+  },
+  {
+   "pn": "US11447201B2",
+   "title": "Dropper seatpost head assembly"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20230264771A1",
+   "title": "Seat post assembly with an adjustable stroke"
+  },
+  {
+   "pn": "US12024253B2",
+   "title": "Spring cartridge assembly with low oil level for bicycle dropper post"
+  },
+  {
+   "pn": "US12208850B2",
+   "title": "Bicycle dropper seat post assembly with a bottom mounted gas spring cartridge"
+  },
+  {
+   "pn": "US12246788B2",
+   "title": "Bicycle dropper seat post assembly with a narrow gas spring cartridge"
+  },
+  {
+   "pn": "US20250100640A1",
+   "title": "Height adjustable seat posts for bicycles"
+  },
+  {
+   "pn": "US20250100638A1",
+   "title": "Height adjustable seat posts for bicycles"
+  },
+  {
+   "pn": "US12263905B2",
+   "title": "Bicycle seat post travel adjustment assembly"
+  },
+  {
+   "pn": "US12275476B2",
+   "title": "Bicycle dropper seat post assembly with a locking spring cartridge"
+  },
+  {
+   "pn": "US20250304200A1",
+   "title": "Telescopic assembly with a non-uniform bushing"
+  },
+  {
+   "pn": "USD1138949S1",
+   "title": "Bicycle dropper post assembly"
+  },
+  {
+   "pn": "US12815274B2",
+   "title": "Height adjustable seat posts for bicycles"
+  }
+ ],
+ "events": [
+  {
+   "date": "2022-10-03",
+   "type": "filed",
+   "title": "Application filed by D3 Innovation Inc"
+  },
+  {
+   "date": "2022-10-03",
+   "type": "priority",
+   "title": "Priority to US17/959,090"
+  },
+  {
+   "date": "2022-10-07",
+   "type": "priority",
+   "title": "Priority to DE102022125941.2A"
+  },
+  {
+   "date": "2022-10-07",
+   "type": "priority",
+   "title": "Priority to CA3178599A"
+  },
+  {
+   "date": "2022-11-01",
+   "type": "priority",
+   "title": "Priority to TW111141496A"
+  },
+  {
+   "date": "2023-07-07",
+   "type": "priority",
+   "title": "Priority to US18/348,441"
+  },
+  {
+   "date": "2023-10-12",
+   "type": "publication",
+   "title": "Publication of US20230322320A1"
+  },
+  {
+   "date": "2023-12-05",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2023-12-05",
+   "type": "publication",
+   "title": "Publication of US11834121B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2042-10-03",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}

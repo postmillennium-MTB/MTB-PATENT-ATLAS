@@ -1,0 +1,205 @@
+{
+ "number": "US10569836",
+ "title": "Automatic bicycle shifter and chain driver",
+ "inventors": [
+  "Hazem Nihad Hamed"
+ ],
+ "assignee_original": [
+  "Individual",
+  "永輪工業股份有限公司",
+  "Shimano Inc.",
+  "Hazem Nihad Hamed",
+  "Hazem Nihad Hamed",
+  "Tien Hsin Industries Co., Ltd.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "John Marking",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "GM Global Technology Operations LLC",
+  "Motorola Mobility Llc",
+  "株式会社シマノ",
+  "Shimano Inc.",
+  "Hazem Nihad Hamed",
+  "Hazem Nihad Hamed",
+  "速瑞达自行车零件（佛山）有限公司",
+  "Zf Friedrichshafen Ag",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "浙江工业大学",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Alon Cohen",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Th Industries Co., Ltd.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Alon Cohen",
+  "Shimano Inc.",
+  "Th Industries Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "永輪工業股份有限公司",
+  "Hazem Nihad Hamed",
+  "Tien Hsin Industries Co., Ltd.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Hazem Nihad Hamed",
+  "Hazem Nihad Hamed"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US16/363,391",
+ "priority_date": "2019-03-25",
+ "filing_date": "2019-03-25",
+ "publication_date": "2020-02-25",
+ "grant_date": "2020-02-25",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2039-03-25",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "An automatic bicycle drivetrain shifting apparatus comprising a bicycle drive chain derailleur apparatus powered by a servo gearmotor and controlled through a highly adaptable user interface serving to automatically alternate drive chain position between available bicycle drive sprockets based on user preset and in real time modifiable criteria and additionally making use of critical chain driver apparatus serving to ensure chain motion is always available to satisfy derailleur operation requirements often prevalent during coasting and stopping where the bicycle speed changes while pedaling motion has ceased.",
+ "family": [
+  "US10569836B2",
+  "US20190249769A1"
+ ],
+ "cites": [
+  {
+   "pn": "US5865454A",
+   "title": "Electronically controlled speed change device for bicycles"
+  },
+  {
+   "pn": "US20070207885A1",
+   "title": "Electronic derailleur control system"
+  },
+  {
+   "pn": "US7306531B2",
+   "title": "Electric bicycle derailleur"
+  },
+  {
+   "pn": "US7704173B2",
+   "title": "Motorized bicycle derailleur assembly"
+  },
+  {
+   "pn": "US7874567B2",
+   "title": "Bicycle shifting control apparatus"
+  },
+  {
+   "pn": "US7900946B2",
+   "title": "Bicycle shifting control apparatus"
+  },
+  {
+   "pn": "US9394030B2",
+   "title": "Rear derailleur"
+  },
+  {
+   "pn": "US20170008465A1",
+   "title": "Bicycle control system"
+  },
+  {
+   "pn": "US20170101161A1",
+   "title": "Bicycle drive mechanism to enable coasting"
+  },
+  {
+   "pn": "US9873287B2",
+   "title": "Bicycle hub assembly and bicycle transmission system"
+  },
+  {
+   "pn": "US20180118211A1",
+   "title": "Bicycle controller and bicycle control system including bicycle controller"
+  },
+  {
+   "pn": "US10252772B2",
+   "title": "Electronic shifting device and bicycle using the same"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "TWI758804B",
+   "title": "How to adjust the pawl hub"
+  },
+  {
+   "pn": "US11279436B2",
+   "title": "Control system for human-powered vehicle"
+  },
+  {
+   "pn": "US11345441B2",
+   "title": "Automatic bicycle shifter and torque computation algorithm"
+  },
+  {
+   "pn": "US20230192235A1",
+   "title": "Front Derailleur Electrical Actuator"
+  },
+  {
+   "pn": "US20230406447A1",
+   "title": "Bicycle derailleur system"
+  }
+ ],
+ "events": [
+  {
+   "date": "2019-03-25",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2019-03-25",
+   "type": "priority",
+   "title": "Priority to US16/363,391"
+  },
+  {
+   "date": "2019-08-15",
+   "type": "publication",
+   "title": "Publication of US20190249769A1"
+  },
+  {
+   "date": "2020-02-25",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2020-02-25",
+   "type": "publication",
+   "title": "Publication of US10569836B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2039-03-25",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}

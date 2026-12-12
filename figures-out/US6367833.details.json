@@ -1,0 +1,838 @@
+{
+ "number": "US6367833",
+ "title": "Automatic shifting control device for a bicycle",
+ "inventors": [
+  "Noriyuki Horiuchi"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "株式会社岛野",
+  "株式会社岛野",
+  "Shimano, Inc.",
+  "Dan Bon",
+  "Campagnolo S.R.L.",
+  "Gichun Kim",
+  "Shimano Inc.",
+  "Campagnolo S.R.L",
+  "Arnaud Pisseloup",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Shimano Inc.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Shimano Inc.",
+  "Sram德国有限公司",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Fallbrook Intellectual Property Company Llc",
+  "GM Global Technology Operations LLC",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "GM Global Technology Operations LLC",
+  "Fallbrook Intellectual Property Company Llc",
+  "Hazem Nihad Hamed",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Shimano Inc.",
+  "GM Global Technology Operations LLC",
+  "GM Global Technology Operations LLC",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "GM Global Technology Operations LLC",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Sram, Llc.",
+  "Enviolo B.V.",
+  "株式会社シマノ",
+  "Campagnolo Srl",
+  "Shimano, Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc",
+  "本田技研工業株式会社",
+  "株式会社シマノ",
+  "Shimano Inc.",
+  "Bell Kevin R.",
+  "Shimano Inc",
+  "Shimano Inc.",
+  "本田技研工業株式会社",
+  "Darrell Voss",
+  "Volkswagen Ag",
+  "Shimano Inc.",
+  "Giant Mfg Co Ltd Soc De Droit",
+  "Juda Mach Ind Co Ltd",
+  "GM Global Technology Operations LLC",
+  "Shimano Inc.",
+  "株式会社シマノ",
+  "Shimano Inc",
+  "Shimano Inc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "John Marking",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "David M Haugen",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "株式会社シマノ",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "J D Components Co Ltd",
+  "久鼎金属实业股份有限公司",
+  "Fox Factory, Inc.",
+  "Campagnolo S.r.l.",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "J D Components Co Ltd",
+  "Fox Factory, Inc.",
+  "邱金和",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "久鼎金属实业股份有限公司",
+  "Campagnolo Srl",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Univ Shu Te",
+  "Elias Rodrigues De Souza",
+  "Cycling & Health Tech Ind R&D",
+  "Robert Bosch GmbH",
+  "Campagnolo S.R.L.",
+  "成都宽和科技有限责任公司",
+  "成都宽和科技有限责任公司",
+  "成都宽和科技有限责任公司",
+  "成都宽和科技有限责任公司",
+  "成都宽和科技有限责任公司",
+  "成都宽和科技有限责任公司",
+  "成都宽和科技有限责任公司",
+  "成都宽和科技有限责任公司",
+  "深圳富泰宏精密工业有限公司",
+  "李激初",
+  "Sram, Llc",
+  "Федеральное государственное бюджетное образовательное учреждение высшего образования Балтийский государственный технический университет \"ВОЕНМЕХ\" им. Д.Ф. Устинова (БГТУ \"ВОЕНМЕХ\")",
+  "Fox Factory, Inc.",
+  "巨大機械工業股份有限公司",
+  "Campagnolo Srl",
+  "台湾微转股份有限公司",
+  "Clifford Brown Rupert",
+  "杭州欣硬科技有限公司",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "Robert Bosch Gmbh",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "Shimano Inc.",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "郑州科技学院",
+  "Shimano Inc.",
+  "株式会社シマノ",
+  "上海尚往网络科技有限公司",
+  "株式会社シマノ",
+  "E.B.T., Inc.",
+  "Colbert Ralph G",
+  "Browning Automatic Transmission",
+  "Societa Italiana Catene Calibrate Regina S.P.A.",
+  "Akebono Brake Ind Co Ltd",
+  "Akebono Brake Ind Co Ltd",
+  "Akebono Brake Ind Co Ltd",
+  "Akebono Brake Ind Co Ltd",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Spencer; Marc D.",
+  "Shimano, Inc.",
+  "Mavic S.A.",
+  "International Paper",
+  "王维德",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "E.B.T., Inc.",
+  "E.B.T., Inc.",
+  "E.B.T., Inc.",
+  "E.B.T., Inc.",
+  "Societa Italiana Catene Calibrate Regina S.P.A.",
+  "Colbert Ralph G",
+  "Browning Automatic Transmission",
+  "Akebono Brake Ind Co Ltd",
+  "Akebono Brake Ind Co Ltd",
+  "Akebono Brake Ind Co Ltd",
+  "Akebono Brake Ind Co Ltd",
+  "Campagnolo S.R.L.",
+  "Shimano, Inc.",
+  "Mavic S.A.",
+  "Shimano, Inc.",
+  "Spencer; Marc D.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc., A Japanese Corporation",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "株式会社岛野",
+  "株式会社岛野",
+  "Kazuhiro Takeda",
+  "Kazuhiro Takeda",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "坎培诺洛有限公司",
+  "Campagnolo S.R.L.",
+  "株式会社岛野",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "株式会社岛野",
+  "株式会社岛野",
+  "Fallbrook Intellectual Property Company Llc",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Campagnolo S.R.I.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo, S.R.L.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Gichun Kim",
+  "Dan Bon",
+  "Nirve Sports, Ltd.",
+  "Dan Bon",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Arnaud Pisseloup",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Shimano Inc.",
+  "Campagnolo S.R.L",
+  "Campagnolo S.R.L.",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Tien Hsin Industries Co., Ltd.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram德国有限公司",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Fallbrook Intellectual Property Company Llc",
+  "GM Global Technology Operations LLC",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Enviolo B.V.",
+  "Enviolo B.V.",
+  "Fallbrook Intellectual Property Company Llc",
+  "GM Global Technology Operations LLC",
+  "GM Global Technology Operations LLC",
+  "GM Global Technology Operations LLC",
+  "GM Global Technology Operations LLC",
+  "Fallbrook Intellectual Property Company Llc",
+  "Enviolo B.V.",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Fallbrook Intellectual Property Company Llc",
+  "Enviolo B.V.",
+  "Hazem Nihad Hamed",
+  "Enviolo B.V.",
+  "Sram, Llc."
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US09/660,770",
+ "priority_date": "2000-09-13",
+ "filing_date": "2000-09-13",
+ "publication_date": "2002-04-09",
+ "grant_date": "2002-04-09",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2020-09-13",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle features an automatically shifting transmission. The shifting is controlled by a controller. The controller has a number of ranges that comprise a subset of the available gear steps. The operator of the bicycle can select an appropriate range and the controller shifts gears within the range depending upon a preset map of bicycle speeds and gear steps. The operator can select other ranges as desired by upshifting or downshifting. The controller also has at least one cruising mode that decreases the likelihood of inadvertent shifting during operation of the bicycle at speeds within a preset range of speeds. In addition, the controller has an elapse mode that further reduces the number of available gear steps in a range during resumed operation after slowing below a preset speed or stopping.",
+ "family": [
+  "CN100335360C",
+  "CN100347038C",
+  "CN1326743C",
+  "CN1332849C",
+  "CN1342586A",
+  "CN1475399A",
+  "CN1475400A",
+  "CN1477013A",
+  "CN1477017A",
+  "CZ20013286A3",
+  "DE60136142D1",
+  "EP1188661A2",
+  "EP1188661A3",
+  "EP1188661B1",
+  "JP2002137786A",
+  "JP2005329948A",
+  "JP2006027612A",
+  "JP3735279B2",
+  "JP3757233B2",
+  "JP3757234B2",
+  "PL349659A1",
+  "RU2253589C2",
+  "SK11632001A3",
+  "TWI248411B",
+  "US20020089143A1",
+  "US20020113401A1",
+  "US6367833B1",
+  "US6454288B1",
+  "US6467786B2"
+ ],
+ "cites": [
+  {
+   "pn": "US5059158A",
+   "title": "Electronic transmission control system for a bicycle"
+  },
+  {
+   "pn": "US5213548A",
+   "title": "Gear shifting system for derailleur equipped bicycle"
+  },
+  {
+   "pn": "US5261858A",
+   "title": "Method and system for computer-controlled bicycle gear shifting"
+  },
+  {
+   "pn": "US5266065A",
+   "title": "Automated bicycle transmission"
+  },
+  {
+   "pn": "JPH0826170A",
+   "title": "Bicycle with automatic transmission"
+  },
+  {
+   "pn": "JPH08113181A",
+   "title": "Bicycle with automatic transmission"
+  },
+  {
+   "pn": "JPH08113183A",
+   "title": "Bicycle with automatic transmission"
+  },
+  {
+   "pn": "JPH08113182A",
+   "title": "Bicycle with automatic transmission"
+  },
+  {
+   "pn": "US5865454A",
+   "title": "Electronically controlled speed change device for bicycles"
+  },
+  {
+   "pn": "EP0899188A2",
+   "title": "Bicycle shift control device"
+  },
+  {
+   "pn": "US6015159A",
+   "title": "Method and apparatus for shifting a bicycle transmission"
+  },
+  {
+   "pn": "US6047230A",
+   "title": "Automatic bicycle transmission"
+  },
+  {
+   "pn": "US6073061A",
+   "title": "Bicycle operating method using predicted values"
+  },
+  {
+   "pn": "US6204775B1",
+   "title": "Wireless control and/or measuring system for a cycle"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20030071436A1",
+   "title": "Method and apparatus for controlling a bicycle transmission"
+  },
+  {
+   "pn": "US20030096674A1",
+   "title": "Method and apparatus for controlling a bicycle transmission"
+  },
+  {
+   "pn": "US6584872B1",
+   "title": "Bicycle handle mounting member"
+  },
+  {
+   "pn": "US6600411B2",
+   "title": "Bicycle electrical connector cord"
+  },
+  {
+   "pn": "US20030160420A1",
+   "title": "Method and apparatus for controlling a bicycle transmission with combined shift commands"
+  },
+  {
+   "pn": "US6682087B1",
+   "title": "Bicycle computer control arrangement and method"
+  },
+  {
+   "pn": "US6734376B2",
+   "title": "Electrical switch device for bicycle"
+  },
+  {
+   "pn": "US20040108680A1",
+   "title": "Electronically servo-assisted bicycle gearshift and related method"
+  },
+  {
+   "pn": "US20040112161A1",
+   "title": "Shift control apparatus for a bicycle transmission that operates when signals are detected"
+  },
+  {
+   "pn": "US20040166972A1",
+   "title": "Bicycle shift control apparatus that prevents undesirable chain angles"
+  },
+  {
+   "pn": "US20040176895A1",
+   "title": "Bicycle shift control apparatus that selectively restricts speed stages"
+  },
+  {
+   "pn": "US20040206188A1",
+   "title": "Bicycle shift control device with decreased stress during shifting"
+  },
+  {
+   "pn": "US20040235597A1",
+   "title": "Electronically servo-assisted bicycle gearshift and related method"
+  },
+  {
+   "pn": "US20050178235A1",
+   "title": "Bicycle computer and handlebar assembly with bicycle computer"
+  },
+  {
+   "pn": "US20050215369A1",
+   "title": "Apparatus for adjusting a position of a bicycle control device"
+  },
+  {
+   "pn": "US6959939B2",
+   "title": "Electronic bicycle shift control device"
+  },
+  {
+   "pn": "US20050255950A1",
+   "title": "Apparatus for controlling a bicycle gear shift device based on movement of the device"
+  },
+  {
+   "pn": "CN100336696C",
+   "title": "Automatic variable speed bicycle and its control method"
+  },
+  {
+   "pn": "CN100337879C",
+   "title": "Bicycle shift control apparatus with preferential shifting"
+  },
+  {
+   "pn": "US20070232425A1",
+   "title": "Method and apparatus for shifting a bicycle transmission"
+  },
+  {
+   "pn": "US20080121452A1",
+   "title": "Propelled bicycle with automatic transmission"
+  },
+  {
+   "pn": "US20080312799A1",
+   "title": "Method for electronically controlling a bicycle gearshift and bicycle electronic system"
+  },
+  {
+   "pn": "US20090098964A1",
+   "title": "Transmission of bicycle"
+  },
+  {
+   "pn": "US20090188340A1",
+   "title": "Bicycle control device"
+  },
+  {
+   "pn": "US20090204299A1",
+   "title": "Method for electronically controlling a bicycle gearshift and electronic system for a bicycle"
+  },
+  {
+   "pn": "US20100012434A1",
+   "title": "Gas turbine oil supply system and method for the operation of a bearing oil supply system for a gas turbine"
+  },
+  {
+   "pn": "US20100099535A1",
+   "title": "Continuously variable transmission control apparatus"
+  },
+  {
+   "pn": "US20100218633A1",
+   "title": "Bicycle shifting control apparatus"
+  },
+  {
+   "pn": "US20150259031A1",
+   "title": "Electronic rear derailleur"
+  },
+  {
+   "pn": "US20160096589A1",
+   "title": "Bicycle shifting control apparatus"
+  },
+  {
+   "pn": "CN105775032A",
+   "title": "Method and device for controlling automatic gear changing processes and electrical gear changer"
+  },
+  {
+   "pn": "US20160207588A1",
+   "title": "Bicycle control apparatus for bicycle assist device and bicycle assist device"
+  },
+  {
+   "pn": "US9487268B2",
+   "title": "Bicycle transmission apparatus"
+  },
+  {
+   "pn": "US20170343105A1",
+   "title": "Automatic transmissions and methods therefor"
+  },
+  {
+   "pn": "US9857252B2",
+   "title": "Automated e-assist adjustment for an e-bike for elevation gains and loss"
+  },
+  {
+   "pn": "US10047861B2",
+   "title": "Systems and methods for controlling rollback in continuously variable transmissions"
+  },
+  {
+   "pn": "US10056811B2",
+   "title": "Electric traction drives"
+  },
+  {
+   "pn": "US10066713B2",
+   "title": "Continuously variable transmission"
+  },
+  {
+   "pn": "US10066712B2",
+   "title": "Infinitely variable transmissions, continuously variable transmissions, methods, assemblies, subassemblies, and components therefor"
+  },
+  {
+   "pn": "US10094453B2",
+   "title": "Infinitely variable transmissions, continuously variable transmissions, methods, assemblies, subassemblies, and components therefor"
+  },
+  {
+   "pn": "US10100927B2",
+   "title": "Controller for variable transmission"
+  },
+  {
+   "pn": "US10197147B2",
+   "title": "Continuously variable transmission"
+  },
+  {
+   "pn": "US10253880B2",
+   "title": "Continuously variable transmission"
+  },
+  {
+   "pn": "US10260607B2",
+   "title": "Continuously variable transmissions and methods therefor"
+  },
+  {
+   "pn": "US10323732B2",
+   "title": "Continuously variable transmission"
+  },
+  {
+   "pn": "US10400872B2",
+   "title": "Balanced split sun assemblies with integrated differential mechanisms, and variators and drive trains including balanced split sun assemblies"
+  },
+  {
+   "pn": "US10428939B2",
+   "title": "Continuously variable transmission"
+  },
+  {
+   "pn": "US10428915B2",
+   "title": "Infinitely variable transmissions, continuously variable transmissions, methods, assemblies, subassemblies, and components therefor"
+  },
+  {
+   "pn": "US10458526B2",
+   "title": "Continuously variable transmissions, systems and methods"
+  },
+  {
+   "pn": "US10501146B2",
+   "title": "Adaptive pedal assist systems and control logic for intelligent e-bikes"
+  },
+  {
+   "pn": "US10634224B2",
+   "title": "Infinitely variable transmissions, continuously variable transmissions, methods, assemblies, subassemblies, and components therefor"
+  },
+  {
+   "pn": "US10640171B2",
+   "title": "Automatic bicycle shifter and user interface"
+  },
+  {
+   "pn": "US10704657B2",
+   "title": "Continuously variable transmission"
+  },
+  {
+   "pn": "US10703372B2",
+   "title": "Systems and methods for control of transmission and/or prime mover"
+  },
+  {
+   "pn": "US10711869B2",
+   "title": "Continuously variable transmission"
+  },
+  {
+   "pn": "US10746270B2",
+   "title": "Continuously variable transmission"
+  },
+  {
+   "pn": "US10780945B2",
+   "title": "Gear changing control apparatus"
+  },
+  {
+   "pn": "US11001152B2",
+   "title": "Powertrain architectures and control algorithms for intelligent electric scooters"
+  },
+  {
+   "pn": "US11008063B2",
+   "title": "Adaptive pedal assist systems and control logic with input torque filters for intelligent e-bikes"
+  },
+  {
+   "pn": "US11174922B2",
+   "title": "Reversible variable drives and systems and methods for control in forward and reverse directions"
+  },
+  {
+   "pn": "US11215268B2",
+   "title": "Continuously variable transmissions, synchronous shifting, twin countershafts and methods for control of same"
+  },
+  {
+   "pn": "US11383787B2",
+   "title": "Multi-axis pivoting coupler joints and drivetrain architectures for intelligent electric scooters"
+  },
+  {
+   "pn": "US11454303B2",
+   "title": "Continuously variable transmission"
+  },
+  {
+   "pn": "US11598397B2",
+   "title": "Continuously variable gear transmission"
+  },
+  {
+   "pn": "US11667351B2",
+   "title": "Systems and methods for automatic configuration and automatic calibration of continuously variable transmissions and bicycles having continuously variable transmission"
+  },
+  {
+   "pn": "EP4563452A1",
+   "title": "Methods for controlling shifting of a bicycle"
+  },
+  {
+   "pn": "US12662213B2",
+   "title": "Automatic control of a motor-assisted bicycle to achieve a desired ride objective of a rider"
+  }
+ ],
+ "events": [
+  {
+   "date": "2000-09-13",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2000-09-13",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO, INC."
+  },
+  {
+   "date": "2000-09-13",
+   "type": "priority",
+   "title": "Priority to US09/660,770"
+  },
+  {
+   "date": "2001-05-16",
+   "type": "priority",
+   "title": "Priority to TW090111719A"
+  },
+  {
+   "date": "2001-06-13",
+   "type": "priority",
+   "title": "Priority to DE60136142T"
+  },
+  {
+   "date": "2001-06-13",
+   "type": "priority",
+   "title": "Priority to EP01114348A"
+  },
+  {
+   "date": "2001-06-20",
+   "type": "priority",
+   "title": "Priority to CNB011216581A"
+  },
+  {
+   "date": "2001-06-20",
+   "type": "priority",
+   "title": "Priority to CNA031235360A"
+  },
+  {
+   "date": "2001-06-20",
+   "type": "priority",
+   "title": "Priority to CNB031236251A"
+  },
+  {
+   "date": "2001-06-20",
+   "type": "priority",
+   "title": "Priority to CNB031235352A"
+  },
+  {
+   "date": "2001-06-20",
+   "type": "priority",
+   "title": "Priority to CNB031236243A"
+  },
+  {
+   "date": "2001-08-10",
+   "type": "priority",
+   "title": "Priority to SK1163-2001A"
+  },
+  {
+   "date": "2001-08-15",
+   "type": "priority",
+   "title": "Priority to JP2001246754A"
+  },
+  {
+   "date": "2001-09-12",
+   "type": "priority",
+   "title": "Priority to CZ20013286A"
+  },
+  {
+   "date": "2001-09-12",
+   "type": "priority",
+   "title": "Priority to RU2001124886/11A"
+  },
+  {
+   "date": "2001-09-13",
+   "type": "priority",
+   "title": "Priority to PL01349659A"
+  },
+  {
+   "date": "2002-01-11",
+   "type": "priority",
+   "title": "Priority to US10/043,632"
+  },
+  {
+   "date": "2002-01-11",
+   "type": "priority",
+   "title": "Priority to US10/043,713"
+  },
+  {
+   "date": "2002-04-09",
+   "type": "publication",
+   "title": "Publication of US6367833B1"
+  },
+  {
+   "date": "2002-04-09",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2005-08-19",
+   "type": "priority",
+   "title": "Priority to JP2005238780A"
+  },
+  {
+   "date": "2005-08-19",
+   "type": "priority",
+   "title": "Priority to JP2005238777A"
+  },
+  {
+   "date": "2020-09-13",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

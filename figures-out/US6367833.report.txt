@@ -1,0 +1,170 @@
+patent: US6367833
+source: https://patentimages.storage.googleapis.com/18/ef/10/7597352806c8e6/US6367833.pdf
+pages: 13
+per-page extracted text length: {1: 2526, 2: 56, 3: 60, 4: 145, 5: 194, 6: 219, 7: 7074, 8: 7236, 9: 7163, 10: 5206, 11: 6006, 12: 6272, 13: 2293}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+USOO6367833B1
+
+(12) United States Patent
+
+(10) Patent No.:
+
+Horiuchi
+(54) AUTOMATIC SHIFTING CONTROL DEVICE
+
+6,073,061 A
+
+FOR A BICYCLE
+
+Apr. 9, 2002
+
+6/2000 Kimura ...................... 280/260
+
+6,146,297 A
+11/2000 Kimura ...................... 280/238
+6,204,775 B1 * 3/2001 Kubacsi................. 340/825.72
+
+(75) Inventor: Noriyuki Horiuchi, Higashiosaka (JP)
+
+FOREIGN PATENT DOCUMENTS
+
+(73) Assignee: Shimano, Inc. (JP)
+
+(*) Notice:
+
+US 6,367,833 B1
+
+(45) Date of Patent:
+
+Subject to any disclaimer, the term of this
+
+patent is extended or adjusted under 35
+U.S.C. 154(b) by 0 days.
+
+EP
+
+O 899 188
+
+JP
+
+802617O
+
+1/1996
+
+JP
+
+8113181
+
+5/1996
+
+JP
+JP
+
+8113182
+81131.83
+
+3/1999
+
+5/1996
+5/1996
+
+* cited by examiner
+Primary Examiner Daniel G. DePumpo
+(74) Attorney, Agent, or Firm- Knobbe, Martens, Olson &
+
+(21) Appl. No.: 09/660,770
+(22) Filed:
+Sep. 13, 2000
+(51) Int. Cl. ................................................. B62M 1/02
+
+Bear, LLP
+
+(52) U.S. Cl. ............................ 280/260, 701/55; 474/69
+
+(57)
+
+(58) Field of Search ................................. 280/238, 259,
+280/260, 261; 701/55; 474/69, 70, 71, 78,
+110
+
+A bicycle features an automatically shifting transmission.
+The shifting is controlled by a controller. The controller has
+a number of ranges that comprise a Subset of the available
+gear Steps. The operator of the bicycle can Select an appro
+priate range and the controller shifts gears within the range
+
+(56)
+
+References Cited
+U.S. PATENT DOCUMENTS
+
+ABSTRACT
+
+depending upon a preset map of bicycle Speeds and gear
+
+Steps. The operator can Select other ranges as desired by
+5,059,158. A
+
+10/1991 Bellio et al.
+
+upShifting or downshifting. The controller also has at least
+
+55. A : i 1. E. et al. .............. 2.
+24 - -arowning ..... . . . . . . . .
+E. A E. las Reselli
+
+ent shifting during operation of the bicycle at Speeds within
+
+one cruising mode that decreases the likelihood of inadvert
+a preset range of Speeds. In addition, the controller has an
+
+5.53s. 477 A
+5,728,017 A
+5,865,454 A
+
+7/1996 Bellio et al.
+3/1998 Bellio et al.
+2/1999 Campagnolo
+
+elapse mode that further reduces the number of available
+gear Steps in a range during resumed operation after slowing
+below a preset Speed or Stopping.
+
+6,015,159 A
+
+1/2000 Matsuo ....................... 280/260
+
+6,047.230 A * 4/2000 Spencer et al. ............... 474/78
+
+22 Claims, 5 Drawing Sheets
+
+s-1
+
+sense speed -
+
+S-2
+
+BETWEEN SHIFTS
+
+MONITOR TIME
+
+(T)
+
+S-3
+
+S -A
+
+RECALIBRATE
+SPEED WALUES
+
+S-5
+
+YES
+S -6
+
+RESET SPEED
+
+VALUES
+
+

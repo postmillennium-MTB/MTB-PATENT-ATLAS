@@ -1,0 +1,489 @@
+{
+ "number": "US9701364",
+ "title": "Bicycle sprocket and bicycle crank assembly",
+ "inventors": [
+  "Akinobu SUGIMOTO",
+  "Yuki Hirose"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Chao-Yuan Cheng",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Gates Corporation",
+  "Shimano Inc.",
+  "D3 Innovation Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Marcin GOLEC",
+  "Sram Deutschland Gmbh",
+  "Race Face Prerformance Products Inc.",
+  "Sram, Llc",
+  "Wolf Tooth Components, LLC",
+  "Wolf Tooth Components, LLC",
+  "Wolf Tooth Components, LLC",
+  "Wolf Tooth Components, LLC",
+  "Eko Sport Inc.",
+  "Wolf Tooth Components, LLC",
+  "Wolf Tooth Components, LLC",
+  "Wolf Tooth Components, LLC",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Eko Sport, Inc.",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "株式会社シマノ",
+  "Fox Factory, Inc.",
+  "Miranda & Irmão Lda.",
+  "Shimano Inc.",
+  "Tien Hsin Industries Co., Ltd.",
+  "株式会社シマノ",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "株式会社スギノエンジニアリング",
+  "Fox Factory, Inc.",
+  "摩登汽车(盐城)有限公司",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "Gehl Company",
+  "Maeda Industries, Ltd.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Maeda Kogyo Kk",
+  "Mori San Tsuaa:Kk",
+  "Sram Deutschland Gmbh",
+  "National Science Council",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Tsubakimoto Chain Co.",
+  "Tsubakimoto Chain Co.",
+  "Shimano Inc.",
+  "Wickliffe Christopher A",
+  "Diing-Jiun Lin",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Kk",
+  "Sram, Llc",
+  "Tsubakimoto Chain Co.",
+  "Sram Deutschland Gmbh",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Alfred Thun & Co Gmbh, 5828 Ennepetal, De",
+  "Leroy Andre",
+  "Fichtel & Sachs Ag",
+  "Tracer Company Ltd",
+  "Gil Landre",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Apex Bicycle Components Corporation Ltd.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "天心工业股份有限公司",
+  "Shimano (Singapore) Pte., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "株式会社シマノ",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Gehl Company",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Maeda Industries, Ltd.",
+  "Maeda Kogyo Kk",
+  "Mori San Tsuaa:Kk",
+  "Sram Deutschland Gmbh",
+  "National Science Council",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano, Inc.",
+  "Tsubakimoto Chain Co.",
+  "Wickliffe Christopher A",
+  "Tsubakimoto Chain Co.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Diing-Jiun Lin",
+  "Shimano Inc.",
+  "Tsubakimoto Chain Co.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Shimano Kk",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Chao-Yuan Cheng",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Gates Corporation",
+  "Shimano Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Marcin GOLEC",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh"
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US14/053,630",
+ "priority_date": "2013-05-17",
+ "filing_date": "2013-10-15",
+ "publication_date": "2017-07-11",
+ "grant_date": "2017-07-11",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2034-05-16",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A first sprocket is capable of engaging with a chain. The first sprocket has a first sprocket main body, a plurality of teeth disposed along a circumferential direction on the radially outer side of the first sprocket main body, and at least one shifting area. The teeth include at least one first tooth having a first maximum axial width and at least one second tooth having a second maximum axial width. The first maximum axial width is greater than the second maximum axial width. The first tooth is formed to be capable of engaging with an outer link plate of the chain. The second tooth is formed to be capable of engaging with an inner link plate of the chain.",
+ "family": [
+  "CN104163227A",
+  "CN104163227B",
+  "CN106428399A",
+  "CN106428399B",
+  "TW201445064A",
+  "TW201710611A",
+  "TW201723355A",
+  "TWI572800B",
+  "TWI579476B",
+  "TWI617752B",
+  "US10040510B2",
+  "US10562589B2",
+  "US20140338494A1",
+  "US20170066500A1",
+  "US20180312220A1",
+  "US9701364B2"
+ ],
+ "cites": [
+  {
+   "pn": "US4174642A",
+   "title": "Chain drive including sprocket having alternate wide and narrow teeth"
+  },
+  {
+   "pn": "US5192250A",
+   "title": "Multiple sprocket assembly for bicycle"
+  },
+  {
+   "pn": "US5192248A",
+   "title": "Multi-stage sprocket assembly for bicycle"
+  },
+  {
+   "pn": "US5192249A",
+   "title": "Multi-stage sprocket assembly for bicycle"
+  },
+  {
+   "pn": "JPH05330479A",
+   "title": "Multi-stage sprocket device for bicycle"
+  },
+  {
+   "pn": "JPH06115481A",
+   "title": "Multi-stage sprocket device for bicycle"
+  },
+  {
+   "pn": "US6007442A",
+   "title": "Multiple sprocket for a bicycle gear shifting mechanism"
+  },
+  {
+   "pn": "US6045472A",
+   "title": "Integrated up-and downshifting configuration of a multistage sprocket assembly for a bicycle"
+  },
+  {
+   "pn": "US6572500B2",
+   "title": "Bicycle sprocket with chain support projections"
+  },
+  {
+   "pn": "US20050282671A1",
+   "title": "Shift assist projection for bicycle sprocket"
+  },
+  {
+   "pn": "US20060135304A1",
+   "title": "Sprocket for chain"
+  },
+  {
+   "pn": "US20070054768A1",
+   "title": "Sintered sprocket with protrusions"
+  },
+  {
+   "pn": "US20070265122A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20090111631A1",
+   "title": "Bicycle chain rings with ramps"
+  },
+  {
+   "pn": "US20100137086A1",
+   "title": "Multiple Sprocket Assembly"
+  },
+  {
+   "pn": "US7942771B2",
+   "title": "Bicycle sprocket apparatus with a shift inhibiting structure"
+  },
+  {
+   "pn": "US20110183795A1",
+   "title": "Bicycle structure"
+  },
+  {
+   "pn": "TWM434735U",
+   "title": "A bicycle sprocket"
+  },
+  {
+   "pn": "DE202012012533U1",
+   "title": "Kettering"
+  },
+  {
+   "pn": "US20130109519A1",
+   "title": "Sprocket and Chain Transmission"
+  },
+  {
+   "pn": "US8517874B2",
+   "title": "Low-noise chainwheel"
+  },
+  {
+   "pn": "US8550944B2",
+   "title": "Multi-speed sprocket assembly"
+  },
+  {
+   "pn": "US8978514B2",
+   "title": "Bicycle front sprocket"
+  },
+  {
+   "pn": "US20150191214A1",
+   "title": "Bicycle crank assembly"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20170016524A1",
+   "title": "Bicycle sprocket wheel"
+  },
+  {
+   "pn": "US9885409B1",
+   "title": "Bicycle sprocket and bicycle rear sprocket assembly"
+  },
+  {
+   "pn": "US9915336B1",
+   "title": "Bicycle sprocket assembly"
+  },
+  {
+   "pn": "US20180105228A1",
+   "title": "Pin for a crown of a bicycle crankset"
+  },
+  {
+   "pn": "US9963196B2",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20180178880A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20190017586A1",
+   "title": "Bicycle sprocket assembly"
+  },
+  {
+   "pn": "US10247291B2",
+   "title": "Bicycle sprocket and bicycle sprocket assembly"
+  },
+  {
+   "pn": "US10309515B2",
+   "title": "Bicycle rear sprocket"
+  },
+  {
+   "pn": "US10358186B2",
+   "title": "Bicycle sprocket and bicycle sprocket assembly"
+  },
+  {
+   "pn": "US10378637B2",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US10618588B2",
+   "title": "Sprocket guard"
+  },
+  {
+   "pn": "US11203395B2",
+   "title": "Bicycle sprocket and bicycle sprocket assembly"
+  },
+  {
+   "pn": "US11300192B2",
+   "title": "Chainring for a bicycle"
+  },
+  {
+   "pn": "US11414157B2",
+   "title": "Bicycle rear sprocket assembly"
+  },
+  {
+   "pn": "US11492076B2",
+   "title": "Bicycle sprocket and bicycle sprocket assembly"
+  },
+  {
+   "pn": "US20220379997A1",
+   "title": "Front sprocket assembly for human-powered vehicle"
+  },
+  {
+   "pn": "US11518474B2",
+   "title": "Bicycle sprocket arrangement"
+  },
+  {
+   "pn": "US11718368B1",
+   "title": "Bicycle chainring and a bicycle comprising the bicycle chainring"
+  },
+  {
+   "pn": "US20240208608A1",
+   "title": "Multiple sprocket arrangement and modular sprocket arrangement system"
+  }
+ ],
+ "events": [
+  {
+   "date": "2013-10-15",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2013-10-15",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO INC."
+  },
+  {
+   "date": "2013-10-15",
+   "type": "priority",
+   "title": "Priority to US14/053,630"
+  },
+  {
+   "date": "2013-11-14",
+   "type": "priority",
+   "title": "Priority to TW102141494A"
+  },
+  {
+   "date": "2013-11-14",
+   "type": "priority",
+   "title": "Priority to TW105138426A"
+  },
+  {
+   "date": "2013-11-14",
+   "type": "priority",
+   "title": "Priority to TW106106178A"
+  },
+  {
+   "date": "2013-12-18",
+   "type": "priority",
+   "title": "Priority to CN201310697890.1A"
+  },
+  {
+   "date": "2013-12-18",
+   "type": "priority",
+   "title": "Priority to CN201611085719.5A"
+  },
+  {
+   "date": "2014-05-16",
+   "type": "priority",
+   "title": "Priority to DE102014019853.7A"
+  },
+  {
+   "date": "2014-05-16",
+   "type": "priority",
+   "title": "Priority to DE102014019818.9A"
+  },
+  {
+   "date": "2014-05-16",
+   "type": "priority",
+   "title": "Priority to DE102014007274.6A"
+  },
+  {
+   "date": "2014-11-20",
+   "type": "publication",
+   "title": "Publication of US20140338494A1"
+  },
+  {
+   "date": "2016-11-21",
+   "type": "priority",
+   "title": "Priority to US15/357,369"
+  },
+  {
+   "date": "2017-07-11",
+   "type": "publication",
+   "title": "Publication of US9701364B2"
+  },
+  {
+   "date": "2017-07-11",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2018-07-03",
+   "type": "priority",
+   "title": "Priority to US16/026,660"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2034-05-16",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

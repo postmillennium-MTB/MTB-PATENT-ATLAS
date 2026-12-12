@@ -1,0 +1,258 @@
+{
+ "number": "US10661855",
+ "title": "Bicycle suspension with shock strut",
+ "inventors": [
+  "Jason McDONALD",
+  "Jason Chamberlain",
+  "Daniel Lentz"
+ ],
+ "assignee_original": [
+  "Specialized Bicycle Components Inc",
+  "Yeti Cycling, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Decathlon",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Orbea, S. Coop.",
+  "Haimiwei Intelligent Technology (Shanghai) Co., Ltd.",
+  "Mert Lawwill",
+  "Kabushiki Kaisha Daikin Seisakusho",
+  "Blanchard; Pierre",
+  "Schwinn Cycling & Fitness Inc.",
+  "Friedrich Grimm",
+  "Chamberlain Jason L.",
+  "Specialized Bicycle Components, Inc.",
+  "Ryan Michael Carroll",
+  "Mcandrews Mike",
+  "Ryan Michael Carroll",
+  "Honda Motor Co., Ltd.",
+  "Aleksandr Sherman",
+  "Mario Galasso",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "David Weagle",
+  "James Trimble",
+  "Cycling Sports Group, Inc.",
+  "Level One Engineering Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Vasttech Ip Pty Ltd",
+  "QCS Quality Consult Service GmbH",
+  "Mert Lawwill",
+  "Blanchard; Pierre",
+  "Kabushiki Kaisha Daikin Seisakusho",
+  "Schwinn Cycling & Fitness Inc.",
+  "Friedrich Grimm",
+  "Chamberlain Jason L.",
+  "Ryan Michael Carroll",
+  "Ryan Michael Carroll",
+  "Honda Motor Co., Ltd.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Mcandrews Mike",
+  "David Weagle",
+  "Cycling Sports Group, Inc.",
+  "Aleksandr Sherman",
+  "Mario Galasso",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "James Trimble",
+  "Level One Engineering Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Vasttech Ip Pty Ltd",
+  "QCS Quality Consult Service GmbH",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Decathlon"
+ ],
+ "assignee_current": [
+  "Specialized Bicycle Components Holding Co Inc"
+ ],
+ "application": "US15/881,320",
+ "priority_date": "2018-01-26",
+ "filing_date": "2018-01-26",
+ "publication_date": "2020-05-26",
+ "grant_date": "2020-05-26",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2038-06-24",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A bicycle comprises a main frame defining a spring mount, a pivot mount, and a reinforcing strut substantially directly connecting the spring mount to the pivot mount. The reinforcing strut is asymmetrically positioned on one side of the central plane. A rear frame is movable relative to the main frame, a pivot link couples the main frame to the rear frame, and a spring assembly couples a portion of the pivot link to the main frame. The pivot link comprises a left link member, a right link member, and a link bridge connecting the left link member to the right link member. Preferably, the link bridge is positioned rearward of a seat tube on the main frame. The rear frame comprises a seatstay bridge connecting a left and right seatstays. The main frame can support a crank assembly having a chainring offset from the central plane on the same side as the reinforcing strut.",
+ "family": [
+  "EP3517422A1",
+  "EP3517422B1",
+  "US10661855B2",
+  "US20190233046A1"
+ ],
+ "cites": [
+  {
+   "pn": "US494803A",
+   "title": "cable"
+  },
+  {
+   "pn": "US5121937A",
+   "title": "Suspension bicycle"
+  },
+  {
+   "pn": "US5509676A",
+   "title": "Shock absorber for a bicycle front fork"
+  },
+  {
+   "pn": "US5658001A",
+   "title": "Bicycle with a long stroke suspension"
+  },
+  {
+   "pn": "US5957473A",
+   "title": "Rear suspension bicycle"
+  },
+  {
+   "pn": "US6270103B1",
+   "title": "Single track two-wheeled vehicle"
+  },
+  {
+   "pn": "US20030193163A1",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "US20050046142A1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US6886846B2",
+   "title": "Rear bicycle suspension"
+  },
+  {
+   "pn": "US20070096426A1",
+   "title": "Integrated bicycle shifting and suspension system"
+  },
+  {
+   "pn": "US7350797B2",
+   "title": "Rear bicycle suspension"
+  },
+  {
+   "pn": "US7438149B2",
+   "title": "Motorcycle"
+  },
+  {
+   "pn": "US20090243252A1",
+   "title": "Bicycle wheel mounting assembly"
+  },
+  {
+   "pn": "US20100276906A1",
+   "title": "Suspension system for a vehicle"
+  },
+  {
+   "pn": "US20100327554A1",
+   "title": "Bicycle assembly with gusset"
+  },
+  {
+   "pn": "US7963541B2",
+   "title": "Bicycle assembly with rear shock"
+  },
+  {
+   "pn": "US20120061933A1",
+   "title": "Vehicle suspension systems for seperated acceleration responses"
+  },
+  {
+   "pn": "US20120235379A1",
+   "title": "Bicycle frame with adjustable suspension components"
+  },
+  {
+   "pn": "US8602435B2",
+   "title": "Bicycle frame and drive link case therefore"
+  },
+  {
+   "pn": "US8998235B2",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "US9334011B2",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US9376156B2",
+   "title": "Bicycle frame with assymetric seat support"
+  },
+  {
+   "pn": "US20170151996A1",
+   "title": "A bicycle rear wheel suspension system"
+  },
+  {
+   "pn": "US20190031278A1",
+   "title": "Drive device for a bicycle driven by an electric motor"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20230219650A1",
+   "title": "Vehicle suspension linkage"
+  },
+  {
+   "pn": "USD1009715S1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "USD1015225S1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US12122477B2",
+   "title": "Bicycle frame with angled strut"
+  }
+ ],
+ "events": [
+  {
+   "date": "2018-01-26",
+   "type": "filed",
+   "title": "Application filed by Specialized Bicycle Components Inc"
+  },
+  {
+   "date": "2018-01-26",
+   "type": "priority",
+   "title": "Priority to US15/881,320"
+  },
+  {
+   "date": "2018-12-29",
+   "type": "reassignment",
+   "title": "Assigned to SPECIALIZED BICYCLE COMPONENTS, INC."
+  },
+  {
+   "date": "2019-01-17",
+   "type": "priority",
+   "title": "Priority to EP19152289.5A"
+  },
+  {
+   "date": "2019-08-01",
+   "type": "publication",
+   "title": "Publication of US20190233046A1"
+  },
+  {
+   "date": "2020-05-26",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2020-05-26",
+   "type": "publication",
+   "title": "Publication of US10661855B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2038-06-24",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}
