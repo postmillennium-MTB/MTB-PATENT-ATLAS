@@ -6,7 +6,7 @@
 
 🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
 
-- **What it is:** An interactive timeline of mountain bike intellectual property: 884 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
+- **What it is:** An interactive timeline of mountain bike intellectual property: 891 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
 - **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are still in force.
 - **Languages:** English and French, switchable in the header.
 
@@ -37,10 +37,10 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 
 | | |
 |---|---|
-| **Total entries** | 884 |
+| **Total entries** | 891 |
 | **Year range** | 1869 – 2026 |
-| **Active patents** | 381 |
-| **Expired patents** | 423 |
+| **Active patents** | 384 |
+| **Expired patents** | 427 |
 | **Pending applications** | 49 |
 | **Confirmed no patent** | 12 |
 | **Litigated entries** | 31 |
@@ -48,7 +48,7 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 | **Brands** | 253 |
 | **Named inventors** | 79 |
 | **Non-US jurisdictions** | 15 (AU, BE, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 812 |
+| **Verified entries** | 819 |
 | **Medium confidence** | 37 |
 | **Draft / in progress** | 35 |
 
@@ -1222,3 +1222,4 @@ Facts, figures and quotations taken from third-party studies and sources remain 
 - 2026-12-11: Not a bike: five new cards, Zamboni's ice rink resurfacing machine (US 2,642,679), the Wham-O Frisbee (US 3,359,678), the Brunswick Snurfer (US 3,378,274), Headrick's disc golf basket (US 4,039,189) and Lonnie Johnson's Super Soaker squirt gun (US 4,591,071). Tier v (verified on Google Patents and the patent scans).
 - 2026-12-11: Seven patent cards (batch 35): Shimano fork crown that holds an electrical connector (US 6,609,722), Giant full-suspension frame design (US D390,506), Shimano rear derailleur with a sprung, swinging base (US 5,961,409), RockShox fork that lubricates its sliders with a small oil bath (US 5,934,697), Fox shock travel spacer the rider can fit (US 12,234,879), a low-riding two-piece frame sprung at one pivot (US 7,234,718) and Shimano top-pull front derailleur with a cable roller (US 7,014,584). Tier v (verified on Google Patents).
 - 2026-12-11: Seven patent cards (batch 36): Specialized air shock that lowers its pressure by venting a second chamber (US 8,740,237), a roller beside the chain ring that stops a bouncing chain from snaring (US 6,190,275), Hodaka suspension seatpost with an elastic insert in an air chamber (US 9,957,008), Shimano cassette with spacer studs between neighboring sprockets (US 7,585,240), Shimano top-pull front derailleur (US 5,779,581), a one-piece rubber boot that seals a rear derailleur's linkage (US 6,203,459) and Procycle mitered head tube junction (US 6,375,210). Tier v (verified on Google Patents).
+- 2026-12-11: Seven patent cards (batch 37): Shimano electronic suspension that briefly unlocks to change ride height (US 8,489,277), SRAM chainring with teeth clad in a harder outer layer (US 9,328,814), Exedy suspension fork sprung inside the steerer tube (US 5,911,428), a hitch rack that hangs bicycles by their wheels through the spokes (US 9,102,280), Specialized rear dropouts with lipped slots for the hub's end caps (US 8,075,010), Klein rear dropout with a size-set seat stay angle (US 5,906,385) and Shimano bottom bracket unit that springs a rear frame around the crank axle (US 7,222,870). Tier v (verified on Google Patents).
