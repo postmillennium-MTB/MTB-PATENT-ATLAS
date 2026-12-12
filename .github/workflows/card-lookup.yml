@@ -1,0 +1,23 @@
+# Short record lookups for the card-by-card review (branch only, never merged).
+name: Card review lookup
+on:
+  push:
+    branches: [claude/card-review-data]
+    paths: ["tools/card_review/lookup.txt"]
+permissions:
+  contents: write
+jobs:
+  lookup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python3 tools/card_review/lookup.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git pull -q origin claude/card-review-data
+          mkdir -p tools/card_review/data && cp out/lookup.json tools/card_review/data/lookup.json
+          git add tools/card_review/data/lookup.json
+          git commit -m "Card review: lookup results" && git push origin HEAD:claude/card-review-data

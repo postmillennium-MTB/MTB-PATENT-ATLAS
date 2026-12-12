@@ -4,7 +4,7 @@ name: Card review data
 on:
   push:
     branches: [claude/card-review-data]
-    paths: [".github/workflows/card-review.yml", "tools/card_review/**"]
+    paths: [".github/workflows/card-review.yml", "tools/card_review/collect.py", "tools/card_review/links.py"]
 permissions:
   contents: write
 jobs:
