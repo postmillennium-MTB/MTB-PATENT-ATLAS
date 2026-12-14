@@ -1,0 +1,90 @@
+{
+ "number": "US20240166247A1",
+ "title": "Tow element and method for towing a bicycle with a tow lift",
+ "inventors": [
+  "Simon HANL"
+ ],
+ "assignee_original": [
+  "Simon Hanl",
+  "Eric Michael LANDIS",
+  "Hassler Sprecher Anton",
+  "Daniel Rieger",
+  "Volhejn, Vladimir, 35688 Dillenburg",
+  "Kari Olavi Juvonen",
+  "Kirt Phillips",
+  "Rider Roland",
+  "Eric Michael LANDIS",
+  "Eric Michael LANDIS"
+ ],
+ "assignee_current": [
+  "Simon Hanl"
+ ],
+ "application": "US18/283,520",
+ "priority_date": "2021-03-24",
+ "filing_date": "2022-03-22",
+ "publication_date": "2024-05-23",
+ "grant_date": "2026-08-25",
+ "status": "Granted",
+ "expiry_events": [
+  {
+   "date": "2043-06-06",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "The present invention concerns a tow element (1) for coupling a tow lift to a bicycle. The tow element (1) comprises a tube (1c) and a tow loop (1a), extending from one end of the tube (1c) and configured to be hooked onto the stem (3a) of a bicycle. The tow element further comprises a connector (1d), extending from the opposite end of the tube (1c) and configured to connect the tow element (1) to the tow lift.",
+ "family": [
+  "CA3212806A1",
+  "EP4313715A1",
+  "EP4313715B1",
+  "EP4313715C0",
+  "HRP20250878T1",
+  "PL4313715T3",
+  "US12715482B2",
+  "WO2022200317A1"
+ ],
+ "cites": [],
+ "cited_by": [
+  {
+   "pn": "US20230406051A1",
+   "title": "Connecting straps for sports activities"
+  }
+ ],
+ "events": [
+  {
+   "date": "2021-09-22",
+   "type": "external-priority",
+   "title": "Priority claimed from NO20211137A"
+  },
+  {
+   "date": "2022-03-22",
+   "type": "filed",
+   "title": "Application filed by Simon Hanl"
+  },
+  {
+   "date": "2024-05-23",
+   "type": "publication",
+   "title": "Publication of US20240166247A1"
+  },
+  {
+   "date": "2026-08-25",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2026-08-25",
+   "type": "publication",
+   "title": "Publication of US12715482B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2043-06-06",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

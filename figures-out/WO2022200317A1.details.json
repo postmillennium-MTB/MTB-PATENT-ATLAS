@@ -1,0 +1,131 @@
+{
+ "number": "WO2022200317A1",
+ "title": "Tow element and method for towing a bicycle with a tow lift",
+ "inventors": [
+  "Simon HANL"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Eric Michael LANDIS",
+  "Hassler Sprecher Anton",
+  "Volhejn, Vladimir, 35688 Dillenburg",
+  "Daniel Rieger",
+  "Kirt Phillips",
+  "Rider Developments Limited",
+  "Eric Michael LANDIS",
+  "Kari Olavi Juvonen",
+  "Hassler Sprecher Anton",
+  "Daniel Rieger",
+  "Volhejn, Vladimir, 35688 Dillenburg",
+  "Kirt Phillips",
+  "Rider Developments Limited",
+  "Eric Michael LANDIS"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "PCT/EP2022/057436",
+ "priority_date": "2021-03-24",
+ "filing_date": "2022-03-22",
+ "publication_date": "2022-09-29",
+ "grant_date": "",
+ "status": "Ceased",
+ "expiry_events": [
+  {
+   "date": "2023-09-24",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "The present invention concerns a tow element (1) for coupling a tow lift to a bicycle. The tow element (1) comprises a tube (1c) and a tow loop (1a), extending from one end of the tube (1c) and configured to be hooked onto the stem (3a) of a bicycle. The tow element further comprises a connector (1d), extending from the opposite end of the tube (1c) and configured to connect the tow element (1) to the tow lift.",
+ "family": [
+  "CA3212806A1",
+  "EP4313715A1",
+  "EP4313715B1",
+  "EP4313715C0",
+  "HRP20250878T1",
+  "PL4313715T3",
+  "US12715482B2",
+  "US20240166247A1",
+  "WO2022200317A1"
+ ],
+ "cites": [
+  {
+   "pn": "CH462875A",
+   "title": "Device for attaching a means of transport to a bracket of a ski-lift"
+  },
+  {
+   "pn": "DE29914106U1",
+   "title": "Bicycle safety lock for ski lift"
+  },
+  {
+   "pn": "DE19856755A1",
+   "title": "Towing lift for hauling mountain bikes and riders to high starting point has towing attachment hooked on handlebars of bicycle"
+  },
+  {
+   "pn": "WO2006083838A2",
+   "title": "Device for connecting bicycle in tandem"
+  },
+  {
+   "pn": "WO2014068328A1",
+   "title": "Towing apparatus"
+  },
+  {
+   "pn": "US20200398099A1",
+   "title": "Connecting straps for sports activities"
+  }
+ ],
+ "cited_by": [],
+ "events": [
+  {
+   "date": "2021-09-22",
+   "type": "external-priority",
+   "title": "Priority claimed from NO20211137A"
+  },
+  {
+   "date": "2022-03-22",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2022-03-22",
+   "type": "priority",
+   "title": "Priority to EP22728345.4A"
+  },
+  {
+   "date": "2022-03-22",
+   "type": "priority",
+   "title": "Priority to US18/283,520"
+  },
+  {
+   "date": "2022-03-22",
+   "type": "priority",
+   "title": "Priority to HRP20250878TT"
+  },
+  {
+   "date": "2022-03-22",
+   "type": "priority",
+   "title": "Priority to PL22728345.4T"
+  },
+  {
+   "date": "2022-03-22",
+   "type": "priority",
+   "title": "Priority to CA3212806A"
+  },
+  {
+   "date": "2022-09-29",
+   "type": "publication",
+   "title": "Publication of WO2022200317A1"
+  },
+  {
+   "date": "2023-09-24",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Ceased"
+  }
+ ]
+}
