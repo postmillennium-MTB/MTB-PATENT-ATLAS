@@ -6,7 +6,7 @@
 
 🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
 
-- **What it is:** An interactive timeline of mountain bike intellectual property: 891 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
+- **What it is:** An interactive timeline of mountain bike intellectual property: 892 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
 - **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are still in force.
 - **Languages:** English and French, switchable in the header.
 
@@ -37,18 +37,18 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 
 | | |
 |---|---|
-| **Total entries** | 891 |
+| **Total entries** | 892 |
 | **Year range** | 1869 – 2026 |
-| **Active patents** | 371 |
+| **Active patents** | 372 |
 | **Expired patents** | 450 |
 | **Pending applications** | 40 |
 | **Confirmed no patent** | 12 |
 | **Litigated entries** | 31 |
 | **Patent Fights (named rivalries)** | 9 |
-| **Brands** | 253 |
+| **Brands** | 254 |
 | **Named inventors** | 79 |
 | **Non-US jurisdictions** | 15 (AU, BE, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 819 |
+| **Verified entries** | 820 |
 | **Medium confidence** | 37 |
 | **Draft / in progress** | 35 |
 
@@ -1224,3 +1224,4 @@ Facts, figures and quotations taken from third-party studies and sources remain 
 - 2026-12-11: Seven patent cards (batch 36): Specialized air shock that lowers its pressure by venting a second chamber (US 8,740,237), a roller beside the chain ring that stops a bouncing chain from snaring (US 6,190,275), Hodaka suspension seatpost with an elastic insert in an air chamber (US 9,957,008), Shimano cassette with spacer studs between neighboring sprockets (US 7,585,240), Shimano top-pull front derailleur (US 5,779,581), a one-piece rubber boot that seals a rear derailleur's linkage (US 6,203,459) and Procycle mitered head tube junction (US 6,375,210). Tier v (verified on Google Patents).
 - 2026-12-11: Seven patent cards (batch 37): Shimano electronic suspension that briefly unlocks to change ride height (US 8,489,277), SRAM chainring with teeth clad in a harder outer layer (US 9,328,814), Exedy suspension fork sprung inside the steerer tube (US 5,911,428), a hitch rack that hangs bicycles by their wheels through the spokes (US 9,102,280), Specialized rear dropouts with lipped slots for the hub's end caps (US 8,075,010), Klein rear dropout with a size-set seat stay angle (US 5,906,385) and Shimano bottom bracket unit that springs a rear frame around the crank axle (US 7,222,870). Tier v (verified on Google Patents).
 - 2026-12-11: Card review: eight cards for published applications updated to the patents they became. Sotto Group Turntable is now US 8,430,415 (granted 2013, since lapsed for unpaid fees); Norco HVP6 is US 12,715,539 and 12,715,540; Fox multiple gas volumes is US 11,951,793 (plus 12,709,127); Fox integrated active valve is US 12,715,257; TQ HPR's EP 3,163,122 is granted; Saris MHS is US 12,807,077; Nicolai's clutch and shifting method are US 12,612,947 and 12,612,132; Lauf's rear-suspension filing is US 12,275,485. Grant dates and expiry from each patent's Google Patents record; old card links forward to the new numbers.
+- 2026-12-14: easyLOOPsystem drag-lift tow that hooks onto the bike's stem, US 12,715,482 (Simon Hanl; filed 2022 via PCT, Norwegian priority 2021, granted Aug 25, 2026, + EP 4,313,715 B1). Tier v (verified on Google Patents). Drawings from the published application US 2024/0166247 A1, since the granted PDF is not yet posted; the 441-day term extension is from Google's adjusted-expiry line (June 6, 2043), not the granted front page.
