@@ -6,7 +6,7 @@
 
 🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
 
-- **What it is:** An interactive timeline of mountain bike intellectual property: 892 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
+- **What it is:** An interactive timeline of mountain bike intellectual property: 895 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
 - **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are still in force.
 - **Languages:** English and French, switchable in the header.
 
@@ -37,18 +37,18 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 
 | | |
 |---|---|
-| **Total entries** | 892 |
+| **Total entries** | 895 |
 | **Year range** | 1869 – 2026 |
-| **Active patents** | 372 |
-| **Expired patents** | 450 |
-| **Pending applications** | 40 |
+| **Active patents** | 373 |
+| **Expired patents** | 451 |
+| **Pending applications** | 41 |
 | **Confirmed no patent** | 12 |
 | **Litigated entries** | 31 |
 | **Patent Fights (named rivalries)** | 9 |
-| **Brands** | 254 |
+| **Brands** | 256 |
 | **Named inventors** | 79 |
 | **Non-US jurisdictions** | 15 (AU, BE, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 820 |
+| **Verified entries** | 823 |
 | **Medium confidence** | 37 |
 | **Draft / in progress** | 35 |
 
@@ -1226,3 +1226,4 @@ Facts, figures and quotations taken from third-party studies and sources remain 
 - 2026-12-11: Card review: eight cards for published applications updated to the patents they became. Sotto Group Turntable is now US 8,430,415 (granted 2013, since lapsed for unpaid fees); Norco HVP6 is US 12,715,539 and 12,715,540; Fox multiple gas volumes is US 11,951,793 (plus 12,709,127); Fox integrated active valve is US 12,715,257; TQ HPR's EP 3,163,122 is granted; Saris MHS is US 12,807,077; Nicolai's clutch and shifting method are US 12,612,947 and 12,612,132; Lauf's rear-suspension filing is US 12,275,485. Grant dates and expiry from each patent's Google Patents record; old card links forward to the new numbers.
 - 2026-12-14: easyLOOPsystem drag-lift tow that hooks onto the bike's stem, US 12,715,482 (Simon Hanl; filed 2022 via PCT, Norwegian priority 2021, granted Aug 25, 2026, + EP 4,313,715 B1). Tier v (verified on Google Patents). Drawings from the published application US 2024/0166247 A1, since the granted PDF is not yet posted; the 441-day term extension is from Google's adjusted-expiry line (June 6, 2043), not the granted front page.
 - 2026-12-15: Answer Products cards (US 5,848,675, 6,120,049, 6,343,807, 6,412,803, 6,607,185): added that Hayes Bicycle Group bought Answer Products in 2006 (parent HB Performance Systems, deal closed November 3, per Cyclingnews; Pinkbike headline 'Hayes Bicycle Group has acquired Answer Products'). US 6,343,807 tagged Answer. Tier v.
+- 2026-12-16: Three new cards: Yeti sequential drive gearbox (US 2026/0394547 A1, pending, application 19/701,096), Kommit bike towing coupling (DE 20 2024 103 196 U1, utility model) and Colson Company sprocket finger guard (US 1,636,327, expired 1944). Existing card US 11,052,964 re-framed as Keeper Bike Co.'s Alpha Platform (Clark Wallace) with a Singletracks link; the Keeper link rests on the inventor and the modular-frame subject, because no source prints the patent number. All tier v. Registered Kommit and Keeper in BRANDS.
