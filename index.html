@@ -4262,7 +4262,7 @@ const T = {
     cmapKeyExact:"cites that exact patent", cmapKeyFamily:"cites a relative in the same patent family", cmapNotInAtlas:"not in the atlas",
     cmapCanvasAria:"Network of atlas patents joined by citations. The same data is in the tables below.",
     cmapZoomIn:"Zoom in", cmapZoomOut:"Zoom out", cmapZoomFit:"Fit", cmapZoomFitAria:"Reset the view and fit the whole map", cmapSpin:"Auto-rotate",
-    cmapSelDetails:"Details below",
+    cmapSelDetails:"Details below", cmapSpread:"Spread out", cmapSpreadAria:"Fan out the patents connected to this one so each is easier to see", cmapSpreadBack:"Put back", cmapSpreadBackAria:"Return the fanned-out patents to where they were",
     cmapToolAria:"What dragging does", cmapToolRotate:"Rotate", cmapToolMove:"Move dots",
     cmapGrid:"Grid", cmapGridAria:"Drafting grid behind the constellation", cmapDropAria:"When you let go of a dot", cmapDropLabel:"Dropped dots", cmapDropStay:"Stay put", cmapDropSpring:"Spring back", cmapDropReset:"Reset dots", cmapDropResetAria:"Release every pinned dot and let the layout settle again",
     cmapHintMove:"Drag a dot: the dots it is linked to follow, the rest push away. Drag empty space to rotate. Tap a dot to select it. Pinch to zoom, two fingers to slide.",
@@ -4478,7 +4478,7 @@ const T = {
     cmapKeyExact:"cite ce brevet précis", cmapKeyFamily:"cite un brevet de la même famille", cmapNotInAtlas:"hors atlas",
     cmapCanvasAria:"Réseau des brevets de l'atlas reliés par leurs citations. Les mêmes données figurent dans les tableaux ci-dessous.",
     cmapZoomIn:"Zoom avant", cmapZoomOut:"Zoom arrière", cmapZoomFit:"Tout", cmapZoomFitAria:"Rétablir la vue et afficher toute la carte", cmapSpin:"Rotation auto",
-    cmapSelDetails:"Détails ci-dessous",
+    cmapSelDetails:"Détails ci-dessous", cmapSpread:"Écarter", cmapSpreadAria:"Écarter les brevets reliés à celui-ci pour mieux les distinguer", cmapSpreadBack:"Remettre", cmapSpreadBackAria:"Remettre les brevets écartés à leur place",
     cmapToolAria:"Effet du glissement", cmapToolRotate:"Pivoter", cmapToolMove:"Déplacer les points",
     cmapGrid:"Grille", cmapGridAria:"Grille de dessin technique derrière la constellation", cmapDropAria:"Quand vous lâchez un point", cmapDropLabel:"Points lâchés", cmapDropStay:"Restent en place", cmapDropSpring:"Reviennent", cmapDropReset:"Réinitialiser", cmapDropResetAria:"Libérer tous les points épinglés et laisser la carte se réorganiser",
     cmapHintMove:"Glissez un point : ceux auxquels il est lié le suivent, les autres s'écartent. Glissez dans le vide pour pivoter. Touchez un point pour le choisir. Pincez pour zoomer, deux doigts pour glisser.",
@@ -6392,7 +6392,7 @@ function citeTheme(){
 
 /* ---- Layout: a small force simulation in 3D (repel, links, gravity) ---- */
 function citeYearX(y){ return y<CITE_YEAR_BREAK ? (y-CITE_YEAR_BREAK)*CITE_YEAR_OLD_PX : (y-CITE_YEAR_BREAK)*CITE_YEAR_PX; }
-function citeUnpinAll(){ for(const n of CITE.N.concat(CITE.X)) n.pinned=false; }
+function citeUnpinAll(){ for(const n of CITE.N.concat(CITE.X)) n.pinned=false; CITE.spread=null; }
 function citeSeed(){ citeUnpinAll();
   const ns=citeNodes(), N=ns.length||1;
   if(CITE.mode==="year"){ let lo=1e9,hi=-1e9; ns.forEach(n=>{ const x=citeYearX(n.y); lo=Math.min(lo,x); hi=Math.max(hi,x); }); CITE.ox=(lo+hi)/2; }
@@ -6440,7 +6440,7 @@ function citeTick(){
   }
   CITE.alpha*=0.985;
 }
-function citeSyncReset(){ const b=document.getElementById("cmDropReset"); if(b) b.hidden=!CITE.N.concat(CITE.X).some(n=>n.pinned); }   // "Reset dots" shows only while something is pinned
+function citeSyncReset(){ const b=document.getElementById("cmDropReset"); if(b) b.hidden=!CITE.N.concat(CITE.X).some(n=>n.pinned); citeSelChip(); }   // "Reset dots" shows only while something is pinned
 function citeCenter(){                                    // put the middle of the cloud's bounding box on the origin, so it turns about its own middle
   const ns=citeNodes(); if(!ns.length) return;
   const lo=[1e9,1e9,1e9], hi=[-1e9,-1e9,-1e9];
@@ -6640,11 +6640,69 @@ function citeSelect(n){
   citeDraw();
   syncHash();
 }
+/* ---- Spread out: fan the selected dot's neighbours into rings around it, flat to the screen ----
+   The neighbours are pinned on the rings (as if dropped there in Stay put), the camera frames them, and "Put back" returns
+   every dot and the view to where they were. Nothing here touches the data or the counts. */
+const CITE_SPREAD_MS = 650;         // the fan-out and the put-back
+const CITE_SPREAD_GAP = 18;         // world units of clear space between neighbouring dots on a ring (room for a label's start)
+function citeEase(u){ return u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2; }
+function citeSpreadTween(items,v0,v1,done){
+  const still=window.matchMedia("(prefers-reduced-motion: reduce)").matches, t0=performance.now();
+  const apply=e=>{
+    for(const o of items){ o.n.x=o.a[0]+(o.b[0]-o.a[0])*e; o.n.y_=o.a[1]+(o.b[1]-o.a[1])*e; o.n.z=o.a[2]+(o.b[2]-o.a[2])*e; o.n.vx=o.n.vy=o.n.vz=0; }
+    CITE.k=v0.k+(v1.k-v0.k)*e; CITE.tx=v0.tx+(v1.tx-v0.tx)*e; CITE.ty=v0.ty+(v1.ty-v0.ty)*e;
+    citeDraw();
+  };
+  const fin=()=>{ apply(1); if(done) done(); if(CITE.alpha<CITE_MOVE_REHEAT) CITE.alpha=CITE_MOVE_REHEAT; citeRun(); };   // the rest of the map settles around the fanned-out dots
+  if(still){ fin(); return; }
+  const step=now=>{ if(activeTab!=="cite") return; const u=Math.min(1,(now-t0)/CITE_SPREAD_MS); if(u<1){ apply(citeEase(u)); requestAnimationFrame(step); } else fin(); };
+  requestAnimationFrame(step);
+}
+function citeSpread(){
+  const c=CITE.sel; if(!c||!CITE.W) return;
+  CITE.spin=false; const sb=document.getElementById("cmSpin"); if(sb) sb.setAttribute("aria-pressed","false");
+  if(CITE.spread&&CITE.spread.node===c){                  // second press: put everything back
+    const sp=CITE.spread; CITE.spread=null;
+    const items=sp.saved.map(o=>({n:o.n,a:[o.n.x,o.n.y_,o.n.z],b:[o.x,o.y_,o.z]}));
+    citeSpreadTween(items,{k:CITE.k,tx:CITE.tx,ty:CITE.ty},sp.view,()=>{ sp.saved.forEach(o=>{ o.n.pinned=o.pinned; }); citeSyncReset(); });
+    return;
+  }
+  const nb=citeNeighbors(c), list=[...new Set(nb.out.concat(nb.inn).map(o=>o.n))].filter(n=>n!==c); if(list.length<2) return;
+  list.sort((a,b)=>a.y-b.y||a.i-b.i);                     // oldest first, clockwise from the top
+  const sp0=CITE.spread, saved=sp0?sp0.saved.filter(o=>o.n!==c&&!list.includes(o.n)):[];   // a spread of another dot stays as it was; its put-back data is dropped
+  const keep=new Map(); [c].concat(list).forEach(n=>keep.set(n,{n,x:n.x,y_:n.y_,z:n.z,pinned:!!n.pinned}));
+  const view={k:CITE.k,tx:CITE.tx,ty:CITE.ty};
+  const cy=Math.cos(CITE.yaw), sy=Math.sin(CITE.yaw), cp=Math.cos(CITE.pitch), sp=Math.sin(CITE.pitch);
+  const R=[cy,0,sy], U=[sp*sy,cp,-sp*cy];                 // screen-right and screen-down, in cloud coordinates: rings lie flat to the screen
+  const sp_=Math.max(...list.map(n=>n.r))*2+CITE_SPREAD_GAP;
+  let ring=0, rad=Math.max(sp_*0.9,CITE_LINK_LEN+c.r), i=0, last=rad; const items=[{n:c,a:[c.x,c.y_,c.z],b:[c.x,c.y_,c.z]}];
+  while(i<list.length){
+    const cap=Math.max(3,Math.floor(2*Math.PI*rad/sp_)), take=Math.min(cap,list.length-i), off=ring%2?Math.PI/take:0;
+    for(let j=0;j<take;j++){
+      const n=list[i+j], th=-Math.PI/2+off+2*Math.PI*j/take, ca=Math.cos(th)*rad, sa=Math.sin(th)*rad;
+      items.push({n,a:[n.x,n.y_,n.z],b:[c.x+R[0]*ca+U[0]*sa, c.y_+R[1]*ca+U[1]*sa, c.z+R[2]*ca+U[2]*sa]});
+    }
+    i+=take; last=rad; ring++; rad+=sp_*0.9;
+  }
+  const z2=c.y_*sp+(-c.x*sy+c.z*cy)*cp, s=CITE.cam/(CITE.cam+z2);   // the selected dot's perspective scale (rings are flat to the screen, so it holds for all of them)
+  const k1=Math.max(CITE_ZOOM_MIN,Math.min(CITE_ZOOM_MAX,(Math.min(CITE.W,CITE.H)/2-34)/((last+list[0].r+16)*s)));
+  const p=citeProj(c.x,c.y_,c.z), k0=CITE.k, x1=(p[0]-CITE.tx)/k0, y1=(p[1]-CITE.ty)/k0;   // the dot's screen offset at k=1
+  const v1={k:k1,tx:CITE.W/2-x1*k1,ty:CITE.H/2-y1*k1};
+  items.forEach(o=>{ o.n.pinned=true; });
+  const savedAll=saved.concat([...keep.values()]);
+  CITE.spread={node:c,saved:savedAll,view};
+  citeSelChip();
+  citeSpreadTween(items,{k:CITE.k,tx:CITE.tx,ty:CITE.ty},v1,()=>citeSyncReset());
+}
 /* The details panel sits under the map, so a small chip over the map names the selection and jumps to it. */
 function citeSelChip(){
   const c=document.getElementById("cmSel"); if(!c) return;
   const n=CITE.sel; c.hidden=!n;
-  if(n) c.innerHTML=`<b>${citeEsc(n.kind==="card"?citeTitle(n):n.t)}</b><button type="button" data-cm-details="1">${t("cmapSelDetails")}</button>`;
+  if(n){
+    const nb=citeNeighbors(n), cnt=new Set(nb.out.concat(nb.inn).map(o=>o.n)).size, back=!!(CITE.spread&&CITE.spread.node===n);
+    const sp=(cnt>=2||back)?`<button type="button" data-cm-spread="1" aria-pressed="${back}" aria-label="${citeEsc(t(back?"cmapSpreadBackAria":"cmapSpreadAria"))}">${t(back?"cmapSpreadBack":"cmapSpread")}</button>`:"";
+    c.innerHTML=`<b>${citeEsc(n.kind==="card"?citeTitle(n):n.t)}</b>${sp}<button type="button" data-cm-details="1">${t("cmapSelDetails")}</button>`;
+  }
 }
 function citeSetExt(on){ CITE.showExt=on; if(!on&&CITE.sel&&CITE.sel.kind==="ext") CITE.sel=null; CITE.laidOut=false; renderCite(); }
 
@@ -6805,6 +6863,7 @@ function renderCite(){
   /* One delegated handler for every "select this dot" button (panel lists, tables) and "open the card". */
   tl.querySelector(".cm").onclick=e=>{
     const open=e.target.closest("[data-cm-open]"); if(open){ jumpToCard(open.dataset.cmOpen); return; }
+    if(e.target.closest("[data-cm-spread]")){ citeSpread(); return; }
     if(e.target.closest("[data-cm-details]")){ document.getElementById("cmPanel")?.scrollIntoView({block:"nearest",behavior:"smooth"}); return; }
     const b=e.target.closest("[data-cm-i]"); if(!b) return;
     const n=CITE.N.concat(CITE.X)[+b.dataset.cmI]; if(!n) return;
