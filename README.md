@@ -6,7 +6,7 @@
 
 🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
 
-- **What it is:** An interactive timeline of mountain bike intellectual property: 901 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
+- **What it is:** An interactive timeline of mountain bike intellectual property: 902 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
 - **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are still in force.
 - **Languages:** English and French, switchable in the header.
 
@@ -37,10 +37,10 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 
 | | |
 |---|---|
-| **Total entries** | 901 |
+| **Total entries** | 902 |
 | **Year range** | 1869 – 2026 |
 | **Active patents** | 374 |
-| **Expired patents** | 456 |
+| **Expired patents** | 457 |
 | **Pending applications** | 41 |
 | **Confirmed no patent** | 12 |
 | **Litigated entries** | 31 |
@@ -48,7 +48,7 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 | **Brands** | 259 |
 | **Named inventors** | 79 |
 | **Non-US jurisdictions** | 15 (AU, BE, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 829 |
+| **Verified entries** | 830 |
 | **Medium confidence** | 37 |
 | **Draft / in progress** | 35 |
 
@@ -1229,3 +1229,4 @@ Facts, figures and quotations taken from third-party studies and sources remain 
 - 2026-12-16: Three new cards: Yeti sequential drive gearbox (US 2026/0394547 A1, pending, application 19/701,096), Kommit bike towing coupling (DE 20 2024 103 196 U1, utility model) and Colson Company sprocket finger guard (US 1,636,327, expired 1944). Existing card US 11,052,964 re-framed as Keeper Bike Co.'s Alpha Platform (Clark Wallace) with a Singletracks link; the Keeper link rests on the inventor and the modular-frame subject, because no source prints the patent number. All tier v. Registered Kommit and Keeper in BRANDS.
 - 2026-12-16: Gore expanded PTFE and the Gore-Tex waterproof laminate, one family card for US 3,953,566, 4,187,390 and 4,194,041 (Robert W. Gore; expired 1993, 1997 and 1998). Tier v (verified on Google Patents and the patents' front pages). 4,194,041 is a separate application from the other two.
 - 2026-12-16: Five rear swing arm cards: Yamaha trailing arm with offset idler US 4,616,729 (filed 1985, expired 2005), McGonegle pivot-in-chain-run suspension US 4,039,200 (1976, expired 1994), Moulton Consultants rubber-sprung trailing arm US 3,151,878 (1963, expired 1981), TVS hybrid scooter swing arm WO 2015/044,955 (+ CN 105026198 B, lapsed 2020) and Ducati adjustable-stiffness swingarm US 12,337,928 (+ EP 4,501,769 A1 pending). All tier v (verified on Google Patents; drawings from the patent PDFs). Brands Ducati and TVS registered. The Ducati EP application is one card with its granted US member.
+- 2026-12-17: CeramicSpeed sprocket tooth wear detection by smartphone image, WO 2024/146678 A1 (priority 2023-01-06, filed 2024-01-05, published 2024-07-11; ceased, no patent granted). Tier v (verified on Google Patents; drawings from the WO publication PDF). CeramicSpeed Digital's other filing, US 12,823,658 B2 (industrial vibration sensor, no bicycle use), was left out on purpose.
