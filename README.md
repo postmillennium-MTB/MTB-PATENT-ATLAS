@@ -6,7 +6,7 @@
 
 🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
 
-- **What it is:** An interactive timeline of mountain bike intellectual property: 902 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
+- **What it is:** An interactive timeline of mountain bike intellectual property: 903 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
 - **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are still in force.
 - **Languages:** English and French, switchable in the header.
 
@@ -37,18 +37,18 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 
 | | |
 |---|---|
-| **Total entries** | 902 |
+| **Total entries** | 903 |
 | **Year range** | 1869 – 2026 |
-| **Active patents** | 374 |
+| **Active patents** | 375 |
 | **Expired patents** | 458 |
 | **Pending applications** | 40 |
 | **Confirmed no patent** | 12 |
 | **Litigated entries** | 31 |
 | **Patent Fights (named rivalries)** | 9 |
-| **Brands** | 259 |
+| **Brands** | 260 |
 | **Named inventors** | 79 |
 | **Non-US jurisdictions** | 15 (AU, BE, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 830 |
+| **Verified entries** | 831 |
 | **Medium confidence** | 38 |
 | **Draft / in progress** | 34 |
 
@@ -1236,3 +1236,4 @@ Facts, figures and quotations taken from third-party studies and sources remain 
 - 2026-12-17: absoluteBLACK Aether card: unnumbered utility filing identified as EP 4,806,673 A1 (applicant/inventor Marcin Golec, absoluteBLACK founder; filed 2025-03-11, published 2026-09-16, pending). Tier v for the EP record; the link to the Aether product is by founder and mechanism, not a company statement.
 - 2026-12-17: Specialized GENIE air spring card now carries its two pending applications, US 2023/0078355 A1 (priority 2021, EP 4,160,045) and US 2025/0189010 A1 (priority 2023, EP 4,567,296); mechanism wording corrected: the outer chamber is sealed off late in the stroke, not opened. Tier v on the records; the link between the GENIE product name and these applications rests on the claims matching Specialized's description, since neither record names GENIE.
 - 2026-12-17: BikeYoke Revive Wireless dispute card: added the actuator drawing from US 2025/0033723 A1 (uploaded by Jon). Figure number not identified; caption names the application only.
+- 2026-12-18: Structure Cycleworks / Loni Hull linkage front suspension and collapsible steering, US 9,988,123 B2 (filed 2015-03-09, granted 2018-06-05; US lapsed for fees 2026-08-04, CA 2,884,038 C active to 2035). Family: CA 2,848,887 A1 (abandoned), CA 3,169,543 A1 (pending). Tier v (verified on Google Patents).
