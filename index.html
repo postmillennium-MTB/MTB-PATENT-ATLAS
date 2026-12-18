@@ -6326,6 +6326,8 @@ const CITE_YEAR_LINK_WEAKEN = 0.12; // by-year layout: links pull less, or every
 const CITE_YEAR_GRAVITY_Y = 0.35;   // by-year layout: vertical pull toward the middle, relative to CITE_GRAVITY
 const CITE_PRE_TICKS = 320;         // layout steps run before the first paint
 const CITE_LABEL_TOP_N = 12;        // always-labelled dots (the most cited)
+const CITE_SPREAD_LABELS = 12;      // after Spread out: most labels on a big screen (fewer on a phone, by the map's area)
+const CITE_SPREAD_LABEL_AREA = 32000; // px² of map per label after Spread out (390x500 phone ~6, desktop 12)
 const CITE_LABEL_NEIGHBOR_MAX = 24; // labels shown around a selected dot
 const CITE_TOP_ROWS = 15;           // rows in each table
 const CITE_SHORT_LABEL = 34;        // characters of a title drawn beside a dot
@@ -6578,13 +6580,20 @@ function citeDraw(){
     if(n===sel||n===CITE.hover){ ctx.globalAlpha=1; ctx.lineWidth=2.5; ctx.strokeStyle=C.ink; ctx.beginPath(); ctx.arc(n.sx,n.sy,rr+3,0,6.2832); ctx.stroke(); }
   }
   ctx.globalAlpha=1;
-  let want;
-  if(sel) want=[sel].concat([...near].filter(n=>n!==sel).sort((a,b)=>(b.cin||0)-(a.cin||0)).slice(0,CITE_LABEL_NEIGHBOR_MAX));
+  let want, budget=Infinity;
+  const spreadOn=!!(sel&&CITE.spread&&CITE.spread.node===sel);
+  if(spreadOn){                                          // after Spread out: label the most relevant links that fit (see citeRelevance)
+    budget=Math.max(3,Math.min(CITE_SPREAD_LABELS,Math.round(W*H/CITE_SPREAD_LABEL_AREA)));
+    const fam=new Set(); for(const l of ls){ if(!l.fam) continue; if(l.s===sel) fam.add(l.d); if(l.d===sel) fam.add(l.s); }
+    const rel=n=>(fam.has(n)?1e6:0)+(n.kind==="card"&&n.cat===sel.cat?1e4:0)+(n.cin||0)*10-Math.abs((n.y||0)-(sel.y||0))/100;
+    want=[sel].concat([...near].filter(n=>n!==sel).sort((a,b)=>rel(b)-rel(a)).slice(0,budget*3));
+  }
+  else if(sel) want=[sel].concat([...near].filter(n=>n!==sel).sort((a,b)=>(b.cin||0)-(a.cin||0)).slice(0,CITE_LABEL_NEIGHBOR_MAX));
   else if(CITE.q) want=ns.filter(citeMatches).slice(0,CITE_LABEL_NEIGHBOR_MAX);
   else want=CITE.top.filter(citeMatches);
-  want=want.filter(n=>n===sel||n===CITE.hover||citeNear(n)>CITE_LABEL_MIN_NEAR);   // no labels on the far side of the cloud
+  if(!spreadOn) want=want.filter(n=>n===sel||n===CITE.hover||citeNear(n)>CITE_LABEL_MIN_NEAR);   // no labels on the far side of the cloud (the fanned-out dots all sit flat to the screen)
   if(CITE.hover && !want.includes(CITE.hover)) want=[CITE.hover].concat(want);
-  want.sort((a,b)=>(a===sel?-1:b===sel?1:a.sz-b.sz));    // the selected dot first, then nearest first, so near labels win overlaps
+  if(!spreadOn) want.sort((a,b)=>(a===sel?-1:b===sel?1:a.sz-b.sz));    // the selected dot first, then nearest first, so near labels win overlaps
   ctx.font=`600 12.5px ${C.font}`; ctx.textBaseline="middle"; ctx.textAlign="left";
   const boxes=[];
   for(const n of want){
@@ -6601,7 +6610,12 @@ function citeDraw(){
     if(n===sel) y=Math.max(10,Math.min(H-10,y));
     if(x<2||y<8||y>H-8) continue;
     const b=[x-2,y-8,x+tw+2,y+8];
-    if(n!==sel && boxes.some(o=>b[0]<o[2]&&b[2]>o[0]&&b[1]<o[3]&&b[3]>o[1])) continue;   // skip a label that would cover one already drawn
+    const clash=bb=>boxes.some(o=>bb[0]<o[2]&&bb[2]>o[0]&&bb[1]<o[3]&&bb[3]>o[1]);
+    if(n!==sel && clash(b)){                              // a label that would cover one already drawn is skipped (after Spread out, the other side of the dot is tried first)
+      const xl=n.sx-rr-5-tw, bl=[xl-2,y-8,xl+tw+2,y+8];
+      if(spreadOn && n!==CITE.hover && xl>=2 && !clash(bl)){ x=xl; b[0]=bl[0]; b[2]=bl[2]; } else continue;
+    }
+    if(spreadOn && n!==sel && n!==CITE.hover){ if(budget<=0) continue; budget--; }
     boxes.push(b);
     ctx.lineWidth=3.5; ctx.strokeStyle=C.surface; ctx.lineJoin="round"; ctx.strokeText(s,x,y);
     ctx.fillStyle=C.ink; ctx.fillText(s,x,y);
@@ -6644,6 +6658,8 @@ function citeSelect(n){
    The neighbours are pinned on the rings (as if dropped there in Stay put), the camera frames them, and "Put back" returns
    every dot and the view to where they were. Nothing here touches the data or the counts. */
 const CITE_SPREAD_MS = 650;         // the fan-out and the put-back
+const CITE_SPREAD_FAN_MAX = 12;     // up to this many neighbours: a fan to one side; more: full rings
+const CITE_SPREAD_FAN_SPAN = 2.6;   // radians (about 150 degrees)
 const CITE_SPREAD_GAP = 18;         // world units of clear space between neighbouring dots on a ring (room for a label's start)
 function citeEase(u){ return u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2; }
 function citeSpreadTween(items,v0,v1,done){
@@ -6674,19 +6690,27 @@ function citeSpread(){
   const view={k:CITE.k,tx:CITE.tx,ty:CITE.ty};
   const cy=Math.cos(CITE.yaw), sy=Math.sin(CITE.yaw), cp=Math.cos(CITE.pitch), sp=Math.sin(CITE.pitch);
   const R=[cy,0,sy], U=[sp*sy,cp,-sp*cy];                 // screen-right and screen-down, in cloud coordinates: rings lie flat to the screen
-  const sp_=Math.max(...list.map(n=>n.r))*2+CITE_SPREAD_GAP;
-  let ring=0, rad=Math.max(sp_*0.9,CITE_LINK_LEN+c.r), i=0, last=rad; const items=[{n:c,a:[c.x,c.y_,c.z],b:[c.x,c.y_,c.z]}];
-  while(i<list.length){
-    const cap=Math.max(3,Math.floor(2*Math.PI*rad/sp_)), take=Math.min(cap,list.length-i), off=ring%2?Math.PI/take:0;
-    for(let j=0;j<take;j++){
-      const n=list[i+j], th=-Math.PI/2+off+2*Math.PI*j/take, ca=Math.cos(th)*rad, sa=Math.sin(th)*rad;
-      items.push({n,a:[n.x,n.y_,n.z],b:[c.x+R[0]*ca+U[0]*sa, c.y_+R[1]*ca+U[1]*sa, c.z+R[2]*ca+U[2]*sa]});
-    }
-    i+=take; last=rad; ring++; rad+=sp_*0.9;
-  }
+  const fan=list.length<=CITE_SPREAD_FAN_MAX;               // a few neighbours fan out to one side (the right) instead of ringing the dot: labels then have the open side to themselves
+  const span=fan?CITE_SPREAD_FAN_SPAN:2*Math.PI;
   const z2=c.y_*sp+(-c.x*sy+c.z*cy)*cp, s=CITE.cam/(CITE.cam+z2);   // the selected dot's perspective scale (rings are flat to the screen, so it holds for all of them)
-  const k1=Math.max(CITE_ZOOM_MIN,Math.min(CITE_ZOOM_MAX,(Math.min(CITE.W,CITE.H)/2-34)/((last+list[0].r+16)*s)));
-  const p=citeProj(c.x,c.y_,c.z), k0=CITE.k, x1=(p[0]-CITE.tx)/k0, y1=(p[1]-CITE.ty)/k0;   // the dot's screen offset at k=1
+  const rmax=Math.max(...list.map(n=>n.r));
+  let sp_=rmax*2+CITE_SPREAD_GAP, items, last, k1;
+  {
+    let ring=0, rad=Math.max(sp_*0.9,CITE_LINK_LEN+c.r), i=0; last=rad; items=[{n:c,a:[c.x,c.y_,c.z],b:[c.x,c.y_,c.z]}];
+    while(i<list.length){
+      const cap=Math.max(fan?2:3,Math.floor(span*rad/sp_)), take=Math.min(cap,list.length-i), off=!fan&&ring%2?Math.PI/take:0;
+      for(let j=0;j<take;j++){
+        const n=list[i+j], th=fan?-span/2+span*(j+.5)/take:-Math.PI/2+off+2*Math.PI*j/take, ca=Math.cos(th)*rad, sa=Math.sin(th)*rad;
+        items.push({n,a:[n.x,n.y_,n.z],b:[c.x+R[0]*ca+U[0]*sa, c.y_+R[1]*ca+U[1]*sa, c.z+R[2]*ca+U[2]*sa]});
+      }
+      i+=take; last=rad; ring++; rad+=sp_*0.9;
+    }
+    const halfW=fan?last*0.5:last, halfH=fan?last*Math.sin(span/2):last, pad=rmax+16;
+    k1=Math.min((CITE.W/2-34)/((halfW+pad)*s),(CITE.H/2-34)/((halfH+pad)*s));
+  }
+  k1=Math.max(CITE_ZOOM_MIN,Math.min(CITE_ZOOM_MAX,k1));
+  const mid=fan?last*0.5:0;                                // the view centres on the middle of the fan (the dot itself for rings)
+  const p=citeProj(c.x+R[0]*mid,c.y_+R[1]*mid,c.z+R[2]*mid), k0=CITE.k, x1=(p[0]-CITE.tx)/k0, y1=(p[1]-CITE.ty)/k0;   // the view centre's screen offset at k=1
   const v1={k:k1,tx:CITE.W/2-x1*k1,ty:CITE.H/2-y1*k1};
   items.forEach(o=>{ o.n.pinned=true; });
   const savedAll=saved.concat([...keep.values()]);
