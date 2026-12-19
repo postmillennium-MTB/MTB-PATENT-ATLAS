@@ -32,6 +32,9 @@ const c = {
   expired: n(d => d.st === 'expired'),
   pending: n(d => d.st === 'pending'),
   np: n(d => d.np),
+  // Status unknown, not counting confirmed-no-patent cards (those are st:"unknown" too),
+  // so the README's five status rows add up to the total.
+  unknown: n(d => d.st === 'unknown' && !d.np),
   litigated: n(d => (d.b || []).includes('litigated')),
   fights: FIGHTS.length,
   brands: BRANDS.length,
@@ -52,6 +55,7 @@ const README_RULES = [
   row('Expired patents', 'expired'),
   row('Pending applications', 'pending'),
   row('Confirmed no patent', 'np'),
+  row('Status unknown', 'unknown'),
   row('Litigated entries', 'litigated'),
   row('Patent Fights \\(named rivalries\\)', 'fights'),
   row('Brands', 'brands'),

@@ -15,7 +15,9 @@
 
 ## Accuracy policy
 
-Every date, number, inventor and claim is checked against the patent text or Google Patents. When a source disagrees with a pasted answer, a press article or an earlier version of a card, the source wins. A card only shows what the record supports; a patent number that can't be confirmed stays blank instead of guessed. Each card carries a confidence tier (verified, medium, draft), and the counts below show how many sit at each.
+**The Atlas makes no claim of accuracy.** It is an ongoing project that contains judgment calls (which patents to include, how to group a patent family, which drawing to show, how to put a claim in plain words) and likely numerous omissions. Many relevant patents are not here, and the cards that are here can be wrong. Nothing here is legal or investment advice.
+
+What it aims for: dates, numbers, inventors and claims are checked against the patent text or Google Patents where that is possible, and when a source disagrees with a press article or an earlier version of a card, the patent record wins. A patent number that can't be confirmed stays blank instead of guessed. Each card carries a confidence tier (verified, medium, draft), and the table below shows how many sit at each. "Verified" means the patent number was checked against the record; it does not mean every sentence on the card is right.
 
 ## How a card is structured
 
@@ -43,6 +45,7 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 | **Expired patents** | 502 |
 | **Pending applications** | 41 |
 | **Confirmed no patent** | 12 |
+| **Status unknown** | 20 |
 | **Litigated entries** | 32 |
 | **Patent Fights (named rivalries)** | 9 |
 | **Brands** | 264 |
@@ -52,7 +55,9 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 | **Medium confidence** | 40 |
 | **Draft / in progress** | 34 |
 
-The card total in the intro and this table is one number, rewritten from the data by `node tools/sync_counts.js`, which runs on `main` after every merge. For live, always-current numbers — plus a category breakdown and a most-patented-names leaderboard — see the **📊 Stats** tab in the tool itself, which recomputes from the data on every load.
+The five status rows (active, expired, pending, confirmed no patent, status unknown) add up to the total. "Status unknown" covers leads whose patent, or whose legal status, hasn't been confirmed. "Active" and "expired" are the Atlas's reading of the record, mostly from estimated expiry dates (see *Methodology*), not a legal opinion.
+
+The card total in the intro and this table is one number, rewritten from the data by `node tools/sync_counts.js`, which runs on `main` after every merge. For live, always-current numbers — plus a category breakdown and a most-patented-names leaderboard — see the statistics on the **Atlas** tab (the landing view) in the tool itself, which recompute from the data on every load.
 
 ---
 
@@ -66,7 +71,7 @@ Free-text search checks every field a card actually shows — title, assignee, s
 
 A multi-word query matches each word independently, wherever it appears on the card, not as one glued-together phrase — searching "SRAM XD" finds a card whose title says "XD" and whose assignee field says "SRAM," even though those two words never sit next to each other in that order. A compound name still matches spaced or joined ("Bike Yoke" finds "BikeYoke", "One Up" finds "OneUp").
 
-Search also understands a small set of **synonym groups** for common mountain bike components and concepts — searching "spoke" also finds a card that only says "wheel," "hub," "freehub," or "rim," and vice versa, since the relationship works in either direction. Current groups: wheel/hub/spoke/freehub/rim, fork/stanchion/damper/telescopic, suspension/shock/linkage/damper/bath/plush, drivetrain/derailleur/chainring/cassette/shifting/chain, dropper/seatpost/post, brake/caliper/rotor, tire/tyre/tubeless/insert, pedal/cleat, frame/chassis. This only widens what a *search* matches — it never adds a word to a card's own displayed text, and a category filter chip still means exactly what its label says. See `SEARCH_SYNONYMS` in `index.html` (and CLAUDE.md's note on it) to add a group.
+Search also understands a small set of **synonym groups** for common mountain bike components and concepts — searching "spoke" also finds a card that only says "wheel," "hub," "freehub," or "rim," and vice versa, since the relationship works in either direction. Current groups: wheel/hub/spoke/freehub/rim/driver body, fork/stanchion/damper/telescopic, suspension/shock/linkage/damper/bath/plush, drivetrain/derailleur/chainring/cassette/shifting/chain, dropper/seatpost (not a bare "post", which also matched "post-GATT" and French "postérieur"), brake/caliper/rotor, tire/tyre/tubeless/insert, pedal/cleat, frame/chassis. This only widens what a *search* matches — it never adds a word to a card's own displayed text, and a category filter chip still means exactly what its label says. See `SEARCH_SYNONYMS` in `index.html` (and CLAUDE.md's note on it) to add a group.
 
 ### 📈 Patents-per-era bar chart
 A scrubber above the filter bar renders the dataset as a tappable bar chart, bracketed by year. Two toggles sit side by side in the top-right of the scrubber:
@@ -77,7 +82,7 @@ A scrubber above the filter bar renders the dataset as a tappable bar chart, bra
   - **1yr** — every year gets its own bar
   - **5yr** — half-decade buckets (e.g. 1995–1999, 2000–2004 are each a single bar), for a zoomed-out view of eras
 
-Tapping any bar jumps straight to that era's section in the timeline. Bars carry a tooltip with the exact count; a subset get a visible year label underneath, thinned automatically on narrow screens so labels never collide. Where the dataset has a real multi-decade silence (e.g. between the earliest 1890 entry and the next one in the mid-1970s), a dashed gap marker breaks the axis rather than drawing the two eras as if they were adjacent.
+Tapping any bar jumps straight to that era's section in the timeline. Bars carry a tooltip with the exact count; a subset get a visible year label underneath, thinned automatically on narrow screens so labels never collide. Where two or more brackets in a row have no entries (this happens in the pre-1980 decades on the ALL range, for example between 1938 and 1948), a dashed gap marker breaks the axis rather than drawing the two eras as if they were adjacent.
 
 ### 🎞 See it move
 Three suspension cards (Split Pivot US 7,717,212, the DW-Link family and Devinci's Split Pivot High Pivot, US 11,845,509) carry a closed "in motion" disclosure under their drawings: a live line drawing with a travel slider, a play button, a side/3D toggle (not on the SPHP card, which is a flat side view) and readouts for wheel travel, leverage ratio and the instant center. The first two redraw a patent figure. The SPHP card's version, built from Jon's original axle-path page, draws the whole bike, with the frame traced from the Devinci Spartan HP technical manual (page 5) and fitted to the patent's pivots, and is the only one in the atlas where the mouse drives the rear axle along its path: move over the drawing and the axle follows, with the instant center, shock stroke, axle-path angle and main-pivot height updating as it goes. Travel runs to 160 mm on a 29 × 2.5 tire scale. The patent PDF, the Spartan HP spec sheet and the page's text live in the [`DeVinciHP/`](https://github.com/postmillennium-MTB/MTB-PATENT-ATLAS/tree/main/DeVinciHP) folder. The viewers are defined by `LINKAGE_MODELS` in `index.html`; see `CLAUDE.md` for how to add one.
@@ -91,7 +96,7 @@ A dedicated tab frames the industry's nine major disputes as named rivalries —
 4. **Stan's v. Specialized** — Bead Socket Technology tubeless rim patent
 5. **Specialized v. Scott USA** — the FSR four-bar import ban (2004–2005), over the two Horst Leitner patents
 6. **Speedplay v. Bebop** — founder-license pedal case, Federal Circuit (2000)
-7. **Spot v. Gates** — belt-drive Drop-Out dropout royalty suit, currently active in Denver District Court
+7. **Spot v. Gates** — belt-drive Drop-Out dropout royalty suit in Denver District Court. The Atlas has described it as active since July 2026; check the court docket for its current status before citing it.
 8. **Knolly v. Intense** — seat-tube geometry patent, resolved May 2021 on prior art
 9. **RampWerks v. absoluteBLACK** — ramped/oval chainring patents, voluntarily dismissed without prejudice June 2026
 
@@ -110,20 +115,20 @@ Shared links keep working. `#tab=stats` opens this tab, and older filter links w
 ### ✦ Patent Constellation (the Constellation tab)
 A map of how the cards cite each other: each connected card is a dot, a line joins two cards when a patent on one cites a patent on the other (per Google Patents), and dots are sized by how many Atlas cards cite them. The tab's map is 3D (drag to rotate, Shift/right-drag to pan, wheel or pinch to zoom, arrow keys rotate) and has a by-filing-year layout and an "outside the Atlas" toggle; the standalone 2D page lives at `citations/index.html`. The tab opens with `#tab=cite` (the key kept so old links work) and follows the themes and French. The data line `CITE_MAP` is generated by `tools/citation_map/update_atlas_tab.py`, never by hand; it is rebuilt after merges by the citation-map workflow, or on the PR branch when that workflow cannot open a PR.
 
-### 📊 Stats view
-A dedicated tab that turns the raw dataset into a live dashboard: total/active/expired/litigated counts, a status-split bar, entries-by-category, a **patents-by-category-over-time chart** (below), and a most-patented-names leaderboard (brands and inventors combined, top 12). Every bar is tappable — clicking a category or a name jumps straight into the filtered timeline. Nothing here is hand-maintained; it's all computed from `D` at render time, so it can't drift out of sync the way a written-out stats table can. **The leaderboard counts atlas entries, not real-world patent holdings** — its own intro text says so, because for a handful of names (GoPro, SRAM, Shimano, Fox) the gap is large: this atlas deliberately catalogs a curated, MTB-relevant subset rather than a company's entire portfolio (see *Bundled entries*, below), so a low bar next to a famous name means "lightly represented here," not "holds few patents."
+### 📊 Statistics (on the Atlas tab)
+The lower part of the Atlas tab turns the raw dataset into a live dashboard (there is no separate Stats tab any more; old `#tab=stats` links open the Atlas tab): total/active/expired/litigated counts, a status-split bar, entries-by-category, a **patents-by-category-over-time chart** (below), and a most-patented-names leaderboard (brands and inventors combined, top 12). Every bar is tappable — clicking a category or a name jumps straight into the filtered timeline. Nothing here is hand-maintained; it's all computed from `D` at render time, so it can't drift out of sync the way a written-out stats table can. **The leaderboard counts atlas entries, not real-world patent holdings** — its own intro text says so, because for a handful of names (GoPro, SRAM, Shimano, Fox) the gap is large: this atlas deliberately catalogs a curated, MTB-relevant subset rather than a company's entire portfolio (see *Bundled entries*, below), so a low bar next to a famous name means "lightly represented here," not "holds few patents."
 
 ### 📈 Patents by category, over time
-A stacked bar chart in the Stats tab, bucketed into fixed 5-year brackets from 1980 onward, independent of the top-of-page scrubber's 1/2/5-year toggle (the two charts serve different questions — the top chart is "how much activity in this era," this one is "what kind"). A **Count / Share** toggle switches between two readings of the same data: Count (the default) scales each bar's height to that bracket's total filing volume, so a busy era's bar is visibly taller; Share holds every bar at full height and shows only the category mix, so you can compare composition across eras — e.g. rear-suspension's early dominance giving way to newer categories — without volume differences drowning out the comparison. Either way, each colored segment is one of the eight core categories plus a ninth, "Cameras & Wearables," sized to its share; hovering a segment shows its exact count and era in a tooltip, and a legend below the chart maps every color to its category name so identity never depends on guessing a hue. The eight core category colors are a fixed, validated categorical palette (checked for colorblind-safe adjacent-pair separation, not picked by eye); "Cameras & Wearables" deliberately does *not* get a competing 9th hue — the palette method this atlas follows caps at 8 fixed hues by design, so the newest, thinnest category renders as a neutral gray "Other"-style segment instead of stretching the palette. Segments are separated by a thin gap in the surface color rather than a border, so touching categories stay visually distinct without adding ink that isn't data. Entries filed before 1980 (16 as of this writing — scattered 19th/early-20th-century bicycle-mechanics patents with decades of silence between them) aren't dropped from the chart; they're folded into one leading "**\<1980**" bar, so the regular grid stays dense and readable without a real entry disappearing from the total.
+A stacked bar chart in the Atlas tab's statistics, bucketed into fixed 5-year brackets from 1980 onward, independent of the top-of-page scrubber's 1/2/5-year toggle (the two charts serve different questions — the top chart is "how much activity in this era," this one is "what kind"). A **Count / Share** toggle switches between two readings of the same data: Count (the default) scales each bar's height to that bracket's total filing volume, so a busy era's bar is visibly taller; Share holds every bar at full height and shows only the category mix, so you can compare composition across eras — e.g. rear-suspension's early dominance giving way to newer categories — without volume differences drowning out the comparison. Either way, each colored segment is one of the eight core categories plus a ninth, "Cameras & Wearables," sized to its share; hovering a segment shows its exact count and era in a tooltip, and a legend below the chart maps every color to its category name so identity never depends on guessing a hue. The eight core category colors are a fixed, validated categorical palette (checked for colorblind-safe adjacent-pair separation, not picked by eye); "Cameras & Wearables" deliberately does *not* get a competing 9th hue — the palette method this atlas follows caps at 8 fixed hues by design, so the newest, thinnest category renders as a neutral gray "Other"-style segment instead of stretching the palette. Segments are separated by a thin gap in the surface color rather than a border, so touching categories stay visually distinct without adding ink that isn't data. Entries filed before 1980 (several dozen, from 19th-century bicycle mechanics to 1970s motorcycle suspension and the first mountain bike frames) aren't dropped from the chart; they're folded into one leading "**\<1980**" bar, so the regular grid stays dense and readable without a real entry disappearing from the total.
 
 ### ⏳ Going free soon
-A dedicated Status filter surfaces active patents estimated to expire within the next two years — the atlas's forward-looking answer to its own tagline about technology "becoming free for everyone to use." Qualifying cards carry an amber "⏳ free by [year]" pill. The same list appears at the bottom of the Stats tab (below Most-patented names) as a tap-to-jump watchlist.
+A dedicated Status filter (its chip reads **Expiring soon**) surfaces active patents estimated to expire within the next two years — the atlas's forward-looking answer to its own tagline about technology "becoming free for everyone to use." Qualifying cards carry an amber "⏳ free by [year]" pill. The same list appears in the Atlas tab's statistics (below Most-patented names) as a tap-to-jump watchlist. Because it goes by the estimated expiry year, a patent that ends early (a terminal disclaimer, an unpaid fee) can still appear here; the patent record is what counts.
 
 ### 🔗 URL reflects the current view — and two ways to share it
 Every filter combination, search term, active tab, and individual card has its own URL — the browser's address bar updates automatically as you filter and browse, and reloading or bookmarking a page returns to the same view. Individual cards resolve by patent number (or a title slug for unverified entries), so a URL can point at one specific patent. Two things put that mechanism one click away: a **🔗 Share** button in the filter toolbar (next to Surprise Me) opens a small dropdown — Copy link, or post straight to X, Facebook, or Reddit, each pre-filled with the *current* URL including whatever filters/search/open card are active — and every card also carries its own small send-icon **copy-link button** beside the expand/collapse toggle, which copies a direct link to that one entry regardless of what's currently filtered. "Copy link" and the per-card buttons share one clipboard helper that falls back through `navigator.clipboard` → a hidden-textarea `execCommand("copy")` → a manual-copy `prompt()`, since the Clipboard API is frequently blocked inside the cross-origin iframe this tool is designed to run in. The three platform options are plain share-intent link-outs (`https://x.com/intent/...` and equivalents) opened in a small popup — no SDK, no Web Share API, no added dependency. The toolbar menu is a native `<details>` (same zero-JS-to-open pattern as the "All N patents on Google Patents" disclosure on multi-patent cards) and closes itself after a click, on Escape, or on an outside click.
 
 ### 🎲 Surprise me
-Jumps to a random card from whatever's currently visible (respects active filters), opens it, and scrolls it into view. A low-effort way to surface entries from deep in a catalogue of 700-plus entries that most visitors would otherwise never scroll to. The button also gives itself a subtle shimmer at a random interval (roughly every 20–90 seconds) as a passive hint that it's interactive — it never interrupts a click and turns itself off for anyone with reduced-motion preferences set.
+Jumps to a random card from whatever's currently visible (respects active filters), opens it, and scrolls it into view. A low-effort way to surface entries from deep in a catalogue of several hundred entries that most visitors would otherwise never scroll to. The button also gives itself a subtle shimmer at a random interval (roughly every 20–90 seconds) as a passive hint that it's interactive — it never interrupts a click and turns itself off for anyone with reduced-motion preferences set.
 
 ### 📍 Colorado MTB Innovation panel
 A slide-in explainer auto-linked from cards involving Colorado-connected brands (Spot, Gates, MRP, Revel, Reeb). Covers the CBF/Revel licensing story, the Spot v. Gates suit, and the Fox v. SRAM jurisdictional transfer to Colorado. Minimizes to a persistent tab; reopens with one tap. Esc key or overlay-click also minimizes.
@@ -142,7 +147,7 @@ Each theme has its own structural personality — not just a different color, bu
 Since the typeface unification, WMBC, COMBA, CAMBA and CAMBR all use one font, **Anta** (`--font-anta`), for headings, body and mono text alike; only Gazette sets its own three (`--font-display`, `--font-body`, `--font-mono`). All fonts are embedded in `index.html` as base64 WOFF2, so the page loads no font from a CDN. The font files and their OFL licences are kept in `Anta/`, `Gazette/` and `SpecialElite/`.
 
 ### 🌐 Language switcher (English / French)
-An EN/FR toggle sits in the header next to the theme switcher. Every piece of UI chrome — filter labels, tabs, buttons, tooltips, the Stats and Patent Fights view copy, the footer, and the Colorado MTB Innovation panel — is fully translated. **The French text for the patent write-ups themselves (titles, summaries, and "why it matters" analysis) is AI-drafted and has not yet been checked by a French speaker against the English original** — a banner says so on-page for as long as that's true, and stays until a real review happens. This is a deliberate, disclosed tradeoff, not an oversight: patent-law and suspension-engineering terminology is exactly the kind of text where a wrong word is worse than no word, so it's flagged rather than presented as finished. Every entry has a drafted French version as of the latest pass — the 7 that briefly rendered English-only under French (added to `main` while the initial translation branch was in flight: the three absoluteBLACK EU design entries, the two WickWerks/RampWerks chainring patents, the RampWerks v. absoluteBLACK litigation entry, and the Shimano Ice Tech rotor) were caught up in a follow-up pass rather than left as a permanent gap. New entries added from here forward are expected to ship bilingual from the start; the `tx()`/`txEN()` fallback mechanism described above still exists and still renders English gracefully for any field that isn't, so a future gap stays an honest one rather than a rendering bug. Language choice is remembered per-browser via `localStorage` (a preference only — the tool works fine with it empty), the page opens in English by default, and every deep link (`#p=...`) and Patent Fights jump-link resolves to the same card regardless of which language is active. A bare `#fr` or `#en` in the URL — e.g. `.../MTB-PATENT-ATLAS/#fr`, or the same on a page that embeds the atlas in an iframe pointed at that URL — opens directly in that language and updates the saved preference, so it works as a shareable/embeddable link, not just a same-session toggle. It combines with the other deep-link params too (`#cat=susp&lang=fr`), using `lang=fr`/`lang=en` instead of the bare form in that case.
+An EN/FR toggle sits in the header next to the theme switcher. Every piece of UI chrome — filter labels, tabs, buttons, tooltips, the Atlas tab statistics and Patent Fights copy, the footer, and the Colorado MTB Innovation panel — is fully translated. **The French text for the patent write-ups themselves (titles, summaries, and "why it matters" analysis) is AI-drafted and has not yet been checked by a French speaker against the English original** — a banner says so on-page for as long as that's true, and stays until a real review happens. This is a deliberate, disclosed tradeoff, not an oversight: patent-law and suspension-engineering terminology is exactly the kind of text where a wrong word is worse than no word, so it's flagged rather than presented as finished. Every entry has a drafted French version as of the latest pass — the 7 that briefly rendered English-only under French (added to `main` while the initial translation branch was in flight: the three absoluteBLACK EU design entries, the two WickWerks/RampWerks chainring patents, the RampWerks v. absoluteBLACK litigation entry, and the Shimano Ice Tech rotor) were caught up in a follow-up pass rather than left as a permanent gap. New entries added from here forward are expected to ship bilingual from the start; the `tx()`/`txEN()` fallback mechanism described above still exists and still renders English gracefully for any field that isn't, so a future gap stays an honest one rather than a rendering bug. Language choice is remembered per-browser via `localStorage` (a preference only — the tool works fine with it empty), the page opens in English by default, and every deep link (`#p=...`) and Patent Fights jump-link resolves to the same card regardless of which language is active. A bare `#fr` or `#en` in the URL — e.g. `.../MTB-PATENT-ATLAS/#fr`, or the same on a page that embeds the atlas in an iframe pointed at that URL — opens directly in that language and updates the saved preference, so it works as a shareable/embeddable link, not just a same-session toggle. It combines with the other deep-link params too (`#cat=susp&lang=fr`), using `lang=fr`/`lang=en` instead of the bare form in that case.
 
 **Proper nouns and assignee names are left untranslated, by design.** In the French text, company, brand, product, person, and place names — and the titles of cited patents and articles — appear exactly as in the English original. A patent's title is its identity on the record, and translating an assignee or brand would make an entry harder to match against USPTO or Google Patents. The surrounding common nouns are translated normally. An untranslated name in the French version is intentional, not a missed translation.
 
@@ -161,6 +166,8 @@ A "PMR ↗" button in the header top-right returns to [postmillenniumrenaissance
 ---
 
 ## Named inventors
+
+Some of the people with their own filter chip. The full list is the `INVENTORS` registry in `index.html`, shown as the Inventors row in the tool, and the table above gives its size.
 
 Canfield (Lance & Chris) · Dave Weagle · Horst Leitner · Joe Breeze · Josh Angell · Paul Turner · Jo Klieber · David Earle · Wayne Lumpkin · Gavin Vos · Cal Phillips · Richard Bryne · Brian Scura · Charles Curnutt · Damon Madsen · Scot Breithaupt · Sam Garrett · Adam Krefting · Benedikt Skulason · Owen Pemberton · Mic Williams · Bill Shook · Frank W. Schwinn · Frank P. Brilando · McKay H. Davis · Jim Busby · Mert Lawwill · Tony Ellsworth · Gary Ewing · Doug Bradbury · Cedric Eveleigh · Wayne Sicz · John Rader · John Castellano · Stefan Sack · Joseph N. Newsom · Alan Coté · Manuel Martínez Guillén · Hugh McLeay · Keith Scott · Kent Eriksen · Robert L. Seals · Steve Smilanick · John J. Tower · William S. Kelley · John G. Blount · Alexander H. Mackinnon · Stuart M. Gage · Charlie Cunningham · Alexander P. Morrow · Raphael Schlanger · Brent Trimble · Bruce Browning · Jim Gentes · Jean Beyl · Rolf Dietrich
 
@@ -183,7 +190,9 @@ Patent drawings are in **`pictures/`**, **`pictures2/`** and **`pictures3/`**. G
 
 ## Tech stack
 
-Single HTML file at runtime: no build step, no framework, no CDN script, and no font download (the typefaces are embedded as base64 WOFF2). Opens directly in a browser or deploys as-is to GitHub Pages. `tools/` holds dev-only scripts with their own `package.json` (Playwright), which the page never loads. Two checks run in CI on every change: `node tools/verify_data.js` (parse, schema, registries, links, wording, counts, drawings) and `node tools/smoke_test.js` (a real browser exercising search, rabbit holes, views, tabs, themes, the Match games and deep links). GitHub Actions also open follow-up PRs for card thumbnails, card link-preview pages and the citation map (see `docs/reference.md`).
+Single HTML file at runtime: no build step, no framework, no CDN script, and no font download (the typefaces are embedded as base64 WOFF2). Opens directly in a browser or deploys as-is to GitHub Pages. `tools/` holds dev-only scripts with their own `package.json` (Playwright), which the page never loads. Three checks run in CI on every change: `node tools/verify_data.js` (parse, schema, registries, links, wording, counts, drawings), `node tools/smoke_test.js` (a real browser exercising search, rabbit holes, views, tabs, themes, the Match games and deep links) and `node tools/quality_check.js` (load speed on a slowed phone profile, missing files, console errors and accessibility; missing files and console errors fail the run, while timings, contrast and focus rings are only reported in the job summary).
+
+A Content Security Policy in the page's `<head>` lets it load only its own files: scripts and styles are inline, images and fonts come from the repo or are embedded, and network requests (`connect-src`) are off. In practice the Atlas page itself sends nothing anywhere and carries no analytics or tracking. A page that embeds it (the PMR site, Pinkbike) has its own policies. GitHub Actions also open follow-up PRs for card thumbnails, card link-preview pages and the citation map (see `docs/reference.md`).
 
 ---
 
@@ -211,27 +220,33 @@ All content lives in the `D` array near the top of the `<script>` block. Each en
 
 ```js
 {
-  y: 1996,                    // year filed (required)
-  g: 1997,                    // year granted, or null if pending
-  t: "Title (US 1,234,567)",  // put the headline patent number in the title when there is one
-  a: "Assignee / inventor",   // free text, shown on the card
-  num: "1234567",             // primary patent number — plain digits, no commas, no prefix
-  nums: ["1234567","7654321"],// OPTIONAL: only when a real portfolio needs multiple links
-  cat: "susp",                // susp | fork | drive | wheel | comp | emtb | frame | transport
+  y: 1996,                    // year filed: earliest non-provisional US filing in the chain (np cards: year introduced)
+  g: 1997,                    // year granted, or null if pending / never granted
+  t: {en:"Brand Product (US 1,234,567)", fr:"Brand produit (US 1 234 567)"}, // brand first; headline number in the title when there is one
+  a: "Assignee / inventor",   // plain string, shown on the card, not translated
+  num: "1234567",             // headline patent number — plain digits, no commas, no prefix; null when none is known
+  nums: ["1234567","7654321"],// OPTIONAL: headline first, then the family members or portfolio patents (see Patent families)
+  pt: "design",               // OPTIONAL: "design" changes the term rule and the number prefix
+  cat: "susp",                // susp | fork | drive | wheel | comp | emtb | frame | transport | tech
   st: "active",               // active | expired | pending | unknown
-  exp: 2017,                  // estimated expiry (filing year + 20), or null
+  exp: 2017,                  // estimated expiry year from tools/patent_term.js (see Methodology), or null
   j: "DE",                    // OPTIONAL: omit entirely for US filings
   np: true,                   // OPTIONAL: confirmed no patent exists (not merely unlocated); true, or "trademark" | "standard" | "secret" — see CLAUDE.md "Entries with no patent"
   b: ["litigated"],           // licensor | acquired | givenaway | litigated | priorart
   who: ["Trek"],              // brand/inventor filter tags — must exist in BRANDS or INVENTORS
-  conf: "v",                  // v = verified | m = unverified number | l = draft / in progress
-  hook: {en:"…", fr:"…"},     // OPTIONAL: one-line opener, EN ≤120 / FR ≤140 chars, drawn only from the card's own s/w; shown on tiles, card tops, rabbit holes and link previews
-  s: "Factual summary...",    // 1–3 sentences, what the patent covers and its history
-  w: "Why it matters..."      // editorial payoff — what changed because of this patent
+  conf: "v",                  // v = verified | m = story confirmed, number not confirmed against the record | l = draft / early lead
+  hook: {en:"…", fr:"…"},     // one-line opener, EN ≤120 / FR ≤140 chars, drawn only from the card's own s/w; shown on tiles, card tops, rabbit holes and link previews
+  clever: {en:"…", fr:"…"},   // OPTIONAL: one sentence on how the mechanism works (not for lawsuits, design patents or company-history cards)
+  s: {en:"…", fr:"…"},        // factual summary: what the patent covers and its history
+  w: {en:"…", fr:"…"},        // editorial payoff — what changed because of this patent
+  imgs: [{src:"pictures3/US1234567A.png", alt:{en,fr}, caption:{en,fr}}], // drawings, clearest first (older cards use img + imgAlt)
+  long: {en,fr}, searchUrl, recordUrl // OPTIONAL, rare
 }
 ```
 
-`exp` also drives the **Going free soon** filter and Stats watchlist automatically — active entries with `exp` within two years of the current year surface there with no extra tagging needed.
+Every reader-facing text field is `{en, fr}`; the code reads it with `tx()`.
+
+`exp` also drives the **Going free soon** filter and the Atlas tab's watchlist automatically — active entries with `exp` within two years of the current year surface there with no extra tagging needed.
 
 **Linking one card to another.** Inside `s`, `w` or `long`, write `[[card:<ref>|link text]]`, where `<ref>` is the target card's deep-link ref (its patent number, e.g. `667348`, the same string as `#p=667348`; `<number>-2` etc. when two entries share a number). The card renders it as an in-page link that opens and highlights the target, and search, the Rabbit Holes teaser and Patent Match see only the link text. `node tools/verify_data.js` fails if any token points at a ref that matches no entry (so a renumbered or deleted card can't leave a dead link), and `REQUIRED_CROSSLINKS` in that file pins pairs that must link both ways, in both languages; `tools/smoke_test.js` clicks each of those links in a real browser and checks the target opens. Entries with `num:null` have only a title-slug ref and shouldn't be link targets.
 
@@ -322,9 +337,19 @@ Compiled from USPTO and Google Patents records, manufacturer virtual-marking pag
 
 Primary-source verification is preferred throughout. Where verification wasn't possible, entries carry an honest confidence label rather than inflated certainty. This includes checking third-party product claims against the primary patent record rather than taking them at face value — a product marketed under a "chin mount" name, for instance, doesn't necessarily mean the seller holds a patent on the mechanism, or that a patent with a similar-sounding title is actually the same invention.
 
-Expiration dates are estimated as filing year + 20 years and do not account for terminal disclaimers, maintenance fee lapses, or patent term adjustments. **Nothing here is legal advice.**
+**Expiry dates are estimates.** A card's expiry year (`exp`) is worked out from its filing and grant dates by `tools/patent_term.js`, following US patent-term law (the full reasoning is under "Expiration rule" in `docs/reference.md`):
 
-For patents that issued before June 8, 1995 (when US law switched to a 20-years-from-filing term), `exp` is instead estimated as **grant year + 17 years** for utility patents or **grant year + 14 years** for design patents, matching the actual pre-GATT statutory term. The atlas's three Schwinn entries (1938–1966) are the only current cases old enough for this to matter, but it's the correct rule for any pre-1995 filing added later.
+- **Utility patents filed on or after June 8, 1995:** 20 years from the earliest non-provisional US filing, plus any patent term adjustment printed on the patent.
+- **Utility patents filed before June 8, 1995 and still in force on that date:** the later of grant + 17 years and filing + 20 years. This covers more than a hundred cards, not just a few old ones.
+- **Utility patents that had already expired by June 8, 1995:** grant + 17 years, the law of their day.
+- **Design patents:** 14 years from grant if filed from October 1, 1982 to May 12, 2015, and 15 years if filed later. Before October 1982 the applicant chose 3½, 7 or 14 years, so the term has to be read off the record.
+- **Pending applications:** filing + 20 years, the date the term would end if a patent is granted.
+
+These are US rules. Non-US cards follow their own office's term rules, and their year is a rougher estimate. The arithmetic can't see a terminal disclaimer, which can end a patent sooner, and the year is a calendar year, not an exact date.
+
+**Patents that lapsed for unpaid fees.** A US patent ends early when its owner stops paying maintenance fees (due 3½, 7½ and 11½ years after grant). On those cards, the expiry year shown is Google Patents' anticipated expiration, the date the term would have ended had the fees been paid, and the card's text says the patent lapsed for fees. The status still reads expired. So a card marked expired can show an expiry year that is still in the future, and the "Expired in" list on the Atlas tab, which goes by the expiry year, lists such a patent under its full-term year rather than the year it actually lapsed. (This rule dates from December 19, 2026.)
+
+The patent office's record is what counts. **Nothing here is legal or investment advice.**
 
 Corrections, additional patents, and better sourcing are welcome — open an issue or PR.
 
@@ -357,7 +382,7 @@ Ideas on the list. None is scheduled and any may change or never ship.
 - **Patent Clock:** a year slider where every drawing flips from locked to free as its patent expires, with a running count.
 - **More Match modes:** a Guess the brand round alongside the existing decade, timeline and daily games.
 - **More See it move:** the animated linkage viewer extended beyond its current three designs, plus a two-up race comparing axle paths side by side.
-- **Constellation:** a mini map, a top-level tab of its own, and a share image of the current view.
+- **Constellation:** a mini map and a share image of the current view.
 
 ## License
 
