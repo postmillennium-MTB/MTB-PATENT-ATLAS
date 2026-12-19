@@ -1320,6 +1320,15 @@ footer a{color:inherit;text-decoration:underline}
 .cm-main{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
 .cm-stage{position:relative;background-color:var(--surface);border:1px solid var(--card-edge);border-radius:var(--radius);overflow:hidden;height:min(70vh,540px);min-height:360px}
 .cm-stage canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+.cm-views button{display:inline-flex;align-items:center;justify-content:center;min-width:44px;padding:8px 10px}
+.cm-views svg{width:20px;height:20px;display:block}
+/* Constellation views (see CITE_VIEWS). Each skin is a fixed material, so these colours do not follow the theme tokens; the controls over the map still do. */
+html[data-cmgrid] .cm-stage[data-view=metro]{background:#f4f1ea}
+html[data-cmgrid] .cm-stage[data-view=trail]{background:radial-gradient(ellipse at 30% 20%,#f6efdb,#efe6cf 55%,#e3d6b4)}
+html[data-cmgrid] .cm-stage[data-view=blueprint]{background:#0c3b73;box-shadow:inset 0 0 0 6px #0c3b73,inset 0 0 0 7px rgba(190,225,255,.7)}
+html[data-cmgrid=on] .cm-stage[data-view=blueprint]{background:linear-gradient(rgba(190,225,255,.17) 1px,transparent 1px) 0 0/64px 64px,linear-gradient(90deg,rgba(190,225,255,.17) 1px,transparent 1px) 0 0/64px 64px,linear-gradient(rgba(190,225,255,.06) 1px,transparent 1px) 0 0/16px 16px,linear-gradient(90deg,rgba(190,225,255,.06) 1px,transparent 1px) 0 0/16px 16px,#0c3b73}
+.cm-stage[data-view=blueprint] .cm-hint{color:#9fc2e8}
+.cm-stage[data-view=metro] .cm-hint,.cm-stage[data-view=trail] .cm-hint{color:#5d5648}
 .cm-tool{position:absolute;left:10px;bottom:10px;box-shadow:0 1px 4px rgba(0,0,0,.25)}
 .cm-tool button{min-height:44px;padding:8px 14px}
 .cm-hint{position:absolute;left:10px;right:58px;bottom:64px;font-size:12px;line-height:1.3;color:var(--ink-soft);pointer-events:none}
@@ -4165,6 +4174,10 @@ const ICON_COMPASS = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" hei
 const ICON_PUZZLE = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-puzzle icon-inline\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z\"/></svg>";
 /* Citations tab (graph-star) and the two search boxes (binoculars). Both SVGs are
    as Jon supplied them from lucide.dev on 2026-11-13. */
+const ICON_ORBIT = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-orbit\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M20.341 6.484A10 10 0 0 1 10.266 21.85\" /><path d=\"M3.659 17.516A10 10 0 0 1 13.74 2.152\" /><circle cx=\"12\" cy=\"12\" r=\"3\" /><circle cx=\"19\" cy=\"5\" r=\"2\" /><circle cx=\"5\" cy=\"19\" r=\"2\" /></svg>";
+const ICON_TRAM_FRONT = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-tram-front\" aria-hidden=\"true\" focusable=\"false\"><rect width=\"16\" height=\"16\" x=\"4\" y=\"3\" rx=\"2\" /><path d=\"M4 11h16\" /><path d=\"M12 3v8\" /><path d=\"m8 19-2 3\" /><path d=\"m18 22-2-3\" /><path d=\"M8 15h.01\" /><path d=\"M16 15h.01\" /></svg>";
+const ICON_RULER_DIMENSION_LINE = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-ruler-dimension-line\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M10 15v-3\" /><path d=\"M14 15v-3\" /><path d=\"M18 15v-3\" /><path d=\"M2 8V4\" /><path d=\"M22 6H2\" /><path d=\"M22 8V4\" /><path d=\"M6 15v-3\" /><rect x=\"2\" y=\"12\" width=\"20\" height=\"8\" rx=\"2\" /></svg>";
+const ICON_MOUNTAIN = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-mountain\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M9.895 2.553a1 1 0 0 0-1.777-.021l-.061.135-6 17A1 1 0 0 0 3 21h18a1 1 0 0 0 .942-1.336l-5-14a1 1 0 0 0-1.717-.296l-1.208 1.993a1 1 0 0 1-1.752-.067z\" /></svg>";
 const ICON_GRAPH_STAR = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-graph-star icon-inline\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m12.342 9.316 1.764-3.527\"/><path d=\"m12.59 14.545 2.35 3.759\"/><path d=\"m13.982 12.332 4.03.447\"/><path d=\"M5.414 17.586 8.88 14.12\"/><path d=\"M9.025 9.742 5.317 5.505\"/><circle cx=\"11\" cy=\"12\" r=\"3\"/><circle cx=\"15\" cy=\"4\" r=\"2\"/><circle cx=\"16\" cy=\"20\" r=\"2\"/><circle cx=\"20\" cy=\"13\" r=\"2\"/><circle cx=\"4\" cy=\"19\" r=\"2\"/><circle cx=\"4\" cy=\"4\" r=\"2\"/></svg>";
 const ICON_BINOCULARS = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-binoculars icon-inline\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M10 10h4\"/><path d=\"M19 7V4a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v3\"/><path d=\"M20 21a2 2 0 0 0 2-2v-3.851c0-1.39-2-2.962-2-4.829V8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v11a2 2 0 0 0 2 2z\"/><path d=\"M 22 16 L 2 16\"/><path d=\"M4 21a2 2 0 0 1-2-2v-3.851c0-1.39 2-2.962 2-4.829V8a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v11a2 2 0 0 1-2 2z\"/><path d=\"M9 7V4a1 1 0 0 0-1-1H6a1 1 0 0 0-1 1v3\"/></svg>";
 const ICON_CHEVRON_LEFT = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-left\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m15 18-6-6 6-6\"/></svg>";
@@ -4266,6 +4279,7 @@ const T = {
     cmapZoomIn:"Zoom in", cmapZoomOut:"Zoom out", cmapZoomFit:"Fit", cmapZoomFitAria:"Reset the view and fit the whole map", cmapSpin:"Auto-rotate",
     cmapSelDetails:"Details below", cmapSpread:"Spread out", cmapSpreadAria:"Fan out the patents connected to this one so each is easier to see", cmapSpreadBack:"Put back", cmapSpreadBackAria:"Return the fanned-out patents to where they were",
     cmapToolAria:"What dragging does", cmapToolRotate:"Rotate", cmapToolMove:"Move dots",
+    cmapViewAria:"View", cmapViewMap:"Map", cmapViewMetro:"Metro", cmapViewBlueprint:"Blueprint", cmapViewTrail:"Trail map", cmapHintMetro:"Drag to travel through the years. Tap a station to select it. Pinch to zoom, two fingers to slide.", cmapHintMetroMove:"Drag a station to move it, or drag empty space to travel through the years. Tap a station to select it. Pinch to zoom.",
     cmapGrid:"Grid", cmapGridAria:"Drafting grid behind the constellation", cmapDropAria:"When you let go of a dot", cmapDropLabel:"Dropped dots", cmapDropStay:"Stay put", cmapDropSpring:"Spring back", cmapDropReset:"Reset dots", cmapDropResetAria:"Release every pinned dot and let the layout settle again",
     cmapHintMove:"Drag a dot: the dots it is linked to follow, the rest push away. Drag empty space to rotate. Tap a dot to select it. Pinch to zoom, two fingers to slide.",
     cmapHint:"One finger rotates. Tap a dot to select it. Pinch to zoom, two fingers to slide. Switch to Move dots to drag a dot.",
@@ -4482,6 +4496,7 @@ const T = {
     cmapZoomIn:"Zoom avant", cmapZoomOut:"Zoom arrière", cmapZoomFit:"Tout", cmapZoomFitAria:"Rétablir la vue et afficher toute la carte", cmapSpin:"Rotation auto",
     cmapSelDetails:"Détails ci-dessous", cmapSpread:"Écarter", cmapSpreadAria:"Écarter les brevets reliés à celui-ci pour mieux les distinguer", cmapSpreadBack:"Remettre", cmapSpreadBackAria:"Remettre les brevets écartés à leur place",
     cmapToolAria:"Effet du glissement", cmapToolRotate:"Pivoter", cmapToolMove:"Déplacer les points",
+    cmapViewAria:"Vue", cmapViewMap:"Carte", cmapViewMetro:"Métro", cmapViewBlueprint:"Plan technique", cmapViewTrail:"Carte de sentiers", cmapHintMetro:"Glissez pour parcourir les années. Touchez une station pour la choisir. Pincez pour zoomer, deux doigts pour glisser.", cmapHintMetroMove:"Glissez une station pour la déplacer, ou glissez dans le vide pour parcourir les années. Touchez une station pour la choisir. Pincez pour zoomer.",
     cmapGrid:"Grille", cmapGridAria:"Grille de dessin technique derrière la constellation", cmapDropAria:"Quand vous lâchez un point", cmapDropLabel:"Points lâchés", cmapDropStay:"Restent en place", cmapDropSpring:"Reviennent", cmapDropReset:"Réinitialiser", cmapDropResetAria:"Libérer tous les points épinglés et laisser la carte se réorganiser",
     cmapHintMove:"Glissez un point : ceux auxquels il est lié le suivent, les autres s'écartent. Glissez dans le vide pour pivoter. Touchez un point pour le choisir. Pincez pour zoomer, deux doigts pour glisser.",
     cmapHint:"Un doigt pivote. Touchez un point pour le choisir. Pincez pour zoomer, deux doigts pour glisser. Passez à Déplacer les points pour tirer un point.",
@@ -6355,8 +6370,27 @@ function citeApplyGrid(on){ document.documentElement.setAttribute("data-cmgrid",
 citeApplyGrid(citeGridOn());
 function citeLoadDrop(){ try{ return localStorage.getItem(CITE_DROP_KEY)==="spring"?"spring":"stay"; }catch(e){ return "stay"; } }   // default: stay, as on the phone before this control existed
 const CITE_GOOGLE_PATENT_URL = "https://patents.google.com/patent/";
+/* ---- Views: the same data and controls, four looks ----
+   "map" is the original. "blueprint" and "trail" keep the same 3D layout and only repaint it. "metro" has its own flat layout: one line per category,
+   years running left to right (see citeMetroLayout). The choice is remembered like the Grid switch, and #tab=cite&view=metro opens it from a link. */
+const CITE_VIEW_KEY = "pmr-patent-atlas-constellation-view";
+const CITE_VIEWS = ["map","metro","blueprint","trail"];
+function citeLoadView(){ try{ const v=localStorage.getItem(CITE_VIEW_KEY); return CITE_VIEWS.includes(v)?v:"map"; }catch(e){ return "map"; } }
+const CITE_METRO_YEAR_PX = 34;      // metro: world units per year from 1970 on
+const CITE_METRO_OLD_PX = 3;        // metro: world units per year before 1970
+const CITE_METRO_ROW = 13;          // metro: spacing of stations stacked within one line
+const CITE_METRO_GAP = 15;          // metro: minimum sideways gap between two stations in one row
+const CITE_METRO_FROM = 1985;       // metro: a desktop opens on the years from here on; a phone opens on the newest and you drag back in time
+/* The skins' own palettes (fixed on purpose: each is a different material, so they do not follow the theme tokens). */
+const CITE_VIEW_PAL = {
+  metro:    { ink:"#16181c", soft:"#5d6068", surface:"#f4f1ea", link:"#e0002a", font:'"Helvetica Neue",Helvetica,Arial,sans-serif', fw:"700 ", fs:12 },
+  blueprint:{ ink:"#e8f3ff", soft:"#9fc2e8", surface:"#0c3b73", link:"#ffd23f", font:'ui-monospace,SFMono-Regular,Menlo,Consolas,monospace', fw:"600 ", fs:12 },
+  trail:    { ink:"#3a2c1a", soft:"#7a6647", surface:"#efe6cf", link:"#b3261e", font:'Georgia,"Iowan Old Style","Palatino Linotype",serif', fw:"italic 600 ", fs:12.5 }
+};
+const CITE_LANE_SHORT = { en:{susp:"Suspension",fork:"Forks",drive:"Drivetrain",wheel:"Wheels",comp:"Components",emtb:"E-MTB",frame:"Frame",transport:"Transport",tech:"Tech"},
+                          fr:{susp:"Suspension",fork:"Fourches",drive:"Transmission",wheel:"Roues",comp:"Composants",emtb:"VTTAE",frame:"Cadre",transport:"Transport",tech:"Tech"} };
 
-const CITE = { built:false, N:[], X:[], E:[], EX:[], top:[], mode:"web", tool:"move", drop:citeLoadDrop(), showExt:false, cats:null, sel:null, hover:null, q:"",
+const CITE = { built:false, N:[], X:[], E:[], EX:[], top:[], mode:"web", view:citeLoadView(), lanes:[], tool:"move", drop:citeLoadDrop(), showExt:false, cats:null, sel:null, hover:null, q:"",
   k:1, tx:0, ty:0, alpha:0, laidOut:false, W:0, H:0, raf:0, t0:0, C:{}, drag:{node:null,pan:false,moved:false,down:false,px:0,py:0,depth:0,pull:false}, pts:new Map(), pinch:0, ro:null,
   yaw:CITE_START_YAW, pitch:CITE_START_PITCH, cam:600, ox:0, zmin:0, zmax:1, spin:!window.matchMedia("(prefers-reduced-motion: reduce)").matches };
 
@@ -6384,8 +6418,9 @@ function citeBuild(){
   CITE.cats=new Set(Object.keys(CATS));
   CITE.built=true;
 }
-const citeNodes = () => CITE.showExt ? CITE.N.concat(CITE.X) : CITE.N;
-const citeLinks = () => CITE.showExt ? CITE.E.concat(CITE.EX) : CITE.E;
+const citeExt = () => CITE.showExt && CITE.view!=="metro";   // patents without a card are not drawn in the metro
+const citeNodes = () => citeExt() ? CITE.N.concat(CITE.X) : CITE.N;
+const citeLinks = () => citeExt() ? CITE.E.concat(CITE.EX) : CITE.E;
 
 /* Canvas colours come from the theme tokens, re-read whenever the theme changes. */
 function citeTheme(){
@@ -6396,8 +6431,23 @@ function citeTheme(){
 
 /* ---- Layout: a small force simulation in 3D (repel, links, gravity) ---- */
 function citeYearX(y){ return y<CITE_YEAR_BREAK ? (y-CITE_YEAR_BREAK)*CITE_YEAR_OLD_PX : (y-CITE_YEAR_BREAK)*CITE_YEAR_PX; }
-function citeUnpinAll(){ for(const n of CITE.N.concat(CITE.X)) n.pinned=false; CITE.spread=null; }
+function citeUnpinAll(){ for(const n of CITE.N.concat(CITE.X)){ n.pinned=false; if(CITE.view==="metro"&&n.hx!==undefined){ n.x=n.hx; n.y_=n.hy; n.z=0; } } CITE.spread=null; }   // in the metro a released dot goes back to its station
+/* Metro layout: one horizontal line per category (in CATS order), x = year filed, stations stacked in rows where years crowd. No force simulation. */
+function citeMetroLayout(){
+  const X=y=>y<1970?(y-1970)*CITE_METRO_OLD_PX:(y-1970)*CITE_METRO_YEAR_PX, seq=[0,1,-1,2,-2,3,-3,4,-4,5,-5,6,-6,7,-7];
+  let yy=0; CITE.lanes=[];
+  for(const c of Object.keys(CATS)){
+    const ids=CITE.N.filter(n=>n.cat===c).sort((a,b)=>a.y-b.y||b.cin-a.cin||a.i-b.i); if(!ids.length) continue;
+    const rows={};
+    ids.forEach(n=>{ const px=X(n.y)+((n.i*37)%17-8)*0.9; n.hx=px; n.row=7; for(const r of seq){ if(rows[r]===undefined||px-rows[r]>=CITE_METRO_GAP){ rows[r]=px; n.row=r; break; } } });
+    const rmax=Math.max(...ids.map(n=>Math.abs(n.row)));
+    yy+=rmax*CITE_METRO_ROW+34; const cy=yy; yy+=rmax*CITE_METRO_ROW+34;
+    ids.forEach(n=>{ n.hx=Math.round(n.hx); n.hy=Math.round(cy+n.row*CITE_METRO_ROW); n.x=n.hx; n.y_=n.hy; n.z=0; n.vx=n.vy=n.vz=0; });
+    CITE.lanes.push({cat:c,cy,ids});
+  }
+}
 function citeSeed(){ citeUnpinAll();
+  if(CITE.view==="metro"){ citeMetroLayout(); return; }
   const ns=citeNodes(), N=ns.length||1;
   if(CITE.mode==="year"){ let lo=1e9,hi=-1e9; ns.forEach(n=>{ const x=citeYearX(n.y); lo=Math.min(lo,x); hi=Math.max(hi,x); }); CITE.ox=(lo+hi)/2; }
   ns.forEach((n,i)=>{
@@ -6409,6 +6459,7 @@ function citeSeed(){ citeUnpinAll();
 /* How many links hold a dot, for sharing out link force. An outside patent has no citation counts of its own, only the cards it touches (n.c); counting it as 1 made a dot with many links overshoot and fly off to infinity when outside patents were shown, which blanked the map. */
 const citeDeg = n => (n.cin||0)+(n.cout||0)+(n.kind=="ext"&&n.c?n.c.length:0)+1;
 function citeTick(){
+  if(CITE.view==="metro"){ CITE.alpha=0; return; }          // the metro is laid out by rule, not by force
   const ns=citeNodes(), ls=citeLinks(), a=CITE.alpha, yearMode=CITE.mode==="year";
   /* The viewing direction in cloud coordinates. A dot being dragged shoves the others sideways in the picture only: pushed along the view axis the neighbour would just slip behind it and nothing visibly moved, as it never does on the flat map. */
   const cyw=Math.cos(CITE.yaw), syw=Math.sin(CITE.yaw), cpw=Math.cos(CITE.pitch), spw=Math.sin(CITE.pitch), vx=-cpw*syw, vy=spw, vz=cpw*cyw;
@@ -6446,7 +6497,7 @@ function citeTick(){
 }
 function citeSyncReset(){ const b=document.getElementById("cmDropReset"); if(b) b.hidden=!CITE.N.concat(CITE.X).some(n=>n.pinned); citeSelChip(); }   // "Reset dots" shows only while something is pinned
 function citeCenter(){                                    // put the middle of the cloud's bounding box on the origin, so it turns about its own middle
-  const ns=citeNodes(); if(!ns.length) return;
+  const ns=citeNodes(); if(!ns.length||CITE.view==="metro") return;
   const lo=[1e9,1e9,1e9], hi=[-1e9,-1e9,-1e9];
   ns.forEach(n=>{ [n.x,n.y_,n.z].forEach((v,i)=>{ if(v<lo[i]) lo[i]=v; if(v>hi[i]) hi[i]=v; }); });
   const cx=CITE.mode==="year"?0:(lo[0]+hi[0])/2, cy=(lo[1]+hi[1])/2, cz=(lo[2]+hi[2])/2;
@@ -6464,7 +6515,7 @@ function citeRun(){
   const step=ts=>{
     CITE.raf=0; if(activeTab!=="cite") return;
     const dt=CITE.t0?Math.min(0.05,(ts-CITE.t0)/1000):0; CITE.t0=ts;
-    const spinning=CITE.spin && !still && CITE.mode==="web" && !CITE.drag.down;
+    const spinning=CITE.spin && !still && CITE.mode==="web" && CITE.view!=="metro" && !CITE.drag.down;
     if(spinning) CITE.yaw+=CITE_SPIN_RATE*dt;
     if(CITE.alpha>0.02 && !still) citeTick();
     citeDraw();
@@ -6496,13 +6547,19 @@ function citeProject(){
 }
 const citeNear = n => CITE.zmax>CITE.zmin ? (CITE.zmax-n.sz)/(CITE.zmax-CITE.zmin) : 1;   // 1 = nearest, 0 = farthest
 const citeRScale = () => Math.min(1.6,Math.max(.7,CITE.k));   // dots grow a little with zoom, not linearly
-const citeRad = n => n.r*citeRScale()*n.ss;
+const citeRad = n => CITE.view==="metro" ? (2.3+0.85*Math.sqrt(n.cin||0))*Math.min(1.7,Math.max(.9,Math.pow(CITE.k,.6)*1.5)) : n.r*citeRScale()*n.ss;   // the metro's stations are small: a station is not sized in world units
 
 function citeFit(reset){
   const ns=citeNodes(), W=CITE.W, H=CITE.H; if(!ns.length||!W) return;
-  if(reset){ CITE.yaw=CITE.mode==="year"?CITE_YEAR_YAW:CITE_START_YAW; CITE.pitch=CITE.mode==="year"?CITE_YEAR_PITCH:CITE_START_PITCH; }
+  if(reset){ const flat=CITE.view==="metro"; CITE.yaw=flat?0:CITE.mode==="year"?CITE_YEAR_YAW:CITE_START_YAW; CITE.pitch=flat?0:CITE.mode==="year"?CITE_YEAR_PITCH:CITE_START_PITCH; }
   const rad=ns.map(n=>Math.sqrt(n.x*n.x+n.y_*n.y_+n.z*n.z)+n.r).sort((a,b)=>a-b), R=rad[rad.length-1];
   CITE.cam=Math.max(R*CITE_CAM_FACTOR,300);
+  if(CITE.view==="metro"){                                // flat: all years on a desktop from CITE_METRO_FROM; on a phone the newest years at a readable size
+    let x1=-1e9,y0=1e9,y1=-1e9; for(const n of ns){ x1=Math.max(x1,n.x); y0=Math.min(y0,n.y_); y1=Math.max(y1,n.y_); }
+    const from=(CITE_METRO_FROM-1970)*CITE_METRO_YEAR_PX, kh=(H-60)/(y1-y0+60);
+    const k=W<620?Math.min(.55,kh):Math.min(kh,(W-120)/(x1+30-from));
+    CITE.k=k; CITE.tx=W-(x1+22)*k; CITE.ty=40-(y0-24)*k; return;
+  }
   if(CITE.mode==="web"){                                  // fit a sphere holding most dots, so the map stays on screen as it turns
     const r95=rad[Math.floor(rad.length*CITE_FIT_QUANTILE)], near=CITE.cam/(CITE.cam-r95);
     CITE.k=Math.min((Math.min(W,H)/2-28)/(r95*near),2.2); CITE.tx=W/2; CITE.ty=H/2; return;
@@ -6514,7 +6571,7 @@ function citeFit(reset){
   CITE.k=k; CITE.tx=W/2-k*(x0+x1)/2; CITE.ty=H/2-k*(y0+y1)/2-(yr?8:0);
 }
 function citeZoomAt(px,py,f){
-  const k=Math.max(CITE_ZOOM_MIN,Math.min(CITE_ZOOM_MAX,CITE.k*f)); f=k/CITE.k;
+  const k=Math.max(CITE.view==="metro"?.12:CITE_ZOOM_MIN,Math.min(CITE_ZOOM_MAX,CITE.k*f)); f=k/CITE.k;
   CITE.tx=px-(px-CITE.tx)*f; CITE.ty=py-(py-CITE.ty)*f; CITE.k=k; citeDraw();
 }
 function citeStopSpin(){ if(!CITE.spin) return; CITE.spin=false; const b=document.getElementById("cmSpin"); if(b) b.setAttribute("aria-pressed","false"); }
@@ -6534,11 +6591,12 @@ function citeNeighbors(n){
 /* ---- Drawing ---- */
 function citeDraw(){
   const cv=document.getElementById("cmCanvas"); if(!cv||!CITE.W) return;
-  const ctx=cv.getContext("2d"), W=CITE.W, H=CITE.H, C=CITE.C, dpr=window.devicePixelRatio||1;
+  const view=CITE.view, V=CITE_VIEW_PAL[view]||null, ctx=cv.getContext("2d"), W=CITE.W, H=CITE.H, C=V?Object.assign({},CITE.C,V):CITE.C, dpr=window.devicePixelRatio||1;
   ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,W,H);           // transparent: the stage's CSS gradient + grid show through
   citeProject();
   const ns=citeNodes(), ls=citeLinks(), sel=CITE.sel;
-  if(CITE.mode==="year"){                                // a year ruler along the bottom of the cloud, turning with it
+  if(view==="metro") citeDrawMetroBack(ctx,C,W,H);
+  if(CITE.mode==="year"&&view!=="metro"){                                // a year ruler along the bottom of the cloud, turning with it
     let yb=-1e9; for(const n of ns) yb=Math.max(yb,n.y_+n.r); yb+=14;
     ctx.font=`12px ${C.font}`; ctx.textAlign="center"; ctx.textBaseline="top"; ctx.lineWidth=1; ctx.strokeStyle=C.grid; ctx.fillStyle=C.soft;
     const a=citeProj(citeYearX(1880)-CITE.ox,yb,0), b=citeProj(citeYearX(2030)-CITE.ox,yb,0);
@@ -6555,8 +6613,9 @@ function citeDraw(){
   const lit=n=>sel?near.has(n):citeMatches(n);
   const filtering=sel||CITE.q||CITE.cats.size<Object.keys(CATS).length;
   const fade=n=>CITE_DEPTH_FADE+(1-CITE_DEPTH_FADE)*citeNear(n);   // far dots and lines are fainter
+  if(view==="trail") citeDrawTerrain(ctx,ns,filtering?.55:1);
   ctx.lineWidth=1; ctx.strokeStyle=C.ink;
-  for(const l of ls){                                    // resting links
+  for(const l of (view==="metro"?[]:ls)){                // resting links (the metro draws only the selected dot's links: its lines already show the structure)
     if(sel && (l.s===sel||l.d===sel)) continue;
     const on=!filtering||(!sel&&lit(l.s)&&lit(l.d));
     ctx.globalAlpha=(on?0.15:0.04)*(fade(l.s)+fade(l.d))/2; ctx.setLineDash(l.fam?[4,4]:[]);
@@ -6567,8 +6626,10 @@ function citeDraw(){
     if(l.s!==sel && l.d!==sel) continue;
     const x1=l.s.sx, y1=l.s.sy, x2=l.d.sx, y2=l.d.sy, ang=Math.atan2(y2-y1,x2-x1), rr=citeRad(l.d)+2;
     const ex=x2-Math.cos(ang)*rr, ey=y2-Math.sin(ang)*rr;
-    ctx.strokeStyle=C.ink; ctx.fillStyle=C.ink; ctx.lineWidth=1.4; ctx.setLineDash(l.fam?[5,4]:[]);
-    ctx.beginPath(); ctx.moveTo(x1,y1); ctx.lineTo(ex,ey); ctx.stroke(); ctx.setLineDash([]);
+    const lc=V?V.link:C.ink; ctx.strokeStyle=lc; ctx.fillStyle=lc; ctx.lineWidth=view==="metro"?2.4:view==="trail"?2:1.4; ctx.setLineDash(l.fam?[5,4]:[]);
+    ctx.beginPath(); ctx.moveTo(x1,y1);
+    if(view==="metro"||view==="trail"){ const f=view==="metro"?.18:.12; ctx.quadraticCurveTo((x1+ex)/2-(ey-y1)*f,(y1+ey)/2+(ex-x1)*f,ex,ey); } else ctx.lineTo(ex,ey);   // lines of the metro and the trail map bow a little
+    ctx.stroke(); ctx.setLineDash([]);
     ctx.beginPath(); ctx.moveTo(ex,ey); ctx.lineTo(ex-Math.cos(ang-.4)*8,ey-Math.sin(ang-.4)*8); ctx.lineTo(ex-Math.cos(ang+.4)*8,ey-Math.sin(ang+.4)*8); ctx.closePath(); ctx.fill();
   }
   ctx.setLineDash([]);
@@ -6576,10 +6637,8 @@ function citeDraw(){
   for(const n of order){
     const rr=citeRad(n);
     ctx.globalAlpha=lit(n)?fade(n):0.16;
-    ctx.beginPath(); ctx.arc(n.sx,n.sy,rr,0,6.2832);
-    if(n.kind==="ext"){ ctx.fillStyle=C.surface; ctx.fill(); ctx.lineWidth=2; ctx.strokeStyle=C.soft; ctx.stroke(); }
-    else { ctx.fillStyle=CAT_COLORS[n.cat]||C.soft; ctx.fill(); ctx.lineWidth=1.5; ctx.strokeStyle=C.surface; ctx.stroke(); }
-    if(n===sel||n===CITE.hover){ ctx.globalAlpha=1; ctx.lineWidth=2.5; ctx.strokeStyle=C.ink; ctx.beginPath(); ctx.arc(n.sx,n.sy,rr+3,0,6.2832); ctx.stroke(); }
+    citeDrawDot(ctx,n,rr,C,view);
+    if(n===sel||n===CITE.hover){ ctx.globalAlpha=1; citeDrawMark(ctx,n,rr,C,view,n===sel); }
   }
   ctx.globalAlpha=1;
   let want, budget=Infinity;
@@ -6596,7 +6655,7 @@ function citeDraw(){
   if(!spreadOn) want=want.filter(n=>n===sel||n===CITE.hover||citeNear(n)>CITE_LABEL_MIN_NEAR);   // no labels on the far side of the cloud (the fanned-out dots all sit flat to the screen)
   if(CITE.hover && !want.includes(CITE.hover)) want=[CITE.hover].concat(want);
   if(!spreadOn) want.sort((a,b)=>(a===sel?-1:b===sel?1:a.sz-b.sz));    // the selected dot first, then nearest first, so near labels win overlaps
-  ctx.font=`600 12.5px ${C.font}`; ctx.textBaseline="middle"; ctx.textAlign="left";
+  ctx.font=V?`${V.fw}${V.fs}px ${C.font}`:`600 12.5px ${C.font}`; ctx.textBaseline="middle"; ctx.textAlign="left";
   const boxes=[];
   for(const n of want){
     let s=citeLabel(n), tw=ctx.measureText(s).width; const rr=citeRad(n); let x=n.sx+rr+5, y=n.sy;
@@ -6622,7 +6681,84 @@ function citeDraw(){
     ctx.lineWidth=3.5; ctx.strokeStyle=C.surface; ctx.lineJoin="round"; ctx.strokeText(s,x,y);
     ctx.fillStyle=C.ink; ctx.fillText(s,x,y);
   }
+  if(view==="metro") citeDrawMetroBadges(ctx,C,H);
 }
+/* ---- Views: the pieces citeDraw adds to the original map ---- */
+function citeDrawDot(ctx,n,rr,C,view){
+  const x=n.sx, y=n.sy, col=CAT_COLORS[n.cat]||C.soft, hub=(n.cin||0)>=(view==="trail"?30:10);
+  if(n.kind==="ext"){ ctx.beginPath(); ctx.arc(x,y,rr,0,6.2832); ctx.fillStyle=C.surface; ctx.fill(); ctx.lineWidth=2; ctx.strokeStyle=C.soft; ctx.stroke(); return; }
+  if(view==="metro"){                                    // a station: white disc, ring in its line's colour; the most-cited are interchanges (black ring)
+    ctx.beginPath(); ctx.arc(x,y,rr,0,6.2832); ctx.fillStyle="#fff"; ctx.fill(); ctx.lineWidth=hub?Math.max(2.4,rr*.32):Math.max(1.4,rr*.45); ctx.strokeStyle=hub?C.ink:col; ctx.stroke();
+    if(hub){ ctx.beginPath(); ctx.arc(x,y,rr*.5,0,6.2832); ctx.fillStyle=col; ctx.fill(); }
+  } else if(view==="blueprint"){                        // a pale disc inked in white; hubs carry crosshair ticks
+    ctx.beginPath(); ctx.arc(x,y,rr,0,6.2832); const a=ctx.globalAlpha; ctx.globalAlpha=a*.88; ctx.fillStyle=`color-mix(in srgb, ${col} 62%, white)`; ctx.fill(); ctx.globalAlpha=a;
+    ctx.lineWidth=1.2; ctx.strokeStyle=C.ink; ctx.stroke();
+    if(hub){ ctx.lineWidth=.9; ctx.beginPath(); ctx.moveTo(x-rr-5,y); ctx.lineTo(x+rr+5,y); ctx.moveTo(x,y-rr-5); ctx.lineTo(x,y+rr+5); ctx.stroke(); }
+  } else if(view==="trail"){                            // a summit (triangle) for the most-cited, a trailhead marker for the rest
+    if(hub){ const h=rr*.7; ctx.beginPath(); ctx.moveTo(x,y-h*1.25); ctx.lineTo(x+h*1.2,y+h*.9); ctx.lineTo(x-h*1.2,y+h*.9); ctx.closePath(); ctx.fillStyle=col; ctx.fill(); ctx.lineWidth=1.4; ctx.strokeStyle=C.ink; ctx.stroke(); }
+    else { ctx.beginPath(); ctx.arc(x,y,rr,0,6.2832); ctx.fillStyle="#fbf5e4"; ctx.fill(); ctx.lineWidth=Math.max(1.6,rr*.45); ctx.strokeStyle=col; ctx.stroke(); }
+  } else { ctx.beginPath(); ctx.arc(x,y,rr,0,6.2832); ctx.fillStyle=col; ctx.fill(); ctx.lineWidth=1.5; ctx.strokeStyle=C.surface; ctx.stroke(); }
+}
+function citeDrawMark(ctx,n,rr,C,view,isSel){            // the ring around the chosen (or hovered) dot
+  const x=n.sx, y=n.sy;
+  if(view==="blueprint"){ ctx.strokeStyle=CITE_VIEW_PAL.blueprint.link; ctx.lineWidth=1.4; ctx.setLineDash([4,3]); ctx.beginPath(); ctx.arc(x,y,rr+6,0,6.2832); ctx.stroke(); ctx.setLineDash([]);
+    if(isSel){ const b=rr+12, l=7; ctx.beginPath(); for(const [a,c] of [[-1,-1],[1,-1],[1,1],[-1,1]]){ ctx.moveTo(x+a*b,y+c*(b-l)); ctx.lineTo(x+a*b,y+c*b); ctx.lineTo(x+a*(b-l),y+c*b); } ctx.stroke(); } return; }
+  if(view==="trail"){ ctx.strokeStyle=CITE_VIEW_PAL.trail.link; ctx.lineWidth=2.4; ctx.beginPath(); ctx.arc(x,y,rr+3,0,6.2832); ctx.stroke();
+    if(isSel){ ctx.strokeStyle="rgba(179,38,30,.35)"; ctx.lineWidth=5; ctx.beginPath(); ctx.arc(x,y,rr+8,0,6.2832); ctx.stroke(); } return; }
+  ctx.lineWidth=2.5; ctx.strokeStyle=C.ink; ctx.beginPath(); ctx.arc(x,y,rr+3,0,6.2832); ctx.stroke();
+}
+/* Trail map terrain: a soft tinted hill and a few contour rings round every well-cited dot. Cheap, and it turns and moves with the dots. */
+function citeDrawTerrain(ctx,ns,dim){
+  const sc=citeRScale();
+  ctx.lineJoin="round";
+  for(const n of ns){
+    if(n.kind!=="card"||n.cin<5) continue;
+    const base=n.r*sc*n.ss, R=base*(1.9+.05*n.cin**.5), fade=(CITE_DEPTH_FADE+(1-CITE_DEPTH_FADE)*citeNear(n))*dim;
+    if(R<6||n.sx<-R||n.sx>CITE.W+R||n.sy<-R||n.sy>CITE.H+R) continue;
+    const g=ctx.createRadialGradient(n.sx,n.sy,0,n.sx,n.sy,R); g.addColorStop(0,"rgba(176,132,84,.38)"); g.addColorStop(.5,"rgba(196,170,104,.22)"); g.addColorStop(1,"rgba(190,205,130,0)");
+    ctx.globalAlpha=fade; ctx.fillStyle=g; ctx.beginPath(); ctx.arc(n.sx,n.sy,R,0,6.2832); ctx.fill();
+    const rings=Math.min(4,Math.floor(Math.sqrt(n.cin)/1.8));
+    for(let j=0;j<rings;j++){ ctx.strokeStyle=j%3===2?"rgba(120,84,40,.55)":"rgba(140,104,60,.32)"; ctx.lineWidth=j%3===2?1.3:.8; ctx.globalAlpha=fade; ctx.beginPath(); ctx.arc(n.sx,n.sy,base*(1.25+.4*j),0,6.2832); ctx.stroke(); }
+  }
+  ctx.globalAlpha=1;
+}
+/* Metro: decade bands and year labels behind, one line per category through its stations (octilinear jogs), badges pinned at the left edge. */
+const citeMetroX = y => y<1970?(y-1970)*CITE_METRO_OLD_PX:(y-1970)*CITE_METRO_YEAR_PX;
+function citeDrawMetroBack(ctx,C,W,H){
+  const k=CITE.k, tx=CITE.tx, step=k<.35?20:10; let lastX=-1e9;
+  ctx.font=`700 11px ${C.font}`; ctx.textAlign="center"; ctx.textBaseline="top";
+  for(let y=1890;y<=2030;y+=step){
+    const x0=citeMetroX(y)*k+tx, x1=citeMetroX(y+step)*k+tx; if(x1<0||x0>W) continue;
+    if(((y-1890)/step)%2===0){ ctx.fillStyle="rgba(0,0,0,.035)"; ctx.fillRect(x0,0,x1-x0,H); }
+    const lx=x0+(x1-x0)/2; if(lx>lastX+34){ ctx.fillStyle="rgba(0,0,0,.45)"; ctx.fillText(String(y),lx,6); lastX=lx; }
+  }
+  const sel=CITE.sel, filtering=sel||CITE.q||CITE.cats.size<Object.keys(CATS).length;
+  ctx.lineCap="round"; ctx.lineJoin="round";
+  for(const L of CITE.lanes){
+    const on=CITE.cats.has(L.cat); ctx.globalAlpha=on?(sel||CITE.q?.5:1):.12; ctx.strokeStyle=CAT_COLORS[L.cat]; ctx.lineWidth=Math.max(3,Math.min(5.5,6.5*Math.pow(k,.6)));
+    ctx.beginPath(); let px=0,py=0,first=true;
+    for(const n of L.ids){ if(n.pinned||n.held) continue;
+      const x=n.sx, y=n.sy;
+      if(first){ ctx.moveTo(x,y); first=false; }
+      else { const dx=x-px, dy=y-py, ad=Math.abs(dy);
+        if(ad<.5) ctx.lineTo(x,y); else if(Math.abs(dx)>=ad){ ctx.lineTo(x-Math.sign(dx)*ad,py); ctx.lineTo(x,y); } else { ctx.lineTo(px,y-Math.sign(dy)*Math.abs(dx)); ctx.lineTo(x,y); } }
+      px=x; py=y; }
+    ctx.stroke();
+  }
+  ctx.globalAlpha=1;
+}
+function citeDrawMetroBadges(ctx,C,H){
+  ctx.textAlign="left"; ctx.textBaseline="middle"; ctx.font=`800 10px ${C.font}`;
+  const names=CITE_LANE_SHORT[state.lang]||CITE_LANE_SHORT.en;
+  for(const L of CITE.lanes){
+    const y=L.cy*CITE.k+CITE.ty; if(y<22||y>H-6) continue;
+    const t0=(names[L.cat]||catLabel(L.cat)).toUpperCase(), w=ctx.measureText(t0).width+12;
+    ctx.globalAlpha=CITE.cats.has(L.cat)?1:.3; ctx.fillStyle=CAT_COLORS[L.cat]; ctx.beginPath(); if(ctx.roundRect) ctx.roundRect(6,y-9,w,18,5); else ctx.rect(6,y-9,w,18); ctx.fill();
+    ctx.fillStyle="#fff"; ctx.fillText(t0,12,y+.5);
+  }
+  ctx.globalAlpha=1;
+}
+
 
 /* ---- Detail panel ---- */
 const citeDot = n => n.kind==="ext" ? '<span class="cm-dot ext"></span>' : `<span class="cm-dot" style="background:${CAT_COLORS[n.cat]}"></span>`;
@@ -6721,6 +6857,25 @@ function citeSpread(){
   citeSpreadTween(items,{k:CITE.k,tx:CITE.tx,ty:CITE.ty},v1,()=>citeSyncReset());
 }
 /* The details panel sits under the map, so a small chip over the map names the selection and jumps to it. */
+const citeHintKey = () => CITE.view==="metro" ? (CITE.tool==="move"?"cmapHintMetroMove":"cmapHintMetro") : (CITE.tool==="move"?"cmapHintMove":"cmapHint");
+/* Which controls make sense in this view: the metro has its own layout (no web/year, no spin, no outside patents), and only Map and Blueprint carry the grid. */
+function citeApplyView(){
+  const st=document.getElementById("cmStage"); if(!st) return;
+  const v=CITE.view; st.dataset.view=v;
+  document.querySelectorAll("[data-cm-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.cmView===v)));
+  const hide=(id,h)=>{ const e=document.getElementById(id); if(e) e.hidden=h; };
+  hide("cmLayout",v==="metro"); hide("cmExt",v==="metro"); hide("cmSpin",v==="metro"||CITE.mode!=="web");
+  hide("cmGrid",v==="metro"||v==="trail");
+  const h=document.getElementById("cmHint"); if(h) h.textContent=t(citeHintKey());
+}
+function citeSetView(v){
+  if(!CITE_VIEWS.includes(v)||CITE.view===v) return;
+  const flat=CITE.view==="metro"||v==="metro"; CITE.view=v;
+  try{ localStorage.setItem(CITE_VIEW_KEY,v); }catch(e){ /* storage blocked -- the choice still holds for this visit */ }
+  if(flat){ if(v==="metro"&&CITE.sel&&CITE.sel.kind==="ext") CITE.sel=null; CITE.spread=null; CITE.laidOut=false; renderCite(); }
+  else { citeApplyView(); citeDraw(); }
+  syncHash();
+}
 function citeSelChip(){
   const c=document.getElementById("cmSel"); if(!c) return;
   const n=CITE.sel; c.hidden=!n;
@@ -6746,10 +6901,11 @@ function renderCite(){
     <ul class="cm-stats"><li><b>${N.length}</b>${t("cmapStatCards")}</li><li><b>${E.length}</b>${t("cmapStatLinks")}</li><li><b>${t("cmapStatReadN",M.fetched,M.numbers)}</b>${t("cmapStatRead")}</li></ul>
     <div class="cm-controls">
       <input type="search" class="cm-q" id="cmQ" value="${citeEsc(CITE.q)}" placeholder="${citeEsc(t("cmapSearchPh"))}" aria-label="${citeEsc(t("cmapSearchAria"))}">
-      <div class="cm-seg" role="group" aria-label="${citeEsc(t("cmapLayoutAria"))}">
+      <div class="cm-seg" id="cmLayout" role="group" aria-label="${citeEsc(t("cmapLayoutAria"))}">
         <button type="button" data-cm-mode="web" aria-pressed="${CITE.mode==="web"}">${t("cmapModeWeb")}</button>
         <button type="button" data-cm-mode="year" aria-pressed="${CITE.mode==="year"}">${t("cmapModeYear")}</button>
       </div>
+      <div class="cm-seg cm-views" role="group" aria-label="${citeEsc(t("cmapViewAria"))}">${[["map",ICON_ORBIT,"cmapViewMap"],["metro",ICON_TRAM_FRONT,"cmapViewMetro"],["blueprint",ICON_RULER_DIMENSION_LINE,"cmapViewBlueprint"],["trail",ICON_MOUNTAIN,"cmapViewTrail"]].map(([v,ic,k])=>`<button type="button" data-cm-view="${v}" aria-pressed="${CITE.view===v}" aria-label="${citeEsc(t(k))}" title="${citeEsc(t(k))}">${ic}</button>`).join("")}</div>
       <button type="button" class="cm-lucite" id="cmGrid" role="switch" aria-checked="${citeGridNow()}" aria-label="${citeEsc(t("cmapGridAria"))}"><span class="cm-lucite-track" aria-hidden="true"><span class="cm-lucite-thumb"></span></span>${t("cmapGrid")}</button>
       <div class="cm-seg" role="group" aria-label="${citeEsc(t("cmapDropAria"))}" title="${citeEsc(t("cmapDropLabel"))}">
         <button type="button" data-cm-drop="stay" aria-pressed="${CITE.drop==="stay"}">${t("cmapDropStay")}</button>
@@ -6762,7 +6918,7 @@ function renderCite(){
     <div class="cm-legend" role="group" aria-label="${citeEsc(t("cmapLegendAria"))}">${legend}</div>
     <div class="cm-key"><span><i></i> ${t("cmapKeyExact")}</span><span><i class="dash"></i> ${t("cmapKeyFamily")}</span><span><span class="cm-dot ext"></span> ${t("cmapNotInAtlas")}</span></div>
     <div class="cm-main">
-      <div class="cm-stage" id="cmStage">
+      <div class="cm-stage" id="cmStage" data-view="${CITE.view}">
         <canvas id="cmCanvas" role="img" aria-label="${citeEsc(t("cmapCanvasAria"))}"></canvas>
         <div class="cm-zoom"><button type="button" id="cmZin" aria-label="${citeEsc(t("cmapZoomIn"))}">+</button><button type="button" id="cmZout" aria-label="${citeEsc(t("cmapZoomOut"))}">−</button><button type="button" id="cmZfit" class="fit" aria-label="${citeEsc(t("cmapZoomFitAria"))}">${t("cmapZoomFit")}</button></div>
         <div class="cm-seg cm-tool" role="group" aria-label="${citeEsc(t("cmapToolAria"))}">
@@ -6770,7 +6926,7 @@ function renderCite(){
           <button type="button" data-cm-tool="move" aria-pressed="${CITE.tool==="move"}">${t("cmapToolMove")}</button>
         </div>
         <div class="cm-sel" id="cmSel" hidden></div>
-        <div class="cm-hint" id="cmHint"${CITE.sel?" hidden":""}>${t(CITE.tool==="move"?"cmapHintMove":"cmapHint")}</div>
+        <div class="cm-hint" id="cmHint"${CITE.sel?" hidden":""}>${t(citeHintKey())}</div>
         <div class="cm-tip" id="cmTip" hidden></div>
       </div>
       <aside class="cm-panel" id="cmPanel" aria-live="polite">${citePanelHTML()}</aside>
@@ -6816,6 +6972,7 @@ function renderCite(){
     drag.ox=drag.node&&e.pointerType==="touch"?drag.node.sx-x:0; drag.oy=drag.node&&e.pointerType==="touch"?drag.node.sy-y:0;   // a finger hides the dot: keep it where it was under the finger instead of snapping it to the fingertip
     drag.pan=e.shiftKey||e.button===1||e.button===2; drag.moved=false; drag.px=x; drag.py=y; cv.style.cursor="grabbing";
     drag.pull=CITE.tool==="move" && !!drag.node && !drag.pan;           // Move mode: a drag that starts on a dot pulls that dot
+    if(CITE.view==="metro"&&!drag.pull) drag.pan=true;                  // the metro is flat: dragging empty space slides it along the years instead of turning it
     if(drag.pull) drag.depth=drag.node.sz;
   };
   cv.onpointermove=e=>{
@@ -6830,7 +6987,7 @@ function renderCite(){
         if(drag.pan){ CITE.tx+=dx; CITE.ty+=dy; }
         else if(drag.pull){
           const n=drag.node, w=citeUnproj(x+(drag.ox||0),y+(drag.oy||0),drag.depth);
-          if(CITE.mode!=="year") n.x=w[0]; n.y_=w[1]; n.z=w[2]; n.held=true;
+          if(CITE.mode!=="year"||CITE.view==="metro") n.x=w[0]; n.y_=w[1]; n.z=CITE.view==="metro"?0:w[2]; n.held=true;
           if(CITE.alpha<CITE_MOVE_REHEAT) CITE.alpha=CITE_MOVE_REHEAT; citeRun();
         }
         else { CITE.yaw+=dx*CITE_ROT_SPEED; CITE.pitch=Math.max(-1.5,Math.min(1.5,CITE.pitch+dy*CITE_ROT_SPEED)); }
@@ -6841,7 +6998,7 @@ function renderCite(){
     const h=hit(x,y); if(h!==CITE.hover){ CITE.hover=h; cv.style.cursor=h?(CITE.tool==="move"?"grab":"pointer"):"grab"; showTip(h,x,y); citeDraw(); } else if(h) showTip(h,x,y);
   };
   const end=e=>{ const had=pts.size; pts.delete(e.pointerId); CITE.pinch=0; CITE.pmx=null;
-    if(had===1){ if(!drag.moved) citeSelect(drag.node); if(drag.node){ if(drag.pull&&drag.moved&&CITE.drop==="stay") drag.node.pinned=true; drag.node.held=false; citeSyncReset(); } drag.node=null; drag.pan=false; drag.pull=false; cv.style.cursor="grab"; }
+    if(had===1){ if(!drag.moved) citeSelect(drag.node); if(drag.node){ if(drag.pull&&drag.moved&&CITE.drop==="stay") drag.node.pinned=true; if(drag.pull&&drag.moved&&CITE.drop==="spring"&&CITE.view==="metro"&&drag.node.hx!==undefined){ drag.node.x=drag.node.hx; drag.node.y_=drag.node.hy; } drag.node.held=false; citeSyncReset(); citeDraw(); } drag.node=null; drag.pan=false; drag.pull=false; cv.style.cursor="grab"; }
     else if(had===2){ const r=[...pts.values()][0]; if(r){ drag.px=r[0]; drag.py=r[1]; } }          // the finger left behind carries on turning from where it is
     if(!pts.size) drag.down=false; };
   cv.onpointerup=end; cv.onpointercancel=end;
@@ -6851,7 +7008,8 @@ function renderCite(){
   cv.addEventListener("wheel",e=>{ e.preventDefault(); const [x,y]=pos(e); citeZoomAt(x,y,Math.exp(-e.deltaY*0.0015)); },{passive:false});
   cv.onkeydown=e=>{                                       // keyboard: arrows turn, + and - zoom
     const k=e.key; let ok=true;
-    if(k==="ArrowLeft") CITE.yaw-=0.12; else if(k==="ArrowRight") CITE.yaw+=0.12;
+    if(CITE.view==="metro"&&k.startsWith("Arrow")){ const d=60; if(k==="ArrowLeft") CITE.tx+=d; else if(k==="ArrowRight") CITE.tx-=d; else if(k==="ArrowUp") CITE.ty+=d; else CITE.ty-=d; }   // the metro slides instead of turning
+    else if(k==="ArrowLeft") CITE.yaw-=0.12; else if(k==="ArrowRight") CITE.yaw+=0.12;
     else if(k==="ArrowUp") CITE.pitch=Math.max(-1.5,CITE.pitch-0.12); else if(k==="ArrowDown") CITE.pitch=Math.min(1.5,CITE.pitch+0.12);
     else if(k==="+"||k==="=") citeZoomAt(CITE.W/2,CITE.H/2,1.2); else if(k==="-") citeZoomAt(CITE.W/2,CITE.H/2,1/1.2);
     else ok=false;
@@ -6867,7 +7025,7 @@ function renderCite(){
   tl.querySelectorAll("[data-cm-tool]").forEach(b=>b.onclick=()=>{
     CITE.tool=b.dataset.cmTool;
     tl.querySelectorAll("[data-cm-tool]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));
-    const h=document.getElementById("cmHint"); if(h) h.textContent=t(CITE.tool==="move"?"cmapHintMove":"cmapHint");
+    const h=document.getElementById("cmHint"); if(h) h.textContent=t(citeHintKey());
     if(CITE.tool==="move") citeStopSpin();
   });
   $("#cmGrid").onclick=e=>{ const on=!citeGridNow(); try{ localStorage.setItem(CITE_GRID_KEY,on?"on":"off"); }catch(_){ /* storage blocked -- holds for this visit */ } citeApplyGrid(on); e.currentTarget.setAttribute("aria-checked",String(on)); };
@@ -6897,6 +7055,8 @@ function renderCite(){
     else citeSelect(n);
     if(b.dataset.cmScroll) document.getElementById("cmStage")?.scrollIntoView({block:"nearest"});
   };
+  tl.querySelectorAll("[data-cm-view]").forEach(b=>b.onclick=()=>citeSetView(b.dataset.cmView));
+  citeApplyView();
   citeSelChip();
 }
 /* A theme switch repaints the canvas with the new tokens. */
@@ -6933,6 +7093,14 @@ function citeApplyFocus(){
 }
 /* Turn the cloud so n sits on the view axis, nearest the camera, and zoom in on it. */
 function citeFlyTo(n){
+  if(CITE.view==="metro"){                                // flat: slide and zoom to the station
+    const k0=CITE.k, tx0=CITE.tx, ty0=CITE.ty, k1=Math.min(CITE_FLY_MAX_K,Math.max(k0,k0*CITE_FLY_ZOOM*1.6)), tx1=CITE.W/2-n.x*k1, ty1=CITE.H/2-n.y_*k1;
+    CITE.spin=false;
+    if(window.matchMedia("(prefers-reduced-motion: reduce)").matches){ CITE.k=k1; CITE.tx=tx1; CITE.ty=ty1; citeDraw(); return; }
+    const t0=performance.now();
+    const step=now=>{ if(activeTab!=="cite") return; const u=Math.min(1,(now-t0)/CITE_FLY_MS), e=citeEase(u); CITE.k=k0+(k1-k0)*e; CITE.tx=tx0+(tx1-tx0)*e; CITE.ty=ty0+(ty1-ty0)*e; citeDraw(); if(u<1) requestAnimationFrame(step); };
+    requestAnimationFrame(step); return;
+  }
   const yaw1=Math.atan2(n.x,-n.z), z1=-n.x*Math.sin(yaw1)+n.z*Math.cos(yaw1);
   const pitch1=Math.max(-1.2,Math.min(1.2,Math.atan(n.y_/(z1||-1))));
   let dy=(yaw1-CITE.yaw)%(2*Math.PI); if(dy>Math.PI) dy-=2*Math.PI; if(dy<-Math.PI) dy+=2*Math.PI;
@@ -8815,6 +8983,7 @@ function syncHash(){
   if(lt) p.set("start",lt.key);
   if(openRef && activeTab!=="stats" && activeTab!=="fights" && activeTab!=="match" && activeTab!=="cite") p.set("p",openRef);
   if(activeTab==="match" && MG.mode!==MATCH_MODES[0].key) p.set("mode",MG.mode); // a Match game other than Pairs
+  try{ if(activeTab==="cite" && CITE.view!=="map") p.set("view",CITE.view); }catch(_){} // #tab=cite&view=metro|blueprint|trail
   try{ if(activeTab==="cite" && CITE.sel && CITE.sel.kind==="card") p.set("sel",CITE.sel.ref); }catch(_){} // #tab=cite&sel=<ref>: the map opens centred on that card
   const s=p.toString();
   try{
@@ -8869,6 +9038,7 @@ function initFromHash(){
      they pointed at the Category tab -- open those there, not on the home view. */
   else if(!tab && (HASH_SETS.some(k=>p.get(k)) || hashQuery)) activeTab="cat";
   pendingCardRef=p.get("p");
+  if(tab==="cite" && CITE_VIEWS.includes(p.get("view"))) CITE.view=p.get("view");
   if(tab==="cite" && p.get("sel")) CITE.focusRef=REF_ALIASES[p.get("sel")]||p.get("sel");
   if(tourDef){
     if(!tab) activeTab="all";
