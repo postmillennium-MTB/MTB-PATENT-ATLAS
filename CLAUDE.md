@@ -175,6 +175,7 @@ egress is open.
 ```bash
 node tools/verify_data.js   # parse, schema, registries, links, wording, counts (CI runs it)
 node tools/smoke_test.js    # real browser: search, rabbit holes, views, tabs (CI runs it)
+node tools/quality_check.js # speed, missing files, console errors, accessibility (CI runs it; report in the job summary)
 node tools/sync_counts.js   # counts; runs on main after merge, not in PRs
 ```
 

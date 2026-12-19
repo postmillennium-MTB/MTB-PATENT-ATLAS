@@ -15,7 +15,17 @@ by `.github/workflows/verify-data.yml` on every PR and every push to `main`.
 node tools/verify_data.js     # parse check + schema-integrity + counts + unreferenced drawings
 cd tools && npm install && cd ..
 node tools/smoke_test.js      # real-browser check: search, Rabbit Holes, cross-links, card views
+node tools/quality_check.js   # speed on a slowed phone, missing files, console errors, accessibility
 ```
+
+`quality_check.js` (added 2026-12-19) fails on an uncaught error, a
+`console.error`, or a missing drawing, thumbnail or font file. It also
+reports, without failing: timings (first paint, rendering every card, a
+search, scroll smoothness) with the CPU slowed 4x on a phone viewport,
+drawing descriptions that come out different from the card data, text below
+WCAG AA contrast in each theme, Tab stops with no focus ring, and duplicate
+ids. In CI the report is in the run's job summary. Same Playwright and
+Chromium as `smoke_test.js`, no other package.
 
 `verify_data.js` also prints an informational **unreferenced drawings** block:
 every file in `pictures/` that no entry's `img`/`imgs` points at, split into
