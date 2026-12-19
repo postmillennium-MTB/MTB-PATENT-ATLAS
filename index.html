@@ -1333,6 +1333,14 @@ footer a{color:inherit;text-decoration:underline}
 .cm-main{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
 .cm-stage{position:relative;background-color:var(--surface);border:1px solid var(--card-edge);border-radius:var(--radius);overflow:hidden;height:min(70vh,540px);min-height:360px}
 .cm-stage canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+/* Phone: the map runs edge to edge. The negative margin cancels main's side
+   padding (var(--sp-4)), so it widens the map by 32px. Negative margin is used
+   instead of 100vw because 100vw counts the scrollbar and can cause a sideways
+   scroll on desktop. Top and bottom borders stay so it still
+   reads as a panel; the side borders and rounded corners go because there is
+   no page edge left to frame. The 640px rule below restores the framed look. */
+.cm-stage{margin-inline:calc(-1*var(--sp-4));border-inline-width:0;border-radius:0}
+@media(min-width:640px){.cm-stage{margin-inline:0;border-inline-width:1px;border-radius:var(--radius)}}
 .cm-views button{display:inline-flex;align-items:center;justify-content:center;min-width:44px;padding:8px 10px}
 .cm-views svg{width:20px;height:20px;display:block}
 /* Constellation views (see CITE_VIEWS). Each skin is a fixed material, so these colours do not follow the theme tokens; the controls over the map still do. */
@@ -1589,6 +1597,9 @@ html[data-theme="gazette"]{
 [data-theme="gazette"] .cm-q,[data-theme="gazette"] .cm-stage,[data-theme="gazette"] .cm-panel,[data-theme="gazette"] .cm-sel,[data-theme="gazette"] .cm-go,[data-theme="gazette"] .cm-tip{border-radius:0}
 [data-theme="gazette"] .cm-q{background:transparent;border:2px solid var(--ink)}
 [data-theme="gazette"] .cm-stage,[data-theme="gazette"] .cm-panel{border:2px solid var(--ink);background:var(--paper)}
+/* Gazette sets a full border above, so repeat the phone edge-to-edge rule at its specificity. */
+[data-theme="gazette"] .cm-stage{border-inline-width:0}
+@media(min-width:640px){[data-theme="gazette"] .cm-stage{border-inline-width:2px}}
 [data-theme="gazette"] .cm-seg{border:2px solid var(--ink)}
 [data-theme="gazette"] .cm-seg button,[data-theme="gazette"] .cm-btn,[data-theme="gazette"] .cm-chip,[data-theme="gazette"] .cm-zoom button{background:var(--paper);color:var(--ink)}
 [data-theme="gazette"] .cm-seg button[aria-pressed=true],[data-theme="gazette"] .cm-btn[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
