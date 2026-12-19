@@ -145,7 +145,7 @@ For his usual "batches of 7" request, see *Batches of 7* below instead.
   conf: "v",          // v verified | m story confirmed, number not | l draft
   hook:{en,fr}, clever:{en,fr}, s:{en,fr}, w:{en,fr},
   imgs: [{src:"pictures3/US1234567A.png", alt:{en,fr}, caption:{en,fr}}],  // or img + imgAlt
-  long:{en,fr}, searchUrl, recordUrl   // optional, rare
+  long:{en,fr}, searchUrl, recordUrl, nogp   // optional, rare
 }
 ```
 

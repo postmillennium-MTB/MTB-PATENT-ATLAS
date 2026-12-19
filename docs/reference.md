@@ -237,6 +237,11 @@ it deliberately, and update or remove it if a real patent number gets added
 to the same entry later, since nothing checks the two stay in sync
 automatically.
 
+**`nogp: true`** keeps a card's number but shows no Google Patents link, on
+the card or under its drawings. Use it only when Google files a different
+document under the same number: the 1869 Meyer wheel card (FR 86,705) shares
+its number with a 1966 French patent on Google Patents.
+
 **Before finalizing `img`/`imgs` on any entry, check `pictures/` for every
 number in that entry's `num` and `nums[]`, not just the one you were pointed
 at — and only after your checkout has been synced with `origin/main`.** A
