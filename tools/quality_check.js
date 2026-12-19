@@ -10,11 +10,12 @@
        card, searching or switching themes
      - a request for a file that does not exist (drawing, thumbnail, font)
      - an <img> in any card pointing at a file that is not in the repo
+     - a drawing description (alt text) that comes out different from the
+       card data, e.g. cut short by a quote mark inside it (escAttr() in
+       index.html prevents this; made blocking 2026-12-19 once clean)
 
    REPORTED, NOT BLOCKING (printed and written to the job summary):
      - timings: first paint, full card list render, a search, scroll smoothness
-     - drawing descriptions (alt text) that come out different from the card
-       data, e.g. cut short by a quote mark inside them
      - text whose colour contrast is below WCAG AA, per theme
      - controls that show no visible focus ring when reached with Tab
      - duplicate element ids
@@ -193,7 +194,8 @@ function watch(page, label, sink) {
   say('');
   say('## Drawing descriptions (alt text)');
   say('');
-  say(altReport.length ? `${altReport.length} come out different from the card data (reported, not blocking):` : 'Every drawing description matches the card data.');
+  say(altReport.length ? `${altReport.length} come out different from the card data:` : 'Every drawing description matches the card data.');
+  altReport.forEach(x => hardFailures.push(`alt text differs from the card data: ${x}`));
   altReport.slice(0, REPORT_LIMIT).forEach(x => say(`- ${x}`));
 
   // Duplicate ids confuse screen readers (aria-labelledby, label for=).
