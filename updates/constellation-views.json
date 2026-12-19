@@ -1,3 +1,0 @@
-{
-  "readme": "Constellation views: an icon-only View control (Map, Metro, Blueprint, Trail map) next to the Grid switch. Metro lays the cards out as one line per category with years running left to right; Blueprint and Trail map repaint the same map. Spread out, search, category chips, detail panel, Move dots and Reset dots work in every view; the choice is remembered and #tab=cite&view=metro opens it from a link."
-}
