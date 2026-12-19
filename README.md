@@ -6,7 +6,7 @@
 
 🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
 
-- **What it is:** An interactive timeline of mountain bike intellectual property: 904 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
+- **What it is:** An interactive timeline of mountain bike intellectual property: 914 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
 - **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are still in force.
 - **Languages:** English and French, switchable in the header.
 
@@ -37,18 +37,18 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 
 | | |
 |---|---|
-| **Total entries** | 904 |
+| **Total entries** | 914 |
 | **Year range** | 1869 – 2026 |
-| **Active patents** | 376 |
-| **Expired patents** | 458 |
+| **Active patents** | 379 |
+| **Expired patents** | 465 |
 | **Pending applications** | 40 |
 | **Confirmed no patent** | 12 |
 | **Litigated entries** | 31 |
 | **Patent Fights (named rivalries)** | 9 |
-| **Brands** | 260 |
+| **Brands** | 261 |
 | **Named inventors** | 79 |
 | **Non-US jurisdictions** | 15 (AU, BE, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 832 |
+| **Verified entries** | 842 |
 | **Medium confidence** | 38 |
 | **Draft / in progress** | 34 |
 
@@ -1238,3 +1238,4 @@ Facts, figures and quotations taken from third-party studies and sources remain 
 - 2026-12-17: BikeYoke Revive Wireless dispute card: added the actuator drawing from US 2025/0033723 A1 (uploaded by Jon). Figure number not identified; caption names the application only.
 - 2026-12-18: Structure Cycleworks / Loni Hull linkage front suspension and collapsible steering, US 9,988,123 B2 (filed 2015-03-09, granted 2018-06-05; US lapsed for fees 2026-08-04, CA 2,884,038 C active to 2035). Family: CA 2,848,887 A1 (abandoned), CA 3,169,543 A1 (pending). Tier v (verified on Google Patents).
 - 2026-12-18: Shimano motorized cleat adapter, US 11,618,530 (filed 2021, granted 2023, expires 2041) with companion US 12,059,058 (filed 2021, granted 2024, expires 2042 with 268 days of term adjustment). Tier v (front pages and drawings read in the USPTO PDFs; status and German counterparts from Google Patents). Gap: claim text not read; the two are separate applications, filed the same day, grouped on one card.
+- 2026-12-18: Ten bike-carrying cards (category Transport) cited by existing Atlas rack cards: Low US 5,871,131, Shaver US 5,996,870 (+ US 5,884,826), Danik US 9,321,407, Yakima US 12,420,719 (+ pending US 2026/0138539), Kuat US 11,208,167 (family of 8), Biehn US 5,269,446, Johnson US 6,019,266, Pedrini US 6,761,297 (+ 7,222,763), Softride US 5,527,146 (+ 5,181,822, 5,330,312), Sportworks US 5,692,659 (+ 7,104,430). Tier v (verified on Google Patents and the patent front pages). New brand: Sportworks. Gap: Sportworks continuation US 7,104,430 expires 2014-09-02 by the earliest-filing rule, Google shows 2015-09-24.
