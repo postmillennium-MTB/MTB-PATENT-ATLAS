@@ -1,0 +1,520 @@
+{
+ "number": "US11208167",
+ "title": "Bicycle rack with actuated arm",
+ "inventors": [
+  "Luke Kuschmeader",
+  "Aaron Houston",
+  "Austin Harrill",
+  "Jordan Bowles",
+  "Jonathan Graif"
+ ],
+ "assignee_original": [
+  "Kuat Innovations LLC",
+  "Kuat Innovations Llc",
+  "Scs Racks, Llc",
+  "Kuat Innovations Llc",
+  "Kuat Innovations Llc",
+  "Ningbo Tuoluzhe Auto Accessories Co., Ltd.",
+  "Saris Equipment, Llc",
+  "Xbull GmbH",
+  "Bell Sports, Inc.",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "J.R. Setina Manufacturing Co.",
+  "厦门宜众贸易有限公司",
+  "Cheh-Kang Liu",
+  "King Roof Industrial Co., Ltd.",
+  "Saris Cycling Group, Inc.",
+  "Yotta Innovation Co., Ltd.",
+  "Yakima Products, Inc.",
+  "Peak Racks, Inc.",
+  "Yotta Innovation Co., Ltd.",
+  "Byk-Rak, Division Of Hogan Mfg., Inc.",
+  "高鐵工業股份有限公司",
+  "Rise Outside, LLC",
+  "Rudy Rack, Inc.",
+  "Ningbo Eatripway Auto Products Co., Ltd.",
+  "Kuat Innovations Llc",
+  "Robert Allen Ward",
+  "Yotta Innovation Co., Ltd.",
+  "Yotta Innovation Co., Ltd.",
+  "Marc Lauzon",
+  "Thule Sweden Ab",
+  "Daniel Cardenas",
+  "Daniel Cardenas",
+  "Thule Sweden Ab",
+  "Yakima Products, Inc.",
+  "Derrick Peterson",
+  "Ningbo Chenfan Auto Accessories Co., Ltd.",
+  "Ningbo Chenfan Auto Accessories Co., Ltd.",
+  "Rivian Ip Holdings, Llc",
+  "King Rack Industrial Co., Ltd.",
+  "高鐵工業股份有限公司",
+  "高鐵工業股份有限公司",
+  "Yakima Products, Inc.",
+  "Forcome (Zhejiang) Co., Ltd.",
+  "Falch Benjamin",
+  "Forcome (Zhejiang) Co., Ltd.",
+  "上海外高桥造船有限公司",
+  "Richard J Berchman Jr",
+  "Societe d'Exploitation des Establissements Macroex",
+  "Chudzik Michael J",
+  "Draw-Tite, Inc.",
+  "Phillips; Cal M.",
+  "Stein; John P.",
+  "Yakima Products, Inc.",
+  "Ralph S. Barr",
+  "Physical Optics Corporation",
+  "Edgerly Jeffrey R.",
+  "Publiekrechtelijk Overheidslichaam Felua Groep",
+  "Roberts David S.",
+  "Tool Engineering & Manufacturing Company",
+  "Altair Engineering, Inc.",
+  "Davis Brian F",
+  "Reuille Bennett J",
+  "Louis Chuang",
+  "Durashox Technology Co., Ltd.",
+  "Everlast Climbing Industries, Inc.",
+  "GM Global Technology Operations LLC",
+  "Thule Sweden Ab",
+  "Cequent Performance Products, Inc.",
+  "Ye Chou Industry Co., Ltd.",
+  "Thule Sweden Ab",
+  "Kuat Innovations, LLC",
+  "Cal M. Phillips",
+  "Cal M. Phillips",
+  "Cal M. Phillips",
+  "Cal M. Phillips",
+  "Cal M. Phillips",
+  "Cal M. Phillips",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Kuat Innovations Llc",
+  "Meredith Bennie Lee",
+  "Melwyn Daugherty",
+  "Morton Krass",
+  "J Vaughn",
+  "H Willis",
+  "W Brownlie",
+  "Floyd R Campbell",
+  "Timmers Richard E",
+  "Yakima, Inc.",
+  "Michael K. Reeves",
+  "Watermark Paddlesports Inc",
+  "Charles Stephen Simmons-Jacobs",
+  "Siepa France Soc D Innovation",
+  "Christopher Paul Arnold",
+  "株式会社リコー",
+  "Byk-Rak, Llc",
+  "Travel Caddy, Inc.",
+  "Yakima Products, Inc.",
+  "R. A. Allen Company, Inc.",
+  "Cardinal Equipment Co., Inc.",
+  "Yakima Products Inc",
+  "Claude Bertrand",
+  "Ark Corporation Pty Ltd",
+  "Sportworks Northwest, Inc.",
+  "Theodore J. Keck",
+  "GM Global Technology Operations LLC",
+  "Richard J Berchman Jr",
+  "Societe d'Exploitation des Establissements Macroex",
+  "Chudzik Michael J",
+  "Phillips; Cal M.",
+  "Draw-Tite, Inc.",
+  "Physical Optics Corporation",
+  "Stein; John P.",
+  "Roberts David S.",
+  "Yakima Products, Inc.",
+  "Ralph S. Barr",
+  "Edgerly Jeffrey R.",
+  "Publiekrechtelijk Overheidslichaam Felua Groep",
+  "Altair Engineering, Inc.",
+  "Tool Engineering & Manufacturing Company",
+  "Davis Brian F",
+  "Reuille Bennett J",
+  "Everlast Climbing Industries, Inc.",
+  "Louis Chuang",
+  "Durashox Technology Co., Ltd.",
+  "GM Global Technology Operations LLC",
+  "Thule Sweden Ab",
+  "Cequent Performance Products, Inc.",
+  "Thule Sweden Ab",
+  "Ye Chou Industry Co., Ltd.",
+  "Thule Sweden Ab",
+  "Kuat Innovations, LLC",
+  "Cal M. Phillips",
+  "Cal M. Phillips",
+  "Cal M. Phillips",
+  "Cal M. Phillips",
+  "Cal M. Phillips",
+  "Cal M. Phillips",
+  "Cal M. Phillips",
+  "Cal M. Phillips",
+  "Cal M. Phillips",
+  "Cal M. Phillips",
+  "Thule Sweden Ab",
+  "Kuat Innovations Llc",
+  "Kuat Innovations Llc",
+  "Kuat Innovations Llc",
+  "Kuat Innovations, LLC",
+  "Kuat Innovations Llc",
+  "Kuat Innovation LLC",
+  "Kuat Innovations Llc",
+  "Kuat Innovations Llc",
+  "Kuat Innovations Llc",
+  "Kuat Innovations Llc",
+  "Kuat Innovations LLP",
+  "Thule Sweden Ab",
+  "Scs Racks, Llc",
+  "Scs Racks, Llc",
+  "Saris Equipment, Llc",
+  "Saris Equipment, Llc",
+  "Kuat Innovations Llc",
+  "Bell Sports, Inc.",
+  "Bell Sports, Inc.",
+  "Ningbo Tuoluzhe Auto Accessories Co., Ltd.",
+  "Xbull GmbH"
+ ],
+ "assignee_current": [
+  "Kuat Innovations LLC"
+ ],
+ "application": "US16/686,008",
+ "priority_date": "2018-11-15",
+ "filing_date": "2019-11-15",
+ "publication_date": "2021-12-28",
+ "grant_date": "2021-12-28",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2040-07-30",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A bicycle rack is described with an actuated arm that pivots to an open position in response to user activation of the actuator. The actuator is attached to the rack and the arm and exerts a force on the arm by extension to pivot the actuated arm to the open position. The actuator extends only when a release mechanism has been actuated by a user, but a user may pivot the actuated arm back to a closed position, or a position securing a bicycle, without actuating the release. The actuated arm will then be retained at a position selected by the user until the release is actuated by the user again.",
+ "family": [
+  "AU2020381527A1",
+  "AU2020381527B2",
+  "CA3157608A1",
+  "CA3157608C",
+  "EP4058328A1",
+  "EP4058328A4",
+  "EP4058328B1",
+  "EP4058328C0",
+  "EP4663483A2",
+  "EP4663483A3",
+  "US11208167B2",
+  "US11242101B2",
+  "US11639210B2",
+  "US11919589B2",
+  "US12145678B2",
+  "US12509172B2",
+  "US12545344B2",
+  "US20200156724A1",
+  "US20210147021A1",
+  "US20210147022A1",
+  "US20210147023A1",
+  "US20220055703A1",
+  "US20220185196A1",
+  "US20230182838A1",
+  "US20230249768A1",
+  "US20240199156A1",
+  "US20260116485A1",
+  "US20260125128A1",
+  "WO2021097316A1"
+ ],
+ "cites": [
+  {
+   "pn": "US4171077A",
+   "title": "Bicycle carriers for buses and the like"
+  },
+  {
+   "pn": "US4629104A",
+   "title": "Bicycle rack designed for attachment to the luggage carrier of a vehicle"
+  },
+  {
+   "pn": "US5157591A",
+   "title": "Attachable auxiliary vehicle lighting system"
+  },
+  {
+   "pn": "CA2219573A1",
+   "title": "Hitch mounted cargo carrier bike rack adapter"
+  },
+  {
+   "pn": "US5833074A",
+   "title": "Fast-loading, protective bicycle rack"
+  },
+  {
+   "pn": "US6039228A",
+   "title": "Carrier for a trailer-hitch receiver with improved pin lock"
+  },
+  {
+   "pn": "US6283310B1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US6322238B1",
+   "title": "Auxiliary lighting system"
+  },
+  {
+   "pn": "US6352359B1",
+   "title": "Vehicle light assembly including a diffuser surface structure"
+  },
+  {
+   "pn": "US20020125279A1",
+   "title": "Method and apparatus for providing a roof-mounted upright bicycle carrier"
+  },
+  {
+   "pn": "EP1245448A2",
+   "title": "Cycle carrier"
+  },
+  {
+   "pn": "US20030175308A1",
+   "title": "Adjuvants for use in vaccines"
+  },
+  {
+   "pn": "US20040070168A1",
+   "title": "Adjustable air cushion bicycle seat"
+  },
+  {
+   "pn": "US6968986B1",
+   "title": "Bus bicycle rack having a spring operated wheel lock"
+  },
+  {
+   "pn": "US20070164065A1",
+   "title": "Adjustable bicycle wheel retainer"
+  },
+  {
+   "pn": "US20080206030A1",
+   "title": "Lift apparatus mountable on a vehicle"
+  },
+  {
+   "pn": "US20110220594A1",
+   "title": "Stand for Bicycle"
+  },
+  {
+   "pn": "US8511655B2",
+   "title": "Bicycle seat post"
+  },
+  {
+   "pn": "US8950592B1",
+   "title": "Articulatable elevated bicycle rack"
+  },
+  {
+   "pn": "US9039263B2",
+   "title": "Extendible and pivotable bicycle rack"
+  },
+  {
+   "pn": "US20160068110A1",
+   "title": "Vehicular Rack Having Modular Design With Outside Handle And Quick Release"
+  },
+  {
+   "pn": "US20160068111A1",
+   "title": "Bike carrier"
+  },
+  {
+   "pn": "US9610993B1",
+   "title": "Bicycle stand"
+  },
+  {
+   "pn": "US20180001830A1",
+   "title": "Load carrier for a vehicle"
+  },
+  {
+   "pn": "US20180072237A1",
+   "title": "Hitch-mounted bicycle carrier"
+  },
+  {
+   "pn": "US9956922B2",
+   "title": "Carrier for a two wheeled vehicle"
+  },
+  {
+   "pn": "US10005329B2",
+   "title": "Captive pin apparatus for retention of a drawbar in a trailer hitch receiver"
+  },
+  {
+   "pn": "US20180222398A1",
+   "title": "Bike carrier with automatic tray position lock"
+  },
+  {
+   "pn": "US10086769B1",
+   "title": "Bike carrying folding tray assembly with automatic tray lock"
+  },
+  {
+   "pn": "US10099525B1",
+   "title": "Trailer hitch drawbar tightening mechanism"
+  },
+  {
+   "pn": "US10150424B1",
+   "title": "Adjustable retention arm for a bike carrier"
+  },
+  {
+   "pn": "US10464499B2",
+   "title": "Wheel holder for a bicycle carrier"
+  },
+  {
+   "pn": "US10688939B2",
+   "title": "Gripping arm for a bicycle carrier with a ratcheting mechanism"
+  },
+  {
+   "pn": "WO2021097316A1",
+   "title": "Bicycle rack with actuated arm"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20220134962A1",
+   "title": "Actuator for Pivoting Bicycle Rack"
+  },
+  {
+   "pn": "USD989692S1",
+   "title": "Bike rack"
+  },
+  {
+   "pn": "US20230227118A1",
+   "title": "Vertical Bicycle Rack with Adjustable Tire Cradle"
+  },
+  {
+   "pn": "US11919589B2",
+   "title": "Bicycle rack with actuated arm"
+  },
+  {
+   "pn": "US20240123912A1",
+   "title": "Vehicle-mounted device for fixing bicycle"
+  },
+  {
+   "pn": "US20250018873A1",
+   "title": "Modular hitch-mounted equipment carrier system"
+  },
+  {
+   "pn": "DE102023122729A1",
+   "title": "Bicycle carrier for detachable attachment of a bicycle in or on a motor vehicle"
+  },
+  {
+   "pn": "AU2023219836B2",
+   "title": "Pivotable bicycle rack"
+  },
+  {
+   "pn": "US12409787B2",
+   "title": "Load carrier, such as a bike carrier"
+  }
+ ],
+ "events": [
+  {
+   "date": "2019-11-15",
+   "type": "priority",
+   "title": "Priority to US16/686,008"
+  },
+  {
+   "date": "2019-11-15",
+   "type": "filed",
+   "title": "Application filed by Kuat Innovations LLC"
+  },
+  {
+   "date": "2019-12-19",
+   "type": "reassignment",
+   "title": "Assigned to KUAT INNOVATIONS LLC"
+  },
+  {
+   "date": "2020-04-04",
+   "type": "priority",
+   "title": "Priority to US16/840,365"
+  },
+  {
+   "date": "2020-04-15",
+   "type": "priority",
+   "title": "Priority to US16/849,399"
+  },
+  {
+   "date": "2020-05-21",
+   "type": "publication",
+   "title": "Publication of US20200156724A1"
+  },
+  {
+   "date": "2020-11-13",
+   "type": "priority",
+   "title": "Priority to AU2020381527A"
+  },
+  {
+   "date": "2020-11-13",
+   "type": "priority",
+   "title": "Priority to CA3157608A"
+  },
+  {
+   "date": "2020-11-13",
+   "type": "priority",
+   "title": "Priority to EP20887538.5A"
+  },
+  {
+   "date": "2020-11-13",
+   "type": "priority",
+   "title": "Priority to EP25204699.0A"
+  },
+  {
+   "date": "2020-11-13",
+   "type": "priority",
+   "title": "Priority to PCT/US2020/060548"
+  },
+  {
+   "date": "2021-01-26",
+   "type": "priority",
+   "title": "Priority to US17/158,549"
+  },
+  {
+   "date": "2021-11-02",
+   "type": "priority",
+   "title": "Priority to US17/516,813"
+  },
+  {
+   "date": "2021-12-28",
+   "type": "publication",
+   "title": "Publication of US11208167B2"
+  },
+  {
+   "date": "2021-12-28",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2022-01-18",
+   "type": "priority",
+   "title": "Priority to US17/577,466"
+  },
+  {
+   "date": "2022-07-29",
+   "type": "priority",
+   "title": "Priority to US17/816,175"
+  },
+  {
+   "date": "2023-04-19",
+   "type": "priority",
+   "title": "Priority to US18/302,879"
+  },
+  {
+   "date": "2024-02-22",
+   "type": "priority",
+   "title": "Priority to US18/584,351"
+  },
+  {
+   "date": "2025-12-26",
+   "type": "priority",
+   "title": "Priority to US19/433,209"
+  },
+  {
+   "date": "2025-12-29",
+   "type": "priority",
+   "title": "Priority to US19/435,228"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2040-07-30",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

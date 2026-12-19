@@ -1,0 +1,595 @@
+{
+ "number": "US6019266",
+ "title": "Bicycle carrier for vehicle",
+ "inventors": [
+  "Brian Johnson"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Fulton Performance Products, Inc.",
+  "Let's Go Aero, Inc.",
+  "Marty Williams",
+  "Claude Grossi",
+  "Mclemore John D.",
+  "Fulton Performance Products, Inc.",
+  "Fulton Performance Products, Inc.",
+  "Fabio Pedrini",
+  "Munoz Donald L.",
+  "Hollywood Engineering, Inc.",
+  "Higginbotham, Iii Hugh R.",
+  "Jac Products Inc",
+  "Chin-Sung Huang",
+  "Cequent Towing Prod Inc",
+  "Feuerberglifte GmbH",
+  "David Tsai",
+  "Brandon Joshua Ezra",
+  "Brandon Joshua Ezra",
+  "Brandon Joshua Ezra",
+  "Brandon Joshua Ezra",
+  "Thule Sweden Ab",
+  "Leslie Paul Ezra",
+  "Leslie Paul Ezra",
+  "Partech",
+  "Howorth Tom C",
+  "Michael Kent Farney",
+  "Chiu-Kuei Wang",
+  "김영이",
+  "Gerry Dennis",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Kun-Chieh Wang",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Stephen Pavlik",
+  "Todd Mansor",
+  "Swiss Cargo Industries S.A. Inc.",
+  "Denik Industries, Limited",
+  "Kenneth S. Roller",
+  "Steady Enterprises, LLC",
+  "长城汽车股份有限公司",
+  "Stephen Norman Donnigan",
+  "Allfab, Inc.",
+  "John Crawford",
+  "Yakima Products, Inc.",
+  "Fabio Pedrini",
+  "Hubco Automotive Limited",
+  "Allfab, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Larry Byron Kentner",
+  "Thule Sweden Ab",
+  "Fabio Pedrini",
+  "Luke E. Kuschmeader",
+  "Yakima Products, Inc.",
+  "Velo Emeraude",
+  "Velo Emeraude",
+  "Yakima Products, Inc.",
+  "Fabio Pedrini",
+  "Jack D. Mayers",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Yakima Products, Inc.",
+  "King Roof Industrial Co., Ltd.",
+  "Yakima Products, Inc.",
+  "CFD International",
+  "Brandon Ezra",
+  "Scs Racks, Llc",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Brandon Joshua Ezra",
+  "Thule Sweden Ab",
+  "Yakima Products, Inc.",
+  "Shaffer Ernest M",
+  "Jay Lanny E",
+  "Reese Products",
+  "Kravitz Harley A",
+  "Peters Mark R",
+  "Sickler; John R.",
+  "Carlson; David C.",
+  "Peterson; Douglas C.",
+  "Gregory John K",
+  "Graham; Ronald A.",
+  "Despain; Steven S.",
+  "Shaffer Ernest M",
+  "Jay Lanny E",
+  "Kravitz Harley A",
+  "Reese Products",
+  "Peters Mark R",
+  "Sickler; John R.",
+  "Graham; Ronald A.",
+  "Despain; Steven S.",
+  "Carlson; David C.",
+  "Peterson; Douglas C.",
+  "Gregory John K",
+  "Let's Go Aero, Inc.",
+  "Marty Williams",
+  "Let's Go Aero, Inc.",
+  "Hollywood Engineering, Inc.",
+  "Mclemore John D.",
+  "Fabio Pedrini",
+  "Fulton Performance Products, Inc.",
+  "Claude Grossi",
+  "Fulton Performance Products, Inc.",
+  "Fulton Performance Products, Inc.",
+  "Munoz Donald L.",
+  "Jac Products Inc.",
+  "Higginbotham, Iii Hugh R.",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Jac Products Inc",
+  "Jac Products Inc",
+  "Cequent Towing Prod Inc",
+  "Chin-Sung Huang",
+  "Feuerberglifte GmbH",
+  "David Tsai",
+  "David Tsai",
+  "Brandon Joshua Ezra",
+  "Brandon Joshua Ezra",
+  "Brandon Joshua Ezra",
+  "Brandon Joshua Ezra",
+  "Partech Sarl",
+  "Partech",
+  "Chiu-Kuei Wang",
+  "Michael Kent Farney",
+  "Michael Kent Farney",
+  "Howorth Tom C",
+  "Leslie Paul Ezra",
+  "Leslie Paul Ezra",
+  "Hubco Automotive Limited",
+  "김영이",
+  "Gerry Dennis",
+  "Kenneth S. Roller",
+  "John Crawford",
+  "Stephen Pavlik",
+  "Kun-Chieh Wang",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Todd Mansor",
+  "Fabio Pedrini",
+  "Swiss Cargo Industries S.A. Inc.",
+  "Denik Industries, Limited",
+  "Yakima Products, Inc.",
+  "Steady Enterprises, LLC",
+  "Steady Enterprises, LLC",
+  "Steady Enterprises, LLC",
+  "Stephen Norman Donnigan",
+  "Stephen Norman Donnigan",
+  "Allfab, Inc.",
+  "Allfab, Inc.",
+  "Fabio Pedrini",
+  "长城汽车股份有限公司",
+  "长城汽车股份有限公司",
+  "Fabio Pedrini",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Larry Byron Kentner",
+  "Luke E. Kuschmeader",
+  "Yakima Products, Inc.",
+  "Jack D. Mayers",
+  "Velo Emeraude",
+  "Velo Emeraude",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "King Roof Industrial Co., Ltd.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Brandon Ezra",
+  "Scs Racks, Llc",
+  "CFD International",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Brandon Joshua Ezra"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US08/910,450",
+ "priority_date": "1997-08-05",
+ "filing_date": "1997-08-05",
+ "publication_date": "2000-02-01",
+ "grant_date": "2000-02-01",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2017-08-05",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "An improved bicycle carrying device for affixation to a vehicle, either to the bumper of the vehicle or to a permanent trailer hitch. The device comprises transverse support members to which the bicycle wheels are secured, and an upright member with elongate slots therein, within which adjustable, movable retaining members are affixed. The movable retaining members are moved into position such that they abut and are secured to an upper structural member of the bicycle. Therefore, the bicycle is restrained against lateral movement both at an upper and a lower position, securing the bicycle even during transport.",
+ "family": [
+  "US6019266A"
+ ],
+ "cites": [
+  {
+   "pn": "US4189274A",
+   "title": "Two-wheeled cycle bumper carrier for motor vehicles"
+  },
+  {
+   "pn": "US5025932A",
+   "title": "Secure bicycle rack and carrier"
+  },
+  {
+   "pn": "US5190195A",
+   "title": "Hitch mounted bicycle rack"
+  },
+  {
+   "pn": "US5219105A",
+   "title": "Vehicle mountable carrier"
+  },
+  {
+   "pn": "US5330084A",
+   "title": "Bicycle rack apparatus"
+  },
+  {
+   "pn": "US5377886A",
+   "title": "Modular bicycle rack for motor vehicles"
+  },
+  {
+   "pn": "US5469997A",
+   "title": "Multi-bicycle rear mounting bicycle rack"
+  },
+  {
+   "pn": "US5497927A",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "USD369585S",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US5520315A",
+   "title": "Bike rack"
+  },
+  {
+   "pn": "US5526971A",
+   "title": "Bicycle rack"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "USD430533S",
+   "title": "Hitch mountable bike rack"
+  },
+  {
+   "pn": "US6213539B1",
+   "title": "Equipment transportation system"
+  },
+  {
+   "pn": "US20020063142A1",
+   "title": "Equipment transportation system"
+  },
+  {
+   "pn": "US6427854B1",
+   "title": "Bag and bicycle rack"
+  },
+  {
+   "pn": "US6491195B1",
+   "title": "Carrier device"
+  },
+  {
+   "pn": "USD467219S1",
+   "title": "Horizontal bicycle rack"
+  },
+  {
+   "pn": "USD467218S1",
+   "title": "Motorcycle carrier"
+  },
+  {
+   "pn": "US6523731B1",
+   "title": "Bicycle-carrier device for motor vehicles"
+  },
+  {
+   "pn": "US20030080169A1",
+   "title": "Bicycle carrier adapted to be used on a vertically orientated vehicle article carrier"
+  },
+  {
+   "pn": "US6575344B2",
+   "title": "Universal bicycle rack using a seat post clamp"
+  },
+  {
+   "pn": "US6695184B2",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "GB2394930A",
+   "title": "Bicycle carrier for carrying a bicycle in a vertical orientation on a vehicle"
+  },
+  {
+   "pn": "US6736301B1",
+   "title": "Support assembly for carrying bicycles on a vehicle"
+  },
+  {
+   "pn": "WO2004043738A3",
+   "title": "Accessory mounting/adapter assembly"
+  },
+  {
+   "pn": "EP1466819A1",
+   "title": "Bicycle carrying device"
+  },
+  {
+   "pn": "US20050061842A1",
+   "title": "Vehicle-carried rack for bicycles"
+  },
+  {
+   "pn": "USD523389S1",
+   "title": "Cargo carrier"
+  },
+  {
+   "pn": "USD528065S1",
+   "title": "Motorcycle carrier"
+  },
+  {
+   "pn": "USD528064S1",
+   "title": "Motorcycle carrier"
+  },
+  {
+   "pn": "USD528966S1",
+   "title": "Motorcycle carrier"
+  },
+  {
+   "pn": "US20060283897A1",
+   "title": "Rotatable strap assembly for a load carrier"
+  },
+  {
+   "pn": "USD546755S1",
+   "title": "Double motorcycle carrier with ramp"
+  },
+  {
+   "pn": "USD554041S1",
+   "title": "Single motorcycle carrier with ramp"
+  },
+  {
+   "pn": "EP1849655A1",
+   "title": "Bicycle transport device"
+  },
+  {
+   "pn": "US20080011795A1",
+   "title": "Bicycle transport rack"
+  },
+  {
+   "pn": "US20080164292A1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US20080230579A1",
+   "title": "Bicycle rack with wheel securing devices"
+  },
+  {
+   "pn": "KR100871971B1",
+   "title": "Car Bike Carrier"
+  },
+  {
+   "pn": "US20090266857A1",
+   "title": "Real estate sign carrier"
+  },
+  {
+   "pn": "USD628141S1",
+   "title": "Bicycle carrier rack"
+  },
+  {
+   "pn": "USD629350S1",
+   "title": "Support apparatus for a bicycle carrier rack"
+  },
+  {
+   "pn": "US20100320247A1",
+   "title": "Bike Carrier"
+  },
+  {
+   "pn": "USD634697S1",
+   "title": "Anti-sway device for a bicycle carrier rack"
+  },
+  {
+   "pn": "USD637137S1",
+   "title": "Bicycle carrier rack"
+  },
+  {
+   "pn": "US20110192873A1",
+   "title": "Storage and carrying racks"
+  },
+  {
+   "pn": "US20120145659A1",
+   "title": "Horizontal Storage System"
+  },
+  {
+   "pn": "USD671883S1",
+   "title": "Trunk mount bicycle carrier"
+  },
+  {
+   "pn": "USD672704S1",
+   "title": "Collapsible bicycle rack for a motor vehicle"
+  },
+  {
+   "pn": "US8403192B1",
+   "title": "Vehicle-mounted real estate sign carrier assembly and associated method"
+  },
+  {
+   "pn": "US8596508B1",
+   "title": "Adjustable vehicle carrier for a rollator"
+  },
+  {
+   "pn": "CN103568978A",
+   "title": "Vehicle-mounted bicycle rack"
+  },
+  {
+   "pn": "US20140291370A1",
+   "title": "Receiver mounted sporting equipment rack with longitudinal load bars..."
+  },
+  {
+   "pn": "US9096182B1",
+   "title": "Bicycle rack for a vehicle"
+  },
+  {
+   "pn": "US9102280B1",
+   "title": "Bicycle transporting systems"
+  },
+  {
+   "pn": "US9187047B2",
+   "title": "Retention dock"
+  },
+  {
+   "pn": "US9393912B2",
+   "title": "Bicycle-carrier device for motor vehicles"
+  },
+  {
+   "pn": "US9409527B2",
+   "title": "Extendable roof rack"
+  },
+  {
+   "pn": "US9555744B1",
+   "title": "Bicycle rack for a vehicle"
+  },
+  {
+   "pn": "USD779386S1",
+   "title": "Hub for bicycle rack"
+  },
+  {
+   "pn": "USD780641S1",
+   "title": "Frame for bicycle rack"
+  },
+  {
+   "pn": "US9586637B2",
+   "title": "Cart assembly"
+  },
+  {
+   "pn": "US9649985B2",
+   "title": "Vehicle trunk mountable bicycle rack"
+  },
+  {
+   "pn": "US9649986B2",
+   "title": "Wheel clamping bicycle carrier"
+  },
+  {
+   "pn": "USD788019S1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US9815415B2",
+   "title": "Adjustable bicycle carrier"
+  },
+  {
+   "pn": "FR3058981A1",
+   "title": "ANTI-THEFT DEVICE DESIGNED TO IMMOBILIZE A CYCLE"
+  },
+  {
+   "pn": "FR3058961A1",
+   "title": "SUPPORT FOR TRANSPORTING CYCLES"
+  },
+  {
+   "pn": "US10040403B2",
+   "title": "Crossbar clamp actuator"
+  },
+  {
+   "pn": "US10053022B2",
+   "title": "Bicycle-carrying device for motor-vehicles"
+  },
+  {
+   "pn": "US10501023B1",
+   "title": "Vehicle bicycle rack"
+  },
+  {
+   "pn": "USD873758S1",
+   "title": "Carrier"
+  },
+  {
+   "pn": "USD877685S1",
+   "title": "Carrier"
+  },
+  {
+   "pn": "US10752179B2",
+   "title": "Vehicle hitch mounted bicycle rack"
+  },
+  {
+   "pn": "US11091099B1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "USD966171S1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US20230150669A1",
+   "title": "Motorcycle mount for an aircraft"
+  },
+  {
+   "pn": "USD992489S1",
+   "title": "Motorcycle carrier"
+  },
+  {
+   "pn": "USD1025875S1",
+   "title": "Bike rack"
+  },
+  {
+   "pn": "USD1054963S1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "USD1110927S1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "USD1113635S1",
+   "title": "Double motorcycle carrier"
+  },
+  {
+   "pn": "US12673619B2",
+   "title": "Load carrier apparatuses and systems"
+  },
+  {
+   "pn": "US12815092B2",
+   "title": "Telescoping bicycle support assembly"
+  }
+ ],
+ "events": [
+  {
+   "date": "1997-08-05",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "1997-08-05",
+   "type": "priority",
+   "title": "Priority to US08/910,450"
+  },
+  {
+   "date": "2000-02-01",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2000-02-01",
+   "type": "publication",
+   "title": "Publication of US6019266A"
+  },
+  {
+   "date": "2017-08-05",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}

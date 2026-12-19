@@ -1,0 +1,686 @@
+{
+ "number": "US5692659",
+ "title": "Bicycle rack",
+ "inventors": [
+  "Michael K. Reeves"
+ ],
+ "assignee_original": [
+  "Sportworks Northwest Inc",
+  "Heininger & Moore Holdings Llc",
+  "Yakima Products, Inc.",
+  "Industri Ab Thule",
+  "Fabio Pedrini",
+  "Keith Gilstrap",
+  "Keith Gilstrap",
+  "Keith Gilstrap",
+  "Keith Gilstrap",
+  "Gerald Stewart",
+  "Watermark Paddlesports, Inc.",
+  "Lloyd Jeffrey M.",
+  "Altair Engineering, Inc.",
+  "Jeff Prenger",
+  "Fabio Pedrini",
+  "Fabio Pedrini",
+  "Charles Michael Lyons",
+  "Watermark Paddlesports Inc",
+  "Byk-Rak, Llc",
+  "Davis Brian F",
+  "Midwest Bus Corporation",
+  "Etalbissements Mottez & Cie",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Midwest Bus Corporation",
+  "Yakima Products, Inc.",
+  "Michael Kent Farney",
+  "Sylvie Dubois",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Bebensee, Lars",
+  "Saris Cycling Group, Inc.",
+  "Louis Chuang",
+  "Wagic, Inc.",
+  "Everlast Climbing Industries, Inc.",
+  "Allfab, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Hubco Automotive Limited",
+  "Allfab, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Ye Chou Industry Co., Ltd.",
+  "Wagic, Inc.",
+  "Yakima Products, Inc.",
+  "Cal M. Phillips",
+  "Cal M. Phillips",
+  "Yakima Products, Inc.",
+  "Thule Sweden AB",
+  "Joseph E. Kovarik",
+  "Yakima Products, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Jeremy Len Lathrop",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Matthew Jones",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Shawn Michael Estey",
+  "Kuat Innovations Llc",
+  "Holt Sales and Service, Inc.",
+  "Saris Cycling Group, Inc.",
+  "Yakima Products, Inc.",
+  "Midwest Bus Corporation",
+  "Holt Sales and Service, LLC",
+  "Rudy Rack, Inc.",
+  "Joseph E. Kovarik",
+  "Kuat Innovations Llc",
+  "Thule Sweden Ab",
+  "Yakima Products, Inc.",
+  "Thule Sweden AB",
+  "Yakima Products, Inc.",
+  "Holt Sales and Service, LLC",
+  "Yakima Products, Inc.",
+  "Philo Pitt Greene",
+  "R Kjensmo",
+  "Richard J Berchman Jr",
+  "Eugene Wilmoth",
+  "Carlson Gerald I",
+  "Doyle Richard H",
+  "Yakima, Inc.",
+  "Graber Products, Inc.",
+  "P & J Enterprises, Inc.",
+  "Graber Products, Inc.",
+  "Cox Gary L",
+  "Ching Bryant Y",
+  "Philo Pitt Greene",
+  "R Kjensmo",
+  "Richard J Berchman Jr",
+  "Eugene Wilmoth",
+  "Doyle Richard H",
+  "Carlson Gerald I",
+  "Yakima, Inc.",
+  "Graber Products, Inc.",
+  "P & J Enterprises, Inc.",
+  "Graber Products, Inc.",
+  "Cox Gary L",
+  "Ching Bryant Y",
+  "Heininger & Moore Holdings Llc",
+  "Yakima Products, Inc.",
+  "Industri Ab Thule",
+  "Watermark Paddlesports, Inc.",
+  "Watermark Paddlesports, Inc.",
+  "Fabio Pedrini",
+  "Fabio Pedrini",
+  "Fabio Pedrini",
+  "Altair Engineering, Inc.",
+  "Lloyd Jeffrey M.",
+  "Altair Engineering, Inc.",
+  "Keith Gilstrap",
+  "Fabio Pedrini",
+  "Keith Gilstrap",
+  "Keith Gilstrap",
+  "Keith Gilstrap",
+  "Keith Gilstrap",
+  "Keith Gilstrap",
+  "Keith Gilstrap",
+  "Keith Gilstrap",
+  "Sportworks Northwest, Inc.",
+  "Gerald Stewart",
+  "Sportworks Northwest, Inc.",
+  "Charles Michael Lyons",
+  "Watermark Paddlesports Inc",
+  "Jeff Prenger",
+  "Fabio Pedrini",
+  "Fabio Pedrini",
+  "Davis Brian F",
+  "Yakima Innovation Development Corporation",
+  "Yakima Innovation Development Corporation",
+  "Yakima Products, Inc.",
+  "Byk-Rak, Llc",
+  "Byk-Rak, Llc",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Midwest Bus Corporation",
+  "Midwest Bus Corporation",
+  "Etalbissements Mottez & Cie",
+  "Michael Kent Farney",
+  "Michael Kent Farney",
+  "Yakima Products, Inc.",
+  "Midwest Bus Corporation",
+  "Midwest Bus Corporation",
+  "Saris Cycling Group, Inc.",
+  "Hubco Automotive Limited",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Sylvie Dubois",
+  "Everlast Climbing Industries, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Bebensee, Lars",
+  "Louis Chuang",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Holt Sales and Service, LLC",
+  "Holt Sales and Service, Inc.",
+  "Holt Sales and Service, LLC",
+  "Holt Sales and Service, LLC",
+  "Holt Sales and Service, LLC",
+  "Allfab, Inc.",
+  "Allfab, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Joseph E. Kovarik",
+  "Joseph E. Kovarik",
+  "Joseph E. Kovarik",
+  "Joseph E. Kovarik",
+  "Joseph E. Kovarik",
+  "Joseph E. Kovarik",
+  "Ye Chou Industry Co., Ltd.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Jeremy Len Lathrop",
+  "Cal M. Phillips",
+  "Cal M. Phillips",
+  "Cal M. Phillips",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Thule Sweden Ab",
+  "Thule Sweden AB",
+  "Thule Sweden Ab",
+  "Shawn Michael Estey",
+  "Matthew Jones",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Kuat Innovations Llc",
+  "Kuat Innovations Llc",
+  "Kuat Innovation LLC",
+  "Kuat Innovations Llc",
+  "Kuat Innovations Llc",
+  "Kuat Innovations Llc",
+  "Kuat Innovations LLP",
+  "Saris Cycling Group, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Midwest Bus Corporation",
+  "Byk-Rak, Division Of Hogan Mfg., Inc.",
+  "Thule Sweden AB",
+  "Rudy Rack, Inc.",
+  "Rudy Rack, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Holt Sales and Service, LLC"
+ ],
+ "assignee_current": [
+  "Sportworks Northwest Inc"
+ ],
+ "application": "US08/406,095",
+ "priority_date": "1994-02-22",
+ "filing_date": "1995-03-16",
+ "publication_date": "1997-12-02",
+ "grant_date": "1997-12-02",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2014-12-02",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A rack for securing wheeled vehicles, particularly bicycles, includes wheel-receiving wells for receiving the front wheel of the vehicle and contacting the wheel at least at two points. A wheel-engaging arm, pivotally mounted to the rack, is pivoted upwardly and is extensible outwardly against a biasing element. The arm is adapted to engage the wheel of the bicycle at least at a third point for securely holding the vehicle.",
+ "family": [
+  "CA2121414A1",
+  "CA2121414C",
+  "US5692659A"
+ ],
+ "cites": [
+  {
+   "pn": "US488395A",
+   "title": "Cycle-stand"
+  },
+  {
+   "pn": "US529827A",
+   "title": "Bicycle-stand"
+  },
+  {
+   "pn": "US556789A",
+   "title": "Cycle"
+  },
+  {
+   "pn": "US576351A",
+   "title": "Bicycle-stand"
+  },
+  {
+   "pn": "US586681A",
+   "title": "douglas"
+  },
+  {
+   "pn": "US607024A",
+   "title": "Bicycle-holder"
+  },
+  {
+   "pn": "US615264A",
+   "title": "Bicycle-carrier"
+  },
+  {
+   "pn": "US623807A",
+   "title": "Bicycle-support"
+  },
+  {
+   "pn": "US1179823A",
+   "title": "Combined baggage and tire holder."
+  },
+  {
+   "pn": "US3744689A",
+   "title": "Carriers,utilizing wheel supports,hold downs and loaders for two wheel vehicles carried on cars,trucks,and other vehicles"
+  },
+  {
+   "pn": "US4171077A",
+   "title": "Bicycle carriers for buses and the like"
+  },
+  {
+   "pn": "US4213729A",
+   "title": "Vehicle attached carrier pivotable about plural axes"
+  },
+  {
+   "pn": "US4403716A",
+   "title": "Automobile support rack"
+  },
+  {
+   "pn": "US4437597A",
+   "title": "Mounting apparatus for a dirt bike"
+  },
+  {
+   "pn": "US4524893A",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US4702401A",
+   "title": "Bicycle support device"
+  },
+  {
+   "pn": "US4823997A",
+   "title": "Cycle carrier"
+  },
+  {
+   "pn": "US4875608A",
+   "title": "Vehicle mounted foldable bicycle carrier"
+  },
+  {
+   "pn": "US5029740A",
+   "title": "Luggage rack for vehicles"
+  },
+  {
+   "pn": "US5169042A",
+   "title": "Bicycle carrying rack"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6164508A",
+   "title": "Vehicle rack systems and methods"
+  },
+  {
+   "pn": "US6425509B1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US6460743B2",
+   "title": "Method and apparatus for providing a roof-mounted upright bicycle carrier"
+  },
+  {
+   "pn": "US6761297B1",
+   "title": "Ride ready vehicle-mounted bicycle carrier"
+  },
+  {
+   "pn": "US6817502B2",
+   "title": "Bicycle wheel holder"
+  },
+  {
+   "pn": "US20050001406A1",
+   "title": "Handlebar/stem mounted bicycle wheel holding device"
+  },
+  {
+   "pn": "US20050000990A1",
+   "title": "Bicycle wheel bag"
+  },
+  {
+   "pn": "US20050000989A1",
+   "title": "Seatpost mounted bicycle wheel holding device"
+  },
+  {
+   "pn": "US20050056672A1",
+   "title": "Vehicle rack"
+  },
+  {
+   "pn": "US6868998B2",
+   "title": "Bike mount"
+  },
+  {
+   "pn": "US20050199670A1",
+   "title": "Bus bicycle rack having a spring operated wheel lock"
+  },
+  {
+   "pn": "US6968986B1",
+   "title": "Bus bicycle rack having a spring operated wheel lock"
+  },
+  {
+   "pn": "US20060060622A1",
+   "title": "Vehicle mounted bicycle carrier"
+  },
+  {
+   "pn": "US7044347B1",
+   "title": "Interlock arrangement for an extendible and retractable stabilizer for use in a bicycle carrier"
+  },
+  {
+   "pn": "US20060273126A1",
+   "title": "Bicycle Support With Pivoting Wheel Engagement Member"
+  },
+  {
+   "pn": "US7150359B1",
+   "title": "Motorcycle wheel stand for parking and transport"
+  },
+  {
+   "pn": "WO2005102013A3",
+   "title": "Ready-to ride bicycle carrier assembly"
+  },
+  {
+   "pn": "US20070069534A1",
+   "title": "Bumper and bike rack assembly"
+  },
+  {
+   "pn": "US20070164065A1",
+   "title": "Adjustable bicycle wheel retainer"
+  },
+  {
+   "pn": "US20070251964A1",
+   "title": "Quick connect system for a bicycle rack assembly"
+  },
+  {
+   "pn": "FR2902726A1",
+   "title": "CYCLE WHEEL SUPPORT AND METHOD OF IMMOBILIZING A CYCLE WHEEL ON A SUPPORT"
+  },
+  {
+   "pn": "USD561680S1",
+   "title": "Fork mount bicycle carrier"
+  },
+  {
+   "pn": "USD562218S1",
+   "title": "Fork mount bicycle carrier"
+  },
+  {
+   "pn": "USD562217S1",
+   "title": "Wheel gripping bicycle carrier"
+  },
+  {
+   "pn": "US20080067209A1",
+   "title": "Releasable mounting of bicycle rack on vehicle bumper"
+  },
+  {
+   "pn": "USD566034S1",
+   "title": "Wheel gripping bicycle carrier"
+  },
+  {
+   "pn": "US20080164292A1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "WO2009121817A1",
+   "title": "Device for transporting a bicycle using mechanical lift"
+  },
+  {
+   "pn": "US7726529B2",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US7726528B2",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "DE202009017566U1",
+   "title": "motorcycle stands"
+  },
+  {
+   "pn": "US7946432B1",
+   "title": "Dual level bicycle parking system"
+  },
+  {
+   "pn": "DE102010015986B3",
+   "title": "Stand for holding bicycle, has base, seat in end, another seat in another end, and space, where retention device is provided at other end"
+  },
+  {
+   "pn": "US8925429B2",
+   "title": "Radial foldout tool"
+  },
+  {
+   "pn": "US8950592B1",
+   "title": "Articulatable elevated bicycle rack"
+  },
+  {
+   "pn": "US9096182B1",
+   "title": "Bicycle rack for a vehicle"
+  },
+  {
+   "pn": "US9187047B2",
+   "title": "Retention dock"
+  },
+  {
+   "pn": "US9376063B2",
+   "title": "Vehicle carrier system"
+  },
+  {
+   "pn": "US9381866B2",
+   "title": "Crossbar clamp devices"
+  },
+  {
+   "pn": "US9409527B2",
+   "title": "Extendable roof rack"
+  },
+  {
+   "pn": "US9555744B1",
+   "title": "Bicycle rack for a vehicle"
+  },
+  {
+   "pn": "USD779386S1",
+   "title": "Hub for bicycle rack"
+  },
+  {
+   "pn": "USD780641S1",
+   "title": "Frame for bicycle rack"
+  },
+  {
+   "pn": "US9610993B1",
+   "title": "Bicycle stand"
+  },
+  {
+   "pn": "US9676083B2",
+   "title": "Dual purpose flip-out and T handle"
+  },
+  {
+   "pn": "US9815415B2",
+   "title": "Adjustable bicycle carrier"
+  },
+  {
+   "pn": "US9956922B2",
+   "title": "Carrier for a two wheeled vehicle"
+  },
+  {
+   "pn": "US20180201202A1",
+   "title": "Carrier for a two wheeled vehicle"
+  },
+  {
+   "pn": "US10040403B2",
+   "title": "Crossbar clamp actuator"
+  },
+  {
+   "pn": "EP3428016A1",
+   "title": "A vehicle mounted bicycle carrier"
+  },
+  {
+   "pn": "US10239465B2",
+   "title": "Method and system for carrying a bicycle on a vehicle"
+  },
+  {
+   "pn": "US10300865B2",
+   "title": "Fork-mount bicycle carrier"
+  },
+  {
+   "pn": "US10322503B2",
+   "title": "Tool handle for holding multiple tools of different sizes during use"
+  },
+  {
+   "pn": "US10434631B2",
+   "title": "Universal ratcheting tool"
+  },
+  {
+   "pn": "US10442069B2",
+   "title": "Biaxial foldout tool with multiple tools on a side and a rotational stop"
+  },
+  {
+   "pn": "US10525897B2",
+   "title": "Bike rack for truck beds trailers and vehicles"
+  },
+  {
+   "pn": "US10543771B2",
+   "title": "Vehicle rooftop rack assembly"
+  },
+  {
+   "pn": "US10576903B2",
+   "title": "Upright bike carrier"
+  },
+  {
+   "pn": "WO2020026177A3",
+   "title": "A bike rack trailer for transporting bicycles or other cargo"
+  },
+  {
+   "pn": "US10752179B2",
+   "title": "Vehicle hitch mounted bicycle rack"
+  },
+  {
+   "pn": "US10857949B2",
+   "title": "Fork mount bicycle carrier"
+  },
+  {
+   "pn": "US20210237640A1",
+   "title": "Tailgate saver system and method"
+  },
+  {
+   "pn": "US11225199B2",
+   "title": "Actuator for pivoting bicycle rack"
+  },
+  {
+   "pn": "US11230241B2",
+   "title": "Quick release grill guard and associated systems and methods"
+  },
+  {
+   "pn": "US11299225B1",
+   "title": "Dual level bicycle rack"
+  },
+  {
+   "pn": "USD966171S1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US20220410810A1",
+   "title": "Bicycle rack and lighting assembly"
+  },
+  {
+   "pn": "US11603059B2",
+   "title": "Quick release grill guard and associated systems and methods"
+  },
+  {
+   "pn": "US20230192205A1",
+   "title": "Self-Adjusting Bike Rack"
+  },
+  {
+   "pn": "US11731566B2",
+   "title": "Snowboard carrier for a vehicle"
+  },
+  {
+   "pn": "US11919589B2",
+   "title": "Bicycle rack with actuated arm"
+  },
+  {
+   "pn": "US12049198B2",
+   "title": "Gripping arm for a bicycle carrier with a ratcheting mechanism"
+  },
+  {
+   "pn": "USD1054963S1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "EP4366986B1",
+   "title": "Load carrier, such as a bike carrier"
+  },
+  {
+   "pn": "USD1110927S1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "USD1147898S1",
+   "title": "Vehicle grille guard"
+  },
+  {
+   "pn": "US12815092B2",
+   "title": "Telescoping bicycle support assembly"
+  }
+ ],
+ "events": [
+  {
+   "date": "1995-03-16",
+   "type": "filed",
+   "title": "Application filed by Sportworks Northwest Inc"
+  },
+  {
+   "date": "1995-03-16",
+   "type": "priority",
+   "title": "Priority to US08/406,095"
+  },
+  {
+   "date": "1997-12-02",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1997-12-02",
+   "type": "publication",
+   "title": "Publication of US5692659A"
+  },
+  {
+   "date": "2002-12-05",
+   "type": "priority",
+   "title": "Priority to US10/313,974"
+  },
+  {
+   "date": "2014-12-02",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

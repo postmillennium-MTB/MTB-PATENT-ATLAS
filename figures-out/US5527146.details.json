@@ -1,0 +1,618 @@
+{
+ "number": "US5527146",
+ "title": "Vehicle-mounted articulated support rack",
+ "inventors": [
+  "Ivor J. Allsop",
+  "Eivind Clausen"
+ ],
+ "assignee_original": [
+  "SOFTRIDE Inc",
+  "Biondo; Barry",
+  "Yakima Products",
+  "Glass; Dennis",
+  "Industri Ab Thule",
+  "Shaver; Tori",
+  "Industri Ab Thule",
+  "Shaver; Tori",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "John P. Stein",
+  "Lift-U",
+  "Reese Products, Inc.",
+  "Claude Grossi",
+  "Graber Products, Inc.",
+  "Reese Products, Inc.",
+  "Johnson Outdoors Inc.",
+  "Allsop, Inc.",
+  "Mccoy Richard W",
+  "Mccoy Richard W",
+  "Cequent Towing Prod Inc",
+  "Keith Mangrum",
+  "Davis Brenton S",
+  "Chin-Sung Huang",
+  "Cory Dugger",
+  "Blakley Michael C",
+  "Frederick William Jam Whitnall",
+  "Thule Sweden Ab",
+  "Statkus Sean C",
+  "Softride, Inc.",
+  "Softride, Inc.",
+  "D.M. Brooks Global, Inc.",
+  "Ford Global Technologies, Llc",
+  "Leanna David L",
+  "Softride, Inc.",
+  "Softride, Inc.",
+  "Dan Neuvelt",
+  "Jpw Industries Inc.",
+  "DD Custom Industries, LLC",
+  "Robert W Freet",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Alfredo Santeiro",
+  "Jpw Industries Inc.",
+  "WESTFALIA - Automotive GmbH",
+  "Saris Cycling Group, Inc.",
+  "Jimmy Ross Salyer",
+  "Kuat Innovations, LLC",
+  "East Mountain Outfitters Llc",
+  "Charles H Keegan",
+  "Kuat Innovations Llc",
+  "Steven Wynn Thompson",
+  "Thule Sweden AB",
+  "Quietkat, Inc.",
+  "Peter C. VanAmburgh",
+  "East Mountain Outfitters Llc",
+  "Drop IN Racks LLC",
+  "Shingleback Off Road Pty Ltd",
+  "Nels J Iverson",
+  "Donald J Gjesdahl",
+  "Eugene Hill",
+  "Barreca Prod Co",
+  "C Sneider",
+  "R Kohls",
+  "Mosow Larry B",
+  "Mayer Leo W",
+  "Traeger John L",
+  "Shaffer Ernest M",
+  "Worthington Byron C",
+  "Luck Arthur J",
+  "Jack Eisenberg",
+  "Carlson Gerald I",
+  "Kelly Danny R",
+  "Robert Robson",
+  "Hoerner Griffith L",
+  "Paul Tartaglia",
+  "Tejas Designs, Inc.",
+  "Cole Daniel L",
+  "Webb Jr Grandville S",
+  "Shiels J Michael",
+  "Orlando Deguevara",
+  "Wiley Michael D",
+  "Marcel Audet",
+  "Jay Lanny E",
+  "Nels J Iverson",
+  "Donald J Gjesdahl",
+  "Eugene Hill",
+  "Barreca Prod Co",
+  "C Sneider",
+  "R Kohls",
+  "Mayer Leo W",
+  "Mosow Larry B",
+  "Traeger John L",
+  "Shaffer Ernest M",
+  "Worthington Byron C",
+  "Robert Robson",
+  "Luck Arthur J",
+  "Jack Eisenberg",
+  "Kelly Danny R",
+  "Paul Tartaglia",
+  "Carlson Gerald I",
+  "Hoerner Griffith L",
+  "Wiley Michael D",
+  "Tejas Designs, Inc.",
+  "Shiels J Michael",
+  "Webb Jr Grandville S",
+  "Cole Daniel L",
+  "Orlando Deguevara",
+  "Marcel Audet",
+  "Jay Lanny E",
+  "Biondo; Barry",
+  "Yakima Products",
+  "Glass; Dennis",
+  "Industri Ab Thule",
+  "Industri Ab Thule",
+  "Industri Ab Thule",
+  "Shaver; Tori",
+  "Shaver; Tori",
+  "Shaver; Tori",
+  "John P. Stein",
+  "Graber Products, Inc.",
+  "Watermark Paddlesports, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Claude Grossi",
+  "Lift-U",
+  "Cequent Towing Products, Inc.",
+  "Mccoy Richard W",
+  "Johnson Outdoors Inc.",
+  "Reese Products, Inc.",
+  "Blakley Michael C",
+  "Mccoy Richard W",
+  "Reese Products, Inc.",
+  "Allsop, Inc.",
+  "Allsop, Inc.",
+  "Allsop, Inc.",
+  "Cequent Towing Prod Inc",
+  "Keith Mangrum",
+  "Frederick William Jam Whitnall",
+  "Thule Sweden Ab",
+  "Chin-Sung Huang",
+  "Davis Brenton S",
+  "Cory Dugger",
+  "Statkus Sean C",
+  "Softride, Inc.",
+  "Softride, Inc.",
+  "Softride, Inc.",
+  "Softride, Inc.",
+  "WESTFALIA - Automotive GmbH",
+  "WESTFALIA - Automotive GmbH",
+  "Softride, Inc.",
+  "Dan Neuvelt",
+  "D.M. Brooks Global, Inc.",
+  "Ford Global Technologies",
+  "Ford Global Technologies, Llc",
+  "Leanna David L",
+  "Newage Products, Inc.",
+  "Softride, Inc.",
+  "Jpw Industries Inc.",
+  "Jpw Industries Inc.",
+  "Jpw Industries Inc.",
+  "Yakima Products, Inc.",
+  "Jpw Industries Inc.",
+  "Jpw Industries Inc.",
+  "DD Custom Industries, LLC",
+  "DD Custom Industries, LLC",
+  "Robert W Freet",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Saris Cycling Group, Inc.",
+  "Kuat Innovations Llc",
+  "Kuat Innovations, LLC",
+  "Kuat Innovations Llc",
+  "Alfredo Santeiro",
+  "East Mountain Outfitters Llc",
+  "East Mountain Outfitters Llc",
+  "East Mountain Outfitters Llc",
+  "East Mountain Outfitters Llc",
+  "Jimmy Ross Salyer",
+  "Steven Wynn Thompson",
+  "Charles H Keegan",
+  "Charles H Keegan",
+  "Thule Sweden AB",
+  "Drop IN Racks LLC",
+  "Quietkat, Inc.",
+  "Bell Sports, Inc.",
+  "Shingleback Off Road Pty Ltd",
+  "Peter C. VanAmburgh",
+  "Peter C. VanAmburgh"
+ ],
+ "assignee_current": [
+  "SOFTRIDE Inc"
+ ],
+ "application": "US08/277,678",
+ "priority_date": "1989-08-23",
+ "filing_date": "1994-07-18",
+ "publication_date": "1996-06-18",
+ "grant_date": "1996-06-18",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2013-06-18",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A support rack for carrying articles behind a vehicle is disclosed. The rack includes a base member, a forward beam, a rearward beam, a top member, and lock arms. The base member is securable to the rearward end of the vehicle. The forward and rearward beams are pivotally connected to the base member and project upwardly therefrom. The beams are parallel to each other and together form a parallelogram with the base member and the top member. The top member is pivotally connected to the forward and rearward beams. The lock arms are for releasably locking the forward beam and the rearward beam in upright positions above the base member. Support arms are also slidably coupled to the top member for securing bicycles thereon. A crank clamp attachment structure is also provided, which fits on top of the top member to hold extra bicycles. The crank clamp attachment structure includes crank clamps and wheel rails. A ski rack is also disclosed that may be pivotally coupled to the support rack.",
+ "family": [
+  "US5527146A"
+ ],
+ "cites": [
+  {
+   "pn": "US2431400A",
+   "title": "Vehicle mounted carrier bracket"
+  },
+  {
+   "pn": "US3606111A",
+   "title": "Tiltable frame ski rack for automobile trunk lids"
+  },
+  {
+   "pn": "US3656670A",
+   "title": "Motorcycle support"
+  },
+  {
+   "pn": "US3712522A",
+   "title": "Ski-mounting rack means"
+  },
+  {
+   "pn": "US3757975A",
+   "title": "Carrier frame for automobiles"
+  },
+  {
+   "pn": "US3854641A",
+   "title": "Article carrier for recreational vehicles"
+  },
+  {
+   "pn": "US4050616A",
+   "title": "Bumper-style bicycle carrying apparatus"
+  },
+  {
+   "pn": "US4078708A",
+   "title": "Rack for vehicle mounting of ski equipment"
+  },
+  {
+   "pn": "US4089448A",
+   "title": "Bicycle-ski rack for automobiles"
+  },
+  {
+   "pn": "US4189274A",
+   "title": "Two-wheeled cycle bumper carrier for motor vehicles"
+  },
+  {
+   "pn": "US4297069A",
+   "title": "Chair carrier"
+  },
+  {
+   "pn": "US4336897A",
+   "title": "Rack for bicycles"
+  },
+  {
+   "pn": "US4400129A",
+   "title": "Wheelchair carrier and loading device"
+  },
+  {
+   "pn": "US4403716A",
+   "title": "Automobile support rack"
+  },
+  {
+   "pn": "US4411580A",
+   "title": "Vehicle attached support for wheelchair transport"
+  },
+  {
+   "pn": "US4456421A",
+   "title": "Lifting apparatus"
+  },
+  {
+   "pn": "US4461413A",
+   "title": "Retractable, articulated carrier for vehicles"
+  },
+  {
+   "pn": "US4461410A",
+   "title": "Automobile bicycle carrying rack"
+  },
+  {
+   "pn": "US4573855A",
+   "title": "Swingable tire carrier"
+  },
+  {
+   "pn": "US4635835A",
+   "title": "Carrier apparatus for all terrain vehicle"
+  },
+  {
+   "pn": "US4640658A",
+   "title": "Demountable carrier for mounting on vehicles"
+  },
+  {
+   "pn": "US4673328A",
+   "title": "Lift/tilt-bed trailer"
+  },
+  {
+   "pn": "US4676414A",
+   "title": "Article carrier"
+  },
+  {
+   "pn": "US4813584A",
+   "title": "Detachable cargo carrier"
+  },
+  {
+   "pn": "US4826387A",
+   "title": "Vehicle roof rack"
+  },
+  {
+   "pn": "US5025932A",
+   "title": "Secure bicycle rack and carrier"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US5593076A",
+   "title": "Car carrier rack and car mount"
+  },
+  {
+   "pn": "US5685686A",
+   "title": "Article-carrying rack and mount for mounting the same"
+  },
+  {
+   "pn": "US5709521A",
+   "title": "Lift assist bicycle carrier for car rooftop"
+  },
+  {
+   "pn": "USD401195S",
+   "title": "Rack hitch mount"
+  },
+  {
+   "pn": "US5884826A",
+   "title": "Vehicle equipment rack"
+  },
+  {
+   "pn": "US5931362A",
+   "title": "Depressible securement assembly for a load carrier"
+  },
+  {
+   "pn": "US5996870A",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US6286738B1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "USD456694S1",
+   "title": "Securing hook for a bicycle rack"
+  },
+  {
+   "pn": "US6382487B1",
+   "title": "Carrier for a trailer-hitch receiver"
+  },
+  {
+   "pn": "US20020057960A1",
+   "title": "Wheelchair lift assembly having a lift arm support"
+  },
+  {
+   "pn": "USD458576S1",
+   "title": "Support arm"
+  },
+  {
+   "pn": "US6427854B1",
+   "title": "Bag and bicycle rack"
+  },
+  {
+   "pn": "US6443345B1",
+   "title": "Pivoting extensible rear hitch attachment for equipment carrier"
+  },
+  {
+   "pn": "USD470457S1",
+   "title": "Support arm for transformer table"
+  },
+  {
+   "pn": "US6561396B2",
+   "title": "Automobile cargo carrier system"
+  },
+  {
+   "pn": "US20030201290A1",
+   "title": "Angled ski rack attachment for a sports rack"
+  },
+  {
+   "pn": "US20040011837A1",
+   "title": "Multipositional apparatus for mounting to a receiver assembly"
+  },
+  {
+   "pn": "US20040035998A1",
+   "title": "Support arm"
+  },
+  {
+   "pn": "WO2003096840A3",
+   "title": "Transformer table assembly"
+  },
+  {
+   "pn": "US6732892B1",
+   "title": "Hitch carrying rack for all terrain vehicles"
+  },
+  {
+   "pn": "US20060062657A1",
+   "title": "Hitch mounted motorcycle carrier"
+  },
+  {
+   "pn": "US20060060623A1",
+   "title": "Bike carrying rack for automobile"
+  },
+  {
+   "pn": "US20060104767A1",
+   "title": "Game rack for an all terrain vehicle"
+  },
+  {
+   "pn": "US7111765B1",
+   "title": "Carrier rack system"
+  },
+  {
+   "pn": "EP1594724A4",
+   "title": "Article support rack for vehicle"
+  },
+  {
+   "pn": "US20070108245A1",
+   "title": "Device for up and down tilting of a load carrier attached at a vehicle"
+  },
+  {
+   "pn": "US20080085176A1",
+   "title": "Vehicle accessory hoist"
+  },
+  {
+   "pn": "US20080093404A1",
+   "title": "Vehicle mounted bicycle rack"
+  },
+  {
+   "pn": "US20080099522A1",
+   "title": "Hitch mounted carrier"
+  },
+  {
+   "pn": "US20100124479A1",
+   "title": "Lift assembly for a vehicle"
+  },
+  {
+   "pn": "US20100230453A1",
+   "title": "Roof bar for a motor vehicle"
+  },
+  {
+   "pn": "US20100260587A1",
+   "title": "Vehicle Mounted Lift Assembly"
+  },
+  {
+   "pn": "USD632634S1",
+   "title": "Vehicle rack"
+  },
+  {
+   "pn": "US20110057008A1",
+   "title": "Spring assist system for vehicle-mounted racks"
+  },
+  {
+   "pn": "US8065996B1",
+   "title": "Tailgate grill system"
+  },
+  {
+   "pn": "US20140346725A1",
+   "title": "Portable work holding device and assembly"
+  },
+  {
+   "pn": "US20150217703A1",
+   "title": "Trailer hitch receiver mounted collapsible workbench"
+  },
+  {
+   "pn": "US9180821B1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US9376063B2",
+   "title": "Vehicle carrier system"
+  },
+  {
+   "pn": "USD779386S1",
+   "title": "Hub for bicycle rack"
+  },
+  {
+   "pn": "USD780641S1",
+   "title": "Frame for bicycle rack"
+  },
+  {
+   "pn": "US9815415B2",
+   "title": "Adjustable bicycle carrier"
+  },
+  {
+   "pn": "US9932094B1",
+   "title": "Diving equipment organizing apparatus"
+  },
+  {
+   "pn": "US10035244B2",
+   "title": "Portable work holding device and assembly"
+  },
+  {
+   "pn": "EP2444286B1",
+   "title": "Load carrier for a motor vehicle"
+  },
+  {
+   "pn": "US10293757B2",
+   "title": "Pivoting hitch-type vehicle-mounted equipment carrier with equipment weight compensation feature"
+  },
+  {
+   "pn": "US10479284B1",
+   "title": "Load-bearing system for supporting cargo from a vehicle"
+  },
+  {
+   "pn": "US10668866B2",
+   "title": "Hitch-mounted bicycle carrier"
+  },
+  {
+   "pn": "US20200406830A1",
+   "title": "Sports equipment carrier and storage rack"
+  },
+  {
+   "pn": "US20220258030A1",
+   "title": "Apparatus for Transport, Storage and Lifting of Sporting Equipment"
+  },
+  {
+   "pn": "US11427045B2",
+   "title": "Receiver hitch clamp device"
+  },
+  {
+   "pn": "US11643001B1",
+   "title": "Vehicle mounted three wheeled cycle carrier with tilt loading carrier platform"
+  },
+  {
+   "pn": "EP4242065A1",
+   "title": "Bike carrier system"
+  },
+  {
+   "pn": "US20240075885A1",
+   "title": "Pivotable bicycle rack"
+  },
+  {
+   "pn": "US20250042339A1",
+   "title": "Accessory Rack Brace System"
+  },
+  {
+   "pn": "US12384302B2",
+   "title": "Bicycle carrier with damper"
+  },
+  {
+   "pn": "US12709234B2",
+   "title": "Vehicle rack"
+  },
+  {
+   "pn": "US20260326677A1",
+   "title": "Vehicle mounted transportation rack"
+  }
+ ],
+ "events": [
+  {
+   "date": "1990-09-26",
+   "type": "external-priority",
+   "title": "Priority claimed from US07/587,061"
+  },
+  {
+   "date": "1992-11-20",
+   "type": "external-priority",
+   "title": "Priority claimed from US07/979,800"
+  },
+  {
+   "date": "1994-07-18",
+   "type": "filed",
+   "title": "Application filed by SOFTRIDE Inc"
+  },
+  {
+   "date": "1994-07-18",
+   "type": "priority",
+   "title": "Priority to US08/277,678"
+  },
+  {
+   "date": "1994-09-23",
+   "type": "reassignment",
+   "title": "Assigned to SOFTRIDE, INC."
+  },
+  {
+   "date": "1995-06-07",
+   "type": "priority",
+   "title": "Priority to US08/484,410"
+  },
+  {
+   "date": "1996-06-18",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1996-06-18",
+   "type": "publication",
+   "title": "Publication of US5527146A"
+  },
+  {
+   "date": "2013-06-18",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}
