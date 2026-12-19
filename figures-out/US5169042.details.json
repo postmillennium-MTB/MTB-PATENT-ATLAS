@@ -1,0 +1,531 @@
+{
+ "number": "US5169042",
+ "title": "Bicycle carrying rack",
+ "inventors": [
+  "Bryant Y. Ching"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Graber Products, Inc.",
+  "Sumida, Jr.; George S.",
+  "Sargent Norbert F",
+  "Jantzen; Jerry E.",
+  "Despain; Steven S.",
+  "Biondo; Barry",
+  "Weiler Raywood C",
+  "Advanced Accessory Systems, Llc",
+  "Ewer; Darin",
+  "Davy; Charles E.",
+  "Bryan; Ken John",
+  "Liatti; Jeff",
+  "Aikins; Warren A.",
+  "Sportworks Northwest, Inc.",
+  "Chrysler Corporation",
+  "Stack; Martin O.",
+  "Ostrander; Jerry",
+  "William L. Mehls",
+  "Draw-Tite, Inc.",
+  "Draw-Tite, Inc.",
+  "David R. Sargent",
+  "Yakima Products, Inc.",
+  "Reese Products, Inc.",
+  "Draw-Tite, Inc.",
+  "Chiu Kuei Wang",
+  "Graber Products, Inc.",
+  "Reeves Michael K.",
+  "Fabio Pedrini",
+  "Watermark Paddlesports, Inc.",
+  "Threet Stephen W.",
+  "Chao-Kuang Chan",
+  "Frazeur Christopher M.",
+  "Jeff Prenger",
+  "Fabio Pedrini",
+  "Fabio Pedrini",
+  "Reeves Michael K",
+  "Byk-Rak, Llc",
+  "Silva Frank W Ii",
+  "Everthere Carriers, Llc",
+  "Midwest Bus Corporation",
+  "Everthere Carriers, L.L.C.",
+  "Midwest Bus Corporation",
+  "Everthere Carriers, Llc",
+  "Chris Sautter",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "R.A. Allen Company, Inc.",
+  "Yao-Huang Liu",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Hubco Automotive Limited",
+  "Steady Enterprises, LLC",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Marcus Robinson",
+  "Bernard Caumartin",
+  "Yakima Products, Inc.",
+  "安徽双鹿车业有限公司",
+  "Black Bear Licensing Limited",
+  "Black Bear Licensing Limited",
+  "1435894 Alberta Corp.",
+  "Frank McElligott",
+  "Lisa Snearl",
+  "Allen Global Fzco",
+  "Vessey Macpherson Ewan Callam",
+  "Raymond Ernest Waite",
+  "Negutz, Johann, Dipl.-Ing., 4000 Düsseldorf",
+  "Braasch, Hans, 4133 Neukirchen-Vluyn",
+  "Ken John Bryan",
+  "KRIGE &amp; COETZEE INDUSTRIAL DESIGNERS CC.",
+  "Suncast Corporation",
+  "Suncast Corporation",
+  "Gear Up Technologies Corporation",
+  "Gear Up Technologies Corporation",
+  "Fabio Pedrini",
+  "Gear Up Technologies Corporation",
+  "S Stearns",
+  "Wilson Ralph A",
+  "Webb Jr Grandville S",
+  "Orlando Deguevara",
+  "Marco, Inc.",
+  "Hoerner Griffith I",
+  "Hike-A-Bike Incorporated",
+  "Wyers Philip W",
+  "S Stearns",
+  "Wilson Ralph A",
+  "Hoerner Griffith I",
+  "Webb Jr Grandville S",
+  "Marco, Inc.",
+  "Orlando Deguevara",
+  "Hike-A-Bike Incorporated",
+  "Wyers Philip W",
+  "Graber Products, Inc.",
+  "Sumida, Jr.; George S.",
+  "Bryan; Ken John",
+  "Advanced Accessory Systems, Llc",
+  "Biondo; Barry",
+  "Sportworks Northwest, Inc.",
+  "Despain; Steven S.",
+  "Sargent Norbert F",
+  "Liatti; Jeff",
+  "Stack; Martin O.",
+  "Jantzen; Jerry E.",
+  "Reeves Michael K.",
+  "Sportworks Northwest, Inc.",
+  "Reeves Michael K",
+  "Davy; Charles E.",
+  "Weiler Raywood C",
+  "Ewer; Darin",
+  "Aikins; Warren A.",
+  "Chrysler Corporation",
+  "Ostrander; Jerry",
+  "Draw-Tite, Inc.",
+  "Draw-Tite, Inc.",
+  "Mehls; William L.",
+  "William L. Mehls",
+  "David R. Sargent",
+  "Draw-Tite, Inc.",
+  "Reese Products, Inc.",
+  "Yakima Products, Inc.",
+  "Watermark Paddlesports, Inc.",
+  "Watermark Paddlesports, Inc.",
+  "Chiu Kuei Wang",
+  "Graber Products, Inc.",
+  "Fabio Pedrini",
+  "Fabio Pedrini",
+  "Fabio Pedrini",
+  "Fabio Pedrini",
+  "Threet Stephen W.",
+  "Everthere Carriers, L.L.C.",
+  "Chao-Kuang Chan",
+  "Frazeur Christopher M.",
+  "Jeff Prenger",
+  "Fabio Pedrini",
+  "Fabio Pedrini",
+  "Byk-Rak, Llc",
+  "Byk-Rak, Llc",
+  "Silva Frank W Ii",
+  "Everthere Carriers, Llc",
+  "Midwest Bus Corporation",
+  "Midwest Bus Corporation",
+  "Everthere Carriers, L.L.C.",
+  "Midwest Bus Corporation",
+  "Midwest Bus Corporation",
+  "Yakima Products, Inc.",
+  "Yakima Innovation Development Corporation",
+  "Chris Sautter",
+  "Yakima Products, Inc.",
+  "Chris Sautter",
+  "Yakima Innovation Development Corporation",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Everthere Carriers, Llc",
+  "Hubco Automotive Limited",
+  "R.A. Allen Company, Inc.",
+  "R.A. Allen Company, Inc.",
+  "Yao-Huang Liu",
+  "Yao-Huang Liu",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Steady Enterprises, LLC",
+  "Marcus Robinson",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Bernard Caumartin",
+  "1435894 Alberta Corp.",
+  "安徽双鹿车业有限公司",
+  "Black Bear Licensing Limited",
+  "Allen Global Fzco",
+  "Black Bear Licensing Limited",
+  "Allen Global Fzco",
+  "Frank McElligott",
+  "Lisa Snearl",
+  "Allen Global Fzco"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US07/700,198",
+ "priority_date": "1989-10-10",
+ "filing_date": "1989-10-10",
+ "publication_date": "1992-12-08",
+ "grant_date": "1992-12-08",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2009-12-08",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A rack for carrying bicycles on the rear of a motor vehicle equipped with a trailer hitch which has an \"L\" shaped mounting leg (20) with a horizontal member (24) that slides into a draw bar of a class 3 trailer hitch. A rotatable beam (36) is disposed within a hole in the mounting leg and a pair of arms (44) are removably fixed one near each end. The arms are in U-shape and are made in two parts removable by a slip joint (48). The arms hold the bicycles therebetween onto the frames and one of the sections of each arm is removable allowing the arm to be locked around the bicycle frame. Padlocks (34) or pins (32) and (42) with spring clips lock the rack in place and the bicycles onto the rack. A second embodiment attaches to a class 1 or 2 trailer hitch and is identical, except the \"L\" shaped mounting leg is replaced by a vertical column (62) and a stud (66) interfaces with the hitch.",
+ "family": [
+  "US5169042A",
+  "WO1991005693A1"
+ ],
+ "cites": [
+  {
+   "pn": "US3794227A",
+   "title": "Bicycle carrier for vehicles"
+  },
+  {
+   "pn": "US4352363A",
+   "title": "Collapsible bicycle storage assembly"
+  },
+  {
+   "pn": "US4640658A",
+   "title": "Demountable carrier for mounting on vehicles"
+  },
+  {
+   "pn": "US4676414A",
+   "title": "Article carrier"
+  },
+  {
+   "pn": "US4676413A",
+   "title": "Vehicle frame mounted bicycle carrier"
+  },
+  {
+   "pn": "US4726499A",
+   "title": "Collapsible load and lift carrier attachment for vehicles"
+  },
+  {
+   "pn": "US4856686A",
+   "title": "Cargo carrier"
+  },
+  {
+   "pn": "US5004133A",
+   "title": "Detachable article carrier assembly"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US5373978A",
+   "title": "Carrier for sporting goods"
+  },
+  {
+   "pn": "US5454496A",
+   "title": "Shiftable load carrier and trailer hitch attachment"
+  },
+  {
+   "pn": "USD363695S",
+   "title": "Outboard boat motor carrier"
+  },
+  {
+   "pn": "US5560526A",
+   "title": "Cycle rack and bike rack"
+  },
+  {
+   "pn": "US5579972A",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US5593076A",
+   "title": "Car carrier rack and car mount"
+  },
+  {
+   "pn": "USD377334S",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US5615904A",
+   "title": "Drawbar coupler for an automotive vehicle hitch rack"
+  },
+  {
+   "pn": "US5641108A",
+   "title": "Bicycle and ski carrier for attachment to an automobile receiver hitch"
+  },
+  {
+   "pn": "US5649656A",
+   "title": "Receiver hitch boat and canoe rack"
+  },
+  {
+   "pn": "US5662256A",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US5664687A",
+   "title": "Retractable bicycle rack and method of using same"
+  },
+  {
+   "pn": "US5690260A",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US5692659A",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US5749694A",
+   "title": "Rear lift gate-mounted bicycle mount for passenger van"
+  },
+  {
+   "pn": "US5803330A",
+   "title": "Sport rack"
+  },
+  {
+   "pn": "US5810542A",
+   "title": "Load securing device for a vehicle and methods of constructing and utilizing same"
+  },
+  {
+   "pn": "US5862966A",
+   "title": "Carrier and bicycle mount apparatus for vehicles"
+  },
+  {
+   "pn": "US5996869A",
+   "title": "Hitch mounted cargo carrier"
+  },
+  {
+   "pn": "US6006973A",
+   "title": "Hitch mounted cargo carrier bike rack adapter"
+  },
+  {
+   "pn": "US6186729B1",
+   "title": "Portable rack"
+  },
+  {
+   "pn": "US6286738B1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US6345750B1",
+   "title": "Article carrier with bicycle stabilization bar"
+  },
+  {
+   "pn": "US6357780B1",
+   "title": "Anti-rattle trailer hitch"
+  },
+  {
+   "pn": "US6503019B1",
+   "title": "Replaceable top tube for bicycles"
+  },
+  {
+   "pn": "US6602015B1",
+   "title": "Removable bicycle beam"
+  },
+  {
+   "pn": "US20030209582A1",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US6761297B1",
+   "title": "Ride ready vehicle-mounted bicycle carrier"
+  },
+  {
+   "pn": "US6773200B2",
+   "title": "Hitch-mountable recreational equipment rack"
+  },
+  {
+   "pn": "US20050035167A1",
+   "title": "Apparatus for carrying cargo"
+  },
+  {
+   "pn": "US20050104305A1",
+   "title": "Device for fixing handlebar of bicycle which is mounted on rack of motor vehicle"
+  },
+  {
+   "pn": "US20050184013A1",
+   "title": "Device and method for storing a hitch mounted device"
+  },
+  {
+   "pn": "US20060060622A1",
+   "title": "Vehicle mounted bicycle carrier"
+  },
+  {
+   "pn": "US7044347B1",
+   "title": "Interlock arrangement for an extendible and retractable stabilizer for use in a bicycle carrier"
+  },
+  {
+   "pn": "US20060273126A1",
+   "title": "Bicycle Support With Pivoting Wheel Engagement Member"
+  },
+  {
+   "pn": "US20070000962A1",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US20070069534A1",
+   "title": "Bumper and bike rack assembly"
+  },
+  {
+   "pn": "US20070108732A1",
+   "title": "Pintle hitch lock"
+  },
+  {
+   "pn": "US20070164069A1",
+   "title": "Apparatus for carrying cargo"
+  },
+  {
+   "pn": "US20070251964A1",
+   "title": "Quick connect system for a bicycle rack assembly"
+  },
+  {
+   "pn": "US20070280807A1",
+   "title": "Lift assembly"
+  },
+  {
+   "pn": "US20080067209A1",
+   "title": "Releasable mounting of bicycle rack on vehicle bumper"
+  },
+  {
+   "pn": "US20090056592A1",
+   "title": "Combined cargo carrier and portable table"
+  },
+  {
+   "pn": "US20090120986A1",
+   "title": "Pivoting hitch-mountable bicycle carrier"
+  },
+  {
+   "pn": "US8146786B2",
+   "title": "Cargo bed extender"
+  },
+  {
+   "pn": "US20120091180A1",
+   "title": "Compact folding bicycle carrier for motor vehicles"
+  },
+  {
+   "pn": "US20130062487A1",
+   "title": "Bike Carrying Device"
+  },
+  {
+   "pn": "US9187047B2",
+   "title": "Retention dock"
+  },
+  {
+   "pn": "US9376063B2",
+   "title": "Vehicle carrier system"
+  },
+  {
+   "pn": "US9409527B2",
+   "title": "Extendable roof rack"
+  },
+  {
+   "pn": "USRE46253E1",
+   "title": "Adjustable vehicle carrier for a rollator"
+  },
+  {
+   "pn": "USD779386S1",
+   "title": "Hub for bicycle rack"
+  },
+  {
+   "pn": "USD780641S1",
+   "title": "Frame for bicycle rack"
+  },
+  {
+   "pn": "US9815415B2",
+   "title": "Adjustable bicycle carrier"
+  },
+  {
+   "pn": "US9988117B2",
+   "title": "Transition area bicycle rack"
+  },
+  {
+   "pn": "US9995064B2",
+   "title": "Blocking mechanism for preventing the opening of tail gates and related rear doors on light trucks and SUVS"
+  },
+  {
+   "pn": "US10040403B2",
+   "title": "Crossbar clamp actuator"
+  },
+  {
+   "pn": "CN111806539A",
+   "title": "Electric motor car production is dragged from device"
+  },
+  {
+   "pn": "WO2022177608A1",
+   "title": "Carrier device for securing an accessory to a vehicle"
+  },
+  {
+   "pn": "WO2023033844A1",
+   "title": "Carrier device for securing an accessory to a vehicle"
+  },
+  {
+   "pn": "US20230123091A1",
+   "title": "Security barrier for outward-swing doors of vehicles and method thereof"
+  },
+  {
+   "pn": "US12059993B1",
+   "title": "Cargo trailer access door security barrier"
+  },
+  {
+   "pn": "US12687057B1",
+   "title": "Adjustable lock for inward opening doors"
+  },
+  {
+   "pn": "US12774715B2",
+   "title": "Suction cup with potting material"
+  }
+ ],
+ "events": [
+  {
+   "date": "1989-10-10",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "1992-12-08",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1992-12-08",
+   "type": "publication",
+   "title": "Publication of US5169042A"
+  },
+  {
+   "date": "2009-12-08",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}

@@ -1,0 +1,508 @@
+{
+ "number": "US6968986",
+ "title": "Bus bicycle rack having a spring operated wheel lock",
+ "inventors": [
+  "Jeffrey M. Lloyd",
+  "Wesley J. Blanchard",
+  "H. Dieter Featherman",
+  "Michael Baker"
+ ],
+ "assignee_original": [
+  "Altair Engineering Inc",
+  "Crouch Samuel Wesley",
+  "Gerald Stewart",
+  "Lloyd Jeffrey M.",
+  "Yakima Products, Inc.",
+  "Charles Michael Lyons",
+  "Byk-Rak, Llc",
+  "Partech",
+  "Midwest Bus Corporation",
+  "Midwest Bus Corporation",
+  "O'reilly Sean Joseph",
+  "Chris Sautter",
+  "Robert Miller",
+  "Robert Miller",
+  "Hon Hai Precision Ind. Co., Ltd.",
+  "주식회사 태성스틸이엔씨",
+  "Saris Cycling Group, Inc.",
+  "Justin Huntington",
+  "Daniel Glen Wolfe",
+  "Yakima Products, Inc.",
+  "Daniel Glen Wolfe",
+  "Cequent Performance Products, Inc.",
+  "Hubco Automotive Limited",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "景福事業股份有限公司",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "倪晋挺",
+  "Thule Sweden Ab",
+  "Horizon Global Americas Inc.",
+  "Jon Hixson",
+  "Kuat Innovations Llc",
+  "Saris Cycling Group, Inc.",
+  "J.R. Setina Manufacturing Co.",
+  "Thule Sweden Ab",
+  "Luis A. Zapiach",
+  "Carrosserie Vincent Et Fils",
+  "Carrosserie Vincent Et Fils",
+  "Che-Lin Liu",
+  "Byk-Rak, Division Of Hogan Mfg., Inc.",
+  "Falch Benjamin",
+  "Ningbo Innrack Technology Co., Ltd.",
+  "Herbert J Mccauley",
+  "Raymond O Mork",
+  "Frank H. Cooper",
+  "Melwyn Daugherty",
+  "R Kjensmo",
+  "Biehn Tim E",
+  "Fine Richard A",
+  "Taft; William O.",
+  "Advanced Accessory Systems L.L.C.",
+  "Montani; John J.",
+  "Sportworks Northwest, Inc.",
+  "Colan; Peter V.",
+  "Phillips; Cal M.",
+  "Bomar Industries, Inc.",
+  "Ihalainen; Kalevi",
+  "Shaver; Tori",
+  "Chiu; Michael",
+  "Sportworks Northwest, Inc.",
+  "Mehls; William L.",
+  "Bogan; Joel B.",
+  "Lipscomb; Allen G.",
+  "Mclemore John D.",
+  "Herbert J Mccauley",
+  "Raymond O Mork",
+  "Frank H. Cooper",
+  "Melwyn Daugherty",
+  "R Kjensmo",
+  "Biehn Tim E",
+  "Fine Richard A",
+  "Sportworks Northwest, Inc.",
+  "Phillips; Cal M.",
+  "Taft; William O.",
+  "Bomar Industries, Inc.",
+  "Advanced Accessory Systems L.L.C.",
+  "Montani; John J.",
+  "Ihalainen; Kalevi",
+  "Colan; Peter V.",
+  "Mehls; William L.",
+  "Shaver; Tori",
+  "Sportworks Northwest, Inc.",
+  "Lipscomb; Allen G.",
+  "Chiu; Michael",
+  "Bogan; Joel B.",
+  "Mclemore John D.",
+  "Lloyd Jeffrey M.",
+  "Altair Engineering, Inc.",
+  "Crouch Samuel Wesley",
+  "Gerald Stewart",
+  "Sportworks Northwest, Inc.",
+  "Sportworks Northwest, Inc.",
+  "Charles Michael Lyons",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "O'reilly Sean Joseph",
+  "Byk-Rak, Llc",
+  "Byk-Rak, Llc",
+  "Partech Sarl",
+  "Partech",
+  "Midwest Bus Corporation",
+  "Midwest Bus Corporation",
+  "Midwest Bus Corporation",
+  "Midwest Bus Corporation",
+  "Saris Cycling Group, Inc.",
+  "Chris Sautter",
+  "Yakima Products, Inc.",
+  "Hubco Automotive Limited",
+  "Hon Hai Precision Ind. Co., Ltd.",
+  "Robert Miller",
+  "Robert Miller",
+  "주식회사 태성스틸이엔씨",
+  "Justin Huntington",
+  "Justin Huntington",
+  "Yakima Products, Inc.",
+  "Daniel Glen Wolfe",
+  "Daniel Glen Wolfe",
+  "Daniel Glen Wolfe",
+  "Cequent Performance Products, Inc.",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Horizon Global Americas Inc.",
+  "景福事業股份有限公司",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Jon Hixson",
+  "倪晋挺",
+  "Kuat Innovations Llc",
+  "Kuat Innovations Llc",
+  "Kuat Innovations LLC",
+  "Kuat Innovations LLC",
+  "Kuat Innovations Llc",
+  "J.R. Setina Manufacturing Co.",
+  "Saris Cycling Group, Inc.",
+  "Byk-Rak, Division Of Hogan Mfg., Inc.",
+  "Luis A. Zapiach",
+  "Luis A. Zapiach",
+  "Carrosserie Vincent Et Fils",
+  "Carrosserie Vincent Et Fils",
+  "Carrosserie Vincent Et Fils",
+  "Carrosserie Vincent Et Fils",
+  "Che-Lin Liu",
+  "Che-Lin Liu",
+  "Falch Benjamin",
+  "Benjamin Falch",
+  "Ningbo Innrack Technology Co., Ltd."
+ ],
+ "assignee_current": [
+  "Byk-Rak, Division of Hogan Manufacturing Inc"
+ ],
+ "application": "US10/368,254",
+ "priority_date": "2002-06-20",
+ "filing_date": "2003-02-18",
+ "publication_date": "2005-11-29",
+ "grant_date": "2005-11-29",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2023-02-18",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle rack is provided for connection to a vehicle, and especially a bus for the transport of a bicycle. The bicycle rack has a frame pivotally connected to a bracket which is connectable to a front of a bus. A pair of elongate cradles traverse the frame of the rack. Each elongate cradle is capable of receiving a bicycle. Each elongate cradle includes a rear wheel cradle and a front wheel cradle. The front wheel cradle has a spring operated wheel lock. The wheel lock includes a rotatable armature which overlays and holds the front tire of the bicycle in a locked position. The armature is actuated by the weight of the front wheel or by the manual activation of an adjacent handle.",
+ "family": [
+  "US6968986B1"
+ ],
+ "cites": [
+  {
+   "pn": "US3116836A",
+   "title": "Bicycle stand"
+  },
+  {
+   "pn": "US3355028A",
+   "title": "Portable bicycle stand"
+  },
+  {
+   "pn": "US3367548A",
+   "title": "Front carrier for motorcycle"
+  },
+  {
+   "pn": "US3529737A",
+   "title": "Motorcycle carrier for vehicles"
+  },
+  {
+   "pn": "US3744689A",
+   "title": "Carriers,utilizing wheel supports,hold downs and loaders for two wheel vehicles carried on cars,trucks,and other vehicles"
+  },
+  {
+   "pn": "US5269446A",
+   "title": "Bicycle rack for recreational vehicle"
+  },
+  {
+   "pn": "US5360151A",
+   "title": "Easy to load vehicle-top carrier for bicycles"
+  },
+  {
+   "pn": "US5579973A",
+   "title": "Carrier for lightweight two wheel vehicles, with capability for also towing a trailer"
+  },
+  {
+   "pn": "US5685469A",
+   "title": "Swing-down carriers with top actuators"
+  },
+  {
+   "pn": "US5690259A",
+   "title": "Modular bicycle rack system"
+  },
+  {
+   "pn": "US5692659A",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US5794828A",
+   "title": "Racking system for transporting a bicycle"
+  },
+  {
+   "pn": "US5833074A",
+   "title": "Fast-loading, protective bicycle rack"
+  },
+  {
+   "pn": "US5941397A",
+   "title": "Bicycle holder"
+  },
+  {
+   "pn": "US5944198A",
+   "title": "Bicycle stand"
+  },
+  {
+   "pn": "US5996870A",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US6047869A",
+   "title": "Bicycle carrying frame on a vehicle"
+  },
+  {
+   "pn": "US6053336A",
+   "title": "Wheel retention device with externally rotatable multi-faceted retention ring"
+  },
+  {
+   "pn": "US6089430A",
+   "title": "Bicycle mount apparatus for vehicles"
+  },
+  {
+   "pn": "US6092706A",
+   "title": "B.C. bicycle rack"
+  },
+  {
+   "pn": "US6095387A",
+   "title": "Multipurpose carrier"
+  },
+  {
+   "pn": "US6244483B1",
+   "title": "Carrier device"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20040004099A1",
+   "title": "Motorcycle lifting device and carrier rack assembly"
+  },
+  {
+   "pn": "US20050056672A1",
+   "title": "Vehicle rack"
+  },
+  {
+   "pn": "US20050199670A1",
+   "title": "Bus bicycle rack having a spring operated wheel lock"
+  },
+  {
+   "pn": "US20060029483A1",
+   "title": "Ready-to-ride bicycle carrier assembly"
+  },
+  {
+   "pn": "US7150359B1",
+   "title": "Motorcycle wheel stand for parking and transport"
+  },
+  {
+   "pn": "US20070069534A1",
+   "title": "Bumper and bike rack assembly"
+  },
+  {
+   "pn": "EP1849655A1",
+   "title": "Bicycle transport device"
+  },
+  {
+   "pn": "US20070251964A1",
+   "title": "Quick connect system for a bicycle rack assembly"
+  },
+  {
+   "pn": "US20080067209A1",
+   "title": "Releasable mounting of bicycle rack on vehicle bumper"
+  },
+  {
+   "pn": "US7437854B1",
+   "title": "Stabilizer system for portable structure"
+  },
+  {
+   "pn": "US20090120984A1",
+   "title": "Hitch-mountable bicycle carrier"
+  },
+  {
+   "pn": "US20090232628A1",
+   "title": "Apparatus for mounting a motorcycle on a carrier"
+  },
+  {
+   "pn": "US20090263220A1",
+   "title": "Motorcycle carriers"
+  },
+  {
+   "pn": "US7628641B2",
+   "title": "Board-to-board connector assembly having pull tab"
+  },
+  {
+   "pn": "KR200448618Y1",
+   "title": "Bicycle attachment structure of bus mounting deck"
+  },
+  {
+   "pn": "US7946432B1",
+   "title": "Dual level bicycle parking system"
+  },
+  {
+   "pn": "US20120312763A1",
+   "title": "Display Apparatus"
+  },
+  {
+   "pn": "US20140183237A1",
+   "title": "Bicycle rack installable in a pickup truck bed or trailer"
+  },
+  {
+   "pn": "US9187047B2",
+   "title": "Retention dock"
+  },
+  {
+   "pn": "US9254791B2",
+   "title": "Bicycle rack installable in a pickup truck bed or trailer"
+  },
+  {
+   "pn": "US20160068111A1",
+   "title": "Bike carrier"
+  },
+  {
+   "pn": "US9409527B2",
+   "title": "Extendable roof rack"
+  },
+  {
+   "pn": "USD779386S1",
+   "title": "Hub for bicycle rack"
+  },
+  {
+   "pn": "USD780641S1",
+   "title": "Frame for bicycle rack"
+  },
+  {
+   "pn": "TWI579187B",
+   "title": "Bicycle frame shock absorption structure"
+  },
+  {
+   "pn": "US9815415B2",
+   "title": "Adjustable bicycle carrier"
+  },
+  {
+   "pn": "US10040403B2",
+   "title": "Crossbar clamp actuator"
+  },
+  {
+   "pn": "CN109017594A",
+   "title": "The preposition bicycle rack of bus"
+  },
+  {
+   "pn": "US20190016270A1",
+   "title": "Vehicle mounted bicycle carrier"
+  },
+  {
+   "pn": "US10399506B2",
+   "title": "Cargo carrier assembly with hinge mechanism"
+  },
+  {
+   "pn": "US10780854B1",
+   "title": "Push bumper integrated with bike rack"
+  },
+  {
+   "pn": "US11208167B2",
+   "title": "Bicycle rack with actuated arm"
+  },
+  {
+   "pn": "US11299225B1",
+   "title": "Dual level bicycle rack"
+  },
+  {
+   "pn": "US11325540B2",
+   "title": "Bike carrier"
+  },
+  {
+   "pn": "US11390222B2",
+   "title": "Vehicular rack having modular design with outside handle and quick release"
+  },
+  {
+   "pn": "US20230042341A1",
+   "title": "Motorized rack for a vehicle"
+  },
+  {
+   "pn": "FR3132064A1",
+   "title": "Bicycle carrier device for coaches"
+  },
+  {
+   "pn": "FR3132063A1",
+   "title": "Bicycle carrier device for coaches"
+  },
+  {
+   "pn": "US20240034244A1",
+   "title": "Bicycle Carrier"
+  },
+  {
+   "pn": "US12221074B2",
+   "title": "Bicycle rack and lighting assembly"
+  },
+  {
+   "pn": "AT528840A1",
+   "title": "bicycle carrier"
+  },
+  {
+   "pn": "US12691832B1",
+   "title": "Integrated vehicle rack"
+  }
+ ],
+ "events": [
+  {
+   "date": "2003-02-18",
+   "type": "filed",
+   "title": "Application filed by Altair Engineering Inc"
+  },
+  {
+   "date": "2003-02-18",
+   "type": "priority",
+   "title": "Priority to US10/368,254"
+  },
+  {
+   "date": "2003-06-02",
+   "type": "reassignment",
+   "title": "Assigned to ALTAIR ENGINEERING, INC."
+  },
+  {
+   "date": "2005-03-11",
+   "type": "priority",
+   "title": "Priority to US11/077,613"
+  },
+  {
+   "date": "2005-11-29",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2005-11-29",
+   "type": "publication",
+   "title": "Publication of US6968986B1"
+  },
+  {
+   "date": "2015-08-18",
+   "type": "reassignment",
+   "title": "Assigned to BYKRAK, LLC"
+  },
+  {
+   "date": "2023-02-18",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "2024-12-05",
+   "type": "reassignment",
+   "title": "Assigned to HOGAN MFG., INC."
+  },
+  {
+   "date": "2024-12-19",
+   "type": "reassignment",
+   "title": "Assigned to BYK-RAK, DIVISION OF HOGAN MFG., INC."
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}
