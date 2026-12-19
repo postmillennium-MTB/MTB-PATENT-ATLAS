@@ -1,0 +1,116 @@
+{
+ "number": "US10875442",
+ "title": "Bicycle mounting system",
+ "inventors": [
+  "James Broadus Combs, Jr.",
+  "James Broadus Combs"
+ ],
+ "assignee_original": [
+  "Tsuga Canopies LLC",
+  "GM Global Technology Operations LLC",
+  "Rivian Ip Holdings, Llc",
+  "Terry Endres",
+  "Casey Chambers",
+  "Addy Thomas Michael",
+  "Robert Hope",
+  "Shaw Michael B",
+  "Slocum Jonathan C",
+  "Addy Thomas Michael",
+  "Robert Hope",
+  "Shaw Michael B",
+  "Slocum Jonathan C",
+  "GM Global Technology Operations LLC",
+  "GM Global Technology Operations LLC",
+  "Rivian Ip Holdings, Llc",
+  "Casey Chambers",
+  "Terry Endres"
+ ],
+ "assignee_current": [
+  "Tsuga Canopies LLC"
+ ],
+ "application": "US16/602,131",
+ "priority_date": "2019-08-12",
+ "filing_date": "2019-08-12",
+ "publication_date": "2020-12-29",
+ "grant_date": "2020-12-29",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2039-08-12",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A mounting system for mounting a bicycle to the tailgate of a truck bed. The mounting system includes at least a frame pad and a fork pad. The frame pad is directly attached to the bicycle's down tube and includes a handlebar strap that captures the handlebar in a positioning that renders the bicycle unridable. A fork pad for direct attachment to the bicycle's fork. The frame pad and fork pad include multiple layers of textile materials and multiple layers of cushioning materials. The multilayer frame pad and multilayer fork pad provide durability and protection for both the bicycle and the truck. The mounting system allows for easy attachment and detachment directly to the bicycle. By attaching to the bicycle rather than the truck itself, the mounting system avoids damage to the truck's parts and paint. The mounting system's direct attachment to the bicycle rather than to the truck also provides for a much greater ease of use, as compared to the mounting systems of the prior art. The mounting system may also include leashes for added horizontal bicycle stability.",
+ "family": [
+  "US10875442B1"
+ ],
+ "cites": [
+  {
+   "pn": "US20030129038A1",
+   "title": "Vehicle rear door tie-down kit"
+  },
+  {
+   "pn": "US6932550B1",
+   "title": "Motorcycle anchoring device"
+  },
+  {
+   "pn": "US20080145168A1",
+   "title": "Anchoring system for motorized and non-motorized craft"
+  },
+  {
+   "pn": "US7901169B2",
+   "title": "Tie down device for securing vehicles with handlebars for transport"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20230033863A1",
+   "title": "Bike rack for tailgate that includes major and minor gates"
+  },
+  {
+   "pn": "US20240149795A1",
+   "title": "Interchangeable member for a vehicle"
+  },
+  {
+   "pn": "US12246935B1",
+   "title": "Attachable grip handle"
+  },
+  {
+   "pn": "US12741521B2",
+   "title": "Tailgate covering with modular pads"
+  }
+ ],
+ "events": [
+  {
+   "date": "2019-08-12",
+   "type": "filed",
+   "title": "Application filed by Tsuga Canopies LLC"
+  },
+  {
+   "date": "2019-08-12",
+   "type": "priority",
+   "title": "Priority to US16/602,131"
+  },
+  {
+   "date": "2020-12-29",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2020-12-29",
+   "type": "publication",
+   "title": "Publication of US10875442B1"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2039-08-12",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}
