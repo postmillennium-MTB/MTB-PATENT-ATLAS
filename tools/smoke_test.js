@@ -611,6 +611,19 @@ const MIN_EXPECTED_CARDS = 1; // any of these terms returning 0 is itself suspic
     if (!ghostSel) { console.error('::error::A lost pointerup left the constellation ignoring taps.'); process.exitCode = 1; }
     console.log(`constellation tap after a drag selects a dot: ${tapSel}`);
     if (!tapSel) { console.error('::error::A tap on a constellation dot after a drag did not select it.'); process.exitCode = 1; }
+    /* Back button: hidden after one dot, shown after a second, returns to the first and hides again. */
+    const back = await (async () => {
+      await p.evaluate(() => { citeSelect(null); CITE.back = []; });   // deselect first (that remembers the old dot), then wipe the history
+      const [a, b2] = await p.evaluate(() => CITE.N.filter(n => n.cin > 0).slice(0, 2).map(n => n.ref));
+      const read = () => p.evaluate(() => ({ hidden: document.getElementById('cmBack').hidden, sel: CITE.sel && CITE.sel.ref }));
+      const pick = r => p.evaluate(ref => citeSelect(CITE.N.find(n => n.ref === ref)), r);
+      await pick(a); const s1 = await read();
+      await pick(b2); const s2 = await read();
+      await p.click('#cmBack'); await p.waitForTimeout(300); const s3 = await read();
+      return { ok: s1.hidden && !s2.hidden && s3.sel === a && s3.hidden, s1, s2, s3 };
+    })();
+    console.log(`constellation Back button: hidden after one dot, shown after two, returns to the first: ${back.ok}`);
+    if (!back.ok) { console.error(`::error::The constellation Back button misbehaved: ${JSON.stringify(back)}`); process.exitCode = 1; }
     console.log(`constellation touch: finger 15px off a dot pulls=${got.pull}, errors: ${JSON.stringify(errs)}`);
     if (!got.pull || errs.length) { console.error('::error::A fingertip near a constellation dot did not grab it.'); process.exitCode = 1; }
     await ctx.close();
