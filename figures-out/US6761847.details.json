@@ -1,0 +1,467 @@
+{
+ "number": "US6761847",
+ "title": "Method for producing a bicycle wheel rim",
+ "inventors": [
+  "Mario Meggiolan"
+ ],
+ "assignee_original": [
+  "Campagnolo SRL",
+  "Jason Schiers",
+  "Ulrich Eberth",
+  "Campagnolo S.R.L.",
+  "Airbus Deutschland Gmbh",
+  "Campagnolo, S.R.L.",
+  "Koziatek Stanley F",
+  "Salomon S.A.",
+  "Dt Swiss Inc.",
+  "Campagnolo S.R.I.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Trek Bicycle Corporation",
+  "Salomon S.A.",
+  "Andreas Reuteler",
+  "Compositech, Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Chieh-Sheng Cheng",
+  "Mad Fibers, Llc",
+  "Reynolds Cycling Llc",
+  "Brainco Composites Inc.",
+  "Reynolds Cycling, Llc",
+  "Cayucos Cowboys, Llc",
+  "Mtd Products Inc",
+  "Carbofibretec Gmbh",
+  "Bayerische Motoren Werke Aktiengesellschaft",
+  "Marshal Industrial Corp.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Adultimum Ag.",
+  "Sram, Llc",
+  "Marshal Industrial Corp.",
+  "Dt Swiss Inc.",
+  "Dt Swiss Inc.",
+  "Campagnolo Srl",
+  "Xentis Composite Produktions &",
+  "Mavic Sa",
+  "Xentis Composite Produktions &",
+  "Bertelson Peter C.",
+  "Campagnolo Srl",
+  "Campagnolo Srl",
+  "Campagnolo Srl",
+  "Salomon Sa",
+  "明安国际企业股份有限公司",
+  "Campagnolo Srl",
+  "李世鹏",
+  "Dt Swiss Ag",
+  "Campagnolo Srl",
+  "Campagnolo Srl",
+  "Campagnolo Srl",
+  "Campagnolo Srl",
+  "Carbonsports Gmbh",
+  "王景山",
+  "Olivier Philippot",
+  "書偉 林",
+  "Protension Composites",
+  "厦门新富复材科技有限公司",
+  "深圳市喜德盛碳纤科技有限公司",
+  "Campagnolo S.r.l.",
+  "Shimano Inc.",
+  "ThyssenKrupp Carbon Components GmbH",
+  "娄虹",
+  "金性永",
+  "东华大学",
+  "三菱丽阳株式会社",
+  "厦门鸿基伟业复材科技有限公司",
+  "野宝科技股份有限公司",
+  "冉宏星",
+  "上海迪诺克新材料科技有限公司",
+  "三貴ホールディングス株式会社",
+  "株式会社神戸製鋼所",
+  "Fokker Aerostructures Bv",
+  "Munich Composites Gmbh",
+  "Campagnolo Srl",
+  "Sram, Llc",
+  "マーシャル インダストリアル コープ．",
+  "滁州佳诚模具制造有限公司",
+  "亚猎士科技股份有限公司",
+  "哈尔滨理工大学",
+  "Safran Aircraft Engines",
+  "龙台工业股份有限公司",
+  "龙台工业股份有限公司",
+  "CSS Composites LLC",
+  "翔鵬科技股份有限公司",
+  "Campagnolo S.r.l.",
+  "Latecoere",
+  "Dt Swiss Ag",
+  "Sargent Leigh R",
+  "Enders; Mark L.",
+  "Compositech, Inc.",
+  "Shimano, Inc.",
+  "Polymeric Corporation The",
+  "Ferrary J P",
+  "新家工業株式会社",
+  "Honda Motor Co Ltd",
+  "Toray Ind Inc",
+  "Araya Kogyo Kk",
+  "Arredondo Jr Rene N",
+  "Hms Antriebssysteme Gmbh",
+  "Olson Paul D",
+  "Martin Pierre",
+  "帝人株式会社",
+  "Olson; P. Douglas",
+  "Ishikawajima Harima Heavy Ind Co Ltd",
+  "Hms Antriebssysteme Gmbh",
+  "日本石油株式会社",
+  "Hms Antriebssysteme Gmbh",
+  "Hms Antriebssysteme Gmbh",
+  "オージーケー技研株式会社",
+  "O G K Giken Kk",
+  "Campagnolo Srl",
+  "Radius Engineering, Inc.",
+  "Nimble Bicycle Company",
+  "Alex Machine Industrial Co Ltd",
+  "Sargent Leigh R",
+  "Enders; Mark L.",
+  "Compositech, Inc.",
+  "Shimano, Inc.",
+  "Polymeric Corporation The",
+  "Reynolds Cycling, Llc",
+  "Reynolds Cycling Llc",
+  "Airbus Deutschland Gmbh",
+  "Jason Schiers",
+  "Campagnolo S.R.L.",
+  "Campagnolo, S.p.l.",
+  "Ulrich Eberth",
+  "Campagnolo S.R.I.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo, S.R.L.",
+  "Campagnolo, S.R.L.",
+  "K.G. Motors, Inc.",
+  "Koziatek Stanley F",
+  "Koziatek Stanley F",
+  "K.G. Motors, Inc.",
+  "Koziatek Stanley F",
+  "K.G. Motors, Inc.",
+  "Stanley F. Koziatek",
+  "K.G. Motors, Inc.",
+  "Salomon S.A.",
+  "Salomon S.A.S.",
+  "Dt Swiss Inc.",
+  "Dt Swiss Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Trek Bicycle Corporation",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Salomon S.A.",
+  "Salomon S.A.S.",
+  "Shimano Inc.",
+  "Andreas Reuteler",
+  "Dt Swiss Inc.",
+  "Andreas Reuteler",
+  "Dt Swiss, Inc.",
+  "Compositech, Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Chieh-Sheng Cheng",
+  "Carbotec Industrial Co., Ltd.",
+  "Mad Fibers, Llc",
+  "Reynolds Cycling Llc",
+  "Brainco Composites Inc.",
+  "Reynolds Cycling, Llc",
+  "Mtd Products Inc",
+  "Mtd Products Inc",
+  "Mtd Products Inc.",
+  "Cayucos Cowboys, Llc",
+  "Cayucos Cowboys, Llc",
+  "Carbofibretec Gmbh",
+  "Bayerische Motoren Werke Aktiengesellschaft",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Marshal Industrial Corp.",
+  "Marshal Industrial Corp.",
+  "Adultimum Ag.",
+  "Dt Swiss Inc.",
+  "Dt Swiss Inc.",
+  "Marshal Industrial Corp."
+ ],
+ "assignee_current": [
+  "Campagnolo SRL"
+ ],
+ "application": "US10/073,411",
+ "priority_date": "2001-02-13",
+ "filing_date": "2002-02-13",
+ "publication_date": "2004-07-13",
+ "grant_date": "2004-07-13",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2022-02-13",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A method for producing a bicycle wheel rim having an inner peripheral wall, an outer peripheral wall, two lateral walls joining said peripheral walls, and two circumferential wings, for anchoring a tire, is provided. The method providing a rim made of a single part made of structural fiber based material, preferably carbon fiber material.",
+ "family": [
+  "ATE327907T1",
+  "AU1559502A",
+  "AU783315B2",
+  "CN1298528C",
+  "CN1370693A",
+  "CZ2002513A3",
+  "CZ304842B6",
+  "DE60211765D1",
+  "DE60211765T2",
+  "DE60211765T3",
+  "EP1231077A2",
+  "EP1231077A3",
+  "EP1231077B1",
+  "EP1231077B2",
+  "ITTO20010121A0",
+  "ITTO20010121A1",
+  "JP2002307903A",
+  "JP2008280039A",
+  "JP4191413B2",
+  "JP5166150B2",
+  "MXPA02001549A",
+  "TW544405B",
+  "US20020108249A1",
+  "US6761847B2"
+ ],
+ "cites": [
+  {
+   "pn": "US4983430A",
+   "title": "Fiber reinforced composite product having a hollow interior"
+  },
+  {
+   "pn": "US5540485A",
+   "title": "Composite bicycle wheel"
+  },
+  {
+   "pn": "US5975645A",
+   "title": "Carbon bodied bicycle rim"
+  },
+  {
+   "pn": "US6283557B1",
+   "title": "Bicycle rim with wear indicator"
+  },
+  {
+   "pn": "US6347839B1",
+   "title": "Composite rim"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20040066085A1",
+   "title": "One-piece composite rim"
+  },
+  {
+   "pn": "US20040219251A1",
+   "title": "Method and apparatus for producing fabric reinforced structural components"
+  },
+  {
+   "pn": "US20050062337A1",
+   "title": "Composite bicycle rim and method for producing it"
+  },
+  {
+   "pn": "US6890470B2",
+   "title": "Method for producing a fiber composite structural component"
+  },
+  {
+   "pn": "US20060043784A1",
+   "title": "Rim for a spoked bicycle wheel, wheel and manufacturing method"
+  },
+  {
+   "pn": "US20060071540A1",
+   "title": "Bicycle wheel rim"
+  },
+  {
+   "pn": "US20070046097A1",
+   "title": "Wheel with tension spokes"
+  },
+  {
+   "pn": "US20070057567A1",
+   "title": "Method for manufacturing a rim, and rim"
+  },
+  {
+   "pn": "US20070063577A1",
+   "title": "Lightened rim for a bicycle wheel and method for manufacturing such a rim"
+  },
+  {
+   "pn": "US20070102995A1",
+   "title": "Bicycle rim"
+  },
+  {
+   "pn": "US20070158996A1",
+   "title": "Method for use in manufacturing a bicycle spoked wheel, an accessory for a bicycle, a kit of parts intended for use with the accessory, and a magnetic insert that is destined to be removably attached to a spoke attachment element"
+  },
+  {
+   "pn": "US7350877B1",
+   "title": "Bicycle rim"
+  },
+  {
+   "pn": "US7377595B1",
+   "title": "Bicycle rim"
+  },
+  {
+   "pn": "USD573077S1",
+   "title": "Bicycle disc wheel"
+  },
+  {
+   "pn": "US20080191543A1",
+   "title": "Spoked wheel and a spoke made with a composite material"
+  },
+  {
+   "pn": "US20080265658A1",
+   "title": "Rim and method for producing a rim"
+  },
+  {
+   "pn": "US20090058180A1",
+   "title": "Reinforced Composite Rim"
+  },
+  {
+   "pn": "US20090134695A1",
+   "title": "Rim for a bicycle wheel and bicycle wheel comprising such a rim"
+  },
+  {
+   "pn": "US20090134693A1",
+   "title": "Rim for a bicycle wheel and bicycle wheel comprising such a rim"
+  },
+  {
+   "pn": "US20090250994A1",
+   "title": "Rim made from composite material for a tubeless bicycle wheel and tubeless bicycle wheel comprising such a rim"
+  },
+  {
+   "pn": "US20100301664A1",
+   "title": "Bicycle rim and method for making the same"
+  },
+  {
+   "pn": "US20100301663A1",
+   "title": "Composite fiber bicycle wheels"
+  },
+  {
+   "pn": "US20110084543A1",
+   "title": "Bead Seat Clincher"
+  },
+  {
+   "pn": "EP2322357A1",
+   "title": "Carbon fibre reinforced plastic bicycle rim with ceramic brake portion"
+  },
+  {
+   "pn": "US20120006470A1",
+   "title": "Method of Making a Bicycle Rim"
+  },
+  {
+   "pn": "US9108461B2",
+   "title": "Bicycle wheel with unitary side construction"
+  },
+  {
+   "pn": "US9163707B2",
+   "title": "Method for controlling the speed of a self-propelled walk-behind lawn mower"
+  },
+  {
+   "pn": "US20160243893A1",
+   "title": "Machine-made reinforcing fiber rim for a vehicle and method of manufacturing said rim"
+  },
+  {
+   "pn": "US11298894B2",
+   "title": "Method and device for producing a fiber-reinforced plastic component"
+  },
+  {
+   "pn": "US20220274355A1",
+   "title": "Method of manufacturing a composite rim"
+  },
+  {
+   "pn": "US11584155B2",
+   "title": "Composite bicycle rim"
+  },
+  {
+   "pn": "US11628682B2",
+   "title": "Composite bicycle rim"
+  },
+  {
+   "pn": "US20230347601A1",
+   "title": "Method of Assembling a Bicycle Rim, Bicycle Rim"
+  },
+  {
+   "pn": "US11897282B2",
+   "title": "Bicycle rim and wheel"
+  },
+  {
+   "pn": "US12420583B2",
+   "title": "Composite rim"
+  },
+  {
+   "pn": "US12491665B2",
+   "title": "Rim, and method of manufacturing a rim"
+  },
+  {
+   "pn": "US12545049B2",
+   "title": "Method of manufacturing a rim, rim, and tool device"
+  }
+ ],
+ "events": [
+  {
+   "date": "",
+   "type": "litigation",
+   "title": "First worldwide family litigation filed"
+  },
+  {
+   "date": "2002-02-13",
+   "type": "filed",
+   "title": "Application filed by Campagnolo SRL"
+  },
+  {
+   "date": "2002-02-13",
+   "type": "reassignment",
+   "title": "Assigned to CAMPAGNOLO SRL"
+  },
+  {
+   "date": "2002-08-15",
+   "type": "publication",
+   "title": "Publication of US20020108249A1"
+  },
+  {
+   "date": "2004-04-01",
+   "type": "priority",
+   "title": "Priority to US10/815,585"
+  },
+  {
+   "date": "2004-07-13",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2004-07-13",
+   "type": "publication",
+   "title": "Publication of US6761847B2"
+  },
+  {
+   "date": "2007-04-25",
+   "type": "priority",
+   "title": "Priority to US11/739,814"
+  },
+  {
+   "date": "2022-02-13",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}
