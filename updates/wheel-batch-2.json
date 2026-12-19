@@ -1,0 +1,8 @@
+{
+  "readme": "Wheels & Tires batch 2, the next seven most-cited wheel patents not yet carded (Google Patents \"Cited by\" counts in brackets): Chris Shermeister spoke tension-lock nipple US 5,806,935 (41); Kun Teng face-tooth freewheel hub US 6,123,179 (41); Shimano rim wear-indicator groove US 6,283,557 + continuation 6,354,668 (39); Syncros spring-armed rim joint pin US 5,653,510 (39); Polymeric two-piece composite rim US 6,398,313 (39); DT Swiss hub with floating ratchet discs US 6,588,564 (38); Campagnolo one-piece carbon rim molding method US 6,761,847 (37). All tier v on Google Patents. US 5,806,935, 6,123,179, 5,653,510 and 6,398,313 are listed as fee-lapsed, so exp shows Google's term date. Set aside: Shimano disc brake hub US 6,371,252 (40 citations; ceased and reissued as RE42,986, a status question).",
+  "whats_new": {
+    "go": "6588564",
+    "en": "Seven more Wheels & Tires cards from the most-cited list, including a DT Swiss ratchet hub and Shimano's rim wear indicator",
+    "fr": "Sept nouvelles fiches Roues et pneus parmi les plus cités, dont un moyeu à rochet DT Swiss et le témoin d'usure de jante Shimano"
+  }
+}
