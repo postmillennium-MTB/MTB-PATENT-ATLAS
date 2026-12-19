@@ -1,0 +1,579 @@
+{
+ "number": "US5067641",
+ "title": "Vehicle bicycle carrier",
+ "inventors": [
+  "Richard B. Johnson",
+  "Thomas P. Schneider"
+ ],
+ "assignee_original": [
+  "Valley Ind Inc",
+  "Erich Oelkers GmbH, 2000 Hamburg",
+  "Cardel Graphics Inc.",
+  "Smith Edwin William",
+  "BakRak, Inc.",
+  "Williams Ronald C",
+  "Muir Scott W",
+  "Peters Mark R",
+  "Griewahn Gary L",
+  "Stach Siegmund B",
+  "Deguevara; Orlando",
+  "Graber Products, Inc.",
+  "Littlepage; Mike",
+  "Hirschfeld; Ernest",
+  "Young; Freddie W.",
+  "Sargent Norbert F",
+  "Industri Ab Thule",
+  "Hedeen; Nils E.",
+  "Despain; Steven S.",
+  "Biondo; Barry",
+  "Ewer; Darin",
+  "Koliopoulos; John A.",
+  "Hedeen; Nils E.",
+  "Gregory John K",
+  "Rice; David",
+  "Stack; Martin O.",
+  "Lane; David Andrew Milo",
+  "Hollywood Engineering, Inc.",
+  "Thomas S. Miller",
+  "William L. Mehls",
+  "Industri Ab Thule",
+  "Yakima Products, Inc.",
+  "Saris Cycling Group, Inc.",
+  "Fabio Pedrini",
+  "Hill David R",
+  "Hammond Malcolm T",
+  "George Saah",
+  "Master Lock Company Llc",
+  "Malcolm Thomas Hammond",
+  "Marty Williams",
+  "Sammitr Green Power Co., Ltd.",
+  "Up Right Designs LLC",
+  "Sanchez Moises A",
+  "Fabio Pedrini",
+  "Alan Dean Murray",
+  "Marty Wiiliams",
+  "Cequent Performance Products, Inc.",
+  "Marty Williams",
+  "Robert W Freet",
+  "Cequent Performance Products, Inc.",
+  "Car Mate Mfg. Co., Ltd.",
+  "Jack D. Mayers",
+  "North Shore Racks, Inc.",
+  "John Foley",
+  "Fabio Pedrini",
+  "Up Right Designs LLC",
+  "Horizon Global Americas Inc.",
+  "Jack D. Mayers",
+  "Let's Go Aero",
+  "Thomas Peter Joe",
+  "Yakima Products, Inc.",
+  "Suspenz, Inc.",
+  "Suspenz, Inc.",
+  "Curt Manufacturing, Llc",
+  "Quick Turn Precision Machining, Inc.",
+  "Qiang Hu",
+  "Yakima Products, Inc.",
+  "Abraham Peters",
+  "Gregory B Bergeron",
+  "Connor Brian J O",
+  "Hoerner Griffith L",
+  "Orlando Deguevara",
+  "Marco, Inc.",
+  "Fretter Richard B",
+  "Wyers Philip W",
+  "Abraham Peters",
+  "Gregory B Bergeron",
+  "Connor Brian J O",
+  "Hoerner Griffith L",
+  "Fretter Richard B",
+  "Marco, Inc.",
+  "Orlando Deguevara",
+  "Wyers Philip W",
+  "Cardel Graphics Inc.",
+  "Smith Edwin William",
+  "Smith Edwin William",
+  "BakRak, Inc.",
+  "Erich Oelkers GmbH, 2000 Hamburg",
+  "Williams Ronald C",
+  "Industri Ab Thule",
+  "Griewahn Gary L",
+  "Muir Scott W",
+  "Graber Products, Inc.",
+  "Deguevara; Orlando",
+  "Peters Mark R",
+  "Littlepage; Mike",
+  "Stach Siegmund B",
+  "Biondo; Barry",
+  "Young; Freddie W.",
+  "Thomas S. Miller",
+  "Despain; Steven S.",
+  "Sargent Norbert F",
+  "Hirschfeld; Ernest",
+  "Hedeen; Nils E.",
+  "Hedeen; Nils E.",
+  "Stack; Martin O.",
+  "Industri Ab Thule",
+  "Koliopoulos; John A.",
+  "Ewer; Darin",
+  "Rice; David",
+  "Lane; David Andrew Milo",
+  "William L. Mehls",
+  "Mehls; William L.",
+  "Gregory John K",
+  "Hollywood Engineering, Inc.",
+  "Yakima Products, Inc.",
+  "Fabio Pedrini",
+  "Fabio Pedrini",
+  "Saris Cycling Group, Inc.",
+  "Malcolm Thomas Hammond",
+  "North Shore Racks, Inc.",
+  "Hammond Malcolm T",
+  "North Shore Racks Inc.",
+  "Hammond Malcolm T",
+  "Malcolm Thomas Hammond",
+  "Hammond Malcolm T",
+  "Malcolm Thomas Hammond",
+  "Hill David R",
+  "George Saah",
+  "Marty Williams",
+  "Marty Williams",
+  "Marty Williams",
+  "Marty Williams",
+  "Master Lock Company Llc",
+  "Fabio Pedrini",
+  "Fabio Pedrini",
+  "Sanchez Moises A",
+  "Sammitr Green Power Co., Ltd.",
+  "Cequent Performance Products, Inc.",
+  "Up Right Designs LLC",
+  "Up Right Designs LLC",
+  "Up Right Designs LLC",
+  "Cequent Performance Products, Inc.",
+  "Marty Wiiliams",
+  "Alan Dean Murray",
+  "Car Mate Mfg. Co., Ltd.",
+  "Car Mate Mfg. Co., Ltd.",
+  "Robert W Freet",
+  "Fabio Pedrini",
+  "John Foley",
+  "Jack D. Mayers",
+  "Jack D. Mayers",
+  "Horizon Global Americas Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Let's Go Aero",
+  "Let's Go Aero",
+  "Suspenz, Inc.",
+  "Suspenz, Inc.",
+  "Suspenz, Inc.",
+  "Thomas Peter Joe",
+  "Curt Manufacturing, Llc",
+  "Quick Turn Precision Machining, Inc.",
+  "Yakima Products, Inc.",
+  "Qiang Hu"
+ ],
+ "assignee_current": [
+  "VALLEY INDUSTRIES Inc",
+  "Valley Ind Inc",
+  "GRLC LLC"
+ ],
+ "application": "US07/472,037",
+ "priority_date": "1990-01-30",
+ "filing_date": "1990-01-30",
+ "publication_date": "1991-11-26",
+ "grant_date": "1991-11-26",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2010-01-30",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle carrier with a three point mounting arrangement for carrying bicycles on the rear of a motor vehicle. The carrier has a central upright member with a lower end structure for detachably securing the bicycle carrier to a conventional draw bar hitch which is attached to the motor vehicle. The base end portion of a rearward extending swing arm is pivotally attached to the upper end of the upright member and a short distance below the swing arm there is a lateral member which is centered and fixed to the lateral member. A pair of spaced apart hanger brackets extend longitudinally from attachments to the lateral member, to mount each bicycle at two points on the carrier. The swing arm is releasably rotatable about a transverse axis from a horizontal locked position adjacent to the hanger brackets to an upward position away from the hanger brackets. Below the hanger brackets there are short and long longitudinally extending brackets and circular clamps which co-act with the brackets to mount and secure each bicycle at a third point on the carrier.",
+ "family": [
+  "US5067641A"
+ ],
+ "cites": [
+  {
+   "pn": "US640736A",
+   "title": "Bicycle-carrier."
+  },
+  {
+   "pn": "US3917138A",
+   "title": "Bicycle locking and securing devices"
+  },
+  {
+   "pn": "US4298151A",
+   "title": "Carrier rack"
+  },
+  {
+   "pn": "US4461413A",
+   "title": "Retractable, articulated carrier for vehicles"
+  },
+  {
+   "pn": "US4676414A",
+   "title": "Article carrier"
+  },
+  {
+   "pn": "US4676413A",
+   "title": "Vehicle frame mounted bicycle carrier"
+  },
+  {
+   "pn": "US4700845A",
+   "title": "Bicycle storage system"
+  },
+  {
+   "pn": "US5004133A",
+   "title": "Detachable article carrier assembly"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "DE9116028U1",
+   "title": "bike rack"
+  },
+  {
+   "pn": "USD328585S",
+   "title": "Vehicle attached bicycle carrying rack"
+  },
+  {
+   "pn": "GB2255943A",
+   "title": "Carrier for fixing to a tow bar to a vehicle."
+  },
+  {
+   "pn": "USD337087S",
+   "title": "Hitch-mounted bike rack"
+  },
+  {
+   "pn": "USD341348S",
+   "title": "Bike rack"
+  },
+  {
+   "pn": "US5282555A",
+   "title": "Stabilization assembly for bicycle racks"
+  },
+  {
+   "pn": "US5330084A",
+   "title": "Bicycle rack apparatus"
+  },
+  {
+   "pn": "US5337932A",
+   "title": "Multilevel bicycle rack for motor vehicles"
+  },
+  {
+   "pn": "USD350935S",
+   "title": "Carrier for multiple bicycles"
+  },
+  {
+   "pn": "US5372287A",
+   "title": "Article carrier"
+  },
+  {
+   "pn": "US5373978A",
+   "title": "Carrier for sporting goods"
+  },
+  {
+   "pn": "US5385280A",
+   "title": "Adjustable bicycle clamp support"
+  },
+  {
+   "pn": "US5443189A",
+   "title": "Article mounting assembly for a vehicle mounted carrier"
+  },
+  {
+   "pn": "US5458389A",
+   "title": "Device for extending the bed of a transport vehicle"
+  },
+  {
+   "pn": "USD363695S",
+   "title": "Outboard boat motor carrier"
+  },
+  {
+   "pn": "US5505357A",
+   "title": "Bicycle carrier adapted to be mounted on the back of a vehicle"
+  },
+  {
+   "pn": "US5558261A",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US5579972A",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US5593076A",
+   "title": "Car carrier rack and car mount"
+  },
+  {
+   "pn": "US5641108A",
+   "title": "Bicycle and ski carrier for attachment to an automobile receiver hitch"
+  },
+  {
+   "pn": "US5680976A",
+   "title": "Multi-functional accessory carrier"
+  },
+  {
+   "pn": "US5702040A",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "USD393621S",
+   "title": "Adustable spacer/stabilizer for a bike rack"
+  },
+  {
+   "pn": "US5752639A",
+   "title": "Trailer hitch-mountable utility holder"
+  },
+  {
+   "pn": "US5803330A",
+   "title": "Sport rack"
+  },
+  {
+   "pn": "US5820004A",
+   "title": "Modular, multi-purpose carrying rack"
+  },
+  {
+   "pn": "US5845831A",
+   "title": "Detachable carrier for automobiles"
+  },
+  {
+   "pn": "US5850959A",
+   "title": "Multifarious, vehicle cargo carrier system"
+  },
+  {
+   "pn": "US5862966A",
+   "title": "Carrier and bicycle mount apparatus for vehicles"
+  },
+  {
+   "pn": "US6000593A",
+   "title": "Shock absorbing carrier mountable to a vehicle for carrying sports equipment"
+  },
+  {
+   "pn": "US6336580B1",
+   "title": "Vehicle load carrier and fastening mechanism"
+  },
+  {
+   "pn": "US6974147B1",
+   "title": "Internal tightening system for preventing relative movement between a pair of interconnected members"
+  },
+  {
+   "pn": "US20060138186A1",
+   "title": "Vehicle-mounted equipment carrier"
+  },
+  {
+   "pn": "USD524716S1",
+   "title": "Trolling motor mount for pleasure boats"
+  },
+  {
+   "pn": "US20060237505A1",
+   "title": "Fork crown supported bicycle carrier"
+  },
+  {
+   "pn": "USD543141S1",
+   "title": "Transducer mount with thumb-release spring loaded lock system for up or down locked positioning"
+  },
+  {
+   "pn": "WO2008150980A1",
+   "title": "Mountable storage arrangement"
+  },
+  {
+   "pn": "US20110101060A1",
+   "title": "Crown fork supported bicycle carrier"
+  },
+  {
+   "pn": "US20110240700A1",
+   "title": "Bicycle Carrier"
+  },
+  {
+   "pn": "USD646621S1",
+   "title": "Bracket design"
+  },
+  {
+   "pn": "WO2012015780A1",
+   "title": "Bicycle carrier and method for serially loading bicycles thereon"
+  },
+  {
+   "pn": "US8162192B1",
+   "title": "Attachment device for waste receptacles"
+  },
+  {
+   "pn": "US20120193384A1",
+   "title": "Strap-Mounted Stabilizer For A Bicycle Carrier"
+  },
+  {
+   "pn": "USD669415S1",
+   "title": "Stowable bike rack"
+  },
+  {
+   "pn": "USD717718S1",
+   "title": "Twin tube hitch rack"
+  },
+  {
+   "pn": "US20150021371A1",
+   "title": "Cargo accessory folding mechanism"
+  },
+  {
+   "pn": "US20150083769A1",
+   "title": "Cargo Carrier"
+  },
+  {
+   "pn": "US9180821B1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US9254790B2",
+   "title": "Bike rack"
+  },
+  {
+   "pn": "US20170001573A1",
+   "title": "Hitch carrier"
+  },
+  {
+   "pn": "USD784245S1",
+   "title": "Automobile bicycle rack"
+  },
+  {
+   "pn": "US9862439B2",
+   "title": "Crown fork supported bicycle carrier"
+  },
+  {
+   "pn": "US10046712B1",
+   "title": "Vehicle bicycle rack"
+  },
+  {
+   "pn": "US10053022B2",
+   "title": "Bicycle-carrying device for motor-vehicles"
+  },
+  {
+   "pn": "US20190106062A1",
+   "title": "Bicycle Carrier and Method for Serially Loading Bicycles Thereon"
+  },
+  {
+   "pn": "USD852114S1",
+   "title": "Bike rack"
+  },
+  {
+   "pn": "US10501023B1",
+   "title": "Vehicle bicycle rack"
+  },
+  {
+   "pn": "US20200031289A1",
+   "title": "Rail top cargo management system"
+  },
+  {
+   "pn": "US10793212B2",
+   "title": "Bicycle hanger for hung storage of a bicycle by its seat and seat post"
+  },
+  {
+   "pn": "US10850678B2",
+   "title": "Hitch-mounted bicycle rack system"
+  },
+  {
+   "pn": "USD910529S1",
+   "title": "Portable folding stand for watercraft"
+  },
+  {
+   "pn": "USD929067S1",
+   "title": "Folding cart accessory for watercraft"
+  },
+  {
+   "pn": "US20220266762A1",
+   "title": "Underslung Bike Rack For Hitch"
+  },
+  {
+   "pn": "US20220297612A1",
+   "title": "Hitch-mounted apparatus"
+  },
+  {
+   "pn": "USD999680S1",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US12420719B2",
+   "title": "Vertical bicycle rack"
+  }
+ ],
+ "events": [
+  {
+   "date": "1990-01-30",
+   "type": "priority",
+   "title": "Priority to US07/472,037"
+  },
+  {
+   "date": "1990-01-30",
+   "type": "reassignment",
+   "title": "Assigned to FISHER GROUP, INC., THE (DRAW-TITE DIVISION)"
+  },
+  {
+   "date": "1990-01-30",
+   "type": "filed",
+   "title": "Application filed by Valley Ind Inc"
+  },
+  {
+   "date": "1991-08-19",
+   "type": "reassignment",
+   "title": "Assigned to VALLEY INDUSTRIES, INC."
+  },
+  {
+   "date": "1991-08-19",
+   "type": "reassignment",
+   "title": "Assigned to VALLEY INDUSTRIES, INC.,"
+  },
+  {
+   "date": "1991-11-26",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1991-11-26",
+   "type": "publication",
+   "title": "Publication of US5067641A"
+  },
+  {
+   "date": "1998-04-21",
+   "type": "reassignment",
+   "title": "Assigned to NBD BANK"
+  },
+  {
+   "date": "2003-05-06",
+   "type": "reassignment",
+   "title": "Assigned to VALLEY INDUSTRIES, LLC"
+  },
+  {
+   "date": "2003-05-07",
+   "type": "reassignment",
+   "title": "Assigned to GENERAL ELECTRIC CAPITAL"
+  },
+  {
+   "date": "2009-06-04",
+   "type": "reassignment",
+   "title": "Assigned to VALLEY INDUSTRIES, LLC"
+  },
+  {
+   "date": "2009-08-12",
+   "type": "reassignment",
+   "title": "Assigned to WACHOVIA BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "2009-10-06",
+   "type": "reassignment",
+   "title": "Assigned to GRLC LLC"
+  },
+  {
+   "date": "2010-01-30",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "2010-05-17",
+   "type": "reassignment",
+   "title": "Assigned to GRLC LLC"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}

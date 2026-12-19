@@ -1,0 +1,3065 @@
+{
+ "number": "US9187047",
+ "title": "Retention dock",
+ "inventors": [
+  "Chris Sautter",
+  "David Condon",
+  "John Mark Elliott",
+  "Glan-Marco D'Angelo"
+ ],
+ "assignee_original": [
+  "Yakima Products Inc",
+  "Thule Sweden Ab",
+  "Dura Operating, Llc",
+  "Strona Industrial Inc.",
+  "Robbie D. Hostetter",
+  "Luther Cifers, III",
+  "Luther Cifers, III",
+  "Thule Sweden Ab",
+  "Aluminium Industries Investments Pty Ltd",
+  "Target Brands, Inc.",
+  "Target Brands, Inc.",
+  "Hyundai Motor Company",
+  "Hyundai Motor Company",
+  "Richard B. Pauli",
+  "Hyundai Motor Company",
+  "Thule Sweden Ab",
+  "Richard B. Pauli",
+  "Yakattack Llc",
+  "Wilder Side Llc",
+  "EcoFasten Solar, LLC",
+  "Evermore International Group Co., Ltd.",
+  "Richard B. Pauli",
+  "Rmh Tech Llc",
+  "Adrian Steel Company",
+  "Ford Global Technologies, Llc",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Hubco Automotive Ltd",
+  "Hubco Automotive Ltd",
+  "Hubco Automotive Ltd",
+  "Hubco Automotive Ltd",
+  "Yakima Australia Pty Limited",
+  "Yakima Australia Pty Limited",
+  "Mark A. Anton",
+  "Beto Entineering & Marketing Co., Ltd.",
+  "Yakima Products, Inc.",
+  "雅捷马产品公司",
+  "明达铝业科技(太仓)有限公司",
+  "Ford Global Technologies, Llc",
+  "Kimpex Inc.",
+  "Rhino Rack Australia Pty Limited",
+  "Ningbo Diroan Auto Accessories Co., Ltd.",
+  "Zhijun He",
+  "Philo Pitt Greene",
+  "Western Electric Co",
+  "Robert G Hansen",
+  "William O Davies",
+  "Edward C Hyde",
+  "Nels J Iverson",
+  "Specialties Dev Corp",
+  "Cooke Ansel",
+  "Menne Developments",
+  "Desilets Jean Paul",
+  "Arthur B Wink",
+  "Murnat O Eggum",
+  "Rigo R Facchini",
+  "Menghi Roberto",
+  "Frederick N Canning",
+  "Stubnitz Greene Corp",
+  "S E D Cirencester Ltd",
+  "Theodore E Cline",
+  "Cariton E Lay",
+  "Herbert J Mccauley",
+  "Modern Frame & Rebuild",
+  "Roux Andre",
+  "Volimer W Fries",
+  "Bott",
+  "Hugh E Logan",
+  "Alfred F Spranger",
+  "Victor Rosen",
+  "Aid Corp",
+  "John A Jones",
+  "Marvin L Rankin Jr",
+  "John R Simms",
+  "Joseph E Dorris",
+  "Melwyn Daugherty",
+  "Bott John Anthony",
+  "George M Osborn",
+  "Allen R Willie",
+  "Robert W Honatzis",
+  "Clifford Harrison Williams Jr",
+  "Oliver John Burland",
+  "Ancra Corp",
+  "Workman F Y",
+  "Pic A Tent Top Carrier Inc",
+  "E Scroggins",
+  "R Kjensmo",
+  "J Evans",
+  "Reinell Boats Inc",
+  "C Watson",
+  "J Carter",
+  "H Willis",
+  "Shimano Industrial Co",
+  "Itt",
+  "Ready Metal Mfg Co",
+  "Thomas & Betts Corp",
+  "Crawford Dennis M",
+  "Warren Ball",
+  "Suburban Metal Industries, Ltd.",
+  "Revercomb Jess G",
+  "John Molis",
+  "Cudmore Eric W",
+  "Herbert Bland",
+  "Tappan Leonard E",
+  "Robert Alan Mason",
+  "Temco Products, Inc.",
+  "Bott John Anthony",
+  "Scire Joseph S",
+  "Bala Lawrence G",
+  "Four Star Corporation",
+  "Richard J Berchman Jr",
+  "Koehler-Dayton, Inc.",
+  "Eugene Wilmoth",
+  "Four Star Corporation",
+  "Oris-Metallbau KG Hans Riehle, 7141 Möglingen",
+  "Four Star Corporation",
+  "Bott John Anthony",
+  "Samsonite Corporation",
+  "Bott John Anthony",
+  "Gstalder Pierre Jean",
+  "Foam Design, Incorporated",
+  "Davaine Pierre",
+  "Williams William C",
+  "Heinrich Eckel GmbH &amp; Co KG",
+  "Amco Manufacturing Corporation",
+  "Berger Pierre",
+  "Martino Samuel C",
+  "Carlson Gerald I",
+  "Masco Corporation",
+  "Opel Adam Ag",
+  "Doyle Richard H",
+  "Bott John Anthony",
+  "Masco Corporation",
+  "Industri Ab Thule",
+  "Four Star Corporation",
+  "Yakima, Inc.",
+  "Industri AB Thule",
+  "The Shelburne Corporation",
+  "Bott John Anthony",
+  "Hutter Donald J",
+  "G.E.V. Ricambi S.p.A.",
+  "Amco Manufacturing Corporation",
+  "Societe d'Exploitation des Establissements Macroex",
+  "Montague Whiting",
+  "General Motors Corporation",
+  "Jacques Maby",
+  "Young William A",
+  "Graber Products, Inc.",
+  "Risdon Corporation",
+  "Johnson Lawrence N",
+  "Fargier Robert",
+  "Konakorp",
+  "Turn Engineering, Ltd.",
+  "Robson Lewis L",
+  "休伦克莱尔公司",
+  "Daimler Benz Ag",
+  "Wilson John T",
+  "Wolters, Friedrich, 3074 Steyerberg",
+  "Norman Nelson",
+  "Unistrut International Corp.",
+  "Ingersoll-Rand Company",
+  "Piaa Corporation",
+  "John Kruitbosch",
+  "P & J Enterprises, Inc.",
+  "Rhode Gear U.S.A.",
+  "Paul Mirenda",
+  "Julaude Jean Jacques",
+  "Allied-Signal Inc.",
+  "Graber Products, Inc.",
+  "Yakima Products, Inc.",
+  "Js Products Ab",
+  "Renault",
+  "Answer Products, Inc.",
+  "Polymedical Technologies, Inc.",
+  "Monitor Marine Products, Inc.",
+  "Huron/St. Clair Company",
+  "Sola Manuel M",
+  "Ronald L. Bowman",
+  "Personal Watercraft Creations, Inc.",
+  "Hunts Rick E",
+  "Gaul Richard K",
+  "Euro-Locks, S.A.-N.V.",
+  "Industri Ab Thule",
+  "Fapa S.P.A.",
+  "Ez Loader Boat Trailers, Inc.",
+  "Giannini George R",
+  "Huron/St. Clair Incorporated",
+  "Jay Lanny E",
+  "Cox Gary L",
+  "Goodcart Pty. Limited",
+  "Sokn Erick L",
+  "Industri Ab Thule",
+  "J.S. Products Ab",
+  "J S Products Ab",
+  "Blackburn Designs, Inc.",
+  "Mobley Mark H",
+  "Eberhard Tittel",
+  "Plunkett Hugh V",
+  "Graber Products, Inc.",
+  "Euro-Locks, S.A.",
+  "Pacific Scientific Company",
+  "Unarco Industries, Inc.",
+  "Hitachi, Ltd.",
+  "Ski Tote, U.S.A.",
+  "GRUPPO MECCANICHE LUCIANI &amp; C. - S.n.c.",
+  "Industri Ab Thule",
+  "Ching Bryant Y",
+  "Nokia Mobile Phones Ltd",
+  "Epplett Richard E",
+  "John A. Bott",
+  "Masco Industries, Inc.",
+  "Bott John Anthony",
+  "Baldeck Robert J",
+  "Simonett Bernard T",
+  "Shores Wade D",
+  "Amp Incorporated",
+  "Fabio Pedrini",
+  "Collins John G",
+  "Allen Michael D",
+  "Laconte Richard J",
+  "Palmer John D",
+  "William F. Baker",
+  "Fetovu Proprietary Limited",
+  "Bell Sports Corporation",
+  "Votex, Gmbh",
+  "Bruce Ruana",
+  "Stephane Legault",
+  "Ford Motor Company",
+  "Almas S.R.L.",
+  "Helmut Kothe",
+  "Cuisinot Charles P",
+  "Votex, Gmbh",
+  "Douglas Lee",
+  "Perrycraft, Inc.",
+  "Powell Richard E",
+  "Edwin Riemer",
+  "Parlor Sr Timothy",
+  "Saab Automobile",
+  "Praz Jean Luc",
+  "Helton; Jesse D.",
+  "Fuchs Daniel",
+  "Renzi, Sr.; Richard A.",
+  "Volkswagen Ag",
+  "Barvaria Cargo Technologie Gmbh",
+  "Sport Carriers, Inc.",
+  "Ewald; Craig B.",
+  "Jac Products, Inc.",
+  "Mercedes-Benz Ag",
+  "Mascotech Accessories, Inc.",
+  "Mascotech Accessories, Inc.",
+  "Hill; Richard",
+  "Broderna Holmbergs Fabriks Ab",
+  "Chrysler Corporation",
+  "Gebr. Happich Gmbh",
+  "Putco, Inc.",
+  "Industri Ar Thule",
+  "Industri Ab Thule",
+  "Despain; Steven S.",
+  "Industri Ab Thule",
+  "Fletcher; James D.",
+  "Matra Automobile",
+  "Johnson Lynn M",
+  "Mont Blanc Industri Ab",
+  "Cona; John A.",
+  "J & A Promotions Limited",
+  "Bolich; Gray",
+  "Seiko Kogyo Kk",
+  "Kalevi Ihalainen",
+  "Yakima Products",
+  "Keith White",
+  "Milz Produkte Ag",
+  "Gustin; Tom E.",
+  "Sport Carriers, Inc.",
+  "Jinwoong Ltd.",
+  "Industri AB Thule",
+  "Cirqueworks Llc",
+  "Ira Staller",
+  "Sportworks Northwest, Inc.",
+  "Guild; Neville",
+  "Worldwide Integrated Resources, Inc.",
+  "Glass; Dennis",
+  "Bosal Thorigny Sur Marne Btm",
+  "Industri Ab Thule",
+  "Walden Products, Inc.",
+  "Industri Ab Thule",
+  "Jac Products, Inc.",
+  "Chasan; Paul E.",
+  "Industri Ab Tlzule",
+  "Talbot; Mark",
+  "Napolex Co",
+  "Yakima Products, Inc.",
+  "Mont Blanc Industri Ab",
+  "Jac Products, Inc.",
+  "Phillips; Cal M.",
+  "Yakima Products",
+  "Tracrac, Inc.",
+  "William L. Mehls",
+  "Scambia Industrial Developments Aktiengesellschaft",
+  "Armament Systems & Procedures, Inc.",
+  "Industri Ab Thule",
+  "Decoma International Inc.",
+  "Ihalainen; Kalevi",
+  "Yakima Products, Inc.",
+  "Sportrack International Inc.",
+  "Hubco Industries Limited",
+  "Sportrack Llc",
+  "Spencer Products, Inc.",
+  "Tanner; Jeff",
+  "Colony Incorporated",
+  "Danny Stankiewicz",
+  "Yakima Products",
+  "Snavely; Travis J.",
+  "Johnson; Brian",
+  "Publiekrechtelijk Overheidslichaam Felua Groep",
+  "Sportworks Northwest, Inc.",
+  "Schlauch, Roland, 74388 Talheim",
+  "Sportrack Llc",
+  "Jac Products, Inc.",
+  "Industri Ab Thule",
+  "Pia Kk",
+  "Yakima Products, Inc.",
+  "Automaxi Industries",
+  "Albert Santelli, Jr.",
+  "Wan-Hsin Lin",
+  "Mclemore John D.",
+  "Fabio Pedrini",
+  "Chimenti Thomas A.",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Jac Products, Inc.",
+  "Yakima Products, Inc.",
+  "刘力",
+  "Yakima Products, Inc.",
+  "Industi Ab Thule",
+  "Daimlerchrysler Ag",
+  "Peschmann Joseph J.",
+  "Mont Blanc Industri Ab",
+  "Yakima Products, Inc.",
+  "Sportworks Northwest, Inc.",
+  "John Laverack",
+  "Industri Ab Thule",
+  "Renault",
+  "Mclemore John D.",
+  "Fulton Performance Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Fabio Pedrini",
+  "Graber Products, Inc.",
+  "A. Raymond & Cie",
+  "Yakima Products, Inc.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Chiu-Kuei Wang",
+  "Higginbotham Hugh R.",
+  "Huang, Chien-Kai, Changhua",
+  "William Rodgers Mayfield",
+  "Tc Development Co.",
+  "Mclemore John D.",
+  "Mont Blanc Industri Ab",
+  "Hubco Automotive Limited",
+  "Rick L. Thomas",
+  "Decosta David York",
+  "Jac Products Inc.",
+  "Chin-Sung Huang",
+  "Ray Deakin",
+  "David Mirshafiee",
+  "Symyx Technologies, Inc",
+  "Roof Rack Industries Pty Ltd",
+  "Jac Products, Inc.",
+  "Jac Products Inc.",
+  "Jac Products, Inc.",
+  "Wagon Automotives Snc",
+  "Continental Afa Dispensing Company",
+  "Whelen Engineering Company, Inc.",
+  "Mclemore John D.",
+  "Tsuyoshi Kamiya",
+  "Roof Rack Industries Pty Ltd",
+  "David Tsai",
+  "Grayson Bourne",
+  "Mont Blanc Industri Ab",
+  "Watermark Paddlesports, Inc.",
+  "Thule Sweden Ab",
+  "Süddeutsche Aluminium Manufaktur GmbH",
+  "Watermark Paddlesports, Inc.",
+  "Renault",
+  "Watermark Paddlesports, Inc.",
+  "Altair Engineering, Inc.",
+  "Ampu-Clamp Llc",
+  "Yakima Products, Inc.",
+  "Thule Sweden Ab",
+  "Ivar Frischer",
+  "Sportrack Llc",
+  "Keith Gilstrap",
+  "Ingram Joseph T",
+  "Yakima Products Inc.",
+  "Jeff Prenger",
+  "Yakima Products, Inc.",
+  "Fabio Pedrini",
+  "Gibson Verlin V",
+  "Hubco Automotive Limited",
+  "Sportworks Northwest, Inc.",
+  "Thule Sweden Ab",
+  "Scambia Industrial Developments AG",
+  "Yakima Products, Inc.",
+  "Chiu-Kuei Wang",
+  "Thule Sweden Ab",
+  "Settelmayer Joseph J",
+  "Thule Sweden Ab",
+  "Malone Larry D",
+  "Keene Gregory M",
+  "Nissan Technical Center North America, Inc.",
+  "Topline Mfg. Inc.",
+  "Arvinmeritor Gmbh",
+  "Bingham Paul J",
+  "Louis Chuang",
+  "Yakima Products, Inc.",
+  "Thule Sweden Ab",
+  "Davis Brian F",
+  "Chiu-Kuei Wang",
+  "Malone Larry D",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Foley Aaron J",
+  "Compumeric Engineering, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Derecktor Thomas E",
+  "Softride, Inc.",
+  "Michael Kent Farney",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "The Boeing Company",
+  "Yakima Products, Inc.",
+  "Ami Industries, Inc.",
+  "Jac Products, Inc.",
+  "Hubco Automotive Ltd",
+  "Hubco Automotive Ltd",
+  "Hubco Automotive Ltd",
+  "Hubco Automotive Ltd",
+  "Chris Sautter",
+  "Chris Sautter",
+  "Gm Global Technology Operations, Inc.",
+  "Soderberg Mark S",
+  "宁波纽特汽车配件有限公司",
+  "宁波纽特汽车配件有限公司",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Kia Motors Corporation",
+  "Fabio Pedrini",
+  "Hubco Automotive Limited",
+  "Graffy Thomas F",
+  "Thule Sweden Ab",
+  "Yakima Products, Inc.",
+  "Byk-Rak, Llc",
+  "Robert Farber",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "沈清作",
+  "Yakima Products, Inc.",
+  "Hubco Automotive Ltd.",
+  "Shen Jack C T",
+  "Hubco Automotive Ltd",
+  "Thule Sweden Ab",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Swiss Cargo Industries S.A. Inc.",
+  "Sweeney Michael T",
+  "Bridgeport Fittings, Inc.",
+  "Shen Jack C T",
+  "Thule Sweden Ab",
+  "Yakima Products, Inc.",
+  "Thule Sweden Ab",
+  "Yakima Products, Inc.",
+  "Hubco Automotive Limited",
+  "Hubco Automotive Limited",
+  "Fabio Pedrini",
+  "Yakima Products, Inc.",
+  "Nissan Technical Center North America, Inc.",
+  "Yakima Innovation Dev Corporation",
+  "Yakima Innovation Development Corporation",
+  "Yakima Innovation Development Corporation",
+  "Audi Ag",
+  "Yakima Innovation Development Corporation",
+  "Airbus Operations S.A.S.",
+  "Yakima Innovation Development Corporation",
+  "Nalco Company",
+  "Yakima Innovation Development Corporation",
+  "Yakima Innovation Development Corporation",
+  "Yakima Innovation Development Corporation",
+  "Philo Pitt Greene",
+  "Western Electric Co",
+  "Robert G Hansen",
+  "William O Davies",
+  "Specialties Dev Corp",
+  "Edward C Hyde",
+  "Nels J Iverson",
+  "Menne Developments",
+  "Cooke Ansel",
+  "Desilets Jean Paul",
+  "Murnat O Eggum",
+  "Arthur B Wink",
+  "Rigo R Facchini",
+  "Menghi Roberto",
+  "Stubnitz Greene Corp",
+  "S E D Cirencester Ltd",
+  "Frederick N Canning",
+  "Theodore E Cline",
+  "Hugh E Logan",
+  "Modern Frame & Rebuild",
+  "Alfred F Spranger",
+  "Cariton E Lay",
+  "Herbert J Mccauley",
+  "Volimer W Fries",
+  "Roux Andre",
+  "Bott",
+  "Victor Rosen",
+  "Aid Corp",
+  "John A Jones",
+  "Melwyn Daugherty",
+  "John R Simms",
+  "Marvin L Rankin Jr",
+  "Joseph E Dorris",
+  "Bott John Anthony",
+  "Workman F Y",
+  "Robert W Honatzis",
+  "Clifford Harrison Williams Jr",
+  "George M Osborn",
+  "Allen R Willie",
+  "Oliver John Burland",
+  "Reinell Boats Inc",
+  "R Kjensmo",
+  "E Scroggins",
+  "Pic A Tent Top Carrier Inc",
+  "J Evans",
+  "Shimano Industrial Co",
+  "Ancra Corp",
+  "J Carter",
+  "H Willis",
+  "C Watson",
+  "Bala Lawrence G",
+  "Itt",
+  "Crawford Dennis M",
+  "Ready Metal Mfg Co",
+  "Thomas & Betts Corp",
+  "Suburban Metal Industries, Ltd.",
+  "Warren Ball",
+  "Robert Alan Mason",
+  "Revercomb Jess G",
+  "Herbert Bland",
+  "Tappan Leonard E",
+  "Bott John Anthony",
+  "Temco Products, Inc.",
+  "John Molis",
+  "Richard J Berchman Jr",
+  "Cudmore Eric W",
+  "Scire Joseph S",
+  "Four Star Corporation",
+  "Bott John Anthony",
+  "Eugene Wilmoth",
+  "Four Star Corporation",
+  "Williams William C",
+  "Four Star Corporation",
+  "Bott John Anthony",
+  "Koehler-Dayton, Inc.",
+  "Heinrich Eckel GmbH &amp; Co KG",
+  "Samsonite Corporation",
+  "Oris-Metallbau KG Hans Riehle, 7141 Möglingen",
+  "Amco Manufacturing Corporation",
+  "Amco Manufacturing Corporation",
+  "Gstalder Pierre Jean",
+  "Bott John Anthony",
+  "Foam Design, Incorporated",
+  "Davaine Pierre",
+  "Masco Corporation",
+  "Doyle Richard H",
+  "J S Products Ab",
+  "Martino Samuel C",
+  "Four Star Corporation",
+  "Opel Adam Ag",
+  "Berger Pierre",
+  "Industri Ab Thule",
+  "Masco Corporation",
+  "Carlson Gerald I",
+  "Ez Loader Boat Trailers, Inc.",
+  "Bott John Anthony",
+  "Young William A",
+  "Societe d'Exploitation des Establissements Macroex",
+  "Industri AB Thule",
+  "Unistrut International Corp.",
+  "General Motors Corporation",
+  "Jacques Maby",
+  "Yakima, Inc.",
+  "Hutter Donald J",
+  "G.E.V. Ricambi S.p.A.",
+  "The Shelburne Corporation",
+  "Robson Lewis L",
+  "Montague Whiting",
+  "Risdon Corporation",
+  "Fargier Robert",
+  "Johnson Lawrence N",
+  "Konakorp",
+  "休伦克莱尔公司",
+  "John Kruitbosch",
+  "Baldeck Robert J",
+  "Sola Manuel M",
+  "Daimler Benz Ag",
+  "Wilson John T",
+  "Industri Ab Thule",
+  "Ingersoll-Rand Company",
+  "Rhode Gear U.S.A.",
+  "Julaude Jean Jacques",
+  "Industri Ab Thule",
+  "Turn Engineering, Ltd.",
+  "Graber Products, Inc.",
+  "Polymedical Technologies, Inc.",
+  "Norman Nelson",
+  "J.S. Products Ab",
+  "Piaa Corporation",
+  "Industri AB Thule",
+  "Fapa S.P.A.",
+  "Hitachi, Ltd.",
+  "P & J Enterprises, Inc.",
+  "Wolters, Friedrich, 3074 Steyerberg",
+  "Yakima Products, Inc.",
+  "Js Products Ab",
+  "Huron/St. Clair Company",
+  "Allied-Signal Inc.",
+  "Paul Mirenda",
+  "Renault",
+  "Graber Products, Inc.",
+  "Euro-Locks, S.A.-N.V.",
+  "Ronald L. Bowman",
+  "Bott John Anthony",
+  "Answer Products, Inc.",
+  "Monitor Marine Products, Inc.",
+  "Gaul Richard K",
+  "Cox Gary L",
+  "Industri Ab Thule",
+  "Simonett Bernard T",
+  "Huron/St. Clair Incorporated",
+  "Blackburn Designs, Inc.",
+  "Ching Bryant Y",
+  "Hunts Rick E",
+  "Mobley Mark H",
+  "Personal Watercraft Creations, Inc.",
+  "Goodcart Pty. Limited",
+  "Jay Lanny E",
+  "Bruce Ruana",
+  "Sokn Erick L",
+  "Giannini George R",
+  "Masco Industries, Inc.",
+  "Amp Incorporated",
+  "Pacific Scientific Company",
+  "Graber Products, Inc.",
+  "Eberhard Tittel",
+  "Plunkett Hugh V",
+  "John A. Bott",
+  "Euro-Locks, S.A.",
+  "Votex, Gmbh",
+  "Votex, Gmbh",
+  "Ski Tote, U.S.A.",
+  "GRUPPO MECCANICHE LUCIANI &amp; C. - S.n.c.",
+  "Allen Michael D",
+  "Unarco Industries, Inc.",
+  "Nokia Mobile Phones Ltd",
+  "Fabio Pedrini",
+  "Bell Sports Corporation",
+  "Collins John G",
+  "Fetovu Proprietary Limited",
+  "Cuisinot Charles P",
+  "Douglas Lee",
+  "Lee; Douglas",
+  "Lee; Douglas",
+  "Lee; Douglas",
+  "Edwin Riemer",
+  "Industri Ab Thule",
+  "Almas S.R.L.",
+  "Palmer John D",
+  "Epplett Richard E",
+  "Mercedes-Benz Ag",
+  "Praz Jean Luc",
+  "Barvaria Cargo Technologie Gmbh",
+  "Parlor Sr Timothy",
+  "Shores Wade D",
+  "Laconte Richard J",
+  "Mont Blanc Industri Ab",
+  "William F. Baker",
+  "Broderna Holmbergs Fabriks Ab",
+  "Helmut Kothe",
+  "Industri Ar Thule",
+  "Stephane Legault",
+  "Industri Ab Tlzule",
+  "Ewald; Craig B.",
+  "Perrycraft, Inc.",
+  "Hill; Richard",
+  "Saab Automobile",
+  "Ford Motor Company",
+  "Powell Richard E",
+  "Matra Automobile",
+  "Renzi, Sr.; Richard A.",
+  "Industri Ab Thule",
+  "Mascotech Accessories, Inc.",
+  "Jac Products, Inc.",
+  "Gebr. Happich Gmbh",
+  "Fuchs Daniel",
+  "Mascotech Accessories, Inc.",
+  "Sport Carriers, Inc.",
+  "Fletcher; James D.",
+  "Sportworks Northwest, Inc.",
+  "Helton; Jesse D.",
+  "Johnson Lynn M",
+  "Despain; Steven S.",
+  "Bolich; Gray",
+  "Volkswagen Ag",
+  "Chrysler Corporation",
+  "Armament Systems & Procedures, Inc.",
+  "Guild; Neville",
+  "Putco, Inc.",
+  "Industri Ab Thule",
+  "Sportworks Northwest, Inc.",
+  "Mont Blanc Industri Ab",
+  "Phillips; Cal M.",
+  "Cona; John A.",
+  "J & A Promotions Limited",
+  "Jac Products, Inc.",
+  "Yakima Products",
+  "Seiko Kogyo Kk",
+  "Kalevi Ihalainen",
+  "Keith White",
+  "Milz Produkte Ag",
+  "Jinwoong Ltd.",
+  "Cirqueworks Llc",
+  "Talbot; Mark",
+  "Yakima Products",
+  "Sport Carriers, Inc.",
+  "Walden Products, Inc.",
+  "Yakima Products, Inc.",
+  "Ira Staller",
+  "Gustin; Tom E.",
+  "Glass; Dennis",
+  "Jac Products, Inc.",
+  "Ihalainen; Kalevi",
+  "Worldwide Integrated Resources, Inc.",
+  "Tracrac, Inc.",
+  "Bosal Thorigny Sur Marne Btm",
+  "Industri Ab Thule",
+  "Tanner; Jeff",
+  "Industri Ab Thule",
+  "Industri Ab Thule",
+  "Chasan; Paul E.",
+  "Industri Ab Thule",
+  "William L. Mehls",
+  "Napolex Co",
+  "Decoma International Inc.",
+  "Renault",
+  "Yakima Products",
+  "Yakima Products, Inc.",
+  "Scambia Industrial Developments Aktiengesellschaft",
+  "Colony Incorporated",
+  "Johnson; Brian",
+  "Sportworks Northwest, Inc.",
+  "Spencer Products, Inc.",
+  "Sportrack Llc",
+  "Sportrack Llc",
+  "Danny Stankiewicz",
+  "Sportrack International Inc.",
+  "Sportrack International Inc.",
+  "Hubco Industries Limited",
+  "Albert Santelli, Jr.",
+  "Industi Ab Thule",
+  "Automaxi Industries",
+  "Snavely; Travis J.",
+  "Publiekrechtelijk Overheidslichaam Felua Groep",
+  "Chimenti Thomas A.",
+  "Thule Sweden Ab",
+  "Daimlerchrysler Ag",
+  "Jac Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "A. Raymond & Cie",
+  "Pia Kk",
+  "Jac Products, Inc.",
+  "Fabio Pedrini",
+  "Mclemore John D.",
+  "Mclemore John D.",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Schlauch, Roland, 74388 Talheim",
+  "Fabio Pedrini",
+  "Wan-Hsin Lin",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Watermark Paddlesports, Inc.",
+  "Yakima Products, Inc.",
+  "Industri Ab Thule",
+  "Yakima Products, Inc.",
+  "Mont Blanc Industri Ab",
+  "Mont Blanc Industri Ab",
+  "Sportworks Northwest, Inc.",
+  "刘力",
+  "Peschmann Joseph J.",
+  "Wagon Automotives Snc",
+  "Wagon Sas",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Tc Development Co.",
+  "John Laverack",
+  "Thule Sweden Ab",
+  "William Rodgers Mayfield",
+  "Decosta David York",
+  "Jac Products Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Watermark Paddlesports, Inc.",
+  "Watermark Paddlesports, Inc.",
+  "Fabio Pedrini",
+  "Graber Products, Inc.",
+  "Fabio Pedrini",
+  "Fabio Pedrini",
+  "Symyx Technologies, Inc",
+  "Fulton Performance Products, Inc.",
+  "Jac Products, Inc.",
+  "Mclemore John D.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Chiu-Kuei Wang",
+  "Wang Chiu Kuei",
+  "Chiu Kuei Wang",
+  "Higginbotham Hugh R.",
+  "Ray Deakin",
+  "Mclemore John D.",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Altair Engineering, Inc.",
+  "Mont Blanc Industri Ab",
+  "Hubco Automotive Limited",
+  "Jac Products, Inc.",
+  "Jac Products Inc.",
+  "Gibson Verlin V",
+  "Tsuyoshi Kamiya",
+  "Chin-Sung Huang",
+  "David Mirshafiee",
+  "Nissan Technical Center North America, Inc.",
+  "Nissan Technical Center North America, Inc.",
+  "Watermark Paddlesports, Inc.",
+  "Watermark Paddlesports, Inc.",
+  "Yakima Products, Inc.",
+  "Roof Rack Industries Pty Ltd",
+  "Roof Rack Industries Pty Ltd",
+  "Whelen Engineering Company, Inc.",
+  "Fabio Pedrini",
+  "Rick L. Thomas",
+  "Ingram Joseph T",
+  "Continental Afa Dispensing Company",
+  "Huang, Chien-Kai, Changhua",
+  "Keith Gilstrap",
+  "Ampu-Clamp Llc",
+  "Roof Rack Industries Pty Ltd",
+  "David Tsai",
+  "David Tsai",
+  "Grayson Bourne",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Bingham Paul J",
+  "Cequent Performance Products, Inc.",
+  "Topline Mfg. Inc.",
+  "Renault",
+  "The Boeing Company",
+  "Yakima Products, Inc.",
+  "Watermark Paddlesports, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products Inc.",
+  "Yakima Products, Inc.",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Ivar Frischer",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Keene Gregory M",
+  "Arvinmeritor Gmbh",
+  "Jeff Prenger",
+  "Settelmayer Joseph J",
+  "Graffy Thomas F",
+  "Kia Motors Corporation",
+  "Thule Sweden Ab",
+  "Sweeney Michael T",
+  "Sportrack Llc",
+  "Scambia Industrial Developments AG",
+  "Chiu-Kuei Wang",
+  "Süddeutsche Aluminium Manufaktur GmbH",
+  "Fabio Pedrini",
+  "Malone Larry D",
+  "Yakima Innovation Development Corporation",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Davis Brian F",
+  "Yakima Innovation Development Corporation",
+  "Thule Sweden Ab",
+  "Byk-Rak, Llc",
+  "Louis Chuang",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Hubco Automotive Limited",
+  "Chiu-Kuei Wang",
+  "Michael Kent Farney",
+  "Ami Industries, Inc.",
+  "Malone Larry D",
+  "Foley Aaron J",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Jac Products, Inc.",
+  "Softride, Inc.",
+  "Derecktor Thomas E",
+  "Hubco Automotive Ltd",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Chris Sautter",
+  "Yakima Products, Inc.",
+  "Chris Sautter",
+  "Chris Sautter",
+  "Compumeric Engineering, Inc.",
+  "Hubco Automotive Limited",
+  "Hubco Automotive Ltd.",
+  "Hubco Automotive Ltd",
+  "Hubco Automotive Ltd",
+  "Hubco Automotive Ltd",
+  "Yakima Australia Pty Limited",
+  "胡布科汽车有限公司",
+  "Hubco Automotive Ltd.",
+  "Hubco Automotive Ltd.",
+  "Yakima Innovation Development Corporation",
+  "Hubco Automotive Ltd",
+  "Hubco Automotive Ltd",
+  "胡布科汽车有限公司",
+  "Yakima Australia Pty Limited",
+  "Yakima Innovation Development Corporation",
+  "胡布科汽车有限公司",
+  "Hubco Automotive Ltd",
+  "Hubco Automotive Ltd",
+  "Hubco Automotive Ltd.",
+  "Yakima Australia Pty Limited",
+  "Hubco Automotive Ltd",
+  "胡布科汽车有限公司",
+  "Hubco Automotive Ltd",
+  "Gm Global Technology Operations, Inc.",
+  "Airbus Operations S.A.S.",
+  "Soderberg Mark S",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Chris Sautter",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "胡布科汽车有限公司",
+  "Hubco Automotive Limited",
+  "Hubco Automotive Limited",
+  "Hubco Automotive Ltd",
+  "宁波纽特汽车配件有限公司",
+  "宁波纽特汽车配件有限公司",
+  "Yakima Products Inc",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products Inc",
+  "Yakima Innovation Development Corporation",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Nalco Company",
+  "Thule Sweden Ab",
+  "Hubco Automotive Limited",
+  "Hubco Automotive Limited",
+  "Hubco Automotive Ltd.",
+  "Hubco Automotive Ltd",
+  "Swiss Cargo Industries S.A. Inc.",
+  "Robert Farber",
+  "Shen Jack C T",
+  "Hubco Automotive Limited",
+  "沈清作",
+  "Shen Jack C T",
+  "Bridgeport Fittings, Inc.",
+  "Thule Sweden Ab",
+  "Fabio Pedrini",
+  "Fabio Pedrini",
+  "Fabio Pedrini",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Hubco Automotive Limited",
+  "Hubco Automotive Limited",
+  "Hubco Automotive Limited",
+  "Yakima Innovation Development Corporation",
+  "Yakima Innovation Development Corporation",
+  "Yakima Innovation Development Corporation",
+  "Yakima Innovation Development Corporation",
+  "Yakima Innovation Development Corporation",
+  "Audi Ag",
+  "Yakima Innovation Development Corporation",
+  "Yakima Innovation Development Corporation",
+  "Yakima Innovation Development Corporation",
+  "Yakima Innovation Development Corporation",
+  "Yakima Innovation Dev Corporation",
+  "Yakima Innovation Development Corporation",
+  "Luther Cifers, III",
+  "Yakattack, Llc",
+  "Yakattack Llc",
+  "Yakattack, Llc",
+  "Luther Cifers, III",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Aluminium Industries Investments Pty Ltd",
+  "Thule Sweden Ab",
+  "Rmh Tech Llc",
+  "Dura Operating, Llc",
+  "Robbie D. Hostetter",
+  "Strona Industrial Inc.",
+  "Hyundai Motor Company",
+  "Hyundai Motor Company",
+  "Richard B. Pauli",
+  "Richard B. Pauli",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Target Brands, Inc.",
+  "Target Brands, Inc.",
+  "Hyundai Motor Company",
+  "Hyundai Motor Company",
+  "Adrian Steel Company",
+  "EcoFasten Solar, LLC",
+  "EcoFasten Solar, LLC",
+  "Richard B. Pauli",
+  "Wilder Side Llc",
+  "Evermore International Group Co., Ltd.",
+  "Ford Global Technologies, Llc",
+  "Toyota Motor Engineering & Manufacturing North America, Inc."
+ ],
+ "assignee_current": [
+  "Yakima Products Inc"
+ ],
+ "application": "US13/873,006",
+ "priority_date": "2012-04-30",
+ "filing_date": "2013-04-29",
+ "publication_date": "2015-11-17",
+ "grant_date": "2015-11-17",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2033-04-29",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A retention dock device may include a body and one or more clamping assemblies, each clamping assembly operable by an actuator and having a cleat with an enlarged head portion configured to clamp the body of the device to a slotted crossbar of a vehicle rack.",
+ "family": [
+  "AU2013255540A1",
+  "EP2844523A2",
+  "EP2844523A4",
+  "EP2844523B1",
+  "US20130284779A1",
+  "US9187047B2",
+  "WO2013164692A2",
+  "WO2013164692A3"
+ ],
+ "cites": [
+  {
+   "pn": "US488395A",
+   "title": "Cycle-stand"
+  },
+  {
+   "pn": "US529827A",
+   "title": "Bicycle-stand"
+  },
+  {
+   "pn": "US556789A",
+   "title": "Cycle"
+  },
+  {
+   "pn": "US576351A",
+   "title": "Bicycle-stand"
+  },
+  {
+   "pn": "US586681A",
+   "title": "douglas"
+  },
+  {
+   "pn": "US607024A",
+   "title": "Bicycle-holder"
+  },
+  {
+   "pn": "US614264A",
+   "title": "Friction clutch-pulley"
+  },
+  {
+   "pn": "US615264A",
+   "title": "Bicycle-carrier"
+  },
+  {
+   "pn": "US623807A",
+   "title": "Bicycle-support"
+  },
+  {
+   "pn": "US1179823A",
+   "title": "Combined baggage and tire holder."
+  },
+  {
+   "pn": "US1433741A",
+   "title": "Oliver g"
+  },
+  {
+   "pn": "US1789458A",
+   "title": "Chock"
+  },
+  {
+   "pn": "US2248170A",
+   "title": "Adjustable carrying bracket for automobiles"
+  },
+  {
+   "pn": "US2302300A",
+   "title": "Carrier"
+  },
+  {
+   "pn": "US2415286A",
+   "title": "Bicycle holding bracket for automobiles"
+  },
+  {
+   "pn": "US2431400A",
+   "title": "Vehicle mounted carrier bracket"
+  },
+  {
+   "pn": "US2444422A",
+   "title": "Producing aluminum-coated iron or steel"
+  },
+  {
+   "pn": "US2536797A",
+   "title": "Rod carrier"
+  },
+  {
+   "pn": "US2551218A",
+   "title": "Airplane wheel chock"
+  },
+  {
+   "pn": "US2573187A",
+   "title": "Canoe carrier for motor vehicles"
+  },
+  {
+   "pn": "US2723005A",
+   "title": "Wheel chocks"
+  },
+  {
+   "pn": "US2729499A",
+   "title": "Auxiliary frame for truck boxes"
+  },
+  {
+   "pn": "US2816672A",
+   "title": "Triple adjustable boat-supporting bracket"
+  },
+  {
+   "pn": "US2988253A",
+   "title": "Device for securing skis and baggage on the roof of motor cars"
+  },
+  {
+   "pn": "US3001679A",
+   "title": "Car top carrier"
+  },
+  {
+   "pn": "US3005213A",
+   "title": "Resilient seat construction and method"
+  },
+  {
+   "pn": "GB886743A",
+   "title": "Apparatus for attachment to roof racks of road vehicles"
+  },
+  {
+   "pn": "US3042240A",
+   "title": "Car top boat loader"
+  },
+  {
+   "pn": "US3113642A",
+   "title": "Resilient bumper block"
+  },
+  {
+   "pn": "US3116836A",
+   "title": "Bicycle stand"
+  },
+  {
+   "pn": "US3155249A",
+   "title": "Boat support for trailers"
+  },
+  {
+   "pn": "FR1400231A",
+   "title": "Ski carrier for mounting on the roof of an automobile"
+  },
+  {
+   "pn": "US3186569A",
+   "title": "Boat and luggage carrier"
+  },
+  {
+   "pn": "US3190587A",
+   "title": "Controllable shape hull structure"
+  },
+  {
+   "pn": "US3239115A",
+   "title": "Ski rack"
+  },
+  {
+   "pn": "US3240406A",
+   "title": "Cycle carrier for vehicles"
+  },
+  {
+   "pn": "US3276085A",
+   "title": "Safety belt and buckle construction"
+  },
+  {
+   "pn": "GB1045619A",
+   "title": "A new or improved roof rack for motor vehicles"
+  },
+  {
+   "pn": "US3300171A",
+   "title": "Quick-release hold-down device"
+  },
+  {
+   "pn": "US3430983A",
+   "title": "Trailer hitch for motorcycles"
+  },
+  {
+   "pn": "US3455472A",
+   "title": "Loading guide for boat trailers"
+  },
+  {
+   "pn": "US3460694A",
+   "title": "Car top boat handling device"
+  },
+  {
+   "pn": "US3469810A",
+   "title": "Beam clamp"
+  },
+  {
+   "pn": "US3529737A",
+   "title": "Motorcycle carrier for vehicles"
+  },
+  {
+   "pn": "US3554416A",
+   "title": "Vehicle luggage rack"
+  },
+  {
+   "pn": "US3581962A",
+   "title": "Automobile bicycle carrier"
+  },
+  {
+   "pn": "US3596788A",
+   "title": "Telescopic retracting camper"
+  },
+  {
+   "pn": "US3606432A",
+   "title": "Protector strip"
+  },
+  {
+   "pn": "US3642157A",
+   "title": "Car top boat carrier"
+  },
+  {
+   "pn": "US3677451A",
+   "title": "Supporting bar assembly for vehicle"
+  },
+  {
+   "pn": "US3677195A",
+   "title": "Anchor fitting for retaining articles in a retainer track"
+  },
+  {
+   "pn": "GB1311367A",
+   "title": "Adjustable frames"
+  },
+  {
+   "pn": "US3737083A",
+   "title": "Boat carrier for use on recreational vehicles"
+  },
+  {
+   "pn": "US3740034A",
+   "title": "Collapsible cue stick"
+  },
+  {
+   "pn": "US3744689A",
+   "title": "Carriers,utilizing wheel supports,hold downs and loaders for two wheel vehicles carried on cars,trucks,and other vehicles"
+  },
+  {
+   "pn": "US3750812A",
+   "title": "Boat loader for vehicle"
+  },
+  {
+   "pn": "US3777922A",
+   "title": "Loader for elevating a load onto an automotive vehicle top"
+  },
+  {
+   "pn": "US3826390A",
+   "title": "Rack for attachment to the top of a vehicle"
+  },
+  {
+   "pn": "US3828993A",
+   "title": "Bicycle transporting rack"
+  },
+  {
+   "pn": "US3843001A",
+   "title": "Ramp loading motorcycle carrier rack"
+  },
+  {
+   "pn": "US3848784A",
+   "title": "Bicycles-lading apparatus"
+  },
+  {
+   "pn": "US3858774A",
+   "title": "Vehicle roof carrier"
+  },
+  {
+   "pn": "US3861533A",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US3892455A",
+   "title": "Ground clamp connector"
+  },
+  {
+   "pn": "US3946917A",
+   "title": "Car-top boat carrier"
+  },
+  {
+   "pn": "US3976213A",
+   "title": "Boat loader"
+  },
+  {
+   "pn": "US3993167A",
+   "title": "Wheel chock"
+  },
+  {
+   "pn": "US4022362A",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US4023761A",
+   "title": "Adjustable bracket to stabilize upright compressed gas containers against displacement on mobile vehicles and ship-board installations and maintenance shops"
+  },
+  {
+   "pn": "US4034879A",
+   "title": "Device for loading and carrying boats on top of vehicles"
+  },
+  {
+   "pn": "US4046297A",
+   "title": "Vehicle bumper mounted carrier for cycles"
+  },
+  {
+   "pn": "US4058243A",
+   "title": "Car top load carrier"
+  },
+  {
+   "pn": "US4081118A",
+   "title": "Carrier for use in supporting a canoe or other elongate article on a vehicle roof"
+  },
+  {
+   "pn": "US4085763A",
+   "title": "Quad cane"
+  },
+  {
+   "pn": "US4106680A",
+   "title": "Vehicle article carrier"
+  },
+  {
+   "pn": "US4114409A",
+   "title": "Lock assembly for bicycle wheel quick release mechanism"
+  },
+  {
+   "pn": "US4126228A",
+   "title": "Bicycle rack with lock"
+  },
+  {
+   "pn": "US4132335A",
+   "title": "Slidable bracket for article carrier"
+  },
+  {
+   "pn": "US4171077A",
+   "title": "Bicycle carriers for buses and the like"
+  },
+  {
+   "pn": "US4213593A",
+   "title": "Aircraft seat with concealed locking and releasing mechanism"
+  },
+  {
+   "pn": "US4213729A",
+   "title": "Vehicle attached carrier pivotable about plural axes"
+  },
+  {
+   "pn": "US4245764A",
+   "title": "Article carrier having variably positionable cross-rail bracket"
+  },
+  {
+   "pn": "DE2940095A1",
+   "title": "Roof rack mounting for wind-surfer - has padded clamps to grip board and masts"
+  },
+  {
+   "pn": "US4264025A",
+   "title": "Tiedown bracket with ratchet disc"
+  },
+  {
+   "pn": "US4274570A",
+   "title": "Luggage carrier assembly"
+  },
+  {
+   "pn": "US4274569A",
+   "title": "Luggage case and vehicle rack therefor"
+  },
+  {
+   "pn": "US4277009A",
+   "title": "Permanent luggage carrier adapters with removable primary luggage carriers"
+  },
+  {
+   "pn": "FR2481209A1",
+   "title": "Fixing for surf board to vehicle - has hook and hole connector with locking key on support tube"
+  },
+  {
+   "pn": "US4326655A",
+   "title": "Vehicle roof carrier for skis and ski poles"
+  },
+  {
+   "pn": "FR2501601A1",
+   "title": "Roof rack for motor vehicle - has load deck which slides transverse to vehicle to facilitate loading"
+  },
+  {
+   "pn": "US4350380A",
+   "title": "Load carrying slings"
+  },
+  {
+   "pn": "EP0019873B1",
+   "title": "Transportation device for affixation to a car roof"
+  },
+  {
+   "pn": "US4358037A",
+   "title": "Modular luggage rack with accessories"
+  },
+  {
+   "pn": "FR2519305A1",
+   "title": "Luggage rack for vehicle roof - comprises carriers which receive luggage and releasably engage support"
+  },
+  {
+   "pn": "US4402442A",
+   "title": "Vehicle top sail and surf board carrier"
+  },
+  {
+   "pn": "US4403716A",
+   "title": "Automobile support rack"
+  },
+  {
+   "pn": "US4406386A",
+   "title": "Article carrier and a bracket therefor"
+  },
+  {
+   "pn": "DE3209912A1",
+   "title": "Vehicle roof, in particular motor vehicle roof"
+  },
+  {
+   "pn": "US4437597A",
+   "title": "Mounting apparatus for a dirt bike"
+  },
+  {
+   "pn": "US4442961A",
+   "title": "Load carrier"
+  },
+  {
+   "pn": "US4448337A",
+   "title": "Article carrier"
+  },
+  {
+   "pn": "US4449656A",
+   "title": "Load carrier for vehicles"
+  },
+  {
+   "pn": "US4487348A",
+   "title": "Adjustable and removable cross rail"
+  },
+  {
+   "pn": "US4524893A",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "EP0151907A2",
+   "title": "A lockable load carrier for a roof of a car"
+  },
+  {
+   "pn": "US4586638A",
+   "title": "Multi-purpose rack for removable mounting to an automobile roof or the like"
+  },
+  {
+   "pn": "US4588117A",
+   "title": "Cross rail for vehicle luggage carrier"
+  },
+  {
+   "pn": "US4589622A",
+   "title": "Adjustable support legs"
+  },
+  {
+   "pn": "EP0193501A2",
+   "title": "Roof rack for use on motor cars with or without gutters"
+  },
+  {
+   "pn": "US4616771A",
+   "title": "Modular luggage rack with accessories"
+  },
+  {
+   "pn": "US4629104A",
+   "title": "Bicycle rack designed for attachment to the luggage carrier of a vehicle"
+  },
+  {
+   "pn": "US4630990A",
+   "title": "Device and method for loading and transporting elongate objects on the tops of vehicles"
+  },
+  {
+   "pn": "US4640450A",
+   "title": "Roof rack for motor vehicles"
+  },
+  {
+   "pn": "US4684049A",
+   "title": "Versatile carrying bar for cars with and without gutters"
+  },
+  {
+   "pn": "US4700873A",
+   "title": "Three-tired vehicle carrier"
+  },
+  {
+   "pn": "US4702401A",
+   "title": "Bicycle support device"
+  },
+  {
+   "pn": "US4702398A",
+   "title": "Product dispenser with advance/retract-type delivery means"
+  },
+  {
+   "pn": "US4717165A",
+   "title": "Boat trailer"
+  },
+  {
+   "pn": "FR2600953A1",
+   "title": "Device making it possible for just one man to raise a heavy load onto the roof of a car"
+  },
+  {
+   "pn": "US4721239A",
+   "title": "Bracket assembly for automobile racks"
+  },
+  {
+   "pn": "US4724692A",
+   "title": "Locking quick release mechanism with force indicating nut"
+  },
+  {
+   "pn": "USD294340S",
+   "title": "Vehicle article carrier support bracket"
+  },
+  {
+   "pn": "CN87104266A",
+   "title": "Luggage rack with suspended cross member"
+  },
+  {
+   "pn": "DE3637856A1",
+   "title": "Covering strip for the roof channels of motor vehicles"
+  },
+  {
+   "pn": "US4751891A",
+   "title": "Bow protector"
+  },
+  {
+   "pn": "DE8801618U1",
+   "title": "Motorcycle holder"
+  },
+  {
+   "pn": "US4757929A",
+   "title": "Car rack"
+  },
+  {
+   "pn": "US4778092A",
+   "title": "Vehicle roof rack"
+  },
+  {
+   "pn": "US4789145A",
+   "title": "Vane spring for air motor"
+  },
+  {
+   "pn": "US4817838A",
+   "title": "Cargo-fastening unit for use with roof-carriers of vehicles"
+  },
+  {
+   "pn": "USD300734S",
+   "title": "Truck bed cargo restraining unit"
+  },
+  {
+   "pn": "US4823997A",
+   "title": "Cycle carrier"
+  },
+  {
+   "pn": "US4830250A",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US4830249A",
+   "title": "Boat cradle and loading device for vehicle tops"
+  },
+  {
+   "pn": "FR2624808A2",
+   "title": "DEVICE FOR TRANSPORTING A SAILBOARD ON THE ROOF OF A MOTOR VEHICLE"
+  },
+  {
+   "pn": "US4848794A",
+   "title": "Free running cinching connector"
+  },
+  {
+   "pn": "US4875608A",
+   "title": "Vehicle mounted foldable bicycle carrier"
+  },
+  {
+   "pn": "US4877169A",
+   "title": "Self-tightening vehicle roof rack"
+  },
+  {
+   "pn": "DE3912692A1",
+   "title": "Method for fastening a bicycle or the like to the load bearing implements of a vehicle and device for implementing the method"
+  },
+  {
+   "pn": "FR2632595A1",
+   "title": "Roof made from composite material for a motor vehicle"
+  },
+  {
+   "pn": "US4887754A",
+   "title": "Portable apparatus for retaining a bicycle"
+  },
+  {
+   "pn": "US4892279A",
+   "title": "Fully portable medical I.V. equipment stand/pole"
+  },
+  {
+   "pn": "US4895096A",
+   "title": "Boat support chock"
+  },
+  {
+   "pn": "US4911348A",
+   "title": "Adjustable cross rail for luggage carrier"
+  },
+  {
+   "pn": "US4917428A",
+   "title": "Bottle carrying handle"
+  },
+  {
+   "pn": "US4934572A",
+   "title": "Lockable clamping apparatus"
+  },
+  {
+   "pn": "US4960356A",
+   "title": "Jet propelled watercraft loading and storing apparatus"
+  },
+  {
+   "pn": "US4961524A",
+   "title": "Car carrier strapping aid"
+  },
+  {
+   "pn": "US4964287A",
+   "title": "Quick-release bicycle axle assembly"
+  },
+  {
+   "pn": "US4976123A",
+   "title": "Locks having removable barrels and control tumblers therefor"
+  },
+  {
+   "pn": "US4993615A",
+   "title": "Anchorage device"
+  },
+  {
+   "pn": "US4995538A",
+   "title": "Motor vehicle roof rack"
+  },
+  {
+   "pn": "US4997332A",
+   "title": "Modular sailboat trailer"
+  },
+  {
+   "pn": "US5005390A",
+   "title": "Lock for quick release mechanism on bicycle wheels, seats and car racks"
+  },
+  {
+   "pn": "US5025967A",
+   "title": "Snap-together luggage carrier slat"
+  },
+  {
+   "pn": "US5025932A",
+   "title": "Secure bicycle rack and carrier"
+  },
+  {
+   "pn": "US5029740A",
+   "title": "Luggage rack for vehicles"
+  },
+  {
+   "pn": "WO1991010581A1",
+   "title": "Vehicle roof rack"
+  },
+  {
+   "pn": "US5037019A",
+   "title": "Bicycle carrier and anti-theft locking device"
+  },
+  {
+   "pn": "US5038988A",
+   "title": "Load carriers"
+  },
+  {
+   "pn": "US5042705A",
+   "title": "Arrangement for a vehicle-mounted load-carrier for a cycle"
+  },
+  {
+   "pn": "US5052605A",
+   "title": "Attachment arrangement for a cycle"
+  },
+  {
+   "pn": "US5056700A",
+   "title": "Automobile mountable bicycle carrier"
+  },
+  {
+   "pn": "US5065921A",
+   "title": "Bicycle rack for mounting on a van"
+  },
+  {
+   "pn": "EP0482650A1",
+   "title": "Bicycle holder particularly for fixing to a vehicle luggage rack, for carrying a bicycle"
+  },
+  {
+   "pn": "US5118125A",
+   "title": "Retainer device for quick-release hub"
+  },
+  {
+   "pn": "US5118020A",
+   "title": "Sleeve and hold down for bike rack support arms"
+  },
+  {
+   "pn": "US5119654A",
+   "title": "Cylinder locks having removable lock barrels"
+  },
+  {
+   "pn": "US5123147A",
+   "title": "Restraint harness buckle assembly and method of making"
+  },
+  {
+   "pn": "US5131669A",
+   "title": "Bumper assembly with resilient bumper for shopping cart"
+  },
+  {
+   "pn": "US5136709A",
+   "title": "Method for generating an operating system by a static link-editor"
+  },
+  {
+   "pn": "US5137195A",
+   "title": "Utility rack for a vehicle"
+  },
+  {
+   "pn": "EP0511179A1",
+   "title": "Luggage-rack for cars having a high roof"
+  },
+  {
+   "pn": "US5169044A",
+   "title": "Holder device"
+  },
+  {
+   "pn": "US5169042A",
+   "title": "Bicycle carrying rack"
+  },
+  {
+   "pn": "GB2257463A",
+   "title": "Mounting clamp for radio unit"
+  },
+  {
+   "pn": "US5201487A",
+   "title": "Vehicular rooftop rail mount-to-gutter mount adaptor system"
+  },
+  {
+   "pn": "US5203483A",
+   "title": "Vehicle article carrier"
+  },
+  {
+   "pn": "US5205453A",
+   "title": "Locking mechanism for automobile luggage racks"
+  },
+  {
+   "pn": "US5207365A",
+   "title": "Article carrier"
+  },
+  {
+   "pn": "US5215233A",
+   "title": "Bicycle carrier for vehicles"
+  },
+  {
+   "pn": "US5217149A",
+   "title": "Article carrier rack"
+  },
+  {
+   "pn": "US5226341A",
+   "title": "Handlebar kit using bicycle U-lock"
+  },
+  {
+   "pn": "US5226634A",
+   "title": "Platform spring"
+  },
+  {
+   "pn": "US5226570A",
+   "title": "Self-centering roof rack"
+  },
+  {
+   "pn": "US5230449A",
+   "title": "Collapsable bicycle carrier for vehicles"
+  },
+  {
+   "pn": "US5232134A",
+   "title": "Bike carrying system"
+  },
+  {
+   "pn": "US5236153A",
+   "title": "Longitudinal floating pivot track fitting"
+  },
+  {
+   "pn": "US5244101A",
+   "title": "Stainless-steel bicycle parking rack with lock protector"
+  },
+  {
+   "pn": "US5253913A",
+   "title": "Truck bed partition"
+  },
+  {
+   "pn": "US5257710A",
+   "title": "Vehicle roof rack"
+  },
+  {
+   "pn": "US5259542A",
+   "title": "Anti-sway device for a bicycle carrier"
+  },
+  {
+   "pn": "US5275320A",
+   "title": "Roof luggage carrier for motor vehicles with roof railing"
+  },
+  {
+   "pn": "US5275319A",
+   "title": "Bicycle rack wind deflector"
+  },
+  {
+   "pn": "US5282562A",
+   "title": "Vehicle roof-top support rack with permanent attachment bases"
+  },
+  {
+   "pn": "US5282560A",
+   "title": "Luggage rack with wind noise reducer"
+  },
+  {
+   "pn": "US5284282A",
+   "title": "Device for loading, unloading and carrying bicycles on motor vehicle roofs provided with a pair of carrier rails"
+  },
+  {
+   "pn": "DE4229268A1",
+   "title": "Holder for transport of surfboard - has toothed strip and engagement block operated by key in lock"
+  },
+  {
+   "pn": "US5291763A",
+   "title": "Universal lock for quick release mechanism"
+  },
+  {
+   "pn": "US5294033A",
+   "title": "Cross-sectional configuration of a roof luggage carrier of a vehicle"
+  },
+  {
+   "pn": "US5314104A",
+   "title": "Auto mount for bicycle rack"
+  },
+  {
+   "pn": "US5320264A",
+   "title": "Adjustable vehicle cargo carrier construction"
+  },
+  {
+   "pn": "USD349680S",
+   "title": "Truck bed tool box"
+  },
+  {
+   "pn": "US5346355A",
+   "title": "Roof top carrier"
+  },
+  {
+   "pn": "USD350527S",
+   "title": "Combined vehicle mounted umbrella holder and wind deflector"
+  },
+  {
+   "pn": "GB2277309A",
+   "title": "Roof load carrier"
+  },
+  {
+   "pn": "US5360150A",
+   "title": "Roof rack for vehicles"
+  },
+  {
+   "pn": "US5388938A",
+   "title": "Strap hook retainer"
+  },
+  {
+   "pn": "FR2711346A1",
+   "title": "Device for fixing a motorcycle on a pedestal and test bench equipped with such a device."
+  },
+  {
+   "pn": "US5416957A",
+   "title": "Impact cushion for seat belt latch"
+  },
+  {
+   "pn": "DE4423607C1",
+   "title": "Arrangement for detachably fastening of luggage rack to motor vehicle roof"
+  },
+  {
+   "pn": "US5433550A",
+   "title": "Connecting device for quickly and releasably interconnecting two bodies"
+  },
+  {
+   "pn": "US5435475A",
+   "title": "Ride-ready bike carrier system"
+  },
+  {
+   "pn": "US5442840A",
+   "title": "Seatbelt buckle safety sheath"
+  },
+  {
+   "pn": "US5443190A",
+   "title": "Truck bed support rails"
+  },
+  {
+   "pn": "US5445300A",
+   "title": "Load carrier for vehicles"
+  },
+  {
+   "pn": "US5456512A",
+   "title": "Vehicular rack slat securance"
+  },
+  {
+   "pn": "US5456396A",
+   "title": "Rack leveler adjuster"
+  },
+  {
+   "pn": "US5458268A",
+   "title": "Exterior luggage system for automotive vehicles"
+  },
+  {
+   "pn": "US5471714A",
+   "title": "Device for adjustable attachment of a strap"
+  },
+  {
+   "pn": "US5474218A",
+   "title": "Article carrier"
+  },
+  {
+   "pn": "US5492258A",
+   "title": "Cross support for roof loads on a motor vehicle provided with roof railings"
+  },
+  {
+   "pn": "USD369140S",
+   "title": "Vehicle tool box"
+  },
+  {
+   "pn": "US5511894A",
+   "title": "Lockable quick release mechanism"
+  },
+  {
+   "pn": "US5516017A",
+   "title": "Arrangement for carrying a craft on a vehicle roof"
+  },
+  {
+   "pn": "US5526971A",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "WO1996024509A1",
+   "title": "Load carrier"
+  },
+  {
+   "pn": "US5549231A",
+   "title": "Bicycle carrier for motor vehicles"
+  },
+  {
+   "pn": "US5553761A",
+   "title": "Luggage rack for motor vehicle"
+  },
+  {
+   "pn": "USD373988S",
+   "title": "Utility body"
+  },
+  {
+   "pn": "EP0646074B1",
+   "title": "Load-carrier for vehicles"
+  },
+  {
+   "pn": "US5570825A",
+   "title": "Rear mount bicycle carrier rack for motor vehicles"
+  },
+  {
+   "pn": "WO1996038336A1",
+   "title": "Stands for wheeled vehicles"
+  },
+  {
+   "pn": "US5582044A",
+   "title": "Adjustable surfboard clamp and method"
+  },
+  {
+   "pn": "JPH0920181A",
+   "title": "Car carrier support device"
+  },
+  {
+   "pn": "WO1997002976A1",
+   "title": "Bicycle stand"
+  },
+  {
+   "pn": "US5598959A",
+   "title": "Article-carrying rack with lockable mount"
+  },
+  {
+   "pn": "GB2303344A",
+   "title": "Vehicle roof rack"
+  },
+  {
+   "pn": "WO1997008017A1",
+   "title": "Roof-mounted cycle-rack"
+  },
+  {
+   "pn": "US5617617A",
+   "title": "Fabric cover for a seatbelt buckle"
+  },
+  {
+   "pn": "US5624063A",
+   "title": "Ride-ready bicycle carrier"
+  },
+  {
+   "pn": "US5628336A",
+   "title": "Pole assembly of tent"
+  },
+  {
+   "pn": "EP0398885B2",
+   "title": "An apparatus for carrying a load"
+  },
+  {
+   "pn": "US5647522A",
+   "title": "Load carrying system with friction-enhanced load carrying embrasure"
+  },
+  {
+   "pn": "USD386145S",
+   "title": "Kayak rack"
+  },
+  {
+   "pn": "US5692659A",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US5697629A",
+   "title": "Motorcycle towing apparatus"
+  },
+  {
+   "pn": "US5701628A",
+   "title": "Mop holder with a quick release locking nut"
+  },
+  {
+   "pn": "US5709521A",
+   "title": "Lift assist bicycle carrier for car rooftop"
+  },
+  {
+   "pn": "FR2752793A1",
+   "title": "Fastening for vehicle roof load=carrying bar"
+  },
+  {
+   "pn": "WO1998010959A1",
+   "title": "A railing bracket"
+  },
+  {
+   "pn": "US5738258A",
+   "title": "Multi-sport roof rack system"
+  },
+  {
+   "pn": "US5762248A",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US5769292A",
+   "title": "Adjustable clamp for use with a vehicle article carrier"
+  },
+  {
+   "pn": "US5769291A",
+   "title": "Support pad assembly for carrying articles on vehicle roof"
+  },
+  {
+   "pn": "US5775557A",
+   "title": "Arrangement for carrying a craft on a vehicle roof"
+  },
+  {
+   "pn": "US5779119A",
+   "title": "Removable wheel holder for bicycle"
+  },
+  {
+   "pn": "JPH10250488A",
+   "title": "Automotive roof rack"
+  },
+  {
+   "pn": "US5820002A",
+   "title": "Lockable bicycle rack"
+  },
+  {
+   "pn": "EP0869879A1",
+   "title": "A device for releasable attachment of an object to a support"
+  },
+  {
+   "pn": "US5826765A",
+   "title": "Load bar for automobile luggage carrier"
+  },
+  {
+   "pn": "US5833074A",
+   "title": "Fast-loading, protective bicycle rack"
+  },
+  {
+   "pn": "US5845828A",
+   "title": "Tower assembly for mounting a crossbar to a vehicle roof rack"
+  },
+  {
+   "pn": "US5848743A",
+   "title": "Vehicle roof rack"
+  },
+  {
+   "pn": "US5862966A",
+   "title": "Carrier and bicycle mount apparatus for vehicles"
+  },
+  {
+   "pn": "EP0894672A1",
+   "title": "Load carrier for vehicles with fixed roof rails"
+  },
+  {
+   "pn": "US5868621A",
+   "title": "Expandable baton with offset tapered locking zone and method of making same"
+  },
+  {
+   "pn": "US5875947A",
+   "title": "Centralized handled bicycle fork anchor"
+  },
+  {
+   "pn": "US5924614A",
+   "title": "Article carrier assembly having a cross rail assembly longitudinally adjustable from one side of a motor vehicle"
+  },
+  {
+   "pn": "US5944198A",
+   "title": "Bicycle stand"
+  },
+  {
+   "pn": "US5951231A",
+   "title": "Vehicle roof rack and boat mounting system"
+  },
+  {
+   "pn": "EP0945307A2",
+   "title": "Attachment mechanisms for securing utility racks to vehicles"
+  },
+  {
+   "pn": "WO1999054168A1",
+   "title": "Roof rack or load carrier"
+  },
+  {
+   "pn": "US5984155A",
+   "title": "Utility bar assemblies for a roof rack"
+  },
+  {
+   "pn": "US5988403A",
+   "title": "Bicycle display rack"
+  },
+  {
+   "pn": "US5992805A",
+   "title": "Media master apparatus"
+  },
+  {
+   "pn": "US5992645A",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US5996736A",
+   "title": "Ladder locking device"
+  },
+  {
+   "pn": "US6010048A",
+   "title": "Roof rack with quick release tower assembly"
+  },
+  {
+   "pn": "US6015074A",
+   "title": "Roof rack for a vehicle"
+  },
+  {
+   "pn": "US6019266A",
+   "title": "Bicycle carrier for vehicle"
+  },
+  {
+   "pn": "EP0989029A1",
+   "title": "Clamping device placeable on a cycle carrier"
+  },
+  {
+   "pn": "US6053336A",
+   "title": "Wheel retention device with externally rotatable multi-faceted retention ring"
+  },
+  {
+   "pn": "DE20007760U1",
+   "title": "Bicycle stand"
+  },
+  {
+   "pn": "US6102265A",
+   "title": "Article carrier assembly for a vehicle roof"
+  },
+  {
+   "pn": "US6105841A",
+   "title": "Vehicle article carrier and clamping cross bar therefor"
+  },
+  {
+   "pn": "US6131781A",
+   "title": "Equipment load assist to roof rack"
+  },
+  {
+   "pn": "JP2000318538A",
+   "title": "Wheel holder"
+  },
+  {
+   "pn": "US6164507A",
+   "title": "Boat rack with selectively engageable gripping surface"
+  },
+  {
+   "pn": "US6176404B1",
+   "title": "Seal adapted to cover the longitudinal groove in a roof bar"
+  },
+  {
+   "pn": "US6189868B1",
+   "title": "Bumper system for limiting the mobility of a wheeled device"
+  },
+  {
+   "pn": "US6193252B1",
+   "title": "Trailing rod assembly for coupling a baby carrier to a bicycle"
+  },
+  {
+   "pn": "US6244483B1",
+   "title": "Carrier device"
+  },
+  {
+   "pn": "US6273311B1",
+   "title": "Carrier for a motor-vehicle roof"
+  },
+  {
+   "pn": "US20010013528A1",
+   "title": "Vertically engageable carrier foot"
+  },
+  {
+   "pn": "US6276747B1",
+   "title": "Structure for reducing wind noise"
+  },
+  {
+   "pn": "US6279802B1",
+   "title": "Vehicle article carrier having wind noise reducing cross bar"
+  },
+  {
+   "pn": "US6283310B1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "CN2445963Y",
+   "title": "Automobile double-power driving gear"
+  },
+  {
+   "pn": "US6286738B1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US6296162B1",
+   "title": "Cycle carrier"
+  },
+  {
+   "pn": "US6357643B1",
+   "title": "Roof extension for a motor vehicle"
+  },
+  {
+   "pn": "US20020053581A1",
+   "title": "Vehicle roof mounted bicycle carrier"
+  },
+  {
+   "pn": "USD460401S1",
+   "title": "Bicycle holder for vehicles"
+  },
+  {
+   "pn": "US6422441B1",
+   "title": "Apparatus for securing recreational equipment to vehicle-mounted racks"
+  },
+  {
+   "pn": "US6439397B1",
+   "title": "Retention arm for gear racks"
+  },
+  {
+   "pn": "US20020125282A1",
+   "title": "Variably configurable securement arrangement in a load carrier"
+  },
+  {
+   "pn": "US6460743B2",
+   "title": "Method and apparatus for providing a roof-mounted upright bicycle carrier"
+  },
+  {
+   "pn": "US6488249B1",
+   "title": "System for adjusting the longitudinal position and maintaining therein a motor vehicle seat"
+  },
+  {
+   "pn": "US6491195B1",
+   "title": "Carrier device"
+  },
+  {
+   "pn": "USD467220S1",
+   "title": "Bicycle rack holder for vertical bicycle rack"
+  },
+  {
+   "pn": "US6494351B1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "WO2003006277A1",
+   "title": "Bike mount"
+  },
+  {
+   "pn": "US6523731B1",
+   "title": "Bicycle-carrier device for motor vehicles"
+  },
+  {
+   "pn": "EP1285817A2",
+   "title": "Ride ready vehicle-mounted bicycle carrier"
+  },
+  {
+   "pn": "US6557931B1",
+   "title": "Cover device for assembly recesses on roof-drip moldings of motor vehicle bodies"
+  },
+  {
+   "pn": "US6561398B1",
+   "title": "Rack assembly for a vehicle"
+  },
+  {
+   "pn": "EP1340653A2",
+   "title": "Vehicle pedestrian safety bumper system"
+  },
+  {
+   "pn": "EP1340652A1",
+   "title": "Adjustable vehicle top rack assembly"
+  },
+  {
+   "pn": "US20030164390A1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "DE20309766U1",
+   "title": "Adjustment bar for paper guillotine has C-shaped end profile with finger-operated cam clamp"
+  },
+  {
+   "pn": "US6640979B1",
+   "title": "Motorcycle parking stand"
+  },
+  {
+   "pn": "US6648300B2",
+   "title": "Motorcycle lift"
+  },
+  {
+   "pn": "US20030222112A1",
+   "title": "Carrier device"
+  },
+  {
+   "pn": "US6662982B1",
+   "title": "Device at a roof-mounted load carrier for vehicles"
+  },
+  {
+   "pn": "AU2003231667A1",
+   "title": "Telescoping Roof Rack"
+  },
+  {
+   "pn": "USD487720S1",
+   "title": "Vehicle-mounted conduit carrier"
+  },
+  {
+   "pn": "US6715653B2",
+   "title": "Adjustable rack and clamping apparatus for removably retaining surfboards or the like on a vehicle"
+  },
+  {
+   "pn": "US6722541B1",
+   "title": "Article carrier for a truck bed"
+  },
+  {
+   "pn": "US6736301B1",
+   "title": "Support assembly for carrying bicycles on a vehicle"
+  },
+  {
+   "pn": "US6736300B2",
+   "title": "Vehicle roof rack kit"
+  },
+  {
+   "pn": "US20040118886A1",
+   "title": "Apparatus and methods for securing a crossbar to a roof rack"
+  },
+  {
+   "pn": "US6769292B2",
+   "title": "High throughput rheological testing of materials"
+  },
+  {
+   "pn": "EP1442940A1",
+   "title": "Rail Bar roof rack"
+  },
+  {
+   "pn": "US6779696B2",
+   "title": "Article carrier having single sided releasable cross bar"
+  },
+  {
+   "pn": "US6793186B2",
+   "title": "Clamp for a cross bar"
+  },
+  {
+   "pn": "US6796471B2",
+   "title": "Vehicle article carrier having a simplified locking mechanism"
+  },
+  {
+   "pn": "US6817500B2",
+   "title": "Roof-rack bar for automobile vehicles intended to be mounted on non-parallel side rails"
+  },
+  {
+   "pn": "US6845922B2",
+   "title": "Child resistant indexing nozzle for a trigger sprayer"
+  },
+  {
+   "pn": "US6845893B2",
+   "title": "Mounting foot assembly for lightbar"
+  },
+  {
+   "pn": "US6857545B2",
+   "title": "Bike carrier"
+  },
+  {
+   "pn": "US20050051585A1",
+   "title": "Roof rack"
+  },
+  {
+   "pn": "WO2005021332A1",
+   "title": "A watercraft carrier"
+  },
+  {
+   "pn": "US20050061842A1",
+   "title": "Vehicle-carried rack for bicycles"
+  },
+  {
+   "pn": "US20050077335A1",
+   "title": "Kayak carrier for vehicle roof rack"
+  },
+  {
+   "pn": "US6892913B1",
+   "title": "Bicycle holder for vehicles"
+  },
+  {
+   "pn": "US6905053B2",
+   "title": "Rack tower"
+  },
+  {
+   "pn": "US20050145639A1",
+   "title": "Single force strut for dual sided cargo box"
+  },
+  {
+   "pn": "DE202005007566U1",
+   "title": "Roof luggage support arrangement for a motor vehicle comprises at least one carriert beam with at least one hollow space which is open to at least one beam side, and is provided with a flexible surface"
+  },
+  {
+   "pn": "US6918521B2",
+   "title": "Car top carrier with quick release clamping device"
+  },
+  {
+   "pn": "EP1568542A1",
+   "title": "Bicycle carrier comprising a transversally foldable part"
+  },
+  {
+   "pn": "WO2005102013A2",
+   "title": "Ready-to ride bicycle carrier assembly"
+  },
+  {
+   "pn": "US6968986B1",
+   "title": "Bus bicycle rack having a spring operated wheel lock"
+  },
+  {
+   "pn": "US6972042B2",
+   "title": "Quick-release tube clamp for modular lower limb prosthetic systems and method thereof"
+  },
+  {
+   "pn": "US6976615B2",
+   "title": "Vehicle load carrier"
+  },
+  {
+   "pn": "US20050284905A1",
+   "title": "Load carrier for transporting a bicycle"
+  },
+  {
+   "pn": "US20060000859A1",
+   "title": "Load-bearing bracket intended to be mounted on a longitudinal roof rail of a motor vehicle"
+  },
+  {
+   "pn": "US6997657B1",
+   "title": "Stanchion and cross rail assembly"
+  },
+  {
+   "pn": "US7000811B2",
+   "title": "Handlebar/stem mounted bicycle wheel holding device"
+  },
+  {
+   "pn": "US7004365B2",
+   "title": "Transport cage with enclosed case"
+  },
+  {
+   "pn": "US20060049324A1",
+   "title": "Crossbar tower assembly for a vehicle rack"
+  },
+  {
+   "pn": "US20060060622A1",
+   "title": "Vehicle mounted bicycle carrier"
+  },
+  {
+   "pn": "US7036698B2",
+   "title": "Boat loading system for a vehicle"
+  },
+  {
+   "pn": "US7044347B1",
+   "title": "Interlock arrangement for an extendible and retractable stabilizer for use in a bicycle carrier"
+  },
+  {
+   "pn": "US7051909B2",
+   "title": "Carrier for bicycles and other cargo"
+  },
+  {
+   "pn": "AU2006100386A4",
+   "title": "Roof rack crossbar"
+  },
+  {
+   "pn": "US7104430B2",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US20060208022A1",
+   "title": "Load carrier foot"
+  },
+  {
+   "pn": "EP1712420A1",
+   "title": "Transverse bar suitable for being attached to the roof of an automotive vehicle"
+  },
+  {
+   "pn": "US7131561B2",
+   "title": "Conformable boat rack"
+  },
+  {
+   "pn": "US20060249466A1",
+   "title": "Adjustable bicycle racks"
+  },
+  {
+   "pn": "US20060273124A1",
+   "title": "Slottted wheel support mountable on a load carrier"
+  },
+  {
+   "pn": "US20060273123A1",
+   "title": "Rack tower assemblies and rack systems"
+  },
+  {
+   "pn": "US20060273122A1",
+   "title": "Lean support for elongate articles on a load carrier"
+  },
+  {
+   "pn": "US20060289577A1",
+   "title": "Universal attachment system"
+  },
+  {
+   "pn": "US7175218B1",
+   "title": "Truck bed extender and cargo gate"
+  },
+  {
+   "pn": "US20070036628A1",
+   "title": "Track slot fastener"
+  },
+  {
+   "pn": "US7182233B1",
+   "title": "Universal platform system for holding accessories on the roof of a wheeled vehicle"
+  },
+  {
+   "pn": "US7201436B2",
+   "title": "Composite component, in particular, a car body attachment part for a motor vehicle"
+  },
+  {
+   "pn": "US20070108243A1",
+   "title": "Vehicle roof rack end support"
+  },
+  {
+   "pn": "US20070119888A1",
+   "title": "Mount adjustable to various tubes"
+  },
+  {
+   "pn": "US20070119887A1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US7234617B2",
+   "title": "Securement arrangement for elongate articles"
+  },
+  {
+   "pn": "US20070164065A1",
+   "title": "Adjustable bicycle wheel retainer"
+  },
+  {
+   "pn": "US20080000940A1",
+   "title": "Bicycle rack connection to roof rack of vehicles"
+  },
+  {
+   "pn": "US20080029563A1",
+   "title": "Adapter system for roofrack carrier"
+  },
+  {
+   "pn": "USD561680S1",
+   "title": "Fork mount bicycle carrier"
+  },
+  {
+   "pn": "USD562218S1",
+   "title": "Fork mount bicycle carrier"
+  },
+  {
+   "pn": "USD562217S1",
+   "title": "Wheel gripping bicycle carrier"
+  },
+  {
+   "pn": "US20080053926A1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "USD564438S1",
+   "title": "Side lighted storage box for trucks"
+  },
+  {
+   "pn": "USD566034S1",
+   "title": "Wheel gripping bicycle carrier"
+  },
+  {
+   "pn": "US7357283B2",
+   "title": "Universal crossbar clamp"
+  },
+  {
+   "pn": "US20080101883A1",
+   "title": "Rail attachment mount"
+  },
+  {
+   "pn": "US20080099522A1",
+   "title": "Hitch mounted carrier"
+  },
+  {
+   "pn": "US20080164292A1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US7404504B2",
+   "title": "Adjustable rear-mounted cargo carriers"
+  },
+  {
+   "pn": "US20080193265A1",
+   "title": "Vehicle boat loading device"
+  },
+  {
+   "pn": "US7413143B2",
+   "title": "Payload to support track interface and fitting apparatus and methods"
+  },
+  {
+   "pn": "US7416098B2",
+   "title": "Car top carrier"
+  },
+  {
+   "pn": "US7427049B2",
+   "title": "Aircraft seat floor track fitting"
+  },
+  {
+   "pn": "US20080257924A1",
+   "title": "Vehicle article carrier having swing in place cross bars"
+  },
+  {
+   "pn": "WO2009038480A1",
+   "title": "Extendable roof rack"
+  },
+  {
+   "pn": "WO2009038479A1",
+   "title": "Resilient infill"
+  },
+  {
+   "pn": "NZ551764A",
+   "title": "Roof rack accessory clamp"
+  },
+  {
+   "pn": "WO2009041828A1",
+   "title": "Versatile leg for a roof rack"
+  },
+  {
+   "pn": "US20090120984A1",
+   "title": "Hitch-mountable bicycle carrier"
+  },
+  {
+   "pn": "US20090120982A1",
+   "title": "Load-carrying members for vehicle roofs"
+  },
+  {
+   "pn": "US20090159624A1",
+   "title": "Roof rack features enabled by active materials"
+  },
+  {
+   "pn": "US20090184189A1",
+   "title": "Closure system"
+  },
+  {
+   "pn": "CN101559738A",
+   "title": "Vehicle roof frame"
+  },
+  {
+   "pn": "CN101559737A",
+   "title": "Adjusting structure of vehicle roof frame"
+  },
+  {
+   "pn": "WO2009158358A1",
+   "title": "Bicycle carrier with fork mount and universal crossbar clamp"
+  },
+  {
+   "pn": "WO2009158360A1",
+   "title": "Rack tower for securing crossbars on top of a vehicle"
+  },
+  {
+   "pn": "US7641249B2",
+   "title": "Apparatus for mounting roof rack"
+  },
+  {
+   "pn": "US7648151B2",
+   "title": "Bicycle support with pivoting wheel engagement member"
+  },
+  {
+   "pn": "WO2010030198A1",
+   "title": "A bracket and a crossbar assembly for a roof rack"
+  },
+  {
+   "pn": "US7721925B1",
+   "title": "Universal removable roof rack mounting system"
+  },
+  {
+   "pn": "US7757914B2",
+   "title": "Load carrier for securing bicycle fork assemblies"
+  },
+  {
+   "pn": "USD622208S1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US7784656B2",
+   "title": "Bumper and bike rack assembly"
+  },
+  {
+   "pn": "USD623117S1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "WO2010141944A1",
+   "title": "Upright bike mount"
+  },
+  {
+   "pn": "WO2010144369A1",
+   "title": "Boat rack"
+  },
+  {
+   "pn": "CN201677818U",
+   "title": "roof rack"
+  },
+  {
+   "pn": "WO2010148011A1",
+   "title": "Crossbar clamp devices"
+  },
+  {
+   "pn": "USD633030S1",
+   "title": "Roof rack connector"
+  },
+  {
+   "pn": "USD635086S1",
+   "title": "Bike carrier"
+  },
+  {
+   "pn": "NZ581567A",
+   "title": "A connection assembly that links a vehicle roof rack to a roof rack accessory"
+  },
+  {
+   "pn": "USD638778S1",
+   "title": "Cargo box with double bevel lid"
+  },
+  {
+   "pn": "US20110139842A1",
+   "title": "Vehicle rack for carrying a wheel"
+  },
+  {
+   "pn": "US7975888B2",
+   "title": "Rear-mounted bicycle carrier with stabilizing structures"
+  },
+  {
+   "pn": "USD642113S1",
+   "title": "Vehicle mounted ski carrier"
+  },
+  {
+   "pn": "US8020737B2",
+   "title": "Ratcheting strap-down system"
+  },
+  {
+   "pn": "US8021169B1",
+   "title": "Electric ground clamp with pivoted jaws and single attached adjusting bolt"
+  },
+  {
+   "pn": "US20110290836A1",
+   "title": "Roof rack"
+  },
+  {
+   "pn": "US8087557B2",
+   "title": "Load carrier for fixed roof rail"
+  },
+  {
+   "pn": "US8136709B2",
+   "title": "Article carriers"
+  },
+  {
+   "pn": "USD656887S1",
+   "title": "Paddle board carrier"
+  },
+  {
+   "pn": "US8196789B2",
+   "title": "Skewer assembly for bicycle fork mount"
+  },
+  {
+   "pn": "USD669017S1",
+   "title": "Roof rack connection assembly"
+  },
+  {
+   "pn": "US20130062379A1",
+   "title": "Bicycle fork securing device"
+  },
+  {
+   "pn": "US20130062385A1",
+   "title": "Bicycle-Carrier Device For Motor Vehicles"
+  },
+  {
+   "pn": "US20130062383A1",
+   "title": "Vehicle-mountable bicycle carrier with securing jaw"
+  },
+  {
+   "pn": "US8408853B2",
+   "title": "Track system"
+  },
+  {
+   "pn": "AU348922S",
+   "title": "Vehicle rack system with bicycle-gripping carrier"
+  },
+  {
+   "pn": "WO2013164692A2",
+   "title": "Retention dock"
+  },
+  {
+   "pn": "WO2013165640A1",
+   "title": "Vehicle rack system with a bicycle-gripping carrier"
+  },
+  {
+   "pn": "US20140028007A1",
+   "title": "Roof rack for a motor vehicle, and a method for operating a controller of a motor vehicle and a corresponding controller"
+  },
+  {
+   "pn": "WO2014022435A1",
+   "title": "Crossbar t-slot infill"
+  },
+  {
+   "pn": "US8668181B2",
+   "title": "Device for attaching a piece of furniture to the floor of an aircraft"
+  },
+  {
+   "pn": "USD703605S1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US20140124451A1",
+   "title": "Surfactant based small molecules for reducing aluminosilicate scale in the bayer process"
+  },
+  {
+   "pn": "US20140144958A1",
+   "title": "Load-carrying devices for vehicle roofs"
+  },
+  {
+   "pn": "US20140144959A1",
+   "title": "Adjustable boat carrier"
+  },
+  {
+   "pn": "USD717722S1",
+   "title": "Coupling device for vehicle rack"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20170050577A1",
+   "title": "Roof Mounted Bike Carrier"
+  },
+  {
+   "pn": "US10556548B1",
+   "title": "Adjustable roof rack for a vehicle"
+  },
+  {
+   "pn": "US10773655B1",
+   "title": "Vehicle roof rack structure"
+  },
+  {
+   "pn": "USD904276S1",
+   "title": "Mounting system"
+  },
+  {
+   "pn": "USD911829S1",
+   "title": "Accessory mounting track"
+  },
+  {
+   "pn": "US10967939B1",
+   "title": "Accessory mounting track"
+  },
+  {
+   "pn": "US11001204B2",
+   "title": "Load carrier"
+  },
+  {
+   "pn": "USD924781S1",
+   "title": "Extrusion"
+  },
+  {
+   "pn": "US11097798B1",
+   "title": "Display fixture with adjustable wheel retention wedge"
+  },
+  {
+   "pn": "US11142272B1",
+   "title": "Cycle display fixture with cycle retention assembly"
+  },
+  {
+   "pn": "US11155214B2",
+   "title": "Roof rack and vehicle including the same"
+  },
+  {
+   "pn": "US11186230B2",
+   "title": "Roof rack and vehicle including the same"
+  },
+  {
+   "pn": "US11414021B1",
+   "title": "Devices and methods to store and transport articles"
+  },
+  {
+   "pn": "US20220396214A1",
+   "title": "Roof rack apparatus for a vehicle"
+  },
+  {
+   "pn": "US20230013512A1",
+   "title": "Roof rack foot assembly for a roof rack and a roof rack for a vehicle"
+  },
+  {
+   "pn": "US11878657B1",
+   "title": "Devices and methods to store and transport articles"
+  },
+  {
+   "pn": "US11953146B1",
+   "title": "Accessory mount extension arm"
+  },
+  {
+   "pn": "US11987212B1",
+   "title": "Anchor bracket assembly with adjustable pin"
+  },
+  {
+   "pn": "US20240227688A1",
+   "title": "Roof Attachment for Rail-Based Solar Racking System"
+  },
+  {
+   "pn": "US20240399968A1",
+   "title": "Rod connector and car luggage rack including the same"
+  },
+  {
+   "pn": "US12263815B2",
+   "title": "Devices and methods to load and transport articles"
+  },
+  {
+   "pn": "US20250155164A1",
+   "title": "Rail assembly with invertible side-mount adapter for direct and indirect mounting applications"
+  },
+  {
+   "pn": "US12397717B2",
+   "title": "Ladder rack with reducible width and/or height"
+  },
+  {
+   "pn": "US12767059B2",
+   "title": "Clamp assembly for reconfigurable roof rack"
+  },
+  {
+   "pn": "US12780104B2",
+   "title": "Vehicle roof drip channel mounting system for roof rack and roof rail attachment"
+  }
+ ],
+ "events": [
+  {
+   "date": "2013-04-02",
+   "type": "external-priority",
+   "title": "Priority claimed from US13/855,493"
+  },
+  {
+   "date": "2013-04-29",
+   "type": "filed",
+   "title": "Application filed by Yakima Products Inc"
+  },
+  {
+   "date": "2013-04-29",
+   "type": "priority",
+   "title": "Priority to US13/873,006"
+  },
+  {
+   "date": "2013-10-31",
+   "type": "publication",
+   "title": "Publication of US20130284779A1"
+  },
+  {
+   "date": "2015-10-13",
+   "type": "reassignment",
+   "title": "Assigned to YAKIMA PRODUCTS, INC."
+  },
+  {
+   "date": "2015-11-17",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2015-11-17",
+   "type": "publication",
+   "title": "Publication of US9187047B2"
+  },
+  {
+   "date": "2016-04-15",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "2019-02-11",
+   "type": "reassignment",
+   "title": "Assigned to YAKIMA PRODUCTS, INC."
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  },
+  {
+   "date": "2033-04-29",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}

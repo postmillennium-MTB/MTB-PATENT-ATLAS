@@ -1,0 +1,764 @@
+{
+ "number": "US5211323",
+ "title": "Bicycle carrier adapted to be mounted on the back of a vehicle",
+ "inventors": [
+  "Thomas A. Chimenti",
+  "Daniel K. Ng",
+  "Raymond R. Raaber"
+ ],
+ "assignee_original": [
+  "Industri Thule AB",
+  "Industri Ab Thule",
+  "Société Anonyme MOTTEZ",
+  "Allen; Richard A.",
+  "Graber Products, Inc.",
+  "Industri Ab Thule",
+  "Industri Ab Thule",
+  "Jarvis; Paul",
+  "Kaloustian; John",
+  "Industri AB Thule",
+  "Graber Products, Inc.",
+  "William L. Mehls",
+  "Attwood Corporation",
+  "Yakima Products, Inc.",
+  "Attwood Corporation",
+  "Thule Sxeden Ab",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Graber Products, Inc.",
+  "Johnson Outdoors Inc.",
+  "Colony Incorporated",
+  "Mity-Lite, Inc.",
+  "Laws David J",
+  "Chin-Sung Huang",
+  "Saris Cycling Group, Inc.",
+  "Hammond Malcolm T",
+  "Ibera Co., Ltd.",
+  "Thule Sweden Ab",
+  "Saris Cycling Group, Inc.",
+  "Softride, Inc.",
+  "Mity-Lite, Inc.",
+  "Yakima Products, Inc.",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Softride, Inc.",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Malcolm Thomas Hammond",
+  "Robert Farber",
+  "Mity-Lite, Inc.",
+  "Mity-Lite, Inc.",
+  "Mity-Lite, Inc.",
+  "Mity-Lite, Inc.",
+  "Swiss Cargo Industries S.A. Inc.",
+  "Mity-Lite, Inc.",
+  "Cequent Performance Products, Inc.",
+  "GamePlan Gear LLC",
+  "Mity-Lite, Inc.",
+  "Harry Butterworth",
+  "Cequent Performance Products, Inc.",
+  "Yakima Products, Inc.",
+  "Neil Nusbaum",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Thule Sweden Ab",
+  "Yakima Products, Inc.",
+  "North Shore Racks, Inc.",
+  "Fabio Pedrini",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Menabo S R L Flli",
+  "Slaughter; Bradford R.",
+  "Danik Industries Ltd.",
+  "Danik Industries Ltd.",
+  "Danik Industries, Ltd.",
+  "Thule Ind Ab",
+  "Yakima Products, Inc.",
+  "Graber Products, Inc.",
+  "Thule Sweden Ab",
+  "Siepa France Soc D Innovation",
+  "Fabio Pedrini",
+  "Saris Cycling Group, Inc.",
+  "Saris Cycling Group, Inc.",
+  "Chiu-Kuei Wang",
+  "Chin-Sung Huang",
+  "Rainer Schairer",
+  "Elliptical Mobile Solutions, LLC",
+  "Mccracken Robert E",
+  "Jeffrey A. Johnson",
+  "Fabio Pedrini",
+  "R.A. Allen Company, Inc.",
+  "Cequent Consumer Products, Inc.",
+  "C P Witter Ltd",
+  "Reynaldo Casarez",
+  "Edward Phipps",
+  "George H Stout",
+  "Gabriel Co",
+  "Camzi Jules Paul",
+  "Blanchet Jean",
+  "Dwight M Nelson",
+  "Edward A Walsh",
+  "Robert M Hittesdorf",
+  "Yuda Hyman",
+  "Samuel G Kleinbortas",
+  "Schiller Michael",
+  "R Allen",
+  "B Ruedebusch",
+  "Richard J Kalicki",
+  "Henry Nussbaum",
+  "Graber Joseph V",
+  "Allen Richard A",
+  "Graber Joseph V",
+  "Allen Richard A",
+  "Kosecoff Irving W",
+  "Luck Arthur J",
+  "Graber Joseph V",
+  "James River-Dixie/Northern, Inc.",
+  "Graber Joseph V",
+  "Allen Richard A",
+  "Brandsen Donald H",
+  "Cmi Models & Development Corp.",
+  "Graber Joseph V",
+  "Quick-Mount Manufacturing Company, Inc.",
+  "Graber Products, Inc.",
+  "Allen Richard A",
+  "Hamilton Industries",
+  "Allen Richard A",
+  "Hoerner Griffith I",
+  "Rhode Gear U.S.A.",
+  "Bell Helmets, Inc.",
+  "Graber Products, Inc.",
+  "Hamel Jacques",
+  "Hamel Jacques",
+  "Fiol James",
+  "Jordening Harold G",
+  "Prosen Gildo G",
+  "Rittal-Werk Rudolf Loh Gmbh & Co Kg, 6348 Herborn",
+  "Piaa Corporation",
+  "Daiwa Kasei Kogyo Kabushiki Kausha",
+  "Dyke Lyle H Van",
+  "Kuo Jen M",
+  "Amber Engineering, Inc.",
+  "Blackburn Designs, Inc.",
+  "Valley Industries, Inc.",
+  "Graber Products, Inc.",
+  "Bell Sports Corporation",
+  "Hollywood Engineering, Inc.",
+  "Muir Scott W",
+  "Edward Phipps",
+  "George H Stout",
+  "Gabriel Co",
+  "Dwight M Nelson",
+  "Camzi Jules Paul",
+  "Blanchet Jean",
+  "Edward A Walsh",
+  "Robert M Hittesdorf",
+  "Yuda Hyman",
+  "Samuel G Kleinbortas",
+  "Schiller Michael",
+  "R Allen",
+  "B Ruedebusch",
+  "Richard J Kalicki",
+  "Henry Nussbaum",
+  "Graber Joseph V",
+  "Graber Joseph V",
+  "Allen Richard A",
+  "Allen Richard A",
+  "Luck Arthur J",
+  "Kosecoff Irving W",
+  "James River-Dixie/Northern, Inc.",
+  "Graber Joseph V",
+  "Allen Richard A",
+  "Graber Joseph V",
+  "Cmi Models & Development Corp.",
+  "Quick-Mount Manufacturing Company, Inc.",
+  "Brandsen Donald H",
+  "Graber Joseph V",
+  "Allen Richard A",
+  "Graber Products, Inc.",
+  "Hamilton Industries",
+  "Hoerner Griffith I",
+  "Allen Richard A",
+  "Rhode Gear U.S.A.",
+  "Bell Helmets, Inc.",
+  "Graber Products, Inc.",
+  "Allen; Richard A.",
+  "Industri Ab Thule",
+  "Industri AB Thule",
+  "Société Anonyme MOTTEZ",
+  "Mottez Sa",
+  "Kaloustian; John",
+  "Jarvis; Paul",
+  "Graber Products, Inc.",
+  "Graber Products, Inc.",
+  "Graber Products, Inc.",
+  "Industri Ab Thule",
+  "Industri Ab Thule",
+  "Industri Ab Thule",
+  "Industri AB Thule",
+  "William L. Mehls",
+  "Mehls; William L.",
+  "Colony Incorporated",
+  "Yakima Products, Inc.",
+  "Attwood Corporation",
+  "Attwood Corporation",
+  "Yakima Products, Inc.",
+  "Watermark Paddlesports, Inc.",
+  "Yakima Products, Inc.",
+  "Graber Products, Inc.",
+  "Thule Sxeden Ab",
+  "Johnson Outdoors Inc.",
+  "Mity-Lite, Inc.",
+  "Mity-Lite, Inc.",
+  "Laws David J",
+  "Saris Cycling Group, Inc.",
+  "Saris Cycling Group, Inc.",
+  "North Shore Racks Inc.",
+  "Malcolm Thomas Hammond",
+  "Hammond Malcolm T",
+  "Hammond Malcolm T",
+  "Hammond Malcolm T",
+  "Malcolm Thomas Hammond",
+  "Malcolm Thomas Hammond",
+  "North Shore Racks, Inc.",
+  "Chin-Sung Huang",
+  "Ibera Co., Ltd.",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Softride, Inc.",
+  "Softride, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Mity-Lite, Inc.",
+  "Mity-Lite, Inc.",
+  "Mity-Lite, Inc.",
+  "Mity-Lite, Inc.",
+  "Mity-Lite, Inc.",
+  "Mity-Lite, Inc.",
+  "Mity-Lite, Inc.",
+  "Mity-Lite, Inc.",
+  "Mity-Lite, Inc.",
+  "Softride, Inc.",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Mity-Lite, Inc.",
+  "Cequent Performance Products, Inc.",
+  "Cequent Performance Products, Inc.",
+  "Swiss Cargo Industries S.A. Inc.",
+  "Robert Farber",
+  "Mity-Lite, Inc.",
+  "GamePlan Gear LLC",
+  "GamePlan Gear LLC",
+  "Cequent Performance Products, Inc.",
+  "Swiss Cargo Industries S.A. Inc.",
+  "Yakima Products, Inc.",
+  "Neil Nusbaum",
+  "Harry Butterworth",
+  "Fabio Pedrini",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc."
+ ],
+ "assignee_current": [
+  "Industri Thule AB"
+ ],
+ "application": "US07/829,282",
+ "priority_date": "1992-02-03",
+ "filing_date": "1992-02-03",
+ "publication_date": "1993-05-18",
+ "grant_date": "1993-05-18",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2012-02-03",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle carrier is adapted to be mounted on the rear of a vehicle. The carrier comprises first and second mounting members and a pair of horizontally spaced bicycle supporting arms connected to the mounting members. The mounting members are pivotably connected for relative rotation about a horizontal pivot axis between a plurality of adjusted positions. The carrier includes indicia corresponding to each of the adjusted positions of the mounting members, so that a user can quickly return the carrier to the same adjusted position. The supporting arms carry cradles formed of an elastic material for receiving a bicycle. Each cradle includes a curved supporting surface for receiving a bar of the bicycle frame, and an integral strap which can be extended over the bar to retain the bar within the cradle. An anti-sway bar hangs downwardly from at least one of the supporting arms for resisting swinging movement of a bicycle.",
+ "family": [
+  "CA2083411A1",
+  "US5211323A",
+  "US5505357A",
+  "US5826767A",
+  "US6345748B1"
+ ],
+ "cites": [
+  {
+   "pn": "US639765A",
+   "title": "Handle-bar for bicycles."
+  },
+  {
+   "pn": "US1995656A",
+   "title": "Adjustable bracket"
+  },
+  {
+   "pn": "BE515957A",
+   "title": ""
+  },
+  {
+   "pn": "FR1033821A",
+   "title": "Small tilting table which can be adapted, in particular, on board motor vehicles"
+  },
+  {
+   "pn": "US2667317A",
+   "title": "Antenna mast support"
+  },
+  {
+   "pn": "CH307227A",
+   "title": "Ski carriers for motor cars."
+  },
+  {
+   "pn": "CH308725A",
+   "title": "Luggage rack for automobile roofs."
+  },
+  {
+   "pn": "US2765138A",
+   "title": "Automobile rearview mirror support"
+  },
+  {
+   "pn": "US3092362A",
+   "title": "Tandem seat arrangement for bicycles"
+  },
+  {
+   "pn": "US3176950A",
+   "title": "Refuse receptacle holder for vehicles"
+  },
+  {
+   "pn": "US3204839A",
+   "title": "Automobile bicycle carrier"
+  },
+  {
+   "pn": "US3232502A",
+   "title": "Collapsible luggage rack"
+  },
+  {
+   "pn": "US3260429A",
+   "title": "Automobile bicycle carrier"
+  },
+  {
+   "pn": "US3710999A",
+   "title": "Automobile carrier"
+  },
+  {
+   "pn": "US3836029A",
+   "title": "Boat conveyance means"
+  },
+  {
+   "pn": "US3901421A",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US3927811A",
+   "title": "Collapsible carrier for bicycles"
+  },
+  {
+   "pn": "US4085874A",
+   "title": "Automobile bicycle carrier"
+  },
+  {
+   "pn": "US4109839A",
+   "title": "Foldable carrier"
+  },
+  {
+   "pn": "USRE29840E",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US4182467A",
+   "title": "Vehicle attached carrier"
+  },
+  {
+   "pn": "US4290540A",
+   "title": "Foldable bicycle carrier"
+  },
+  {
+   "pn": "US4332337A",
+   "title": "Foldable bicycle carrier"
+  },
+  {
+   "pn": "US4336897A",
+   "title": "Rack for bicycles"
+  },
+  {
+   "pn": "US4386709A",
+   "title": "Bicycle support device"
+  },
+  {
+   "pn": "US4386705A",
+   "title": "Ice cream carton"
+  },
+  {
+   "pn": "US4394948A",
+   "title": "Bicycle carrier for vehicles"
+  },
+  {
+   "pn": "US4428516A",
+   "title": "Collapsable bicycle carrier"
+  },
+  {
+   "pn": "US4434922A",
+   "title": "Flexibly-supported, pivotable load carrier for vehicles"
+  },
+  {
+   "pn": "US4452385A",
+   "title": "Carrier for supporting paraphernalia"
+  },
+  {
+   "pn": "US4452384A",
+   "title": "Foldable bicycle support device"
+  },
+  {
+   "pn": "US4482122A",
+   "title": "Auto antenna mounting"
+  },
+  {
+   "pn": "US4513897A",
+   "title": "Vehicle attached carrier"
+  },
+  {
+   "pn": "US4518108A",
+   "title": "Folding carrier"
+  },
+  {
+   "pn": "US4547092A",
+   "title": "Accessory clamp for medical table"
+  },
+  {
+   "pn": "US4709840A",
+   "title": "Universal folding carrier"
+  },
+  {
+   "pn": "US4726499A",
+   "title": "Collapsible load and lift carrier attachment for vehicles"
+  },
+  {
+   "pn": "US4830250A",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US5056699A",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US5135145A",
+   "title": "Mountain bike rack"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US5363996A",
+   "title": "Bicycle carrier adapted to be mounted on the back of a vehicle"
+  },
+  {
+   "pn": "EP0645284A1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US5435472A",
+   "title": "Folding carrier and securing system therefor"
+  },
+  {
+   "pn": "US5573165A",
+   "title": "Multi-functional bracket for carrier rack"
+  },
+  {
+   "pn": "WO1996038321A1",
+   "title": "Variable force absorbing carrier for sports equipment"
+  },
+  {
+   "pn": "WO1996038320A1",
+   "title": "Shock absorbing carrier mountable to a vehicle for carrying sports equipment and a method for absorbing shock forces"
+  },
+  {
+   "pn": "US5605321A",
+   "title": "Apparatus for holding snowboards, skis, kneeboards, surfboards and bicycles"
+  },
+  {
+   "pn": "US5645202A",
+   "title": "Collapsible carrier"
+  },
+  {
+   "pn": "EP0827866A3",
+   "title": "A load carrier"
+  },
+  {
+   "pn": "US5775555A",
+   "title": "Single arm holder and bracket for bicycle rack"
+  },
+  {
+   "pn": "US5862966A",
+   "title": "Carrier and bicycle mount apparatus for vehicles"
+  },
+  {
+   "pn": "USD443020S1",
+   "title": "Fishing rod holder"
+  },
+  {
+   "pn": "US6286738B1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US6302367B1",
+   "title": "Fishing rod holder"
+  },
+  {
+   "pn": "FR2817213A1",
+   "title": "Load carrier for fastening to fixing plate comprises upper and lower fixing loops which are connected to upper and lower fasteners"
+  },
+  {
+   "pn": "US6422443B1",
+   "title": "Bicycle carrier with unitary frame and leveling indicators"
+  },
+  {
+   "pn": "US6431423B1",
+   "title": "Assembly for carrying a bicycle on a vehicle"
+  },
+  {
+   "pn": "US6516986B1",
+   "title": "Support system for a vehicle-mounted equipment carrier"
+  },
+  {
+   "pn": "US6561396B2",
+   "title": "Automobile cargo carrier system"
+  },
+  {
+   "pn": "US6588603B1",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US6598544B2",
+   "title": "Locking mechanism for folding legs"
+  },
+  {
+   "pn": "US20050247243A1",
+   "title": "Locking mechanism for folding legs"
+  },
+  {
+   "pn": "US20060060623A1",
+   "title": "Bike carrying rack for automobile"
+  },
+  {
+   "pn": "US7118016B1",
+   "title": "Adjustable rack for carrying equipment on a vehicle"
+  },
+  {
+   "pn": "US20060237505A1",
+   "title": "Fork crown supported bicycle carrier"
+  },
+  {
+   "pn": "US20070023367A1",
+   "title": "Bicycle rack and rear wheel stand assembly"
+  },
+  {
+   "pn": "US20070034657A1",
+   "title": "Collapsible rear mounted load carrier for a vehicle"
+  },
+  {
+   "pn": "US7213731B1",
+   "title": "Hold-down for a vehicle-mounted equipment carrier"
+  },
+  {
+   "pn": "US20080093404A1",
+   "title": "Vehicle mounted bicycle rack"
+  },
+  {
+   "pn": "USD599127S1",
+   "title": "Mesh folding chair"
+  },
+  {
+   "pn": "WO2009158684A1",
+   "title": "Coordinated adjustable trunk rack for carrying bicycles"
+  },
+  {
+   "pn": "USD628141S1",
+   "title": "Bicycle carrier rack"
+  },
+  {
+   "pn": "USD629350S1",
+   "title": "Support apparatus for a bicycle carrier rack"
+  },
+  {
+   "pn": "US20110057008A1",
+   "title": "Spring assist system for vehicle-mounted racks"
+  },
+  {
+   "pn": "USD634697S1",
+   "title": "Anti-sway device for a bicycle carrier rack"
+  },
+  {
+   "pn": "USD637137S1",
+   "title": "Bicycle carrier rack"
+  },
+  {
+   "pn": "US20110101060A1",
+   "title": "Crown fork supported bicycle carrier"
+  },
+  {
+   "pn": "US20110180578A1",
+   "title": "Anti-sway bicycle mount"
+  },
+  {
+   "pn": "US8029059B2",
+   "title": "Folding and stacking mesh chair system"
+  },
+  {
+   "pn": "USD648554S1",
+   "title": "Mesh stacking chair"
+  },
+  {
+   "pn": "USD660612S1",
+   "title": "Mesh banquet chair"
+  },
+  {
+   "pn": "US8317269B2",
+   "title": "Mesh stacking chair"
+  },
+  {
+   "pn": "USD671883S1",
+   "title": "Trunk mount bicycle carrier"
+  },
+  {
+   "pn": "US8322787B2",
+   "title": "Clamping joint for a chair"
+  },
+  {
+   "pn": "US20130062384A1",
+   "title": "Trunk mounted bike carrier"
+  },
+  {
+   "pn": "US20130126568A1",
+   "title": "Sling system"
+  },
+  {
+   "pn": "US8454093B2",
+   "title": "Mesh chair with open-end hoop"
+  },
+  {
+   "pn": "GB2509485A",
+   "title": "Bicycle support apparatus"
+  },
+  {
+   "pn": "US20150021371A1",
+   "title": "Cargo accessory folding mechanism"
+  },
+  {
+   "pn": "US9376063B2",
+   "title": "Vehicle carrier system"
+  },
+  {
+   "pn": "US9522635B2",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "USD779386S1",
+   "title": "Hub for bicycle rack"
+  },
+  {
+   "pn": "USD780641S1",
+   "title": "Frame for bicycle rack"
+  },
+  {
+   "pn": "US9649985B2",
+   "title": "Vehicle trunk mountable bicycle rack"
+  },
+  {
+   "pn": "US9815415B2",
+   "title": "Adjustable bicycle carrier"
+  },
+  {
+   "pn": "US9862439B2",
+   "title": "Crown fork supported bicycle carrier"
+  },
+  {
+   "pn": "US10053022B2",
+   "title": "Bicycle-carrying device for motor-vehicles"
+  },
+  {
+   "pn": "US10850678B2",
+   "title": "Hitch-mounted bicycle rack system"
+  },
+  {
+   "pn": "US12420719B2",
+   "title": "Vertical bicycle rack"
+  }
+ ],
+ "events": [
+  {
+   "date": "",
+   "type": "litigation",
+   "title": "First worldwide family litigation filed"
+  },
+  {
+   "date": "1992-02-03",
+   "type": "priority",
+   "title": "Priority to US07/829,282"
+  },
+  {
+   "date": "1992-02-03",
+   "type": "filed",
+   "title": "Application filed by Industri Thule AB"
+  },
+  {
+   "date": "1992-04-14",
+   "type": "reassignment",
+   "title": "Assigned to INDUSTRI AB THULE, A CORPORATION OF SWEDEN"
+  },
+  {
+   "date": "1992-11-20",
+   "type": "priority",
+   "title": "Priority to CA002083411A"
+  },
+  {
+   "date": "1993-02-19",
+   "type": "priority",
+   "title": "Priority to US08/019,700"
+  },
+  {
+   "date": "1993-05-18",
+   "type": "publication",
+   "title": "Publication of US5211323A"
+  },
+  {
+   "date": "1993-05-18",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1995-02-28",
+   "type": "priority",
+   "title": "Priority to US08/395,652"
+  },
+  {
+   "date": "2000-08-17",
+   "type": "priority",
+   "title": "Priority to US09/641,054"
+  },
+  {
+   "date": "2001-12-31",
+   "type": "priority",
+   "title": "Priority to US10/032,122"
+  },
+  {
+   "date": "2012-02-03",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}
