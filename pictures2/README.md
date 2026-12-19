@@ -15,3 +15,7 @@ names must stay unique across both folders. A card's `src` is
 
 Keep each folder under about 600 files; `node tools/verify_data.js` prints a
 note when one gets close. When this one fills up, start `pictures3/` the same way (done 2026-12-08: new bike drawings go in `pictures3/`; start `pictures4/` when it nears 600).
+
+**2026-12-19:** this folder had reached 720 entries, so its last 131 files in
+alphabetical order (from `US9404552B2.png` on) moved to `pictures3/`, and every
+card path was updated. It now holds about 590. It stays closed: new uploads go to `pictures3/`.
