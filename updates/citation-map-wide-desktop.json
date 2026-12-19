@@ -1,3 +1,0 @@
-{
-  "readme": "Patent Constellation (citation map): on screens 1000px wide and up, the map and its details panel now widen past the 880px text column, up to 1240px, so labels crowd less. The intro, controls and tables keep the narrower column. Inside an embedded frame it widens only if the frame itself is 1000px or wider. No card data changed."
-}
