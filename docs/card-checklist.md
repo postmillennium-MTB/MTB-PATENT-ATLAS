@@ -69,8 +69,8 @@ broken, so you don't have to police them by eye.
       should". **(checked)**
 - [ ] No hedge-stacking ("likely may plausibly"), no restating a caveat in
       both `s` and `w`, no comments about the Atlas itself.
-- [ ] Links: `[[card:<ref>|text]]` to another card (never to a `num: null`
-      card, except a confirmed no-patent `np` card by its title slug), `[[link:https://…|text]]` outside. **(checked)**
+- [ ] Links: `[[card:<ref>|text]]` to another card (a `num: null` card by its
+      title slug is allowed, np or "no patent located"; if it later gains a number, update the link), `[[link:https://…|text]]` outside. **(checked)**
 
 ## Drawings
 

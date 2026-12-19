@@ -162,9 +162,10 @@ INVENTORS.forEach(i => {
 /* Card cross-links: [[card:<ref>|text]] inside s/w/long (see CARD_LINK_RE in
    index.html). <ref> must be a real card's #p= deep-link ref, computed here the
    same way index.html's _REF map does (the patent number, or number-N when a
-   number is shared). num:null entries use a title slug; only confirmed
-   no-patent (np) cards may be linked that way, since they will never gain a
-   number (Jon, 2026-11-17). Hard failure on any dead target, so a renumbered or deleted card can't leave
+   number is shared). num:null entries use a title slug. Jon (2026-12-19) allowed
+   links to "no patent located" cards too, not only np ones: if such a card later
+   gains a number its slug stops resolving, this check fails, and the link gets
+   updated then (add a REF_ALIASES entry for old shared URLs). Hard failure on any dead target, so a renumbered or deleted card can't leave
    a link that opens nothing. */
 const refOf = new Map();
 (() => {
@@ -177,7 +178,7 @@ const refOf = new Map();
   });
 })();
 const validRefs = new Set(refOf.values());
-D.filter(d => !d.num && d.np).forEach(d => validRefs.add(d.t.en.toLowerCase()
+D.filter(d => !d.num).forEach(d => validRefs.add(d.t.en.toLowerCase()
   .replace(/\(.*?\)/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40)));
 const xrefs = [];   // {from: ref|title, to: ref}
 D.forEach(d => ['s', 'w', 'long'].forEach(f => {
