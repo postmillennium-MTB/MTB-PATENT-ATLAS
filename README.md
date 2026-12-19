@@ -6,7 +6,7 @@
 
 🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
 
-- **What it is:** An interactive timeline of mountain bike intellectual property: 929 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
+- **What it is:** An interactive timeline of mountain bike intellectual property: 938 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
 - **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are still in force.
 - **Languages:** English and French, switchable in the header.
 
@@ -37,10 +37,10 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 
 | | |
 |---|---|
-| **Total entries** | 929 |
+| **Total entries** | 938 |
 | **Year range** | 1869 – 2026 |
 | **Active patents** | 380 |
-| **Expired patents** | 479 |
+| **Expired patents** | 488 |
 | **Pending applications** | 40 |
 | **Confirmed no patent** | 12 |
 | **Litigated entries** | 31 |
@@ -48,7 +48,7 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 | **Brands** | 262 |
 | **Named inventors** | 79 |
 | **Non-US jurisdictions** | 15 (AU, BE, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 857 |
+| **Verified entries** | 866 |
 | **Medium confidence** | 38 |
 | **Draft / in progress** | 34 |
 
@@ -1242,3 +1242,4 @@ Facts, figures and quotations taken from third-party studies and sources remain 
 - 2026-12-18: Constellation views: an icon-only View control (Map, Metro, Blueprint, Trail map) next to the Grid switch. Metro lays the cards out as one line per category with years running left to right; Blueprint and Trail map repaint the same map. Spread out, search, category chips, detail panel, Move dots and Reset dots work in every view; the choice is remembered and #tab=cite&view=metro opens it from a link.
 - 2026-12-18: Seven bike-carrying cards (category Transport) cited by existing Atlas rack cards: Stein US 6,010,049 (+ continuation 6,382,487), Surkin US 6,123,498, Midwest Bus US 7,806,308, Pedrini US 9,649,986, Graber US 5,373,978, Graber US 4,875,608, Peterson US 5,497,927. Tier v (verified on Google Patents and the patent front pages). New brand: Graber. Gap: Midwest Bus 7,806,308 is lapsed for fees but shows the PTA-extended date (2029).
 - 2026-12-18: Eight bike-carrying cards (category Transport) cited by existing Atlas rack cards: Fullhart et al. US 5,190,195, Jordening US 4,296,879, Sickler US 5,377,886, Cona US 5,570,825, Allen US 5,232,134, Hedeen US 5,558,261, Stack and Burgess US 5,803,330, Valley US 5,067,641. Tier v (Google Patents record and the patent drawings). Gap: all eight are lapsed or expired; Jordening and Valley predate the 1995 term change, so the greater-of rule applies.
+- 2026-12-18: Nine bike-carrying cards (category Transport) cited by existing Atlas rack cards: Fletcher US 5,476,203, Duvernay US 5,695,103, Huang US 6,736,301, Gunn US 7,854,359, Weaver US 6,460,745, McLemore US 6,244,483 and US 6,752,303, Yakima US 9,376,063, Ching US 5,169,042 (+ WO 1991/005693). Tier v (Google Patents record and the patent drawings). Set aside: Thule US 5,211,323 (family of continuations to untangle), Graber US 5,775,555 (drawings too small to read), Pedrini US 10,053,022 and Yakima US 9,187,047 (not cited by any Atlas card), Yakima US 10,850,678 (family of the existing 11,351,929 card).
