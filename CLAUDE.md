@@ -32,6 +32,9 @@ Jon (PMR / RedFoxRun) has no coding background and works in GitHub's web UI.
    `tx()`. Proper nouns and quoted patent titles stay untranslated in French.
    Don't remove the machine-translation banner (`MT_UNREVIEWED`).
 5. **License notices stay** (see the end of this file).
+6. **Card text going into an HTML attribute** (`alt`, `title`, `href`,
+   `aria-label`) goes through `escAttr()`. A quote mark in a drawing
+   description otherwise cuts it short (`quality_check.js` fails on it).
 
 ## Don't read index.html whole
 
