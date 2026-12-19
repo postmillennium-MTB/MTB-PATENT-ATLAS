@@ -1,0 +1,3 @@
+{
+  "readme": "Patent Constellation (citation map): a Back button (Lucide undo-dot icon) now appears under Fit once a second dot has been selected. It returns to the previously selected dot and flies the view to it, and keeps stepping back through up to 30 earlier selections. It clears when a category filter is used or the map is reopened from a card. No card data changed."
+}
