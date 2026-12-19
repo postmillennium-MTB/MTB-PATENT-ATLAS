@@ -1,0 +1,666 @@
+{
+ "number": "US5709521",
+ "title": "Lift assist bicycle carrier for car rooftop",
+ "inventors": [
+  "Dennis Glass",
+  "Anthony Ferrari"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Fabio Pedrini",
+  "Johnson Controls Technology Company",
+  "Munoz Donald L.",
+  "Munoz Donald L.",
+  "Gilles Choiniere",
+  "Ford Global Technologies, Llc",
+  "Gear Up Technologies Corporation",
+  "Graber Products, Inc.",
+  "Ferron William J.",
+  "Fabio Pedrini",
+  "John Witczak",
+  "Yakima Products, Inc.",
+  "Gear Up Technologies Corporation",
+  "Silverman Jeffrey M",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Foley Aaron J",
+  "Christopher Robert Carlson",
+  "Cormark, Inc.",
+  "Yung-Lin Liu",
+  "Wally Byers",
+  "Michael Paul Ziaylek",
+  "Fabio Pedrini",
+  "Yakima Products Inc",
+  "双馀实业有限公司",
+  "Honda Motor Co., Ltd.",
+  "Yakima Innovation Development Corporation",
+  "Michael P. Ziaylek",
+  "Michael P. Ziaylek",
+  "Marcos ALONSO SERNA",
+  "Yakima Products, Inc.",
+  "Robert Joseph WOELFLING",
+  "Cequent Performance Products, Inc.",
+  "Yakima Products, Inc.",
+  "Fabio Pedrini",
+  "Hubco Automotive Limited",
+  "Obex",
+  "Fabio Pedrini",
+  "Yakima Innovation Development Corporation",
+  "Apple Inc.",
+  "Ford Global Technologies, Llc",
+  "Robert Joseph WOELFLING",
+  "Yakima Products, Inc.",
+  "Lawrence James Brusselback",
+  "Apple Inc.",
+  "Yakima Products, Inc.",
+  "Ralph L. Leonard",
+  "杭州嘉迈机械有限公司",
+  "Go Flat Rack Limited",
+  "Ford Global Technologies, Llc",
+  "Apple Inc.",
+  "Robert Joseph WOELFLING",
+  "Apple Inc.",
+  "Yakima Products, Inc.",
+  "Apple Inc.",
+  "Apple Inc.",
+  "King Roof Industrial Co., Ltd.",
+  "Ralph L. Leonard",
+  "Apple Inc.",
+  "Ralph L. Leonard",
+  "Ralph L. Leonard",
+  "Rise Outside, LLC",
+  "Lawrence James Brusselback",
+  "Mark Koring",
+  "Kuat Innovations Llc",
+  "Suzhou Firefly Information Technology Co., Ltd.",
+  "Forcome (Zhejiang) Co., Ltd.",
+  "C Watson",
+  "Richard D Cummins",
+  "Golze Richard R",
+  "Jack Eisenberg",
+  "Ulrich 6450 Hanau Möbius",
+  "Shinnosuke Oshima",
+  "Marcel Audet",
+  "Ronald L. Bowman",
+  "Sibille & Cie Ateliers",
+  "James Spinka",
+  "Ht-Invent Ag",
+  "Hassell Curtis C",
+  "Almas S.R.L.",
+  "Swiftshore Limited",
+  "Fine Richard A",
+  "Praz Jean Luc",
+  "Firma Gebr. Bode & Co. Gmbh",
+  "Sport Carriers, Inc.",
+  "Bianchini; Thomas R.",
+  "Hs Technik Und Design Technische Entwicklungen Gmbh",
+  "Softride, Inc.",
+  "Red Rock Industries",
+  "Sport Carriers, Inc.",
+  "C Watson",
+  "Richard D Cummins",
+  "Golze Richard R",
+  "Jack Eisenberg",
+  "Ulrich 6450 Hanau Möbius",
+  "Marcel Audet",
+  "Shinnosuke Oshima",
+  "Ronald L. Bowman",
+  "Softride, Inc.",
+  "Sibille & Cie Ateliers",
+  "Ht-Invent Ag",
+  "James Spinka",
+  "Hassell Curtis C",
+  "Almas S.R.L.",
+  "Praz Jean Luc",
+  "Swiftshore Limited",
+  "Firma Gebr. Bode & Co. Gmbh",
+  "Fine Richard A",
+  "Hs Technik Und Design Technische Entwicklungen Gmbh",
+  "Sport Carriers, Inc.",
+  "Red Rock Industries",
+  "Bianchini; Thomas R.",
+  "Sport Carriers, Inc.",
+  "Gear Up Technologies Corporation",
+  "Johnson Controls Technology Company",
+  "Fabio Pedrini",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Dean Gregory A.",
+  "Dean Gregory A",
+  "Gilles Choiniere",
+  "Ford Global Technologies, Llc",
+  "Graber Products, Inc.",
+  "Fabio Pedrini",
+  "Fabio Pedrini",
+  "Fabio Pedrini",
+  "Jac Products Inc.",
+  "Munoz Donald L.",
+  "Munoz Donald L.",
+  "Ferron William J.",
+  "Ferron William J",
+  "Gear Up Technologies Corporation",
+  "Apple Inc.",
+  "Apple Inc.",
+  "Apple Inc.",
+  "Apple Inc.",
+  "Apple Inc.",
+  "Fabio Pedrini",
+  "Fabio Pedrini",
+  "John Witczak",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Innovation Development Corporation",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Silverman Jeffrey M",
+  "Silverman Jeffrey M",
+  "Foley Aaron J",
+  "Yakima Products, Inc.",
+  "Christopher Robert Carlson",
+  "Trek Bicycle Corporation",
+  "Hubco Automotive Limited",
+  "Michael Paul Ziaylek",
+  "Cormark, Inc.",
+  "Cormark, Inc.",
+  "Yakima Products Inc",
+  "Yung-Lin Liu",
+  "Yung-Lin Liu",
+  "Wally Byers",
+  "Wally Byers",
+  "Fabio Pedrini",
+  "Fabio Pedrini",
+  "双馀实业有限公司",
+  "双馀实业有限公司",
+  "Honda Motor Co., Ltd.",
+  "Honda Motor Co., Ltd.",
+  "Fabio Pedrini",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Michael P. Ziaylek",
+  "Yakima Innovation Development Corporation",
+  "Michael P. Ziaylek",
+  "Fabio Pedrini",
+  "Yakima Innovation Development Corporation",
+  "Robert Joseph WOELFLING",
+  "Robert Joseph WOELFLING",
+  "Robert Joseph WOELFLING",
+  "Cequent Performance Products, Inc.",
+  "Marcos ALONSO SERNA",
+  "Marcos Alonso Serna",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Go Flat Rack Limited",
+  "Obex",
+  "Yakima Products, Inc.",
+  "Kuat Innovations Llc",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Lawrence James Brusselback",
+  "Robert Joseph WOELFLING",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Ralph L. Leonard",
+  "Apple Inc.",
+  "Apple Inc.",
+  "Apple Inc.",
+  "Apple Inc.",
+  "Apple Inc.",
+  "Apple Inc.",
+  "Apple Inc.",
+  "杭州嘉迈机械有限公司",
+  "Apple Inc.",
+  "Ralph L. Leonard",
+  "Ralph L. Leonard",
+  "King Roof Industrial Co., Ltd.",
+  "Rise Outside, LLC",
+  "Ralph L. Leonard",
+  "Ralph L. Leonard",
+  "Mark Koring",
+  "Suzhou Firefly Information Technology Co., Ltd.",
+  "Suzhou Firefly Information Technology Co., Ltd.",
+  "Lawrence James Brusselback",
+  "Forcome (Zhejiang) Co., Ltd."
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US08/651,051",
+ "priority_date": "1996-05-21",
+ "filing_date": "1996-05-21",
+ "publication_date": "1998-01-20",
+ "grant_date": "1998-01-20",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2016-05-21",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "The bicycle carrier apparatus of the invention has a commercially obtainable pneumatic or similar power lift device positioned longitudinally in and along an elongate bicycle lifting and supporting columnar standard whose lower end is pivotally mounted on a preferably rotatable turntable as part of a mounting base that is adapted for attachment, usually through longitudinal bars inserted in such base, to conventional transverse bars of the usual rooftop luggage rack of an automotive vehicle. The columnar standard includes a bicycle-securing lift bar having a height adjustable lift arm carrying a device that is attachable to the frame of a bicycle to be carried in upstanding position on the rooftop of the vehicle and that accommodates the pivotal swinging movement of such lift bar and of the columnar standard to which it is attached. Also included in the columnar standard are components that guide the power stroke of the power lift device and transfer the power thereof to the columnar standard for raising or assisting in raising it from the down position to the upstanding position.",
+ "family": [
+  "US5709521A"
+ ],
+ "cites": [
+  {
+   "pn": "US577808A",
+   "title": "Bicycle-locker"
+  },
+  {
+   "pn": "US579584A",
+   "title": "Bicycle-hanger"
+  },
+  {
+   "pn": "US3826390A",
+   "title": "Rack for attachment to the top of a vehicle"
+  },
+  {
+   "pn": "US3872972A",
+   "title": "Bicycle storage device"
+  },
+  {
+   "pn": "US4339223A",
+   "title": "Roof top carrier"
+  },
+  {
+   "pn": "US4400129A",
+   "title": "Wheelchair carrier and loading device"
+  },
+  {
+   "pn": "DE3610847A1",
+   "title": "Mount, for a bicycle for example"
+  },
+  {
+   "pn": "US4808056A",
+   "title": "Elevator device transportable in a motor vehicle"
+  },
+  {
+   "pn": "US4826387A",
+   "title": "Vehicle roof rack"
+  },
+  {
+   "pn": "US4934572A",
+   "title": "Lockable clamping apparatus"
+  },
+  {
+   "pn": "FR2654688A1",
+   "title": "Device for loading and transporting elongate objects such as ladders on the roof of a vehicle"
+  },
+  {
+   "pn": "US5108018A",
+   "title": "Detachable carriers for motor vehicles"
+  },
+  {
+   "pn": "WO1992011174A1",
+   "title": "Device for lockably securing a movable object"
+  },
+  {
+   "pn": "US5209628A",
+   "title": "Self-loading dolly mount apparatus"
+  },
+  {
+   "pn": "US5284282A",
+   "title": "Device for loading, unloading and carrying bicycles on motor vehicle roofs provided with a pair of carrier rails"
+  },
+  {
+   "pn": "WO1994003345A1",
+   "title": "Device for conveying a load between two positions at different levels"
+  },
+  {
+   "pn": "US5360151A",
+   "title": "Easy to load vehicle-top carrier for bicycles"
+  },
+  {
+   "pn": "US5360150A",
+   "title": "Roof rack for vehicles"
+  },
+  {
+   "pn": "US5421395A",
+   "title": "Swinging-and-sliding door for vehicles, especially mass-transit vehicles"
+  },
+  {
+   "pn": "US5435475A",
+   "title": "Ride-ready bike carrier system"
+  },
+  {
+   "pn": "US5456564A",
+   "title": "Winch operated vehicle mounted carrier"
+  },
+  {
+   "pn": "US5509776A",
+   "title": "Apparatus for raising and lowering a load on or from a support"
+  },
+  {
+   "pn": "US5527146A",
+   "title": "Vehicle-mounted articulated support rack"
+  },
+  {
+   "pn": "US5529231A",
+   "title": "Adjustable car carrier"
+  },
+  {
+   "pn": "US5624063A",
+   "title": "Ride-ready bicycle carrier"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6283310B1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US6425509B1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US6523731B1",
+   "title": "Bicycle-carrier device for motor vehicles"
+  },
+  {
+   "pn": "US6527154B2",
+   "title": "Floor mounted retention system"
+  },
+  {
+   "pn": "US20030080169A1",
+   "title": "Bicycle carrier adapted to be used on a vertically orientated vehicle article carrier"
+  },
+  {
+   "pn": "US20030089751A1",
+   "title": "Bicycle carrier adapted to be used on a vertically orientated vehicle article carrier"
+  },
+  {
+   "pn": "US6634529B2",
+   "title": "Rooftop carrier for vehicle"
+  },
+  {
+   "pn": "US6638000B2",
+   "title": "Bicycle lift for a vehicle roof rack"
+  },
+  {
+   "pn": "US6648148B1",
+   "title": "Device for supporting a bicycle"
+  },
+  {
+   "pn": "EP1285817A3",
+   "title": "Ride ready vehicle-mounted bicycle carrier"
+  },
+  {
+   "pn": "US20040226899A1",
+   "title": "High density bicycle storage system"
+  },
+  {
+   "pn": "US20060273126A1",
+   "title": "Bicycle Support With Pivoting Wheel Engagement Member"
+  },
+  {
+   "pn": "US20070007316A1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US20070119887A1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US7225933B1",
+   "title": "Mounted storage device"
+  },
+  {
+   "pn": "US20070221796A1",
+   "title": "Infusion stand"
+  },
+  {
+   "pn": "USD561680S1",
+   "title": "Fork mount bicycle carrier"
+  },
+  {
+   "pn": "USD562218S1",
+   "title": "Fork mount bicycle carrier"
+  },
+  {
+   "pn": "US20080053926A1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US20080272264A1",
+   "title": "Bicycle frame clamp adaptor"
+  },
+  {
+   "pn": "US20090178984A1",
+   "title": "Self storing bicycle display"
+  },
+  {
+   "pn": "US20100038389A1",
+   "title": "Car top bicycle frame for retaining at least one bicycle transversally and obliquely"
+  },
+  {
+   "pn": "US20110079621A1",
+   "title": "Carrier racks for vehicles"
+  },
+  {
+   "pn": "US7992682B2",
+   "title": "Ladder storing apparatus for use with an emergency vehicle"
+  },
+  {
+   "pn": "US20110290839A1",
+   "title": "Bicycle-Carrying Device For Motor-Vehicles"
+  },
+  {
+   "pn": "EP2303640A4",
+   "title": "Bicycle carrier with fork mount and universal crossbar clamp"
+  },
+  {
+   "pn": "CN102887117A",
+   "title": "Bicycle carrying frame"
+  },
+  {
+   "pn": "US20130032619A1",
+   "title": "Power lock assembly for vehicle roof rack"
+  },
+  {
+   "pn": "USD703605S1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US8985933B2",
+   "title": "Remote equipment storage apparatus with a downwardly extendable retrieval position"
+  },
+  {
+   "pn": "USD729142S1",
+   "title": "Remote equipment storage apparatus for an emergency vehicle"
+  },
+  {
+   "pn": "ES2543924A1",
+   "title": "Device for transporting bicycles or similar"
+  },
+  {
+   "pn": "US9187047B2",
+   "title": "Retention dock"
+  },
+  {
+   "pn": "US20160059916A1",
+   "title": "Bicycle mount device"
+  },
+  {
+   "pn": "US20160068111A1",
+   "title": "Bike carrier"
+  },
+  {
+   "pn": "US9376063B2",
+   "title": "Vehicle carrier system"
+  },
+  {
+   "pn": "US9393912B2",
+   "title": "Bicycle-carrier device for motor vehicles"
+  },
+  {
+   "pn": "US9409527B2",
+   "title": "Extendable roof rack"
+  },
+  {
+   "pn": "WO2017058612A1",
+   "title": "Storage rack with gas-powered strut"
+  },
+  {
+   "pn": "US9649986B2",
+   "title": "Wheel clamping bicycle carrier"
+  },
+  {
+   "pn": "US9694757B2",
+   "title": "Board carrier"
+  },
+  {
+   "pn": "US9876830B2",
+   "title": "Network media device"
+  },
+  {
+   "pn": "US20180111563A1",
+   "title": "Pickup truck having cargo bed with elevated bicycle rack"
+  },
+  {
+   "pn": "US20180147997A1",
+   "title": "Bicycle mount device"
+  },
+  {
+   "pn": "US10040403B2",
+   "title": "Crossbar clamp actuator"
+  },
+  {
+   "pn": "US10040402B1",
+   "title": "Bike lifting cargo rack for vehicles"
+  },
+  {
+   "pn": "US10264070B2",
+   "title": "System and method for synchronizing media presentation at multiple recipients"
+  },
+  {
+   "pn": "US10300865B2",
+   "title": "Fork-mount bicycle carrier"
+  },
+  {
+   "pn": "US10343581B1",
+   "title": "Hoist mechanism for a vehicle"
+  },
+  {
+   "pn": "CN110549949A",
+   "title": "Load carrying rack, in particular bicycle carrying rack"
+  },
+  {
+   "pn": "US10507770B2",
+   "title": "Bicycle carriers"
+  },
+  {
+   "pn": "US10513227B2",
+   "title": "Pickup truck having cargo bed with side mounted bicycle rack"
+  },
+  {
+   "pn": "US10614857B2",
+   "title": "Calibrating media playback channels for synchronized presentation"
+  },
+  {
+   "pn": "US10641301B2",
+   "title": "Bicycle mount device and method"
+  },
+  {
+   "pn": "US10783929B2",
+   "title": "Managing playback groups"
+  },
+  {
+   "pn": "US10857949B2",
+   "title": "Fork mount bicycle carrier"
+  },
+  {
+   "pn": "US10972536B2",
+   "title": "System and method for synchronizing media presentation at multiple recipients"
+  },
+  {
+   "pn": "US10993274B2",
+   "title": "Pairing devices by proxy"
+  },
+  {
+   "pn": "US11091099B1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US11130435B2",
+   "title": "Vehicle-mounted hoist systems and methods"
+  },
+  {
+   "pn": "US11297369B2",
+   "title": "Remotely controlling playback devices"
+  },
+  {
+   "pn": "US11479181B1",
+   "title": "Vehicle-mounted hoist systems and methods"
+  },
+  {
+   "pn": "US11554723B1",
+   "title": "Vehicle-mounted hoist systems and methods"
+  },
+  {
+   "pn": "US11584306B1",
+   "title": "Equipment rack for a vehicle"
+  },
+  {
+   "pn": "US11945412B1",
+   "title": "Bike lifting cargo rack for vehicles"
+  },
+  {
+   "pn": "US11999283B1",
+   "title": "Roof-mounted pulley mechanism"
+  },
+  {
+   "pn": "US12179712B2",
+   "title": "Ratchet mechanism for bicycle carrier tire arm"
+  },
+  {
+   "pn": "US20250042488A1",
+   "title": "Vertical parking holder used for bicycle"
+  },
+  {
+   "pn": "US12722577B2",
+   "title": "Bicycle rack"
+  }
+ ],
+ "events": [
+  {
+   "date": "1996-05-21",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "1996-05-21",
+   "type": "priority",
+   "title": "Priority to US08/651,051"
+  },
+  {
+   "date": "1998-01-20",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1998-01-20",
+   "type": "publication",
+   "title": "Publication of US5709521A"
+  },
+  {
+   "date": "2016-05-21",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}
