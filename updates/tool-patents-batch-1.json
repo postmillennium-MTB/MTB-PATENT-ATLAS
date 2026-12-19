@@ -1,8 +1,0 @@
-{
-  "readme": "Tool cards: a hidden `tool: true` marker (not shown on the page; tools stay inside Components) now tags 14 existing repair and maintenance tool cards, documented in CLAUDE.md and the README schema and checked by verify_data.js. Seven new tool cards, all tagged: Cannondale folding tool US 5,146,815 (1991, lapsed for fees), Park Tool clam-shell tool assembly US 6,112,351, Pedro's folding tool with slide-out chain breaker US 6,286,168, Lopin Wang chain link remover US 6,988,288, Schwinn combination Presta/Schrader pump head US 5,762,095 with its CIP US 5,983,920 (both lapsed for fees), Trek repair-stand frame clamp adaptor US 7,712,614 (active to 2028) and Peter Lie wheel-centering stand US 6,735,878. Tier v (facts and drawings from the Google Patents records). Fee-lapse dates for the Cannondale and Schwinn patents are not on record.",
-  "whats_new": {
-    "go": "6112351",
-    "en": "Seven new tool cards: folding tools from Cannondale, Park Tool and Pedro's, a chain tool, a dual-valve pump head, a stand clamp adaptor and a truing stand",
-    "fr": "Sept nouvelles fiches d'outils : outils pliants de Cannondale, Park Tool et Pedro's, un dérive-chaîne, une tête de pompe mixte, un adaptateur de pince d'atelier et un pied de dévoilage"
-  }
-}
