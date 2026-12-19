@@ -1,0 +1,160 @@
+{
+ "number": "US11618530B1",
+ "title": "Cleat adapter system",
+ "inventors": [
+  "Toshiaki Aoki",
+  "Kaoru OUCHI",
+  "Kadunori Iuchi",
+  "Shota Nishijima"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "矽響先創科技股份有限公司",
+  "Wyatt Jeffrey R",
+  "George Torres",
+  "MedHab, LLC",
+  "Brim Brothers Limited",
+  "Icon Health & Fitness, Inc.",
+  "Boa Technology, Inc.",
+  "Boa Technology, Inc.",
+  "Iee International Electronics & Engineering S.A.",
+  "Josef Kevin Lucero Degodoi",
+  "Shimano Inc.",
+  "Boa Technology Inc.",
+  "Crank Brothers, Inc.",
+  "Bryne Richard M",
+  "Yvan Champoux",
+  "Wyatt Jeffrey R",
+  "Boa Technology, Inc.",
+  "MedHab, LLC",
+  "George Torres",
+  "Boa Technology, Inc.",
+  "Brim Brothers Limited",
+  "Iee International Electronics & Engineering S.A.",
+  "Icon Health & Fitness, Inc.",
+  "Boa Technology Inc.",
+  "Shimano Inc.",
+  "Josef Kevin Lucero Degodoi",
+  "Crank Brothers, Inc."
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US17/502,730",
+ "priority_date": "2021-10-15",
+ "filing_date": "2021-10-15",
+ "publication_date": "2023-04-04",
+ "grant_date": "2023-04-04",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2041-10-15",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A cleat adapter system is provided for a cycling shoe. The cleat adapter system comprises a first connecting portion, a second connecting portion, an actuator, a communicator and a controller. The first connecting portion is configured to be connected to a cleat. The second connecting portion is connected to the first connecting portion. The actuator operatively is coupled to one of the first connecting portion and the second connecting portion. The second connecting portion is configured to adjust a relative position between the first connecting portion and the second connection portion. The communicator is configured to receive at least one of bicycle information and user information. The controller operatively couples the actuator and the communicator. The controller is configured to control the actuator to adjust the relative position based on at least one of the bicycle information and the user information.",
+ "family": [
+  "DE102022208500A1",
+  "US11618530B1",
+  "US20230124355A1"
+ ],
+ "cites": [
+  {
+   "pn": "US20090308179A1",
+   "title": "Systems and Methods of Power Output Measurement"
+  },
+  {
+   "pn": "US20130104429A1",
+   "title": "Self-tightening shoe"
+  },
+  {
+   "pn": "US20150025816A1",
+   "title": "System and method for monitoring power applied to a bicycle"
+  },
+  {
+   "pn": "US20150177083A1",
+   "title": "Device and method for measuring forces applied to a cycling shoe"
+  },
+  {
+   "pn": "US20150253210A1",
+   "title": "Pressure Sensor to Quantify Work"
+  },
+  {
+   "pn": "US9375053B2",
+   "title": "Tightening mechanisms and applications including the same"
+  },
+  {
+   "pn": "US20160198803A1",
+   "title": "Reel based lacing system"
+  },
+  {
+   "pn": "US20160273983A1",
+   "title": "Performance sensing system for pedal powered vehicles"
+  },
+  {
+   "pn": "US20190000190A1",
+   "title": "Bicycle shoe base and cleat positioning devices, systems, and methods for use"
+  },
+  {
+   "pn": "US10342285B2",
+   "title": "Bicycle shoe"
+  },
+  {
+   "pn": "US10575591B2",
+   "title": "Devices, methods, and systems for remote control of a motorized closure system"
+  },
+  {
+   "pn": "US10595586B2",
+   "title": "Mountain bike shoe sole"
+  }
+ ],
+ "cited_by": [],
+ "events": [
+  {
+   "date": "2021-10-15",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2021-10-15",
+   "type": "priority",
+   "title": "Priority to US17/502,730"
+  },
+  {
+   "date": "2021-10-15",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO INC."
+  },
+  {
+   "date": "2022-08-16",
+   "type": "priority",
+   "title": "Priority to DE102022208500.0A"
+  },
+  {
+   "date": "2023-04-04",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2023-04-04",
+   "type": "publication",
+   "title": "Publication of US11618530B1"
+  },
+  {
+   "date": "2023-04-20",
+   "type": "publication",
+   "title": "Publication of US20230124355A1"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2041-10-15",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "number": "US12059058B2",
+ "title": "Cycling shoe assembly, cycling shoe and cleat for cycling shoe",
+ "inventors": [
+  "Shota Nishijima"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Jeramie J Keys",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Gray Frank B",
+  "Timmerberg Adam",
+  "MedHab, LLC",
+  "Icon Health & Fitness, Inc.",
+  "Univ Kun Shan",
+  "Shimano Inc.",
+  "Ravindran Meadows",
+  "Yvan Champoux",
+  "Gunter Hauschildt",
+  "주식회사 만도",
+  "Gray Frank B",
+  "MedHab, LLC",
+  "Timmerberg Adam",
+  "Icon Health & Fitness, Inc.",
+  "Shimano Inc.",
+  "Univ Kun Shan",
+  "Ravindran Meadows",
+  "Jeramie J Keys"
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US17/502,752",
+ "priority_date": "2021-10-15",
+ "filing_date": "2021-10-15",
+ "publication_date": "2024-08-13",
+ "grant_date": "2024-08-13",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2042-07-10",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A cycling shoe assembly is basically provided with a cleat and a shoe. The cycling shoe is configured to be coupled to the cleat. In one configuration, the cycling shoe has a first connector that is configured to be electrically connected to a pedal in a coupled state where the cleat is coupled with the pedal. In another configuration, the cleat has a second connector that is configured to be electrically connected to a pedal in a coupled state where the cleat is coupled with the pedal.",
+ "family": [
+  "DE102022208505A1",
+  "US12059058B2",
+  "US20230120200A1"
+ ],
+ "cites": [
+  {
+   "pn": "US5269081A",
+   "title": "Force monitoring shoe"
+  },
+  {
+   "pn": "WO2014144544A1",
+   "title": "Wireless illuminated apparel"
+  },
+  {
+   "pn": "US20150025816A1",
+   "title": "System and method for monitoring power applied to a bicycle"
+  },
+  {
+   "pn": "US20150253210A1",
+   "title": "Pressure Sensor to Quantify Work"
+  },
+  {
+   "pn": "TWI556755B",
+   "title": "Footwear magnetic induction warning device and method"
+  },
+  {
+   "pn": "US10342285B2",
+   "title": "Bicycle shoe"
+  },
+  {
+   "pn": "US20220411014A1",
+   "title": "Smart self-locking magnetic bike pedal"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US12330744B2",
+   "title": "Decoupling of a shoe from a bicycle pedal"
+  }
+ ],
+ "events": [
+  {
+   "date": "2021-10-15",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2021-10-15",
+   "type": "priority",
+   "title": "Priority to US17/502,752"
+  },
+  {
+   "date": "2021-10-15",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO INC."
+  },
+  {
+   "date": "2022-08-16",
+   "type": "priority",
+   "title": "Priority to DE102022208505.1A"
+  },
+  {
+   "date": "2023-04-20",
+   "type": "publication",
+   "title": "Publication of US20230120200A1"
+  },
+  {
+   "date": "2024-08-13",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2024-08-13",
+   "type": "publication",
+   "title": "Publication of US12059058B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2042-07-10",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}
