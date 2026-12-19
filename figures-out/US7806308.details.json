@@ -1,0 +1,651 @@
+{
+ "number": "US7806308",
+ "title": "Releasable mounting of bicycle rack on vehicle bumper",
+ "inventors": [
+  "George W. Gunn"
+ ],
+ "assignee_original": [
+  "Midwest Bus Corp",
+  "J. Eberspaecher Gmbh & Co. Kg",
+  "Total Support, LLC",
+  "Diversified Products, LLC",
+  "Caterpillar Inc.",
+  "Martin Hummel",
+  "Cequent Performance Products, Inc.",
+  "Continental Automotive Gmbh",
+  "Cal M. Phillips",
+  "Plastic Safety Systems, Inc.",
+  "Jon Hixson",
+  "Thule Sweden Ab",
+  "J.R. Setina Manufacturing Co.",
+  "Ron Johnson",
+  "Kuat Innovations Llc",
+  "Jackson Design And Development, Llc",
+  "Byk-Rak, Division Of Hogan Mfg., Inc.",
+  "Wheel Pros, Llc",
+  "Rfd Beaufort Limited",
+  "The Kingstar Company",
+  "Edward Dovner",
+  "爱德华·多夫纳",
+  "Graber Manufacturing, Inc.",
+  "Chris FORSBERG",
+  "InVinity Wine System LLC",
+  "Agility Fuel Systems Llc",
+  "Agility Fuel Systems Llc",
+  "Ga Actuation Systems Gmbh",
+  "Agility Fuel Systems Llc",
+  "Claudio Sola",
+  "Specialty Rec Llc",
+  "杭州嘉迈机械有限公司",
+  "浙江极氪智能科技有限公司",
+  "Oakland Machinery Company",
+  "Herbert J Mccauley",
+  "Raymond O Mork",
+  "Frank H. Cooper",
+  "Edward R Hartman",
+  "Melwyn Daugherty",
+  "R Kjensmo",
+  "Ready Metal Mfg Co",
+  "Floyd R Campbell",
+  "Silas Penn",
+  "Richard J Berchman Jr",
+  "Oltrogge Victor C",
+  "Eugene Wilmoth",
+  "Trim-Gard Company Ltd.",
+  "Walter Bernard",
+  "Carlson Gerald I",
+  "Norman Angel",
+  "Doyle Richard H",
+  "Yakima, Inc.",
+  "Woody's Welding Inc.",
+  "Graber Products, Inc.",
+  "Hutyra Freddie F",
+  "P & J Enterprises, Inc.",
+  "Graber Products, Inc.",
+  "Select Service & Supply Co., Inc.",
+  "Cox Gary L",
+  "Fuji Jukogyo Kabushiki Kaisha",
+  "Ford Motor Company",
+  "Ching Bryant Y",
+  "Mckesson Corporation",
+  "Smith Terrance R",
+  "Walker Joseph H",
+  "Biehn Tim E",
+  "Fine Richard A",
+  "Boettcher; Carl A.",
+  "Fletcher; James D.",
+  "Taft; William O.",
+  "Advanced Accessory Systems L.L.C.",
+  "Montani; John J.",
+  "Sportworks Northwest, Inc.",
+  "Jerry A. Edwards",
+  "Hosco Incorporated",
+  "Colan; Peter V.",
+  "Phillips; Cal M.",
+  "Michael P. Grunsted",
+  "Bomar Industries, Inc.",
+  "Ihalainen; Kalevi",
+  "Delco Electronics",
+  "Pennella; Joe",
+  "Shaver; Tori",
+  "Chiu; Michael",
+  "Leurdijk; Jan B.",
+  "Sportworks Northwest, Inc.",
+  "Mehls; William L.",
+  "Bogan; Joel B.",
+  "Lipscomb; Allen G.",
+  "Mclemore John D.",
+  "Benteler Automobiltechnik Gmbh & Co. Kg",
+  "Frederick H Lindsay",
+  "Shape Corporation",
+  "Gerald Stewart",
+  "Altair Engineering, Inc.",
+  "Yakima Products, Inc.",
+  "Archimedes Intellectual, Llc",
+  "Oakland Machinery Company",
+  "Herbert J Mccauley",
+  "Raymond O Mork",
+  "Frank H. Cooper",
+  "Melwyn Daugherty",
+  "Edward R Hartman",
+  "R Kjensmo",
+  "Ready Metal Mfg Co",
+  "Floyd R Campbell",
+  "Oltrogge Victor C",
+  "Richard J Berchman Jr",
+  "Silas Penn",
+  "Eugene Wilmoth",
+  "Walter Bernard",
+  "Trim-Gard Company Ltd.",
+  "Doyle Richard H",
+  "Norman Angel",
+  "Carlson Gerald I",
+  "Yakima, Inc.",
+  "Woody's Welding Inc.",
+  "Graber Products, Inc.",
+  "Hutyra Freddie F",
+  "P & J Enterprises, Inc.",
+  "Graber Products, Inc.",
+  "Cox Gary L",
+  "Select Service & Supply Co., Inc.",
+  "Ching Bryant Y",
+  "Fuji Jukogyo Kabushiki Kaisha",
+  "Mckesson Corporation",
+  "Walker Joseph H",
+  "Ford Motor Company",
+  "Biehn Tim E",
+  "Smith Terrance R",
+  "Fine Richard A",
+  "Fletcher; James D.",
+  "Sportworks Northwest, Inc.",
+  "Boettcher; Carl A.",
+  "Phillips; Cal M.",
+  "Taft; William O.",
+  "Bomar Industries, Inc.",
+  "Hosco Incorporated",
+  "Advanced Accessory Systems L.L.C.",
+  "Montani; John J.",
+  "Jerry A. Edwards",
+  "Ihalainen; Kalevi",
+  "Colan; Peter V.",
+  "Michael P. Grunsted",
+  "Mehls; William L.",
+  "Leurdijk; Jan B.",
+  "Delco Electronics",
+  "Shaver; Tori",
+  "Sportworks Northwest, Inc.",
+  "Pennella; Joe",
+  "Lipscomb; Allen G.",
+  "Chiu; Michael",
+  "Bogan; Joel B.",
+  "Mclemore John D.",
+  "Frederick H Lindsay",
+  "Benteler Automobiltechnik Gmbh & Co. Kg",
+  "Yakima Products, Inc.",
+  "Altair Engineering, Inc.",
+  "Shape Corporation",
+  "Gerald Stewart",
+  "Sportworks Northwest, Inc.",
+  "Archimedes Intellectual, Llc",
+  "J. Eberspaecher Gmbh & Co. Kg",
+  "J. Eberspaecher Gmbh & Co. Kg",
+  "Cequent Performance Products, Inc.",
+  "Total Support, LLC",
+  "Total Support, LLC",
+  "Continental Automotive Gmbh",
+  "Continental Automotive Gmbh",
+  "Diversified Products, LLC",
+  "Diversified Products, LLC",
+  "Diversified Products, LLC",
+  "Caterpillar Inc.",
+  "Martin Hummel",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Plastic Safety Systems, Inc.",
+  "Cal M. Phillips",
+  "Cal M. Phillips",
+  "Jon Hixson",
+  "Ron Johnson",
+  "Ron Johnson",
+  "Ron Johnson",
+  "J.R. Setina Manufacturing Co.",
+  "Byk-Rak, Division Of Hogan Mfg., Inc.",
+  "The Kingstar Company",
+  "Kuat Innovations Llc",
+  "Kuat Innovations Llc",
+  "Kuat Innovations Llc",
+  "Rfd Beaufort Limited",
+  "Jackson Design And Development, Llc",
+  "Jackson Design And Development, Llc",
+  "Jackson Design And Development, Llc",
+  "Jackson Design And Development, Llc",
+  "Wheel Pros, Llc",
+  "Wheel Pros, Llc"
+ ],
+ "assignee_current": [
+  "BYKRAK LLC",
+  "Byk-Rak, Division of Hogan Manufacturing Inc"
+ ],
+ "application": "US11/521,047",
+ "priority_date": "2006-09-14",
+ "filing_date": "2006-09-14",
+ "publication_date": "2010-10-05",
+ "grant_date": "2010-10-05",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2029-08-03",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A quick connection and release assembly for releasably mounting a bicycle rack on the bumper of a motor vehicle. The assembly includes a bumper plate structure adapted to be fixedly secured to the bumper by fasteners and defining at least one tongue extending upwardly from an upper edge thereof and a bicycle rack plate structure adapted to be fixedly secured to a rear face of the bike rack base plate by fasteners and including an aperture proximate an upper edge thereof sized to receive the tongue and retractable pins proximate lower side edges thereof for positioning behind a lower edge portion of the bumper plate structure.",
+ "family": [
+  "CA2577643A1",
+  "US20080067209A1",
+  "US7806308B2"
+ ],
+ "cites": [
+  {
+   "pn": "SE104714C1",
+   "title": ""
+  },
+  {
+   "pn": "US556789A",
+   "title": "Cycle"
+  },
+  {
+   "pn": "US576351A",
+   "title": "Bicycle-stand"
+  },
+  {
+   "pn": "US607024A",
+   "title": "Bicycle-holder"
+  },
+  {
+   "pn": "US615264A",
+   "title": "Bicycle-carrier"
+  },
+  {
+   "pn": "US1522339A",
+   "title": "Combined bumper and luggage carrier"
+  },
+  {
+   "pn": "US3116836A",
+   "title": "Bicycle stand"
+  },
+  {
+   "pn": "US3355028A",
+   "title": "Portable bicycle stand"
+  },
+  {
+   "pn": "US3367548A",
+   "title": "Front carrier for motorcycle"
+  },
+  {
+   "pn": "US3510146A",
+   "title": "Vehicle tow bar"
+  },
+  {
+   "pn": "US3529737A",
+   "title": "Motorcycle carrier for vehicles"
+  },
+  {
+   "pn": "US3744689A",
+   "title": "Carriers,utilizing wheel supports,hold downs and loaders for two wheel vehicles carried on cars,trucks,and other vehicles"
+  },
+  {
+   "pn": "US3861533A",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US3921842A",
+   "title": "Motorcycle carrier attachment for wheeled vehicle"
+  },
+  {
+   "pn": "US4125214A",
+   "title": "Bumper guard-luggage carrier"
+  },
+  {
+   "pn": "US4171077A",
+   "title": "Bicycle carriers for buses and the like"
+  },
+  {
+   "pn": "US4204701A",
+   "title": "Universal quick detach accessory mount for vehicles or the like"
+  },
+  {
+   "pn": "US4213729A",
+   "title": "Vehicle attached carrier pivotable about plural axes"
+  },
+  {
+   "pn": "US4360135A",
+   "title": "Luggage carrier"
+  },
+  {
+   "pn": "US4392572A",
+   "title": "Bicycle storage rack"
+  },
+  {
+   "pn": "US4403716A",
+   "title": "Automobile support rack"
+  },
+  {
+   "pn": "US4413761A",
+   "title": "Support apparatus for motor vehicle bumper rack members"
+  },
+  {
+   "pn": "US4437597A",
+   "title": "Mounting apparatus for a dirt bike"
+  },
+  {
+   "pn": "US4524893A",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US4607858A",
+   "title": "Removable hitch"
+  },
+  {
+   "pn": "US4702401A",
+   "title": "Bicycle support device"
+  },
+  {
+   "pn": "US4815638A",
+   "title": "Moped carrier"
+  },
+  {
+   "pn": "US4823997A",
+   "title": "Cycle carrier"
+  },
+  {
+   "pn": "US4875608A",
+   "title": "Vehicle mounted foldable bicycle carrier"
+  },
+  {
+   "pn": "US5022649A",
+   "title": "Quick change device for a basketball hoop"
+  },
+  {
+   "pn": "US5029740A",
+   "title": "Luggage rack for vehicles"
+  },
+  {
+   "pn": "US5094469A",
+   "title": "Trailer hitch device for motor vehicles"
+  },
+  {
+   "pn": "US5154462A",
+   "title": "Method for making a bonded vehicular cross member bumper beam from two materials"
+  },
+  {
+   "pn": "US5169042A",
+   "title": "Bicycle carrying rack"
+  },
+  {
+   "pn": "US5236342A",
+   "title": "Universally mounted hand truck holder apparatus and method"
+  },
+  {
+   "pn": "US5238125A",
+   "title": "Bicycle parking and storage rack"
+  },
+  {
+   "pn": "US5246120A",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US5269446A",
+   "title": "Bicycle rack for recreational vehicle"
+  },
+  {
+   "pn": "US5360151A",
+   "title": "Easy to load vehicle-top carrier for bicycles"
+  },
+  {
+   "pn": "US5522530A",
+   "title": "Hand truck sentry system"
+  },
+  {
+   "pn": "US5549231A",
+   "title": "Bicycle carrier for motor vehicles"
+  },
+  {
+   "pn": "US5579973A",
+   "title": "Carrier for lightweight two wheel vehicles, with capability for also towing a trailer"
+  },
+  {
+   "pn": "US5685469A",
+   "title": "Swing-down carriers with top actuators"
+  },
+  {
+   "pn": "US5690259A",
+   "title": "Modular bicycle rack system"
+  },
+  {
+   "pn": "US5692659A",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US5755454A",
+   "title": "Towing system for a vehicle"
+  },
+  {
+   "pn": "US5775560A",
+   "title": "Multi-functional, hitch mounted carrying apparatus"
+  },
+  {
+   "pn": "US5794828A",
+   "title": "Racking system for transporting a bicycle"
+  },
+  {
+   "pn": "US5833074A",
+   "title": "Fast-loading, protective bicycle rack"
+  },
+  {
+   "pn": "US5836493A",
+   "title": "Vehicular mount for cargo carrier"
+  },
+  {
+   "pn": "US5941397A",
+   "title": "Bicycle holder"
+  },
+  {
+   "pn": "US5944198A",
+   "title": "Bicycle stand"
+  },
+  {
+   "pn": "US5950973A",
+   "title": "Housing mounting system"
+  },
+  {
+   "pn": "US5984111A",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US5996870A",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US6047869A",
+   "title": "Bicycle carrying frame on a vehicle"
+  },
+  {
+   "pn": "US6050426A",
+   "title": "Storage track system"
+  },
+  {
+   "pn": "US6053336A",
+   "title": "Wheel retention device with externally rotatable multi-faceted retention ring"
+  },
+  {
+   "pn": "US6089430A",
+   "title": "Bicycle mount apparatus for vehicles"
+  },
+  {
+   "pn": "US6092706A",
+   "title": "B.C. bicycle rack"
+  },
+  {
+   "pn": "US6095387A",
+   "title": "Multipurpose carrier"
+  },
+  {
+   "pn": "US6244483B1",
+   "title": "Carrier device"
+  },
+  {
+   "pn": "US6398275B1",
+   "title": "Bumper arrangement"
+  },
+  {
+   "pn": "US6511250B2",
+   "title": "Quick release mechanism for detachable hitch"
+  },
+  {
+   "pn": "US6709036B1",
+   "title": "Bumper with hitch"
+  },
+  {
+   "pn": "US20050056672A1",
+   "title": "Vehicle rack"
+  },
+  {
+   "pn": "US6968986B1",
+   "title": "Bus bicycle rack having a spring operated wheel lock"
+  },
+  {
+   "pn": "US6976615B2",
+   "title": "Vehicle load carrier"
+  },
+  {
+   "pn": "US20090189381A1",
+   "title": "Universal quick detach multi-position accessory mount for vehicles or the like"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20100065597A1",
+   "title": "Fastening Device For Motor Vehicles"
+  },
+  {
+   "pn": "US20130213920A1",
+   "title": "Crane Mat Carrier"
+  },
+  {
+   "pn": "US20140263505A1",
+   "title": "Tool Rack Attachment"
+  },
+  {
+   "pn": "US20140305980A1",
+   "title": "Vehicle accessory retaining system"
+  },
+  {
+   "pn": "DE102013210825A1",
+   "title": "Rear load carrier for buses to transport two-wheeled vehicles"
+  },
+  {
+   "pn": "US20150021371A1",
+   "title": "Cargo accessory folding mechanism"
+  },
+  {
+   "pn": "US20150041510A1",
+   "title": "Holding Frame for Sensor Devices in Vehicles"
+  },
+  {
+   "pn": "US20180201202A1",
+   "title": "Carrier for a two wheeled vehicle"
+  },
+  {
+   "pn": "US10661697B2",
+   "title": "Vehicle-mountable cargo carrier for portable rumble strips"
+  },
+  {
+   "pn": "US10780854B1",
+   "title": "Push bumper integrated with bike rack"
+  },
+  {
+   "pn": "US11155217B2",
+   "title": "Vehicular rack having modular design with outside handle and quick release"
+  },
+  {
+   "pn": "US11325540B2",
+   "title": "Bike carrier"
+  },
+  {
+   "pn": "US11351925B2",
+   "title": "Multipurpose rail system"
+  },
+  {
+   "pn": "US20230242044A1",
+   "title": "Bicycle Rack with Assembly Features"
+  },
+  {
+   "pn": "US20230406231A1",
+   "title": "Quick release tool bag securing system"
+  },
+  {
+   "pn": "US12221074B2",
+   "title": "Bicycle rack and lighting assembly"
+  },
+  {
+   "pn": "US20250074318A1",
+   "title": "Quick Release Tent Mount"
+  },
+  {
+   "pn": "US20250194708A1",
+   "title": "Mounting arrangement"
+  },
+  {
+   "pn": "US12539816B2",
+   "title": "Vehicle mounted accessory"
+  }
+ ],
+ "events": [
+  {
+   "date": "2006-09-14",
+   "type": "filed",
+   "title": "Application filed by Midwest Bus Corp"
+  },
+  {
+   "date": "2006-09-14",
+   "type": "priority",
+   "title": "Priority to US11/521,047"
+  },
+  {
+   "date": "2006-10-23",
+   "type": "reassignment",
+   "title": "Assigned to MIDWEST BUS CORPORATION"
+  },
+  {
+   "date": "2007-02-08",
+   "type": "priority",
+   "title": "Priority to CA002577643A"
+  },
+  {
+   "date": "2008-03-20",
+   "type": "publication",
+   "title": "Publication of US20080067209A1"
+  },
+  {
+   "date": "2010-10-05",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2010-10-05",
+   "type": "publication",
+   "title": "Publication of US7806308B2"
+  },
+  {
+   "date": "2024-12-03",
+   "type": "reassignment",
+   "title": "Assigned to BYKRAK, LLC"
+  },
+  {
+   "date": "2024-12-05",
+   "type": "reassignment",
+   "title": "Assigned to HOGAN MFG., INC."
+  },
+  {
+   "date": "2024-12-19",
+   "type": "reassignment",
+   "title": "Assigned to BYK-RAK, DIVISION OF HOGAN MFG., INC."
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  },
+  {
+   "date": "2029-08-03",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

@@ -1,0 +1,655 @@
+{
+ "number": "US5497927",
+ "title": "Bicycle rack",
+ "inventors": [
+  "Douglas C. Peterson"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Cona; John A.",
+  "Lindauer; John G.",
+  "Red Rock Industries",
+  "Hosco Incorporated",
+  "Clark; Michael E.",
+  "Industri Ab Thule",
+  "William L. Mehls",
+  "Low; Michael C.",
+  "Bernard Robert",
+  "Industri Ab Thule",
+  "Draw-Tite, Inc.",
+  "Draw-Tite, Inc.",
+  "Johnson; Brian",
+  "Deloza; Edward",
+  "Hardin; Charles Winifred",
+  "Fulton Performance Products, Inc.",
+  "Mclemore John D.",
+  "Vigor Sports, Inc.",
+  "Larry E. Cox",
+  "Marty Williams",
+  "Reese Products, Inc.",
+  "Eric R. Weaver",
+  "Mclemore John D.",
+  "Fulton Performance Products, Inc.",
+  "Fulton Performance Products, Inc.",
+  "Mccoy Richard W",
+  "William Kahlstorf",
+  "Thule Sweden Ab",
+  "Mclemore John D.",
+  "Thompson Patrick Kim",
+  "Mclemore John D.",
+  "Fabio Pedrini",
+  "Cequent Towing Prod Inc",
+  "Mrofka Robert J.",
+  "Simon Cohen",
+  "Bolin Gerald L.",
+  "Dean Gregory A",
+  "Wrase Ronald H",
+  "Fabio Pedrini",
+  "Wrase Ronald H",
+  "Brandon Joshua Ezra",
+  "Brandon Joshua Ezra",
+  "Brandon Joshua Ezra",
+  "Fabio Pedrini",
+  "Brandon Joshua Ezra",
+  "Brandon Joshua Ezra",
+  "Walter Bernard",
+  "Leslie Paul Ezra",
+  "Dci Marketing, Inc.",
+  "Christopher Townsend",
+  "Larson Roger C",
+  "Chiu-Kuei Wang",
+  "Bauer Jr Frederick R",
+  "Marty Williams",
+  "Christopher Townsend",
+  "Thule Sweden Ab",
+  "Cequent Performance Products, Inc.",
+  "Marty Williams",
+  "Kenneth E. Hubacher",
+  "Yong-Ho Jung",
+  "Robert W. Freet",
+  "Cequent Performance Products, Inc.",
+  "Cal M. Phillips",
+  "Cal M. Phillips",
+  "Cal M. Phillips",
+  "Horizon Global Americas Inc.",
+  "Pfl Spaces Pty Ltd",
+  "Let's Go Aero",
+  "II John W. Stump",
+  "Target Brands, Inc.",
+  "Target Brands, Inc.",
+  "Thule Sweden Ab",
+  "Patrick Dowell",
+  "Mark A. Anton",
+  "Thule Sweden Ab",
+  "Scs Racks, Llc",
+  "Brandon Ezra",
+  "Livzenieks Janis",
+  "etrailer Corporation",
+  "Hill Ready, Llc",
+  "Thule Sweden Ab",
+  "Brandon Joshua Ezra",
+  "Bernard Walter",
+  "Societe d'Exploitation des Establissements Macroex",
+  "Graber Products, Inc.",
+  "Hutyra Freddie F",
+  "P & J Enterprises, Inc.",
+  "Graber Products, Inc.",
+  "Hull Harold L",
+  "Allen Michael D",
+  "Muir Scott W",
+  "Sickler; John R.",
+  "King; Joseph A.",
+  "Bernard Walter",
+  "Societe d'Exploitation des Establissements Macroex",
+  "Graber Products, Inc.",
+  "Hutyra Freddie F",
+  "P & J Enterprises, Inc.",
+  "Graber Products, Inc.",
+  "Hull Harold L",
+  "Allen Michael D",
+  "King; Joseph A.",
+  "Muir Scott W",
+  "Sickler; John R.",
+  "Red Rock Industries",
+  "Lindauer; John G.",
+  "Cona; John A.",
+  "Low; Michael C.",
+  "Hosco Incorporated",
+  "Clark; Michael E.",
+  "Draw-Tite, Inc.",
+  "Draw-Tite, Inc.",
+  "Draw-Tite, Inc.",
+  "Industri Ab Thule",
+  "Industri Ab Thule",
+  "William L. Mehls",
+  "Mehls; William L.",
+  "Industri Ab Thule",
+  "Johnson; Brian",
+  "Bernard Robert",
+  "Let's Go Aero, Inc.",
+  "Marty Williams",
+  "Deloza; Edward",
+  "Hardin; Charles Winifred",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Larry E. Cox",
+  "Mclemore John D.",
+  "Mclemore John D.",
+  "Reese Products, Inc.",
+  "Fulton Performance Products, Inc.",
+  "Dean Gregory A",
+  "Cequent Towing Products, Inc.",
+  "Mccoy Richard W",
+  "William Kahlstorf",
+  "Vigor Sports, Inc.",
+  "Mccoy Richard W",
+  "Eric R. Weaver",
+  "Fabio Pedrini",
+  "Fabio Pedrini",
+  "Fabio Pedrini",
+  "Fulton Performance Products, Inc.",
+  "Fulton Performance Products, Inc.",
+  "Mclemore John D.",
+  "Mclemore John D.",
+  "Mclemore John D.",
+  "Thompson Patrick Kim",
+  "Cequent Towing Prod Inc",
+  "Fabio Pedrini",
+  "Robert J. Mrofka",
+  "Mrofka Robert J.",
+  "Simon Cohen",
+  "Bolin Gerald L.",
+  "Christopher Townsend",
+  "Wrase Ronald H",
+  "Wrase Ronald H",
+  "Larson Roger C",
+  "Fabio Pedrini",
+  "Fabio Pedrini",
+  "Brandon Joshua Ezra",
+  "Brandon Joshua Ezra",
+  "Brandon Joshua Ezra",
+  "Brandon Joshua Ezra",
+  "Walter Bernard",
+  "Walter Bernard",
+  "Bauer Jr Frederick R",
+  "Leslie Paul Ezra",
+  "Brandon Joshua Ezra",
+  "Marty Williams",
+  "Marty Williams",
+  "Marty Williams",
+  "Marty Williams",
+  "Marty Williams",
+  "Marty Williams",
+  "Dci Marketing, Inc.",
+  "Chiu-Kuei Wang",
+  "Cequent Performance Products, Inc.",
+  "Christopher Townsend",
+  "Christopher Townsend",
+  "Cequent Performance Products, Inc.",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Kenneth E. Hubacher",
+  "Kenneth E. Hubacher",
+  "Yong-Ho Jung",
+  "Yong-Ho Jung",
+  "Robert W. Freet",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Mark A. Anton",
+  "Pfl Spaces Pty Ltd",
+  "Horizon Global Americas Inc.",
+  "Cal M. Phillips",
+  "Cal M. Phillips",
+  "Cal M. Phillips",
+  "Cal M. Phillips",
+  "Let's Go Aero",
+  "Let's Go Aero",
+  "II John W. Stump",
+  "II John W. Stump",
+  "Target Brands, Inc.",
+  "Target Brands, Inc.",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Brandon Ezra",
+  "Scs Racks, Llc",
+  "Scs Racks, Llc",
+  "Patrick Dowell",
+  "Livzenieks Janis",
+  "Hill Ready, Llc",
+  "etrailer Corporation",
+  "etrailer Corporation",
+  "Thule Sweden Ab",
+  "Brandon Joshua Ezra"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US08/331,205",
+ "priority_date": "1994-10-28",
+ "filing_date": "1994-10-28",
+ "publication_date": "1996-03-12",
+ "grant_date": "1996-03-12",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2014-10-28",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle rack is cantilevered from a trailer hitch receiver of a transporting vehicle. The bicycle rack comprises an elongate, central support member having a first end that is received in the trailer hitch receiver, with the central support member extending rearwardly from the transporting vehicle. At least two elongate, transverse support members are attached to the central support member so that the transverse support members extend transversely across the rear end of the transporting vehicle. First and second, elongate, rigid, stabilizer members are connected between and securely affixed to the transverse support members at a position closely adjacent to the respective first and second ends of the transverse support members. Wheel support members are associated with one end of each of the transverse support members for retaining a back wheel of a bicycle at the one end of such transverse support member. A forward support mechanism is associated with a second end of each of the transverse support members for engaging a portion of a bicycle located forward of the back wheel of such bicycle to secure the forward end portion of the bicycle to the second end of the transverse suppo",
+ "family": [
+  "US5497927A"
+ ],
+ "cites": [
+  {
+   "pn": "US4015718A",
+   "title": "Bicycle storage rack"
+  },
+  {
+   "pn": "US4629104A",
+   "title": "Bicycle rack designed for attachment to the luggage carrier of a vehicle"
+  },
+  {
+   "pn": "US4702401A",
+   "title": "Bicycle support device"
+  },
+  {
+   "pn": "US4815638A",
+   "title": "Moped carrier"
+  },
+  {
+   "pn": "US4823997A",
+   "title": "Cycle carrier"
+  },
+  {
+   "pn": "US4875608A",
+   "title": "Vehicle mounted foldable bicycle carrier"
+  },
+  {
+   "pn": "US4938399A",
+   "title": "Article carrier"
+  },
+  {
+   "pn": "US5232134A",
+   "title": "Bike carrying system"
+  },
+  {
+   "pn": "US5282555A",
+   "title": "Stabilization assembly for bicycle racks"
+  },
+  {
+   "pn": "US5377886A",
+   "title": "Modular bicycle rack for motor vehicles"
+  },
+  {
+   "pn": "US5395020A",
+   "title": "Storage carrier for wheelchairs and scooters"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US5570825A",
+   "title": "Rear mount bicycle carrier rack for motor vehicles"
+  },
+  {
+   "pn": "US5617983A",
+   "title": "In-line skate carrier"
+  },
+  {
+   "pn": "US5647521A",
+   "title": "Extension for a car carrier"
+  },
+  {
+   "pn": "US5775560A",
+   "title": "Multi-functional, hitch mounted carrying apparatus"
+  },
+  {
+   "pn": "US5806737A",
+   "title": "Cargo carrier for motor vehicles"
+  },
+  {
+   "pn": "USD401195S",
+   "title": "Rack hitch mount"
+  },
+  {
+   "pn": "US5862966A",
+   "title": "Carrier and bicycle mount apparatus for vehicles"
+  },
+  {
+   "pn": "US5871131A",
+   "title": "Bicycle transportation rack"
+  },
+  {
+   "pn": "FR2769880A1",
+   "title": "Bicycle transporter for rear of vehicle"
+  },
+  {
+   "pn": "US5931362A",
+   "title": "Depressible securement assembly for a load carrier"
+  },
+  {
+   "pn": "US5996869A",
+   "title": "Hitch mounted cargo carrier"
+  },
+  {
+   "pn": "US6006973A",
+   "title": "Hitch mounted cargo carrier bike rack adapter"
+  },
+  {
+   "pn": "US6019266A",
+   "title": "Bicycle carrier for vehicle"
+  },
+  {
+   "pn": "US6019265A",
+   "title": "Snowboard rack for pickup trucks"
+  },
+  {
+   "pn": "US6070926A",
+   "title": "Truck bed extender system"
+  },
+  {
+   "pn": "USD430533S",
+   "title": "Hitch mountable bike rack"
+  },
+  {
+   "pn": "US6244483B1",
+   "title": "Carrier device"
+  },
+  {
+   "pn": "WO2002024481A1",
+   "title": "Hitch-mounted pivotable racking assembly"
+  },
+  {
+   "pn": "US6378748B1",
+   "title": "Carrier and carrier system for vehicle"
+  },
+  {
+   "pn": "US20020063142A1",
+   "title": "Equipment transportation system"
+  },
+  {
+   "pn": "US6428031B1",
+   "title": "Trailer hitch assembly with multiple receivers"
+  },
+  {
+   "pn": "US6460745B1",
+   "title": "Bicycle rack mounted to a vehicle trailer hitch sleeve"
+  },
+  {
+   "pn": "US6491195B1",
+   "title": "Carrier device"
+  },
+  {
+   "pn": "USD467219S1",
+   "title": "Horizontal bicycle rack"
+  },
+  {
+   "pn": "USD467218S1",
+   "title": "Motorcycle carrier"
+  },
+  {
+   "pn": "US20030010800A1",
+   "title": "Multiple accessory port assembly for a vehicle"
+  },
+  {
+   "pn": "US6511088B2",
+   "title": "Versitile trailer hitch mounting system"
+  },
+  {
+   "pn": "US6513691B1",
+   "title": "Securing arrangement for an article to a load carrier"
+  },
+  {
+   "pn": "US20030132259A1",
+   "title": "Bike carrier"
+  },
+  {
+   "pn": "US20040076498A1",
+   "title": "Device for towing a motorcycle using a tow truck and method therefor"
+  },
+  {
+   "pn": "US6752303B2",
+   "title": "Carrier device"
+  },
+  {
+   "pn": "US6761297B1",
+   "title": "Ride ready vehicle-mounted bicycle carrier"
+  },
+  {
+   "pn": "WO2004043738A3",
+   "title": "Accessory mounting/adapter assembly"
+  },
+  {
+   "pn": "US20050006874A1",
+   "title": "Towing hitch extension"
+  },
+  {
+   "pn": "US20050082329A1",
+   "title": "Bicycle carrier for motor vehicles"
+  },
+  {
+   "pn": "US20050133556A1",
+   "title": "Cargo carrier for a vehicle"
+  },
+  {
+   "pn": "US20060054573A1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US20060078374A1",
+   "title": "Ergonomic pin and clip"
+  },
+  {
+   "pn": "US7044347B1",
+   "title": "Interlock arrangement for an extendible and retractable stabilizer for use in a bicycle carrier"
+  },
+  {
+   "pn": "US20060147297A1",
+   "title": "Ergonomic pin and ergonomic pin clip"
+  },
+  {
+   "pn": "USD528065S1",
+   "title": "Motorcycle carrier"
+  },
+  {
+   "pn": "USD528064S1",
+   "title": "Motorcycle carrier"
+  },
+  {
+   "pn": "USD528966S1",
+   "title": "Motorcycle carrier"
+  },
+  {
+   "pn": "US20060273126A1",
+   "title": "Bicycle Support With Pivoting Wheel Engagement Member"
+  },
+  {
+   "pn": "USD539211S1",
+   "title": "Kart carrier"
+  },
+  {
+   "pn": "USD548671S1",
+   "title": "Go-kart carrier"
+  },
+  {
+   "pn": "US20070221589A1",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "USD554041S1",
+   "title": "Single motorcycle carrier with ramp"
+  },
+  {
+   "pn": "USD585335S1",
+   "title": "Raised motorcycle stand"
+  },
+  {
+   "pn": "US7661543B1",
+   "title": "Hitch device holding assembly"
+  },
+  {
+   "pn": "US7694830B1",
+   "title": "Bicycle storage and retrieval assembly"
+  },
+  {
+   "pn": "US20100230455A1",
+   "title": "Bicycle carry rack assembly"
+  },
+  {
+   "pn": "US7832608B1",
+   "title": "Universal hitch-mounted basket"
+  },
+  {
+   "pn": "US20110240700A1",
+   "title": "Bicycle Carrier"
+  },
+  {
+   "pn": "USD667351S1",
+   "title": "Holder for a trailer hitch ball mount assembly"
+  },
+  {
+   "pn": "US20140069975A1",
+   "title": "Shock dampening protector for a bicycle wheel rim"
+  },
+  {
+   "pn": "US20150021371A1",
+   "title": "Cargo accessory folding mechanism"
+  },
+  {
+   "pn": "US20150083769A1",
+   "title": "Cargo Carrier"
+  },
+  {
+   "pn": "US20150191129A1",
+   "title": "Bicycle Support Apparatus and Method"
+  },
+  {
+   "pn": "US20150321619A1",
+   "title": "Bicycle Carrier"
+  },
+  {
+   "pn": "USD743871S1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US9254790B2",
+   "title": "Bike rack"
+  },
+  {
+   "pn": "US9956922B2",
+   "title": "Carrier for a two wheeled vehicle"
+  },
+  {
+   "pn": "US20180201202A1",
+   "title": "Carrier for a two wheeled vehicle"
+  },
+  {
+   "pn": "US10106100B1",
+   "title": "Secure latch for coupled assemblies"
+  },
+  {
+   "pn": "USD852114S1",
+   "title": "Bike rack"
+  },
+  {
+   "pn": "US10392064B2",
+   "title": "Assembly for storing bicycles"
+  },
+  {
+   "pn": "US20200031289A1",
+   "title": "Rail top cargo management system"
+  },
+  {
+   "pn": "US20200290521A1",
+   "title": "Storage System for Detachable Jeep-Type Doors"
+  },
+  {
+   "pn": "US11097798B1",
+   "title": "Display fixture with adjustable wheel retention wedge"
+  },
+  {
+   "pn": "US11142272B1",
+   "title": "Cycle display fixture with cycle retention assembly"
+  },
+  {
+   "pn": "US11225200B2",
+   "title": "Vehicular rack having modular design with outside handle and quick release"
+  },
+  {
+   "pn": "US11370349B1",
+   "title": "Coil rack carrier"
+  },
+  {
+   "pn": "US20220266761A1",
+   "title": "Modular motor vehicle integrated carrier rack and storage system with universal connections"
+  },
+  {
+   "pn": "US20220314895A1",
+   "title": "Load carrier apparatuses and systems"
+  },
+  {
+   "pn": "USD989692S1",
+   "title": "Bike rack"
+  },
+  {
+   "pn": "USD992489S1",
+   "title": "Motorcycle carrier"
+  },
+  {
+   "pn": "WO2023163579A1",
+   "title": "A bicycle rack"
+  },
+  {
+   "pn": "US20240051473A1",
+   "title": "Extendable and angularly adjustable object support rack for a vehicle"
+  },
+  {
+   "pn": "US20240140324A1",
+   "title": "Rear mounted bike rack for automobiles"
+  },
+  {
+   "pn": "US20240336207A1",
+   "title": "Load carriers and add-on parts for load carriers"
+  },
+  {
+   "pn": "USD1113635S1",
+   "title": "Double motorcycle carrier"
+  }
+ ],
+ "events": [
+  {
+   "date": "1994-10-28",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "1994-10-28",
+   "type": "priority",
+   "title": "Priority to US08/331,205"
+  },
+  {
+   "date": "1996-03-12",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1996-03-12",
+   "type": "publication",
+   "title": "Publication of US5497927A"
+  },
+  {
+   "date": "2014-10-28",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}
