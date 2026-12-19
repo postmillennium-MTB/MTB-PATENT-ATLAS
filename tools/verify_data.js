@@ -6,6 +6,9 @@
 
      - required array fields on every D entry (b[], who[])
      - every who[] value actually registered in BRANDS or INVENTORS
+     - the card schema (since 2026-12-19): category, status, tier and badge
+       keys, sane years, number shapes, both languages, drawing files and
+       their alt text, and stray HTML in card text (see "Card schema" below)
 
    These are hard failures (non-zero exit). See docs/reference.md's 2026-09-27
    incident note for why the b[]/who[] check exists: four pre-existing
@@ -593,6 +596,89 @@ const { checkNote, readNotes } = require('./apply_updates');
       } else console.log(`new cards vs ${base}: ${added.length}, What's new covered`);
     } else console.log(`new cards vs ${base}: none`);
   } else console.log(`new cards: ${base} not available, skipped (set BASE_REF to compare)`);
+}
+
+/* Card schema (added 2026-12-19, code audit). Values the page only reads
+   correctly when they are one of a fixed set, and facts that can't both be
+   true. Each of these passes on every card today, so a failure means a new
+   slip, not old debt. Keep the lists in step with the comment at the top of
+   the data block in index.html ("======== DATA ========") and CATS. */
+{
+  const CAT_KEYS = new Set(['susp', 'fork', 'drive', 'wheel', 'comp', 'emtb', 'frame', 'transport', 'tech']);
+  const ST_KEYS = new Set(['active', 'expired', 'pending', 'unknown']);
+  const CONF_KEYS = new Set(['v', 'm', 'l']);
+  const BADGE_KEYS = new Set(['licensor', 'acquired', 'givenaway', 'litigated', 'priorart']);
+  const PT_KEYS = new Set(['design', 'trademark']);
+  const NP_VALUES = new Set([true, 'trademark', 'standard', 'secret']);
+  const THIS_YEAR = new Date().getUTCFullYear();
+  const FIRST_YEAR = 1800;
+  /* Number shapes in use (plain digits, D-designs, RE-reissues, 11-digit US
+     publications, office prefixes such as EP/DE/TWI with optional kind codes).
+     The point is to catch a typo -- a comma, a space, "US 1,234" -- not to
+     validate the number itself, which only the patent record can do. */
+  const NUM_RE = /^(US)?(D?\d{5,8}|RE\d{4,6}|(19|20)\d{9}(A\d)?|\d{6,12}(U\d)?|[A-Z]{2,3}I?\d{5,12}([A-Z]\d?)?)$/;
+  const TEXT_REQUIRED = ['t', 's', 'w', 'hook'];
+  const schema = [];
+  D.forEach(d => {
+    const id = d.num || (d.t && (d.t.en || d.t)) || '(untitled)';
+    if (!CAT_KEYS.has(d.cat)) schema.push(`${id}: cat "${d.cat}" is not a category key`);
+    if (!ST_KEYS.has(d.st)) schema.push(`${id}: st "${d.st}" is not active|expired|pending|unknown`);
+    if (!CONF_KEYS.has(d.conf)) schema.push(`${id}: conf "${d.conf}" is not v|m|l`);
+    (d.b || []).forEach(x => { if (!BADGE_KEYS.has(x)) schema.push(`${id}: badge "${x}" is not a badge key`); });
+    if (d.pt != null && !PT_KEYS.has(d.pt)) schema.push(`${id}: pt "${d.pt}" is not design|trademark`);
+    if (d.np != null && !NP_VALUES.has(d.np)) schema.push(`${id}: np must be true, "trademark", "standard" or "secret"`);
+    if (!Number.isInteger(d.y) || d.y < FIRST_YEAR || d.y > THIS_YEAR) schema.push(`${id}: y (filed) ${d.y} is not a year between ${FIRST_YEAR} and ${THIS_YEAR}`);
+    if (d.g != null && (!Number.isInteger(d.g) || d.g < d.y || d.g > THIS_YEAR)) schema.push(`${id}: g (granted) ${d.g} must be a year, not before y ${d.y}, not after ${THIS_YEAR}`);
+    if (d.exp != null && (!Number.isInteger(d.exp) || d.exp < d.y)) schema.push(`${id}: exp ${d.exp} must be a year, not before y ${d.y}`);
+    if (d.st === 'pending' && d.g != null) schema.push(`${id}: st "pending" but has a grant year (${d.g})`);
+    [d.num, ...(d.nums || [])].filter(n => n != null).forEach(n => {
+      if (typeof n !== 'string' || !NUM_RE.test(n)) schema.push(`${id}: number "${n}" is not in a known shape (plain digits, no spaces or commas)`);
+    });
+    if (d.nums && d.num && !d.nums.includes(d.num) && !d.nums.includes('D' + d.num)) schema.push(`${id}: nums[] should include the headline num`);
+    TEXT_REQUIRED.forEach(f => { if (!d[f] || typeof d[f] !== 'object' || !d[f].en || !d[f].fr) schema.push(`${id}: ${f} needs both en and fr`); });
+    const figs = d.imgs || (d.img ? [{ src: d.img, alt: d.imgAlt }] : []);
+    figs.forEach(f => {
+      if (!f.src || !fs.existsSync(path.join(repoRoot, decodeURIComponent(f.src)))) schema.push(`${id}: drawing file ${f.src} does not exist`);
+      if (!f.alt || !f.alt.en || !f.alt.fr) schema.push(`${id}: drawing ${f.src} needs alt text in en and fr`);
+    });
+    /* Raw HTML in card text: only a few inline tags are expected (span carries
+       the pull-quote styling on one card), and a raw
+       <a> that opens a new tab must carry rel="noopener". Prefer the
+       [[link:https://…|text]] token, which the link check above covers. */
+    const txt = ['t', 's', 'w', 'hook', 'clever', 'long'].flatMap(f => d[f] && typeof d[f] === 'object' ? [d[f].en || '', d[f].fr || ''] : []);
+    txt.forEach(t => {
+      (t.match(/<\/?([a-zA-Z][a-zA-Z0-9]*)\b[^>]*>/g) || []).forEach(tag => {
+        const name = tag.replace(/^<\/?/, '').split(/[\s>]/)[0].toLowerCase();
+        if (!['a', 'b', 'i', 'em', 'strong', 'br', 'sup', 'sub', 'span'].includes(name)) schema.push(`${id}: unexpected HTML tag ${tag.slice(0, 40)}`);
+        if (name === 'a' && !tag.startsWith('</')) {
+          if (/\son\w+=/i.test(tag) || /javascript:/i.test(tag)) schema.push(`${id}: link with script in it: ${tag.slice(0, 60)}`);
+          if (/target="_blank"/.test(tag) && !/rel="[^"]*noopener/.test(tag)) schema.push(`${id}: new-tab link without rel="noopener": ${tag.slice(0, 60)}`);
+        }
+      });
+    });
+  });
+  if (schema.length) { console.error('card schema problems:'); schema.forEach(x => console.error('  ' + x)); hardFailures.push(...schema); }
+  else console.log('card schema: ok (categories, statuses, tiers, badges, years, number shapes, both languages, drawings and their alt text, HTML in text)');
+
+  /* Informational: the same patent number on two cards. The README's family
+     rule is one card per family, but a portfolio card and a single-patent
+     card can overlap on purpose, so this is Jon's call, not a failure. */
+  const owner = new Map(); const dup = [];
+  D.forEach((d, i) => [d.num, ...(d.nums || [])].filter(Boolean).forEach(n => {
+    if (owner.has(n) && owner.get(n) !== i) dup.push(`${n} (on "${(D[owner.get(n)].t.en || '').slice(0, 40)}" and "${(d.t.en || '').slice(0, 40)}")`);
+    else owner.set(n, i);
+  }));
+  console.log('\nsame number on two cards (informational, not blocking):', dup.length ? dup : 'none');
+
+  /* Informational: expired before the expiry year with no word in the card
+     text about why (lapsed fees, abandonment, disclaimer, court ruling). */
+  const early = D.filter(d => d.st === 'expired' && d.exp > THIS_YEAR && !/laps|fee|maint|abandon|disclaim|invalid|withdr|expired early|non-payment|tomb|taxe|déchu|caduc/i.test(JSON.stringify([d.s, d.w, d.long]))).map(d => `${d.num || d.t.en}: exp ${d.exp}`);
+  console.log('expired before exp with no reason in the text (informational, not blocking):', early.length ? early : 'none');
+
+  /* Informational: links to http:// (not https) inside raw <a> tags. */
+  const httpLinks = [];
+  D.forEach(d => { const m = JSON.stringify([d.s, d.w, d.long]).match(/href=\\?"http:\/\/[^"\\]+/g); if (m) httpLinks.push(`${d.num || d.t.en}: ${m.map(x => x.replace(/^href=\\?"/, '')).join(', ')}`); });
+  console.log('http:// (not https) links in card text (informational, not blocking):', httpLinks.length ? httpLinks : 'none');
 }
 
 if (hardFailures.length) {

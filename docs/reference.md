@@ -991,4 +991,4 @@ skipped when empty).
 
 ### Drawing folders (2026-12-08)
 
-`pictures/` and `pictures2/` are full (~600 files). New bike drawings go in `pictures3/` (start `pictures4/` when it passes ~600). The non-bike Rabbit Hole drawings live in `pictures-not-a-bike/`. Thumbnails stay in `pictures/thumbs/`; file names must be unique across all folders.
+`pictures/` and `pictures2/` are full (~600 files; on 2026-12-19 the last 131 files of `pictures2/`, from `US9404552B2.png` on, moved to `pictures3/` to bring it back under 600). New bike drawings go in `pictures3/` (start `pictures4/` when it passes ~600). The non-bike Rabbit Hole drawings live in `pictures-not-a-bike/`. Thumbnails stay in `pictures/thumbs/`; file names must be unique across all folders.

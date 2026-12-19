@@ -43,7 +43,7 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 | **Expired patents** | 502 |
 | **Pending applications** | 40 |
 | **Confirmed no patent** | 12 |
-| **Litigated entries** | 31 |
+| **Litigated entries** | 32 |
 | **Patent Fights (named rivalries)** | 9 |
 | **Brands** | 263 |
 | **Named inventors** | 79 |
@@ -172,7 +172,7 @@ Canfield (Lance & Chris) · Dave Weagle · Horst Leitner · Joe Breeze · Josh A
 
 ## Where drawings live
 
-Patent drawings are in **`pictures/`**, **`pictures2/`** and **`pictures3/`**. GitHub's web view truncates a folder with more than 1,000 entries and stops accepting uploads to it, so on 2026-11-30 the drawings were split. `pictures/` holds the first 522 files (up to `US5550599A.png`) and is closed; `pictures2/` filled up after that and is closed too.
+Patent drawings are in **`pictures/`**, **`pictures2/`** and **`pictures3/`**. GitHub's web view truncates a folder with more than 1,000 entries and stops accepting uploads to it, so on 2026-11-30 the drawings were split. `pictures/` holds the first 522 files (up to `US5550599A.png`) and is closed; `pictures2/` filled up after that and is closed too. On 2026-12-19 the last 131 files of `pictures2/` (from `US9404552B2.png` on) moved to `pictures3/`, bringing `pictures2/` back under 600.
 
 - **New bike drawings go in `pictures3/`.** A card's image path names the folder its file is in (`pictures3/US1234567A.png`).
 - A drawing uploaded to `pictures/` by mistake still works, but a check on every upload (**Drawings folder check** in the Actions tab) shows a warning so it can be moved.

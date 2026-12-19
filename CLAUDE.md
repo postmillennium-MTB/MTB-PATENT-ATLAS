@@ -32,6 +32,9 @@ Jon (PMR / RedFoxRun) has no coding background and works in GitHub's web UI.
    `tx()`. Proper nouns and quoted patent titles stay untranslated in French.
    Don't remove the machine-translation banner (`MT_UNREVIEWED`).
 5. **License notices stay** (see the end of this file).
+6. **Card text going into an HTML attribute** (`alt`, `title`, `href`,
+   `aria-label`) goes through `escAttr()`. A quote mark in a drawing
+   description otherwise cuts it short (`quality_check.js` fails on it).
 
 ## Don't read index.html whole
 
@@ -175,6 +178,7 @@ egress is open.
 ```bash
 node tools/verify_data.js   # parse, schema, registries, links, wording, counts (CI runs it)
 node tools/smoke_test.js    # real browser: search, rabbit holes, views, tabs (CI runs it)
+node tools/quality_check.js # speed, missing files, console errors, accessibility (CI runs it; report in the job summary)
 node tools/sync_counts.js   # counts; runs on main after merge, not in PRs
 ```
 
