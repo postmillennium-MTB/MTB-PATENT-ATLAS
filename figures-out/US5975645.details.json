@@ -1,0 +1,738 @@
+{
+ "number": "US5975645",
+ "title": "Carbon bodied bicycle rim",
+ "inventors": [
+  "Leigh R. Sargent"
+ ],
+ "assignee_original": [
+  "Compositech Inc",
+  "Compositech, Inc.",
+  "James Colegrove",
+  "Jason Schiers",
+  "Sean Timoney",
+  "Compositech, Inc.",
+  "Campagnolo Srl",
+  "주식회사 우연",
+  "Campagnolo, S.R.L.",
+  "Ronda High Tech S.r.l.",
+  "Campagnolo S.R.I.",
+  "Gerrit Jager",
+  "Shimano Inc.",
+  "Prince Sports, Inc.",
+  "James Colegrove",
+  "Salomon Sa",
+  "Andrew Ording",
+  "Davis Stephen J",
+  "Davis Stephen J",
+  "Salomon Sa",
+  "Davis Stephen J",
+  "Davis Stephen J",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Trek Bicycle Corporation",
+  "Chih-Hsiang Yang",
+  "DT Swiss AG",
+  "Joachim Heyse",
+  "John Cobb",
+  "Compositech, Inc.",
+  "Prince Sports, Inc.",
+  "Theilig Simon",
+  "Prince Sports, Inc.",
+  "Raphael Schlanger",
+  "Salomon S.A.S.",
+  "주식회사 스피자",
+  "Simon Smart",
+  "Sram, Llc.",
+  "Smart Aero Technology Limited",
+  "Taiwan Hodaka Industrial Co., Ltd.",
+  "Taiwan Hodaka Industrial Co., Ltd.",
+  "什拉姆有限责任公司",
+  "Shimano Inc.",
+  "Dimitrios Katsanis",
+  "Raphael Schlanger",
+  "Sram, Llc",
+  "Tien Hsin Industries Co., Ltd.",
+  "昆山亨利金属科技有限公司",
+  "Awise Fiber Technology Co., Ltd.",
+  "Shimano Inc.",
+  "Shu-Wei Lin",
+  "Reynolds Cycling, Llc",
+  "ENVE Composities, LLC",
+  "Taiwan Hodaka Industrial Co., Ltd.",
+  "Alex Global Technology, Inc.",
+  "Mavic S.A.S.",
+  "Alex Global Technology, Inc.",
+  "Corima",
+  "CSS Composites LLC",
+  "Marshal Industrial Corp.",
+  "Hed Cycling Products, Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "DT Swiss AG",
+  "Hed Cycling Products, Inc.",
+  "Charles B Van Horn",
+  "Heart Metal Wheel And Gear Company",
+  "Firestone Steel Products Co",
+  "Gen Tire & Rubber Co",
+  "Fred A Ravreby",
+  "Chain Bike Corp",
+  "Matsushita Electric Industrial Co Ltd",
+  "William Weir Jayne",
+  "Raudman Charles J",
+  "Messerschmitt-Bölkow-Blohm GmbH, 8000 München",
+  "Hamelin Industries, Inc.",
+  "Alsthom Atlantique",
+  "Werner Oleff",
+  "Also Laboratori S.A.S. Di Dr. P. Sorbini & C.",
+  "Werner Oleff",
+  "Micromag S.P.A.",
+  "Tsygankov Anatoly S",
+  "E. I. Du Pont De Nemours And Company",
+  "Carlos Tsai",
+  "Hed Steven A",
+  "E. I. Du Pont De Nemours And Company",
+  "Raphael Schlanger",
+  "Klaus Kleinhoff",
+  "Arredondo Jr Rene N",
+  "Martin Pierre A",
+  "Martin Pierre Abel",
+  "Olson; P. Douglas",
+  "Wear And Tear, Inc.",
+  "Enders; Mark L.",
+  "Charles B Van Horn",
+  "Heart Metal Wheel And Gear Company",
+  "Firestone Steel Products Co",
+  "Gen Tire & Rubber Co",
+  "Fred A Ravreby",
+  "Matsushita Electric Industrial Co Ltd",
+  "Chain Bike Corp",
+  "William Weir Jayne",
+  "Raudman Charles J",
+  "Messerschmitt-Bölkow-Blohm GmbH, 8000 München",
+  "Hamelin Industries, Inc.",
+  "Werner Oleff",
+  "Werner Oleff",
+  "Also Laboratori S.A.S. Di Dr. P. Sorbini & C.",
+  "Micromag S.P.A.",
+  "Alsthom Atlantique",
+  "Tsygankov Anatoly S",
+  "Arredondo Jr Rene N",
+  "E. I. Du Pont De Nemours And Company",
+  "E. I. Du Pont De Nemours And Company",
+  "Carlos Tsai",
+  "Hed Steven A",
+  "Raphael Schlanger",
+  "Martin Pierre A",
+  "Klaus Kleinhoff",
+  "Martin Pierre Abel",
+  "Olson; P. Douglas",
+  "Wear And Tear, Inc.",
+  "Enders; Mark L.",
+  "Campagnolo S.R.I.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Compagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo Srl",
+  "Campagnolo S.R.L.",
+  "Campagnolo, S.R.L.",
+  "Compositech, Inc",
+  "Compositech, Inc.",
+  "Compositech Inc",
+  "주식회사 우연",
+  "Sean Timoney",
+  "James Colegrove",
+  "James Colegrove",
+  "Ronda High Tech S.r.l.",
+  "Compositech, Inc",
+  "Andrew Ording",
+  "Compositech, Inc.",
+  "Jason Schiers",
+  "Andrew Ording",
+  "Compositech, Inc",
+  "James Colegrove",
+  "James Colegrove",
+  "Trek Bicycle Corporation",
+  "Davis Stephen J",
+  "Prince Sports, Inc.",
+  "Gerrit Jager",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Prince Sports, Inc.",
+  "Prince Sports, Inc.",
+  "Davis Stephen J",
+  "Trek Bicycle Corporation",
+  "Salomon Sa",
+  "Prince Sports, Inc.",
+  "Davis Stephen J",
+  "Prince Sports, Inc.",
+  "Compositech, Inc.",
+  "Salomon Sa",
+  "Davis Stephen J",
+  "Prince Sports, Inc.",
+  "Prince Sports, Inc.",
+  "Davis Stephen J",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Chih-Hsiang Yang",
+  "Chih-Hsiang Yang",
+  "Shimano Inc.",
+  "John Cobb",
+  "Dt Swiss Inc.",
+  "Dt Swiss, Inc.",
+  "Joachim Heyse",
+  "Andreas Reuteler",
+  "DT Swiss AG",
+  "Compositech, Inc.",
+  "Theilig Simon",
+  "Carbonsports Gmbh",
+  "Taiwan Hodaka Industrial Co., Ltd.",
+  "Taiwan Hodaka Industrial Co., Ltd.",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Hed Cycling Products, Inc.",
+  "Hed Cycling Products, Inc.",
+  "Hed Cycling Products, Inc.",
+  "Hed Cycling Products, Inc.",
+  "Hed Cycling Products, Inc.",
+  "Hed Cycling Products, Inc.",
+  "Hed Cycling Products, Inc.",
+  "주식회사 스피자",
+  "Salomon Sas",
+  "Salomon S.A.S.",
+  "Salomon S.A.S.",
+  "Simon Smart",
+  "Simon Smart",
+  "Enve Composites, Llc",
+  "Sram, Llc.",
+  "Sram, Llc",
+  "什拉姆有限责任公司",
+  "Sram, Llc",
+  "什拉姆有限责任公司",
+  "Michael Hall",
+  "Smart Aero Technology Limited",
+  "Enve Composites, Llc",
+  "Smart Aero Technology Limited",
+  "斯马特航空技术有限公司",
+  "Enve Composites, Llc",
+  "恩夫组合物有限责任公司",
+  "Enve Composites, Llc",
+  "Enve Composites, Llc",
+  "Taiwan Hodaka Industrial Co., Ltd.",
+  "Metron Ip Limited",
+  "Dimitrios Katsanis",
+  "迪米特里奥斯·卡特萨尼斯",
+  "Metron Ip Limited",
+  "Tien Hsin Industries Co., Ltd.",
+  "Shimano Inc.",
+  "什拉姆有限责任公司",
+  "什拉姆有限责任公司",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "昆山亨利金属科技有限公司",
+  "昆山亨利金属科技有限公司",
+  "Awise Fiber Technology Co., Ltd.",
+  "Awise Fiber Technology Co., Ltd.",
+  "Mavic S.A.S.",
+  "Shu-Wei Lin",
+  "Shu-Wei Lin",
+  "ENVE Composities, LLC",
+  "Reynolds Cycling, Llc",
+  "Alex Global Technology, Inc.",
+  "Sram, Llc",
+  "Alex Global Technology, Inc.",
+  "Marshal Industrial Corp.",
+  "Marshal Industrial Corp.",
+  "CSS Composites LLC",
+  "CSS Composites LLC",
+  "Sram, Llc",
+  "Corima",
+  "Corima",
+  "Hed Cycling Products, Inc.",
+  "DT Swiss AG",
+  "Dt Swiss Inc."
+ ],
+ "assignee_current": [
+  "Compositech Inc"
+ ],
+ "application": "US08/925,510",
+ "priority_date": "1996-09-09",
+ "filing_date": "1997-09-08",
+ "publication_date": "1999-11-02",
+ "grant_date": "1999-11-02",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2017-09-08",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle wheel has good impact properties and increased durability. In one embodiment the rim comprises a two piece rim having a carbon fiber based body portion having bulbous sidewalls for capable of flexing in response to radially directed forces, and a tire engaging, hoop-like rim made from aluminum. The rim includes a pair of parallel braking surfaces. In the preferred embodiment, the convex curved sides of the wheel, in transverse cross section are wider than the braking surfaces and intersect the braking surfaces at an angle of less than about 175 DEG .",
+ "family": [
+  "US5975645A"
+ ],
+ "cites": [
+  {
+   "pn": "US2489A",
+   "title": "Weavek s shuttle"
+  },
+  {
+   "pn": "US697118A",
+   "title": "Felly for vehicle-wheels."
+  },
+  {
+   "pn": "US810860A",
+   "title": "Wheel-felly."
+  },
+  {
+   "pn": "US1968005A",
+   "title": "Wheel and brake"
+  },
+  {
+   "pn": "US1969088A",
+   "title": "Vehicle tire"
+  },
+  {
+   "pn": "US3452798A",
+   "title": "Wheel assembly and fabrication thereof"
+  },
+  {
+   "pn": "US3656531A",
+   "title": "Wheel for a vehicle"
+  },
+  {
+   "pn": "US3732951A",
+   "title": "Brake means for a bicycle"
+  },
+  {
+   "pn": "US3862779A",
+   "title": "Vehicle wheel"
+  },
+  {
+   "pn": "US4280736A",
+   "title": "Vehicle wheel"
+  },
+  {
+   "pn": "DE3016862A1",
+   "title": "Fibre-reinforced plastic tyre rim - having high stiffness and low wt. combined by bonding together two moulded rings"
+  },
+  {
+   "pn": "US4508392A",
+   "title": "Wheel hub including structure for attachment of accessories"
+  },
+  {
+   "pn": "FR2583680A2",
+   "title": "Lightweight wheel made from composite material, hub which can be fitted to such a wheel, and their methods of manufacture"
+  },
+  {
+   "pn": "US4639046A",
+   "title": "Injection molded synthetic wheel"
+  },
+  {
+   "pn": "US4732428A",
+   "title": "Streamlined wheel for bicycle"
+  },
+  {
+   "pn": "US4793659A",
+   "title": "Spoked wheel of synthetic material and method of making therefor"
+  },
+  {
+   "pn": "US4835857A",
+   "title": "Bicycle disk wheel and process for the construction thereof"
+  },
+  {
+   "pn": "US4844552A",
+   "title": "Bicycle wheel"
+  },
+  {
+   "pn": "US4919490A",
+   "title": "Vehicle wheel"
+  },
+  {
+   "pn": "US4995675A",
+   "title": "Bicycle wheel and the manufacturing method"
+  },
+  {
+   "pn": "US5061013A",
+   "title": "Bicycle rim and wheel"
+  },
+  {
+   "pn": "US5080444A",
+   "title": "Vehicle wheel"
+  },
+  {
+   "pn": "US5104199A",
+   "title": "Vehicle wheel"
+  },
+  {
+   "pn": "WO1993009963A1",
+   "title": "Spoked wheel, wheel rim and spoke nipple for spoked wheels, as well as process for producing spoked wheel rims"
+  },
+  {
+   "pn": "US5246275A",
+   "title": "Wheel for bicycles and method of producing"
+  },
+  {
+   "pn": "US5249846A",
+   "title": "Wheel rim made of composite materials for cycles and the like"
+  },
+  {
+   "pn": "FR2702707A1",
+   "title": "Wheel rim made of composite material for a cycle wheel and cycle wheel applying same"
+  },
+  {
+   "pn": "US5415463A",
+   "title": "Injection molded plastic bicycle wheel"
+  },
+  {
+   "pn": "US5490719A",
+   "title": "Racing wheel"
+  },
+  {
+   "pn": "US5540485A",
+   "title": "Composite bicycle wheel"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "WO2003045710A1",
+   "title": "Composite bicycle rim with seamless braking surface"
+  },
+  {
+   "pn": "US20040021366A1",
+   "title": "Optimum compaction low void composite bicycle wheel rim"
+  },
+  {
+   "pn": "US20040066085A1",
+   "title": "One-piece composite rim"
+  },
+  {
+   "pn": "US20040069385A1",
+   "title": "Wheel"
+  },
+  {
+   "pn": "WO2004033231A2",
+   "title": "Aerodynamic surfaced bicycle wheel"
+  },
+  {
+   "pn": "US6761847B2",
+   "title": "Method for producing a bicycle wheel rim"
+  },
+  {
+   "pn": "KR100448558B1",
+   "title": "mold apparatus of composite bicycle clincher-rim and manufacturing machine thereof"
+  },
+  {
+   "pn": "US20040227393A1",
+   "title": "Method for producing a bicycle wheel rim, apparatus for implementing the method and bicycle wheel rim obtained thereby"
+  },
+  {
+   "pn": "EP1386756A3",
+   "title": "Rim for bicycle wheel and the like"
+  },
+  {
+   "pn": "US20050067883A1",
+   "title": "Wheel hub for bicycle"
+  },
+  {
+   "pn": "US20070090684A1",
+   "title": "Rim, and method for manufacturing a rim"
+  },
+  {
+   "pn": "US20070102995A1",
+   "title": "Bicycle rim"
+  },
+  {
+   "pn": "EP1795370A1",
+   "title": "Wheel having multiple tube frame structure."
+  },
+  {
+   "pn": "US20070194619A1",
+   "title": "Optimal thermal properties in light weight and high performance braking composite clincher or tubular tire bicycle wheel rim"
+  },
+  {
+   "pn": "FR2898541A1",
+   "title": "Wheel rim for cycle, has metallic profile and covering with branches fixed on each of lateral walls of profile on entire height of covering, where profile has U-shape open towards exterior of rim and has horizontal bridge"
+  },
+  {
+   "pn": "US20070228808A1",
+   "title": "Hub for wheel of human powered vehicle"
+  },
+  {
+   "pn": "US20070270253A1",
+   "title": "Hockey stick system having a multiple tube structure"
+  },
+  {
+   "pn": "US20070275800A1",
+   "title": "Composite hockey stick system"
+  },
+  {
+   "pn": "FR2904581A1",
+   "title": "WHEEL COMPRISING A RIM, A HUB, AND A DEVICE FOR CONNECTING THE RIM TO THE HUB"
+  },
+  {
+   "pn": "US20080051230A1",
+   "title": "Composite bat having a multiple tube structure"
+  },
+  {
+   "pn": "US20080070725A1",
+   "title": "Composite bat having a single, hollow primary tube structure"
+  },
+  {
+   "pn": "US7350877B1",
+   "title": "Bicycle rim"
+  },
+  {
+   "pn": "US7377595B1",
+   "title": "Bicycle rim"
+  },
+  {
+   "pn": "USD573077S1",
+   "title": "Bicycle disc wheel"
+  },
+  {
+   "pn": "US20080174168A1",
+   "title": "Composite rim"
+  },
+  {
+   "pn": "EP1985435A1",
+   "title": "Method and device for manufacturing a wheel rim"
+  },
+  {
+   "pn": "US20080265656A1",
+   "title": "Wheel, rim and process for manufacturing a wheel"
+  },
+  {
+   "pn": "US20080315676A1",
+   "title": "Wheel rim components, rims, wheels, wheeled apparatus, and methods of making and using such"
+  },
+  {
+   "pn": "US20090058180A1",
+   "title": "Reinforced Composite Rim"
+  },
+  {
+   "pn": "US7503860B2",
+   "title": "Sports racquet with multi-section frame"
+  },
+  {
+   "pn": "US20090079257A1",
+   "title": "Method for producing a rim ring, method for fastening spokes, rim ring, wired-on tire rim and bicycle"
+  },
+  {
+   "pn": "US7727095B2",
+   "title": "Hockey stick having a single, hollow primary tube"
+  },
+  {
+   "pn": "US20100253132A1",
+   "title": "Vehicle wheel rim"
+  },
+  {
+   "pn": "EP2311650A1",
+   "title": "Composite rim and wheel comprising such a rim"
+  },
+  {
+   "pn": "KR101034452B1",
+   "title": "Manufacturing method of carbon rim with alloy implant"
+  },
+  {
+   "pn": "WO2011133561A1",
+   "title": "A rim with aerodynamic trip edges for reducing drag"
+  },
+  {
+   "pn": "EP2384905A1",
+   "title": "Bicycle rim"
+  },
+  {
+   "pn": "WO2012069792A2",
+   "title": "Optiimum aerodynamic bicycle wheel"
+  },
+  {
+   "pn": "EP2463117A1",
+   "title": "Composite material wheel rim structure"
+  },
+  {
+   "pn": "US20120324730A1",
+   "title": "Composite material wheel rim structure"
+  },
+  {
+   "pn": "CN102950964A",
+   "title": "Bicycle rim with integral impact resistant structure"
+  },
+  {
+   "pn": "US20130057050A1",
+   "title": "Composite bicycle wheel"
+  },
+  {
+   "pn": "US20130113269A1",
+   "title": "Bicycle wheels"
+  },
+  {
+   "pn": "US20130320748A1",
+   "title": "Vehicle wheel rim"
+  },
+  {
+   "pn": "US20140015307A1",
+   "title": "Bicycle rim with brake track"
+  },
+  {
+   "pn": "US8684471B2",
+   "title": "Bicycle rim"
+  },
+  {
+   "pn": "CN103802596A",
+   "title": "Aluminum and carbon fiber combined wheel rim structure"
+  },
+  {
+   "pn": "US20140167384A1",
+   "title": "Carbon fiber rim, bicycle including the same and manufacture method thereof"
+  },
+  {
+   "pn": "US8756814B2",
+   "title": "Method of manufacturing a bicycle rim"
+  },
+  {
+   "pn": "EP3028871A1",
+   "title": "Method for making a carbon fiber wheel rim"
+  },
+  {
+   "pn": "WO2016145387A1",
+   "title": "Bicycle rim and wheel"
+  },
+  {
+   "pn": "US9770944B2",
+   "title": "Reflex rim for enhanced efficiency"
+  },
+  {
+   "pn": "US9956818B2",
+   "title": "Method for making a composite material wheel rim"
+  },
+  {
+   "pn": "US9987878B2",
+   "title": "Reinforcing structure of carbon fiber rim"
+  },
+  {
+   "pn": "US10065450B2",
+   "title": "Cycle wheel and manufacturing method thereof"
+  },
+  {
+   "pn": "US20200147670A1",
+   "title": "Manufacturing method and structure of wheel rim"
+  },
+  {
+   "pn": "FR3108062A1",
+   "title": "Rim for cycle wheel with vent, wheel and running assembly with such a rim"
+  },
+  {
+   "pn": "US11142020B2",
+   "title": "Reinforced thermoplastic components and method of manufacture thereof"
+  },
+  {
+   "pn": "US20220274355A1",
+   "title": "Method of manufacturing a composite rim"
+  },
+  {
+   "pn": "US20230049284A1",
+   "title": "Aerodynamic Bicycle Rim and Wheel"
+  },
+  {
+   "pn": "US11660909B2",
+   "title": "Tire retaining feature for a bicycle rim"
+  },
+  {
+   "pn": "US11897282B2",
+   "title": "Bicycle rim and wheel"
+  },
+  {
+   "pn": "EP4385750A1",
+   "title": "Rim for a bicycle operated at least partially by muscle"
+  },
+  {
+   "pn": "US12605960B1",
+   "title": "Method for manufacturing a deep aerodynamic bicycle wheel"
+  }
+ ],
+ "events": [
+  {
+   "date": "1997-09-08",
+   "type": "filed",
+   "title": "Application filed by Compositech Inc"
+  },
+  {
+   "date": "1997-09-08",
+   "type": "priority",
+   "title": "Priority to US08/925,510"
+  },
+  {
+   "date": "1999-01-11",
+   "type": "reassignment",
+   "title": "Assigned to COMPOSITECH, INC., A CORP. OF INDIANA"
+  },
+  {
+   "date": "1999-08-20",
+   "type": "reassignment",
+   "title": "Assigned to COMPOSITECH, INC."
+  },
+  {
+   "date": "1999-11-02",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1999-11-02",
+   "type": "publication",
+   "title": "Publication of US5975645A"
+  },
+  {
+   "date": "2007-12-06",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK N.A., AS AGENT"
+  },
+  {
+   "date": "2008-10-01",
+   "type": "reassignment",
+   "title": "Assigned to COMPOSITECH, INC."
+  },
+  {
+   "date": "2008-10-06",
+   "type": "reassignment",
+   "title": "Assigned to GENERAL ELECTRIC CAPITAL CORPORATION, AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2011-06-30",
+   "type": "reassignment",
+   "title": "Assigned to COMPOSITECH, INC."
+  },
+  {
+   "date": "2011-09-02",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A. AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2011-09-02",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A., AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2013-04-19",
+   "type": "reassignment",
+   "title": "Assigned to COMPOSITECH, INC., SRAM, LLC"
+  },
+  {
+   "date": "2017-09-08",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

@@ -1,0 +1,486 @@
+{
+ "number": "US6155651",
+ "title": "Bicycle spoke rim wheel for tubeless tire",
+ "inventors": [
+  "Shuich Mizata",
+  "Fuyuhiro Tunekuni",
+  "Masaki Hashimoto",
+  "Yasuo Ako"
+ ],
+ "assignee_original": [
+  "Inoac Corp",
+  "Inoac Elastomer Co Ltd",
+  "Araya Industrial Co Ltd",
+  "Alex Machine Industrial Co., Ltd.",
+  "Mavic S.A.",
+  "Mavic S.A.",
+  "Shimano Inc.",
+  "Mavic S.A.",
+  "Shimano Inc.",
+  "Rolf Dietrich",
+  "Shimano Inc.",
+  "Dt Swiss Inc.",
+  "Chao-Ying Chen",
+  "Honda Motor Co., Ltd.",
+  "Campagnolo, S.R.L.",
+  "Shimano Inc., Sakai City",
+  "Kevin Drage",
+  "Campagnolo S.R.L.",
+  "Bayerische Motoren Werke Ag",
+  "Fa-Ba S.r.l.",
+  "Rigida International BV",
+  "Peter Bradley Gilbert",
+  "株式会社岛野",
+  "Reynolds Cycling Llc",
+  "Harley-Davidson Motor Company Group, LLC",
+  "Shimano Inc.",
+  "K.G. Motors, Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Han-Tsung Chen",
+  "Jalco Industry Co., Ltd.",
+  "Campagnolo S.R.L.",
+  "Specialized Bicycle Components, Inc.",
+  "Dt Swiss Inc.",
+  "Raymond Anderson Scruggs",
+  "Campagnolo S.R.L.",
+  "Christian Feucht",
+  "正新橡胶工业股份有限公司",
+  "正新橡胶工业股份有限公司",
+  "Cheng Shin Rubber Ind. Co., Ltd.",
+  "Cheng Shin Rubber Ind Co Ltd",
+  "Cheng Shin Rubber Ind.Co., Ltd.",
+  "Specialized Bicycle Components, Inc.",
+  "Corima",
+  "株式会社岛野",
+  "ITS Cycling Limited",
+  "Alpina Raggi Spa",
+  "Vuelta Internat S P A",
+  "兆胜碳纤科技股份有限公司",
+  "亚猎士科技股份有限公司",
+  "飞特立工业有限公司",
+  "本田技研工業株式会社",
+  "日商島野股份有限公司",
+  "河北天王自行车科技有限公司",
+  "Hsin Chuan Ind. Co., Ltd.",
+  "John L Wilson",
+  "Chrysler Corp",
+  "Amos D Richl",
+  "American Mach & Foundry",
+  "Dunlop Limited",
+  "Dunlop Limited",
+  "Pfundstein Dean W",
+  "Sun Metal Products, Inc.",
+  "Aloy Jorge N",
+  "Continental Aktiengesellschaft",
+  "Patecell Theodore C",
+  "Martin Pierre A",
+  "Aloy; Jorge N.",
+  "Piminvest, Naamloze Vennootschap",
+  "Dietrich; Rolf",
+  "Vittoria S.P.A.",
+  "Stringer; Raymond E.",
+  "John L Wilson",
+  "Chrysler Corp",
+  "Amos D Richl",
+  "American Mach & Foundry",
+  "Dunlop Limited",
+  "Dunlop Limited",
+  "Continental Aktiengesellschaft",
+  "Pfundstein Dean W",
+  "Sun Metal Products, Inc.",
+  "Aloy Jorge N",
+  "Patecell Theodore C",
+  "Martin Pierre A",
+  "Dietrich; Rolf",
+  "Aloy; Jorge N.",
+  "Piminvest, Naamloze Vennootschap",
+  "Vittoria S.P.A.",
+  "Stringer; Raymond E.",
+  "Mavic S.A.",
+  "Mavic S.A.",
+  "Mavic S.A.",
+  "Alex Machine Industrial Co., Ltd.",
+  "Rolf Dietrich",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo, S.p.l.",
+  "Mavic S.A.",
+  "Salomon S.A.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Campagnolo S.R.L.",
+  "Kevin Drage",
+  "Dt Swiss Inc.",
+  "Chao-Ying Chen",
+  "Alex Global Technology, Inc.",
+  "Honda Motor Co., Ltd.",
+  "Honda Motor Co., Ltd.",
+  "Fa-Ba S.r.l.",
+  "Campagnolo, S.R.L.",
+  "Campagnolo, S.R.L.",
+  "K.G. Motors, Inc.",
+  "K.G. Motors, Inc.",
+  "K.G. Motors, Inc.",
+  "K.G. Motors, Inc.",
+  "Shimano Inc., Sakai City",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Ontario Inc.",
+  "Peter Bradley Gilbert",
+  "Bayerische Motoren Werke Ag",
+  "Rigida International BV",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Reynolds Cycling Llc",
+  "Harley-Davidson Motor Company Group, LLC",
+  "Harley-Davidson Motor Company Group, LLC",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Han-Tsung Chen",
+  "Jalco Industry Co., Ltd.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Dt Swiss Inc.",
+  "Dt Swiss Inc.",
+  "Raymond Anderson Scruggs",
+  "Christian Feucht",
+  "Christian Feucht",
+  "Christian Feucht",
+  "克里斯汀·福伊希特",
+  "正新橡胶工业股份有限公司",
+  "正新橡胶工业股份有限公司",
+  "Cheng Shin Rubber Ind. Co., Ltd.",
+  "Cheng Shin Rubber Industrial Co., Ltd.",
+  "Cheng Shin Rubber Ind Co Ltd",
+  "Cheng Shin Rubber Ind.Co., Ltd.",
+  "Cheng Shin Rubber Ind.Co., Ltd.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "ITS Cycling Limited",
+  "Corima",
+  "Corima",
+  "株式会社岛野",
+  "株式会社岛野",
+  "Alpina Raggi Spa"
+ ],
+ "assignee_current": [
+  "Inoac Corp",
+  "Inoac Elastomer Co Ltd",
+  "Araya Industrial Co Ltd"
+ ],
+ "application": "US09/302,186",
+ "priority_date": "1998-08-08",
+ "filing_date": "1999-04-30",
+ "publication_date": "2000-12-05",
+ "grant_date": "2000-12-05",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2019-04-30",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle spoke rim wheel for a WO type tubeless tire is disclosed having a rim construction which can secure an airtightness, reduce a weight of the wheel, and easily fit a tire. Particularly, a seal material within a recess can be reduced in weight, and mounting of a tire bead on the rim is facilitated by placing the tire bead into the recess. This provides an arrangement, wherein a rim (1) is provided with a diaphragm (5) on a rim outer side (3), a nipple hole (20) of the diaphragm (5) is airtightened by a seal material (24) in the form of a metal tape and, when air is filled into a tubeless tire (37), a soft foam (25) is further bonded to the upper surface of the seal material (24) so that a tire bead portion (38) is readily placed on a bead-seating portion (11), whereby even a thin tire bead portion (38) can be easily sealed, as a result of which the shape of the bead-seating portion from a rim ear portion (7) to a hump portion (12) is curved to enlarge a sealing area, a valve (29) is pressed against the diaphragm (5) through a packing (34) and airtightened, a spoke mounting-hole (23) is bored in thick-wall portion of the rim body surface (18), and a spoke end (28) and a nippl",
+ "family": [
+  "JP2000071701A",
+  "JP3268356B2",
+  "TW445221B",
+  "US6155651A"
+ ],
+ "cites": [
+  {
+   "pn": "US1820857A",
+   "title": "Filler strip for drop center wheel rims"
+  },
+  {
+   "pn": "US2029132A",
+   "title": "Wheel balance"
+  },
+  {
+   "pn": "US2128322A",
+   "title": "Tire rim"
+  },
+  {
+   "pn": "US3008770A",
+   "title": "Rim for tubeless bicycle tires"
+  },
+  {
+   "pn": "US4165776A",
+   "title": "Vehicle wheels"
+  },
+  {
+   "pn": "US4305622A",
+   "title": "Wire wheels sealing structure"
+  },
+  {
+   "pn": "US4448456A",
+   "title": "Wire spoke wheel hub assembly"
+  },
+  {
+   "pn": "US4602665A",
+   "title": "Tire-locking clip"
+  },
+  {
+   "pn": "US4824177A",
+   "title": "Spoked vehicle wheel with tubeless tire"
+  },
+  {
+   "pn": "US4850411A",
+   "title": "Vehicle wheel"
+  },
+  {
+   "pn": "US5000241A",
+   "title": "Unitary bead-lock and run-flat roller support ring for pneumatic tires on two-part wheels"
+  },
+  {
+   "pn": "US5249846A",
+   "title": "Wheel rim made of composite materials for cycles and the like"
+  },
+  {
+   "pn": "US5538058A",
+   "title": "Sealing device"
+  },
+  {
+   "pn": "US5769584A",
+   "title": "Nut for a spoke"
+  },
+  {
+   "pn": "US5931544A",
+   "title": "Cycle and tensioned spoked wheel assembly"
+  },
+  {
+   "pn": "US5988764A",
+   "title": "Tire rim for wheels of cycles in general adapted to allow an easy and firm assembling of the tire"
+  },
+  {
+   "pn": "US6019149A",
+   "title": "Wheel seal and method"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6293629B1",
+   "title": "Bicycle wheel rim"
+  },
+  {
+   "pn": "US6378953B2",
+   "title": "Bicycle rim for a tension spoke bicycle wheel"
+  },
+  {
+   "pn": "US6443533B2",
+   "title": "Bicycle rim structure provided for a tubeless assembly and bicycle wheel"
+  },
+  {
+   "pn": "EP1375195A2",
+   "title": "Bicycle wheel rim"
+  },
+  {
+   "pn": "US20040095014A1",
+   "title": "Base for a rim of a wheel and a rim having such a base"
+  },
+  {
+   "pn": "US20040222691A1",
+   "title": "Bicycle rim"
+  },
+  {
+   "pn": "US6846047B2",
+   "title": "Tensioned spoked wheel assembly and spoke rim and nipple therefor"
+  },
+  {
+   "pn": "EP1486352A3",
+   "title": "Bicycle rim"
+  },
+  {
+   "pn": "US20050189813A1",
+   "title": "Wheel with tubeless tire"
+  },
+  {
+   "pn": "US20050264093A1",
+   "title": "Wheel rim with a connecting wall having three arched wall portions"
+  },
+  {
+   "pn": "US20050269867A1",
+   "title": "Tubeless-tire wheel"
+  },
+  {
+   "pn": "US20060043784A1",
+   "title": "Rim for a spoked bicycle wheel, wheel and manufacturing method"
+  },
+  {
+   "pn": "DE102006029468A1",
+   "title": "bicycle rim"
+  },
+  {
+   "pn": "US20070029867A1",
+   "title": "Tubeless wire spoked wheel"
+  },
+  {
+   "pn": "US20070158996A1",
+   "title": "Method for use in manufacturing a bicycle spoked wheel, an accessory for a bicycle, a kit of parts intended for use with the accessory, and a magnetic insert that is destined to be removably attached to a spoke attachment element"
+  },
+  {
+   "pn": "DE102006039686A1",
+   "title": "Tubeless spoked wheel for two-wheelers, especially for motorcycles"
+  },
+  {
+   "pn": "EP1619043A3",
+   "title": "Spoked wheel with rim for use with a tubeless tyre, particularly for motorcycles and automobiles"
+  },
+  {
+   "pn": "EP1997648A1",
+   "title": "Device for tubeless wheels"
+  },
+  {
+   "pn": "US20090301626A1",
+   "title": "Sealing ring for wheels"
+  },
+  {
+   "pn": "CN100594139C",
+   "title": "Bicycle rim"
+  },
+  {
+   "pn": "US20110084543A1",
+   "title": "Bead Seat Clincher"
+  },
+  {
+   "pn": "US20110204706A1",
+   "title": "Tubeless rim seal for a laced wheel"
+  },
+  {
+   "pn": "EP2583835A1",
+   "title": "Bicycle wheel rim structure"
+  },
+  {
+   "pn": "US8613485B2",
+   "title": "Bicycle wheel rim"
+  },
+  {
+   "pn": "US8668278B2",
+   "title": "Rim for a bicycle wheel and bicycle wheel comprising such a rim"
+  },
+  {
+   "pn": "US8777328B2",
+   "title": "Rim for a bicycle wheel and bicycle wheel comprising such a rim"
+  },
+  {
+   "pn": "US20150054333A1",
+   "title": "Wheel with Tubeless Tire"
+  },
+  {
+   "pn": "US20150137584A1",
+   "title": "Rim for Tubeless Tire"
+  },
+  {
+   "pn": "US9079454B2",
+   "title": "Rim made from composite material for a tubeless bicycle bicycle wheel and tubeless bicycle wheel comprising such a rim"
+  },
+  {
+   "pn": "US20150217597A1",
+   "title": "Plug for a tubeless bicycle wheel"
+  },
+  {
+   "pn": "US20160263935A1",
+   "title": "Rim for a mountain bike"
+  },
+  {
+   "pn": "US20170080749A1",
+   "title": "Optimized Rim For Robust Pneumatic Bicycle Wheel Functionality"
+  },
+  {
+   "pn": "US9688097B2",
+   "title": "Method for producing composite bicycle rim"
+  },
+  {
+   "pn": "WO2018044773A1",
+   "title": "Rim with recessed channel and rim strip apparatus and system"
+  },
+  {
+   "pn": "CN108688407A",
+   "title": "Bicycle tyre structure without inner tube"
+  },
+  {
+   "pn": "CN108688402A",
+   "title": "Tubeless bicycle rim construction"
+  },
+  {
+   "pn": "US20180319221A1",
+   "title": "Tire for bicycle tubeless wheel"
+  },
+  {
+   "pn": "NL2019113B1",
+   "title": "Bicycle wheel rim for tubeless wheel"
+  },
+  {
+   "pn": "DE102017116662A1",
+   "title": "Bicycle tires for tubeless rims"
+  },
+  {
+   "pn": "EP3508360A1",
+   "title": "Tubeless valve assembly"
+  },
+  {
+   "pn": "FR3108062A1",
+   "title": "Rim for cycle wheel with vent, wheel and running assembly with such a rim"
+  },
+  {
+   "pn": "CN114670582A",
+   "title": "bicycle rims"
+  },
+  {
+   "pn": "US12172464B2",
+   "title": "Rim, rim component and rim assembly for a bicycle wheel and methods of manufacture thereof"
+  },
+  {
+   "pn": "IT202300020589A1",
+   "title": "METHOD FOR MANUFACTURING A SEMI-FINISHED PRODUCT OF A SPOKED WHEEL, PARTICULARLY FOR BICYCLES AND SIMILAR VEHICLES AND SEMI-FINISHED PRODUCT OBTAINED BY THIS METHOD"
+  }
+ ],
+ "events": [
+  {
+   "date": "1999-04-30",
+   "type": "filed",
+   "title": "Application filed by Inoac Corp, Inoac Elastomer Co Ltd, Araya Industrial Co Ltd"
+  },
+  {
+   "date": "1999-04-30",
+   "type": "reassignment",
+   "title": "Assigned to INOAC CORPORATION, ARAYA KOGYO KABUSHIKI-KAISHA (ARAYA INDUSTRIAL CO., LTD.), INOAC ELASTOMER CO., LTD."
+  },
+  {
+   "date": "2000-12-05",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2000-12-05",
+   "type": "publication",
+   "title": "Publication of US6155651A"
+  },
+  {
+   "date": "2019-04-30",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}

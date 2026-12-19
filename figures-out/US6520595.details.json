@@ -1,0 +1,681 @@
+{
+ "number": "US6520595",
+ "title": "Vehicle wheel",
+ "inventors": [
+  "Raphael Schlanger"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Raphael Schlanger",
+  "James Colegrove",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Salomon S.A.",
+  "James Colegrove",
+  "Raphael Schlanger",
+  "Salomon S.A.",
+  "Joachim Heyse",
+  "Joachim Heyse",
+  "Rick Tsai",
+  "Timothy Lubecki",
+  "Wu-Hui Chen",
+  "航翊科技股份有限公司",
+  "Martin Connolly",
+  "航翊科技股份有限公司",
+  "坎培诺洛有限公司",
+  "蒂森克虏伯碳素零件有限公司",
+  "Mubea Carbo Tech Gmbh",
+  "Spinergy Inc.",
+  "Raphael Schlanger",
+  "Massachusetts Institute Of Technology",
+  "Shimano Inc.",
+  "Superpedestrian, Inc.",
+  "Raphael Schlanger",
+  "Raphel Schlanger",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Superpedestrian, Inc.",
+  "Spinergy Inc.",
+  "Superpedestrian, Inc.",
+  "Berd, L.L.C.",
+  "Mumbea Carbo Tech Gmbh",
+  "Superpedestrian, Inc.",
+  "Sram, Llc.",
+  "Ford Global Technologies, Llc",
+  "Hsiu-Fan YU",
+  "Berd L.L.C.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Raphael Schlanger",
+  "亨 田中",
+  "Campagnolo Srl",
+  "Campagnolo Srl",
+  "Salomon Sa",
+  "Campagnolo Srl",
+  "Salomon Sa",
+  "Shimano Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Dt Swiss Ag",
+  "Rick Tsai",
+  "Salomon Sa Soc Par Actions Sim",
+  "Salomon Sa",
+  "Trek Bicycle Corporation",
+  "Berens Martin C",
+  "Corima",
+  "Raphael Schlanger",
+  "株式会社岛野",
+  "Altek Gmbh",
+  "Salomon Sas",
+  "Teixeira Iv Charles R",
+  "Carbofibretec Gmbh",
+  "Corima",
+  "斯蒂芬·格里姆拉",
+  "Gigantex Composite Technologies Co Ltd",
+  "Shimano Inc.",
+  "Alpina Raggi Spa",
+  "Jonathan Thulbon",
+  "Mu-Rong Li",
+  "Sergej Belaew",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Trek Bicycle Corporation",
+  "Slipstream Bicycles, Llc",
+  "Matthias Kübler",
+  "Enve Composites, Llc",
+  "Raphael Schlanger",
+  "固德貿易有限公司",
+  "湖北省乐星创泰儿童用品有限公司",
+  "厦门鸿基伟业复材科技有限公司",
+  "厦门鸿基伟业复材科技有限公司",
+  "中信戴卡股份有限公司",
+  "中信戴卡股份有限公司",
+  "Ibraheem Ibikunle Animashan Alexander",
+  "Xiamen X-Bike Technology Co., Ltd.",
+  "J. PRIESTER in Berlin Wr., Kirchbachstr. 15",
+  "John H Croskey",
+  "Daniel J C Arnold",
+  "Corodon S Cannon",
+  "William H Schofield",
+  "Sterling Wheelbarrow Company",
+  "Lansing Wheelbarrow Company",
+  "Elmer E Wickham",
+  "Louis K Thorspeck",
+  "Clarence W Bennett",
+  "Clark James Harry",
+  "Geneva Metal Wheel Company",
+  "Arthur O Hubbard",
+  "William Kistler",
+  "Patterson Edwards Ltd",
+  "Krenz Wheel Mfg",
+  "Bruce N Smith",
+  "Fichtel & Sachs Ag",
+  "G. P. Plastics, Inc.",
+  "Weco Wehmeyer & Co. Fahrzeug-Fahrzeugteile-Werke Gmbh & Co.",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Mitsubishi Rayon Co., Ltd.",
+  "Sugino Cycle Industries, Ltd.",
+  "Johnson Harold M",
+  "Watson; Paul B.",
+  "Innovative Bicycle Components Company",
+  "Union Gesellschaft Fur Metallndustrie Mbh",
+  "Knox Metal Wheel Company",
+  "American Wheel Company",
+  "Jr William A Thompson",
+  "Pettersson Carl Erik Artur",
+  "Honda Motor Co Ltd",
+  "Daido Kogyo Co Ltd",
+  "Smith Bruce N",
+  "Klaus Kleinhoff",
+  "Rasmussen; Clark W.",
+  "株式会社シマノ",
+  "Hutchinson",
+  "Mavic Sa",
+  "Raphael Schlanger",
+  "J. PRIESTER in Berlin Wr., Kirchbachstr. 15",
+  "John H Croskey",
+  "Daniel J C Arnold",
+  "Corodon S Cannon",
+  "William H Schofield",
+  "Sterling Wheelbarrow Company",
+  "Lansing Wheelbarrow Company",
+  "Elmer E Wickham",
+  "Louis K Thorspeck",
+  "Clarence W Bennett",
+  "Geneva Metal Wheel Company",
+  "Clark James Harry",
+  "Arthur O Hubbard",
+  "William Kistler",
+  "Patterson Edwards Ltd",
+  "Bruce N Smith",
+  "Krenz Wheel Mfg",
+  "Fichtel & Sachs Ag",
+  "G. P. Plastics, Inc.",
+  "Weco Wehmeyer & Co. Fahrzeug-Fahrzeugteile-Werke Gmbh & Co.",
+  "Mitsubishi Rayon Co., Ltd.",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Sugino Cycle Industries, Ltd.",
+  "Johnson Harold M",
+  "Watson; Paul B.",
+  "Innovative Bicycle Components Company",
+  "Union Gesellschaft Fur Metallndustrie Mbh",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "James Colegrove",
+  "James Colegrove",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Raphel Schlanger",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "James Colegrove",
+  "Trek Bicycle Corporation",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Salomon S.A.S.",
+  "Salomon S.A.",
+  "Salomon S.A.",
+  "Salomon S.A.S.",
+  "Joachim Heyse",
+  "Joachim Heyse",
+  "Dt Swiss Inc.",
+  "Dt Swiss Ag",
+  "Rick Tsai",
+  "Timothy Lubecki",
+  "Timothy Lubecki",
+  "Timothy Lubecki",
+  "Timothy Lubecki",
+  "Massachusetts Institute Of Technology",
+  "Massachusetts Institute Of Technology",
+  "Massachusetts Institute Of Technology",
+  "Wu-Hui Chen",
+  "Mubea Carbo Tech Gmbh",
+  "Mubea Carbo Tech Gmbh",
+  "ThyssenKrupp Carbon Components GmbH",
+  "蒂森克虏伯碳素零件有限公司",
+  "ThyssenKrupp Carbon Components GmbH",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinenergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Martin Connolly",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "坎培诺洛有限公司",
+  "Campagnolo S.R.L.",
+  "航翊科技股份有限公司",
+  "航翊科技股份有限公司",
+  "航翊科技股份有限公司",
+  "航翊科技股份有限公司",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Mumbea Carbo Tech Gmbh",
+  "Berd, L.L.C.",
+  "Spinergy Inc.",
+  "Sram, Llc.",
+  "Ford Global Technologies, Llc",
+  "Berd L.L.C.",
+  "Hsiu-Fan YU",
+  "Spinergy Inc."
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US09/210,973",
+ "priority_date": "1998-12-14",
+ "filing_date": "1998-12-14",
+ "publication_date": "2003-02-18",
+ "grant_date": "2003-02-18",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2018-12-14",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "Improved vehicle wheel construction with a peripheral rim, a central wheel hub and a plurality of spokes extending between the rim and hub, wherein the spokes have a first peripheral portion connected to the rim and a second central portion opposed to the first portion. The hub includes at least two opposed outer flanges, with the central portions of the spokes secured to at least one of the outer flanges by hardened molding material.",
+ "family": [
+  "ATE353778T1",
+  "AU2047600A",
+  "DE69935158D1",
+  "DE69935158T2",
+  "EP1140525A1",
+  "EP1140525A4",
+  "EP1140525B1",
+  "US20010054840A1",
+  "US20050067881A1",
+  "US6520595B1",
+  "US6899401B2",
+  "US7357459B2",
+  "WO2000035683A1"
+ ],
+ "cites": [
+  {
+   "pn": "DE73408C",
+   "title": "Fabric cap for billiard cues"
+  },
+  {
+   "pn": "US23695A",
+   "title": "Iron carriage-wheel"
+  },
+  {
+   "pn": "US168210A",
+   "title": "Improvement in vehicle-hubs"
+  },
+  {
+   "pn": "US358531A",
+   "title": "Vehicle-wheel"
+  },
+  {
+   "pn": "US396991A",
+   "title": "Wheel"
+  },
+  {
+   "pn": "US406705A",
+   "title": "Metal wheel"
+  },
+  {
+   "pn": "US420075A",
+   "title": "Vehicle-wheel"
+  },
+  {
+   "pn": "US463897A",
+   "title": "Wheelbarrow"
+  },
+  {
+   "pn": "US528887A",
+   "title": "Frederick myers"
+  },
+  {
+   "pn": "US636274A",
+   "title": "Wheel."
+  },
+  {
+   "pn": "US680633A",
+   "title": "Metal wheel."
+  },
+  {
+   "pn": "US719744A",
+   "title": "Method of casting and article made thereby."
+  },
+  {
+   "pn": "US779877A",
+   "title": "Vehicle-wheel."
+  },
+  {
+   "pn": "US865274A",
+   "title": "Wheelbarrow-wheel."
+  },
+  {
+   "pn": "US901568A",
+   "title": "Wheel."
+  },
+  {
+   "pn": "US1022648A",
+   "title": "Spring-wheel."
+  },
+  {
+   "pn": "US1095298A",
+   "title": "Metal wheel."
+  },
+  {
+   "pn": "US1373707A",
+   "title": "Velocipede"
+  },
+  {
+   "pn": "US1421128A",
+   "title": "Vehicle wheel"
+  },
+  {
+   "pn": "US1464566A",
+   "title": "Metal wheel"
+  },
+  {
+   "pn": "US1492850A",
+   "title": "Wheel"
+  },
+  {
+   "pn": "GB231748A",
+   "title": "Improvements in and relating to methods of assembling tubular steel spoked automobile wheels"
+  },
+  {
+   "pn": "GB443877A",
+   "title": "Improvements in or connected with wheels for vehicles"
+  },
+  {
+   "pn": "US3199922A",
+   "title": "Hub and spoke construction for wire wheels"
+  },
+  {
+   "pn": "US3251978A",
+   "title": "Apparatus for forming a wheel"
+  },
+  {
+   "pn": "US3695729A",
+   "title": "Plastic bicycle wheel assembly and mold for making the same"
+  },
+  {
+   "pn": "US4588542A",
+   "title": "Bicycle wheel assembly"
+  },
+  {
+   "pn": "US4595242A",
+   "title": "Rear hub shell for bicycles and method of manufacturing same"
+  },
+  {
+   "pn": "US4681647A",
+   "title": "Method for joining a fiber-reinforced plastic structure"
+  },
+  {
+   "pn": "US4729605A",
+   "title": "Multiplex spoke for wheel"
+  },
+  {
+   "pn": "US5064250A",
+   "title": "Wheel for light vehicle and disc used therefor"
+  },
+  {
+   "pn": "US5110190A",
+   "title": "High modulus multifilament spokes and method"
+  },
+  {
+   "pn": "US5429421A",
+   "title": "Hub for a spoked wheel"
+  },
+  {
+   "pn": "US5626401A",
+   "title": "Spoked wheel hub"
+  },
+  {
+   "pn": "US5829844A",
+   "title": "Wheel hub assembly and method of manufacturing the same"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20010054840A1",
+   "title": "Vehicle wheel including spoke attachment"
+  },
+  {
+   "pn": "US20040021366A1",
+   "title": "Optimum compaction low void composite bicycle wheel rim"
+  },
+  {
+   "pn": "US20040130204A1",
+   "title": "Vehicle wheel"
+  },
+  {
+   "pn": "US20040155518A1",
+   "title": "Connecting system for tensile elements"
+  },
+  {
+   "pn": "US20060267399A1",
+   "title": "Bicycle hub"
+  },
+  {
+   "pn": "US20060267398A1",
+   "title": "Bicycle hub"
+  },
+  {
+   "pn": "US20070138859A1",
+   "title": "Wheel including a rim, a hub, and a device for connecting the rim to the hub"
+  },
+  {
+   "pn": "US20070194619A1",
+   "title": "Optimal thermal properties in light weight and high performance braking composite clincher or tubular tire bicycle wheel rim"
+  },
+  {
+   "pn": "US20080191544A1",
+   "title": "Vehicle wheel spoke connection"
+  },
+  {
+   "pn": "US20080191543A1",
+   "title": "Spoked wheel and a spoke made with a composite material"
+  },
+  {
+   "pn": "US20080265659A1",
+   "title": "Spoke, wheel and process for manufacturing a spoke, especially for bicycles"
+  },
+  {
+   "pn": "US20080265656A1",
+   "title": "Wheel, rim and process for manufacturing a wheel"
+  },
+  {
+   "pn": "US20090152938A1",
+   "title": "Connection of spokes and hub of bicycle wheels"
+  },
+  {
+   "pn": "US20100078987A1",
+   "title": "Tensegrity wheel"
+  },
+  {
+   "pn": "US20110193403A1",
+   "title": "Bicycle Spoke and Hub Assembly"
+  },
+  {
+   "pn": "CN103350610A",
+   "title": "Composite wheel set and its manufacturing method"
+  },
+  {
+   "pn": "US20130320749A1",
+   "title": "Wheel With High Strength Flexible Spokes"
+  },
+  {
+   "pn": "CN103434341A",
+   "title": "Wheel set manufacturing method, wheel set and jig module for adjusting tension of wheel set"
+  },
+  {
+   "pn": "CN103507556A",
+   "title": "Bicycle wheel and relative manufacturing process"
+  },
+  {
+   "pn": "CN104039535A",
+   "title": "Wheel including spoked discs of the wheel and suitable method of production"
+  },
+  {
+   "pn": "US20140346845A1",
+   "title": "Wheel made out of fiber reinforced material and procedure to make an according wheel"
+  },
+  {
+   "pn": "US8985707B1",
+   "title": "Wheel with flexible wide-body spokes"
+  },
+  {
+   "pn": "US20150174950A1",
+   "title": "Vehicle wheel spoke connection"
+  },
+  {
+   "pn": "US20150210350A1",
+   "title": "Wheel spoking systems and methods of manufacturing and installing wheel spokes"
+  },
+  {
+   "pn": "US20160207354A1",
+   "title": "Bicycle hub and bicycle wheel assembly"
+  },
+  {
+   "pn": "US9636992B2",
+   "title": "Modular systems package for an electrically motorized vehicle"
+  },
+  {
+   "pn": "US20170129278A1",
+   "title": "Fiber reinforced tensile element"
+  },
+  {
+   "pn": "US20170136810A1",
+   "title": "Vehicle wheel spoke connection"
+  },
+  {
+   "pn": "US9682596B2",
+   "title": "Wheel with high strength flexible spokes"
+  },
+  {
+   "pn": "USD798791S1",
+   "title": "Spoke"
+  },
+  {
+   "pn": "US10005317B2",
+   "title": "Devices and methods of thermal management for a motorized wheel"
+  },
+  {
+   "pn": "US10131181B2",
+   "title": "Wheel with flexible wide-body spokes"
+  },
+  {
+   "pn": "US10308065B2",
+   "title": "Devices and methods for connecting a spoke to a hub"
+  },
+  {
+   "pn": "US10661598B2",
+   "title": "Article having braided fiber and rod end connection"
+  },
+  {
+   "pn": "US10836122B2",
+   "title": "Method to produce a fiber reinforced annular body"
+  },
+  {
+   "pn": "US10896474B2",
+   "title": "Security for an electrically motorized vehicle"
+  },
+  {
+   "pn": "EP3871899A1",
+   "title": "Damper assembly"
+  },
+  {
+   "pn": "US11298973B2",
+   "title": "Wheel component and method for producing a wheel component"
+  },
+  {
+   "pn": "US20240001633A1",
+   "title": "Molds and methods for producing semi-product and hub assembly"
+  },
+  {
+   "pn": "US11951768B2",
+   "title": "Hub for retaining spokes with loops"
+  },
+  {
+   "pn": "US12017476B2",
+   "title": "Wheel with flexible wide-body spokes"
+  },
+  {
+   "pn": "US12822463B2",
+   "title": "Wheel with flexible wide-body spokes"
+  }
+ ],
+ "events": [
+  {
+   "date": "1998-12-14",
+   "type": "priority",
+   "title": "Priority to US09/210,973"
+  },
+  {
+   "date": "1998-12-14",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "1999-12-09",
+   "type": "priority",
+   "title": "Priority to EP99964181A"
+  },
+  {
+   "date": "1999-12-09",
+   "type": "priority",
+   "title": "Priority to AT99964181T"
+  },
+  {
+   "date": "1999-12-09",
+   "type": "priority",
+   "title": "Priority to AU20476/00A"
+  },
+  {
+   "date": "1999-12-09",
+   "type": "priority",
+   "title": "Priority to DE69935158T"
+  },
+  {
+   "date": "1999-12-09",
+   "type": "priority",
+   "title": "Priority to PCT/US1999/029159"
+  },
+  {
+   "date": "2001-06-27",
+   "type": "priority",
+   "title": "Priority to US09/893,166"
+  },
+  {
+   "date": "2003-02-18",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2003-02-18",
+   "type": "publication",
+   "title": "Publication of US6520595B1"
+  },
+  {
+   "date": "2004-04-09",
+   "type": "priority",
+   "title": "Priority to US10/822,171"
+  },
+  {
+   "date": "2008-04-14",
+   "type": "priority",
+   "title": "Priority to US12/148,091"
+  },
+  {
+   "date": "2018-12-14",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

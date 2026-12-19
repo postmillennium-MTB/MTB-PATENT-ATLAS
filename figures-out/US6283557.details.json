@@ -1,0 +1,555 @@
+{
+ "number": "US6283557",
+ "title": "Bicycle rim with wear indicator",
+ "inventors": [
+  "Shinpei Okajima",
+  "Tsutomu Muraoka"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Shimano, Inc.",
+  "Addink Bradley J.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "James Colegrove",
+  "Shimano Inc.",
+  "Jason Schiers",
+  "Campagnolo Srl",
+  "Campagnolo, S.R.L.",
+  "David Goding",
+  "Koziatek Stanley F",
+  "Chang-Hsuan Chiu",
+  "Shook William B",
+  "Trek Bicycle Corporation",
+  "Dt Swiss Ag",
+  "Shimano Inc.",
+  "James Colegrove",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Trek Bicycle Corporation",
+  "Shimano Inc., Sakai",
+  "Diko Sulahian",
+  "Campagnolo S.R.L.",
+  "Shimano Inc., Sakai",
+  "Campagnolo S.R.L.",
+  "Tzu-Sing THO",
+  "Reynolds Cycling Llc",
+  "Reynolds Cycling Llc",
+  "Merten Dave J",
+  "Full Tech Composite Manufacturing Company",
+  "巨大机械工业股份有限公司",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Deere & Company",
+  "美商速聯有限責任公司",
+  "ITS Cycling Limited",
+  "Eicher Motors Limited",
+  "Yamajany Sarl",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Alpina Raggi Spa",
+  "Salomon Sa",
+  "Rodi - Metalúrgicas do Eixo, S.A.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Robert Handfield",
+  "Enve Composites, Llc",
+  "Mavic Sas",
+  "Jarrod Segura",
+  "Slipstream Bicycles, Llc",
+  "ENVE Composities, LLC",
+  "厦门鸿基伟业复材科技有限公司",
+  "株式会社シマノ",
+  "Drag2Zero Ltd",
+  "宁波奥威尔轮毂有限公司",
+  "Conrad Miller",
+  "Conrad Miller",
+  "Wabash Mfg Company",
+  "Hydraulic Pressed Steel Co",
+  "Whitehead & Kales Co",
+  "Arthur O Hubbard",
+  "Thionville Laminoirs A Froid",
+  "Gen Motors Corp",
+  "Matsushita Electric Industrial Co Ltd",
+  "Volkswagenwerk Ag",
+  "Daido Kogyo, Co., Ltd.",
+  "Vamatex S.P.A.",
+  "Dietrich; Rolf",
+  "Schlanger; Raphael",
+  "Heinz Kettler Gmbh & Co, 59469 Ense",
+  "Enders; Mark L.",
+  "'alesa', 'l'alliage Leger Et Ses Applications'",
+  "Lee, Min Hsiang, Hua Tan Hsiang, Changhua",
+  "Schlanger; Raphael",
+  "Horst Ulsenheimer",
+  "Mavic S.A.",
+  "Shimano, Inc.",
+  "Meritor Heavy Vehicle Systems, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Schothorst Bv Estel Van",
+  "Mavic Sa",
+  "Alex Machine Industrial Co., Ltd., Shan-Shang Hsiang, Tainan",
+  "Shimano, Inc.",
+  "Conrad Miller",
+  "Conrad Miller",
+  "Wabash Mfg Company",
+  "Hydraulic Pressed Steel Co",
+  "Arthur O Hubbard",
+  "Whitehead & Kales Co",
+  "Thionville Laminoirs A Froid",
+  "Gen Motors Corp",
+  "Matsushita Electric Industrial Co Ltd",
+  "Volkswagenwerk Ag",
+  "Daido Kogyo, Co., Ltd.",
+  "Vamatex S.P.A.",
+  "Dietrich; Rolf",
+  "Schlanger; Raphael",
+  "Schlanger; Raphael",
+  "Enders; Mark L.",
+  "Heinz Kettler Gmbh & Co, 59469 Ense",
+  "'alesa', 'l'alliage Leger Et Ses Applications'",
+  "Shimano, Inc.",
+  "Horst Ulsenheimer",
+  "Mavic S.A.",
+  "Meritor Heavy Vehicle Systems, Llc",
+  "Lee, Min Hsiang, Hua Tan Hsiang, Changhua",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo Srl",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo, S.R.L.",
+  "David Goding",
+  "David Goding",
+  "Addink Bradley J.",
+  "Trek Bicycle Corporation",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "James Colegrove",
+  "James Colegrove",
+  "Jason Schiers",
+  "Trek Bicycle Corporation",
+  "James Colegrove",
+  "Trek Bicycle Corporation",
+  "Koziatek Stanley F",
+  "K.G. Motors, Inc.",
+  "K.G. Motors, Inc.",
+  "K.G. Motors, Inc.",
+  "Koziatek Stanley F",
+  "K.G. Motors, Inc.",
+  "Koziatek Stanley F",
+  "Stanley F. Koziatek",
+  "Chang-Hsuan Chiu",
+  "William Shook",
+  "Shook William B",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Dt Swiss Ag",
+  "Dt Swiss Inc.",
+  "Trek Bicycle Corporation",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc., Sakai",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc., Sakai",
+  "Campagnolo, S.R.L.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc., Sakai",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Diko Sulahian",
+  "Tzu-Sing THO",
+  "Reynolds Cycling Llc",
+  "Reynolds Cycling Llc",
+  "Merten Dave J",
+  "M Group, Inc.",
+  "Full Tech Composite Manufacturing Company",
+  "Full Tech Composite Manufacturing Company",
+  "Sram, Llc",
+  "美商速聯有限責任公司",
+  "巨大机械工业股份有限公司",
+  "巨大机械工业股份有限公司",
+  "株式会社岛野",
+  "株式会社岛野",
+  "株式会社岛野",
+  "株式会社岛野",
+  "Deere & Company",
+  "ITS Cycling Limited",
+  "ITS Cycling Limited",
+  "Eicher Motors Limited"
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US09/526,314",
+ "priority_date": "2000-03-16",
+ "filing_date": "2000-03-16",
+ "publication_date": "2001-09-04",
+ "grant_date": "2001-09-04",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2020-03-16",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle rim is provided with a wear indicator. The bicycle rim has an outer annular portion, an annular spoke attachment portion and a pair of oppositely facing annular braking surfaces. The outer annular portion is adapted to receive a tire and the annular spoke attachment portion is coupled to the outer annular portion. The annular spoke attachment portion is adapted to be coupled to a plurality of spokes. At least one of the annular braking surfaces has a wear indicator.",
+ "family": [
+  "CN1182981C",
+  "CN1314260A",
+  "DE60120016D1",
+  "DE60120016T2",
+  "EP1134096A2",
+  "EP1134096A3",
+  "EP1134096B1",
+  "JP2001301404A",
+  "JP3582590B2",
+  "TW535740U",
+  "US20010028192A1",
+  "US6283557B1",
+  "US6354668B2"
+ ],
+ "cites": [
+  {
+   "pn": "US720048A",
+   "title": "Wheel."
+  },
+  {
+   "pn": "US734731A",
+   "title": "Wheel."
+  },
+  {
+   "pn": "US818175A",
+   "title": "Wheel and process of making the same."
+  },
+  {
+   "pn": "US1384128A",
+   "title": "Sheet-metal wheel"
+  },
+  {
+   "pn": "US1483398A",
+   "title": "Vehicle wheel"
+  },
+  {
+   "pn": "US1492850A",
+   "title": "Wheel"
+  },
+  {
+   "pn": "US3433327A",
+   "title": "Braking surface for the rims of bicycle wheels"
+  },
+  {
+   "pn": "US3553642A",
+   "title": "Electrical brake lining wear indicator"
+  },
+  {
+   "pn": "US3732951A",
+   "title": "Brake means for a bicycle"
+  },
+  {
+   "pn": "US3918553A",
+   "title": "Method and apparatus for signaling brake lining wear of a brake"
+  },
+  {
+   "pn": "US4561481A",
+   "title": "Tire rim structure and method of manufacture"
+  },
+  {
+   "pn": "US4982767A",
+   "title": "Wear indicator for weft gripper strap"
+  },
+  {
+   "pn": "US5445439A",
+   "title": "Cycle, tensioned spoked wheel assembly and rim therefor"
+  },
+  {
+   "pn": "US5452945A",
+   "title": "Vehicle wheel"
+  },
+  {
+   "pn": "DE29520629U1",
+   "title": "Rim for one wheel"
+  },
+  {
+   "pn": "US5540485A",
+   "title": "Composite bicycle wheel"
+  },
+  {
+   "pn": "WO1997026143A1",
+   "title": "Light alloy bicycle rim"
+  },
+  {
+   "pn": "DE29717180U1",
+   "title": "Bicycle rim for smooth and stable braking by interacting with brake pads"
+  },
+  {
+   "pn": "US5707114A",
+   "title": "Vehicle wheel"
+  },
+  {
+   "pn": "DE19729824A1",
+   "title": "Bicycle wheel rim with surface region for brake unit"
+  },
+  {
+   "pn": "WO1999000259A1",
+   "title": "Bicycle wheel rim"
+  },
+  {
+   "pn": "US5882088A",
+   "title": "Bicycle hub"
+  },
+  {
+   "pn": "US5939978A",
+   "title": "Temperature sensing brake lining wear indicator"
+  },
+  {
+   "pn": "US6068348A",
+   "title": "Bicycle wheel"
+  },
+  {
+   "pn": "US6068347A",
+   "title": "Bicycle wheel"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6354668B2",
+   "title": "Bicycle rim with wear indicator"
+  },
+  {
+   "pn": "US20030085610A1",
+   "title": "Paired spoke bicycle wheel with optimized rim extrusion and spoke spacing and components thereof"
+  },
+  {
+   "pn": "EP1316442A2",
+   "title": "Bicycle rim"
+  },
+  {
+   "pn": "EP1068964A3",
+   "title": "Bicycle wheel with reinforced rim"
+  },
+  {
+   "pn": "EP1068963A3",
+   "title": "Bicycle wheel with reinforced rim"
+  },
+  {
+   "pn": "US20040021366A1",
+   "title": "Optimum compaction low void composite bicycle wheel rim"
+  },
+  {
+   "pn": "US6692086B2",
+   "title": "Bicycle wheel"
+  },
+  {
+   "pn": "US20040066085A1",
+   "title": "One-piece composite rim"
+  },
+  {
+   "pn": "US6761847B2",
+   "title": "Method for producing a bicycle wheel rim"
+  },
+  {
+   "pn": "US20040227393A1",
+   "title": "Method for producing a bicycle wheel rim, apparatus for implementing the method and bicycle wheel rim obtained thereby"
+  },
+  {
+   "pn": "US20050006871A1",
+   "title": "Wheelchair wheel"
+  },
+  {
+   "pn": "US20060071540A1",
+   "title": "Bicycle wheel rim"
+  },
+  {
+   "pn": "US20060197369A1",
+   "title": "Rim structure of a bicycle"
+  },
+  {
+   "pn": "US20060248721A1",
+   "title": "Bicycle wheel rim with internally reinforced spoke seats and method for producing them"
+  },
+  {
+   "pn": "US7140696B1",
+   "title": "Internal spoke nipple with variable spoke angles"
+  },
+  {
+   "pn": "DE102005053799A1",
+   "title": "Rim and method of making a rim"
+  },
+  {
+   "pn": "US20070102995A1",
+   "title": "Bicycle rim"
+  },
+  {
+   "pn": "US20070194619A1",
+   "title": "Optimal thermal properties in light weight and high performance braking composite clincher or tubular tire bicycle wheel rim"
+  },
+  {
+   "pn": "US7350877B1",
+   "title": "Bicycle rim"
+  },
+  {
+   "pn": "US7377595B1",
+   "title": "Bicycle rim"
+  },
+  {
+   "pn": "USD573077S1",
+   "title": "Bicycle disc wheel"
+  },
+  {
+   "pn": "DE102007052674A1",
+   "title": "Annular rim for use in bicycle, has reinforcing member with set of spoke attachment sections individually arranged, and set of discrete reinforcing parts that are larger than another set of reinforcing parts"
+  },
+  {
+   "pn": "US7452036B1",
+   "title": "Vehicle wheel assembly with transition ring member"
+  },
+  {
+   "pn": "US20080296961A1",
+   "title": "Rim for a bicycle wheel made from composite material with a wear indicator and wheel comprising such a rim"
+  },
+  {
+   "pn": "DE102007041091A1",
+   "title": "Bicycle wheel rim has annular walls extending from pair of lateral walls of outer metal portion, which includes thick central portion and lateral edge portion arranged along lateral direction of central portion"
+  },
+  {
+   "pn": "US20090250994A1",
+   "title": "Rim made from composite material for a tubeless bicycle wheel and tubeless bicycle wheel comprising such a rim"
+  },
+  {
+   "pn": "US20100141023A1",
+   "title": "Wheel rim"
+  },
+  {
+   "pn": "US20120049610A1",
+   "title": "Rim Wear Indicator"
+  },
+  {
+   "pn": "US20120062021A1",
+   "title": "Wheel Lip"
+  },
+  {
+   "pn": "US20120169110A1",
+   "title": "Tractor wheels"
+  },
+  {
+   "pn": "US20140110993A1",
+   "title": "Wheel frame of the fiber composite material"
+  },
+  {
+   "pn": "CN105365477A",
+   "title": "Bicycle wheel spoke structure"
+  },
+  {
+   "pn": "CN106042771A",
+   "title": "Bicycle rim"
+  },
+  {
+   "pn": "DE102006048192B4",
+   "title": "bicycle rim"
+  },
+  {
+   "pn": "CN107444009A",
+   "title": "Bicycle use wheel rim"
+  },
+  {
+   "pn": "US10344993B2",
+   "title": "Extractor fan with wear indicator"
+  },
+  {
+   "pn": "TWI678294B",
+   "title": "Bicycle rim with brake track"
+  },
+  {
+   "pn": "US20210129581A1",
+   "title": "Rim, rim component and rim assembly for a bicycle wheel and methods of manufacture thereof"
+  },
+  {
+   "pn": "WO2024209484A1",
+   "title": "Flanged wheel design for an automobile wheel"
+  }
+ ],
+ "events": [
+  {
+   "date": "2000-03-16",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2000-03-16",
+   "type": "priority",
+   "title": "Priority to US09/526,314"
+  },
+  {
+   "date": "2000-05-30",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO INC."
+  },
+  {
+   "date": "2001-01-31",
+   "type": "priority",
+   "title": "Priority to TW091219342U"
+  },
+  {
+   "date": "2001-03-05",
+   "type": "priority",
+   "title": "Priority to DE60120016T"
+  },
+  {
+   "date": "2001-03-05",
+   "type": "priority",
+   "title": "Priority to EP01105266A"
+  },
+  {
+   "date": "2001-03-09",
+   "type": "priority",
+   "title": "Priority to CNB011113014A"
+  },
+  {
+   "date": "2001-03-16",
+   "type": "priority",
+   "title": "Priority to JP2001075601A"
+  },
+  {
+   "date": "2001-06-12",
+   "type": "priority",
+   "title": "Priority to US09/878,391"
+  },
+  {
+   "date": "2001-09-04",
+   "type": "publication",
+   "title": "Publication of US6283557B1"
+  },
+  {
+   "date": "2001-09-04",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2020-03-16",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

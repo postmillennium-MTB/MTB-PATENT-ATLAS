@@ -1,0 +1,465 @@
+{
+ "number": "US6036281",
+ "title": "Low rotational mass bicycle wheel system",
+ "inventors": [
+  "Richard V. Campbell"
+ ],
+ "assignee_original": [
+  "Individual",
+  "B.C. &amp; Sons Trading Ltd.",
+  "Raemdonck Joris Van",
+  "Raphael Schlanger",
+  "Rolf Dietrich",
+  "Hjertberg Eric A",
+  "Kirk Hoeppner",
+  "Trek Bicycle Corporation",
+  "Salomon S.A.",
+  "Salomon S.A.",
+  "Salomon S.A.",
+  "D Aluisio Chris",
+  "D Aluisio Chris",
+  "Fabio Alberio",
+  "Salomon S.A.",
+  "DT Swiss AG",
+  "Joachim Heyse",
+  "Salomon S.A.",
+  "Timothy Lubecki",
+  "Laurence Hsiao-Cheng Li",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Morgan Nicol",
+  "Mavic S.A.S.",
+  "Martin Connolly",
+  "Spinergy Inc.",
+  "Raphael Schlanger",
+  "Raphel Schlanger",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "德安百世實業股份有限公司",
+  "Berd L.L.C.",
+  "Suk Ho Jang",
+  "Xiamen Hongji Weiye Industrial Co., Ltd",
+  "Bright Technologies, Llc",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "厦门碳瀛复合材料科技有限公司",
+  "Raphael Schlanger",
+  "Berd L.L.C.",
+  "Spinergy Inc.",
+  "邱景生",
+  "Dt Swiss Inc.",
+  "Xiamen Carbonwing Composite Technology Co., Ltd.",
+  "Xiamen Carbonking Composites Technology Co., Ltd",
+  "Dt Swiss Ag",
+  "Spinergy Inc.",
+  "Mitsubishi Rayon Co., Ltd.",
+  "E. I. Du Pont De Nemours And Company",
+  "Johnson Harold M",
+  "Arredondo Jr Rene N",
+  "Edo Sports Inc.",
+  "Olson; P. Douglas",
+  "Dietrich; Rolf",
+  "Enders; Mark L.",
+  "Piminvest, Naamloze Vennootschap",
+  "Giant Manufacturing Co., Ltd.",
+  "Mitsubishi Rayon Co., Ltd.",
+  "Arredondo Jr Rene N",
+  "E. I. Du Pont De Nemours And Company",
+  "Johnson Harold M",
+  "Edo Sports Inc.",
+  "Dietrich; Rolf",
+  "Olson; P. Douglas",
+  "Enders; Mark L.",
+  "Piminvest, Naamloze Vennootschap",
+  "Giant Manufacturing Co., Ltd.",
+  "Raemdonck Joris Van",
+  "Rolf Dietrich",
+  "B.C. &amp; Sons Trading Ltd.",
+  "Laurence Hsiao-Cheng Li",
+  "Raphael Schlanger",
+  "Raphel Schlanger",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Trek Bicycle Corporation",
+  "Fabio Alberio",
+  "Hjertberg Eric A",
+  "Eric Alan Hjertberg",
+  "Kirk Hoeppner",
+  "Salomon S.A.",
+  "Salomon Sa",
+  "Salomon S.A.",
+  "Salomon S.A.S.",
+  "Salomon Sa",
+  "Salomon S.A.",
+  "Salomon S.A.",
+  "Salomon S.A.S.",
+  "Salomon S.A.",
+  "萨洛蒙股份有限公司",
+  "Salomon S.A.",
+  "Salomon Sa",
+  "Salomon S.A.S.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "D Aluisio Chris",
+  "D Aluisio Chris",
+  "Salomon Sa",
+  "Salomon S.A.",
+  "Dt Swiss Ag",
+  "Joachim Heyse",
+  "Dt Swiss Inc.",
+  "DT Swiss AG",
+  "Salomon S.A.",
+  "Timothy Lubecki",
+  "Timothy Lubecki",
+  "Timothy Lubecki",
+  "Timothy Lubecki",
+  "Morgan Nicol",
+  "Morgan Nicol",
+  "Mavic S.A.S.",
+  "梅維克簡易股份有限公司",
+  "Mavic S.A.S.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinenergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Martin Connolly",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Berd, L.L.C.",
+  "Berd L.L.C.",
+  "Spinergy Inc.",
+  "德安百世實業股份有限公司",
+  "Richard V. Campbell",
+  "Bright Technologies, Llc",
+  "Suk Ho Jang",
+  "Xiamen Hongji Weiye Industrial Co., Ltd",
+  "Xiamen Hongji Weiye Industrial Co., Ltd",
+  "厦門鴻基偉業復材科技有限公司Ｘｉａｍｅｎ Ｈｏｎｇｊｉ Ｗｅｉｙｅ Ｉｎｄｕｓｔｒｉａｌ Ｃｏ．，Ｌｔｄ",
+  "Raphael Schlanger",
+  "Berd L.L.C.",
+  "Xiamen Carbonwing Composite Technology Co., Ltd.",
+  "厦门碳瀛复合材料科技有限公司",
+  "Xiamen Carbonwing Composite Technology Co., Ltd.",
+  "邱景生",
+  "Dt Swiss Inc.",
+  "Spinergy Inc.",
+  "Xiamen Carbonking Composites Technology Co., Ltd",
+  "Dt Swiss Ag"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US09/015,232",
+ "priority_date": "1998-01-29",
+ "filing_date": "1998-01-29",
+ "publication_date": "2000-03-14",
+ "grant_date": "2000-03-14",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2018-01-29",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle wheel system having spokes extending radially from hub to spoke. The spokes are provided with fittings at its rim end which are constructed with minimal mass and fittings at the hub end which allow adjustment of the tension of the spoke. The spokes are constructed of a bundle of liquid crystal fibers having no significant creep surrounded by an extruded plastic jacket.",
+ "family": [
+  "US6036281A"
+ ],
+ "cites": [
+  {
+   "pn": "US4729605A",
+   "title": "Multiplex spoke for wheel"
+  },
+  {
+   "pn": "US4919490A",
+   "title": "Vehicle wheel"
+  },
+  {
+   "pn": "US5110190A",
+   "title": "High modulus multifilament spokes and method"
+  },
+  {
+   "pn": "US5246275A",
+   "title": "Wheel for bicycles and method of producing"
+  },
+  {
+   "pn": "US5350221A",
+   "title": "Fiber reinforced spoke for wheels of bicycles, wheelchairs and the like, and method of making same"
+  },
+  {
+   "pn": "US5415463A",
+   "title": "Injection molded plastic bicycle wheel"
+  },
+  {
+   "pn": "US5445439A",
+   "title": "Cycle, tensioned spoked wheel assembly and rim therefor"
+  },
+  {
+   "pn": "US5540485A",
+   "title": "Composite bicycle wheel"
+  },
+  {
+   "pn": "US5769584A",
+   "title": "Nut for a spoke"
+  },
+  {
+   "pn": "US5779323A",
+   "title": "Spoked wheel with aerodynamic and rigidity imparting spokes"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "EP1304238A1",
+   "title": "Composite spoke, particularly for wheels of cycles, motorcycles, and the like"
+  },
+  {
+   "pn": "WO2003020535A3",
+   "title": "Reinforced carbon fiber comprising spoke for bicycle wheel"
+  },
+  {
+   "pn": "US20040155518A1",
+   "title": "Connecting system for tensile elements"
+  },
+  {
+   "pn": "US6846047B2",
+   "title": "Tensioned spoked wheel assembly and spoke rim and nipple therefor"
+  },
+  {
+   "pn": "US20060125312A1",
+   "title": "Nuts for securing spokes to rims"
+  },
+  {
+   "pn": "US20060250021A1",
+   "title": "Wire spoke wheel, and components for same"
+  },
+  {
+   "pn": "US7140696B1",
+   "title": "Internal spoke nipple with variable spoke angles"
+  },
+  {
+   "pn": "US20070046097A1",
+   "title": "Wheel with tension spokes"
+  },
+  {
+   "pn": "EP1764233A1",
+   "title": "Production method for a wheel having tension spokes and wheel having tension spokes"
+  },
+  {
+   "pn": "US20070138859A1",
+   "title": "Wheel including a rim, a hub, and a device for connecting the rim to the hub"
+  },
+  {
+   "pn": "US20070145814A1",
+   "title": "Bicycle wheel and release mechanism"
+  },
+  {
+   "pn": "US20070145813A1",
+   "title": "Bicycle wheel and hub"
+  },
+  {
+   "pn": "US20080036287A1",
+   "title": "Spoke And Nipple Assembly For A Spoked Wheel, And A Spoked Wheel Including A Plurality Of Said Assemblies"
+  },
+  {
+   "pn": "EP1930146A1",
+   "title": "Spoke made from composite material for a spoke wheel"
+  },
+  {
+   "pn": "EP1985465A1",
+   "title": "Spoke, wheel and method for manufacturing a spoke, in particular for bicycles"
+  },
+  {
+   "pn": "US20080265656A1",
+   "title": "Wheel, rim and process for manufacturing a wheel"
+  },
+  {
+   "pn": "US20080315675A1",
+   "title": "Wheel with detachable spoke made of composite material"
+  },
+  {
+   "pn": "US20100078987A1",
+   "title": "Tensegrity wheel"
+  },
+  {
+   "pn": "US7789770B1",
+   "title": "Lightweight tensioning assembly"
+  },
+  {
+   "pn": "US20100301662A1",
+   "title": "Connecting system for tensile elements"
+  },
+  {
+   "pn": "US20110101768A1",
+   "title": "Vehicle wheel spoke connection"
+  },
+  {
+   "pn": "WO2011124342A1",
+   "title": "Aerodynamic cover for use on bicycles"
+  },
+  {
+   "pn": "US20130285436A1",
+   "title": "Cycle wheel spoke and cycle wheel comprising such a spoke"
+  },
+  {
+   "pn": "US20130320749A1",
+   "title": "Wheel With High Strength Flexible Spokes"
+  },
+  {
+   "pn": "US8985707B1",
+   "title": "Wheel with flexible wide-body spokes"
+  },
+  {
+   "pn": "US20150174950A1",
+   "title": "Vehicle wheel spoke connection"
+  },
+  {
+   "pn": "TWI505949B",
+   "title": ""
+  },
+  {
+   "pn": "US20170136810A1",
+   "title": "Vehicle wheel spoke connection"
+  },
+  {
+   "pn": "US9682596B2",
+   "title": "Wheel with high strength flexible spokes"
+  },
+  {
+   "pn": "USD798791S1",
+   "title": "Spoke"
+  },
+  {
+   "pn": "US10131181B2",
+   "title": "Wheel with flexible wide-body spokes"
+  },
+  {
+   "pn": "TWI641512B",
+   "title": "Carbon fiber spoke"
+  },
+  {
+   "pn": "US10150332B2",
+   "title": "Spoke composed of braided fiber with hub and rim terminations"
+  },
+  {
+   "pn": "USD846471S1",
+   "title": "Bicycle wheel"
+  },
+  {
+   "pn": "EP3459759A4",
+   "title": "CARBON FIBER RADIUS AND MANUFACTURING METHOD THEREOF"
+  },
+  {
+   "pn": "US10808799B2",
+   "title": "Inverted injection method of affixing a termination to a tensile member"
+  },
+  {
+   "pn": "US10814671B2",
+   "title": "Fiber reinforced tensile element"
+  },
+  {
+   "pn": "US20210078361A1",
+   "title": "Connecting system for tensile elements"
+  },
+  {
+   "pn": "CN113085437A",
+   "title": "Opening prefabricated carbon fiber spoke and preparation method thereof"
+  },
+  {
+   "pn": "EP3797038A4",
+   "title": "SPOKED VEHICLE WHEEL"
+  },
+  {
+   "pn": "US11951768B2",
+   "title": "Hub for retaining spokes with loops"
+  },
+  {
+   "pn": "US12017476B2",
+   "title": "Wheel with flexible wide-body spokes"
+  },
+  {
+   "pn": "WO2024138882A1",
+   "title": "Novel carbon fiber spoke having mortise and tenon structure"
+  },
+  {
+   "pn": "US20250269681A1",
+   "title": "Wheel component for a bicycle"
+  },
+  {
+   "pn": "US12479233B2",
+   "title": "Integrally formed carbon fiber spoke and manufacturing method thereof"
+  },
+  {
+   "pn": "EP4670955A1",
+   "title": "MANUFACTURING PROCESS FOR SPOKE ARRANGEMENT"
+  },
+  {
+   "pn": "DE102025107081A1",
+   "title": "Wheel component for a bicycle"
+  },
+  {
+   "pn": "US12822463B2",
+   "title": "Wheel with flexible wide-body spokes"
+  }
+ ],
+ "events": [
+  {
+   "date": "",
+   "type": "litigation",
+   "title": "First worldwide family litigation filed"
+  },
+  {
+   "date": "1998-01-29",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "1998-01-29",
+   "type": "priority",
+   "title": "Priority to US09/015,232"
+  },
+  {
+   "date": "2000-03-14",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2000-03-14",
+   "type": "publication",
+   "title": "Publication of US6036281A"
+  },
+  {
+   "date": "2018-01-29",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}
