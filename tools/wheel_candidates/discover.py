@@ -28,6 +28,7 @@ def get(pid):
         r = subprocess.run(['curl', '-sSL', '-m', '90', '-o', p, '-w', '%{http_code}', 'https://patents.google.com/patent/%s/en' % t], capture_output=True, text=True)
         if r.stdout == '200' and os.path.getsize(p) > 20000: return open(p, errors='replace').read()
         time.sleep(0.4)
+        if r.stdout in ('429', '503'): time.sleep(20)
     if os.path.exists(p): os.remove(p)
     return None
 known = set()
@@ -60,7 +61,17 @@ QS = ['q=(bicycle)&cpc=B60B&country=US&after=priority:19960101&type=PATENT&num=1
       'q=(bicycle+tire)&country=US&after=priority:19960101&type=PATENT&num=100',
       'q=(bicycle+spoke)&country=US&after=priority:19960101&type=PATENT&num=100',
       'q=(tubeless+bicycle)&country=US&after=priority:19960101&type=PATENT&num=100',
-      'q=(bicycle+freewheel)&country=US&after=priority:19960101&type=PATENT&num=100']
+      'q=(bicycle+freewheel)&country=US&after=priority:19960101&type=PATENT&num=100',
+      'q=(bicycle+tire+tread)&country=US&after=priority:19960101&type=PATENT&num=100',
+      'q=(bicycle+tire+insert)&country=US&after=priority:19960101&type=PATENT&num=100',
+      'q=(tire+sealant+bicycle)&country=US&after=priority:19960101&type=PATENT&num=100',
+      'q=(presta+valve)&country=US&after=priority:19960101&type=PATENT&num=100',
+      'q=(bicycle+thru+axle)&country=US&after=priority:19960101&type=PATENT&num=100',
+      'q=(bicycle+freehub)&country=US&after=priority:19960101&type=PATENT&num=100',
+      'q=(spoke+nipple)&country=US&after=priority:19960101&type=PATENT&num=100',
+      'q=(bicycle+wheel+carbon)&country=US&after=priority:19960101&type=PATENT&num=100',
+      'q=(mountain+bike+tire)&country=US&after=priority:19960101&type=PATENT&num=100',
+      'q=(bicycle+inner+tube)&country=US&after=priority:19960101&type=PATENT&num=100']
 slog = []
 for q in QS:
     u = 'https://patents.google.com/xhr/query?url=' + urllib.parse.quote(q, safe='') + '&exp='
@@ -86,9 +97,15 @@ for k, e in pool.items():
     if not KW.search(e['t'] or ''): continue
     cand.append(e)
 cand.sort(key=lambda e: (-len(e['cards']), e['pn']))
-cand = cand[:450]
+cand = cand[:1100]
 print('pool', len(pool), 'candidates', len(cand))
-with ThreadPoolExecutor(3) as ex: cp = list(ex.map(lambda e: get(e['pn']), cand))
+with ThreadPoolExecutor(2) as ex: cp = list(ex.map(lambda e: get(e['pn']), cand))
+for k in range(3):
+    miss = [i for i, h in enumerate(cp) if not h]
+    print('retry pass', k, 'missing', len(miss))
+    if not miss: break
+    time.sleep(60)
+    for i in miss: cp[i] = get(cand[i]['pn']); time.sleep(1)
 out = []
 for e, h in zip(cand, cp):
     d = dict(pn=e['pn'], title=e['t'], prio=e['pd'], asg=e['asg'], wheel_cards=sorted(e['cards']), src=sorted(e['src']))
