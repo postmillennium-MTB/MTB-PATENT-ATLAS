@@ -18,7 +18,7 @@ change (`huffy-d319612.json`, `batch-20.json`; any name, just unique):
 }
 ```
 
-- `readme`: the "Recent updates" bullet text, without `- ` or the date.
+- `readme`: the changelog bullet text, without `- ` or the date. It is appended to `CHANGELOG.md` (the field keeps its old name).
 - `whats_new`: required when the PR adds cards (`verify_data.js` fails
   otherwise); optional for other changes readers would notice. `go` is the
   ref of one card the line opens.
