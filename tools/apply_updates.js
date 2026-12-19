@@ -1,8 +1,9 @@
 #!/usr/bin/env node
-/* Turns the update notes in updates/ into the README "Recent updates" bullet
+/* Turns the update notes in updates/ into the CHANGELOG.md bullet
    and the WHATS_NEW line, then deletes the notes.
 
-   Why: every card PR used to append to the same last lines of README.md and
+   Why: every card PR used to append to the same last lines of README.md (the
+   changelog moved to CHANGELOG.md on 2026-12-19) and
    insert at the same top line of WHATS_NEW, so any two open PRs conflicted.
    Now a PR adds its own small file, updates/<anything>.json, which no other
    PR touches. After the PR is merged, .github/workflows/apply-updates.yml runs
@@ -85,8 +86,9 @@ function main() {
   }
   const date = today();
 
-  // README: bullets go at the end of the file, as before, oldest note first.
-  const readmePath = path.join(ROOT, 'README.md');
+  // CHANGELOG.md: bullets go at the end of the file, oldest note first.
+  // (Until 2026-12-19 they went at the end of README.md.)
+  const readmePath = path.join(ROOT, 'CHANGELOG.md');
   let readme = fs.readFileSync(readmePath, 'utf8').replace(/\s*$/, '\n');
   for (const n of notes) readme += `- ${date}: ${n.note.readme.trim().replace(/\s*\n\s*/g, ' ')}\n`;
   fs.writeFileSync(readmePath, readme);

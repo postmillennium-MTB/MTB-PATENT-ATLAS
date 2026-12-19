@@ -32,6 +32,9 @@ Jon (PMR / RedFoxRun) has no coding background and works in GitHub's web UI.
    `tx()`. Proper nouns and quoted patent titles stay untranslated in French.
    Don't remove the machine-translation banner (`MT_UNREVIEWED`).
 5. **License notices stay** (see the end of this file).
+6. **Card text going into an HTML attribute** (`alt`, `title`, `href`,
+   `aria-label`) goes through `escAttr()`. A quote mark in a drawing
+   description otherwise cuts it short (`quality_check.js` fails on it).
 
 ## Don't read index.html whole
 
@@ -50,7 +53,7 @@ grep -n "const BRANDS\|const INVENTORS\|const D = \|const FIGHTS\|const WHATS_NE
 
 For code, `grep -n` the function or constant and read only that range
 (`sed -n 'A,Bp'`). Line numbers drift; never trust a remembered one. Don't
-read README.md whole either (600 KB of changelog): append to its end.
+read CHANGELOG.md whole (660 KB of history); the workflow appends to it.
 
 ## Adding cards (the usual job)
 
@@ -90,9 +93,9 @@ For his usual "batches of 7" request, see *Batches of 7* below instead.
 5. `python3 tools/make_thumbs.py pictures3/<new first drawing>` for each.
 6. `node tools/verify_data.js` and `node tools/smoke_test.js`
    (`cd tools && npm install` once).
-7. **Don't edit the shared lines**: not the end of README.md, not the top of
+7. **Don't edit the shared lines**: not the end of CHANGELOG.md, not the top of
    `WHATS_NEW`, not any count (don't run `sync_counts.js` in a PR). Instead
-   add one file `updates/<short-name>.json` with the README bullet (what,
+   add one file `updates/<short-name>.json` with the changelog bullet (what,
    tier, any gap) and, for new cards, the What's new line (`{go, en, fr}`);
    format in `updates/README.md`. `verify_data.js` fails if the PR adds cards
    without one. This keeps parallel PRs conflict-free. Open the PR.
@@ -155,7 +158,7 @@ Number formats, the two no-patent cases, `searchUrl`, `long`, card links and
 - Prefer primary records (Google Patents (https://patents.google.com), USPTO (https://ppubs.uspto.gov/basic/), the maker's patent-marking
   page, a court filing). Cross-check secondhand claims against them.
 - Confirm any URL resolves before adding it.
-- Tier honestly. Name what isn't confirmed in the README changelog bullet.
+- Tier honestly. Name what isn't confirmed in the CHANGELOG.md bullet.
 - Card text states facts about the patent, never the research: no "this
   pass", "was not read", "the user", "web search", no investment language.
   `verify_data.js` fails on these phrases. The rest of the style rules are in
@@ -175,6 +178,7 @@ egress is open.
 ```bash
 node tools/verify_data.js   # parse, schema, registries, links, wording, counts (CI runs it)
 node tools/smoke_test.js    # real browser: search, rabbit holes, views, tabs (CI runs it)
+node tools/quality_check.js # speed, missing files, console errors, accessibility (CI runs it; report in the job summary)
 node tools/sync_counts.js   # counts; runs on main after merge, not in PRs
 ```
 

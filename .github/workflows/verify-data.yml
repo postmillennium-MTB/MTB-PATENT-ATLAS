@@ -37,7 +37,9 @@ on:
       - "updates/**"
       - "tools/atlas_data.js"
       - "README.md"
+      - "CHANGELOG.md"
       - "tools/smoke_test.js"
+      - "tools/quality_check.js"
       - "tools/build_card_pages.js"
       - "tools/package.json"
       - "tools/package-lock.json"
@@ -86,3 +88,11 @@ jobs:
         env:
           # Every chip on main, nightly and manual runs; a sample on PRs.
           SMOKE_FULL: ${{ github.event_name == 'pull_request' && '0' || '1' }}
+
+      # Speed, missing files, console errors and accessibility on a slowed
+      # phone profile (tools/quality_check.js). Runs even when the smoke test
+      # failed, so a red run still shows the numbers. Timings, contrast and
+      # focus rings are reported in the job summary, not enforced.
+      - name: Quality check (speed, files, accessibility)
+        if: success() || failure()
+        run: node tools/quality_check.js
