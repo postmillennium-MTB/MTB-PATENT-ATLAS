@@ -1,0 +1,591 @@
+{
+ "number": "US6752303",
+ "title": "Carrier device",
+ "inventors": [
+  "John D. McLemore",
+  "Don McLemore"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Smith D. W.",
+  "Lon Wade Sheldon",
+  "Tom Braithwaite",
+  "Beamer Henry E",
+  "Meco Corporation",
+  "Kirtland Ralph P",
+  "Michael Kent Farney",
+  "Larson Roger C",
+  "Yao-Huang Liu",
+  "Ronald M. Popeil",
+  "Innovatech, Llc",
+  "Cequent Performance Products, Inc.",
+  "Allfab, Inc.",
+  "John Crawford",
+  "Cequent Performance Products, Inc.",
+  "Allfab, Inc.",
+  "Innovatech, Llc",
+  "Horizon Global Americas Inc.",
+  "Curt Manufacturing, Llc",
+  "Target Brands, Inc.",
+  "Target Brands, Inc.",
+  "Seasucker, Llc",
+  "Thule Sweden Ab",
+  "Yakima Products, Inc.",
+  "Hubco Automotive Ltd",
+  "GM Global Technology Operations, Inc., Detroit",
+  "Yakima Australia Pty Limited",
+  "David James Duncan",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Kevin Pinnell",
+  "Shanghai Cartec Industrial & Trading Co., Ltd.",
+  "杭州嘉迈机械有限公司",
+  "杭州嘉迈机械有限公司",
+  "杭州嘉迈机械有限公司",
+  "杭州嘉迈机械有限公司",
+  "Carman Enterprise Co., Ltd",
+  "John M Merchant",
+  "The Raymond Lee Organization, Inc.",
+  "Dunwoody George O",
+  "Oltrogge Victor C",
+  "Graber Joseph V",
+  "Kreck Steven C",
+  "Graber Products, Inc.",
+  "Hutyra Freddie F",
+  "P & J Enterprises, Inc.",
+  "Graber Products, Inc.",
+  "Hull Harold L",
+  "Odile Masurel",
+  "Jay Lanny E",
+  "Baldeck Robert J",
+  "Baldeck Robert J",
+  "Allen Michael D",
+  "Biehn Tim E",
+  "Muir Scott W",
+  "Graber Products, Inc.",
+  "Sickler; John R.",
+  "King; Joseph A.",
+  "Porter; Lawrence T.",
+  "Carlson; David C.",
+  "Fletcher; James D.",
+  "Lipp; Dale J.",
+  "Peterson; Douglas C.",
+  "Fletcher; James D.",
+  "Jantzen; Jerry E.",
+  "Cona; John A.",
+  "Julian; Samuel",
+  "Red Rock Industries",
+  "Davy; Charles E.",
+  "Aikins; Warren A.",
+  "Reese Products, Inc.",
+  "Vogel; Robert D.",
+  "Graber Products, Inc.",
+  "Ostrander; Jerry",
+  "Lane; David Andrew Milo",
+  "Phillips; Cal M.",
+  "Thomas S. Miller",
+  "William L. Mehls",
+  "Low; Michael C.",
+  "Koliopoulos; John A.",
+  "Sadler; William R.",
+  "Cluth; Wayne R.",
+  "Spring, Jr.; Joseph N.",
+  "Miller; Bob C.",
+  "Johnson; Brian K.",
+  "Draw-Tite, Inc.",
+  "Chiu; Michael",
+  "Hardin; Charles Winifred",
+  "Shaver; Tori",
+  "Glenn J. Brazil",
+  "Steve M. Bagley",
+  "Mclemore John D.",
+  "John M Merchant",
+  "The Raymond Lee Organization, Inc.",
+  "Oltrogge Victor C",
+  "Dunwoody George O",
+  "Graber Joseph V",
+  "Kreck Steven C",
+  "Baldeck Robert J",
+  "Baldeck Robert J",
+  "Graber Products, Inc.",
+  "Hutyra Freddie F",
+  "P & J Enterprises, Inc.",
+  "Graber Products, Inc.",
+  "Hull Harold L",
+  "Odile Masurel",
+  "Jay Lanny E",
+  "Allen Michael D",
+  "King; Joseph A.",
+  "Muir Scott W",
+  "Graber Products, Inc.",
+  "Biehn Tim E",
+  "Sickler; John R.",
+  "Vogel; Robert D.",
+  "Porter; Lawrence T.",
+  "Fletcher; James D.",
+  "Fletcher; James D.",
+  "Thomas S. Miller",
+  "Red Rock Industries",
+  "Lipp; Dale J.",
+  "Carlson; David C.",
+  "Peterson; Douglas C.",
+  "Julian; Samuel",
+  "Graber Products, Inc.",
+  "Jantzen; Jerry E.",
+  "Phillips; Cal M.",
+  "Davy; Charles E.",
+  "Cona; John A.",
+  "Low; Michael C.",
+  "Koliopoulos; John A.",
+  "Aikins; Warren A.",
+  "Lane; David Andrew Milo",
+  "Ostrander; Jerry",
+  "Spring, Jr.; Joseph N.",
+  "Reese Products, Inc.",
+  "Cluth; Wayne R.",
+  "Draw-Tite, Inc.",
+  "William L. Mehls",
+  "Miller; Bob C.",
+  "Shaver; Tori",
+  "Sadler; William R.",
+  "Johnson; Brian K.",
+  "Hardin; Charles Winifred",
+  "Glenn J. Brazil",
+  "Chiu; Michael",
+  "Mclemore John D.",
+  "Steve M. Bagley",
+  "Smith D. W.",
+  "Larson Roger C",
+  "Innovatech, Llc",
+  "Innovatech, Llc",
+  "Innovatech Llc",
+  "Innovatech, Llc",
+  "Innovatech, Llc",
+  "Meco Corporation",
+  "Meco Corporation",
+  "Meco Corporation",
+  "Meco Corporation",
+  "Ronald M. Popeil",
+  "Lon Wade Sheldon",
+  "Tom Braithwaite",
+  "Michael Kent Farney",
+  "Michael Kent Farney",
+  "Beamer Henry E",
+  "Kirtland Ralph P",
+  "John Crawford",
+  "Yao-Huang Liu",
+  "Cequent Performance Products, Inc.",
+  "Allfab, Inc.",
+  "Allfab, Inc.",
+  "Cequent Performance Products, Inc.",
+  "Horizon Global Americas Inc.",
+  "Seasucker, Llc",
+  "Seasucker, Llc",
+  "Curt Manufacturing, Llc",
+  "Target Brands, Inc.",
+  "Target Brands, Inc.",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab"
+ ],
+ "assignee_current": [
+  "Masterbuilt Manufacturing LLC"
+ ],
+ "application": "US10/157,040",
+ "priority_date": "2002-05-30",
+ "filing_date": "2002-05-30",
+ "publication_date": "2004-06-22",
+ "grant_date": "2004-06-22",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2022-05-30",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bike carrier device that has a vehicle connection bar such as one for trailer hitch securement and a cross frame structure preferably having a set of first and second cross bars that each extend to opposite sides of the connection bar and are spaced apart in a direction of elongation of the connection bar. The first and second cross bars are preferably interconnected by one or more interconnection bars that preferably extend transverse to the cross bar and are integrated with the cross bars and preferably provide sliding support relative to one or more vertical stabilizing bars having looped strapping threading and fixation devices in an upper region for bike frame stabilization strapping. The cross frame structure is supported on the vehicle connection bar such as through fasteners extending through the stacked cross frame structure and connection bar at the two intersection points of the cross bars (or extensions of the cross frame structure) with the connection bar. Side rails are provided (preferably on each free end of a double H-shaped configured cross frame structure) to providing underlying bike support such as by tire contact with opposite side rails supported by the cro",
+ "family": [
+  "US20030222112A1",
+  "US6752303B2"
+ ],
+ "cites": [
+  {
+   "pn": "US3163339A",
+   "title": "Folding carry arm for a vehicle"
+  },
+  {
+   "pn": "US3989265A",
+   "title": "Trailer for boat and motorcycle"
+  },
+  {
+   "pn": "US4046398A",
+   "title": "High clearance vehicle hitch"
+  },
+  {
+   "pn": "US4204702A",
+   "title": "Universal quick detach accessory mount for vehicles or the like"
+  },
+  {
+   "pn": "US4318501A",
+   "title": "Bumper mounted carrier rack"
+  },
+  {
+   "pn": "US4381069A",
+   "title": "Outboard motor carrier for motor vehicle"
+  },
+  {
+   "pn": "US4702401A",
+   "title": "Bicycle support device"
+  },
+  {
+   "pn": "US4815638A",
+   "title": "Moped carrier"
+  },
+  {
+   "pn": "US4823997A",
+   "title": "Cycle carrier"
+  },
+  {
+   "pn": "US4875608A",
+   "title": "Vehicle mounted foldable bicycle carrier"
+  },
+  {
+   "pn": "US4938399A",
+   "title": "Article carrier"
+  },
+  {
+   "pn": "GB2235909A",
+   "title": "Bicycle holder"
+  },
+  {
+   "pn": "US5025932A",
+   "title": "Secure bicycle rack and carrier"
+  },
+  {
+   "pn": "US5038980A",
+   "title": "Bicycle carrier for vehicles"
+  },
+  {
+   "pn": "US5118018A",
+   "title": "Bicycle carrier for vehicles"
+  },
+  {
+   "pn": "US5232134A",
+   "title": "Bike carrying system"
+  },
+  {
+   "pn": "US5269446A",
+   "title": "Bicycle rack for recreational vehicle"
+  },
+  {
+   "pn": "US5282555A",
+   "title": "Stabilization assembly for bicycle racks"
+  },
+  {
+   "pn": "US5373978A",
+   "title": "Carrier for sporting goods"
+  },
+  {
+   "pn": "US5377886A",
+   "title": "Modular bicycle rack for motor vehicles"
+  },
+  {
+   "pn": "US5395020A",
+   "title": "Storage carrier for wheelchairs and scooters"
+  },
+  {
+   "pn": "US5460304A",
+   "title": "Modular vehicular carrier system"
+  },
+  {
+   "pn": "US5469997A",
+   "title": "Multi-bicycle rear mounting bicycle rack"
+  },
+  {
+   "pn": "US5476203A",
+   "title": "Bicycle crank shaft support carrier"
+  },
+  {
+   "pn": "US5476202A",
+   "title": "Automobile mounted multiple bike and ski racks"
+  },
+  {
+   "pn": "US5497927A",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US5549231A",
+   "title": "Bicycle carrier for motor vehicles"
+  },
+  {
+   "pn": "US5560526A",
+   "title": "Cycle rack and bike rack"
+  },
+  {
+   "pn": "US5570825A",
+   "title": "Rear mount bicycle carrier rack for motor vehicles"
+  },
+  {
+   "pn": "US5593139A",
+   "title": "Device for connecting a winch to a box hitch"
+  },
+  {
+   "pn": "US5647521A",
+   "title": "Extension for a car carrier"
+  },
+  {
+   "pn": "US5649656A",
+   "title": "Receiver hitch boat and canoe rack"
+  },
+  {
+   "pn": "US5690260A",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US5695103A",
+   "title": "Bike carrier"
+  },
+  {
+   "pn": "US5699985A",
+   "title": "Portable motorcycle carrier"
+  },
+  {
+   "pn": "US5775555A",
+   "title": "Single arm holder and bracket for bicycle rack"
+  },
+  {
+   "pn": "US5810542A",
+   "title": "Load securing device for a vehicle and methods of constructing and utilizing same"
+  },
+  {
+   "pn": "US5820004A",
+   "title": "Modular, multi-purpose carrying rack"
+  },
+  {
+   "pn": "US5833074A",
+   "title": "Fast-loading, protective bicycle rack"
+  },
+  {
+   "pn": "US5850959A",
+   "title": "Multifarious, vehicle cargo carrier system"
+  },
+  {
+   "pn": "US5862966A",
+   "title": "Carrier and bicycle mount apparatus for vehicles"
+  },
+  {
+   "pn": "US5871131A",
+   "title": "Bicycle transportation rack"
+  },
+  {
+   "pn": "US5879102A",
+   "title": "Clamp for minimizing interplay between two components"
+  },
+  {
+   "pn": "US5881937A",
+   "title": "Movable frame assembly"
+  },
+  {
+   "pn": "US5884930A",
+   "title": "Dual receiver hitch with top winch plate"
+  },
+  {
+   "pn": "US5884824A",
+   "title": "Equipment transport rack for vehicles providing improved loading accessibility"
+  },
+  {
+   "pn": "US5899655A",
+   "title": "Vehicle transporting device"
+  },
+  {
+   "pn": "US5938092A",
+   "title": "Continuously curved drawbar for extending the bed and enhancing load carrying capacity of a transport vehicle"
+  },
+  {
+   "pn": "US6006973A",
+   "title": "Hitch mounted cargo carrier bike rack adapter"
+  },
+  {
+   "pn": "US6047869A",
+   "title": "Bicycle carrying frame on a vehicle"
+  },
+  {
+   "pn": "US6070926A",
+   "title": "Truck bed extender system"
+  },
+  {
+   "pn": "US6126053A",
+   "title": "Vehicle equipment rack"
+  },
+  {
+   "pn": "US6193124B1",
+   "title": "Container transport apparatus and method of use"
+  },
+  {
+   "pn": "US6237824B1",
+   "title": "Rack system for a vehicle"
+  },
+  {
+   "pn": "US6244483B1",
+   "title": "Carrier device"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20050140131A1",
+   "title": "Motor vehicle frame rail strengthening system"
+  },
+  {
+   "pn": "US7243966B1",
+   "title": "Vehicle cargo bed extension device"
+  },
+  {
+   "pn": "US20070221899A1",
+   "title": "Grapple anchor"
+  },
+  {
+   "pn": "US20080047994A1",
+   "title": "Holding system for transporting two wheeled vehicles"
+  },
+  {
+   "pn": "USD566029S1",
+   "title": "Wheel chock"
+  },
+  {
+   "pn": "US20080105802A1",
+   "title": "Universal quick detach multi-position accessory mount for vehicles or the like"
+  },
+  {
+   "pn": "US20080164292A1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US7694830B1",
+   "title": "Bicycle storage and retrieval assembly"
+  },
+  {
+   "pn": "US20110011909A1",
+   "title": "Bicycle Carrier for a Wheeled Vehicle"
+  },
+  {
+   "pn": "US8707857B2",
+   "title": "Cooking device to deep fat fry foods"
+  },
+  {
+   "pn": "US8814862B2",
+   "title": "Electrosurgical electrode and method of manufacturing same"
+  },
+  {
+   "pn": "US20150021371A1",
+   "title": "Cargo accessory folding mechanism"
+  },
+  {
+   "pn": "US9096182B1",
+   "title": "Bicycle rack for a vehicle"
+  },
+  {
+   "pn": "US9102280B1",
+   "title": "Bicycle transporting systems"
+  },
+  {
+   "pn": "US20160068111A1",
+   "title": "Bike carrier"
+  },
+  {
+   "pn": "US9555744B1",
+   "title": "Bicycle rack for a vehicle"
+  },
+  {
+   "pn": "US9630206B2",
+   "title": "Electrosurgical electrode and method of manufacturing same"
+  },
+  {
+   "pn": "US10399506B2",
+   "title": "Cargo carrier assembly with hinge mechanism"
+  },
+  {
+   "pn": "US11072294B2",
+   "title": "Bed rail bicycle mount"
+  },
+  {
+   "pn": "US11097798B1",
+   "title": "Display fixture with adjustable wheel retention wedge"
+  },
+  {
+   "pn": "US11142272B1",
+   "title": "Cycle display fixture with cycle retention assembly"
+  },
+  {
+   "pn": "US11161460B2",
+   "title": "Reduced footprint vacuum mounted carriers for vehicles"
+  },
+  {
+   "pn": "US20220314895A1",
+   "title": "Load carrier apparatuses and systems"
+  }
+ ],
+ "events": [
+  {
+   "date": "2002-05-30",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2002-05-30",
+   "type": "priority",
+   "title": "Priority to US10/157,040"
+  },
+  {
+   "date": "2003-12-04",
+   "type": "publication",
+   "title": "Publication of US20030222112A1"
+  },
+  {
+   "date": "2004-06-22",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2004-06-22",
+   "type": "publication",
+   "title": "Publication of US6752303B2"
+  },
+  {
+   "date": "2009-10-20",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "2009-10-20",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "2014-02-14",
+   "type": "reassignment",
+   "title": "Assigned to MASTERBUILT MANUFACTURING, INC."
+  },
+  {
+   "date": "2016-10-04",
+   "type": "reassignment",
+   "title": "Assigned to MCLEMORE, JOHN DARIN"
+  },
+  {
+   "date": "2016-10-04",
+   "type": "reassignment",
+   "title": "Assigned to MCLEMORE, DON CALVIN"
+  },
+  {
+   "date": "2022-05-30",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}

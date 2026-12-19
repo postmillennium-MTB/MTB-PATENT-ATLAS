@@ -1,0 +1,2155 @@
+{
+ "number": "US9376063",
+ "title": "Vehicle carrier system",
+ "inventors": [
+  "Benjamin Hein",
+  "Richard Jeli",
+  "Chris Sautter"
+ ],
+ "assignee_original": [
+  "Yakima Products Inc",
+  "Brink Industries Llc",
+  "The VOID, LCC",
+  "The R.A. Allen Company, Inc.",
+  "King Roof Industrial Co., Ltd.",
+  "Cheh-Kang Liu",
+  "Matthew D. Jones",
+  "Rattle Silencer, LLC",
+  "King Roof Industrial Co., Ltd.",
+  "Joseph Oshman",
+  "Curt Manufacturing, Llc",
+  "Kuat Innovations Llc",
+  "Bombardier Recreational Products Inc.",
+  "Guangzhou issyzone Technology Co., Ltd",
+  "Nuro, Inc.",
+  "East Mountain Outfitters Llc",
+  "Yotta Innovation Co., Ltd.",
+  "GM Global Technology Operations LLC",
+  "East Mountain Outfitters, Llc",
+  "Ningbo Together Trading Co., Ltd.",
+  "ZhongShan ZhaoSheng Metal Products Co., Ltd",
+  "East Mountain Outfitters Llc",
+  "Rivian Ip Holdings, Llc",
+  "F Lli Menabo S R L",
+  "Yakima Products, Inc.",
+  "Cequent Performance Products, Inc.",
+  "Western Technology Services International, Inc.",
+  "塞昆特高性能产品公司",
+  "Thule Sweden AB",
+  "Westfalia-Automotive Gmbh",
+  "King Roof Industrial Co., Ltd",
+  "Saris Cycling Group, Inc.",
+  "Kuat Innovations Llc",
+  "武汉理工大学",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Kuat Innovations Llc",
+  "厦门宜众贸易有限公司",
+  "Yotta Innovation Co., Ltd.",
+  "Yotta Innovation Co., Ltd.",
+  "Yotta Innovation Co., Ltd.",
+  "Fabio Pedrini",
+  "etrailer Corporation",
+  "Benjamin Cadeau",
+  "高鐵工業股份有限公司",
+  "Gustavus A Paddock",
+  "Godfrey F Schmidt",
+  "Jackson Avis",
+  "Austin Motor Co Ltd",
+  "Elbert H Carroll",
+  "Carl E Burkey",
+  "Barr Don Inc",
+  "Trost Ernst",
+  "James H Hill",
+  "Equip Et Construction Automobi",
+  "Standard Oil Co",
+  "Talbot Alfred",
+  "Francis J Mueller",
+  "Stanley V Zientara",
+  "Aksel Naerland",
+  "Warren S Hastings",
+  "Water Gremlin Co",
+  "Western Union Telegraph Co",
+  "West Coast Ind",
+  "Gerus Michael",
+  "Bott",
+  "Steinberg Adalberto Sussman",
+  "Western Union Telegraph Co",
+  "Adalberto S Steinberg",
+  "Corsino Ruben Rodriguez",
+  "John H Lamb",
+  "Allsop I J",
+  "Otto Salzman",
+  "R Allen",
+  "I Kosecoff",
+  "J Carter",
+  "Corbeletta Maurice",
+  "C Fraser",
+  "Shimano Industrial Co",
+  "American Standard Inc",
+  "Richard D Cummins",
+  "William H Lile",
+  "Steven Mfg Co",
+  "Panduit Corp",
+  "Jimmy W Bowman",
+  "Thurston Inc",
+  "Henry Nussbaum",
+  "Itw Fastex Italia, S.P.A.",
+  "Far Out Products Ltd.",
+  "Busset Jacques",
+  "Ness Philip J",
+  "Kolkhorst Lee R",
+  "Richard Aubrey Allen",
+  "American Hospital Supply Corporation",
+  "Graber Joseph V",
+  "S.A. Des Etablissements Francois Salomon & Fils",
+  "Scire Joseph S",
+  "Thomas Hebda",
+  "Graber Joseph V",
+  "American Hospital Supply Corporation",
+  "Abraham Lichowsky",
+  "Industri AB Thule",
+  "Hamel Jacques",
+  "Samsonite Corporation",
+  "Burke Willard E",
+  "Jerry T. Copeland",
+  "Sesamat Anstalt",
+  "Sesamat Anstalt",
+  "Hochschorner K W Gmbh",
+  "Kosecoff Irving W",
+  "Graber Joseph V",
+  "Graber Joseph V",
+  "Jack Peters",
+  "Graber Joseph V",
+  "Jack Eisenberg",
+  "Maeda Industries, Ltd.",
+  "Lange International S.A.",
+  "Wahl Timothy T",
+  "Bott John Anthony",
+  "Sesamat Anstalt",
+  "Robert Robson",
+  "Parker Barry R",
+  "Harper Donald S",
+  "Hoffman Edward C",
+  "Industri AB Thule",
+  "Icaro Olivieri & C.S.P.A.",
+  "Etablissements Francois Salomon Et Fils",
+  "TECNOSKI S.n.c. di Giabelli Maria e Bianchi Bazzi Giuseppe &amp; C.",
+  "Salomon S.A.",
+  "Salomon S.A.",
+  "Lange International S.A.",
+  "Simpson Harold N",
+  "Weinstein Mark F",
+  "Compagnie Francaise D'articles De Sport",
+  "Societe d'Exploitation des Establissements Macroex",
+  "Salomon S.A.",
+  "TECNOSKI S.r.l.",
+  "Icaro Olivieri & C. S.P.A.",
+  "Gullickson Daniel J",
+  "Carlo Valsecchi",
+  "Fretter Richard B",
+  "Graber Products, Inc.",
+  "Tecnoski Di Giabelli Maria Bia",
+  "Turn Engineering, Ltd.",
+  "Hoerner Griffith I",
+  "Nifco Inc.",
+  "Salomon S.A.",
+  "Lange International S.A.",
+  "Icaro Olivieri & C. S.P.A.",
+  "Wilderness Bicycle, Inc.",
+  "Constant Guy R",
+  "Maeda Industries, Ltd.",
+  "Lange International, Sa",
+  "K-Rak Products, Inc.",
+  "Rhode Gear U.S.A.",
+  "Bowman Tracy L",
+  "Hike-A-Bike Incorporated",
+  "Graber Products, Inc.",
+  "Answer Products, Inc.",
+  "William Lindsay",
+  "Sophus Berendsen Marine A/S",
+  "Ronald L. Bowman",
+  "Sargeant Bruce A",
+  "Reed Delores A",
+  "Sheils Dennis",
+  "Gaul Richard K",
+  "Salomon S.A.",
+  "Ovid Randall",
+  "Giannini George R",
+  "Da Vault Jimmy C",
+  "Harry Sharp",
+  "Wayne Perry",
+  "Kalbach Albert L",
+  "Sansin Engineering, Inc.",
+  "Omnilock Incorporated",
+  "Sokn Erick L",
+  "J.S. Products Ab",
+  "J S Products Ab",
+  "Blackburn Designs, Inc.",
+  "Bell Helmets, Inc.",
+  "Mobley Mark H",
+  "Sophus Berendsen Marine A/S",
+  "Graber Products, Inc.",
+  "Lovci Christopher J",
+  "Trw Vehicle Safety Systems Ltd.",
+  "James Spinka",
+  "Mottez Sa",
+  "Plunkett Hugh V",
+  "Graber Products, Inc.",
+  "Romero Henry F",
+  "Graber Products, Inc.",
+  "Chen Chun Hsung",
+  "Phillips Harley V",
+  "Industri Ab Thule",
+  "Ching Bryant Y",
+  "Officine Everest S.P.A.",
+  "Allsop, Inc.",
+  "Reese Products",
+  "Geisinger George H",
+  "Graber Products, Inc.",
+  "Tecnoski Srl",
+  "Douglas Lee",
+  "Dieter 6121 Sensbachtal De Ulrich",
+  "Industri Ab Thule",
+  "Wyers Philip W",
+  "Shores Wade D",
+  "Allen Michael D",
+  "Speer William W",
+  "Hollywood Engineering, Inc.",
+  "Bell Sports Corporation",
+  "Stephens Charles W",
+  "Bruce Ruana",
+  "Fritz Wissler",
+  "Erik Schmidt Autotilbehør Aps",
+  "Bel-Art Products, Inc.",
+  "Cuisinot Charles P",
+  "Ruston Bertrand",
+  "Erling Peter Justesen",
+  "Neil Nusbaum",
+  "Industri Ab Thule",
+  "Industri Ab Thule",
+  "Allsop, Inc.",
+  "Peters Mark R",
+  "Carrol Ball",
+  "Speer William W",
+  "Diana Ho",
+  "Industri Ab Thule",
+  "Industri Ab Thule",
+  "Graber Products, Inc.",
+  "Bard-Wyers Company",
+  "Burton Snowboards",
+  "Bruce D. Warrington",
+  "Hagerty; Thomas P.",
+  "Takigen Manufacturing Co. Ltd.",
+  "Sport Carriers, Inc.",
+  "Hirschfeld; Ernest",
+  "Mascotech Accessories, Inc.",
+  "Lipp; Dale J.",
+  "Wong; Gene L.",
+  "Chang; Chin-Shu",
+  "Gebr. Happich Gmbh",
+  "Pedrini; Fabio",
+  "Lawler; Russ",
+  "Despain; Steven S.",
+  "Nordica S.P.A",
+  "Softride, Inc.",
+  "Red Rock Industries",
+  "Vieira; Glenn R.",
+  "Porter; Kenneth R.",
+  "Cona; John A.",
+  "Graber Products, Inc.",
+  "Despain; Steven S.",
+  "Bolich; Gray",
+  "Biondo; Barry",
+  "Allen; Richard A.",
+  "Yakima Products",
+  "Fourel; Pascal",
+  "Industri Ab Thule",
+  "Miller; Frank",
+  "Sport Carriers, Inc.",
+  "Kaloustian; John",
+  "Softride, Inc.",
+  "Joder; Brian K.",
+  "Yakima Products",
+  "Aikins; Warren A.",
+  "Montani; John J.",
+  "Sportworks Northwest, Inc.",
+  "Sulin; John R.",
+  "Micklish; William H.",
+  "Glass; Dennis",
+  "Acar Industries, Inc.",
+  "Walden Products, Inc.",
+  "The Burton Corporation",
+  "Chrysler Corporation",
+  "Down East, Inc.",
+  "Hosco Incorporated",
+  "Graber Products, Inc.",
+  "Talbot; Mark",
+  "Hs Products Ag, Systemtechnik Und Produktmanagement",
+  "Colan; Peter V.",
+  "Yakima Products, Inc.",
+  "Phillips; Cal M.",
+  "Industri Ab Thule",
+  "Industri Ab Thule",
+  "Industri Ab Thule",
+  "Draw-Tite, Inc.",
+  "Mayfield; William Rodgers",
+  "Miller; Kenneth T",
+  "Kurtz; Thomas M.",
+  "Shaver; Tori",
+  "Industri Ab Thule",
+  "Sportworks Northwest, Inc.",
+  "Carlo Maurizio Pozzi",
+  "Delta Cycle Corporation",
+  "Charles Philip Buchalter",
+  "Yakima Products, Inc.",
+  "John V. Stewart",
+  "Institut Francais Du Petrole",
+  "Danik Industries Ltd.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Danik Industries Ltd.",
+  "Yakima Products, Inc.",
+  "Morris James C.",
+  "Katsouros Mark S.",
+  "Yakima Products, Inc.",
+  "Kenneth L. Hehr",
+  "Industri Ab Thule",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Graber Products, Inc.",
+  "Industri Ab Thule",
+  "Anthony J. Patti",
+  "Graber Products, Inc.",
+  "R. A. Allen Company, Inc.",
+  "Chen Sam H.",
+  "Thule Sweden Ab",
+  "Graber Products, Inc.",
+  "David Tsai",
+  "Donald Edward Skinner",
+  "Saris Cycling Group, Inc.",
+  "Saris Cycling Group, Inc.",
+  "Nusbaum Neil H",
+  "Allsop, Inc.",
+  "Anthony Morales",
+  "Saris Cycling Group, Inc.",
+  "Chin-Sung Huang",
+  "Fabio Pedrini",
+  "Settelmayer Joseph J",
+  "Keitaro Yonezawa",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Wang Lo P",
+  "Saris Cycling Group, Inc.",
+  "Thule Sweden Ab",
+  "Meyer William H Jr",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Softride, Inc.",
+  "Softride, Inc.",
+  "Yakima Products, Inc.",
+  "Chris Sautter",
+  "Kuat Innovations, LLC",
+  "Softride, Inc.",
+  "Despres Jean",
+  "Yakima Products, Inc.",
+  "Thule Sweden Ab",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Kuat Innovations, Inc.",
+  "Swiss Cargo Industries S.A. Inc.",
+  "Thule Sweden Ab",
+  "Yakima Innovation Development Corporation",
+  "Gustavus A Paddock",
+  "Godfrey F Schmidt",
+  "Jackson Avis",
+  "Austin Motor Co Ltd",
+  "Elbert H Carroll",
+  "Barr Don Inc",
+  "Carl E Burkey",
+  "James H Hill",
+  "Trost Ernst",
+  "Standard Oil Co",
+  "Talbot Alfred",
+  "Equip Et Construction Automobi",
+  "Stanley V Zientara",
+  "Francis J Mueller",
+  "Aksel Naerland",
+  "Water Gremlin Co",
+  "Western Union Telegraph Co",
+  "West Coast Ind",
+  "Steinberg Adalberto Sussman",
+  "Western Union Telegraph Co",
+  "Gerus Michael",
+  "Warren S Hastings",
+  "Bott",
+  "Adalberto S Steinberg",
+  "Corsino Ruben Rodriguez",
+  "John H Lamb",
+  "Panduit Corp",
+  "Otto Salzman",
+  "Allsop I J",
+  "R Allen",
+  "Shimano Industrial Co",
+  "J Carter",
+  "C Fraser",
+  "I Kosecoff",
+  "American Standard Inc",
+  "Corbeletta Maurice",
+  "William H Lile",
+  "Jimmy W Bowman",
+  "Richard D Cummins",
+  "Henry Nussbaum",
+  "Steven Mfg Co",
+  "Thurston Inc",
+  "Itw Fastex Italia, S.P.A.",
+  "Kolkhorst Lee R",
+  "Busset Jacques",
+  "Graber Joseph V",
+  "Graber Joseph V",
+  "Far Out Products Ltd.",
+  "Ness Philip J",
+  "Richard Aubrey Allen",
+  "Allen Richard A",
+  "Thomas Hebda",
+  "S.A. Des Etablissements Francois Salomon & Fils",
+  "American Hospital Supply Corporation",
+  "Scire Joseph S",
+  "American Hospital Supply Corporation",
+  "Abraham Lichowsky",
+  "Sesamat Anstalt",
+  "Sesamat Anstalt",
+  "Industri AB Thule",
+  "Hamel Jacques",
+  "Sesamat Anstalt",
+  "Burke Willard E",
+  "Samsonite Corporation",
+  "Jerry T. Copeland",
+  "Maeda Industries, Ltd.",
+  "Hochschorner K W Gmbh",
+  "Robert Robson",
+  "Bott John Anthony",
+  "Kosecoff Irving W",
+  "Graber Joseph V",
+  "Graber Joseph V",
+  "Wahl Timothy T",
+  "Jack Eisenberg",
+  "Jack Peters",
+  "J S Products Ab",
+  "Industri AB Thule",
+  "Graber Joseph V",
+  "Icaro Olivieri & C.S.P.A.",
+  "Lange International S.A.",
+  "Harper Donald S",
+  "Salomon S.A.",
+  "Parker Barry R",
+  "Etablissements Francois Salomon Et Fils",
+  "Salomon S.A.",
+  "Societe d'Exploitation des Establissements Macroex",
+  "Compagnie Francaise D'articles De Sport",
+  "Salomon S.A.",
+  "TECNOSKI S.n.c. di Giabelli Maria e Bianchi Bazzi Giuseppe &amp; C.",
+  "Lange International S.A.",
+  "Carlo Valsecchi",
+  "Hoffman Edward C",
+  "Salomon S.A.",
+  "Salomon S.A.",
+  "Simpson Harold N",
+  "Weinstein Mark F",
+  "Hoerner Griffith I",
+  "Icaro Olivieri & C. S.P.A.",
+  "TECNOSKI S.r.l.",
+  "TECNOSKI S.r.l.",
+  "Nifco Inc.",
+  "Fretter Richard B",
+  "Gullickson Daniel J",
+  "Maeda Industries, Ltd.",
+  "Lange International S.A.",
+  "Lange International, Sa",
+  "Tecnoski Di Giabelli Maria Bia",
+  "Wilderness Bicycle, Inc.",
+  "Icaro Olivieri & C. S.P.A.",
+  "Rhode Gear U.S.A.",
+  "Bell Helmets, Inc.",
+  "Turn Engineering, Ltd.",
+  "Graber Products, Inc.",
+  "Sargeant Bruce A",
+  "Constant Guy R",
+  "J.S. Products Ab",
+  "K-Rak Products, Inc.",
+  "Sophus Berendsen Marine A/S",
+  "Hike-A-Bike Incorporated",
+  "Bowman Tracy L",
+  "Sansin Engineering, Inc.",
+  "William Lindsay",
+  "Graber Products, Inc.",
+  "Ronald L. Bowman",
+  "Answer Products, Inc.",
+  "Gaul Richard K",
+  "Industri Ab Thule",
+  "Sheils Dennis",
+  "Reed Delores A",
+  "Softride, Inc.",
+  "Allsop, Inc.",
+  "Allsop, Inc.",
+  "Softride, Inc.",
+  "Blackburn Designs, Inc.",
+  "Graber Products, Inc.",
+  "Ching Bryant Y",
+  "Sophus Berendsen Marine A/S",
+  "Mobley Mark H",
+  "Tecnoski Srl",
+  "Wayne Perry",
+  "Industri Ab Thule",
+  "Da Vault Jimmy C",
+  "Bruce Ruana",
+  "Sokn Erick L",
+  "Omnilock Incorporated",
+  "Giannini George R",
+  "Ovid Randall",
+  "Harry Sharp",
+  "Graber Products, Inc.",
+  "Kalbach Albert L",
+  "Graber Products, Inc.",
+  "Mottez Sa",
+  "Plunkett Hugh V",
+  "Trw Vehicle Safety Systems Ltd.",
+  "Officine Everest S.P.A.",
+  "Graber Products, Inc.",
+  "Chen Chun Hsung",
+  "Lovci Christopher J",
+  "James Spinka",
+  "Reese Products",
+  "Romero Henry F",
+  "Allen Michael D",
+  "Bell Sports Corporation",
+  "Wyers Philip W",
+  "Geisinger George H",
+  "Phillips Harley V",
+  "Cuisinot Charles P",
+  "Douglas Lee",
+  "Dieter 6121 Sensbachtal De Ulrich",
+  "Bard-Wyers Company",
+  "Hollywood Engineering, Inc.",
+  "Industri Ab Thule",
+  "Industri Ab Thule",
+  "Industri Ab Thule",
+  "Speer William W",
+  "Stephens Charles W",
+  "Shores Wade D",
+  "Ruston Bertrand",
+  "Erik Schmidt Autotilbehør Aps",
+  "Fritz Wissler",
+  "Neil Nusbaum",
+  "Erling Peter Justesen",
+  "Graber Products, Inc.",
+  "Industri Ab Thule",
+  "Industri Ab Thule",
+  "Industri Ar Thule",
+  "Allen; Richard A.",
+  "Takigen Manufacturing Co. Ltd.",
+  "Peters Mark R",
+  "Carrol Ball",
+  "Bel-Art Products, Inc.",
+  "Bruce D. Warrington",
+  "Diana Ho",
+  "Industri Ab Thule",
+  "Gebr. Happich Gmbh",
+  "Industri Ab Thule",
+  "Mascotech Accessories, Inc.",
+  "Sport Carriers, Inc.",
+  "Chang; Chin-Shu",
+  "Speer William W",
+  "Nordica S.P.A",
+  "Biondo; Barry",
+  "Burton Snowboards",
+  "Sportworks Northwest, Inc.",
+  "Fourel; Pascal",
+  "Pedrini; Fabio",
+  "Wong; Gene L.",
+  "Despain; Steven S.",
+  "Despain; Steven S.",
+  "Red Rock Industries",
+  "Bolich; Gray",
+  "Lawler; Russ",
+  "Kaloustian; John",
+  "Hagerty; Thomas P.",
+  "Lipp; Dale J.",
+  "Porter; Kenneth R.",
+  "Hirschfeld; Ernest",
+  "Institut Francais Du Petrole",
+  "Graber Products, Inc.",
+  "Graber Products, Inc.",
+  "Phillips; Cal M.",
+  "Vieira; Glenn R.",
+  "Cona; John A.",
+  "Hs Products Ag, Systemtechnik Und Produktmanagement",
+  "Yakima Products",
+  "Carlo Maurizio Pozzi",
+  "Miller; Frank",
+  "Joder; Brian K.",
+  "Aikins; Warren A.",
+  "Talbot; Mark",
+  "Chrysler Corporation",
+  "Hosco Incorporated",
+  "Sport Carriers, Inc.",
+  "Walden Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products",
+  "Montani; John J.",
+  "Glass; Dennis",
+  "Colan; Peter V.",
+  "Sulin; John R.",
+  "Micklish; William H.",
+  "Acar Industries, Inc.",
+  "Down East, Inc.",
+  "Industri Ab Thule",
+  "Draw-Tite Inc.",
+  "Draw-Tite, Inc.",
+  "Industri Ab Thule",
+  "Industri Ab Thule",
+  "The Burton Corporation",
+  "Industri Ab Thule",
+  "Industri Ab Thule",
+  "Shaver; Tori",
+  "Sportworks Northwest, Inc.",
+  "John V. Stewart",
+  "Mayfield; William Rodgers",
+  "Kurtz; Thomas M.",
+  "Miller; Kenneth T",
+  "Charles Philip Buchalter",
+  "Danik Industries Ltd.",
+  "Danik Industries Ltd.",
+  "Morris James C.",
+  "Delta Cycle Corporation",
+  "Industri Ab Thule",
+  "Industri Ab Thule",
+  "Kenneth L. Hehr",
+  "Anthony J. Patti",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Duncan Robins",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Duncan Robins",
+  "Duncan Robins",
+  "Duncan Robins",
+  "Duncan Robins",
+  "Watermark Paddlesports, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Katsouros Mark S.",
+  "Thule Sweden Ab",
+  "Graber Products, Inc.",
+  "Graber Products, Inc.",
+  "R. A. Allen Company, Inc.",
+  "Graber Products, Inc.",
+  "Chen Sam H.",
+  "Saris Cycling Group, Inc.",
+  "Fabio Pedrini",
+  "Fabio Pedrini",
+  "Nusbaum Neil H",
+  "Allsop, Inc.",
+  "Donald Edward Skinner",
+  "David Tsai",
+  "Keitaro Yonezawa",
+  "Saris Cycling Group, Inc.",
+  "Saris Cycling Group, Inc.",
+  "Saris Cycling Group, Inc.",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Anthony Morales",
+  "Chin-Sung Huang",
+  "Settelmayer Joseph J",
+  "Thule Sweden Ab",
+  "Wang Lo P",
+  "Yakima Products, Inc.",
+  "Meyer William H Jr",
+  "Softride, Inc.",
+  "Softride, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Innovation Development Corporation",
+  "Chris Sautter",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Innovation Development Corporation",
+  "Yakima Products, Inc.",
+  "Chris Sautter",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Kuat Innovations, LLC",
+  "Kuat Innovations, Inc.",
+  "Softride, Inc.",
+  "Thule Sweden Ab",
+  "Despres Jean",
+  "Swiss Cargo Industries S.A. Inc.",
+  "Thule Sweden Ab",
+  "Yakima Innovation Development Corporation",
+  "Brink Industries Llc",
+  "Brink Industries Llc",
+  "Kuat Innovations Llc",
+  "Kuat Innovations Llc",
+  "The VOID, LCC",
+  "The R.A. Allen Company, Inc.",
+  "Matthew D. Jones",
+  "Matthew D. Jones",
+  "East Mountain Outfitters Llc",
+  "East Mountain Outfitters Llc",
+  "East Mountain Outfitters Llc",
+  "East Mountain Outfitters Llc",
+  "King Roof Industrial Co., Ltd.",
+  "King Roof Industrial Co., Ltd.",
+  "Rattle Silencer, LLC",
+  "Rattle Silencer, LLC",
+  "Cheh-Kang Liu",
+  "Curt Manufacturing, Llc",
+  "Bombardier Recreational Products Inc.",
+  "Bombardier Recreational Products Inc.",
+  "Nuro, Inc.",
+  "Nuro, Inc.",
+  "Yotta Innovation Co., Ltd.",
+  "Yotta Innovation Co., Ltd.",
+  "East Mountain Outfitters, Llc",
+  "Ningbo Together Trading Co., Ltd.",
+  "Guangzhou issyzone Technology Co., Ltd",
+  "Joseph Oshman",
+  "Joseph Oshman",
+  "GM Global Technology Operations LLC",
+  "GM Global Technology Operations LLC",
+  "ZhongShan ZhaoSheng Metal Products Co., Ltd",
+  "Rivian Ip Holdings, Llc",
+  "F Lli Menabo S R L"
+ ],
+ "assignee_current": [
+  "Yakima Products Inc"
+ ],
+ "application": "US13/874,391",
+ "priority_date": "2012-04-30",
+ "filing_date": "2013-04-30",
+ "publication_date": "2016-06-28",
+ "grant_date": "2016-06-28",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2033-07-31",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A carrier that mounts to a vehicle. In some embodiments, the carrier may include a pair of arms to support a bicycle. Each arm may include one or more securing devices each including a strap to contact a frame region of a bicycle and a pair of buckles to fasten the strap over the frame region. In some embodiments, the carrier may include a mount for a vehicle hitch. The mount may include a pair of user-actuated coupling members, such as a wedge member and a retractable retainer, each configured to attach the mount to the hitch. One of the coupling members (e.g., the retainer) may serve as a backup for the other coupling member to improve safety. In some embodiments, the carrier may include a mast that is releasable for backward pivotal motion away from the vehicle.",
+ "family": [
+  "US20140246467A1",
+  "US9376063B2",
+  "WO2013164693A2",
+  "WO2013164693A3"
+ ],
+ "cites": [
+  {
+   "pn": "US303686A",
+   "title": "Buckle-protector for harness"
+  },
+  {
+   "pn": "US355107A",
+   "title": "Buckle-cover"
+  },
+  {
+   "pn": "US357287A",
+   "title": "Fastening for gloves or shoes"
+  },
+  {
+   "pn": "US376055A",
+   "title": "Buckle or clasp"
+  },
+  {
+   "pn": "US569289A",
+   "title": "Support for bicycles"
+  },
+  {
+   "pn": "US577910A",
+   "title": "Bicycle rest and repair stand"
+  },
+  {
+   "pn": "US580032A",
+   "title": "Bicycle-support"
+  },
+  {
+   "pn": "US688677A",
+   "title": "Harness-buckle and shield."
+  },
+  {
+   "pn": "US1055665A",
+   "title": "Buckle-protector."
+  },
+  {
+   "pn": "US1666568A",
+   "title": "Glare or light shield"
+  },
+  {
+   "pn": "GB478828A",
+   "title": "Improvements in luggage grilles for vehicles"
+  },
+  {
+   "pn": "US2271452A",
+   "title": "Ski harness"
+  },
+  {
+   "pn": "US2492841A",
+   "title": "Pivoted counterbalanced car top carrier"
+  },
+  {
+   "pn": "US2512267A",
+   "title": "Bicycle carrier rack"
+  },
+  {
+   "pn": "CH272137A",
+   "title": "Quick clamping device, e.g. for bicycle wheels."
+  },
+  {
+   "pn": "US2576222A",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "FR1083830A",
+   "title": "Further development of folding racks for cycles, motorcycles, cars and other vehicles"
+  },
+  {
+   "pn": "US2767676A",
+   "title": "Fixture for butt welding flanges"
+  },
+  {
+   "pn": "US2803349A",
+   "title": "Bicycle stand"
+  },
+  {
+   "pn": "US2844856A",
+   "title": "Flexible buckle cover for buckle shoes"
+  },
+  {
+   "pn": "US2889165A",
+   "title": "Car body protectors"
+  },
+  {
+   "pn": "GB856748A",
+   "title": "An improved loading tray for tractors"
+  },
+  {
+   "pn": "US3161973A",
+   "title": "Sign mounting means for a vehicle bumper"
+  },
+  {
+   "pn": "US3184880A",
+   "title": "Line attachment and safety device for fishing tackle"
+  },
+  {
+   "pn": "US3194467A",
+   "title": "Waveguide flanging system"
+  },
+  {
+   "pn": "US3198562A",
+   "title": "Internally expanding locking device for telescoped tubes"
+  },
+  {
+   "pn": "US3222095A",
+   "title": "Lock for telescoping rods"
+  },
+  {
+   "pn": "US3239115A",
+   "title": "Ski rack"
+  },
+  {
+   "pn": "US3258820A",
+   "title": "Pull fastening device for shoes and more particularly for ski shoes"
+  },
+  {
+   "pn": "US3263058A",
+   "title": "Waveguide aligner"
+  },
+  {
+   "pn": "US3292222A",
+   "title": "Reverse tensioning lever device for joining two borders to be united"
+  },
+  {
+   "pn": "US3464608A",
+   "title": "Bumper carriers for bicycle"
+  },
+  {
+   "pn": "US3484908A",
+   "title": "Safety belt cover"
+  },
+  {
+   "pn": "US3662435A",
+   "title": "Ratcheting buckle for ski boots and the like"
+  },
+  {
+   "pn": "US3668791A",
+   "title": "Fastener for ski boots and the like footwear"
+  },
+  {
+   "pn": "US3710999A",
+   "title": "Automobile carrier"
+  },
+  {
+   "pn": "US3765581A",
+   "title": "Bike carrier"
+  },
+  {
+   "pn": "US3828993A",
+   "title": "Bicycle transporting rack"
+  },
+  {
+   "pn": "FR2221329A1",
+   "title": "Bicycle hub manual locking device - uses lever to urge end of sleeve, on shaft through hub, against hub"
+  },
+  {
+   "pn": "US3844517A",
+   "title": "Self levelling structure"
+  },
+  {
+   "pn": "US3848784A",
+   "title": "Bicycles-lading apparatus"
+  },
+  {
+   "pn": "US3855946A",
+   "title": "Adjustable leg structure"
+  },
+  {
+   "pn": "US3872972A",
+   "title": "Bicycle storage device"
+  },
+  {
+   "pn": "US3893568A",
+   "title": "Tool holder"
+  },
+  {
+   "pn": "US3900923A",
+   "title": "Combination strap and buckle"
+  },
+  {
+   "pn": "US3906593A",
+   "title": "Integral cable tie"
+  },
+  {
+   "pn": "US3912139A",
+   "title": "Removable vehicle mounted cycle carrier"
+  },
+  {
+   "pn": "US3922018A",
+   "title": "Separable bearing axle assembly and supported hub of a bicycle wheel or the like"
+  },
+  {
+   "pn": "US3927811A",
+   "title": "Collapsible carrier for bicycles"
+  },
+  {
+   "pn": "US4021888A",
+   "title": "Plastic clamp"
+  },
+  {
+   "pn": "US4028915A",
+   "title": "Lever arm lock for quick release hub assembly"
+  },
+  {
+   "pn": "FR2332155A1",
+   "title": "Bicycle rack for vehicle roof - has tubular steel frame mounted on transverse beams for location with front fork wheel holding lugs"
+  },
+  {
+   "pn": "US4057183A",
+   "title": "Gun rack"
+  },
+  {
+   "pn": "US4057182A",
+   "title": "Motorcycle carriers"
+  },
+  {
+   "pn": "NL7704505A",
+   "title": "CARRIER."
+  },
+  {
+   "pn": "US4080080A",
+   "title": "Adjustable leg assembly"
+  },
+  {
+   "pn": "US4085874A",
+   "title": "Automobile bicycle carrier"
+  },
+  {
+   "pn": "US4112557A",
+   "title": "Devices for fastening ski boots"
+  },
+  {
+   "pn": "US4114409A",
+   "title": "Lock assembly for bicycle wheel quick release mechanism"
+  },
+  {
+   "pn": "US4116341A",
+   "title": "Device for storing bicycles in a building"
+  },
+  {
+   "pn": "USRE29840E",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US4182467A",
+   "title": "Vehicle attached carrier"
+  },
+  {
+   "pn": "US4190377A",
+   "title": "Adjustable column"
+  },
+  {
+   "pn": "US4193171A",
+   "title": "Ski boot tightening buckle"
+  },
+  {
+   "pn": "EP0016738A1",
+   "title": "Fastening or clamping device"
+  },
+  {
+   "pn": "FR2451296A1",
+   "title": "IMPROVEMENTS ON SUPPORTS FOR CYCLES"
+  },
+  {
+   "pn": "US4274569A",
+   "title": "Luggage case and vehicle rack therefor"
+  },
+  {
+   "pn": "US4285485A",
+   "title": "Retractable sonar sensing system"
+  },
+  {
+   "pn": "US4299341A",
+   "title": "Bicycle carrier rack for automobiles"
+  },
+  {
+   "pn": "US4310951A",
+   "title": "Lever-operable fastener for shoes"
+  },
+  {
+   "pn": "US4326320A",
+   "title": "Lever-operable fastener for a shoe"
+  },
+  {
+   "pn": "DE3034750A1",
+   "title": "Vehicle roof rack bicycle carrier - has bicycle front forks clamped to carrier block by quick release clamp"
+  },
+  {
+   "pn": "US4332337A",
+   "title": "Foldable bicycle carrier"
+  },
+  {
+   "pn": "US4345705A",
+   "title": "Automobile attached carrier"
+  },
+  {
+   "pn": "US4386709A",
+   "title": "Bicycle support device"
+  },
+  {
+   "pn": "US4389135A",
+   "title": "Releasable locking device"
+  },
+  {
+   "pn": "US4394948A",
+   "title": "Bicycle carrier for vehicles"
+  },
+  {
+   "pn": "US4400129A",
+   "title": "Wheelchair carrier and loading device"
+  },
+  {
+   "pn": "US4400038A",
+   "title": "Quick-release type hub for bicycles"
+  },
+  {
+   "pn": "US4424636A",
+   "title": "Buckle fastener, notably for sports footwear"
+  },
+  {
+   "pn": "US4433786A",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US4442961A",
+   "title": "Load carrier"
+  },
+  {
+   "pn": "US4453290A",
+   "title": "Lever-operable fastener"
+  },
+  {
+   "pn": "US4456421A",
+   "title": "Lifting apparatus"
+  },
+  {
+   "pn": "US4469257A",
+   "title": "Ski rack device for pickup trucks"
+  },
+  {
+   "pn": "US4473176A",
+   "title": "Chain saw security mounting device"
+  },
+  {
+   "pn": "US4501354A",
+   "title": "Soap saving device"
+  },
+  {
+   "pn": "EP0079318B1",
+   "title": "A luggage carrier for vehicles"
+  },
+  {
+   "pn": "US4547980A",
+   "title": "Sprocket device for the fastening of ski-boots"
+  },
+  {
+   "pn": "US4553292A",
+   "title": "Rapid attachment device for ski boots"
+  },
+  {
+   "pn": "EP0161441A1",
+   "title": "Ratchet pawl device for coupling with a serrated strap of a closure lever, particularly for ski boots"
+  },
+  {
+   "pn": "US4555830A",
+   "title": "Adjustment device for a ski boot"
+  },
+  {
+   "pn": "US4596080A",
+   "title": "Alpine ski boot"
+  },
+  {
+   "pn": "US4614047A",
+   "title": "Ski boot closing and tightening apparatus"
+  },
+  {
+   "pn": "US4619122A",
+   "title": "Threadably engaged locking mechanism"
+  },
+  {
+   "pn": "US4621873A",
+   "title": "Quick release assembly with integral lock"
+  },
+  {
+   "pn": "US4624063A",
+   "title": "Ski boot with serrated clamping strap"
+  },
+  {
+   "pn": "US4629104A",
+   "title": "Bicycle rack designed for attachment to the luggage carrier of a vehicle"
+  },
+  {
+   "pn": "US4646401A",
+   "title": "Device for tightening a flexible connecting element"
+  },
+  {
+   "pn": "EP0220784A1",
+   "title": "Ratchet fastener structure for the toothed strap of a closure lever, particularly for ski boots"
+  },
+  {
+   "pn": "US4670946A",
+   "title": "Binding device with articulated components, particularly for use with sport implements"
+  },
+  {
+   "pn": "US4675954A",
+   "title": "Cover for control mechanism"
+  },
+  {
+   "pn": "US4683620A",
+   "title": "Safety closure device particularly for ski boots"
+  },
+  {
+   "pn": "US4700845A",
+   "title": "Bicycle storage system"
+  },
+  {
+   "pn": "US4702401A",
+   "title": "Bicycle support device"
+  },
+  {
+   "pn": "IT1189908B",
+   "title": "CLAMPING DEVICE FOR SKI BOOTS OR SIMILAR THROUGH FREE SPRING WHEEL"
+  },
+  {
+   "pn": "US4724692A",
+   "title": "Locking quick release mechanism with force indicating nut"
+  },
+  {
+   "pn": "US4726499A",
+   "title": "Collapsible load and lift carrier attachment for vehicles"
+  },
+  {
+   "pn": "US4727630A",
+   "title": "Plastic buckle"
+  },
+  {
+   "pn": "US4759137A",
+   "title": "Ski boot"
+  },
+  {
+   "pn": "US4761898A",
+   "title": "Footwear fastener and ski boot equipped therewith"
+  },
+  {
+   "pn": "US4761859A",
+   "title": "Ski boot adjustment device"
+  },
+  {
+   "pn": "US4763957A",
+   "title": "Bicycle hub constructions and lubrication thereof"
+  },
+  {
+   "pn": "US4770011A",
+   "title": "Assembly for releasably locking a bicycle wheel to the frame"
+  },
+  {
+   "pn": "US4789206A",
+   "title": "Quick-release type clamping assembly for bicycle hub"
+  },
+  {
+   "pn": "US4796337A",
+   "title": "Device for closing a boot"
+  },
+  {
+   "pn": "US4804120A",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US4830250A",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US4842148A",
+   "title": "Quick release bicycle rack"
+  },
+  {
+   "pn": "US4856686A",
+   "title": "Cargo carrier"
+  },
+  {
+   "pn": "US4875608A",
+   "title": "Vehicle mounted foldable bicycle carrier"
+  },
+  {
+   "pn": "US4887754A",
+   "title": "Portable apparatus for retaining a bicycle"
+  },
+  {
+   "pn": "GB2220344A",
+   "title": "Seat belt strap cover"
+  },
+  {
+   "pn": "US4912817A",
+   "title": "Gripping device for an elongated flexible member"
+  },
+  {
+   "pn": "US4934572A",
+   "title": "Lockable clamping apparatus"
+  },
+  {
+   "pn": "US4938475A",
+   "title": "Bicycle racing training apparatus"
+  },
+  {
+   "pn": "US4939824A",
+   "title": "Vehicle safety belt buckle cover"
+  },
+  {
+   "pn": "US4951487A",
+   "title": "Bicycle wheel locking means"
+  },
+  {
+   "pn": "US4964287A",
+   "title": "Quick-release bicycle axle assembly"
+  },
+  {
+   "pn": "US5003711A",
+   "title": "Alpine ski boot"
+  },
+  {
+   "pn": "US5003672A",
+   "title": "Shock cord and cover assembly"
+  },
+  {
+   "pn": "US5005390A",
+   "title": "Lock for quick release mechanism on bicycle wheels, seats and car racks"
+  },
+  {
+   "pn": "US5007568A",
+   "title": "Truck sidewall mounted chain saw carrier"
+  },
+  {
+   "pn": "US5007260A",
+   "title": "Bicycle locking system"
+  },
+  {
+   "pn": "US5014890A",
+   "title": "Bicycle rack for use in pickup trucks"
+  },
+  {
+   "pn": "US5020708A",
+   "title": "Outboard motor stand apparatus"
+  },
+  {
+   "pn": "US5022672A",
+   "title": "Theftproof quick-release type clamping assembly for mounting bicycle part"
+  },
+  {
+   "pn": "US5027628A",
+   "title": "Lockable quick-release mechanism"
+  },
+  {
+   "pn": "US5037019A",
+   "title": "Bicycle carrier and anti-theft locking device"
+  },
+  {
+   "pn": "US5042705A",
+   "title": "Arrangement for a vehicle-mounted load-carrier for a cycle"
+  },
+  {
+   "pn": "US5052605A",
+   "title": "Attachment arrangement for a cycle"
+  },
+  {
+   "pn": "US5056700A",
+   "title": "Automobile mountable bicycle carrier"
+  },
+  {
+   "pn": "US5056699A",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US5065921A",
+   "title": "Bicycle rack for mounting on a van"
+  },
+  {
+   "pn": "US5083350A",
+   "title": "Rope gripping device"
+  },
+  {
+   "pn": "US5092504A",
+   "title": "Bicycle rack for pick-up truck"
+  },
+  {
+   "pn": "US5094373A",
+   "title": "Sports equipment rack for vehicle"
+  },
+  {
+   "pn": "US5098162A",
+   "title": "Seat belt buckle anchor cover"
+  },
+  {
+   "pn": "US5108018A",
+   "title": "Detachable carriers for motor vehicles"
+  },
+  {
+   "pn": "FR2668435A1",
+   "title": "Car cycle rack intended to be fixed to the rear of a vehicle in order to transport a bicycle"
+  },
+  {
+   "pn": "US5118125A",
+   "title": "Retainer device for quick-release hub"
+  },
+  {
+   "pn": "US5118020A",
+   "title": "Sleeve and hold down for bike rack support arms"
+  },
+  {
+   "pn": "US5127564A",
+   "title": "Bicycle holder for pickup truck"
+  },
+  {
+   "pn": "US5135145A",
+   "title": "Mountain bike rack"
+  },
+  {
+   "pn": "US5135330A",
+   "title": "Quick release clamping device"
+  },
+  {
+   "pn": "US5165762A",
+   "title": "Bicycle wheel quick-release apparatus"
+  },
+  {
+   "pn": "US5169044A",
+   "title": "Holder device"
+  },
+  {
+   "pn": "US5169042A",
+   "title": "Bicycle carrying rack"
+  },
+  {
+   "pn": "US5172454A",
+   "title": "Securing device, particularly for footwear"
+  },
+  {
+   "pn": "US5181822A",
+   "title": "Articulated support rack for vehicles"
+  },
+  {
+   "pn": "US5190195A",
+   "title": "Hitch mounted bicycle rack"
+  },
+  {
+   "pn": "US5193254A",
+   "title": "Versatile self-clinching disposable restraints and bundling straps"
+  },
+  {
+   "pn": "US5195670A",
+   "title": "Bicycle rack with adjustable pin locking"
+  },
+  {
+   "pn": "IT1236808B",
+   "title": "Ratchet gear device for locking toothed belts, particularly for retaining straps of safety helmets"
+  },
+  {
+   "pn": "US5201911A",
+   "title": "Mount for bicycle rack"
+  },
+  {
+   "pn": "DE4208064A1",
+   "title": "Mounting for transporting bicycles inside motor vehicles - has unfolding supports to take front forks and bottom-bracket spindle and may have quick-release mechanism for front forks"
+  },
+  {
+   "pn": "US5211323A",
+   "title": "Bicycle carrier adapted to be mounted on the back of a vehicle"
+  },
+  {
+   "pn": "US5215232A",
+   "title": "Tire mounted article carrier assembly"
+  },
+  {
+   "pn": "US5226341A",
+   "title": "Handlebar kit using bicycle U-lock"
+  },
+  {
+   "pn": "US5232134A",
+   "title": "Bike carrying system"
+  },
+  {
+   "pn": "US5232133A",
+   "title": "Apparatus for carrying articles and portable table attachable to a trailer-hitch ball"
+  },
+  {
+   "pn": "US5244133A",
+   "title": "Wobble-free trailer hitch mounting for bicycle carrier"
+  },
+  {
+   "pn": "US5259542A",
+   "title": "Anti-sway device for a bicycle carrier"
+  },
+  {
+   "pn": "US5265897A",
+   "title": "Skewer for automobile bicycle racks"
+  },
+  {
+   "pn": "US5275319A",
+   "title": "Bicycle rack wind deflector"
+  },
+  {
+   "pn": "DE4225110A1",
+   "title": "Bicycle support frame for rear of motor vehicle - has height adjustable arms connected to vehicle by belts with cramps"
+  },
+  {
+   "pn": "WO1994002338A1",
+   "title": "Carrier frame for being suspended on a cycle or ski rack"
+  },
+  {
+   "pn": "US5288001A",
+   "title": "Oxygen tank holder for use with wheelchairs"
+  },
+  {
+   "pn": "US5291763A",
+   "title": "Universal lock for quick release mechanism"
+  },
+  {
+   "pn": "US5299773A",
+   "title": "Mounting assembly for a pole"
+  },
+  {
+   "pn": "US5303857A",
+   "title": "Swing-down bicycle carrier for vehicles"
+  },
+  {
+   "pn": "US5305936A",
+   "title": "Combination bicycle/ski carrier for automobiles"
+  },
+  {
+   "pn": "USD346995S",
+   "title": "Bicycle carrier for vehicles"
+  },
+  {
+   "pn": "US5316192A",
+   "title": "Apparatus for pairwise transport of elongate objects"
+  },
+  {
+   "pn": "US5330312A",
+   "title": "Ski rack attachment for a vehicle-mounted rack"
+  },
+  {
+   "pn": "US5330084A",
+   "title": "Bicycle rack apparatus"
+  },
+  {
+   "pn": "US5333888A",
+   "title": "Trailer hitch wedge"
+  },
+  {
+   "pn": "US5344175A",
+   "title": "Receiver hitch mechanism for eliminating movement in trailer hitch receivers"
+  },
+  {
+   "pn": "US5357690A",
+   "title": "Centrally fastened shoe buckle"
+  },
+  {
+   "pn": "US5362173A",
+   "title": "Lockable quick release mechanism"
+  },
+  {
+   "pn": "US5363996A",
+   "title": "Bicycle carrier adapted to be mounted on the back of a vehicle"
+  },
+  {
+   "pn": "US5373978A",
+   "title": "Carrier for sporting goods"
+  },
+  {
+   "pn": "US5377885A",
+   "title": "Detachable lever action article carrier"
+  },
+  {
+   "pn": "US5416952A",
+   "title": "Ratchet-type buckle"
+  },
+  {
+   "pn": "US5423566A",
+   "title": "Adjustable trailer hitch"
+  },
+  {
+   "pn": "US5427286A",
+   "title": "Bicycle rack for a pickup truck"
+  },
+  {
+   "pn": "US5426826A",
+   "title": "Ratchet buckle assembly"
+  },
+  {
+   "pn": "US5435475A",
+   "title": "Ride-ready bike carrier system"
+  },
+  {
+   "pn": "US5443189A",
+   "title": "Article mounting assembly for a vehicle mounted carrier"
+  },
+  {
+   "pn": "US5448805A",
+   "title": "Vehicle rack strap combined sleeve hook"
+  },
+  {
+   "pn": "US5476202A",
+   "title": "Automobile mounted multiple bike and ski racks"
+  },
+  {
+   "pn": "US5476200A",
+   "title": "Pick-up truck bicycle rack"
+  },
+  {
+   "pn": "US5479836A",
+   "title": "Quick release having an anti-theft device"
+  },
+  {
+   "pn": "US5492258A",
+   "title": "Cross support for roof loads on a motor vehicle provided with roof railings"
+  },
+  {
+   "pn": "US5495970A",
+   "title": "Device for carrying articles, particularly bicycles, on the rear portion of a motor-vehicle"
+  },
+  {
+   "pn": "US5516020A",
+   "title": "Truck mount bicycle rack"
+  },
+  {
+   "pn": "US5526971A",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US5526555A",
+   "title": "Fastening device, particularly for sports shoes"
+  },
+  {
+   "pn": "US5527146A",
+   "title": "Vehicle-mounted articulated support rack"
+  },
+  {
+   "pn": "US5529231A",
+   "title": "Adjustable car carrier"
+  },
+  {
+   "pn": "US5560666A",
+   "title": "Removable rack system"
+  },
+  {
+   "pn": "US5560498A",
+   "title": "Rack for storing and transporting bicycles"
+  },
+  {
+   "pn": "US5570825A",
+   "title": "Rear mount bicycle carrier rack for motor vehicles"
+  },
+  {
+   "pn": "US5573165A",
+   "title": "Multi-functional bracket for carrier rack"
+  },
+  {
+   "pn": "US5579972A",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US5582044A",
+   "title": "Adjustable surfboard clamp and method"
+  },
+  {
+   "pn": "US5593076A",
+   "title": "Car carrier rack and car mount"
+  },
+  {
+   "pn": "US5598960A",
+   "title": "Folding carrier and securing system therefor"
+  },
+  {
+   "pn": "US5598959A",
+   "title": "Article-carrying rack with lockable mount"
+  },
+  {
+   "pn": "US5607064A",
+   "title": "Cycle fixing device for use on a cycle rack and cycle rack incorporating this device"
+  },
+  {
+   "pn": "USD378289S",
+   "title": "Rear mounted bike carrier"
+  },
+  {
+   "pn": "US5611472A",
+   "title": "Bicycle rack for pick-up trucks"
+  },
+  {
+   "pn": "US5624063A",
+   "title": "Ride-ready bicycle carrier"
+  },
+  {
+   "pn": "US5645202A",
+   "title": "Collapsible carrier"
+  },
+  {
+   "pn": "US5658119A",
+   "title": "Vehicle-mounted bicycle support rack"
+  },
+  {
+   "pn": "US5664717A",
+   "title": "Pivoting sports equipment carrier"
+  },
+  {
+   "pn": "US5685686A",
+   "title": "Article-carrying rack and mount for mounting the same"
+  },
+  {
+   "pn": "US5690260A",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US5690259A",
+   "title": "Modular bicycle rack system"
+  },
+  {
+   "pn": "US5692659A",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US5699684A",
+   "title": "Bicycle security mount"
+  },
+  {
+   "pn": "US5699945A",
+   "title": "Side rail mounted bicycle rack for pickup trucks"
+  },
+  {
+   "pn": "US5709521A",
+   "title": "Lift assist bicycle carrier for car rooftop"
+  },
+  {
+   "pn": "US5730345A",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US5738258A",
+   "title": "Multi-sport roof rack system"
+  },
+  {
+   "pn": "US5745959A",
+   "title": "Ratchet-type buckle"
+  },
+  {
+   "pn": "US5749694A",
+   "title": "Rear lift gate-mounted bicycle mount for passenger van"
+  },
+  {
+   "pn": "US5752298A",
+   "title": "Earcup tension adjustment strap assembly"
+  },
+  {
+   "pn": "US5775560A",
+   "title": "Multi-functional, hitch mounted carrying apparatus"
+  },
+  {
+   "pn": "US5775555A",
+   "title": "Single arm holder and bracket for bicycle rack"
+  },
+  {
+   "pn": "US5779119A",
+   "title": "Removable wheel holder for bicycle"
+  },
+  {
+   "pn": "US5779116A",
+   "title": "Apparatus for securing a load to a motor vehicle"
+  },
+  {
+   "pn": "US5794828A",
+   "title": "Racking system for transporting a bicycle"
+  },
+  {
+   "pn": "US5820002A",
+   "title": "Lockable bicycle rack"
+  },
+  {
+   "pn": "US5833074A",
+   "title": "Fast-loading, protective bicycle rack"
+  },
+  {
+   "pn": "USD401195S",
+   "title": "Rack hitch mount"
+  },
+  {
+   "pn": "US5875947A",
+   "title": "Centralized handled bicycle fork anchor"
+  },
+  {
+   "pn": "US5931362A",
+   "title": "Depressible securement assembly for a load carrier"
+  },
+  {
+   "pn": "US5950891A",
+   "title": "Hitch mountable bicycle carrier"
+  },
+  {
+   "pn": "US5988402A",
+   "title": "Stand for motorcycles"
+  },
+  {
+   "pn": "US5992720A",
+   "title": "Automotive ski rack"
+  },
+  {
+   "pn": "US5996957A",
+   "title": "Rotational beverage holder"
+  },
+  {
+   "pn": "US5996870A",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US6023821A",
+   "title": "Safety device in a clamping strap with clamp"
+  },
+  {
+   "pn": "US6053336A",
+   "title": "Wheel retention device with externally rotatable multi-faceted retention ring"
+  },
+  {
+   "pn": "EP0755826B1",
+   "title": "Lowerable bicycle rack particularly for motor vehicles, recreational vehicles, vans and the like"
+  },
+  {
+   "pn": "US6167735B1",
+   "title": "Bicycle carrier fastening bracket"
+  },
+  {
+   "pn": "US6202458B1",
+   "title": "Lockable quick release apparatus"
+  },
+  {
+   "pn": "WO2001038141A1",
+   "title": "Rack assembly for a vehicle"
+  },
+  {
+   "pn": "US6260931B1",
+   "title": "Safe quick-release bicycle axle fastener"
+  },
+  {
+   "pn": "US6284210B1",
+   "title": "Combustion catalyst and combustion process using such a catalyst"
+  },
+  {
+   "pn": "US6283349B1",
+   "title": "Self-locking bicycle carrier"
+  },
+  {
+   "pn": "US6283310B1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US6286738B1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US6321962B1",
+   "title": "Self-locking bicycle carrier"
+  },
+  {
+   "pn": "US6334561B1",
+   "title": "Vehicle load carrier and clamping mechanism"
+  },
+  {
+   "pn": "US20020003156A1",
+   "title": "Self-locking bicycle carrier"
+  },
+  {
+   "pn": "US20020026816A1",
+   "title": "Lockable quick release connection mechanism"
+  },
+  {
+   "pn": "US6386407B1",
+   "title": "Bicycle carrier with selectively positionable anti-sway cradles"
+  },
+  {
+   "pn": "US6401999B1",
+   "title": "Hitch mounted carrier assembly"
+  },
+  {
+   "pn": "US6409065B1",
+   "title": "Latching hitch mount carrier"
+  },
+  {
+   "pn": "US6425509B1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US6431423B1",
+   "title": "Assembly for carrying a bicycle on a vehicle"
+  },
+  {
+   "pn": "US6516986B1",
+   "title": "Support system for a vehicle-mounted equipment carrier"
+  },
+  {
+   "pn": "US6526789B1",
+   "title": "Lockable anti-wobble hitch pin"
+  },
+  {
+   "pn": "US6598897B1",
+   "title": "Apparatus for attaching a towing device to a vehicle"
+  },
+  {
+   "pn": "US6616023B1",
+   "title": "Anti-sway stabilizing support for an equipment carrier"
+  },
+  {
+   "pn": "US6644525B1",
+   "title": "Hitch rack"
+  },
+  {
+   "pn": "US20040029645A1",
+   "title": "Lip edge grip tape and method of making a gripping surface"
+  },
+  {
+   "pn": "US6745926B2",
+   "title": "Securement arrangement for a hitch-mount carrier"
+  },
+  {
+   "pn": "US6758380B1",
+   "title": "Locking fork mount for a bicycle carrier"
+  },
+  {
+   "pn": "US20050061842A1",
+   "title": "Vehicle-carried rack for bicycles"
+  },
+  {
+   "pn": "US6918520B2",
+   "title": "Spare tire holder"
+  },
+  {
+   "pn": "US6929163B1",
+   "title": "Universal mounting bracket for a vehicle-mounted equipment carrier"
+  },
+  {
+   "pn": "US6974147B1",
+   "title": "Internal tightening system for preventing relative movement between a pair of interconnected members"
+  },
+  {
+   "pn": "US6988645B1",
+   "title": "Bicycle rack anti-sway stabilizer"
+  },
+  {
+   "pn": "US7004491B1",
+   "title": "Wedge tightening devices for hitch assemblies"
+  },
+  {
+   "pn": "US20060091173A1",
+   "title": "Stabilizing member for a bicycle carrier"
+  },
+  {
+   "pn": "US7055725B1",
+   "title": "Quick conversion connection system for a component of a vehicle-mounted equipment carrier"
+  },
+  {
+   "pn": "US20060131354A1",
+   "title": "Bike carrying rack for wheeled vehicle"
+  },
+  {
+   "pn": "US20060138186A1",
+   "title": "Vehicle-mounted equipment carrier"
+  },
+  {
+   "pn": "US20060237504A1",
+   "title": "Hitch ski carrier"
+  },
+  {
+   "pn": "US20060273504A1",
+   "title": "Clamping device"
+  },
+  {
+   "pn": "US20060273125A1",
+   "title": "Rotatable hitch mountable load carrier"
+  },
+  {
+   "pn": "US20060292915A1",
+   "title": "Latch for a hitch mountable load carrier"
+  },
+  {
+   "pn": "US20070057001A1",
+   "title": "Article support rack"
+  },
+  {
+   "pn": "US7213731B1",
+   "title": "Hold-down for a vehicle-mounted equipment carrier"
+  },
+  {
+   "pn": "US20070108245A1",
+   "title": "Device for up and down tilting of a load carrier attached at a vehicle"
+  },
+  {
+   "pn": "US20070196632A1",
+   "title": "Antifriction coatings, methods of producing such coatings and articles including such coatings"
+  },
+  {
+   "pn": "US20070235487A1",
+   "title": "Anti-sway arrangement for cargo on a load carrier"
+  },
+  {
+   "pn": "US20070246496A1",
+   "title": "Bicycle rack for a vehicle bed"
+  },
+  {
+   "pn": "US20080093404A1",
+   "title": "Vehicle mounted bicycle rack"
+  },
+  {
+   "pn": "US20080099522A1",
+   "title": "Hitch mounted carrier"
+  },
+  {
+   "pn": "US7404504B2",
+   "title": "Adjustable rear-mounted cargo carriers"
+  },
+  {
+   "pn": "US20090120986A1",
+   "title": "Pivoting hitch-mountable bicycle carrier"
+  },
+  {
+   "pn": "USD602420S1",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US20110057008A1",
+   "title": "Spring assist system for vehicle-mounted racks"
+  },
+  {
+   "pn": "US20110089669A1",
+   "title": "Trailer-hitch system and method"
+  },
+  {
+   "pn": "US7975888B2",
+   "title": "Rear-mounted bicycle carrier with stabilizing structures"
+  },
+  {
+   "pn": "US8025196B2",
+   "title": "Anti-sway apparatus for a rack arrangement"
+  },
+  {
+   "pn": "US8113398B2",
+   "title": "Hitch mounted bicycle racks for vehicles"
+  },
+  {
+   "pn": "US8136709B2",
+   "title": "Article carriers"
+  },
+  {
+   "pn": "US8141760B2",
+   "title": "Hitch-mounted carrier"
+  },
+  {
+   "pn": "US8220681B2",
+   "title": "Anti-sway bicycle mount"
+  },
+  {
+   "pn": "US20130181022A1",
+   "title": "Flexible strap for a securement mechanism"
+  },
+  {
+   "pn": "WO2013164693A2",
+   "title": "Vehicle carrier system"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20160090266A1",
+   "title": "Hitch attachment"
+  },
+  {
+   "pn": "USD821473S1",
+   "title": "Suiting station"
+  },
+  {
+   "pn": "US10324486B1",
+   "title": "Hitch insert coupling and release mechanism"
+  },
+  {
+   "pn": "US10793079B1",
+   "title": "Assembling structure for vehicle carrying device"
+  },
+  {
+   "pn": "US10988088B1",
+   "title": "Vehicle bike rack with front wheel clamp"
+  },
+  {
+   "pn": "US20210229767A1",
+   "title": "A bike rack trailer for transporting bicycles or other cargo"
+  },
+  {
+   "pn": "US20210316581A1",
+   "title": "Apparatus and method for reducing hitch rattle"
+  },
+  {
+   "pn": "US11208052B2",
+   "title": "Assembling structure for vehicle carrying device"
+  },
+  {
+   "pn": "US20220227303A1",
+   "title": "Cargo racks with a tilting mechanism"
+  },
+  {
+   "pn": "US20220266762A1",
+   "title": "Underslung Bike Rack For Hitch"
+  },
+  {
+   "pn": "US11427045B2",
+   "title": "Receiver hitch clamp device"
+  },
+  {
+   "pn": "US20220274534A1",
+   "title": "Accessory rack assembly and accessory rack kit"
+  },
+  {
+   "pn": "US11479182B1",
+   "title": "Bicycle rack support device"
+  },
+  {
+   "pn": "US20220396195A1",
+   "title": "Method and apparatus for securing a vehicle"
+  },
+  {
+   "pn": "US11554724B2",
+   "title": "Bicycle rack with C-hoops"
+  },
+  {
+   "pn": "US20230038546A1",
+   "title": "Carrying rack connecting device"
+  },
+  {
+   "pn": "US20230331051A1",
+   "title": "Automatic hitch system"
+  },
+  {
+   "pn": "US11858575B2",
+   "title": "Wall mount bike rack"
+  },
+  {
+   "pn": "US11897434B2",
+   "title": "Vehicle-mounted bicycle stand"
+  },
+  {
+   "pn": "US20250083482A1",
+   "title": "Vehicle-mounted expansion bracket"
+  },
+  {
+   "pn": "US12384302B2",
+   "title": "Bicycle carrier with damper"
+  },
+  {
+   "pn": "US20250256657A1",
+   "title": "Quick latch mechanism"
+  },
+  {
+   "pn": "IT202400015784A1",
+   "title": "ATTACHMENT DEVICE FOR BICYCLE RACK"
+  }
+ ],
+ "events": [
+  {
+   "date": "2013-04-30",
+   "type": "filed",
+   "title": "Application filed by Yakima Products Inc"
+  },
+  {
+   "date": "2013-04-30",
+   "type": "priority",
+   "title": "Priority to US13/874,391"
+  },
+  {
+   "date": "2014-09-04",
+   "type": "publication",
+   "title": "Publication of US20140246467A1"
+  },
+  {
+   "date": "2016-06-28",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2016-06-28",
+   "type": "publication",
+   "title": "Publication of US9376063B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  },
+  {
+   "date": "2033-07-31",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}
