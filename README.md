@@ -6,7 +6,7 @@
 
 🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
 
-- **What it is:** An interactive timeline of mountain bike intellectual property: 958 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
+- **What it is:** An interactive timeline of mountain bike intellectual property: 959 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
 - **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are still in force.
 - **Languages:** English and French, switchable in the header.
 
@@ -37,10 +37,10 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 
 | | |
 |---|---|
-| **Total entries** | 958 |
+| **Total entries** | 959 |
 | **Year range** | 1869 – 2026 |
 | **Active patents** | 385 |
-| **Expired patents** | 501 |
+| **Expired patents** | 502 |
 | **Pending applications** | 40 |
 | **Confirmed no patent** | 12 |
 | **Litigated entries** | 31 |
@@ -48,7 +48,7 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 | **Brands** | 263 |
 | **Named inventors** | 79 |
 | **Non-US jurisdictions** | 15 (AU, BE, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 884 |
+| **Verified entries** | 885 |
 | **Medium confidence** | 40 |
 | **Draft / in progress** | 34 |
 
@@ -1249,3 +1249,4 @@ Facts, figures and quotations taken from third-party studies and sources remain 
 - 2026-12-18: 2Stage Bikes twin-shock card (US 7,395,892): the existing Alonzo card now names David Evans as assignee (USPTO assignment recorded 2007-04-30) and links the patent to 2Stage Bikes (Elite 9, Zed8, Am8); title made brand-first, family numbers and citing count refreshed. Tier v (verified on Google Patents). The link to 2Stage's bikes rests on press descriptions (BikeRadar 2008), not a patent mark on the bikes.
 - 2026-12-18: Earles front fork for motorcycles, GB 693,646 (filed 1951-01-25 by Ernest R. G. Earles, published 1953-07-01, expired). Tier v (bibliographic record on Google Patents; no drawing yet, the Google Patents page has no image or PDF link). GB 744,538, which Jon's lead named as an Earles follow-up, is Armstrong Patents Co. (W. Armstrong, filed 1953-03-17), so it is not on this card.
 - 2026-12-18: Eight bike-carrying cards (category Transport) in two thin areas: roof racks (Glass and Ferrari US 5,709,521, Thule US 6,460,743, Ireland US 5,624,063, Hudson US 5,435,475, Mottino US 5,284,282 + EP 0,563,463 B1, Brusselback US 10,040,402) and e-bike carriers (Oshman US 12,024,132, Dunham US 12,275,376). Tier v. Set aside: Hubco extendable roof rack US 9,409,527 (large CIP/PCT family, expiry conflict between Google 2029 and the Atlas rule 2035); tricycle carrier US 11,745,636 (not a bike). Gap: Brusselback lapsed for fees but shows an anticipated 2037 date; Oshman and Dunham show Google's anticipated expiry with no PTA listed.
+- 2026-12-18: Armstrong Patents Co. motorcycle fork suspension unit, GB 744,538 (filed 1953-03-17, published 1956-02-08, expired). Tier v (bibliographic record on Google Patents; no drawing yet, the page has no image or PDF link). Added at Jon's request after a lead had named it as an Earles follow-up.
