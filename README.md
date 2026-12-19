@@ -6,7 +6,7 @@
 
 🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
 
-- **What it is:** An interactive timeline of mountain bike intellectual property: 949 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
+- **What it is:** An interactive timeline of mountain bike intellectual property: 950 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
 - **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are still in force.
 - **Languages:** English and French, switchable in the header.
 
@@ -37,18 +37,18 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 
 | | |
 |---|---|
-| **Total entries** | 949 |
+| **Total entries** | 950 |
 | **Year range** | 1869 – 2026 |
 | **Active patents** | 383 |
-| **Expired patents** | 494 |
+| **Expired patents** | 495 |
 | **Pending applications** | 40 |
 | **Confirmed no patent** | 12 |
 | **Litigated entries** | 31 |
 | **Patent Fights (named rivalries)** | 9 |
-| **Brands** | 262 |
+| **Brands** | 263 |
 | **Named inventors** | 79 |
 | **Non-US jurisdictions** | 15 (AU, BE, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 875 |
+| **Verified entries** | 876 |
 | **Medium confidence** | 40 |
 | **Draft / in progress** | 34 |
 
@@ -1246,3 +1246,5 @@ Facts, figures and quotations taken from third-party studies and sources remain 
 - 2026-12-18: Nine cards (category Transport) opening three new areas: in-vehicle and van mounts (JAC Products US 6,382,480 + EP 1,095,818 B1, Ackerman and Ozark US 5,749,694, Mobley US 5,065,921, Bizcarguenaga US 10,562,434), pickup-bed carriers (Aon Invent US 11,643,022, Ford US 10,513,227) and child bike trailers (O'Connor US 5,067,738, Kurdziel US 5,261,683, Christensen US 5,054,800). Tier v (Google Patents record and the patent drawings). Set aside: truck-bed extenders Hardin US 6,070,926 and Sheldon US 7,243,966 (general cargo, not bike-specific), Johnson Controls US 6,527,154 (generic accessory floor mount). No e-bike-specific or roof-rack candidates were found among Atlas citations. Gap: Aon Invent and Bizcarguenaga show Google's anticipated expiry with no term adjustment listed.
 - 2026-12-18: Laurence Smith's In-Series front suspension (telescopic fork on a four-bar link with its own shock; Pinkbike interview, Dec 1, 2025). No patent or application located, tier m (story from the Pinkbike interview, no number). Card image is Jon's Nano Banana illustration, labelled as not a patent drawing.
 - 2026-12-18: Rocksled single-sided leading-link fork (Ashley Kalym, UK; MBR Feb 2020, Pinkbike Feb 2023). No patent or application located (Google Patents, inventor Kalym), tier m (story from the two articles, no number). Card image is Jon's AI illustration, labelled as not a patent drawing.
+- 2026-12-18: 2Stage Bikes twin-shock card (US 7,395,892): the existing Alonzo card now names David Evans as assignee (USPTO assignment recorded 2007-04-30) and links the patent to 2Stage Bikes (Elite 9, Zed8, Am8); title made brand-first, family numbers and citing count refreshed. Tier v (verified on Google Patents). The link to 2Stage's bikes rests on press descriptions (BikeRadar 2008), not a patent mark on the bikes.
+- 2026-12-18: Earles front fork for motorcycles, GB 693,646 (filed 1951-01-25 by Ernest R. G. Earles, published 1953-07-01, expired). Tier v (bibliographic record on Google Patents; no drawing yet, the Google Patents page has no image or PDF link). GB 744,538, which Jon's lead named as an Earles follow-up, is Armstrong Patents Co. (W. Armstrong, filed 1953-03-17), so it is not on this card.
