@@ -1404,6 +1404,15 @@ html[data-cmgrid=on] .cm-stage[data-view=blueprint]{background:linear-gradient(r
   .cm-nlist{max-height:260px}
   .cm-tables{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 }
+/* Wide screens: the map and its details panel break out of main's 880px text
+   column (the intro, controls and tables stay in it, so line lengths stay
+   readable). --cm-wide is the target width: 1240px at most, otherwise the
+   viewport less 48px so a gutter always remains. The margin is half the
+   difference between the column (100%) and that width, so it stays centred and
+   needs no 100vw-based offset. Inside an iframe, vw is the frame's width. */
+@media (min-width:1000px){
+  .cm-main{--cm-wide:min(1240px,calc(100vw - 48px));margin-inline:calc((100% - var(--cm-wide))/2)}
+}
 .pmr-license{box-sizing:border-box;clear:both;width:100%;margin:24px 0 0;padding:10px 16px 14px;border-top:1px solid rgba(128,128,128,.35);background:transparent;color:inherit;font-family:inherit;font-size:12px;line-height:20px;text-align:center;letter-spacing:normal;text-transform:none}
 .pmr-license p{margin:0 auto;padding:0;max-width:none;font:inherit;color:inherit}
 .pmr-license a{position:relative;display:inline;color:inherit;text-decoration:underline}
