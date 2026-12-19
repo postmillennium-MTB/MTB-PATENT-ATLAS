@@ -4972,8 +4972,42 @@ function thumbHTML(d){
    card is moved in front of the first card on its row; a comment node marks
    its old place (cardHome) so closing puts it back. Every other view just
    toggles. A re-render rebuilds the list and drops the markers with it. */
+/* Card bodies are built on first open (cardHTML's "lazy" part). These two
+   find a card's entry from its element and wire the buttons inside a body;
+   render() used to wire them for every card at once. */
+let CARD_BY_REF=null;
+function cardByRef(ref){
+  if(!CARD_BY_REF){ CARD_BY_REF=new Map(); D.concat(NB).forEach(d=>CARD_BY_REF.set(cardRef(d),d)); }
+  return CARD_BY_REF.get(ref);
+}
+function wireCardBody(scope){
+  scope.querySelectorAll(".cn-prev").forEach(b=>{ b.onclick=()=>stepCard(b.closest(".card"),-1); });
+  scope.querySelectorAll(".cn-next").forEach(b=>{ b.onclick=()=>stepCard(b.closest(".card"),1); });
+  scope.querySelectorAll(".tour-back").forEach(b=>{ b.onclick=e=>{ e.stopPropagation(); backToTheme(); }; });
+  scope.querySelectorAll(".lk-fig details").forEach(det=>{
+    det.addEventListener("toggle",()=>{
+      if(!det.open) return;
+      const m=LINKAGE_MODELS.find(x=>x.card===det.parentNode.dataset.lk);
+      if(m) mountLinkage(det.querySelector(".lk-host"),m);
+    });
+  });
+  scope.querySelectorAll(".co-link").forEach(b=>{ b.onclick=(e)=>{ e.stopPropagation(); openColorado(); }; });
+  scope.querySelectorAll(".wg-link").forEach(b=>{ b.onclick=(e)=>{ e.stopPropagation(); openWeagle(); }; });
+  scope.querySelectorAll(".cm-see").forEach(b=>{ b.onclick=e=>{ e.stopPropagation(); openConstellation(b.dataset.cmSee); }; });
+}
+/* Fills a lazy card body the first time it is needed. Safe to call again. */
+function ensureCardBody(card){
+  const body=card && card.querySelector(".cbody[data-lazy]");
+  if(!body) return;
+  const d=cardByRef(card.id.slice(2));
+  if(!d) return;
+  body.innerHTML=cardHTML(d,null,"body");
+  body.removeAttribute("data-lazy");
+  wireCardBody(body);
+}
 const cardHome = new WeakMap();
 function setCardOpen(card,open){
+  if(open) ensureCardBody(card);
   const head=card.querySelector(".chead");
   if(head) head.setAttribute("aria-expanded",open);
   const list=card.parentNode;
@@ -5751,7 +5785,7 @@ function stdNotesHTML(d){
   if(jur!=="US"&&jur!=="EU"&&d.pt!=="trademark") lines.push(t("stdTerritorial"));
   return lines.length?`<div class="std-notes">${lines.map(l=>`<p>${l}</p>`).join("")}</div>`:"";
 }
-function cardHTML(d,eraKey){
+function cardHTML(d,eraKey,part){
   /* An EU Registered Community Design always carries num:null by design (see
      CLAUDE.md's RCD exception — numLink()/patentUrl() are Google-Patents-only
      and have no branch for the NNNNNNNNN-NNNN RCD format, so the identifying
@@ -5818,16 +5852,12 @@ function cardHTML(d,eraKey){
   const titleEN=txEN(d.t), titleShown=tx(d.t);
   const ref=cardRef(d);
   const externalSearchQuery=encodeURIComponent((isNB(d)?'':'bicycle ')+(d.a.split(/[\/→(]/)[0].trim())+' '+titleEN.replace(/\(.*?\)/g,'').split('—')[0].trim());
-  /* Derived from BRAND_HQ rather than a separate hardcoded list, so this and
-     the search-location fix can't drift out of sync with each other. City
-     names are identical in the French text (they're never translated), so
-     checking the currently-displayed language's summary/why is sufficient —
-     no need to check both languages here the way search does. */
-  const isColorado = (d.who||[]).some(w=>BRAND_HQ[w]==="Colorado") || /Colorado|Golden, CO|Carbondale|Longmont|Denver|Boulder|Grand Junction/.test(d.a+" "+tx(d.s)+" "+tx(d.w));
-  const coLink = isColorado ? `<button class="co-link" data-co="1">${t("coLinkBtn")}</button>` : "";
-  const wgLink = (d.who||[]).includes("Dave Weagle") ? `<button class="wg-link" data-wg="1">${t("wgLinkBtn")}</button>` : "";
-  const needsTrans=NON_ENGLISH_JUR.has(jur);
-  const transNote=needsTrans?`<span class="gp-trans">${t("patentTextIn",jurLangName(jur))}</span>`:"";
+  /* part: undefined -> the whole card; "lazy" -> header plus an EMPTY body
+     (render() uses this: the body is built by ensureCardBody() the first
+     time the card opens, so a list of 959 cards no longer builds ~8 MB of
+     HTML for bodies nobody has opened); "body" -> only the body's inner
+     HTML. Added 2026-12-19 after the quality check measured a full render
+     at 2.0 s and 83,691 page elements on a slowed phone. */
   /* Design patents store d.num as bare digits (e.g. "615003"), matching every
      other entry's convention — but Google Patents needs the "D" folded into the
      number itself (USD615003, not US615003). Computed once here because THREE
@@ -5838,45 +5868,6 @@ function cardHTML(d,eraKey){
      reads as confirmed. One variable, one format rule, no third copy to forget. */
   const numForUrl = d.num ? (pt==="design" ? `D${d.num}` : d.num) : null;
   const numPretty = numForUrl ? (/^[A-Z]{2}/.test(numForUrl)?(woLabel(numForUrl)||numForUrl):`US ${numForUrl.replace(/(\d{1,2})(\d{3})(\d{3})$/,"$1,$2,$3")}`) : null;
-  let gp;
-  /* d.searchUrl is an OPTIONAL per-entry override for the auto-built search
-     link below — for a no-patent-number entry, the auto-built query (built
-     from the assignee name and title) is a guess at what would actually
-     find the right person/company on Google Patents, and sometimes a
-     better, hand-picked query exists (e.g. an inventor-name search that the
-     auto-built one can't reconstruct on its own). When set, it wins over
-     every branch below, including the num/nums cases, since it's a
-     deliberate editorial choice about where "search related patents"
-     should point, not something to silently override with a numbered
-     patent link if one gets added later without updating this field too. */
-  /* d.recordUrl (OPTIONAL) is a direct link to the official record at a
-     non-patent registry that Google Patents doesn't index -- first used for
-     an EUIPO Registered Community Design, whose number can't go in `num`
-     (see CLAUDE.md's EU RCD note). Labelled as the official record, not a
-     patent search, with the jurisdiction's generic office link kept beside it. */
-  /* d.np (confirmed no patent): no patent link of any kind, not even a search. */
-  if(d.np){
-    gp="";
-  } else if(d.recordUrl){
-    const natLink=natOfficeFull(jur)?`<a class="gp gp-secondary" href="${NATOFFICE[jur].url}" target="_blank" rel="noopener">${t("searchNatOffice",natOfficeFull(jur))}</a>`:"";
-    gp=`<a class="gp" href="${d.recordUrl}" target="_blank" rel="noopener">${t("viewOfficialRecord")}</a>${natLink}`;
-  } else if(d.searchUrl){
-    gp=`<a class="gp" href="${d.searchUrl}" target="_blank" rel="noopener">${t("searchRelatedGP")}</a>`;
-  } else if(!d.num&&d.nums&&d.nums.length===1){
-    const{url,label}=numLink(d.nums[0]);
-    gp=`<a class="gp" href="${url}" target="_blank" rel="noopener">${label} →</a>`;
-  } else if(d.nums&&d.nums.length>1){
-    const links=d.nums.map(n=>{const{url,label}=numLink(n);return `<a class="gp gp-li" href="${url}" target="_blank" rel="noopener">${label} →</a>`;}).join("");
-    gp=`<details class="gp-list"><summary>${t("allPatentsOnGP",d.nums.length)}</summary><div class="gp-links">${links}</div></details>`;
-  } else if(d.num){
-    gp=`<a class="gp" href="${patentUrl(numForUrl,jur)}" target="_blank" rel="noopener">${t("viewOnGP",numPretty)}</a>${transNote}`;
-  } else if(jur!=="US"){
-    const espUrl=`https://worldwide.espacenet.com/patent/search?q=${externalSearchQuery}`;
-    const natLink=natOfficeFull(jur)?`<a class="gp gp-secondary" href="${NATOFFICE[jur].url}" target="_blank" rel="noopener">${t("searchNatOffice",natOfficeFull(jur))}</a>`:"";
-    gp=`<a class="gp" href="${espUrl}" target="_blank" rel="noopener">${t("searchEspacenet")}</a>${natLink}${transNote}`;
-  } else {
-    gp=`<a class="gp" href="https://patents.google.com/?q=${externalSearchQuery}" target="_blank" rel="noopener">${t("searchRelatedGP")}</a>`;
-  }
   /* "Cite this entry" — a plain-text citation string for readers who want
      to reference a specific patent outside the tool (this atlas is built
      for exactly that use — see CLAUDE.md's "Sourcing discipline"). The
@@ -5903,32 +5894,111 @@ function cardHTML(d,eraKey){
   const citeDates=d.np?String(d.y):d.g?t("citeFiledGranted",d.y,d.g):d.st==="expired"?t("citeFiledNotGranted",d.y):t("citeFiledPending",d.y);
   const citeUrl=`${SHARE_BASE_URL}${withLang(`#p=${encodeURIComponent(ref)}`)}`;
   const citeText=`${citeNum} — ${titleShown.replace(/\s*\(.*?\)\s*$/,'')} (${citeDates}) — ${d.a}. ${t("citeSource")}: ${citeUrl}`;
-  /* Most entries have zero or one drawing (d.img/d.imgAlt). A merged multi-patent
-     entry can have more than one — d.imgs, an array of {src,alt,caption,link} —
-     which takes priority when present. Wrapping the singular case in the same
-     array shape means there's only one rendering path to maintain. */
-  const figList = d.imgs || (d.img ? [{src:d.img, alt:d.imgAlt}] : []);
-  const figHTML = figList.length ? figList.map(f=>{
-    const figLink = f.link ? `<a href="${escAttr(f.link)}" target="_blank" rel="noopener">${t(d.np?"viewSource":"viewFullPatent")}</a>` : (f.link!==false&&numForUrl ? `<a href="${patentUrl(numForUrl,jur)}" target="_blank" rel="noopener">${t("viewFullPatent")}</a>` : "");
-    return `<figure class="patent-fig"><details open>
-      <summary title="${t("figToggle")}"><span>${tx(f.caption)||t("figCaptionDefault")}</span>${ICON_FIG_OPEN}${ICON_FIG_CLOSED}</summary>
-      <img src="${escAttr(f.src)}" alt="${escAttr(tx(f.alt) || t("origDrawingFor", titleShown.replace(/\(.*?\)/g,'').trim()))}" loading="lazy">
-      ${figLink?`<figcaption>${figLink}</figcaption>`:""}
-    </details></figure>`;
-  }).join("") : "";
-  /* d.long (OPTIONAL, see CLAUDE.md) — a second, deeper narrative layer for the
-     rare entry with more well-sourced substance than s/w should carry on their
-     own. Paragraphs are split on a literal blank line so a multi-paragraph
-     long can be written as one string, same as s/w. Absent on every entry
-     that doesn't set it, so this renders nothing for the ordinary case. */
-  /* "See it move": cards with a LINKAGE_MODELS entry get their patent figure
-     as a live drawing, built only when opened; setCardOpen opens it with
-     its card (see LINKAGE VIEWER). Skipped in the text view, which loads no drawings. */
-  const lk = viewMode==="text" ? null : linkageFor(d);
-  const linkHTML = lk ? `<figure class="patent-fig lk-fig" data-lk="${ref}"><details>
-      <summary>${tx(lk.caption)}</summary><div class="lk-host"></div>
-    </details></figure>` : "";
-  const deepHTML = d.long ? `<details class="deep-story"><summary>${t("readFullStory")}</summary><div class="deep-story-body">${cardLinks(tx(d.long)).split(/\n{2,}/).map(p=>`<p>${p}</p>`).join("")}</div></details>` : "";
+  /* Everything below the card header, built only when needed (see part). */
+  function bodyHTML(){
+    /* Derived from BRAND_HQ rather than a separate hardcoded list, so this and
+       the search-location fix can't drift out of sync with each other. City
+       names are identical in the French text (they're never translated), so
+       checking the currently-displayed language's summary/why is sufficient —
+       no need to check both languages here the way search does. */
+    const isColorado = (d.who||[]).some(w=>BRAND_HQ[w]==="Colorado") || /Colorado|Golden, CO|Carbondale|Longmont|Denver|Boulder|Grand Junction/.test(d.a+" "+tx(d.s)+" "+tx(d.w));
+    const coLink = isColorado ? `<button class="co-link" data-co="1">${t("coLinkBtn")}</button>` : "";
+    const wgLink = (d.who||[]).includes("Dave Weagle") ? `<button class="wg-link" data-wg="1">${t("wgLinkBtn")}</button>` : "";
+    const needsTrans=NON_ENGLISH_JUR.has(jur);
+    const transNote=needsTrans?`<span class="gp-trans">${t("patentTextIn",jurLangName(jur))}</span>`:"";
+    let gp;
+    /* d.searchUrl is an OPTIONAL per-entry override for the auto-built search
+       link below — for a no-patent-number entry, the auto-built query (built
+       from the assignee name and title) is a guess at what would actually
+       find the right person/company on Google Patents, and sometimes a
+       better, hand-picked query exists (e.g. an inventor-name search that the
+       auto-built one can't reconstruct on its own). When set, it wins over
+       every branch below, including the num/nums cases, since it's a
+       deliberate editorial choice about where "search related patents"
+       should point, not something to silently override with a numbered
+       patent link if one gets added later without updating this field too. */
+    /* d.recordUrl (OPTIONAL) is a direct link to the official record at a
+       non-patent registry that Google Patents doesn't index -- first used for
+       an EUIPO Registered Community Design, whose number can't go in `num`
+       (see CLAUDE.md's EU RCD note). Labelled as the official record, not a
+       patent search, with the jurisdiction's generic office link kept beside it. */
+    /* d.np (confirmed no patent): no patent link of any kind, not even a search. */
+    if(d.np){
+      gp="";
+    } else if(d.recordUrl){
+      const natLink=natOfficeFull(jur)?`<a class="gp gp-secondary" href="${NATOFFICE[jur].url}" target="_blank" rel="noopener">${t("searchNatOffice",natOfficeFull(jur))}</a>`:"";
+      gp=`<a class="gp" href="${d.recordUrl}" target="_blank" rel="noopener">${t("viewOfficialRecord")}</a>${natLink}`;
+    } else if(d.searchUrl){
+      gp=`<a class="gp" href="${d.searchUrl}" target="_blank" rel="noopener">${t("searchRelatedGP")}</a>`;
+    } else if(!d.num&&d.nums&&d.nums.length===1){
+      const{url,label}=numLink(d.nums[0]);
+      gp=`<a class="gp" href="${url}" target="_blank" rel="noopener">${label} →</a>`;
+    } else if(d.nums&&d.nums.length>1){
+      const links=d.nums.map(n=>{const{url,label}=numLink(n);return `<a class="gp gp-li" href="${url}" target="_blank" rel="noopener">${label} →</a>`;}).join("");
+      gp=`<details class="gp-list"><summary>${t("allPatentsOnGP",d.nums.length)}</summary><div class="gp-links">${links}</div></details>`;
+    } else if(d.num){
+      gp=`<a class="gp" href="${patentUrl(numForUrl,jur)}" target="_blank" rel="noopener">${t("viewOnGP",numPretty)}</a>${transNote}`;
+    } else if(jur!=="US"){
+      const espUrl=`https://worldwide.espacenet.com/patent/search?q=${externalSearchQuery}`;
+      const natLink=natOfficeFull(jur)?`<a class="gp gp-secondary" href="${NATOFFICE[jur].url}" target="_blank" rel="noopener">${t("searchNatOffice",natOfficeFull(jur))}</a>`:"";
+      gp=`<a class="gp" href="${espUrl}" target="_blank" rel="noopener">${t("searchEspacenet")}</a>${natLink}${transNote}`;
+    } else {
+      gp=`<a class="gp" href="https://patents.google.com/?q=${externalSearchQuery}" target="_blank" rel="noopener">${t("searchRelatedGP")}</a>`;
+    }
+    /* Most entries have zero or one drawing (d.img/d.imgAlt). A merged multi-patent
+       entry can have more than one — d.imgs, an array of {src,alt,caption,link} —
+       which takes priority when present. Wrapping the singular case in the same
+       array shape means there's only one rendering path to maintain. */
+    const figList = d.imgs || (d.img ? [{src:d.img, alt:d.imgAlt}] : []);
+    const figHTML = figList.length ? figList.map(f=>{
+      const figLink = f.link ? `<a href="${escAttr(f.link)}" target="_blank" rel="noopener">${t(d.np?"viewSource":"viewFullPatent")}</a>` : (f.link!==false&&numForUrl ? `<a href="${patentUrl(numForUrl,jur)}" target="_blank" rel="noopener">${t("viewFullPatent")}</a>` : "");
+      return `<figure class="patent-fig"><details open>
+        <summary title="${t("figToggle")}"><span>${tx(f.caption)||t("figCaptionDefault")}</span>${ICON_FIG_OPEN}${ICON_FIG_CLOSED}</summary>
+        <img src="${escAttr(f.src)}" alt="${escAttr(tx(f.alt) || t("origDrawingFor", titleShown.replace(/\(.*?\)/g,'').trim()))}" loading="lazy">
+        ${figLink?`<figcaption>${figLink}</figcaption>`:""}
+      </details></figure>`;
+    }).join("") : "";
+    /* d.long (OPTIONAL, see CLAUDE.md) — a second, deeper narrative layer for the
+       rare entry with more well-sourced substance than s/w should carry on their
+       own. Paragraphs are split on a literal blank line so a multi-paragraph
+       long can be written as one string, same as s/w. Absent on every entry
+       that doesn't set it, so this renders nothing for the ordinary case. */
+    /* "See it move": cards with a LINKAGE_MODELS entry get their patent figure
+       as a live drawing, built only when opened; setCardOpen opens it with
+       its card (see LINKAGE VIEWER). Skipped in the text view, which loads no drawings. */
+    const lk = viewMode==="text" ? null : linkageFor(d);
+    const linkHTML = lk ? `<figure class="patent-fig lk-fig" data-lk="${ref}"><details>
+        <summary>${tx(lk.caption)}</summary><div class="lk-host"></div>
+      </details></figure>` : "";
+    const deepHTML = d.long ? `<details class="deep-story"><summary>${t("readFullStory")}</summary><div class="deep-story-body">${cardLinks(tx(d.long)).split(/\n{2,}/).map(p=>`<p>${p}</p>`).join("")}</div></details>` : "";
+    return `
+      ${d.clever?`<p class="clever"><b>${t("cleverLbl")}</b> ${tx(d.clever)}</p>`:""}
+      <p>${cardLinks(tx(d.s))}</p>
+      ${figHTML}
+      ${linkHTML}
+      ${d.w?`<p class="why">${t("whyItMatters")} ${cardLinks(tx(d.w))}</p>`:""}
+      ${d.why&&tx(d.why)?`<p class="why nb-why"><b>${t("nbWhyLbl")}</b> ${cardLinks(tx(d.why))}</p>`:""}
+      ${deepHTML}
+      <div class="meta">
+        ${d.np?`<div><b>${t("yearLbl")}</b>${d.y}</div>
+        <div><b>${t("patentLbl")}</b>${noPatentWord(d)}</div>`:`<div><b>${t("filed")}</b>${d.y}</div>
+        <div><b>${t("granted")}</b>${d.g??t("grantedPending")}</div>`}
+        <div><b>${t("expiryLbl")}</b>${cd}</div>
+        <div><b>${t("jurisdictionLbl")}</b>${jur}</div>
+      </div>
+      ${stdNotesHTML(d)}
+      ${gp}
+      ${coLink}${wgLink}
+      ${tourNoteHTML(d)}
+      ${citeHasCard(d)?`<button type="button" class="cm-see" data-cm-see="${ref}" aria-label="${t("cmapSeeItAria")}">${ICON_GRAPH_STAR}<span>${t("cmapSeeIt")}</span></button>`:""}
+      <div class="card-nav">
+        <button type="button" class="cn-btn cn-prev" aria-label="${t("cardPrevAria")}">${ICON_CHEVRON_LEFT}${t("cardPrev")}</button>
+        <span class="cn-pos" aria-live="polite"></span>
+        <button type="button" class="cn-btn cn-next" aria-label="${t("cardNextAria")}">${t("cardNext")}${ICON_CHEVRON_RIGHT}</button>
+      </div>
+    `;
+  }
+  if(part==="body") return bodyHTML();
   /* The thumbnail is skipped entirely in the text view (not just hidden) so
      that view downloads no images at all. --cat feeds the tinted view's panel
      and the no-drawing placeholder (see the Card views CSS). */
@@ -5957,32 +6027,7 @@ function cardHTML(d,eraKey){
       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy-icon lucide-copy"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
     </button>
     </div>
-    <div class="cbody">
-      ${d.clever?`<p class="clever"><b>${t("cleverLbl")}</b> ${tx(d.clever)}</p>`:""}
-      <p>${cardLinks(tx(d.s))}</p>
-      ${figHTML}
-      ${linkHTML}
-      ${d.w?`<p class="why">${t("whyItMatters")} ${cardLinks(tx(d.w))}</p>`:""}
-      ${d.why&&tx(d.why)?`<p class="why nb-why"><b>${t("nbWhyLbl")}</b> ${cardLinks(tx(d.why))}</p>`:""}
-      ${deepHTML}
-      <div class="meta">
-        ${d.np?`<div><b>${t("yearLbl")}</b>${d.y}</div>
-        <div><b>${t("patentLbl")}</b>${noPatentWord(d)}</div>`:`<div><b>${t("filed")}</b>${d.y}</div>
-        <div><b>${t("granted")}</b>${d.g??t("grantedPending")}</div>`}
-        <div><b>${t("expiryLbl")}</b>${cd}</div>
-        <div><b>${t("jurisdictionLbl")}</b>${jur}</div>
-      </div>
-      ${stdNotesHTML(d)}
-      ${gp}
-      ${coLink}${wgLink}
-      ${tourNoteHTML(d)}
-      ${citeHasCard(d)?`<button type="button" class="cm-see" data-cm-see="${ref}" aria-label="${t("cmapSeeItAria")}">${ICON_GRAPH_STAR}<span>${t("cmapSeeIt")}</span></button>`:""}
-      <div class="card-nav">
-        <button type="button" class="cn-btn cn-prev" aria-label="${t("cardPrevAria")}">${ICON_CHEVRON_LEFT}${t("cardPrev")}</button>
-        <span class="cn-pos" aria-live="polite"></span>
-        <button type="button" class="cn-btn cn-next" aria-label="${t("cardNextAria")}">${t("cardNext")}${ICON_CHEVRON_RIGHT}</button>
-      </div>
-    </div>
+    <div class="cbody"${part==="lazy"?' data-lazy="1"':""}>${part==="lazy"?"":bodyHTML()}</div>
   </article>`;
 }
 
@@ -8822,7 +8867,7 @@ function render(){
   const eras=sortDesc ? [...getEras()].reverse() : getEras();
   const topHTML=top.length ? `<section class="era era-top" id="searchTop">
           <div class="era-head"><h2>${t("searchBest")}</h2><span class="count">${t("eraCount",top.length)}</span></div>
-          <div class="tl">${top.map(d=>cardHTML(d)).join("")}</div>
+          <div class="tl">${top.map(d=>cardHTML(d,null,"lazy")).join("")}</div>
         </section>
         <div class="era-head era-rest"><h2>${t("searchRest")}</h2><span class="count">${t("eraCount",list.length)}</span></div>` : "";
   if(!list.length){ tl.innerHTML=`<div class="empty">${activeTab==="fav"?t("favEmpty"):t("emptyState")}</div>`; }
@@ -8831,7 +8876,7 @@ function render(){
           <div class="era-head"><h2>${t("nbTitle")}</h2><span class="count">${t("nbKicker",list.length)}</span></div>
           <p class="tour-intro">${t("nbIntro")}</p>
           <p class="tour-intro"><button type="button" class="mini-btn nb-back">${t("nbBack")}</button></p>
-          <div class="tl">${list.map(d=>cardHTML(d)).join("")}</div>
+          <div class="tl">${list.map(d=>cardHTML(d,null,"lazy")).join("")}</div>
         </section>`;
   }
   else if(tour){
@@ -8839,7 +8884,7 @@ function render(){
     tl.innerHTML=`<section class="era era-tour" id="tourList">
           <div class="era-head"><h2>${tx(tour.title)}</h2><span class="count">${t("tourKicker",list.length)}</span></div>
           <p class="tour-intro">${tx(tour.blurb)}</p>
-          <div class="tl">${list.map(d=>cardHTML(d)).join("")}</div>
+          <div class="tl">${list.map(d=>cardHTML(d,null,"lazy")).join("")}</div>
         </section>`;
   }
   else{
@@ -8848,14 +8893,14 @@ function render(){
          or two, so a grid per era would be a string of nearly empty rows.
          Each tile already carries its year, and the era bars above still jump
          to an era via the data-era mark on its first card (see renderBars). */
-      tl.innerHTML=topHTML+`<div class="tl">${eras.map(e=>list.filter(d=>d.y>=e.from&&d.y<=e.to).map((d,i)=>cardHTML(d,i===0?e.k:null)).join("")).join("")}</div>`;
+      tl.innerHTML=topHTML+`<div class="tl">${eras.map(e=>list.filter(d=>d.y>=e.from&&d.y<=e.to).map((d,i)=>cardHTML(d,i===0?e.k:null,"lazy")).join("")).join("")}</div>`;
     } else {
       tl.innerHTML=topHTML+eras.map(e=>{
         const items=list.filter(d=>d.y>=e.from&&d.y<=e.to);
         if(!items.length) return "";
         return `<section class="era" id="${e.k}">
           <div class="era-head"><h2>${e.label}</h2><span class="count">${t("eraCount",items.length)}</span></div>
-          <div class="tl">${items.map(d=>cardHTML(d)).join("")}</div>
+          <div class="tl">${items.map(d=>cardHTML(d,null,"lazy")).join("")}</div>
         </section>`;
       }).join("");
     }
@@ -8864,28 +8909,13 @@ function render(){
   tl.querySelectorAll(".chead").forEach(h=>{
     h.onclick=()=>userToggleCard(h.closest(".card"));
   });
-  tl.querySelectorAll(".cn-prev").forEach(b=>{ b.onclick=()=>stepCard(b.closest(".card"),-1); });
-  tl.querySelectorAll(".cn-next").forEach(b=>{ b.onclick=()=>stepCard(b.closest(".card"),1); });
-  tl.querySelectorAll(".tour-back").forEach(b=>{ b.onclick=e=>{ e.stopPropagation(); backToTheme(); }; });
+  wireCardBody(tl); // bodies built eagerly (none today) get their buttons too
   tl.querySelectorAll(".nb-back").forEach(b=>{ b.onclick=()=>{ activeTab=DEFAULT_TAB; renderTabs(); render(); window.scrollTo({top:0}); }; });
   /* The thumbnail sits beside .chead, not inside it (see .chead-row), so it
      forwards its click to the real button; keyboard and screen-reader users
      already have .chead itself. */
   tl.querySelectorAll(".thumb").forEach(el=>{
     el.onclick=()=>el.closest(".card").querySelector(".chead").click();
-  });
-  tl.querySelectorAll(".lk-fig details").forEach(det=>{
-    det.addEventListener("toggle",()=>{
-      if(!det.open) return;
-      const m=LINKAGE_MODELS.find(x=>x.card===det.parentNode.dataset.lk);
-      if(m) mountLinkage(det.querySelector(".lk-host"),m);
-    });
-  });
-  tl.querySelectorAll(".co-link").forEach(b=>{
-    b.onclick=(e)=>{ e.stopPropagation(); openColorado(); };
-  });
-  tl.querySelectorAll(".wg-link").forEach(b=>{
-    b.onclick=(e)=>{ e.stopPropagation(); openWeagle(); };
   });
   tl.querySelectorAll(".card-fav-btn").forEach(b=>{
     b.onclick=(e)=>{ e.stopPropagation(); toggleFav(b.dataset.ref, b); };
@@ -8900,7 +8930,6 @@ function render(){
       }
     };
   });
-  tl.querySelectorAll(".cm-see").forEach(b=>{ b.onclick=e=>{ e.stopPropagation(); openConstellation(b.dataset.cmSee); }; });
   tl.querySelectorAll(".card-cite-btn").forEach(b=>{
     b.onclick=async(e)=>{
       e.stopPropagation();
