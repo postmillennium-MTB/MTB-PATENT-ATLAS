@@ -1,0 +1,38 @@
+# Temporary, one-off: counts outside patents the Constellation would show with no
+# 400 cap. Runs only on this throwaway branch; changes nothing on main.
+name: Temporary citation counts
+on:
+  push:
+    branches: [tmp/citation-counts]
+permissions:
+  contents: read
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Restore downloaded pages
+        uses: actions/cache/restore@v4
+        with:
+          path: tools/citation_map/raw
+          key: citation-raw-${{ github.run_id }}
+          restore-keys: citation-raw-
+      - name: Count
+        working-directory: tools/citation_map
+        run: |
+          mkdir -p raw
+          ls raw | wc -l
+          node extract.js
+          python3 fetch.py
+          python3 parse.py
+          sed 's/eb\[:400\]/eb/; s/ef\[:400\]/ef/; s/graph\.json/graph_full.json/' graph.py > graph_full.py
+          grep -n "graph_full.json" graph_full.py
+          python3 graph_full.py > graph_full.log
+          python3 ../../.github/tmp-counts/counts.py | tee -a "$GITHUB_STEP_SUMMARY"
