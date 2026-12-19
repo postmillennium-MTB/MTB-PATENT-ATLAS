@@ -33,8 +33,28 @@ const { chromium } = require('playwright');
 const path = require('path');
 const fs = require('fs');
 
+const http = require('http');
+
 const ROOT = path.resolve(__dirname, '..');
-const FILE_URL = 'file://' + path.join(ROOT, 'index.html');
+/* The page is served over http://127.0.0.1, not opened as file://: Chrome
+   blocks CSS mask images (the PMR carpet header) on file:// as cross-origin,
+   which logs a console error that a real visitor never sees. */
+let FILE_URL = '';
+const MIME = { '.html': 'text/html; charset=utf-8', '.png': 'image/png', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.gif': 'image/gif', '.svg': 'image/svg+xml', '.ico': 'image/x-icon', '.woff2': 'font/woff2', '.woff': 'font/woff', '.ttf': 'font/ttf', '.otf': 'font/otf', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json' };
+function startServer() {
+  const server = http.createServer((req, res) => {
+    let rel;
+    try { rel = decodeURIComponent(new URL(req.url, 'http://x').pathname); } catch (e) { res.writeHead(400); return res.end(); }
+    const file = path.join(ROOT, rel.endsWith('/') ? rel + 'index.html' : rel);
+    if (!file.startsWith(ROOT + path.sep) && file !== ROOT) { res.writeHead(403); return res.end(); }
+    fs.readFile(file, (err, buf) => {
+      if (err) { res.writeHead(404); return res.end(); }
+      res.writeHead(200, { 'Content-Type': MIME[path.extname(file).toLowerCase()] || 'application/octet-stream' });
+      res.end(buf);
+    });
+  });
+  return new Promise(r => server.listen(0, '127.0.0.1', () => { FILE_URL = `http://127.0.0.1:${server.address().port}/index.html`; r(server); }));
+}
 const LOCAL_CHROMIUM = '/opt/pw-browsers/chromium';
 const launchOpts = fs.existsSync(LOCAL_CHROMIUM) ? { executablePath: LOCAL_CHROMIUM } : {};
 
@@ -58,13 +78,14 @@ const say = (line) => { console.log(line); summary.push(line); };
 function watch(page, label, sink) {
   page.on('pageerror', e => sink.push(`${label}: uncaught error: ${e.message}`));
   page.on('console', m => { if (m.type() === 'error') sink.push(`${label}: console.error: ${m.text()}`); });
-  page.on('requestfailed', r => {
-    const u = r.url();
-    if (u.startsWith('file:')) sink.push(`${label}: missing file: ${decodeURIComponent(u.replace(/^file:\/\//, '').replace(ROOT + '/', ''))}`);
-  });
+  const local = u => u.startsWith('http://127.0.0.1:');
+  const rel = u => decodeURIComponent(new URL(u).pathname).replace(/^\//, '');
+  page.on('requestfailed', r => { if (local(r.url())) sink.push(`${label}: request failed: ${rel(r.url())}`); });
+  page.on('response', r => { if (local(r.url()) && r.status() >= 400) sink.push(`${label}: missing file: ${rel(r.url())}`); });
 }
 
 (async () => {
+  const server = await startServer();
   const browser = await chromium.launch(launchOpts);
 
   /* ---------- 1. Timings on a slowed phone ---------- */
@@ -279,6 +300,7 @@ function watch(page, label, sink) {
 
   hardFailures.push(...errs);
   await browser.close();
+  server.close();
 
   /* ---------- Result ---------- */
   say('');
