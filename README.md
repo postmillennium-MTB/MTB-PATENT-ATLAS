@@ -6,7 +6,7 @@
 
 🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
 
-- **What it is:** An interactive timeline of mountain bike intellectual property: 914 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
+- **What it is:** An interactive timeline of mountain bike intellectual property: 921 patents and applications spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
 - **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are still in force.
 - **Languages:** English and French, switchable in the header.
 
@@ -37,18 +37,18 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 
 | | |
 |---|---|
-| **Total entries** | 914 |
+| **Total entries** | 921 |
 | **Year range** | 1869 – 2026 |
-| **Active patents** | 379 |
-| **Expired patents** | 465 |
+| **Active patents** | 380 |
+| **Expired patents** | 471 |
 | **Pending applications** | 40 |
 | **Confirmed no patent** | 12 |
 | **Litigated entries** | 31 |
 | **Patent Fights (named rivalries)** | 9 |
-| **Brands** | 261 |
+| **Brands** | 262 |
 | **Named inventors** | 79 |
 | **Non-US jurisdictions** | 15 (AU, BE, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 842 |
+| **Verified entries** | 849 |
 | **Medium confidence** | 38 |
 | **Draft / in progress** | 34 |
 
@@ -1240,3 +1240,4 @@ Facts, figures and quotations taken from third-party studies and sources remain 
 - 2026-12-18: Shimano motorized cleat adapter, US 11,618,530 (filed 2021, granted 2023, expires 2041) with companion US 12,059,058 (filed 2021, granted 2024, expires 2042 with 268 days of term adjustment). Tier v (front pages and drawings read in the USPTO PDFs; status and German counterparts from Google Patents). Gap: claim text not read; the two are separate applications, filed the same day, grouped on one card.
 - 2026-12-18: Ten bike-carrying cards (category Transport) cited by existing Atlas rack cards: Low US 5,871,131, Shaver US 5,996,870 (+ US 5,884,826), Danik US 9,321,407, Yakima US 12,420,719 (+ pending US 2026/0138539), Kuat US 11,208,167 (family of 8), Biehn US 5,269,446, Johnson US 6,019,266, Pedrini US 6,761,297 (+ 7,222,763), Softride US 5,527,146 (+ 5,181,822, 5,330,312), Sportworks US 5,692,659 (+ 7,104,430). Tier v (verified on Google Patents and the patent front pages). New brand: Sportworks. Gap: Sportworks continuation US 7,104,430 expires 2014-09-02 by the earliest-filing rule, Google shows 2015-09-24.
 - 2026-12-18: Constellation views: an icon-only View control (Map, Metro, Blueprint, Trail map) next to the Grid switch. Metro lays the cards out as one line per category with years running left to right; Blueprint and Trail map repaint the same map. Spread out, search, category chips, detail panel, Move dots and Reset dots work in every view; the choice is remembered and #tab=cite&view=metro opens it from a link.
+- 2026-12-18: Seven bike-carrying cards (category Transport) cited by existing Atlas rack cards: Stein US 6,010,049 (+ continuation 6,382,487), Surkin US 6,123,498, Midwest Bus US 7,806,308, Pedrini US 9,649,986, Graber US 5,373,978, Graber US 4,875,608, Peterson US 5,497,927. Tier v (verified on Google Patents and the patent front pages). New brand: Graber. Gap: Midwest Bus 7,806,308 is lapsed for fees but shows the PTA-extended date (2029).
