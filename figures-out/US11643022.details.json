@@ -1,0 +1,202 @@
+{
+ "number": "US11643022",
+ "title": "Tailgate bicycle rack",
+ "inventors": [
+  "Robert Ward",
+  "Larry Robertson",
+  "Andrew Bojie"
+ ],
+ "assignee_original": [
+  "Aon Invent LLC",
+  "Casey Chambers",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Bianchi Barry E",
+  "Bounds Dayne L",
+  "Sauri; Gregory M.",
+  "Horst Leitner",
+  "Owen; James M.",
+  "Ford Global Technologies, Inc.",
+  "Alcoa Inc.",
+  "Plastech Engineered Products, Inc.",
+  "Keene Gregory M",
+  "Kwang Jin Oh",
+  "K & J Outdoors",
+  "89908, Inc.",
+  "Richard Ferrell",
+  "89908, Inc.",
+  "Ford Global Technologies, Llc",
+  "Deere & Company",
+  "Jeffrey Dennis Sayegh",
+  "Switchback Outdoor Products LLC",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Sleeke Corp.",
+  "Bianchi Barry E",
+  "Bounds Dayne L",
+  "Sauri; Gregory M.",
+  "89908, Inc.",
+  "Horst Leitner",
+  "Owen; James M.",
+  "Ford Global Technologies, Inc.",
+  "Alcoa Inc.",
+  "Keene Gregory M",
+  "Plastech Engineered Products, Inc.",
+  "Kwang Jin Oh",
+  "K & J Outdoors",
+  "Richard Ferrell",
+  "89908, Inc.",
+  "Ford Global Technologies, Llc",
+  "Deere & Company",
+  "Switchback Outdoor Products LLC",
+  "Jeffrey Dennis Sayegh",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Sleeke Corp.",
+  "Casey Chambers"
+ ],
+ "assignee_current": [
+  "Aon Invent LLC"
+ ],
+ "application": "US17/591,467",
+ "priority_date": "2021-02-04",
+ "filing_date": "2022-02-02",
+ "publication_date": "2023-05-09",
+ "grant_date": "2023-05-09",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2042-02-02",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle rack system for transporting bicycles within a pickup truck is disclosed. The system attaches to the inside of the pickup bed using an L-shaped base bracket which extends through the aperture between the truck bed and the tailgate. During a period when the tailgate is in the horizontal (open) position, a gap exists between the tailgate and the truck bed. Once the tailgate closed, this gap disappears. has and drapes over the pickup's existing tailgate, thereby providing support and contact surfaces for transporting one or more bicycles in an upright position. In an embodiment, the bicycle's front wheel drapes over and outside the pickup's tailgate and the rear wheel rests within the bed of the pickup truck.",
+ "family": [
+  "US11643022B2",
+  "US20220242329A1"
+ ],
+ "cites": [
+  {
+   "pn": "US4472639A",
+   "title": "Tailgate attachment for extending the cargo space of vehicles"
+  },
+  {
+   "pn": "US5224636A",
+   "title": "Utility rack"
+  },
+  {
+   "pn": "US5468038A",
+   "title": "Multiple configuration tailgate extender"
+  },
+  {
+   "pn": "US5700047A",
+   "title": "Truck bed extender"
+  },
+  {
+   "pn": "US6082801A",
+   "title": "Tailgate extension assembly"
+  },
+  {
+   "pn": "US6425618B1",
+   "title": "Articulating cargo bed extender"
+  },
+  {
+   "pn": "US6994363B2",
+   "title": "Tailgate extension"
+  },
+  {
+   "pn": "US7121604B2",
+   "title": "Vehicle cargo bed extender having a pin lock assembly"
+  },
+  {
+   "pn": "US7175218B1",
+   "title": "Truck bed extender and cargo gate"
+  },
+  {
+   "pn": "US7204537B1",
+   "title": "Adjustable truck box extender flip gate"
+  },
+  {
+   "pn": "US7331623B1",
+   "title": "Rack for supporting two canoes on pickup truck bed"
+  },
+  {
+   "pn": "US7393035B2",
+   "title": "Vehicle cargo bed extender"
+  },
+  {
+   "pn": "US7533921B2",
+   "title": "Multifunctional extendable tailgate"
+  },
+  {
+   "pn": "US7959203B2",
+   "title": "Vehicle tailgate enclosure with enhanced adjustment"
+  },
+  {
+   "pn": "US8608219B1",
+   "title": "Power tailgate rack"
+  },
+  {
+   "pn": "US9487247B2",
+   "title": "Cargo bed extender"
+  },
+  {
+   "pn": "US20170036615A1",
+   "title": "Rack For Pickup Trucks And Trailers"
+  },
+  {
+   "pn": "US9701225B1",
+   "title": "Convertible tailgate cover and seat"
+  },
+  {
+   "pn": "US20220032854A1",
+   "title": "Storage rack assemblies for vehicle tailgates"
+  },
+  {
+   "pn": "US20220063508A1",
+   "title": "Tailgate locking device and system"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US12741521B2",
+   "title": "Tailgate covering with modular pads"
+  }
+ ],
+ "events": [
+  {
+   "date": "2022-02-02",
+   "type": "filed",
+   "title": "Application filed by Aon Invent LLC"
+  },
+  {
+   "date": "2022-02-02",
+   "type": "priority",
+   "title": "Priority to US17/591,467"
+  },
+  {
+   "date": "2022-08-04",
+   "type": "publication",
+   "title": "Publication of US20220242329A1"
+  },
+  {
+   "date": "2023-05-09",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2023-05-09",
+   "type": "publication",
+   "title": "Publication of US11643022B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2042-02-02",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}

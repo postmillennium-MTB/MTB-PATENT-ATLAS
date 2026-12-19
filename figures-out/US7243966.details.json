@@ -1,0 +1,577 @@
+{
+ "number": "US7243966",
+ "title": "Vehicle cargo bed extension device",
+ "inventors": [
+  "Lon Wade Sheldon"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Ronald Kerr",
+  "Doug Simon",
+  "Chad Brown",
+  "Michael Segeren",
+  "Donald Stackpole",
+  "Mcgee Gregory R",
+  "International Truck Intellectual Property Company, Llc",
+  "Alonzo Weiss",
+  "Denis Durand",
+  "Terrence Flanigan",
+  "Eddie Clifton Brinkley",
+  "Larry Cooper",
+  "Steve Richins",
+  "Cequent Performance Products, Inc.",
+  "James Everard Carter",
+  "Jeff Turner",
+  "David Brian Jungling",
+  "James Oliver",
+  "Jack D. Mayers",
+  "Altec Industries, Inc.",
+  "Matthew Pelzer",
+  "Matthew Joel Jones",
+  "Jack D. Mayers",
+  "Matthew D. Jones",
+  "John William Hayes",
+  "Sxs Llc",
+  "Mark A. Anton",
+  "Sterling Petersen",
+  "Henry O Striker",
+  "Vuori Hans",
+  "John M Merchant",
+  "Hike-A-Bike Incorporated",
+  "Davis Darrel B",
+  "Dise Houston J",
+  "Albert Gaskill",
+  "Greenberg Philip J",
+  "Peters Mark R",
+  "Ducharme; Arthur W.",
+  "Bradley; Douglas B.",
+  "Broad; Robert L.",
+  "Young; Freddie W.",
+  "Graham; Ronald A.",
+  "Reese Products, Inc.",
+  "Ouellette; Philip G.",
+  "Davy; Charles E.",
+  "Kar-Rite International",
+  "Johnson; Brian K.",
+  "Reese Products, Inc.",
+  "Manley; Christopher D.",
+  "Johnson; Brian K.",
+  "Darby; Kenneth S.",
+  "Draw-Tite, Inc.",
+  "Stark; Samuel Ray",
+  "Lee; William R.",
+  "Hardin; Charles Winifred",
+  "Stearns; William A.",
+  "Powell; Richard A.",
+  "Lane; James B.",
+  "Francis Phillip Bacon",
+  "Steve M. Bagley",
+  "Ironwood Pacific, Inc.",
+  "Mclemore John D.",
+  "Asaf Metal (1997) Ltd.",
+  "Steven C. Gates",
+  "Jack Kay",
+  "William Kahlstorf",
+  "Michael P. Churchill",
+  "Tommy M. Armstrong",
+  "David Lee",
+  "Promax, Inc.",
+  "Duplantis Jack G.",
+  "David Naastad",
+  "Bonde Daryl F.",
+  "Barry Whiteford",
+  "David A. M. Lane",
+  "Mccoy Richard W.",
+  "Mclemore John D.",
+  "Hansen William John",
+  "Robert J. Mrofka",
+  "Bair Nathaniel C",
+  "Lantrip F Terry",
+  "Cava Stephen J",
+  "Frank Harrison",
+  "Henry O Striker",
+  "Vuori Hans",
+  "John M Merchant",
+  "Hike-A-Bike Incorporated",
+  "Davis Darrel B",
+  "Albert Gaskill",
+  "Dise Houston J",
+  "Greenberg Philip J",
+  "Peters Mark R",
+  "Bradley; Douglas B.",
+  "Ducharme; Arthur W.",
+  "Graham; Ronald A.",
+  "Broad; Robert L.",
+  "Young; Freddie W.",
+  "Johnson; Brian K.",
+  "Ouellette; Philip G.",
+  "Davy; Charles E.",
+  "Kar-Rite International",
+  "Reese Products, Inc.",
+  "Reese Products, Inc.",
+  "Draw-Tite, Inc.",
+  "Manley; Christopher D.",
+  "Johnson; Brian K.",
+  "Steven C. Gates",
+  "Lee; William R.",
+  "Darby; Kenneth S.",
+  "Stark; Samuel Ray",
+  "Stearns; William A.",
+  "Francis Phillip Bacon",
+  "Hardin; Charles Winifred",
+  "Powell; Richard A.",
+  "Lane; James B.",
+  "Jack Kay",
+  "Mclemore John D.",
+  "Ironwood Pacific, Inc.",
+  "William Kahlstorf",
+  "Asaf Metal (1997) Ltd.",
+  "Steve M. Bagley",
+  "Michael P. Churchill",
+  "David Lee",
+  "Tommy M. Armstrong",
+  "David Naastad",
+  "Mccoy Richard W.",
+  "Duplantis Jack G.",
+  "Promax, Inc.",
+  "David A. M. Lane",
+  "Bonde Daryl F.",
+  "Barry Whiteford",
+  "Mclemore John D.",
+  "Hansen William John",
+  "Robert J. Mrofka",
+  "Lantrip F Terry",
+  "Bair Nathaniel C",
+  "Frank Harrison",
+  "Cava Stephen J",
+  "Doug Simon",
+  "Ronald Kerr",
+  "Ronald Kerr",
+  "Chad Brown",
+  "Chad Brown",
+  "Mcgee Gregory R",
+  "Donald Stackpole",
+  "Donald Stackpole",
+  "Michael Segeren",
+  "Seg-Ins Inc.",
+  "Navistar Canada, Inc.",
+  "International Truck Intellectual Property Company, Llc",
+  "Alonzo Weiss",
+  "9269-1096 Quebec Inc.",
+  "Denis Durand",
+  "Jeff Turner",
+  "Steve Richins",
+  "Cequent Performance Products, Inc.",
+  "Terrence Flanigan",
+  "Terrence Flanigan",
+  "Larry Cooper",
+  "Eddie Clifton Brinkley",
+  "Eddie Clifton Brinkley",
+  "Eddie Clifton Brinkley",
+  "James Everard Carter",
+  "David Brian Jungling",
+  "Mark A. Anton",
+  "Matthew Pelzer",
+  "James Oliver",
+  "Altec Industries, Inc.",
+  "Altec Industries, Inc.",
+  "Matthew Joel Jones",
+  "Jack D. Mayers",
+  "Jack D. Mayers",
+  "Matthew D. Jones",
+  "Matthew D. Jones",
+  "Matthew D. Jones",
+  "John William Hayes",
+  "John William Hayes",
+  "Sxs Llc",
+  "Sterling Petersen"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US11/388,998",
+ "priority_date": "2006-03-24",
+ "filing_date": "2006-03-24",
+ "publication_date": "2007-07-17",
+ "grant_date": "2007-07-17",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2026-03-24",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A portable component assembly device for extending the length of the pickup bed for hauling objects longer than the bed of the pickup is adapted to the receiver hitch attached to the rear end of a pickup with a primary support bar inserted within the receiver hitch with a first upright horizontal support bar extending upward from the primary support bar beyond the tailgate to support objects up to ten feet in length with a second upright horizontal support bar connected to the primary bar having a second upright horizontal support bar extending upward from the secondary support bar to support objects longer than ten feet. Each first and second upright horizontal support bar includes a set of adjustable width anchor chocks attached to each support bar, with the second upright horizontal support bar including running lights with brake and turn indicators connected to the vehicle wiring system by a wiring harness.",
+ "family": [
+  "US7243966B1"
+ ],
+ "cites": [
+  {
+   "pn": "US2401388A",
+   "title": "Detachable luggage carrier"
+  },
+  {
+   "pn": "US2468579A",
+   "title": "Extensible load-supporting means for trucks"
+  },
+  {
+   "pn": "US3163339A",
+   "title": "Folding carry arm for a vehicle"
+  },
+  {
+   "pn": "US4856686A",
+   "title": "Cargo carrier"
+  },
+  {
+   "pn": "US4971237A",
+   "title": "Rotatable spare tire holding apparatus"
+  },
+  {
+   "pn": "US4984837A",
+   "title": "Load support assembly for pickup truck"
+  },
+  {
+   "pn": "US5067640A",
+   "title": "Universal wheelless carrier"
+  },
+  {
+   "pn": "US5205446A",
+   "title": "Fishing pole holder/carrier for use with a vehicle"
+  },
+  {
+   "pn": "US5330084A",
+   "title": "Bicycle rack apparatus"
+  },
+  {
+   "pn": "US5397147A",
+   "title": "Vehicular work table apparatus"
+  },
+  {
+   "pn": "US5433566A",
+   "title": "Tailgate-mounted stabilizing apparatus"
+  },
+  {
+   "pn": "US5451088A",
+   "title": "Combination frame-supported box receiver and self-stabilizing bed extension"
+  },
+  {
+   "pn": "US5458389A",
+   "title": "Device for extending the bed of a transport vehicle"
+  },
+  {
+   "pn": "US5520315A",
+   "title": "Bike rack"
+  },
+  {
+   "pn": "USD374645S",
+   "title": "Hitch box extension"
+  },
+  {
+   "pn": "US5615813A",
+   "title": "Vehicle long load stabilizer"
+  },
+  {
+   "pn": "US5649656A",
+   "title": "Receiver hitch boat and canoe rack"
+  },
+  {
+   "pn": "US5662254A",
+   "title": "Rack for vehicles"
+  },
+  {
+   "pn": "US5678743A",
+   "title": "Truck bed extender"
+  },
+  {
+   "pn": "US5695103A",
+   "title": "Bike carrier"
+  },
+  {
+   "pn": "US5752636A",
+   "title": "Truck bed extender"
+  },
+  {
+   "pn": "US5938092A",
+   "title": "Continuously curved drawbar for extending the bed and enhancing load carrying capacity of a transport vehicle"
+  },
+  {
+   "pn": "US5950890A",
+   "title": "Combination roof or bed height load support"
+  },
+  {
+   "pn": "US5996869A",
+   "title": "Hitch mounted cargo carrier"
+  },
+  {
+   "pn": "US6039227A",
+   "title": "Golf bag transportation apparatus for motor vehicles"
+  },
+  {
+   "pn": "US6050627A",
+   "title": "Device for extending the bed of a transport vehicle"
+  },
+  {
+   "pn": "US6070926A",
+   "title": "Truck bed extender system"
+  },
+  {
+   "pn": "US6113171A",
+   "title": "Tailgate extender"
+  },
+  {
+   "pn": "US6129371A",
+   "title": "Dual level hitch"
+  },
+  {
+   "pn": "US6155623A",
+   "title": "Cantilevered trailor"
+  },
+  {
+   "pn": "US6210087B1",
+   "title": "Tail gate load organizing device"
+  },
+  {
+   "pn": "US6237824B1",
+   "title": "Rack system for a vehicle"
+  },
+  {
+   "pn": "US6237823B1",
+   "title": "Hitch supported carrier for a vehicle"
+  },
+  {
+   "pn": "US6244483B1",
+   "title": "Carrier device"
+  },
+  {
+   "pn": "US20020036412A1",
+   "title": "Loading arc for pickup truck"
+  },
+  {
+   "pn": "US6386411B1",
+   "title": "Cantilevered wheeless boat support"
+  },
+  {
+   "pn": "US6443474B1",
+   "title": "High strength extended length trailer hitch"
+  },
+  {
+   "pn": "US6511088B2",
+   "title": "Versitile trailer hitch mounting system"
+  },
+  {
+   "pn": "US6513690B1",
+   "title": "Supplementary cargo carrier for a vehicle"
+  },
+  {
+   "pn": "US6517134B2",
+   "title": "Vehicle utility rack system providing elevated hauling and working stations"
+  },
+  {
+   "pn": "US6520473B2",
+   "title": "Support system for connecting a cooking apparatus to a vehicle"
+  },
+  {
+   "pn": "US6536822B1",
+   "title": "Cargo bed expander including a ramp and method of using the cargo bed expander"
+  },
+  {
+   "pn": "US20030111502A1",
+   "title": "Bicycle transport rack"
+  },
+  {
+   "pn": "US6616022B1",
+   "title": "Bicycle support system"
+  },
+  {
+   "pn": "US20030184048A1",
+   "title": "Pivotable receiver hitch utility arm"
+  },
+  {
+   "pn": "US6648391B1",
+   "title": "Truck bed extension device"
+  },
+  {
+   "pn": "US6662983B2",
+   "title": "Multi-configuration, multi-purpose rack system"
+  },
+  {
+   "pn": "US20040012170A1",
+   "title": "Accessory mounting adapter for a trailer hitch assembly"
+  },
+  {
+   "pn": "US6752303B2",
+   "title": "Carrier device"
+  },
+  {
+   "pn": "US20040245795A1",
+   "title": "Cargo bed extension"
+  },
+  {
+   "pn": "US6913277B2",
+   "title": "Towing hitch extension"
+  },
+  {
+   "pn": "US20060043133A1",
+   "title": "Bicycle carrier to attach a bicycle to a vehicle"
+  },
+  {
+   "pn": "US7114896B2",
+   "title": "Tie down apparatus and method of use"
+  },
+  {
+   "pn": "US7156592B1",
+   "title": "Truck load control apparatus"
+  },
+  {
+   "pn": "US20070024074A1",
+   "title": "Holding rack for mounting on truck tailgates"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20080006666A1",
+   "title": "Hitch carrier device"
+  },
+  {
+   "pn": "US20080006184A1",
+   "title": "Hitch receiver table"
+  },
+  {
+   "pn": "US20080030038A1",
+   "title": "Truck bed extender"
+  },
+  {
+   "pn": "US20090295182A1",
+   "title": "Foldable truck bed extender"
+  },
+  {
+   "pn": "US20090309380A1",
+   "title": "Vehicular Cargo Space Extender"
+  },
+  {
+   "pn": "US7651117B1",
+   "title": "Collapsible trailer apparatus"
+  },
+  {
+   "pn": "US20110017527A1",
+   "title": "Adjustable length delivery vehicle"
+  },
+  {
+   "pn": "US20110024473A1",
+   "title": "Cargo bed extension"
+  },
+  {
+   "pn": "US20110193319A1",
+   "title": "Hitch attached extension for over sized cargo"
+  },
+  {
+   "pn": "US20130037587A1",
+   "title": "Extendable support device utilized with a cargo bed"
+  },
+  {
+   "pn": "US20130284781A1",
+   "title": "Curved Load Support for Use on a Vehicle"
+  },
+  {
+   "pn": "US20140034698A1",
+   "title": "Sign Caddy"
+  },
+  {
+   "pn": "US8894345B1",
+   "title": "Multi-functional vehicular ramp"
+  },
+  {
+   "pn": "US20150021371A1",
+   "title": "Cargo accessory folding mechanism"
+  },
+  {
+   "pn": "US20150035243A1",
+   "title": "Device for transporting back rails"
+  },
+  {
+   "pn": "US9179759B1",
+   "title": "Convertible hammock for a vehicle or ground stand"
+  },
+  {
+   "pn": "US9526319B2",
+   "title": "Vehicle mounted hammock frame"
+  },
+  {
+   "pn": "US9592769B1",
+   "title": "Tow package cargo support"
+  },
+  {
+   "pn": "USD784245S1",
+   "title": "Automobile bicycle rack"
+  },
+  {
+   "pn": "US20170174111A1",
+   "title": "Telescoping pole rack"
+  },
+  {
+   "pn": "US9745153B2",
+   "title": "Truck bed extender with pivoting ramps"
+  },
+  {
+   "pn": "US20170334361A1",
+   "title": "3d modular expandable trailer hitch mounting array system"
+  },
+  {
+   "pn": "US10501023B1",
+   "title": "Vehicle bicycle rack"
+  },
+  {
+   "pn": "US20210147018A1",
+   "title": "Bike rack trailer for transporting bicycles or other cargo"
+  },
+  {
+   "pn": "US20210206309A1",
+   "title": "Kayak Transporting Apparatus"
+  },
+  {
+   "pn": "USD948411S1",
+   "title": "Roof rack for utility terrain vehicle"
+  },
+  {
+   "pn": "US20230204759A1",
+   "title": "Modular motor vehicle integrated carrier rack and storage system with universal connections"
+  },
+  {
+   "pn": "US20240336308A1",
+   "title": "Load bearing vehicle attachment series"
+  }
+ ],
+ "events": [
+  {
+   "date": "2006-03-24",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2006-03-24",
+   "type": "priority",
+   "title": "Priority to US11/388,998"
+  },
+  {
+   "date": "2007-07-17",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2007-07-17",
+   "type": "publication",
+   "title": "Publication of US7243966B1"
+  },
+  {
+   "date": "2026-03-24",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}
