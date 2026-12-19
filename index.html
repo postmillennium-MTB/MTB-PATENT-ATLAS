@@ -3,6 +3,19 @@
 <html lang="en" data-theme="wmbc">
 <head>
 <meta charset="UTF-8">
+<!-- Content Security Policy (added 2026-12-19). What it does: the page may
+     load images and fonts only from this site (or data: / blob: / a local
+     file when double-clicked), may not load any outside script, stylesheet,
+     frame or plugin, may not send data anywhere (connect-src 'none'), and its
+     forms may not submit anywhere. What it can't do: inline script is still
+     allowed ('unsafe-inline'), because the whole app is one inline <script>
+     plus onerror= handlers, so it is a backstop, not a full XSS guard; the
+     main guard is escAttr() and the data check. frame-ancestors is ignored
+     in a <meta> tag, so embedding on postmillenniumrenaissance.com and
+     Pinkbike is unaffected. If a new feature needs an outside resource, add
+     its host to the matching directive here, or it will silently not load
+     (tools/quality_check.js fails on the console error it logs). -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob: file:; font-src 'self' data: file:; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" href="favicon.ico">
 <link rel="icon" type="image/png" href="favicon-32x32.png">
