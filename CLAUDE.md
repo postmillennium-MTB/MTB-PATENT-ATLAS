@@ -138,6 +138,7 @@ For his usual "batches of 7" request, see *Batches of 7* below instead.
   j: "DE",            // optional; omit for US
   np: true,           // optional; confirmed no patent: true|"trademark"|"standard"|"secret"
   cat: "susp",        // susp fork drive wheel comp emtb frame transport tech
+  tool: true,         // optional, hidden; see "Tool cards" below
   st: "active",       // active expired pending unknown
   exp: 2016,          // estimated expiry year (tools/patent_term.js), or null
   b: [],              // licensor acquired givenaway litigated priorart
@@ -148,6 +149,16 @@ For his usual "batches of 7" request, see *Batches of 7* below instead.
   long:{en,fr}, searchUrl, recordUrl, nogp   // optional, rare
 }
 ```
+
+**Tool cards (`tool: true`, since 2026-12-19).** Jon chose to keep tools inside
+Components rather than make a tenth category, but to track them. So a repair or
+maintenance tool card (work stands, multi-tools, chain tools, wheel truing and
+tension tools, pumps and inflators, tubeless plug tools, cleaning and lube
+devices, bike storage, locks) carries `tool: true`. Nothing on the page reads
+it; it is a behind-the-scenes list. `verify_data.js` checks it is `true` and the
+card is `cat: "comp"`. List them with `grep -c '"tool":true' index.html`.
+Not tagged, pending Jon's call: Peaty's CO2 inflator (Wheels), Specialized SWAT
+storage (Frame), the CamelBak pack, the wheel anti-theft lock, the OneUp portfolio.
 
 Number formats, the two no-patent cases, `searchUrl`, `long`, card links and
 `REF_ALIASES`: `docs/card-checklist.md`, with the full rules under
