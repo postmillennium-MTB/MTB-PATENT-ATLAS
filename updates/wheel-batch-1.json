@@ -1,0 +1,8 @@
+{
+  "readme": "Wheels & Tires batch 1, seven most-cited wheel patents not yet carded (Google Patents \"Cited by\" counts in brackets): Raphael Schlanger quick-release hub US 6,089,675 (86); Compositech carbon-bodied rim US 5,975,645 (64); Shimano hub with a recessed drive-side flange US 6,382,381 (59); Richard Campbell liquid-crystal-fiber spoke wheel US 6,036,281 (48); Alex rim with an outboard spoke seat US 6,145,937 (45); Inoac / Araya tubeless spoked rim US 6,155,651 (44); Raphael Schlanger wheel with spokes molded into the hub flange US 6,520,595 (42). All tier v on Google Patents. US 6,382,381, 6,145,937 and 6,155,651 are listed as fee-lapsed, so exp shows Google's term date. The two continuations-in-part of US 6,520,595 (US 6,899,401 and 7,357,459) are named on its card, not carded.",
+  "whats_new": {
+    "go": "6089675",
+    "en": "Seven new Wheels & Tires cards, the most-cited wheel patents not yet in the Atlas, led by Raphael Schlanger's 1997 quick-release hub",
+    "fr": "Sept nouvelles fiches Roues et pneus, les brevets de roue les plus cités absents de l'Atlas, en tête le moyeu à blocage rapide de Raphael Schlanger de 1997"
+  }
+}
