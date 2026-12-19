@@ -1,0 +1,124 @@
+{
+ "number": "US12275376",
+ "title": "Hydraulic e-bike carrier",
+ "inventors": [
+  "Jeffrey L. Dunham"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Mid Eastern Entpr Inc",
+  "Danny R. Johnson",
+  "Crouch Samuel Wesley",
+  "1Upusa.Com, Llc",
+  "James Ira Mercurio",
+  "Peter D. Schroeder",
+  "Quietkat, Inc.",
+  "Carl O. Whited, Jr.",
+  "Teresa Lollie",
+  "Mid Eastern Entpr Inc",
+  "Danny R. Johnson",
+  "Crouch Samuel Wesley",
+  "1Upusa.Com, Llc",
+  "Peter D. Schroeder",
+  "Teresa Lollie",
+  "James Ira Mercurio",
+  "Quietkat, Inc.",
+  "Carl O. Whited, Jr."
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US18/809,492",
+ "priority_date": "2024-08-20",
+ "filing_date": "2024-08-20",
+ "publication_date": "2025-04-15",
+ "grant_date": "2025-04-15",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2044-08-20",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A vehicle-mounted bike carrier specifically designed for electric bicycles, featuring a hydraulic lifting mechanism for easy loading and unloading, a sliding hitch for convenient access to the vehicle's tailgate or trunk, foldable cradles for the wheels, and a compact design for easy storage. The carrier allows users, especially those with limited physical strength, to transport heavy e-bikes safely and efficiently.",
+ "family": [
+  "US12275376B1"
+ ],
+ "cites": [
+  {
+   "pn": "US3207396A",
+   "title": "Readily attachable carrier structure and trailer hitch for vehicles"
+  },
+  {
+   "pn": "US6502730B2",
+   "title": "Carrier rack for vehicle"
+  },
+  {
+   "pn": "US20040004099A1",
+   "title": "Motorcycle lifting device and carrier rack assembly"
+  },
+  {
+   "pn": "US20190176552A1",
+   "title": "Cable lock adjustable vehicle hitch"
+  },
+  {
+   "pn": "US11447076B1",
+   "title": "Multi-purpose cargo carrier for transporting bicycles and other items by a vehicle"
+  },
+  {
+   "pn": "US20230001860A1",
+   "title": "Raisable bike rack and associated systems and methods"
+  },
+  {
+   "pn": "US20240075885A1",
+   "title": "Pivotable bicycle rack"
+  },
+  {
+   "pn": "US20240208429A1",
+   "title": "Lift for a transport rack"
+  },
+  {
+   "pn": "US20240336206A1",
+   "title": "Vehicle mounted bicycle carrier"
+  }
+ ],
+ "cited_by": [],
+ "events": [
+  {
+   "date": "2024-08-20",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2024-08-20",
+   "type": "priority",
+   "title": "Priority to US18/809,492"
+  },
+  {
+   "date": "2024-09-09",
+   "type": "priority",
+   "title": "Priority to US29/961,967"
+  },
+  {
+   "date": "2025-04-15",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2025-04-15",
+   "type": "publication",
+   "title": "Publication of US12275376B1"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2044-08-20",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}
