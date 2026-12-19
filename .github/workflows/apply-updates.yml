@@ -1,5 +1,5 @@
 # Finishes a merged pull request on main: turns its update note into the
-# README "Recent updates" bullet and the What's new line, and brings every
+# CHANGELOG.md bullet and the What's new line, and brings every
 # hand-written count up to date. Then it commits straight to main.
 #
 # Why this exists (2026-12-04): every card PR used to edit the same lines
@@ -66,7 +66,7 @@ jobs:
               exit 0
             fi
             COUNTS_STRICT=1 BASE_REF=HEAD node tools/verify_data.js > verify.log || { tail -40 verify.log; exit 1; }
-            git add -A README.md index.html updates docs/atlas-cards.csv
+            git add -A README.md CHANGELOG.md index.html updates docs/atlas-cards.csv
             git commit -m "Apply update notes and sync counts"
             if git push origin HEAD:main; then exit 0; fi
             echo "main moved while applying; retrying ($attempt)"

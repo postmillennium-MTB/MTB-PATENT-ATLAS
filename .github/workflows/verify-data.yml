@@ -37,6 +37,7 @@ on:
       - "updates/**"
       - "tools/atlas_data.js"
       - "README.md"
+      - "CHANGELOG.md"
       - "tools/smoke_test.js"
       - "tools/quality_check.js"
       - "tools/build_card_pages.js"
