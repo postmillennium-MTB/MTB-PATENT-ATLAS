@@ -151,14 +151,14 @@ For his usual "batches of 7" request, see *Batches of 7* below instead.
 ```
 
 **Tool cards (`tool: true`, since 2026-12-19).** Jon chose to keep tools inside
-Components rather than make a tenth category, but to track them. So a repair or
-maintenance tool card (work stands, multi-tools, chain tools, wheel truing and
-tension tools, pumps and inflators, tubeless plug tools, cleaning and lube
-devices, bike storage, locks) carries `tool: true`. Nothing on the page reads
-it; it is a behind-the-scenes list. `verify_data.js` checks it is `true` and the
-card is `cat: "comp"`. List them with `grep -c '"tool":true' index.html`.
-Not tagged, pending Jon's call: Peaty's CO2 inflator (Wheels), Specialized SWAT
-storage (Frame), the CamelBak pack, the wheel anti-theft lock, the OneUp portfolio.
+their categories rather than make a tenth one, but to track them. So a repair,
+maintenance or carry tool card (work stands, multi-tools, chain tools, wheel
+truing and tension tools, pumps and inflators, tubeless plug tools, cleaning
+and lube devices, bike storage, locks, packs) carries `tool: true`. Nothing on
+the page reads it; it is a behind-the-scenes list, and the card keeps its own
+`cat` (most are `comp`; Peaty's inflator is `wheel`, Specialized SWAT is
+`frame`). `verify_data.js` checks it is `true`. List them with
+`grep -c '"tool":true' index.html`.
 
 Number formats, the two no-patent cases, `searchUrl`, `long`, card links and
 `REF_ALIASES`: `docs/card-checklist.md`, with the full rules under

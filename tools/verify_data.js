@@ -627,9 +627,9 @@ const { checkNote, readNotes } = require('./apply_updates');
     (d.b || []).forEach(x => { if (!BADGE_KEYS.has(x)) schema.push(`${id}: badge "${x}" is not a badge key`); });
     if (d.pt != null && !PT_KEYS.has(d.pt)) schema.push(`${id}: pt "${d.pt}" is not design|trademark`);
     // tool: hidden marker for repair/maintenance tool cards (Jon, 2026-12-19). Not shown
-    // anywhere on the page; tools stay inside Components, so a tagged card must be cat "comp".
+    // anywhere on the page and not a category: a tagged card keeps its own cat (most are
+    // "comp"; Peaty's inflator is "wheel", Specialized SWAT is "frame").
     if (d.tool != null && d.tool !== true) schema.push(`${id}: tool must be true or omitted`);
-    if (d.tool === true && d.cat !== 'comp') schema.push(`${id}: tool card must be cat "comp" (tools live inside Components)`);
     if (d.np != null && !NP_VALUES.has(d.np)) schema.push(`${id}: np must be true, "trademark", "standard" or "secret"`);
     if (!Number.isInteger(d.y) || d.y < FIRST_YEAR || d.y > THIS_YEAR) schema.push(`${id}: y (filed) ${d.y} is not a year between ${FIRST_YEAR} and ${THIS_YEAR}`);
     if (d.g != null && (!Number.isInteger(d.g) || d.g < d.y || d.g > THIS_YEAR)) schema.push(`${id}: g (granted) ${d.g} must be a year, not before y ${d.y}, not after ${THIS_YEAR}`);
