@@ -47,7 +47,7 @@ const c = {
 
 const row = (label, key) => [new RegExp(`(\\| \\*\\*${label}\\*\\* \\| )[^|]*?( \\|)`), key];
 const README_RULES = [
-  [/(An interactive timeline of mountain bike intellectual property: )\d+( patents and applications spanning )\d{4}( to )\d{4}/,
+  [/(An interactive timeline of mountain bike intellectual property: )\d+( entries \(patents, applications and a few inventions confirmed never patented\) spanning )\d{4}( to )\d{4}/,
     m => `${m[1]}${c.total}${m[2]}${c.yMin}${m[3]}${c.yMax}`],
   row('Total entries', 'total'),
   [/(\| \*\*Year range\*\* \| )[^|]*?( \|)/, m => `${m[1]}${c.yMin} – ${c.yMax}${m[2]}`],
