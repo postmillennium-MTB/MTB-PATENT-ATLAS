@@ -9009,8 +9009,8 @@ let openRef=null;
    The All list can hold 1,000+ cards, and building every card's HTML at once
    took 1.35 s on a slowed phone (CI quality check, 2026-12-20), with the page
    frozen meanwhile. render() now builds the first LIST_FIRST_BATCH cards and
-   queues the rest; scheduleListStep() appends them LIST_BATCH at a time,
-   letting the browser paint and answer taps between steps. The whole list
+   queues the rest; scheduleListStep() appends them LIST_BATCH at a time in
+   idle time, letting the browser paint and answer taps between steps. The whole list
    still exists about a second later, so the browser's own find (Ctrl+F) and
    anything else that reads the page see every card. Code that looks a card
    or an era up by id calls fillList() first, which builds whatever is still
@@ -9018,7 +9018,9 @@ let openRef=null;
    jumps, Back/Forward). Tours, the non-bike Rabbit Hole and the search's
    "Best matches" block are short and are built whole, as before. */
 const LIST_FIRST_BATCH=60;  // cards built inside render(): a few screens of any view. Raise it and the first paint slows; lower it and a fast scroller may reach the end of what is built.
-const LIST_BATCH=80;        // cards per background step after that, ~0.1 s each on a slowed phone. Larger steps finish sooner but freeze the page for longer each time.
+const LIST_BATCH=20;        // cards per background step, ~25 ms each on a slowed phone. 80 made scrolling stutter while the list filled in (CI, 2026-12-20); smaller steps finish later but never hold a frame for long.
+const LIST_IDLE_MIN_MS=8;   // inside an idle period, start another step only while at least this much idle time is left
+const LIST_IDLE_TIMEOUT_MS=300; // longest wait for an idle period (e.g. during a long scroll) before a step runs anyway
 var listQueue=null;         // var, not let: hoisted, so a render() that runs before this line cannot hit the temporal dead zone. {tl, jobs, i, …} while cards remain to be built; null once the list is complete or replaced
 /* Builds the next n queued cards (Infinity = all of them). wire=false only for
    the first batch, which render() wires along with the rest of the list. */
@@ -9047,9 +9049,18 @@ function listStep(n,wire){
   if(!q.mark) q.mark=q.tl.lastElementChild;
   if(q.i>=q.jobs.length) listQueue=null;
 }
+/* Steps run in the browser's idle time (requestIdleCallback) so they fall
+   between scroll frames rather than in them; where that is missing (older
+   Safari), one step per task via setTimeout. */
 function scheduleListStep(){
   const q=listQueue; if(!q) return;
-  setTimeout(()=>{ if(listQueue!==q) return; listStep(LIST_BATCH); scheduleListStep(); },0);
+  const run=dl=>{
+    if(listQueue!==q) return;
+    do{ listStep(LIST_BATCH); } while(listQueue===q && dl && dl.timeRemaining()>LIST_IDLE_MIN_MS);
+    scheduleListStep();
+  };
+  if(window.requestIdleCallback) requestIdleCallback(run,{timeout:LIST_IDLE_TIMEOUT_MS});
+  else setTimeout(run,0);
 }
 /* Builds every card still queued, at once. Call before looking a card up. */
 function fillList(){ if(listQueue) listStep(Infinity); }
