@@ -1,0 +1,77 @@
+{
+ "number": "JP5965346B2",
+ "title": "tent",
+ "inventors": [
+  "太 山井",
+  "太 山井"
+ ],
+ "assignee_original": [
+  "Snow Peak Inc",
+  "Общество с ограниченной ответственностью \"Компания Лотос\"",
+  "株式会社タナクロ",
+  "Sierra Designs",
+  "Moskoselkaatan Ab",
+  "Kobayashi Yoshiaki",
+  "The Coleman Company, Inc."
+ ],
+ "assignee_current": [
+  "Snow Peak Inc"
+ ],
+ "application": "JP2013078871A",
+ "priority_date": "2013-04-04",
+ "filing_date": "2013-04-04",
+ "publication_date": "2016-08-03",
+ "grant_date": "2016-08-03",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2033-04-04",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "",
+ "family": [
+  "JP2014201958A",
+  "JP5965346B2"
+ ],
+ "cites": [],
+ "cited_by": [],
+ "events": [
+  {
+   "date": "2013-04-04",
+   "type": "filed",
+   "title": "Application filed by Snow Peak Inc"
+  },
+  {
+   "date": "2013-04-04",
+   "type": "priority",
+   "title": "Priority to JP2013078871A"
+  },
+  {
+   "date": "2014-10-27",
+   "type": "publication",
+   "title": "Publication of JP2014201958A"
+  },
+  {
+   "date": "2016-08-03",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2016-08-03",
+   "type": "publication",
+   "title": "Publication of JP5965346B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2033-04-04",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}
