@@ -747,6 +747,10 @@ h1{line-height:1.02;text-transform:var(--head-transform);margin-top:var(--sp-3);
 .scroller::after{right:0;background:linear-gradient(270deg,var(--surface),transparent)}
 .scroller.can-left::before{opacity:1}
 .scroller.can-right::after{opacity:1}
+/* Find box at the start of the Inventors and Brands rows (addRowFind). */
+.row-find{flex:0 0 auto;align-self:center;width:9.5em;min-height:28px;padding:var(--sp-1) var(--sp-2);border:1px solid var(--card-border);border-radius:999px;background:var(--surface);color:var(--ink);font:inherit;font-size:var(--fs-xs)}
+.row-find:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.chip[hidden]{display:none}
 .showall-btn{flex:0 0 auto;align-self:center;border:1px dashed var(--spine);background:transparent;color:var(--primary);border-radius:999px;padding:var(--sp-1) var(--sp-3);font-size:var(--fs-2xs);font-weight:600;font-family:var(--font-body);cursor:pointer;min-height:34px;white-space:nowrap}
 .scroller.expanded .frow{flex-wrap:wrap;overflow-x:visible}
 .scroller.expanded .scroll-btn{display:none!important}
@@ -4381,7 +4385,7 @@ const T = {
     stepLabel:n=>`${n}yr`,
     timelineEras:"Timeline eras",
     searchPlaceholder:"Search — title, inventor, brand, patent number…",
-    tabCategory:"Category", tabStatus:"Status", tabStory:"Story", tabInventors:"Inventors", tabBrands:"Brands",
+    tabCategory:"Category", tabStatus:"Status", tabStory:"Story", findInventor:"Find an inventor", findBrand:"Find a brand", tabInventors:"Inventors", tabBrands:"Brands",
     tabAll:"All", tabStats:"Atlas", tabFights:"Fights", tabFavorites:"Favorites",
     favAdd:"Add to favorites", favRemove:"Remove from favorites",
     favEmpty:"No favorites yet — tap the heart on any entry to save it here.",
@@ -4599,7 +4603,7 @@ const T = {
     stepLabel:n=>`${n} an${n===1?"":"s"}`,
     timelineEras:"Chronologie des époques",
     searchPlaceholder:"Rechercher — titre, inventeur, marque, numéro de brevet…",
-    tabCategory:"Catégorie", tabStatus:"Statut", tabStory:"Histoire", tabInventors:"Inventeurs", tabBrands:"Marques",
+    tabCategory:"Catégorie", tabStatus:"Statut", tabStory:"Histoire", findInventor:"Chercher un inventeur", findBrand:"Chercher une marque", tabInventors:"Inventeurs", tabBrands:"Marques",
     tabAll:"Tout", tabStats:"Atlas", tabFights:"Batailles", tabFavorites:"Favoris",
     favAdd:"Ajouter aux favoris", favRemove:"Retirer des favoris",
     favEmpty:"Aucun favori pour l'instant — touchez le cœur sur une fiche pour l'enregistrer ici.",
@@ -5259,7 +5263,14 @@ Object.entries(BADGES).forEach(([k])=>{
   if(k==="priorart"){ const info=document.createElement("span"); info.className="chip-info"; info.setAttribute("aria-hidden","true"); info.textContent="ⓘ"; b.appendChild(info); }
 });
 INVENTORS.forEach(({label,key})=>chip(label,state.inv,key,$("#rowInv"),"inv"));
-BRANDS.forEach(brand=>chip(brand,state.brand,brand,$("#rowBrand"),"brand"));
+/* Brands are listed most-carded first (ties keep BRANDS order), so the names a
+   reader is likeliest to want lead a row of ~300. INVENTORS keep their
+   hand-picked order. */
+(()=>{
+  const n={}; D.forEach(d=>(d.who||[]).forEach(w=>{n[w]=(n[w]||0)+1;}));
+  BRANDS.map((b,i)=>({b,i})).sort((x,y)=>(n[y.b]||0)-(n[x.b]||0)||x.i-y.i)
+    .forEach(({b})=>chip(b,state.brand,b,$("#rowBrand"),"brand"));
+})();
 
 /* ======== SCROLLABLE ROW CONTROLS (arrows + show all) ======== */
 function setupScroller(scrollerId, rowId){
@@ -5309,6 +5320,33 @@ function setupScroller(scrollerId, rowId){
 const updCat=setupScroller("scrollCat","rowCat");
 const updInv=setupScroller("scrollInv","rowInv");
 const updBrand=setupScroller("scrollBrand","rowBrand");
+
+/* ======== FIND BOX FOR THE LONG CHIP ROWS ========
+   The Inventors (~80) and Brands (~300) rows get a small search box after
+   their label: typing hides the chips whose name doesn't contain the text
+   (accents and case ignored). A selected chip always stays visible so a
+   reader can still switch it off. Purely a display filter: it changes no
+   filter state and nothing in the URL. */
+function addRowFind(rowId,phKey,update){
+  const row=document.getElementById(rowId); if(!row) return;
+  const fold=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+  const box=document.createElement("input");
+  box.type="search"; box.className="row-find"; box.autocomplete="off";
+  box.dataset.i18nPlaceholder=phKey; box.placeholder=t(phKey);
+  box.dataset.i18nAriaLabel=phKey; box.setAttribute("aria-label",t(phKey));
+  const label=row.querySelector(".flabel");
+  (label?label.after(box):row.prepend(box));
+  box.addEventListener("input",()=>{
+    const q=fold(box.value.trim());
+    row.querySelectorAll(".chip").forEach(c=>{
+      c.hidden = !!q && !c.classList.contains("on") && !fold(c.textContent).includes(q);
+    });
+    row.scrollLeft=0;
+    if(update) update();
+  });
+}
+addRowFind("rowInv","findInventor",updInv);
+addRowFind("rowBrand","findBrand",updBrand);
 
 /* ======== FILTER TABS ======== */
 const TAB_DEFS=[
