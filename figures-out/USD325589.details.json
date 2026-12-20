@@ -1,0 +1,108 @@
+{
+ "number": "USD325589",
+ "title": "Grease gun",
+ "inventors": [
+  "Charles B. Cunningham",
+  "Stephen M. Potts",
+  "Mark J. Slate"
+ ],
+ "assignee_original": [
+  "NEC Corp",
+  "Ying-Chieh Liao",
+  "Kellogg Mfg Co",
+  "Orin A Rice",
+  "Deming Co",
+  "Onthauk P",
+  "American Cyanamid Company",
+  "Kellogg Mfg Co",
+  "Deming Co",
+  "Orin A Rice",
+  "Onthauk P",
+  "American Cyanamid Company",
+  "Ying-Chieh Liao"
+ ],
+ "assignee_current": [
+  "NEC Corp"
+ ],
+ "application": "US07/400,263",
+ "priority_date": "1989-08-29",
+ "filing_date": "1989-08-29",
+ "publication_date": "1992-04-21",
+ "grant_date": "1992-04-21",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2006-04-21",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "",
+ "family": [
+  "USD325589S"
+ ],
+ "cites": [
+  {
+   "pn": "US1320858A",
+   "title": "hitch"
+  },
+  {
+   "pn": "US1434117A",
+   "title": "Grease gun"
+  },
+  {
+   "pn": "US1474118A",
+   "title": "Grease carton"
+  },
+  {
+   "pn": "US1583533A",
+   "title": "Grease gun"
+  },
+  {
+   "pn": "US3236417A",
+   "title": "Standable paste dispenser tube"
+  },
+  {
+   "pn": "USD262094S",
+   "title": "Dispensing container for cream or gel materials or the like"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "USD752123S1",
+   "title": "Oil injector"
+  }
+ ],
+ "events": [
+  {
+   "date": "1989-08-29",
+   "type": "filed",
+   "title": "Application filed by NEC Corp"
+  },
+  {
+   "date": "1989-08-29",
+   "type": "priority",
+   "title": "Priority to US07/400,263"
+  },
+  {
+   "date": "1992-04-21",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1992-04-21",
+   "type": "publication",
+   "title": "Publication of USD325589S"
+  },
+  {
+   "date": "2006-04-21",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

@@ -1,0 +1,526 @@
+{
+ "number": "US4763957",
+ "title": "Bicycle hub constructions and lubrication thereof",
+ "inventors": [
+  "Paul W. Poehlmann",
+  "Mark J. Slate",
+  "Stephen M. Potts",
+  "Charles B. Cunningham"
+ ],
+ "assignee_original": [
+  "WILDERNESS BICYCLE Inc",
+  "Custom Chrome, Inc.",
+  "Alan Nichols",
+  "Klein Gary G",
+  "Phillips Cal M",
+  "Phillips Harley V",
+  "Hulleman Techniek B.V.",
+  "Shimano, Inc.",
+  "Industri Ab Thule",
+  "S.A.F.E.-Q.R. Corporation",
+  "Garvey; Brian M.",
+  "Allsteel Inc.",
+  "Gonzales; Michael",
+  "Lin; Joy",
+  "S.A.F.E.-Q.R. Corporation",
+  "Casillas; Anthony",
+  "Lin; Wen-Hwa",
+  "Dietrick Sports Products, Inc.",
+  "S.A.F.E.-Q.R. Corporation",
+  "Stewart; Christopher R.",
+  "Shimano, Inc.",
+  "S.A.F.E.-Q.R. Corporation",
+  "Schlanger; Raphael",
+  "John V. Stewart",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "株式会社岛野",
+  "Andreas Greber",
+  "Meritor Heavy Vehicle Technology, Llc",
+  "Franz-Josef Puttmann",
+  "Mavic S.A.",
+  "Salomon S.A.",
+  "Shimano Inc.",
+  "David Montague",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Foley Aaron J",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Jtekt Corporation",
+  "Cusack Douglas A",
+  "Hitachi Construction Machinery Co., Ltd.",
+  "Alan William Bartels",
+  "Ashman J Leonard",
+  "Trek Bicycle Corporation",
+  "Yakima Produtcs, Inc.",
+  "Yakima Products, Inc.",
+  "Ford Global Technologies, Llc",
+  "Deere & Company",
+  "Fox Factory, Inc.",
+  "Yu-Chen Liu",
+  "Dana Heavy Vehicle Systems Group, Llc",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Stemco Products, Inc.",
+  "Flexicon Corporation",
+  "Fox Factory, Inc.",
+  "Juy Lueien Charles Hippolyte",
+  "Int Harvester Co",
+  "Wilhelm Martini",
+  "Electric And Machine Company",
+  "Thurston Inc",
+  "Maeda Industries, Ltd.",
+  "Am General Corp.",
+  "D. W. Nicholson Corporation",
+  "Juy Lueien Charles Hippolyte",
+  "Int Harvester Co",
+  "Wilhelm Martini",
+  "Electric And Machine Company",
+  "Thurston Inc",
+  "Maeda Industries, Ltd.",
+  "Am General Corp.",
+  "D. W. Nicholson Corporation",
+  "Phillips Cal M",
+  "Custom Chrome, Inc.",
+  "Alan Nichols",
+  "Klein Gary G",
+  "Klein Gary G",
+  "Hulleman Techniek B.V.",
+  "Phillips Harley V",
+  "Gonzales; Michael",
+  "Shimano, Inc.",
+  "Industri Ab Thule",
+  "Industri Ar Thule",
+  "S.A.F.E.-Q.R. Corporation",
+  "Stewart; Christopher R.",
+  "Garvey; Brian M.",
+  "Allsteel Inc.",
+  "Lin; Joy",
+  "S.A.F.E.-Q.R. Corporation",
+  "Dietrick Sports Products, Inc.",
+  "Casillas; Anthony",
+  "S.A.F.E.-Q.R. Corporation",
+  "Shimano, Inc.",
+  "Lin; Wen-Hwa",
+  "S.A.F.E.-Q.R. Corporation",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Schlanger; Raphael",
+  "John V. Stewart",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Franz-Josef Puttmann",
+  "Meritor Heavy Vehicle Technology, Llc",
+  "Andreas Greber",
+  "Andreas Greber",
+  "Salomon S.A.",
+  "Mavic S.A.",
+  "Salomon S.A.",
+  "Salomon S.A.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Innovation Development Corporation",
+  "David Montague",
+  "David Montague",
+  "David Montague",
+  "David Montague",
+  "David Montague",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Foley Aaron J",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Andrew Laird",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Jtekt Corporation",
+  "Jtekt Corporation",
+  "Trek Bicycle Corporation",
+  "Trek Bicycle Corporation",
+  "Trek Bicycle Corporation",
+  "Trek Bicycle Corporation",
+  "Cusack Douglas A",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Hitachi Construction Machinery Co., Ltd.",
+  "The Raymond Corporation",
+  "Alan William Bartels",
+  "Ashman J Leonard",
+  "Trek Bicycle Corporation",
+  "Dana Heavy Vehicle Systems Group, Llc",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Produtcs, Inc.",
+  "Ford Global Technologies, Llc",
+  "ФОРД ГЛОУБАЛ ТЕКНОЛОДЖИЗ, ЭлЭлСи",
+  "Deere & Company",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yu-Chen Liu",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Flexicon Corporation",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Stemco Products, Inc.",
+  "Stemco Products, Inc."
+ ],
+ "assignee_current": [
+  "WILDERNESS BICYCLE Inc"
+ ],
+ "application": "US06/926,340",
+ "priority_date": "1986-11-03",
+ "filing_date": "1986-11-03",
+ "publication_date": "1988-08-16",
+ "grant_date": "1988-08-16",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2006-11-03",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "The forks of a bicycle receive an axle having threaded ends. A tube surrounds the axle and carries ball bearings on which a wheel housing is rotatable with a space between the tube and the housing. Specially shaped seals engage the wheel housing and the tube between the ball bearings to keep lubricant out of the space between the seals. A special lever lock on one end of the axle cooperates with a nut on the other end of the axle to draw together the parts engaged with the axle, the tube and the housing.",
+ "family": [
+  "US4763957A"
+ ],
+ "cites": [
+  {
+   "pn": "US2677984A",
+   "title": "Nut system"
+  },
+  {
+   "pn": "US2926968A",
+   "title": "Track roller mounting means for endless track vehicles"
+  },
+  {
+   "pn": "GB890344A",
+   "title": "Bearings for rollers in troughs or tanks containing liquid"
+  },
+  {
+   "pn": "CA928369A",
+   "title": "Seal for conveyor roller bearing"
+  },
+  {
+   "pn": "US3922018A",
+   "title": "Separable bearing axle assembly and supported hub of a bicycle wheel or the like"
+  },
+  {
+   "pn": "US4400038A",
+   "title": "Quick-release type hub for bicycles"
+  },
+  {
+   "pn": "US4440451A",
+   "title": "Vehicle hub with bearing removable feature"
+  },
+  {
+   "pn": "US4492416A",
+   "title": "Cable wheel mounting for cable cars"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US4880280A",
+   "title": "Motorcycle wheel hub and flange assembly"
+  },
+  {
+   "pn": "US4971397A",
+   "title": "Tuffnut (bicycle wheel mounting assembly)"
+  },
+  {
+   "pn": "US5002297A",
+   "title": "Large diameter rigid lightweight fork and steering assembly for bicycles"
+  },
+  {
+   "pn": "US5152729A",
+   "title": "Bicycle trainer"
+  },
+  {
+   "pn": "US5165762A",
+   "title": "Bicycle wheel quick-release apparatus"
+  },
+  {
+   "pn": "US5246087A",
+   "title": "Device for radially transporting a medium to a rotating station"
+  },
+  {
+   "pn": "US5257855A",
+   "title": "Quick release apparatus having a lock mechanism"
+  },
+  {
+   "pn": "US5362173A",
+   "title": "Lockable quick release mechanism"
+  },
+  {
+   "pn": "US5383716A",
+   "title": "Quick-release bicycle axle fastener"
+  },
+  {
+   "pn": "US5476020A",
+   "title": "Workpiece and handlebar adjustment apparatus"
+  },
+  {
+   "pn": "US5488808A",
+   "title": "Interlock for wall panel system"
+  },
+  {
+   "pn": "US5494390A",
+   "title": "Quick release mechanism for securing parts to bicycles"
+  },
+  {
+   "pn": "US5526661A",
+   "title": "Quick-release holding down device for bicycle"
+  },
+  {
+   "pn": "US5567020A",
+   "title": "Quick-release bicycle axle fastener"
+  },
+  {
+   "pn": "US5595392A",
+   "title": "In-line roller ice skate combination"
+  },
+  {
+   "pn": "US5626060A",
+   "title": "Bicycle bottom bracket and bearing axle arrangement"
+  },
+  {
+   "pn": "US5630652A",
+   "title": "Releasable axle assembly for skate wheels"
+  },
+  {
+   "pn": "US5653512A",
+   "title": "Quick-release bicycle axle fastener nut"
+  },
+  {
+   "pn": "US5673925A",
+   "title": "Quick release skewer system"
+  },
+  {
+   "pn": "US5909931A",
+   "title": "Bicycle hub"
+  },
+  {
+   "pn": "US5961186A",
+   "title": "Quick-release bicycle axle fastener"
+  },
+  {
+   "pn": "US6089675A",
+   "title": "Quick release bicycle hub assembly"
+  },
+  {
+   "pn": "US6260931B1",
+   "title": "Safe quick-release bicycle axle fastener"
+  },
+  {
+   "pn": "US6422441B1",
+   "title": "Apparatus for securing recreational equipment to vehicle-mounted racks"
+  },
+  {
+   "pn": "US6425509B1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US6431423B1",
+   "title": "Assembly for carrying a bicycle on a vehicle"
+  },
+  {
+   "pn": "CN1102112C",
+   "title": "Bicycle hub"
+  },
+  {
+   "pn": "US20030098556A1",
+   "title": "Inline roller skate"
+  },
+  {
+   "pn": "US6585331B2",
+   "title": "Tubular axle beam"
+  },
+  {
+   "pn": "US20040131426A1",
+   "title": "Device for breaking up pipelines"
+  },
+  {
+   "pn": "US20040251736A1",
+   "title": "Central hub for a bicycle wheel and a bicycle wheel equipped with such hub"
+  },
+  {
+   "pn": "US20060108859A1",
+   "title": "Device, including a quick-tightening mechanism, for a cantilevered mounting of a wheel to the frame of a bicycle"
+  },
+  {
+   "pn": "US20060284475A1",
+   "title": "Bicycle hub sealing structure"
+  },
+  {
+   "pn": "US20070052286A1",
+   "title": "Quick release bicycle wheel"
+  },
+  {
+   "pn": "US20070119887A1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "USD561680S1",
+   "title": "Fork mount bicycle carrier"
+  },
+  {
+   "pn": "USD562218S1",
+   "title": "Fork mount bicycle carrier"
+  },
+  {
+   "pn": "US20080053926A1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US20080191545A1",
+   "title": "Axles, Such as for Bicycles"
+  },
+  {
+   "pn": "US20080211296A1",
+   "title": "Bicycle quick release structure"
+  },
+  {
+   "pn": "US20080284127A1",
+   "title": "Bicycle wheel securing structure"
+  },
+  {
+   "pn": "US20090175569A1",
+   "title": "Bearing apparatus"
+  },
+  {
+   "pn": "US20090261648A1",
+   "title": "Bicycle wheel quick release assembly"
+  },
+  {
+   "pn": "US20110200282A1",
+   "title": "Vehicle drive unit for dump truck"
+  },
+  {
+   "pn": "US20120200054A1",
+   "title": "Wheel support assembly for a vehicle"
+  },
+  {
+   "pn": "US20120261979A1",
+   "title": "Highly efficient fixed gap bicycle axel skewer and method of use"
+  },
+  {
+   "pn": "US8820854B2",
+   "title": "Bicycle wheel quick release assembly with clockable handle"
+  },
+  {
+   "pn": "US9283884B2",
+   "title": "Attachment devices for vehicle rooftop rack accessories"
+  },
+  {
+   "pn": "US9376063B2",
+   "title": "Vehicle carrier system"
+  },
+  {
+   "pn": "US9457630B2",
+   "title": "Towing device"
+  },
+  {
+   "pn": "US9599163B2",
+   "title": "External bearing seal arrangement"
+  },
+  {
+   "pn": "US9796446B2",
+   "title": "Methods and apparatus for releasably supporting a vehicle wheel assembly"
+  },
+  {
+   "pn": "TWI608944B",
+   "title": "Bicycle hub"
+  },
+  {
+   "pn": "US9963190B1",
+   "title": "Quick-release structure"
+  },
+  {
+   "pn": "US10059156B2",
+   "title": "Hub assembly for a tire inflation system"
+  },
+  {
+   "pn": "US10300865B2",
+   "title": "Fork-mount bicycle carrier"
+  },
+  {
+   "pn": "US10576903B2",
+   "title": "Upright bike carrier"
+  },
+  {
+   "pn": "US10857949B2",
+   "title": "Fork mount bicycle carrier"
+  },
+  {
+   "pn": "WO2021061838A1",
+   "title": "Wheelend assembly grease tool"
+  },
+  {
+   "pn": "US11421718B2",
+   "title": "Toggle cam bolt"
+  },
+  {
+   "pn": "US11459057B2",
+   "title": "Adjustable axle retaining structure"
+  }
+ ],
+ "events": [
+  {
+   "date": "1986-11-03",
+   "type": "filed",
+   "title": "Application filed by WILDERNESS BICYCLE Inc"
+  },
+  {
+   "date": "1986-11-03",
+   "type": "priority",
+   "title": "Priority to US06/926,340"
+  },
+  {
+   "date": "1986-11-03",
+   "type": "reassignment",
+   "title": "Assigned to WILDERNESS BICYCLE, INC."
+  },
+  {
+   "date": "1988-08-16",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1988-08-16",
+   "type": "publication",
+   "title": "Publication of US4763957A"
+  },
+  {
+   "date": "2006-11-03",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}
