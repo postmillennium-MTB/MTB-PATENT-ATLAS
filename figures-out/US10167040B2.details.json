@@ -1,0 +1,248 @@
+{
+ "number": "US10167040B2",
+ "title": "Bicycle suspension stem with integrated pivot",
+ "inventors": [
+  "Stephen Dewei Ahnert",
+  "Erik Teig De Brun",
+  "Scott David Poff"
+ ],
+ "assignee_original": [
+  "Redshift Sports LLC",
+  "Robert Bosch Gmbh",
+  "J.D Components Co., Ltd.",
+  "Redshift Sports Llc",
+  "Brent Lorscheider",
+  "信隆車料工業股份有限公司",
+  "巨大機械工業股份有限公司",
+  "超寶國際有限公司",
+  "Super73, Inc.",
+  "信隆車料工業股份有限公司",
+  "igus SE & Co. KG",
+  "Emil Erickson",
+  "Arzens Joseph Emile",
+  "Ethel M Benedict",
+  "K G Engineering, Inc.",
+  "Richard Lai",
+  "Arnold John R",
+  "Flechel Kevin R",
+  "Kalloy Industrial Co., Ltd.",
+  "K.W. Hochschorner GmbH, 82152 Planegg",
+  "Paryzak Rene",
+  "Luettgens & Engels Gmbh & Co K",
+  "Huang; Yuan-Hsin",
+  "Softride, Inc.",
+  "Menze, Sen.; Heinrich",
+  "Hals Biomechanics As",
+  "张升常",
+  "Su; Chien-Yu",
+  "Tsai, Suei-Der, Changhua",
+  "Chao-Hu Chen",
+  "L.H. Thomson Company, Inc.",
+  "Chuhn-E Industries Co., Ltd.",
+  "Tien Hsin Industries Co., Ltd.",
+  "J. D. Components Co., Ltd.",
+  "Emil Erickson",
+  "Arzens Joseph Emile",
+  "Ethel M Benedict",
+  "K G Engineering, Inc.",
+  "Softride, Inc.",
+  "Arnold John R",
+  "Richard Lai",
+  "Flechel Kevin R",
+  "Paryzak Rene",
+  "Kalloy Industrial Co., Ltd.",
+  "K.W. Hochschorner GmbH, 82152 Planegg",
+  "Hals Biomechanics As",
+  "Luettgens & Engels Gmbh & Co K",
+  "Huang; Yuan-Hsin",
+  "Menze, Sen.; Heinrich",
+  "张升常",
+  "Su; Chien-Yu",
+  "L.H. Thomson Company, Inc.",
+  "Tsai, Suei-Der, Changhua",
+  "Chao-Hu Chen",
+  "Chuhn-E Industries Co., Ltd.",
+  "Tien Hsin Industries Co., Ltd.",
+  "J. D. Components Co., Ltd.",
+  "Robert Bosch Gmbh",
+  "J.D Components Co., Ltd.",
+  "久鼎金屬實業股份有限公司",
+  "Redshift Sports Llc"
+ ],
+ "assignee_current": [
+  "Redshift Sports LLC"
+ ],
+ "application": "US15/235,304",
+ "priority_date": "2015-08-13",
+ "filing_date": "2016-08-12",
+ "publication_date": "2019-01-01",
+ "grant_date": "2019-01-01",
+ "status": "Active - Reinstated",
+ "expiry_events": [
+  {
+   "date": "2036-08-12",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle suspension stem with an integrated pivot between a static part and a suspended part to provide vibration and impact absorption is provided. A bicycle stem includes a static part configured to connect to a steerer of a bicycle fork, the static part comprising a protrusion, a suspended part rotatably connected to the static part and configured to connect to a handlebar, and a biasing member disposed between the protrusion and an inside surface of the suspended part to resist rotation of the suspended part about the axis of rotation.",
+ "family": [
+  "US10167040B2",
+  "US20170043838A1"
+ ],
+ "cites": [
+  {
+   "pn": "US1060442A",
+   "title": "Cycle-handle-bar shock-absorber."
+  },
+  {
+   "pn": "US1616021A",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US2294839A",
+   "title": "Vehicle construction"
+  },
+  {
+   "pn": "US4939950A",
+   "title": "Handlebar assembly for cycles"
+  },
+  {
+   "pn": "US5181436A",
+   "title": "Stem for interconnecting a handlebar and a head tube of a bicycle"
+  },
+  {
+   "pn": "US5186074A",
+   "title": "Bicycle handlebar shock absorber"
+  },
+  {
+   "pn": "US5220851A",
+   "title": "Locking shock absorber for bicycle handlebars"
+  },
+  {
+   "pn": "US5241881A",
+   "title": "Handlebar assembly for cycles"
+  },
+  {
+   "pn": "DE9314493U1",
+   "title": "Handlebar stem"
+  },
+  {
+   "pn": "FR2695371A1",
+   "title": "Pneumatic incorporated suspension for bicycle stem."
+  },
+  {
+   "pn": "DE4320665A1",
+   "title": "Handlebar holder or front end for two-wheelers or the like"
+  },
+  {
+   "pn": "US5467665A",
+   "title": "Adjustable, shock-absorbing bicycle handlebar mounting hardware"
+  },
+  {
+   "pn": "US5511444A",
+   "title": "Shock-absorbing bicycle handlebar assembly"
+  },
+  {
+   "pn": "US5660406A",
+   "title": "Sprung steering system front structure for bicycles"
+  },
+  {
+   "pn": "US5678457A",
+   "title": "Adjustable bicycle handlebar stem with a built-in shock absorber"
+  },
+  {
+   "pn": "CN2288132Y",
+   "title": "Bicycle handle head pipe shock absorber"
+  },
+  {
+   "pn": "US5842385A",
+   "title": "Handlebar stem assembly for a bicycle"
+  },
+  {
+   "pn": "DE29917301U1",
+   "title": "Handlebar holder"
+  },
+  {
+   "pn": "US7437970B2",
+   "title": "Stand tube of a bicycle"
+  },
+  {
+   "pn": "US7500415B2",
+   "title": "Object clamp, such as for bicycle component, having at least one relief area and related methods"
+  },
+  {
+   "pn": "US20090079160A1",
+   "title": "Stem assembly for a bicycle"
+  },
+  {
+   "pn": "US20140116195A1",
+   "title": "Bicycle stem with a shock absorber"
+  },
+  {
+   "pn": "US20150059518A1",
+   "title": "Three-piece stem of bicycle"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "USD903536S1",
+   "title": "Bicycle stem"
+  },
+  {
+   "pn": "EP4393803A1",
+   "title": "Bicycle handlebar stem assembly"
+  },
+  {
+   "pn": "WO2026019884A1",
+   "title": "Bicycle suspension stem system"
+  }
+ ],
+ "events": [
+  {
+   "date": "2016-08-12",
+   "type": "filed",
+   "title": "Application filed by Redshift Sports LLC"
+  },
+  {
+   "date": "2016-08-12",
+   "type": "priority",
+   "title": "Priority to US15/235,304"
+  },
+  {
+   "date": "2016-08-12",
+   "type": "reassignment",
+   "title": "Assigned to REDSHIFT SPORTS LLC."
+  },
+  {
+   "date": "2017-02-16",
+   "type": "publication",
+   "title": "Publication of US20170043838A1"
+  },
+  {
+   "date": "2019-01-01",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2019-01-01",
+   "type": "publication",
+   "title": "Publication of US10167040B2"
+  },
+  {
+   "date": "2023-06-06",
+   "type": "reassignment",
+   "title": "Assigned to Redshift Sports, LLC"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active - Reinstated"
+  },
+  {
+   "date": "2036-08-12",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}
