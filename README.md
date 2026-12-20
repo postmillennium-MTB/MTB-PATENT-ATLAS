@@ -238,7 +238,7 @@ All content lives in the `D` array near the top of the `<script>` block. Each en
   nums: ["1234567","7654321"],// OPTIONAL: headline first, then the family members or portfolio patents (see Patent families)
   pt: "design",               // OPTIONAL: "design" changes the term rule and the number prefix
   cat: "susp",                // susp | fork | drive | wheel | comp | emtb | frame | transport | tech
-  tool: true,                 // OPTIONAL, hidden: marks a repair/maintenance tool card (stands, multi-tools, truing, pumps, plug tools, cleaners, storage). Only on cat "comp"; not shown on the page
+  tool: true,                 // OPTIONAL, hidden: marks a repair/maintenance tool card (stands, multi-tools, truing, pumps, plug tools, cleaners, storage). keeps its own cat; not shown on the page
   st: "active",               // active | expired | pending | unknown
   exp: 2017,                  // estimated expiry year from tools/patent_term.js (see Methodology), or null
   j: "DE",                    // OPTIONAL: omit entirely for US filings
