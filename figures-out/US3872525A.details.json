@@ -1,0 +1,821 @@
+{
+ "number": "US3872525A",
+ "title": "Inflatable foam pad",
+ "inventors": [
+  "James M Lea",
+  "Neil P Anderson"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Agis Frank Kydonieus",
+  "Saloff William S",
+  "United Foam Corporation",
+  "Richard Fraige",
+  "William Samuel Saloff",
+  "Ardo International Marketing",
+  "Parma Corporation",
+  "Beier John K",
+  "Hi Life Products, Inc.",
+  "International Healthcare Products, Inc.",
+  "Donan Marketing Corporation",
+  "Sustena, Inc.",
+  "Nissen Sports Academy, Inc.",
+  "Fabrico Manufacturing Corporation",
+  "Anais Sarl",
+  "Simmons Company",
+  "Su Ping Hung",
+  "Cascade Designs, Inc.",
+  "Goodway Corporation",
+  "Burke Mobility Products, Inc.",
+  "Vicino Robert K",
+  "Vesture Corporation",
+  "Haar James M",
+  "Dennis V. Leggett",
+  "Battelle Memorial Institute",
+  "Surgical Design Corporation",
+  "Vesture Corporation",
+  "Vesture Corporation",
+  "Vesture Corporation",
+  "L&P Property Management Company",
+  "Comfortex Health Care Surfaces",
+  "Mccord Winn Textron Inc.",
+  "Vesture Corporation",
+  "Porter Athletic Equipment Company",
+  "Swezey; Robert L.",
+  "Switlik Parachute Co., Inc.",
+  "Giori; Gualtiero G.",
+  "O.R. Comfort, Llc",
+  "Goodway Corporation",
+  "Cascade Designs, Inc.",
+  "Stafford Rubber Company Limited",
+  "L&P Property Management Company",
+  "O.R. Comfort, Llc",
+  "Giori Gualtiero G.",
+  "Michael David Rostoker",
+  "Gualtiero Giori",
+  "Origin Medsystems, Inc.",
+  "Gualtiero Giori",
+  "Hansen Christian M.",
+  "Achim Liebold",
+  "Phoenix Performance Products, Inc.",
+  "Pent Products, Inc.",
+  "Olixir Technologies",
+  "Kazuhiro Sato",
+  "Patrick Noel Daly",
+  "Jackson Avery M Iii",
+  "Gary Lantz",
+  "Jodi Lastman",
+  "Craig Poulos",
+  "Ngc Corporation",
+  "Attila Kovacs",
+  "Mjd Innovations, L.L.C.",
+  "Schneider Wolfgang G",
+  "Barton Mark R",
+  "Patrick Noel Daly",
+  "Daly, Patrick Noel, Shanagarry",
+  "Mjd Innovations, L.L.C.",
+  "Mjd Innovations, L.L.C.",
+  "Mjd Innovations, L.L.C.",
+  "Patrick Noel Daly",
+  "Mjd Innovations, L.L.C.",
+  "Argon Technologies, Inc.",
+  "Johnson Outdoors Inc.",
+  "Mjd Innovations, L.L.C.",
+  "Alfred Gustave Wendler",
+  "Koninklijke Philips Electronics N.V.",
+  "コヴァクス，アッティラ",
+  "Jiajing Usa, Inc.",
+  "Michael Dennis",
+  "Applied Medical Resources Corporation",
+  "Enmed Ip Ltd.",
+  "Nemo Equipment, Inc.",
+  "Arden Companies, Inc.",
+  "The Coleman Company, Inc.",
+  "孙林坚",
+  "Chien-chuan Cheng",
+  "Windcatcher Technology LLC",
+  "SixInch Design bvba",
+  "Sleepiq Labs Inc.",
+  "James O. Stewart, Jr.",
+  "Jiajing Usa, Inc.",
+  "Sleep Number Corporation",
+  "James O. Stewart, Jr.",
+  "贵州大自然科技股份有限公司",
+  "贵州大自然科技股份有限公司",
+  "Fender Innovations Holding B.V.",
+  "Jeffery T. Faye, Jr.",
+  "Haley ZIMMERMAN",
+  "Preferred Prescription, Inc.",
+  "Cascade Mountain Technologies, Inc.",
+  "Sciencey Products Inc.",
+  "Kreg Medical, Inc.",
+  "Kreg Medical, Inc.",
+  "Zhejiang Natural Outdoor Goods Inc.",
+  "Wuzhou Baofeng Plastic Products Co., Ltd.",
+  "Flow Imports Limited",
+  "Kreg Medical, Inc.",
+  "Harry O Brawner",
+  "Nappe Moritz",
+  "Toyad Corp",
+  "Milbern Company",
+  "Phil M. Cornes",
+  "Calvin L Kain",
+  "Jobst Institute",
+  "Harry O Brawner",
+  "Nappe Moritz",
+  "Toyad Corp",
+  "Milbern Company",
+  "Phil M. Cornes",
+  "Calvin L Kain",
+  "Jobst Institute",
+  "Agis Frank Kydonieus",
+  "United Foam Corporation",
+  "Richard Fraige",
+  "Saloff William S",
+  "Ardo International Marketing",
+  "Lumex, Inc.",
+  "William Samuel Saloff",
+  "Parma Corporation",
+  "Beier John K",
+  "Sustena, Inc.",
+  "Hi Life Products, Inc.",
+  "Burke Mobility Products, Inc.",
+  "Internatinal Healthcare Products, Inc.",
+  "International Healthcare Products, Inc.",
+  "Donan Marketing Corporation",
+  "Surgical Design Corporation",
+  "Goodway Corporation",
+  "Cascade Designs, Inc.",
+  "Cascade Designs, Inc.",
+  "Vesture Corporation",
+  "Owens; Byron C.",
+  "Vesture Corporation",
+  "Vesture Corporation",
+  "Vesture Corporation",
+  "Vesture Corporation",
+  "Vesture Corporation",
+  "Vesture Corporation",
+  "Vesture Corporation",
+  "Simmons Company",
+  "Fabrico Manufacturing Corporation",
+  "Nissen Sports Academy, Inc.",
+  "Nissen George P",
+  "Anais Sarl",
+  "Vicino Robert K",
+  "Su Ping Hung",
+  "Dennis V. Leggett",
+  "Leggett; Dennis V.",
+  "Haar James M",
+  "Battelle Memorial Institute",
+  "Surgical Design Corporation",
+  "L&P Property Management Company",
+  "Swezey; Robert L.",
+  "O.R. Comfort, Llc",
+  "Comfortex Health Care Surfaces",
+  "Comfortex Health Care Surfaces",
+  "Comfortex Health Care Surfaces",
+  "Mccord Winn Textron Inc.",
+  "Porter Athletic Equipment Company",
+  "Stanley Switlik",
+  "Switlik Parchute Co., Inc.",
+  "Stanley Switlik",
+  "Switlik Parachute Co., Inc.",
+  "L&P Property Management Company",
+  "L&P Property Management Company",
+  "L&P Property Management Company",
+  "Giori; Gualtiero G.",
+  "O. R. Comfort, Llc",
+  "O.R. Comfort, Llc",
+  "Cascade Designs, Inc.",
+  "Stafford Rubber Company Limited",
+  "Phoenix Performance Products, Inc.",
+  "Phoenix Performance Products, Inc.",
+  "Goodway Corporation",
+  "Achim Liebold",
+  "Michael David Rostoker",
+  "Rostoker Michael David",
+  "Michael David Rostoker",
+  "Giori Gualtiero G.",
+  "Gualtiero G. Giori",
+  "Origin Medsystems, Inc.",
+  "Pent Products, Inc.",
+  "Kazuhiro Sato",
+  "Shizuko Kimura, legal representative",
+  "Applied Medical Resources Corporation",
+  "Gualtiero Giori",
+  "Gualtiero Giori",
+  "Gualtiero Giori",
+  "Hansen Christian M.",
+  "Barton Mark R",
+  "Olixir Technologies Corp.",
+  "Olixir Technologies Corp",
+  "Olixir Technologies",
+  "Patrick Noel Daly",
+  "Schneider Wolfgang G",
+  "Ngc Corporation",
+  "Jackson Iii Avery M",
+  "Jackson Avery M Iii",
+  "Craig Poulos",
+  "Craig Poulos",
+  "Kreg Medical, Inc.",
+  "Craig Poulos",
+  "Craig Poulos",
+  "Craig Poulos",
+  "Kreg Medical, Inc.",
+  "Kreg Medical, Inc.",
+  "Gary Lantz",
+  "Jodi Lastman",
+  "Attila Kovacs",
+  "Mjd Innovations, L.L.C.",
+  "Patrick Noel Daly",
+  "Nemo Equipment, Inc.",
+  "Kreg Medical, Inc.",
+  "Mjd Innovations, L.L.C.",
+  "Casey A. Dennis",
+  "Mjd Innovations, L.L.C.",
+  "Mjd Innovations, L.L.C.",
+  "Mjd Innovations, L.L.C.",
+  "Koninklijke Philips N.V.",
+  "Koninklijke Philips Electronics N.V.",
+  "Patrick Noel Daly",
+  "Patrick Noel Daly",
+  "Daly, Patrick Noel, Shanagarry",
+  "コヴァクス，アッティラ",
+  "Daly, Patrick Noel, Shanagarry",
+  "Argon Technologies, Inc.",
+  "Argon Technologies, Inc.",
+  "Argon Technologies, Inc.",
+  "Argon Technologies, Inc.",
+  "Argon Technologies, Inc.",
+  "Johnson Outdoors Inc.",
+  "Johnson Outdoors Inc.",
+  "Mjd Innovations, L.L.C.",
+  "Alfred Gustave Wendler",
+  "Jiajing Usa, Inc.",
+  "Jiajing Usa, Inc.",
+  "Michael Dennis",
+  "Michael Dennis",
+  "Enmed Ip Ltd.",
+  "Fender Innovations Holding B.V.",
+  "Jiajing Usa, Inc.",
+  "Windcatcher Technology LLC",
+  "Windcatcher Technology LLC",
+  "The Coleman Company, Inc.",
+  "Sleep Number Corporation et al.",
+  "Sleep Number Corporation",
+  "Sleep Number Corporation",
+  "Arden Companies, Inc.",
+  "Arden Companies, Inc.",
+  "Kreg Medical, Inc.",
+  "Kreg Medical, Inc.",
+  "Kreg Medical, Inc.",
+  "Kreg Medical, Inc.",
+  "Chien-chuan Cheng",
+  "Sleepiq Labs Inc.",
+  "SixInch Design bvba",
+  "孙林坚",
+  "James O. Stewart, Jr.",
+  "Mattress Angel, Llc",
+  "James O. Stewart, Jr.",
+  "James O. Stewart, Jr.",
+  "Kreg Medical, Inc.",
+  "Preferred Prescription, Inc.",
+  "Cascade Mountain Technologies, Inc.",
+  "贵州大自然科技股份有限公司",
+  "贵州大自然科技股份有限公司",
+  "Jeffery T. Faye, Jr.",
+  "Haley ZIMMERMAN",
+  "Sciencey Products Inc.",
+  "Sciency Products Inc.",
+  "Zhejiang Natural Outdoor Goods Inc.",
+  "Zhejiang Natural Outdoor Goods Inc.",
+  "Flow Imports Limited",
+  "Wuzhou Baofeng Plastic Products Co., Ltd."
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US216702A",
+ "priority_date": "1972-01-10",
+ "filing_date": "1972-01-10",
+ "publication_date": "1975-03-25",
+ "grant_date": "1975-03-25",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "1992-03-25",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A pad and a method of making same with a combination resilient foam and fluid compression; using open-cell foam encased in and bonded to an impervious envelope and a valve communicating with the interior of the envelope for passage and containment of the fluid. The pad is also used as a structural member when the fluid is pressurized.",
+ "family": [
+  "US3872525A"
+ ],
+ "cites": [
+  {
+   "pn": "US1159166A",
+   "title": "Sprinkler for bottles."
+  },
+  {
+   "pn": "US2834970A",
+   "title": "Sealed pad"
+  },
+  {
+   "pn": "US2997100A",
+   "title": "Pneumatic foam structures"
+  },
+  {
+   "pn": "US3323151A",
+   "title": "Portable pads"
+  },
+  {
+   "pn": "US3378864A",
+   "title": "Atmospherically self-inflating buoyant device"
+  },
+  {
+   "pn": "US3537116A",
+   "title": "Versatile folding pad"
+  },
+  {
+   "pn": "US3611455A",
+   "title": "Flotation pad"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US4119267A",
+   "title": "Blood and intravenous solution bag"
+  },
+  {
+   "pn": "US4370768A",
+   "title": "Damped fluid displacement support system"
+  },
+  {
+   "pn": "US4411033A",
+   "title": "Waveless waterbed"
+  },
+  {
+   "pn": "US4479275A",
+   "title": "Waterbed mattress with functionally nonredundant inner bladder means for wave attenuation"
+  },
+  {
+   "pn": "WO1985000960A1",
+   "title": "Damped fluid displacement support system and method for making the same"
+  },
+  {
+   "pn": "US4517692A",
+   "title": "Anti-decubitus waterfloatation system"
+  },
+  {
+   "pn": "US4694515A",
+   "title": "Self-inflatable air mattress in a foldable support"
+  },
+  {
+   "pn": "US4768247A",
+   "title": "Travel Pillow"
+  },
+  {
+   "pn": "US4912789A",
+   "title": "Waterbed mattress"
+  },
+  {
+   "pn": "US4930171A",
+   "title": "Contour retaining support cushion"
+  },
+  {
+   "pn": "US4951335A",
+   "title": "Mattress assembly"
+  },
+  {
+   "pn": "US4995124A",
+   "title": "Constant pressure load bearing air chamber"
+  },
+  {
+   "pn": "US5033133A",
+   "title": "Seat cushion"
+  },
+  {
+   "pn": "US5044030A",
+   "title": "Multiple layer fluid-containing cushion"
+  },
+  {
+   "pn": "FR2667584A1",
+   "title": "Pad and its method of manufacture"
+  },
+  {
+   "pn": "US5105488A",
+   "title": "Bedding configuration having variable support characteristics"
+  },
+  {
+   "pn": "US5117517A",
+   "title": "Self inflating camping mattress"
+  },
+  {
+   "pn": "US5152018A",
+   "title": "Batting filled self inflatable body"
+  },
+  {
+   "pn": "US5190350A",
+   "title": "Seating arrangement"
+  },
+  {
+   "pn": "US5189745A",
+   "title": "Mattress construction for support structure containing human waste collection system"
+  },
+  {
+   "pn": "US5196242A",
+   "title": "Self-inflating foam structure"
+  },
+  {
+   "pn": "US5300105A",
+   "title": "Therapeutic pad and method"
+  },
+  {
+   "pn": "US5303435A",
+   "title": "Self-inflating camping mattress having a tapered profile"
+  },
+  {
+   "pn": "US5329656A",
+   "title": "Insulated puncture resistant inflatable mattress"
+  },
+  {
+   "pn": "US5424519A",
+   "title": "Microwaved-activated thermal storage material; and method"
+  },
+  {
+   "pn": "WO1996010938A1",
+   "title": "Support structure with motion"
+  },
+  {
+   "pn": "US5545198A",
+   "title": "Method of heating seat cushion with removable heating pad"
+  },
+  {
+   "pn": "US5575812A",
+   "title": "Cooling pad method"
+  },
+  {
+   "pn": "US5630959A",
+   "title": "Microwavable heating pad for warming food and method"
+  },
+  {
+   "pn": "US5636396A",
+   "title": "Inner spring border firmness adjuster"
+  },
+  {
+   "pn": "WO1998030133A1",
+   "title": "Pressure reducing cushion with selective pressure point relief"
+  },
+  {
+   "pn": "US5806928A",
+   "title": "Inflatable air cell having improved cell-to-air tube connection"
+  },
+  {
+   "pn": "US5817149A",
+   "title": "Heat application method"
+  },
+  {
+   "pn": "US5942305A",
+   "title": "Fire retardant wall padding"
+  },
+  {
+   "pn": "US5948013A",
+   "title": "Self-inflating back pillow and cold therapy device"
+  },
+  {
+   "pn": "WO1999060895A1",
+   "title": "Method and apparatus for making self-inflatable mattresses and cushions"
+  },
+  {
+   "pn": "US6038722A",
+   "title": "Pressure adjustable, anatomically contoured mattress"
+  },
+  {
+   "pn": "US6065166A",
+   "title": "Surgical support cushion apparatus and method"
+  },
+  {
+   "pn": "US6108835A",
+   "title": "Camping mat arrangement"
+  },
+  {
+   "pn": "WO2000065962A1",
+   "title": "Composite foam mattress having multiple laminate construction"
+  },
+  {
+   "pn": "WO2000071070A1",
+   "title": "Method and device for raising loads"
+  },
+  {
+   "pn": "US6154908A",
+   "title": "Bedding or seating product with edge support"
+  },
+  {
+   "pn": "US6327724B1",
+   "title": "Inflatable positioning aids for operating room"
+  },
+  {
+   "pn": "US20030009830A1",
+   "title": "Adjustable foam mattress"
+  },
+  {
+   "pn": "US6537003B1",
+   "title": "Load restraint system and method"
+  },
+  {
+   "pn": "WO2003037145A1",
+   "title": "Pressure adjustable foam support apparatus"
+  },
+  {
+   "pn": "US6610031B1",
+   "title": "Valve assembly"
+  },
+  {
+   "pn": "WO2004034852A1",
+   "title": "Foam and coil mattress combination"
+  },
+  {
+   "pn": "US20040088805A1",
+   "title": "Actuator-free resilient passenger boarding bridge canopy"
+  },
+  {
+   "pn": "US20040096336A1",
+   "title": "Container for goods"
+  },
+  {
+   "pn": "US20040129379A1",
+   "title": "Cushioning pads and the formation of cushioning pads"
+  },
+  {
+   "pn": "US6767060B2",
+   "title": "Article of furniture having a support member with an adjustable contour"
+  },
+  {
+   "pn": "US20050013107A1",
+   "title": "Energy Dissipative Device and Method"
+  },
+  {
+   "pn": "US20050150054A1",
+   "title": "Fluid bedding"
+  },
+  {
+   "pn": "GB2413488A",
+   "title": "Self-inflating mattresses"
+  },
+  {
+   "pn": "US20060150338A1",
+   "title": "Therapeutic seat cushion"
+  },
+  {
+   "pn": "US20070051782A1",
+   "title": "Variable-volume insulated shipping container"
+  },
+  {
+   "pn": "US20070056111A1",
+   "title": "Self-inflating nursing pillow"
+  },
+  {
+   "pn": "US20070113352A1",
+   "title": "Therapeutic mattress"
+  },
+  {
+   "pn": "US20070173379A1",
+   "title": "Impact absorbing gymnastic mat"
+  },
+  {
+   "pn": "WO2008020259A1",
+   "title": "Air mattress"
+  },
+  {
+   "pn": "US20080119774A1",
+   "title": "Bandaging structure and methodology"
+  },
+  {
+   "pn": "US20080309128A1",
+   "title": "Seat Insert, in Particular for a Seat of a Motor Vehicle or an Airplane"
+  },
+  {
+   "pn": "US7491064B1",
+   "title": "Simulation of human and animal voices"
+  },
+  {
+   "pn": "EP2030533A2",
+   "title": "A mattress assembly"
+  },
+  {
+   "pn": "DE202009013139U1",
+   "title": "Pillows and equipment"
+  },
+  {
+   "pn": "US20100186172A1",
+   "title": "Anatomical, pressure-evenizing mattress overlay"
+  },
+  {
+   "pn": "US20100191163A1",
+   "title": "Dynamic-response, anatomical bandaging system and methodology"
+  },
+  {
+   "pn": "US20100192306A1",
+   "title": "Anatomical, pressure-evenizing mattress overlay and associated methodology"
+  },
+  {
+   "pn": "WO2010106103A1",
+   "title": "Cushion, kit and method of manufacture"
+  },
+  {
+   "pn": "US20110072589A1",
+   "title": "Anatomical, pressure-evenizing mattress overlay with prestressed core, and baffled, lateral-edge core respiration"
+  },
+  {
+   "pn": "US20110107521A1",
+   "title": "Inflatable pad and methods for using same"
+  },
+  {
+   "pn": "US20110154574A1",
+   "title": "Air mattresses"
+  },
+  {
+   "pn": "WO2011139259A1",
+   "title": "Anatomical, pressure-evenizing mattress overlay and associated methodology"
+  },
+  {
+   "pn": "US20110296617A1",
+   "title": "Self Inflating Seat Cushion with Cover"
+  },
+  {
+   "pn": "US20120101635A1",
+   "title": "Floor construction with variable grade of resilience"
+  },
+  {
+   "pn": "JP2012521241A",
+   "title": "General-purpose bed insert made by an air mattress combined with an airtight valve and its production method"
+  },
+  {
+   "pn": "US20130019409A1",
+   "title": "Comfort customizable pillow"
+  },
+  {
+   "pn": "US20130086752A1",
+   "title": "Anti-decubitus ulcer mattress overlay system with selective elevation structure"
+  },
+  {
+   "pn": "US20130217973A1",
+   "title": "Wound retraction apparatus and method"
+  },
+  {
+   "pn": "WO2013139857A1",
+   "title": "A cushion assembly"
+  },
+  {
+   "pn": "US20130340164A1",
+   "title": "Dual layer sleeping pad"
+  },
+  {
+   "pn": "US20150164237A1",
+   "title": "Valve, Self-Inflating Bladder Assembly, Cushion Assembly and Method for Operating the Same"
+  },
+  {
+   "pn": "US20160000231A1",
+   "title": "Self inflating folding camp mat"
+  },
+  {
+   "pn": "CN105476328A",
+   "title": "Automatic inflation type dampproof mat where airbed technology is applied"
+  },
+  {
+   "pn": "US20160128490A1",
+   "title": "Automatic inflatable cushion"
+  },
+  {
+   "pn": "US9395007B2",
+   "title": "Inflation valve allowing for rapid inflation and deflation of an inflatable object"
+  },
+  {
+   "pn": "BE1023205B1",
+   "title": "Venting system for a laminated foam device and a method for making such a device"
+  },
+  {
+   "pn": "US20160367039A1",
+   "title": "Device and Method of Automated Substrate Control and Non-Intrusive Subject Monitoring"
+  },
+  {
+   "pn": "US9756951B1",
+   "title": "Compressible foam foundation for mattress support"
+  },
+  {
+   "pn": "US10058190B1",
+   "title": "Air-foam mattress component"
+  },
+  {
+   "pn": "IT201700071129A1",
+   "title": "CUSHION WITH ANTI-DISPERSION ADJUSTMENT OF THE FILLING MATERIAL"
+  },
+  {
+   "pn": "US10251490B2",
+   "title": "Inflatable air mattress autofill and off bed pressure adjustment"
+  },
+  {
+   "pn": "US20200054147A1",
+   "title": "Compressible foam foundation for mattress support"
+  },
+  {
+   "pn": "CN110826256A",
+   "title": "Design method of lightweight three-layer structure of palm mattress"
+  },
+  {
+   "pn": "CN110990970A",
+   "title": "Design and detection method of lightweight structure of palm mattress"
+  },
+  {
+   "pn": "US11136095B2",
+   "title": "Fender, maritime structure, method for manufacturing"
+  },
+  {
+   "pn": "US20210316180A1",
+   "title": "Novel Self-Inflating Fall Protection Pad"
+  },
+  {
+   "pn": "US20230009896A1",
+   "title": "Inflatable sleeping pad systems and methods"
+  },
+  {
+   "pn": "US11602451B1",
+   "title": "Shoulder sling with air abduction pad"
+  },
+  {
+   "pn": "USD998385S1",
+   "title": "Sleep pad"
+  },
+  {
+   "pn": "US20240033581A1",
+   "title": "Fluid Inflatable Member"
+  },
+  {
+   "pn": "US12150908B2",
+   "title": "Patient support with stand-up and sit features"
+  },
+  {
+   "pn": "US12208041B2",
+   "title": "Bed with frame assembly"
+  },
+  {
+   "pn": "US20250194822A1",
+   "title": "Sponge, air mattress, and sponge fabrication process"
+  },
+  {
+   "pn": "US12336637B1",
+   "title": "Inflatable sponge mat"
+  },
+  {
+   "pn": "WO2025155205A1",
+   "title": "An inflatable airbed and a method of its construction"
+  },
+  {
+   "pn": "US12636209B2",
+   "title": "Bed base frame"
+  }
+ ],
+ "events": [
+  {
+   "date": "1972-01-10",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "1972-01-10",
+   "type": "priority",
+   "title": "Priority to US216702A"
+  },
+  {
+   "date": "1974-12-10",
+   "type": "priority",
+   "title": "Priority to US05/531,301"
+  },
+  {
+   "date": "1975-03-25",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1975-03-25",
+   "type": "publication",
+   "title": "Publication of US3872525A"
+  },
+  {
+   "date": "1979-03-08",
+   "type": "priority",
+   "title": "Priority to US06/018,743"
+  },
+  {
+   "date": "1992-03-25",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

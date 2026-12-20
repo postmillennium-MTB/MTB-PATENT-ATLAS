@@ -1,0 +1,783 @@
+{
+ "number": "US4025974A",
+ "title": "Air mattress and method of making the same",
+ "inventors": [
+  "James M. Lea",
+  "Neil P. Anderson"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Cascade Designs, Inc.",
+  "Dynatech, Inc.",
+  "Jacobson Theodore L",
+  "Walker Robert A",
+  "Walker Robert A",
+  "International Healthcare Products, Inc.",
+  "Fabrico Manufacturing Corporation",
+  "Cascade Designs, Inc.",
+  "Alex Wortman",
+  "Vicino Robert K",
+  "Chaffee Robert B",
+  "Cascade Designs, Inc.",
+  "Feng Yi Outdoor Leisure Equipment Enterprise Co., Ltd.",
+  "Switlik Parachute Co., Inc.",
+  "Giori; Gualtiero G.",
+  "O.R. Comfort, Llc",
+  "Feng Yi Outdoor Leisure Equipment Enterprise Co., Ltd.",
+  "Hill Engineering",
+  "O.R. Comfort, Llc",
+  "Harrison Choi",
+  "Hartmut Ortlieb",
+  "Chaffee Robert B.",
+  "Chaffee Robert B.",
+  "Gualtiero Giori",
+  "The Nautilus Group, Inc.",
+  "Chaffee Robert B.",
+  "Chaffee Robert B",
+  "Alan W. Brownlie",
+  "Aero Products International, Inc.",
+  "Boso Karen L",
+  "Gualtiero Giori",
+  "Phoenix Performance Products, Inc.",
+  "Brownlie Alan W.",
+  "Nike, Inc.",
+  "Safe Boats International, Llc",
+  "Chaffee Robert B.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Gino Giori",
+  "Austen Timothy F",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Boso Karen L",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Cascade Designs, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Simple Container Solutions, Inc.",
+  "Daly, Patrick Noel, Shanagarry",
+  "Patrick Noel Daly",
+  "Nike, Inc.",
+  "Johnson Outdoors Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Robert B. Chaffee",
+  "Nike, Inc.",
+  "Samsung Display Co., Ltd.",
+  "Delta Tooling Co., Ltd.",
+  "Nike, Inc.",
+  "Rapid Air Llc",
+  "Robert B. Chaffee",
+  "Robert B. Chaffee",
+  "Jiajing Usa, Inc.",
+  "Chien-chuan Cheng",
+  "Nike, Inc.",
+  "James O. Stewart, Jr.",
+  "Ford Global Technologies, Llc",
+  "Jiajing Usa, Inc.",
+  "E & E Co., Ltd.",
+  "贵州大自然科技股份有限公司",
+  "贵州大自然科技股份有限公司",
+  "Levi J. Patton",
+  "Randy C Vigil",
+  "Mattress Angel, Llc",
+  "Nike, Inc.",
+  "Number Bed Holdings, Llc",
+  "Haley ZIMMERMAN",
+  "JD Jacot Corp",
+  "TaiCang Yuxi Technology Co., Ltd.",
+  "Sciencey Products Inc.",
+  "Zhejiang Natural Outdoor Goods Inc.",
+  "Zhejiang Natural Outdoor Goods Inc.",
+  "Wuzhou Baofeng Plastic Products Co., Ltd.",
+  "Jd Jacot Corp",
+  "Augustine Temperature Management LLC",
+  "Jd Jacot Corp",
+  "Advanced Sports Corporation",
+  "Advanced Sports Corp.",
+  "The Eisenhauer Manufacturing Company",
+  "Raychem Ltd",
+  "Grammer Sitzsysteme Gmbh",
+  "Mountain Equipment Ltd",
+  "Siebolt Hettinga",
+  "Metal Box Plc",
+  "Byron A. Donzis",
+  "Donzis Byron A",
+  "Robert C. Bogert",
+  "Rudy Marion F",
+  "Robert C. Bogert",
+  "Metzeler Schaum Gmbh, 8940 Memmingen",
+  "Nissen Sports Academy, Inc.",
+  "Lumex, Inc.",
+  "Su Ping Hung",
+  "Miller Herman Inc",
+  "Graf, Josef, 8201 Frasdorf",
+  "Segal, Colin",
+  "Thomas; Paul B.",
+  "Foamex L.P.",
+  "Nike, Inc.",
+  "채정수",
+  "Tilak M. Shah",
+  "L & P Property Management Company",
+  "Garrex Llc",
+  "Garrex Llc",
+  "Garrex Llc",
+  "Sanchez Gary L.",
+  "Sareo Healthcare Ltd",
+  "L & P Property Management Company",
+  "Patrick Noel Daly",
+  "Goodway Industrial (H.K.) Ltd.",
+  "Harcourt John A",
+  "Robert B. Chaffee",
+  "Cyril Lambert",
+  "Basf Ag",
+  "巴斯夫欧洲公司",
+  "Cryovac, Inc.",
+  "James Clyde Coleman",
+  "Concept Foam 04",
+  "Enmed Ip Ltd.",
+  "Sleep Number Corporation",
+  "Sleep Number Corporation",
+  "Odenwald-Chemie Gmbh",
+  "Ling Temco Vought Inc",
+  "Calvin L Kain",
+  "Goodyear Tire & Rubber",
+  "Ohio Rubber Co",
+  "Us Rubber Co",
+  "Toyad Corp",
+  "Polarized Panel Corp",
+  "Keene Packaging Associates",
+  "Woodall Industries Inc",
+  "Phil M. Cornes",
+  "Mccall Corp",
+  "Süllhöfer, Heinz, 4000 Düsseldorf",
+  "Goodyear Tire & Rubber",
+  "Du Pont",
+  "Buckbee Mears Co",
+  "Missouri Research Lab Inc",
+  "A Turner",
+  "Fmc Corp",
+  "Kleen Test Prod Inc",
+  "Ancra Corp",
+  "Minnesota Mining And Manufacturing Company",
+  "Lovelock J",
+  "Ling Temco Vought Inc",
+  "Calvin L Kain",
+  "Goodyear Tire & Rubber",
+  "Dynatech, Inc.",
+  "Jacobson Theodore L",
+  "Cascade Designs, Inc.",
+  "Walker Robert A",
+  "Walker Robert A",
+  "International Healthcare Products, Inc.",
+  "Internatinal Healthcare Products, Inc.",
+  "Chaffee Robert B",
+  "Chaffee; Robert B.",
+  "Cascade Designs, Inc.",
+  "Cascade Designs, Inc.",
+  "Fabrico Manufacturing Corporation",
+  "Alex Wortman",
+  "Vicino Robert K",
+  "Cascade Designs, Inc.",
+  "Feng Yi Outdoor Leisure Equipment Enterprise Co., Ltd.",
+  "O.R. Comfort, Llc",
+  "Stanley Switlik",
+  "Stanley Switlik",
+  "Switlik Parchute Co., Inc.",
+  "Switlik Parachute Co., Inc.",
+  "The Nautilus Group, Inc.",
+  "Giori; Gualtiero G.",
+  "O. R. Comfort, Llc",
+  "O.R. Comfort, Llc",
+  "Phoenix Performance Products, Inc.",
+  "Phoenix Performance Products, Inc.",
+  "Feng Yi Outdoor Leisure Equipment Enterprise Co., Ltd.",
+  "Robert B. Chaffee",
+  "Robert B. Chaffee",
+  "Robert B. Chaffee",
+  "Hill Engineering",
+  "Harrison Choi",
+  "Chaffee Robert B.",
+  "Robert B. Chaffee",
+  "Chaffee Robert B",
+  "Chaffee Robert B",
+  "Hartmut Ortlieb",
+  "Hartmut Ortlieb",
+  "Robert B. Chaffee",
+  "Chaffee Robert B.",
+  "Chaffee Robert B",
+  "Robert B. Chaffee",
+  "Chaffee Robert B",
+  "Aero Products International, Inc.",
+  "Boso Karen L",
+  "Aero Products International, Inc.",
+  "Brownlie Alan W",
+  "Alan W. Brownlie",
+  "Brownlie Alan W.",
+  "Gualtiero Giori",
+  "Gualtiero Giori",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Boso Karen L",
+  "Chaffee Robert B.",
+  "Chaffee Robert B",
+  "Chaffee Robert B",
+  "Chaffee Robert B.",
+  "Chaffee Robert B",
+  "Chaffee Robert B",
+  "Robert Chaffee",
+  "Gino Giori",
+  "Gualtiero Giori",
+  "Safe Boats International, L.L.C.",
+  "Safe Boats International, Llc",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Austen Timothy F",
+  "Cascade Designs, Inc.",
+  "Cascade Designs, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Simple Container Solutions, Inc.",
+  "Simple Container Solutions, Inc.",
+  "Patrick Noel Daly",
+  "Daly, Patrick Noel, Shanagarry",
+  "Patrick Noel Daly",
+  "Daly, Patrick Noel, Shanagarry",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Johnson Outdoors Inc.",
+  "Johnson Outdoors Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Delta Tooling Co., Ltd.",
+  "Nike, Inc.",
+  "Jiajing Usa, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Levi J. Patton",
+  "Jiajing Usa, Inc.",
+  "Rapid Air Llc",
+  "Samsung Display Co., Ltd.",
+  "Ford Global Technologies, Llc",
+  "Chien-chuan Cheng",
+  "Mattress Angel, Llc",
+  "James O. Stewart, Jr.",
+  "James O. Stewart, Jr.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Number Bed Holdings, Llc",
+  "E & E Co., Ltd.",
+  "Randy C Vigil",
+  "JD Jacot Corp",
+  "Jd Jacot Corp",
+  "Jd Jacot Corp",
+  "贵州大自然科技股份有限公司",
+  "贵州大自然科技股份有限公司",
+  "Haley ZIMMERMAN",
+  "TaiCang Yuxi Technology Co., Ltd.",
+  "Jd Jacot Corp",
+  "Sciencey Products Inc.",
+  "Sciency Products Inc.",
+  "Zhejiang Natural Outdoor Goods Inc.",
+  "Zhejiang Natural Outdoor Goods Inc.",
+  "Zhejiang Natural Outdoor Goods Inc.",
+  "Zhejiang Natural Outdoor Goods Inc.",
+  "Wuzhou Baofeng Plastic Products Co., Ltd.",
+  "Augustine Temperature Management LLC"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US05/531,301",
+ "priority_date": "1972-01-10",
+ "filing_date": "1974-12-10",
+ "publication_date": "1977-05-31",
+ "grant_date": "1977-05-31",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "1994-05-31",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A self-inflating air mattress comprising an airtight flexible jacket enclosing a core of a resilient, open cell, lightweight foam material, substantially the entire upper and lower portions of which are bonded to the envelope. The process of making this mattress comprises first laying down two sheets of an air impermeable plastic coated fabric, with the core positioned between the two sheets. Heated platens are applied to this layup, followed by applying a vacuum to the interior, cooling the assembly, and then moderately pressurizing the then bonded assembly.",
+ "family": [
+  "GB1526389A",
+  "US4025974A",
+  "US4149919A",
+  "US4261776A"
+ ],
+ "cites": [
+  {
+   "pn": "US3271797A",
+   "title": "Impact protective device"
+  },
+  {
+   "pn": "US3537116A",
+   "title": "Versatile folding pad"
+  },
+  {
+   "pn": "US3675377A",
+   "title": "Inflatable-deflatable flexible structural component"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "EP0142201A3",
+   "title": "Inflatable mattress and method of making the same"
+  },
+  {
+   "pn": "US4644597A",
+   "title": "Air mattress with pressure relief valve"
+  },
+  {
+   "pn": "US4688283A",
+   "title": "Mattress which conforms to body profile"
+  },
+  {
+   "pn": "US4766628A",
+   "title": "Air mattress with filler check valve and cap therefor"
+  },
+  {
+   "pn": "US4788729A",
+   "title": "Air mattress with audible pressure relief valve"
+  },
+  {
+   "pn": "US4930171A",
+   "title": "Contour retaining support cushion"
+  },
+  {
+   "pn": "US5044030A",
+   "title": "Multiple layer fluid-containing cushion"
+  },
+  {
+   "pn": "US5152018A",
+   "title": "Batting filled self inflatable body"
+  },
+  {
+   "pn": "US5154418A",
+   "title": "Deflecting cushion for bowling alley"
+  },
+  {
+   "pn": "US5196242A",
+   "title": "Self-inflating foam structure"
+  },
+  {
+   "pn": "US5267363A",
+   "title": "Pneumatic support system"
+  },
+  {
+   "pn": "US5282286A",
+   "title": "Sealed composite cushion having multiple indentation force deflection zones"
+  },
+  {
+   "pn": "US5669092A",
+   "title": "Air mattress structure"
+  },
+  {
+   "pn": "WO1999060895A1",
+   "title": "Method and apparatus for making self-inflatable mattresses and cushions"
+  },
+  {
+   "pn": "US6038722A",
+   "title": "Pressure adjustable, anatomically contoured mattress"
+  },
+  {
+   "pn": "US6065166A",
+   "title": "Surgical support cushion apparatus and method"
+  },
+  {
+   "pn": "US6260222B1",
+   "title": "Air mattress structure"
+  },
+  {
+   "pn": "WO2001089348A2",
+   "title": "Continuous wave cushioned support"
+  },
+  {
+   "pn": "US6327724B1",
+   "title": "Inflatable positioning aids for operating room"
+  },
+  {
+   "pn": "US6457192B2",
+   "title": "Air bed with elevated and self-expanding support structure"
+  },
+  {
+   "pn": "DE10127077A1",
+   "title": "Self-inflating mat or cushion consists of foam with open cells, covered by outer air-tight fabric layers"
+  },
+  {
+   "pn": "US20020184710A1",
+   "title": "Membrane deflation in combination with rigid surfaces"
+  },
+  {
+   "pn": "US20030028971A1",
+   "title": "Configurable inflatable support devices"
+  },
+  {
+   "pn": "WO2003037145A1",
+   "title": "Pressure adjustable foam support apparatus"
+  },
+  {
+   "pn": "US20030192127A1",
+   "title": "Air bed"
+  },
+  {
+   "pn": "US20030192123A1",
+   "title": "Body support surface comfort device"
+  },
+  {
+   "pn": "US20030200611A1",
+   "title": "Fluidic chambers fluidly connected by one way valve and method for use"
+  },
+  {
+   "pn": "US6658827B2",
+   "title": "Interface pads"
+  },
+  {
+   "pn": "US6701559B2",
+   "title": "Increased height inflatable support system"
+  },
+  {
+   "pn": "US20040074004A1",
+   "title": "Inflatable support system"
+  },
+  {
+   "pn": "WO2004034852A1",
+   "title": "Foam and coil mattress combination"
+  },
+  {
+   "pn": "US20040129379A1",
+   "title": "Cushioning pads and the formation of cushioning pads"
+  },
+  {
+   "pn": "US20040244340A1",
+   "title": "Interface pads with proportional valves"
+  },
+  {
+   "pn": "US6837951B2",
+   "title": "Method of thermoforming a bladder structure"
+  },
+  {
+   "pn": "US20050023713A1",
+   "title": "Method of manufacturing foam core boat collars"
+  },
+  {
+   "pn": "US20050166326A1",
+   "title": "Body support, comfort device"
+  },
+  {
+   "pn": "US20050167029A1",
+   "title": "Method of thermoforming a fluid-filled bladder"
+  },
+  {
+   "pn": "US20050183287A1",
+   "title": "Fluid-filled bladder incorporating a foam tensile member"
+  },
+  {
+   "pn": "US20060075569A1",
+   "title": "Adjustable foam mattress"
+  },
+  {
+   "pn": "US20070033739A1",
+   "title": "Inflatable support system having thermoplastic polyurethane construction"
+  },
+  {
+   "pn": "US20070063368A1",
+   "title": "Fluid-filled bladder incorporating a foam tensile member"
+  },
+  {
+   "pn": "US20070069419A1",
+   "title": "Inflatable Structure and Method of Manufacture"
+  },
+  {
+   "pn": "US20070169274A1",
+   "title": "Inflatable reinforcing chamber"
+  },
+  {
+   "pn": "US20090013558A1",
+   "title": "Article of footwear incorporating foam-filled elements and methods for manufacturing the foam-filled elements"
+  },
+  {
+   "pn": "US7588654B2",
+   "title": "Fluid-filled chambers with foam tensile members and methods for manufacturing the chambers"
+  },
+  {
+   "pn": "US7591919B2",
+   "title": "Fluid-filled chambers with foam tensile members and methods for manufacturing the chambers"
+  },
+  {
+   "pn": "US20090235460A1",
+   "title": "Composite cushion with compression modulated valve and valve assembly there for"
+  },
+  {
+   "pn": "US20090288312A1",
+   "title": "Fluid-Filled Chamber With A Textile Tensile Member"
+  },
+  {
+   "pn": "US20090288313A1",
+   "title": "Contoured Fluid-Filled Chamber With A Tensile Member"
+  },
+  {
+   "pn": "US20100062921A1",
+   "title": "Expandable insulated packaging"
+  },
+  {
+   "pn": "DE202009013139U1",
+   "title": "Pillows and equipment"
+  },
+  {
+   "pn": "WO2010106103A1",
+   "title": "Cushion, kit and method of manufacture"
+  },
+  {
+   "pn": "US20110131831A1",
+   "title": "Tethered Fluid-Filled Chambers"
+  },
+  {
+   "pn": "US20110154574A1",
+   "title": "Air mattresses"
+  },
+  {
+   "pn": "US8381418B2",
+   "title": "Fluid-filled chambers with tether elements"
+  },
+  {
+   "pn": "US8464439B2",
+   "title": "Contoured fluid-filled chamber with a tensile member"
+  },
+  {
+   "pn": "US8470113B2",
+   "title": "Method of manufacturing a contoured fluid-filled chamber with a tensile member"
+  },
+  {
+   "pn": "US8747593B2",
+   "title": "Methods for manufacturing fluid-filled chambers incorporating spacer textile materials"
+  },
+  {
+   "pn": "US8826478B2",
+   "title": "Inflatable device forming mattresses and cushions"
+  },
+  {
+   "pn": "US8839530B2",
+   "title": "Method of lasting an article of footwear with a fluid-filled chamber"
+  },
+  {
+   "pn": "US20140326404A1",
+   "title": "Laminating apparatus and laminating method using the same"
+  },
+  {
+   "pn": "US9022481B2",
+   "title": "Cushion member and seat structure"
+  },
+  {
+   "pn": "US9161592B2",
+   "title": "Fluid-filled chamber with a stacked tensile member"
+  },
+  {
+   "pn": "US9271579B2",
+   "title": "Adjustable mattress with foam inserts and air chambers"
+  },
+  {
+   "pn": "US9279430B2",
+   "title": "Pump with axial conduit"
+  },
+  {
+   "pn": "US9279510B2",
+   "title": "Valve with electromechanical device for actuating the valve"
+  },
+  {
+   "pn": "US9314118B2",
+   "title": "Comfort customizable pillow"
+  },
+  {
+   "pn": "US20160128490A1",
+   "title": "Automatic inflatable cushion"
+  },
+  {
+   "pn": "US9375049B2",
+   "title": "Spacer textile materials and methods for manufacturing the spacer textile materials"
+  },
+  {
+   "pn": "US9756951B1",
+   "title": "Compressible foam foundation for mattress support"
+  },
+  {
+   "pn": "US9925897B2",
+   "title": "Door trim armrest substrate structure"
+  },
+  {
+   "pn": "US10058190B1",
+   "title": "Air-foam mattress component"
+  },
+  {
+   "pn": "US20190365117A1",
+   "title": "Reversible multi-layer mattress pad"
+  },
+  {
+   "pn": "CN110826256A",
+   "title": "Design method of lightweight three-layer structure of palm mattress"
+  },
+  {
+   "pn": "CN110990970A",
+   "title": "Design and detection method of lightweight structure of palm mattress"
+  },
+  {
+   "pn": "US10631593B2",
+   "title": "Fluid-filled chamber with a stabilization structure"
+  },
+  {
+   "pn": "US10842287B1",
+   "title": "Ventilated ergonomic bed mattress"
+  },
+  {
+   "pn": "US11006762B2",
+   "title": "Compressible foam foundation for mattress support"
+  },
+  {
+   "pn": "US11186055B2",
+   "title": "Method of manufacturing fluid-filled chambers"
+  },
+  {
+   "pn": "US11528998B2",
+   "title": "Adjustable mattress with foam inserts and air chambers"
+  },
+  {
+   "pn": "US20230009896A1",
+   "title": "Inflatable sleeping pad systems and methods"
+  },
+  {
+   "pn": "EP3952701A4",
+   "title": "MURPHY BED"
+  },
+  {
+   "pn": "USD998996S1",
+   "title": "Sleeping pad"
+  },
+  {
+   "pn": "WO2024025783A1",
+   "title": "Fluid inflatable member"
+  },
+  {
+   "pn": "US20250160533A1",
+   "title": "Thickness-adjustable air mattress structure"
+  },
+  {
+   "pn": "US20250194822A1",
+   "title": "Sponge, air mattress, and sponge fabrication process"
+  },
+  {
+   "pn": "US12336637B1",
+   "title": "Inflatable sponge mat"
+  },
+  {
+   "pn": "US12349801B2",
+   "title": "Stowable bed"
+  },
+  {
+   "pn": "US20260083403A1",
+   "title": "Reinforced surgical table mattresses and pads"
+  },
+  {
+   "pn": "US12800043B2",
+   "title": "Compact check valve assembly for self-inflating mattress"
+  }
+ ],
+ "events": [
+  {
+   "date": "1972-01-10",
+   "type": "external-priority",
+   "title": "Priority claimed from US216702A"
+  },
+  {
+   "date": "1974-12-10",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "1974-12-10",
+   "type": "priority",
+   "title": "Priority to US05/531,301"
+  },
+  {
+   "date": "1977-05-20",
+   "type": "priority",
+   "title": "Priority to GB21374/77A"
+  },
+  {
+   "date": "1977-05-25",
+   "type": "priority",
+   "title": "Priority to US05/800,288"
+  },
+  {
+   "date": "1977-05-31",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1977-05-31",
+   "type": "publication",
+   "title": "Publication of US4025974A"
+  },
+  {
+   "date": "1979-03-08",
+   "type": "priority",
+   "title": "Priority to US06/018,743"
+  },
+  {
+   "date": "1986-08-28",
+   "type": "reassignment",
+   "title": "Assigned to CONTINENTAL ILLINOIS NATIONAL BANK AND TRUST COMPANY, 231 SOUTH LASALLE ST., CHICAGO, IL., 60697"
+  },
+  {
+   "date": "1994-05-31",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}
