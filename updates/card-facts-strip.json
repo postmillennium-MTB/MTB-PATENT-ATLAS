@@ -1,3 +1,0 @@
-{
-  "readme": "Card facts strip: an open card now leads with Filed, Granted, Status, Expiry and Jurisdiction in a tinted panel above the story (it used to sit below the text). A card marked expired whose estimated term runs past this year now reads \"lapsed early (full term YYYY)\" instead of \"est. YYYY\", in both languages. No card data changed."
-}
