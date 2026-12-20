@@ -1,0 +1,652 @@
+{
+ "number": "US8292139B2",
+ "title": "Bicycle pannier mounting system",
+ "inventors": [
+  "Erica Marie Golub",
+  "Po Chin Liao"
+ ],
+ "assignee_original": [
+  "Trek Bicycle Corp",
+  "Jochen Schanz",
+  "Giuseppe Visenzi",
+  "Givi S.R.L. Unipersonale",
+  "Thule Ip Ab",
+  "Thule Ip Ab",
+  "Portage World-Wide, Inc.",
+  "Touratech Ag",
+  "The North Face Apparel Corp.",
+  "Benjamin Nicholas Varvil",
+  "Kawasaki Jukogyo Kabushiki Kaisha",
+  "Twist-Ease, Inc.",
+  "Givi, S.R.L.",
+  "Thule Sweden Ab",
+  "Louis Chuang",
+  "Twist-Ease, Inc.",
+  "Givi S.P.A.",
+  "Bombardier Recreational Products Inc.",
+  "Ortlieb Sportartikel Gmbh",
+  "Nad, S.L.",
+  "Kyle Donald Dalan",
+  "Donald Dunn",
+  "Hangzhou Xibu Technology Co., Ltd.",
+  "Soucy International Inc.",
+  "Jordan Welling",
+  "MPR GmbH & Co. KG",
+  "Peugeot Citroen Automobiles Sa",
+  "Garry L. Campbell",
+  "Thule IP AB",
+  "Martinus Antonio McCray",
+  "Thule Ip Ab",
+  "Nad, S. L..",
+  "Timbuk 2 Designs, Inc.",
+  "James C. Warren",
+  "Rixen & Kaul Gmbh",
+  "Ortlieb Sportartikel Gmbh",
+  "極點股份有限公司",
+  "Van Megen Sports Group B V",
+  "Austin Hardware & Supply, Inc.",
+  "拓乐瑞典股份公司",
+  "Tailfin Ltd",
+  "Create & Connect B V",
+  "Hartmut Ortlieb",
+  "S Auerbach",
+  "H Alley",
+  "G Stippich",
+  "Hyman Reichbach",
+  "Cannondale Corporation",
+  "Bohm Leslie E",
+  "Vetter Corporation",
+  "Reuben Litz",
+  "Barry Dierkes",
+  "Jack Edelson",
+  "Hine-Snowbridge, Inc.",
+  "Jackson W S",
+  "Mcneill-Favia Company",
+  "Melton Iii Warren J",
+  "Michaud Reginal O",
+  "Allen Richard A",
+  "Jackson W S",
+  "Brown Glen J",
+  "Jackson W S",
+  "Jackson W S",
+  "Cannondale Corporation",
+  "Jackson William S",
+  "Louis Grenier",
+  "Fratelli Barro, Giovanni E Luigi, S.R.L.",
+  "Krauser Kraftfahrzeug-Zubehoer Vertriebs Gmbh",
+  "Blackburn James R",
+  "Eclipse, Inc.",
+  "Jackson W S",
+  "Daniel Lepage",
+  "Jim Blackburn Designs, Inc.",
+  "Esge Marby Gmbh & Co., Kg",
+  "Cannondale Corporation",
+  "Cannondale Corporation",
+  "Fretter Richard B",
+  "Thompson Clifford A",
+  "Jim Blackburn Designs, Inc.",
+  "Jim Blackburn Designs, Inc.",
+  "Alpine Map Company",
+  "Esge-Marby Gmbh & Co., Kg",
+  "Bernard Theodore Simonett",
+  "Cannondale Corporation",
+  "Ming-Yung Chen",
+  "Katz Robert D",
+  "Lutz Raymond C",
+  "Pamela Konecny",
+  "Blackburn Designs, Inc.",
+  "Chuang; Louis",
+  "Huffy Corporation",
+  "Lyshkov; Leslie",
+  "Jandd Mountaineering, Inc.",
+  "Chuang; Louis",
+  "Ortlieb; Hartmut",
+  "Dunn Christopher J",
+  "Nutto; Uwe",
+  "Triple E Ltd.",
+  "Vaude Sport Albrecht Von Dewitz",
+  "Charles E. Smith",
+  "Lohr Gmbh",
+  "Edward Brophy",
+  "Garry L. Campbell",
+  "Marcel Champagne",
+  "Edward Francis Brophy",
+  "Settelmayer Joseph J",
+  "H Alley",
+  "G Stippich",
+  "S Auerbach",
+  "Hyman Reichbach",
+  "Cannondale Corporation",
+  "Eclipse, Inc.",
+  "Bohm Leslie E",
+  "Jackson W S",
+  "Jackson W S",
+  "Jackson W S",
+  "Vetter Corporation",
+  "Eclipse, Inc.",
+  "Barry Dierkes",
+  "Jackson W S",
+  "Hine-Snowbridge, Inc.",
+  "Reuben Litz",
+  "Jack Edelson",
+  "Mcneill-Favia Company",
+  "Melton Iii Warren J",
+  "Michaud Reginal O",
+  "Allen Richard A",
+  "Blackburn James R",
+  "Cannondale Corporation",
+  "Fratelli Barro, Giovanni E Luigi, S.R.L.",
+  "Brown Glen J",
+  "Louis Grenier",
+  "Krauser Kraftfahrzeug-Zubehoer Vertriebs Gmbh",
+  "Jackson W S",
+  "Alpine Map Company",
+  "Jackson William S",
+  "Jim Blackburn Designs, Inc.",
+  "Esge Marby Gmbh & Co., Kg",
+  "Daniel Lepage",
+  "Fretter Richard B",
+  "Esge-Marby Gmbh & Co., Kg",
+  "Cannondale Corporation",
+  "Cannondale Corporation",
+  "Thompson Clifford A",
+  "Jim Blackburn Designs, Inc.",
+  "Jim Blackburn Designs, Inc.",
+  "Lutz Raymond C",
+  "Bernard Theodore Simonett",
+  "Cannondale Corporation",
+  "Ming-Yung Chen",
+  "Pamela Konecny",
+  "Katz Robert D",
+  "Ortlieb; Hartmut",
+  "Lyshkov; Leslie",
+  "Blackburn Designs, Inc.",
+  "Nutto; Uwe",
+  "Jandd Mountaineering, Inc.",
+  "Huffy Corporation",
+  "Chuang; Louis",
+  "Chuang; Louis",
+  "Triple E Ltd.",
+  "Dunn Christopher J",
+  "Lohr Gmbh",
+  "Vaude Sport Albrecht Von Dewitz",
+  "Charles E. Smith",
+  "Edward Brophy",
+  "Marcel Champagne",
+  "Garry L. Campbell",
+  "Settelmayer Joseph J",
+  "Edward Francis Brophy",
+  "Jochen Schanz",
+  "Jochen Schanz",
+  "Giuseppe Visenzi",
+  "Givi S.R.L. Unipersonale",
+  "Givi S.R.L. Unipersonale",
+  "Givi S.R.L. Unipersonale",
+  "Thule Ip Ab",
+  "Thule Ip Ab",
+  "Touratech Ag",
+  "Touratech Ag",
+  "Thule Ip Ab",
+  "Portage World-Wide, Inc.",
+  "Portage World-Wide, Inc.",
+  "The North Face Apparel Corp.",
+  "The North Face Apparel Corp.",
+  "Twist-Ease, Inc.",
+  "Twist-Ease, Inc.",
+  "Twist-Ease, Inc.",
+  "Twist-Ease, Inc.",
+  "Twist-Ease, Inc.",
+  "Twist-Ease, Inc.",
+  "Givi, S.R.L.",
+  "Bombardier Recreational Products Inc.",
+  "Bombardier Recreational Products Inc.",
+  "Bombardier Recreational Products Inc.",
+  "Bombardier Recreational Products Inc.",
+  "Kawasaki Jukogyo Kabushiki Kaisha",
+  "Benjamin Nicholas Varvil",
+  "Twist-Ease, Inc.",
+  "Twist-Ease, Inc.",
+  "Givi S.P.A.",
+  "Givi S.P.A.",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Ortlieb Sportartikel Gmbh",
+  "Ortlieb Sportartikel Gmbh",
+  "Louis Chuang",
+  "Jordan Welling",
+  "Kyle Donald Dalan",
+  "Nad, S.L.",
+  "Nad, S.L.",
+  "Soucy International Inc.",
+  "Donald Dunn",
+  "Donald Dunn",
+  "Hangzhou Xibu Technology Co., Ltd.",
+  "Hangzhou Xibu Technology Co., Ltd.",
+  "MPR GmbH & Co. KG"
+ ],
+ "assignee_current": [
+  "Trek Bicycle Corp"
+ ],
+ "application": "US12/264,380",
+ "priority_date": "2008-11-04",
+ "filing_date": "2008-11-04",
+ "publication_date": "2012-10-23",
+ "grant_date": "2012-10-23",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2031-06-27",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A pannier mounting system includes a pair of hooks that are positioned at generally opposite ends of a handle and secure a pannier to a bicycle. A latch and a stop cooperate with each hook to snuggly enclose a rail in a manner that is generally independent of the cross-sectional size/shape of the rail. The latch is connected to the hook by a pivot and extends outward generally under the hook. The stop is pivotably and slidably connected to the hook and cooperates with the hook to generally fix a position of the latch. Translation of the handle toward the hooks closes and locks the latch about a rail member and translation of the handle away from the hooks unlocks the latch so that the mounting system can be removed from a rail.",
+ "family": [
+  "US20100108729A1",
+  "US8292139B2"
+ ],
+ "cites": [
+  {
+   "pn": "US3784140A",
+   "title": "Remote fastener for lamps and the like"
+  },
+  {
+   "pn": "US3786972A",
+   "title": "Combination pannier bag, valise and back pack"
+  },
+  {
+   "pn": "US3795354A",
+   "title": "Luggage attachment for tandem-wheeled vehicle"
+  },
+  {
+   "pn": "US3921868A",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US3955727A",
+   "title": "Carrier bags for bicycles"
+  },
+  {
+   "pn": "US4174795A",
+   "title": "Pannier mounting arrangement for cycles"
+  },
+  {
+   "pn": "US4241857A",
+   "title": "Saddle bag"
+  },
+  {
+   "pn": "US4244496A",
+   "title": "Side mount for carrying a luggage box or the like on a motorcycle"
+  },
+  {
+   "pn": "US4257544A",
+   "title": "Detachable motorcycle rack"
+  },
+  {
+   "pn": "US4258870A",
+   "title": "Pannier bags and device for attachment to bicycle"
+  },
+  {
+   "pn": "US4262829A",
+   "title": "Bicycle pack and method of attachment"
+  },
+  {
+   "pn": "US4266702A",
+   "title": "Pannier mounting arrangement for cycles"
+  },
+  {
+   "pn": "US4301952A",
+   "title": "Article carrying bag for bicycles and the like"
+  },
+  {
+   "pn": "US4328915A",
+   "title": "Universal quick release mounting assembly"
+  },
+  {
+   "pn": "US4328914A",
+   "title": "Vehicle mounted carrier assembly"
+  },
+  {
+   "pn": "US4345703A",
+   "title": "Carrying bag, particularly for bicycles"
+  },
+  {
+   "pn": "US4353490A",
+   "title": "Pannier mounting system for cycles"
+  },
+  {
+   "pn": "US4402439A",
+   "title": "Bicycle saddle bags"
+  },
+  {
+   "pn": "US4418850A",
+   "title": "Pannier and mounting arrangement for cycles"
+  },
+  {
+   "pn": "WO1983004230A1",
+   "title": "Pannier and mounting arrangement for cycles"
+  },
+  {
+   "pn": "US4429818A",
+   "title": "Carrier racks for bicycles"
+  },
+  {
+   "pn": "US4460115A",
+   "title": "Low-mount rack for panniers"
+  },
+  {
+   "pn": "US4460114A",
+   "title": "Bicycle saddle bag"
+  },
+  {
+   "pn": "US4477004A",
+   "title": "Parcel rack for use on a vehicle such as a bicycle"
+  },
+  {
+   "pn": "US4480773A",
+   "title": "Holding device for motorcycles"
+  },
+  {
+   "pn": "US4487344A",
+   "title": "Pannier carrier for bicycles"
+  },
+  {
+   "pn": "US4562944A",
+   "title": "Adjustable connections on cycle rear carrier"
+  },
+  {
+   "pn": "US4580706A",
+   "title": "Saddlebag and associated mounting arrangement for cycles"
+  },
+  {
+   "pn": "US4596346A",
+   "title": "Bicycle luggage rack"
+  },
+  {
+   "pn": "USD285426S",
+   "title": "Rear pannier rack for bicycles"
+  },
+  {
+   "pn": "US4658998A",
+   "title": "Bicycle luggage carrier frame"
+  },
+  {
+   "pn": "US4666071A",
+   "title": "Bicycle rear carrier rack"
+  },
+  {
+   "pn": "US4671438A",
+   "title": "Attachment system for mounting a pannier on a bicycle carrier rack"
+  },
+  {
+   "pn": "US4700845A",
+   "title": "Bicycle storage system"
+  },
+  {
+   "pn": "US4770326A",
+   "title": "Golf club carrier for bicycles"
+  },
+  {
+   "pn": "USD299225S",
+   "title": "Bicycle front rack"
+  },
+  {
+   "pn": "USD299818S",
+   "title": "Bicycle rear rack"
+  },
+  {
+   "pn": "US4813583A",
+   "title": "Aerodynamic shell for bicycle luggage and bags"
+  },
+  {
+   "pn": "US4840298A",
+   "title": "Bicycle luggage carrier attachment arrangement"
+  },
+  {
+   "pn": "WO1990012726A1",
+   "title": "Article carrier rack"
+  },
+  {
+   "pn": "USD336877S",
+   "title": "Bicycle rear carrier rack"
+  },
+  {
+   "pn": "USD336879S",
+   "title": "Bicycle carrier rack"
+  },
+  {
+   "pn": "WO1993024358A1",
+   "title": "Combination bicycle rack and side carrier"
+  },
+  {
+   "pn": "USRE34474E",
+   "title": "Bicyclists hand-portable rack-mounting garment-pack w/panniers"
+  },
+  {
+   "pn": "USD342473S",
+   "title": "Bicycle carrier rack"
+  },
+  {
+   "pn": "USD352267S",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US5435471A",
+   "title": "Article carrier for bicycle"
+  },
+  {
+   "pn": "USD363266S",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US5484090A",
+   "title": "Framed pannier and mounting arrangement for rear carrier bicycle racks"
+  },
+  {
+   "pn": "US5505352A",
+   "title": "Cycle pannier"
+  },
+  {
+   "pn": "US5579971A",
+   "title": "Article carrier for bicycle"
+  },
+  {
+   "pn": "US5673833A",
+   "title": "Device for holding bags on bicycles, motorcycles and the like"
+  },
+  {
+   "pn": "USD391918S",
+   "title": "Adjustable bicycle storage rack"
+  },
+  {
+   "pn": "US5810230A",
+   "title": "Convertible bags"
+  },
+  {
+   "pn": "US6019329A",
+   "title": "Clamps"
+  },
+  {
+   "pn": "US6095473A",
+   "title": "Securing device for bags"
+  },
+  {
+   "pn": "US6299042B1",
+   "title": "Touring bag support for motorcycles"
+  },
+  {
+   "pn": "US6328190B1",
+   "title": "Bicycle bag"
+  },
+  {
+   "pn": "WO2002038436A2",
+   "title": "Bicycle luggage carrying system"
+  },
+  {
+   "pn": "US6830169B1",
+   "title": "Quick release saddlebag mounting system"
+  },
+  {
+   "pn": "US6843396B2",
+   "title": "Bag carrying bicycle rack"
+  },
+  {
+   "pn": "WO2006097738A2",
+   "title": "Bicycle accessory mountings"
+  },
+  {
+   "pn": "US20090014489A1",
+   "title": "Car top carrier"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20120312849A1",
+   "title": "Locking System"
+  },
+  {
+   "pn": "US20130043289A1",
+   "title": "Hooking system for a motorcycle bag"
+  },
+  {
+   "pn": "US20130168427A1",
+   "title": "Integrated system for the opening and closing of a suitcase for motorcycles and for hooking and releasing such a suitcase with respect to the mortorcycle"
+  },
+  {
+   "pn": "USD706535S1",
+   "title": "Pannier device for a bicycle"
+  },
+  {
+   "pn": "US20150197301A1",
+   "title": "Connection Device For A Pannier"
+  },
+  {
+   "pn": "US20150225032A1",
+   "title": "Adjustable Bag Harness For A Bicycle"
+  },
+  {
+   "pn": "US20150367902A1",
+   "title": "Transport device for fixing to a vehicle frame element"
+  },
+  {
+   "pn": "US9687063B2",
+   "title": "Automatic opening for a compartment in a pack"
+  },
+  {
+   "pn": "US20180001949A1",
+   "title": "Device for supporting bicycle pannier"
+  },
+  {
+   "pn": "US9896143B2",
+   "title": "Pannier mounting structure in saddle-riding type vehicle"
+  },
+  {
+   "pn": "US10542830B2",
+   "title": "Twist-tie dispenser"
+  },
+  {
+   "pn": "US10583883B2",
+   "title": "Automatic system for hooking motorcycle bags"
+  },
+  {
+   "pn": "US20200370576A1",
+   "title": "Bicycle pannier mounting arrangement"
+  },
+  {
+   "pn": "US11167813B2",
+   "title": "Quick release buckle device for a bicycle saddle bag"
+  },
+  {
+   "pn": "US11214420B2",
+   "title": "Twist-tie dispensing assembly"
+  },
+  {
+   "pn": "US20220161881A1",
+   "title": "Lateral case for motorcycles with improved coupling device to the vehicle frame"
+  },
+  {
+   "pn": "US11472347B2",
+   "title": "Stackable container assembly"
+  },
+  {
+   "pn": "US20220348281A1",
+   "title": "Adapter for Attaching Bags or Containcrs of Luggage Carriers"
+  },
+  {
+   "pn": "US20230159123A1",
+   "title": "Bag for motorcycles"
+  },
+  {
+   "pn": "US11679832B2",
+   "title": "Apparatus for securing a backpack to a bicycle pannier"
+  },
+  {
+   "pn": "US20240326705A1",
+   "title": "Ladder-mounted storage system"
+  },
+  {
+   "pn": "US20250019024A1",
+   "title": "Anti-theft lock catch for motorcycle riding equipment"
+  },
+  {
+   "pn": "US12409786B2",
+   "title": "Mounting clamp, accessory for vehicle having mounting clamp and accessory kit"
+  },
+  {
+   "pn": "US12721409B2",
+   "title": "Bag with opening mechanism"
+  },
+  {
+   "pn": "DE102025114134A1",
+   "title": "Mounting system for a bicycle accessory"
+  }
+ ],
+ "events": [
+  {
+   "date": "2008-11-04",
+   "type": "filed",
+   "title": "Application filed by Trek Bicycle Corp"
+  },
+  {
+   "date": "2008-11-04",
+   "type": "priority",
+   "title": "Priority to US12/264,380"
+  },
+  {
+   "date": "2008-11-05",
+   "type": "reassignment",
+   "title": "Assigned to TREK BICYCLE CORPORATION"
+  },
+  {
+   "date": "2009-04-15",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A., AS COLLATERAL AGENT FOR THE LENDERS AND FOR THE HOLDERS OF THE NOTES"
+  },
+  {
+   "date": "2010-05-06",
+   "type": "publication",
+   "title": "Publication of US20100108729A1"
+  },
+  {
+   "date": "2012-10-23",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2012-10-23",
+   "type": "publication",
+   "title": "Publication of US8292139B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2031-06-27",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}
