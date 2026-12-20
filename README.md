@@ -69,8 +69,8 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 | **Brands** | 268 |
 | **Named inventors** | 80 |
 | **Non-US jurisdictions** | 15 (AU, BE, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 935 |
-| **Medium confidence** | 40 |
+| **Verified entries** | 936 |
+| **Medium confidence** | 39 |
 | **Draft / in progress** | 34 |
 
 The five status rows (active, expired, pending, confirmed no patent, status unknown) add up to the total. "Status unknown" covers leads whose patent, or whose legal status, hasn't been confirmed. "Active" and "expired" are the Atlas's reading of the record, mostly from estimated expiry dates (see *Methodology*), not a legal opinion.
