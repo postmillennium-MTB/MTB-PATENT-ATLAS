@@ -1,6 +1,6 @@
 # MTB Patent Atlas
 
-**Mountain bike invention from 1869 to today — who patented it, who fought over it, and when it became free for everyone to use.**
+**Mountain bike invention from 1869 to today — who patented it, who fought over it, and when each patent expired or is estimated to expire.**
 
 [![MTB Patent Atlas: timeline, search and Patent of the Day](docs/readme-hero.png)](https://postmillenniumrenaissance.com/atlas)
 
@@ -28,6 +28,16 @@ One card per patent family. The parent, or the granted member that best matches 
 - **Dates and status:** filing year, grant year, estimated expiry and status (active, expired, pending, unknown) describe the whole family, and the card says when members differ.
 - **Confirmed no patent (`np: true`):** inventions that were never patented, such as open standards, trademarks and trade secrets, get a card with no number and no expiry, so the Atlas shows ideas no patent ever covered. That doesn't make them free of every right: a trademark can still protect a name, and a trade secret stays its owner's.
 - **Dated "What's new" entry:** every change that adds cards also adds a dated line to the What's new strip on the Atlas tab, so the strip always shows the latest additions. A check fails when it falls behind.
+
+## What gets a card (scope)
+
+The Atlas is a curated selection, and what goes in is Jon's call. The rules he applies:
+
+- **Bike-related inventions.** Mountain bike parts and the bicycle mechanics behind them, plus what riders carry, wear or mount (racks, cameras, helmet electronics, tools). A patent from another field, such as motorcycles, gets a card only when a bike design grew out of it.
+- **Patents and applications, one card per family** (see *How a card is structured*). A pending or abandoned application can be a card when it tells part of the story.
+- **Batches** come from a citation-ranked list: US granted, priority date 1996 or later, cited by later patents, clearly bike-related, with drawings readable at full size. A candidate with an open question (a status or date problem, a weak drawing, a claim too general, a tangled family, a car or motorcycle patent) is set aside in `RESEARCH_QUEUE.md` rather than guessed.
+- **Cards without a patent, by Jon's judgment.** Some cards cover something no patent covers because it matters to the story: open standards (Boost, ISIS Drive), a trademark (GT Triple Triangle), trade secrets, and distinctive designs whose makers filed nothing that can be found, such as the Rocksled leading-link fork and Laurence Smith's In-Series front suspension. A card is marked confirmed no patent (`np`) only when that is established; otherwise its title says "no patent located" and it sits at a lower confidence tier.
+- **Not a bike.** A small, separate set of non-bike patents Jon finds interesting sits behind the "Not a bike" rabbit hole and is left out of every count, search and chart.
 
 ## What the Atlas does not do
 
@@ -151,8 +161,8 @@ A stacked bar chart in the Atlas tab's statistics, bucketed into fixed 5-year br
 
 **These charts show the Atlas's coverage, not the industry's filing volume.** Every count is a count of cards in this Atlas. Which patents get added is a choice (recent batches have favoured patents with a priority date of 1996 or later), so a taller bar means more cards here, not necessarily more inventing then.
 
-### ⏳ Going free soon
-A dedicated Status filter (its chip reads **Expiring soon**) surfaces active patents estimated to expire within the next two years — the atlas's forward-looking answer to its own tagline about technology "becoming free for everyone to use." Qualifying cards carry an amber "⏳ free by [year]" pill. The same list appears in the Atlas tab's statistics (below Most-patented names) as a tap-to-jump watchlist. Because it goes by the estimated expiry year and the card's status, a patent that has ended early on the record (a terminal disclaimer, or an unpaid fee the card doesn't show yet) can still appear here; the patent record is what counts.
+### ⏳ Expiring soon
+A dedicated Status filter (its chip reads **Expiring soon**) surfaces active patents estimated to expire within the next two years. Qualifying cards carry an amber "⏳ expires [year]" pill. The Atlas says "expired", never "free": an expired patent doesn't mean a product is free to copy (see *What the Atlas does not do*). The same list appears in the Atlas tab's statistics (below Most-patented names) as a tap-to-jump watchlist. Because it goes by the estimated expiry year and the card's status, a patent that has ended early on the record (a terminal disclaimer, or an unpaid fee the card doesn't show yet) can still appear here; the patent record is what counts.
 
 ### 🔗 URL reflects the current view — and two ways to share it
 Every filter combination, search term, active tab, and individual card has its own URL — the browser's address bar updates automatically as you filter and browse, and reloading or bookmarking a page returns to the same view. Individual cards resolve by patent number (or a title slug for unverified entries), so a URL can point at one specific patent. Two things put that mechanism one click away: a **🔗 Share** button in the filter toolbar (next to Surprise Me) opens a small dropdown — Copy link, or post straight to X, Facebook, or Reddit, each pre-filled with the *current* URL including whatever filters/search/open card are active — and every card also carries its own small send-icon **copy-link button** beside the expand/collapse toggle, which copies a direct link to that one entry regardless of what's currently filtered. "Copy link" and the per-card buttons share one clipboard helper that falls back through `navigator.clipboard` → a hidden-textarea `execCommand("copy")` → a manual-copy `prompt()`, since the Clipboard API is frequently blocked inside the cross-origin iframe this tool is designed to run in. The three platform options are plain share-intent link-outs (`https://x.com/intent/...` and equivalents) opened in a small popup — no SDK, no Web Share API, no added dependency. The toolbar menu is a native `<details>` (same zero-JS-to-open pattern as the "All N patents on Google Patents" disclosure on multi-patent cards) and closes itself after a click, on Escape, or on an outside click.
@@ -277,7 +287,7 @@ All content lives in the `D` array near the top of the `<script>` block. Each en
 
 Every reader-facing text field is `{en, fr}`; the code reads it with `tx()`.
 
-`exp` also drives the **Going free soon** filter and the Atlas tab's watchlist automatically — active entries with `exp` within two years of the current year surface there with no extra tagging needed.
+`exp` also drives the **Expiring soon** filter and the Atlas tab's watchlist automatically — active entries with `exp` within two years of the current year surface there with no extra tagging needed.
 
 **Linking one card to another.** Inside `s`, `w` or `long`, write `[[card:<ref>|link text]]`, where `<ref>` is the target card's deep-link ref (its patent number, e.g. `667348`, the same string as `#p=667348`; `<number>-2` etc. when two entries share a number). The card renders it as an in-page link that opens and highlights the target, and search, the Rabbit Holes teaser and Patent Match see only the link text. `node tools/verify_data.js` fails if any token points at a ref that matches no entry (so a renumbered or deleted card can't leave a dead link), and `REQUIRED_CROSSLINKS` in that file pins pairs that must link both ways, in both languages; `tools/smoke_test.js` clicks each of those links in a real browser and checks the target opens. Entries with `num:null` have only a title-slug ref and shouldn't be link targets.
 
@@ -421,6 +431,6 @@ Copyright (c) 2026 Post Millennium Renaissance (https://www.postmillenniumrenais
 
 Released under the [PolyForm Noncommercial License 1.0.0](LICENSE). In short: free to use, copy, modify and share for any noncommercial purpose, including personal use, research, education, and use by charities, environmental-protection organizations and government institutions. Commercial use needs a separate license; ask through postmillenniumrenaissance.com. Copies must keep the `Required Notice:` line in `LICENSE`. The license text controls over this summary.
 
-**Credits.** Created and written by Jon (RedFoxRun / Post Millennium Renaissance). Patent drawings come from the published patent documents, which are public records, and each card links back to its patent. Drawings marked as illustrations or sketches are labelled on the card and are not patent drawings.
+**Credits.** Created by Jon (RedFoxRun / Post Millennium Renaissance), who decides what goes in, makes the judgment calls and reviews changes before they merge. Research, card text, the French translation and most of the code are drafted with Claude, Anthropic's AI model, working in this repository; commits from Claude sessions carry a Claude co-author line. Some card images are AI-made illustrations, labelled on the card as not patent drawings. Patent drawings come from the published patent documents, which are public records, and each card links back to its patent. Drawings marked as illustrations or sketches are labelled on the card and are not patent drawings.
 
 Facts, figures and quotations taken from third-party studies and sources remain the property of their authors. This license covers only this project's own code, selection and arrangement of material, and original text. Third-party components keep their own licenses.
