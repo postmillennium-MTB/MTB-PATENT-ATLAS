@@ -630,6 +630,9 @@ const { checkNote, readNotes } = require('./apply_updates');
     // anywhere on the page and not a category: a tagged card keeps its own cat (most are
     // "comp"; Peaty's inflator is "wheel", Specialized SWAT is "frame").
     if (d.tool != null && d.tool !== true) schema.push(`${id}: tool must be true or omitted`);
+    // bikepacking: hidden tag (Jon, 2026-12-20) on racks, bags, pannier mounts, trailers and
+    // other carry gear; passes() adds the word to the search text so a search finds them.
+    if (d.bikepacking != null && d.bikepacking !== true) schema.push(`${id}: bikepacking must be true or omitted`);
     if (d.np != null && !NP_VALUES.has(d.np)) schema.push(`${id}: np must be true, "trademark", "standard" or "secret"`);
     if (!Number.isInteger(d.y) || d.y < FIRST_YEAR || d.y > THIS_YEAR) schema.push(`${id}: y (filed) ${d.y} is not a year between ${FIRST_YEAR} and ${THIS_YEAR}`);
     if (d.g != null && (!Number.isInteger(d.g) || d.g < d.y || d.g > THIS_YEAR)) schema.push(`${id}: g (granted) ${d.g} must be a year, not before y ${d.y}, not after ${THIS_YEAR}`);

@@ -139,6 +139,7 @@ For his usual "batches of 7" request, see *Batches of 7* below instead.
   np: true,           // optional; confirmed no patent: true|"trademark"|"standard"|"secret"
   cat: "susp",        // susp fork drive wheel comp emtb frame transport tech
   tool: true,         // optional, hidden; see "Tool cards" below
+  bikepacking: true,  // optional, hidden; see "Bikepacking cards" below
   st: "active",       // active expired pending unknown
   exp: 2016,          // estimated expiry year (tools/patent_term.js), or null
   b: [],              // licensor acquired givenaway litigated priorart
@@ -159,6 +160,15 @@ the page reads it; it is a behind-the-scenes list, and the card keeps its own
 `cat` (most are `comp`; Peaty's inflator is `wheel`, Specialized SWAT is
 `frame`). `verify_data.js` checks it is `true`. List them with
 `grep -c '"tool":true' index.html`.
+
+**Bikepacking cards (`bikepacking: true`, since 2026-12-20).** A second hidden
+tag, at Jon's request, so a search for "bikepacking" finds the gear even when
+the word isn't in the card's text: bike-mounted racks, bags and pannier
+mounts, bike trailers and their hitches, and comfort parts added for long
+loaded rides. `passes()` adds the word to a tagged card's search text; nothing
+else on the page reads it, and the card keeps its own `cat`. Carriers that hold
+bikes on a vehicle (car, roof and hitch racks) don't get it. `verify_data.js` checks it
+is `true`. List them with `grep -c '"bikepacking":true' index.html`.
 
 Number formats, the two no-patent cases, `searchUrl`, `long`, card links and
 `REF_ALIASES`: `docs/card-checklist.md`, with the full rules under
