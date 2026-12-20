@@ -1,0 +1,601 @@
+{
+ "number": "US9315071",
+ "title": "Bicycle wheel system",
+ "inventors": [
+  "Walter H. Webber"
+ ],
+ "assignee_original": [
+  "SLIPSTREAM BICYCLES LLC",
+  "Massachusetts Institute Of Technology",
+  "Alex Global Technology, Inc.",
+  "Superpedestrian, Inc.",
+  "Shimano Inc.",
+  "Superpedestrian, Inc.",
+  "Shimano Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Great Go Cycles Inc.",
+  "Berd L.L.C.",
+  "Red Star Holdings, Llc",
+  "Red Star Holdings, Llc",
+  "Red Star Holdings, Llc",
+  "Red Star Holdings, Llc",
+  "Po-Chien Lin",
+  "Karen Pauline Kaun",
+  "Shimano Inc.",
+  "北京小米移动软件有限公司",
+  "京东方科技集团股份有限公司",
+  "广东顺德小将军婴幼儿用品有限公司",
+  "北京拜克洛克科技有限公司",
+  "株式会社シマノ",
+  "Auto-Pilot Medical Technologies, Inc.",
+  "Auto-Pilot Medical Technologies, Inc.",
+  "Two Point Zero Usa, Inc.",
+  "C R D Centro Ricerche Ducati Trento S R L",
+  "Future Motion, Inc.",
+  "R+W Antriebselemente Gmbh",
+  "Future Motion, Inc.",
+  "Ugo Gasparetto",
+  "Raphael Schlanger",
+  "Bridgestone Cycle Co., Ltd.",
+  "Arredondo Jr Rene N",
+  "Vereinigte Drahtwerke A.G.",
+  "Schlanger; Raphael",
+  "Ashman J Leonard",
+  "Innovative Bicycle Components Company",
+  "Shimano, Inc.",
+  "Fer Fahrzeugeletrik Gmbh",
+  "Dietrich; Rolf",
+  "Tune Corporation",
+  "Sram Deutschland Gmbh",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Mavic S.A.",
+  "Shimano Inc.",
+  "Marzocchi S.P.A.",
+  "Shimano Inc.",
+  "Takanori Kanehisa",
+  "Takanori Kanehisa",
+  "Shimano, Inc.",
+  "Rolf Dietrich",
+  "Shimano Inc.",
+  "Vuelta International S.P.A.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Vuelta International S.P.A.",
+  "Shimano Inc.",
+  "Raphael Schlanger",
+  "Shimano Inc.",
+  "Campagnolo, S.R.L.",
+  "Forza, Inc.",
+  "Nicolai, Karlheinz, Dipl.-Ing. (TU)",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "D Aluisio Chris",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Quarq Technology, Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Salomon S.A.",
+  "Ashman J Leonard",
+  "Shimano Inc., Sakai",
+  "Shimano Inc.",
+  "Dt Swiss Inc.",
+  "Grand Valley State University",
+  "Shimano Inc.",
+  "Ashman J Leonard",
+  "Saris Cycling Group, Inc.",
+  "Ashman J Leonard",
+  "Saris Cycling Group, Inc.",
+  "Sram, Llc",
+  "Groupe Procycle Inc.",
+  "Kuei-Tang Liao",
+  "Saris Cycling Group, Inc.",
+  "Norman Rittenhouse",
+  "David Beard",
+  "Lan Lee",
+  "David Guzik",
+  "Ugo Gasparetto",
+  "Arredondo Jr Rene N",
+  "Bridgestone Cycle Co., Ltd.",
+  "Raphael Schlanger",
+  "SCHLANGER, Raphael",
+  "Vereinigte Drahtwerke A.G.",
+  "Rolf Dietrich",
+  "Dietrich; Rolf",
+  "Rolf Dietrich",
+  "Schlanger; Raphael",
+  "Ashman; J. Leonard",
+  "Ashman J Leonard",
+  "Innovative Bicycle Components Company",
+  "Shimano, Inc.",
+  "Fer Fahrzeugeletrik Gmbh",
+  "Campagnolo S.R.L.",
+  "Sram Deutschland Gmbh",
+  "Mavic S.A.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Tune Corporation",
+  "Shimano, Inc.",
+  "Marzocchi S.P.A.",
+  "Raphael Schlanger",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Takanori Kanehisa",
+  "Shimano Inc.",
+  "Takanori Kanehisa",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Vuelta International S.p.A.",
+  "Vuelta International S.P.A.",
+  "Shimano, Inc.",
+  "Vuelta International S.P.A.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Forza, Inc.",
+  "Campagnolo, S.R.L.",
+  "Campagnolo S.R.L.",
+  "Nicolai, Karlheinz, Dipl.-Ing. (TU)",
+  "Salomon S.A.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "D Aluisio Chris",
+  "Dt Swiss Inc.",
+  "Quarq Technology, Inc.",
+  "Sram, Llc",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Norman Rittenhouse",
+  "Shimano Inc.",
+  "Ashman J Leonard",
+  "Ashman J Leonard",
+  "Ashman J Leonard",
+  "Sram, Llc",
+  "Grand Valley State University",
+  "Saris Cycling Group, Inc.",
+  "Shimano Inc., Sakai",
+  "Ashman J Leonard",
+  "Saris Cycling Group, Inc.",
+  "Shimano Inc.",
+  "Kuei-Tang Liao",
+  "Ashman J Leonard",
+  "Saris Cycling Group, Inc.",
+  "Groupe Procycle Inc.",
+  "David Beard",
+  "Lan Lee",
+  "David Guzik",
+  "Massachusetts Institute Of Technology",
+  "Massachusetts Institute Of Technology",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Alex Global Technology, Inc.",
+  "Alex Global Technology, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "日商島野股份有限公司",
+  "Shimano Inc.",
+  "Great Go Cycles Inc.",
+  "Berd L.L.C.",
+  "Red Star Holdings, Llc",
+  "Red Star Holdings, Llc",
+  "Red Star Holdings, Llc",
+  "Red Star Holdings, Llc"
+ ],
+ "assignee_current": [
+  "SLIPSTREAM BICYCLES LLC"
+ ],
+ "application": "US13/941,025",
+ "priority_date": "2013-07-12",
+ "filing_date": "2013-07-12",
+ "publication_date": "2016-04-19",
+ "grant_date": "2016-04-19",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2033-12-07",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A bicycle wheel system includes a hub assembly having a body, a collet within the body; a first hub mating member; a second hub mating member; wherein each of the hub mating members have either a surface pattern or an engagement member; and torque transfer flanges at each end of the body. A first axle assembly includes a first axle; either a surface pattern or an engagement member; and a torque transfer flange. A second axle assembly includes a second axle; either a surface pattern or an engagement member; a gear collet; and a ratchet gear drive, with the ratchet gear drive having a torque transfer flange. The surface patterns and engagement members are arranged for selective locking engagement with one another to join the hub assembly, first axle assembly, and second axle assembly together. A locking release mechanism controls the engagement of the surface patterns and engagement members.",
+ "family": [
+  "US20150015125A1",
+  "US9315071B2",
+  "WO2015005943A1"
+ ],
+ "cites": [
+  {
+   "pn": "EP0094649A2",
+   "title": "System of mounting the rear wheel on a bicycle frame"
+  },
+  {
+   "pn": "US5104199A",
+   "title": "Vehicle wheel"
+  },
+  {
+   "pn": "US5115159A",
+   "title": "Built-in generator for bicycle"
+  },
+  {
+   "pn": "US5246275A",
+   "title": "Wheel for bicycles and method of producing"
+  },
+  {
+   "pn": "US5268602A",
+   "title": "Electric machine, especially a dynamo for mounting on a wheel hub"
+  },
+  {
+   "pn": "US5452945A",
+   "title": "Vehicle wheel"
+  },
+  {
+   "pn": "WO1995027628A1",
+   "title": "Apparatus for mounting a cycle wheel"
+  },
+  {
+   "pn": "US5626401A",
+   "title": "Spoked wheel hub"
+  },
+  {
+   "pn": "US5828145A",
+   "title": "Bicycle generator-containing hub and a lighting apparatus using the hub"
+  },
+  {
+   "pn": "US5932943A",
+   "title": "Bicycle dynamo having a rotary-current generator"
+  },
+  {
+   "pn": "US5931544A",
+   "title": "Cycle and tensioned spoked wheel assembly"
+  },
+  {
+   "pn": "WO1999045350A1",
+   "title": "Apparatus and method for sensing power in a bicycle"
+  },
+  {
+   "pn": "US6010197A",
+   "title": "Hub for spoked wheels"
+  },
+  {
+   "pn": "US6036279A",
+   "title": "Spoke for a bicycle wheel and wheel including this spoke"
+  },
+  {
+   "pn": "US6068348A",
+   "title": "Bicycle wheel"
+  },
+  {
+   "pn": "US6068347A",
+   "title": "Bicycle wheel"
+  },
+  {
+   "pn": "US6189978B1",
+   "title": "Spoke for cycle wheel, cycle wheel, and manufacturing method"
+  },
+  {
+   "pn": "EP1134096A2",
+   "title": "Bicycle rim with wear indicator"
+  },
+  {
+   "pn": "US6386643B1",
+   "title": "Quick releasable dropout and wheel hub assembly"
+  },
+  {
+   "pn": "US20020067069A1",
+   "title": "Bicycle hub with threaded spacer and detachable freewheel"
+  },
+  {
+   "pn": "US20020067068A1",
+   "title": "Bicycle hub with spacer and detachable freewheel"
+  },
+  {
+   "pn": "US20020072446A1",
+   "title": "Bicycle hub with tight connection ratchet and detachable freewheel"
+  },
+  {
+   "pn": "US6409197B1",
+   "title": "Claw-pole dynamo and bicycle"
+  },
+  {
+   "pn": "US6428113B2",
+   "title": "Cycle and tensioned spoked wheel assembly"
+  },
+  {
+   "pn": "EP1260382A2",
+   "title": "Bicycle rim"
+  },
+  {
+   "pn": "WO2003037650A1",
+   "title": "Bicycle wheel particularly for racing and mountain bicycle"
+  },
+  {
+   "pn": "US20030090142A1",
+   "title": "Bicycle wheel"
+  },
+  {
+   "pn": "US6605884B2",
+   "title": "Bicycle hub axle having a dynamo thereon"
+  },
+  {
+   "pn": "US20040079612A1",
+   "title": "Bicycle hub dynamo with a freewheel"
+  },
+  {
+   "pn": "WO2004041552A2",
+   "title": "Bicycle wheel"
+  },
+  {
+   "pn": "EP1475245A2",
+   "title": "Bicycle rim"
+  },
+  {
+   "pn": "US6899401B2",
+   "title": "Vehicle wheel including spoke attachment"
+  },
+  {
+   "pn": "US6924569B2",
+   "title": "Bicycle hub generator"
+  },
+  {
+   "pn": "US20060006730A1",
+   "title": "Hub body for a bicycle wheel and hub comprising such a hub body"
+  },
+  {
+   "pn": "US7047817B2",
+   "title": "Load measurement apparatus and methods utilizing torque sensitive link for pedal powered devices"
+  },
+  {
+   "pn": "DE102004063505A1",
+   "title": "Rear wheel and rear hub for bicycles"
+  },
+  {
+   "pn": "US7192098B2",
+   "title": "Bicycle rim"
+  },
+  {
+   "pn": "US20070102995A1",
+   "title": "Bicycle rim"
+  },
+  {
+   "pn": "US20070145813A1",
+   "title": "Bicycle wheel and hub"
+  },
+  {
+   "pn": "US20070205655A1",
+   "title": "Wheel hub for bicycle"
+  },
+  {
+   "pn": "US7306292B2",
+   "title": "Bicycle hub"
+  },
+  {
+   "pn": "WO2008058164A2",
+   "title": "Crankset based bicycle power measurement"
+  },
+  {
+   "pn": "US20080116738A1",
+   "title": "Hub for a bicycle wheel and bicycle wheel comprising such a hub"
+  },
+  {
+   "pn": "US20080129157A1",
+   "title": "Electric generating coil assembly and electric generator hub"
+  },
+  {
+   "pn": "US7448696B2",
+   "title": "Rim and spoke connection for a bicycle wheel"
+  },
+  {
+   "pn": "US20080284127A1",
+   "title": "Bicycle wheel securing structure"
+  },
+  {
+   "pn": "US7481497B2",
+   "title": "Hub of a tension spoke cycle wheel, and spoke cycle wheel equipped with such a hub"
+  },
+  {
+   "pn": "US20090243255A1",
+   "title": "Cycle wheel mounting system"
+  },
+  {
+   "pn": "DE102008048453A1",
+   "title": "Spoke wheel for bicycle, has multiple spoke attachment elements, which are formed in interior of rim for attaching with orientation by corresponding spoke attachment openings"
+  },
+  {
+   "pn": "US7628518B2",
+   "title": "Bicycle hub with electricity generating mechanism and at least one lamp"
+  },
+  {
+   "pn": "US7658452B2",
+   "title": "Hub and wheel, in particular for bicycles"
+  },
+  {
+   "pn": "US7806006B2",
+   "title": "Bicycle torque measuring system"
+  },
+  {
+   "pn": "EP2248715A2",
+   "title": "Bicycle bottom bracket force sensor"
+  },
+  {
+   "pn": "US7926886B1",
+   "title": "Cycle wheel mounting system"
+  },
+  {
+   "pn": "WO2011066075A1",
+   "title": "Rear hub power meter for a bicycle"
+  },
+  {
+   "pn": "US20110133543A1",
+   "title": "Solid forming quick release bicycle axel"
+  },
+  {
+   "pn": "US7975561B1",
+   "title": "Chain ring power sensor for a bicycle"
+  },
+  {
+   "pn": "US8006574B2",
+   "title": "Crankset based bicycle power measurement"
+  },
+  {
+   "pn": "WO2011113161A1",
+   "title": "Bicycle with electrical drive system"
+  },
+  {
+   "pn": "US8093771B2",
+   "title": "Power-generating wheel hub"
+  },
+  {
+   "pn": "US8141438B2",
+   "title": "Cassette-based power meter"
+  },
+  {
+   "pn": "US8183726B2",
+   "title": "Electric motor assist bicyle"
+  },
+  {
+   "pn": "US20120238406A1",
+   "title": "Apparatus, system, and method for generating power for exercise equipment"
+  },
+  {
+   "pn": "US20120306327A1",
+   "title": "Electricity generating bicycle wheel assemblies"
+  },
+  {
+   "pn": "US20130044502A1",
+   "title": "Lighted Bicycle Wheel Hub Assembly"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20150210350A1",
+   "title": "Wheel spoking systems and methods of manufacturing and installing wheel spokes"
+  },
+  {
+   "pn": "US20170057279A1",
+   "title": "Manufacturing method and structure of carbon fiber rims"
+  },
+  {
+   "pn": "US9636992B2",
+   "title": "Modular systems package for an electrically motorized vehicle"
+  },
+  {
+   "pn": "US20180170099A1",
+   "title": "Bicycle hub"
+  },
+  {
+   "pn": "US10005317B2",
+   "title": "Devices and methods of thermal management for a motorized wheel"
+  },
+  {
+   "pn": "US20190048952A1",
+   "title": "Disc brake rotor assembly and brake system"
+  },
+  {
+   "pn": "US10308065B2",
+   "title": "Devices and methods for connecting a spoke to a hub"
+  },
+  {
+   "pn": "US10896474B2",
+   "title": "Security for an electrically motorized vehicle"
+  },
+  {
+   "pn": "US11161370B2",
+   "title": "Wheel rim assembly"
+  },
+  {
+   "pn": "US11951768B2",
+   "title": "Hub for retaining spokes with loops"
+  },
+  {
+   "pn": "US11975802B1",
+   "title": "Bicycle hub system, method and device including an interchangeable rear hub with a direct mount derailleur"
+  },
+  {
+   "pn": "US12059924B1",
+   "title": "Bicycle hub system, method and device including a front hub locking mechanism"
+  },
+  {
+   "pn": "US12059922B1",
+   "title": "Bicycle hub system, method and device including an interchangeable hub locking mechanism"
+  },
+  {
+   "pn": "US12059923B1",
+   "title": "Bicycle hub system, method and device including a rear hub locking mechanism"
+  }
+ ],
+ "events": [
+  {
+   "date": "2013-07-12",
+   "type": "filed",
+   "title": "Application filed by SLIPSTREAM BICYCLES LLC"
+  },
+  {
+   "date": "2013-07-12",
+   "type": "priority",
+   "title": "Priority to US13/941,025"
+  },
+  {
+   "date": "2013-07-12",
+   "type": "reassignment",
+   "title": "Assigned to SLIPSTREAM BICYCLES, LLC"
+  },
+  {
+   "date": "2013-11-01",
+   "type": "priority",
+   "title": "Priority to PCT/US2013/068100"
+  },
+  {
+   "date": "2015-01-15",
+   "type": "publication",
+   "title": "Publication of US20150015125A1"
+  },
+  {
+   "date": "2016-04-19",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2016-04-19",
+   "type": "publication",
+   "title": "Publication of US9315071B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  },
+  {
+   "date": "2033-12-07",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}
