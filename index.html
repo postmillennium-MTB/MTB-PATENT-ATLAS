@@ -856,7 +856,10 @@ main{max-width:880px;margin:0 auto;padding:var(--sp-4) var(--sp-4) var(--sp-8);
 .patent-fig details[open] summary{border-bottom:1px solid var(--card-border)}
 .patent-fig figcaption{padding:var(--sp-1) var(--sp-2);font-family:var(--font-mono);font-size:var(--fs-2xs);color:var(--ink-soft);border-top:1px solid var(--card-border);text-align:right}
 .patent-fig figcaption a{color:var(--primary);text-decoration:none}
-.meta{display:flex;flex-wrap:wrap;gap:var(--sp-3);margin-top:var(--sp-2);font-family:var(--font-mono);font-size:var(--fs-2xs)}
+/* Facts strip: the first thing in an open card. A tinted panel so it reads as
+   reference facts, apart from the story text under it. */
+.meta{display:flex;flex-wrap:wrap;gap:var(--sp-2) var(--sp-3);margin:0 0 var(--sp-3);padding:var(--sp-2);background:var(--chip-bg);border:1px solid var(--card-border);border-radius:8px;font-family:var(--font-mono);font-size:var(--fs-2xs)}
+.meta .st-dot{margin-right:4px;vertical-align:middle}
 .meta div b{display:block;font-size:var(--fs-2xs);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);font-weight:600}
 .countdown{color:var(--st-active);font-weight:600}
 .gp{display:inline-block;margin-top:var(--sp-2);font-size:var(--fs-sm);font-weight:600}
@@ -4402,7 +4405,7 @@ const T = {
     yrsRemaining:n=>`~${n} yrs remaining`, expiringNow:"expiring", estYear:y=>`est. ${y}`,
     confUnverified:"story confirmed · patent number not found", confNumNotRechecked:"number not yet confirmed against the patent record", confDraft:"early lead · details unconfirmed",
     confTip:"Most cards are checked against the patent record (USPTO, Google Patents, a maker's patent-marking page or a court filing). This one is not yet, for the reason shown.",
-    filed:"Filed", granted:"Granted", yearLbl:"Introduced", patentLbl:"Patent", noPatent:"none", noPatentKind:{trademark:"none (trademark)",standard:"none (open standard)",secret:"none (trade secret)"}, noPatentPill:"no patent", grantedPending:"pending", expiryLbl:"Expiry", jurisdictionLbl:"Jurisdiction",
+    filed:"Filed", granted:"Granted", yearLbl:"Introduced", patentLbl:"Patent", noPatent:"none", noPatentKind:{trademark:"none (trademark)",standard:"none (open standard)",secret:"none (trade secret)"}, noPatentPill:"no patent", grantedPending:"pending", expiryLbl:"Expiry", statusLbl:"Status", lapsedEarly:y=>`lapsed early (full term ${y})`, jurisdictionLbl:"Jurisdiction",
     whyItMatters:"Why it matters:",
     designPat:"Design Pat.", trademarkLbl:"Trademark", litigatedWord:"litigated",
     viewOnGP:pretty=>`View ${pretty} on Google Patents →`,
@@ -4620,7 +4623,7 @@ const T = {
     yrsRemaining:n=>`~${n} an${n===1?"":"s"} restant${n===1?"":"s"}`, expiringNow:"expire bientôt", estYear:y=>`est. ${y}`,
     confUnverified:"histoire confirmée · numéro de brevet introuvable", confNumNotRechecked:"numéro pas encore confirmé sur le registre des brevets", confDraft:"piste préliminaire · détails non confirmés",
     confTip:"La plupart des fiches sont vérifiées sur le registre des brevets (USPTO, Google Patents, page de marquage d'un fabricant ou décision de justice). Celle-ci ne l'est pas encore, pour la raison indiquée.",
-    filed:"Déposé", granted:"Délivré", yearLbl:"Lancement", patentLbl:"Brevet", noPatent:"aucun", noPatentKind:{trademark:"aucun (marque déposée)",standard:"aucun (standard ouvert)",secret:"aucun (secret industriel)"}, noPatentPill:"sans brevet", grantedPending:"en attente", expiryLbl:"Expiration", jurisdictionLbl:"Juridiction",
+    filed:"Déposé", granted:"Délivré", yearLbl:"Lancement", patentLbl:"Brevet", noPatent:"aucun", noPatentKind:{trademark:"aucun (marque déposée)",standard:"aucun (standard ouvert)",secret:"aucun (secret industriel)"}, noPatentPill:"sans brevet", grantedPending:"en attente", expiryLbl:"Expiration", statusLbl:"Statut", lapsedEarly:y=>`déchu avant terme (terme complet ${y})`, jurisdictionLbl:"Juridiction",
     whyItMatters:"Pourquoi c'est important :",
     designPat:"Brevet de dessin", trademarkLbl:"Marque déposée", litigatedWord:"litige",
     viewOnGP:pretty=>`Voir ${pretty} sur Google Patents →`,
@@ -5908,7 +5911,11 @@ function cardHTML(d,eraKey,part){
     ...(ptPill?[ptPill]:[]),
     ...(d.b||[]).map(badge=>badge==="litigated"?`<span class="pill litigated">${t("litigatedWord")}</span>`:`<span class="pill badge">${badgeLabel(badge)}</span>`)
   ].join("");
-  const cd=d.st==="active"&&d.exp?(d.exp-NOW>0?`<span class="countdown">${t("yrsRemaining",d.exp-NOW)}</span>`:`<span class="countdown">${t("expiringNow")}</span>`):(d.exp?t("estYear",d.exp):"—");
+  /* Expired with exp still ahead = the patent lapsed before its full term
+     (usually unpaid maintenance fees). Saying "est. 2029" beside an "expired"
+     status read as a contradiction, so that case names the early lapse and
+     keeps the full-term year in brackets. */
+  const cd=d.st==="active"&&d.exp?(d.exp-NOW>0?`<span class="countdown">${t("yrsRemaining",d.exp-NOW)}</span>`:`<span class="countdown">${t("expiringNow")}</span>`):d.st==="expired"&&d.exp&&d.exp>NOW?t("lapsedEarly",d.exp):(d.exp?t("estYear",d.exp):"—");
   /* Only used for entries with multiple patent numbers (d.nums) — each one
      can be in a different format, so this sniffs out which and links/labels
      it accordingly:
@@ -6074,7 +6081,18 @@ function cardHTML(d,eraKey,part){
         <summary>${tx(lk.caption)}</summary><div class="lk-host"></div>
       </details></figure>` : "";
     const deepHTML = d.long ? `<details class="deep-story"><summary>${t("readFullStory")}</summary><div class="deep-story-body">${cardLinks(tx(d.long)).split(/\n{2,}/).map(p=>`<p>${p}</p>`).join("")}</div></details>` : "";
+    /* The facts strip (.meta) leads the body so the dates, status and expiry
+       read before the story; it used to sit below the prose, where the card's
+       own expiry reasoning was the only place a reader met those facts. */
     return `
+      <div class="meta">
+        ${d.np?`<div><b>${t("yearLbl")}</b>${d.y}</div>
+        <div><b>${t("patentLbl")}</b>${noPatentWord(d)}</div>`:`<div><b>${t("filed")}</b>${d.y}</div>
+        <div><b>${t("granted")}</b>${d.g??t("grantedPending")}</div>
+        <div><b>${t("statusLbl")}</b>${stDotHTML(d)}${statusWord(d.st)}</div>`}
+        <div><b>${t("expiryLbl")}</b>${cd}</div>
+        <div><b>${t("jurisdictionLbl")}</b>${jur}</div>
+      </div>
       ${d.clever?`<p class="clever"><b>${t("cleverLbl")}</b> ${tx(d.clever)}</p>`:""}
       <p>${cardLinks(tx(d.s))}</p>
       ${figHTML}
@@ -6082,13 +6100,6 @@ function cardHTML(d,eraKey,part){
       ${d.w?`<p class="why">${t("whyItMatters")} ${cardLinks(tx(d.w))}</p>`:""}
       ${d.why&&tx(d.why)?`<p class="why nb-why"><b>${t("nbWhyLbl")}</b> ${cardLinks(tx(d.why))}</p>`:""}
       ${deepHTML}
-      <div class="meta">
-        ${d.np?`<div><b>${t("yearLbl")}</b>${d.y}</div>
-        <div><b>${t("patentLbl")}</b>${noPatentWord(d)}</div>`:`<div><b>${t("filed")}</b>${d.y}</div>
-        <div><b>${t("granted")}</b>${d.g??t("grantedPending")}</div>`}
-        <div><b>${t("expiryLbl")}</b>${cd}</div>
-        <div><b>${t("jurisdictionLbl")}</b>${jur}</div>
-      </div>
       ${stdNotesHTML(d)}
       ${gp}
       ${coLink}${wgLink}
