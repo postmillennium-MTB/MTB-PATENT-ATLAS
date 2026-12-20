@@ -1,3 +1,0 @@
-{
-  "readme": "Filter rows: the Inventors and Brands rows now start with a small find box (type part of a name to narrow the row; a selected name always stays visible), and Brands are listed with the most-carded names first instead of registry order. Display only: no filter, URL or card data changed."
-}
