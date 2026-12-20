@@ -1,0 +1,624 @@
+{
+ "number": "US5711042A",
+ "title": "Tool combination for bicycle",
+ "inventors": [
+  "Louis Chuang"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Taiwan Marst Industry Co., Ltd.",
+  "Chuang; Louis",
+  "Bicycle Tools Incorporated",
+  "Shu-Ling Chiu",
+  "Bicycle Tools Incorporated",
+  "Bondhus Corporation",
+  "Eklind Tool Company",
+  "Frank Hermansen",
+  "Shih-Yuan Yeh",
+  "Pedro's Usa",
+  "Allen-Pal Llc",
+  "Allen-Pal Llc",
+  "SKS Metaplast Scheffer-Klute GmbH, 59846 Sundern",
+  "Lo-Pin Wang",
+  "Shu Te Wu",
+  "Louis Chuang",
+  "Bicycle Tools Incorporated",
+  "Snap-On Technologies, Inc.",
+  "Shuh Wu",
+  "Louis Chuang",
+  "Hawkins Eric H.",
+  "Pratt-Read Corporation",
+  "Bicycle Tools Incorporated",
+  "Louis Chuang",
+  "Wu Shu Te",
+  "Loggerhead Tools Llc",
+  "Wei Chiang",
+  "Giant Manufacturing Co., Ltd.",
+  "Loggerhead Tools Llc",
+  "Loggerhead Tools Llc",
+  "Loggerhead Tools Llc",
+  "亚瑞得企业股份有限公司",
+  "Johnson Ronald L",
+  "Robyn Marie Johnson",
+  "Wagic, Inc., A California Corporation",
+  "Wagic, Inc., A California Corporation",
+  "Wagic, Inc.",
+  "Black & Decker Inc.",
+  "Shu Te Wu",
+  "IBT Holdings, Inc",
+  "Wagic",
+  "Brown Daniel P",
+  "Wagic, Inc.",
+  "Wu Shu Te",
+  "Shu-Te Wu",
+  "Crops Co., Ltd.",
+  "Wagic, Inc.",
+  "OpusCreo Design Corporation",
+  "Knipex-Werk C. Gustav Putsch Kg",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Robyn Marie Johnson",
+  "jin qian Chen",
+  "Shu Te Wu",
+  "Wagic, Inc.",
+  "WAGIC, Inc",
+  "Power Collection Entpr Co Ltd U",
+  "Crops Co Ltd",
+  "Wagic, Inc.",
+  "Crank Brothers, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Baseline Redefined, Llc",
+  "WAGIC, Inc",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Primera Marketing Inc.",
+  "Fix Manufacturing, Llc",
+  "Lee Chi Entpr Co Ltd",
+  "Wagic, Inc.",
+  "PNW Components LLC",
+  "Thomas Williams",
+  "Yimai tong (Hangzhou) E-commerce Co., Ltd.",
+  "Hangzhou GreatStar Industrial Co. Ltd.",
+  "Hangzhou GreatStar Industrial Co. Ltd.",
+  "Hangzhou GreatStar Industrial Co. Ltd.",
+  "Yantai Greenery Tools Co., Ltd.",
+  "Louis Chuang",
+  "Huf Huelsbeck & Fuerst Gmbh",
+  "新昌县兄弟工具有限公司",
+  "Winride International Co., Ltd.",
+  "Seals Robert L",
+  "Liou Mou T",
+  "Hsiao; Chia-Yuan",
+  "Chuang; Louis",
+  "Picard Pierre",
+  "Belzer-Dowidat Gmbh Werkzeug-Union, 5600 Wuppertal",
+  "Kessler & Luch Gmbh",
+  "Gli Industries, Inc.",
+  "Kuo Teng Tang",
+  "Hsiao, Chia-Yuan, Tu-Cheng, Taipeh",
+  "Yu Chou Enterprise Corp., Changhua City",
+  "Liou Mou T",
+  "Seals Robert L",
+  "Chuang; Louis",
+  "Hsiao; Chia-Yuan",
+  "Allen-Pal Llc",
+  "Johnson Kenneth R.",
+  "Allen-Pal Llc",
+  "Johnson Kenneth R",
+  "Allen-Pal Llc",
+  "Johnson Kenneth R",
+  "Allen-Pal Llc",
+  "Allen-Pal Llc",
+  "Allen-Pal Llc",
+  "Bondhus Corporation",
+  "Taiwan Marst Industry Co., Ltd.",
+  "Chuang; Louis",
+  "Eklind Tool Company",
+  "Bicycle Tools Incorporated",
+  "Bicycle Tools Incorporated",
+  "Snap-On Technologies, Inc.",
+  "Shu-Ling Chiu",
+  "Shih-Yuan Yeh",
+  "Frank Hermansen",
+  "Pedro's Usa",
+  "Shu Te Wu",
+  "Bicycle Tools Incorporated",
+  "Louis Chuang",
+  "Lo-Pin Wang",
+  "SKS Metaplast Scheffer-Klute GmbH, 59846 Sundern",
+  "Louis Chuang",
+  "Pratt-Read Corporation",
+  "Bicycle Tools Incorporated",
+  "Hawkins Eric H.",
+  "Bicycle Tools Incorporated",
+  "Shuh Wu",
+  "Loggerhead Tools Llc",
+  "Louis Chuang",
+  "Giant Manufacturing Co., Ltd.",
+  "Giant Manufacturing Co., Ltd.",
+  "Wei Chiang",
+  "Wu Shu Te",
+  "Wu Shu Te",
+  "Wu Shu Te",
+  "Robyn Marie Johnson",
+  "亚瑞得企业股份有限公司",
+  "Loggerhead Tools Llc",
+  "Loggerhead Tools Llc",
+  "Loggerhead Tools Llc",
+  "Brown Daniel P",
+  "Loggerhead Tools Llc",
+  "Johnson Ronald L",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc., A California Corporation",
+  "Wagic, Inc., A California Corporation",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Wagic",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "WAGIC, Inc",
+  "Wagic, Inc.",
+  "Black & Decker Inc.",
+  "OpusCreo Design Corporation",
+  "Shu Te Wu",
+  "Wu, Shu Te, Wu Feng",
+  "Robyn Marie Johnson",
+  "Baseline Redefined, Llc",
+  "Robyn Marie Johnson",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "WAGIC, Inc",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Shu-Te Wu",
+  "Crops Co., Ltd.",
+  "Knipex-Werk C. Gustav Putsch Kg",
+  "Knipex-Werk C. Gustav Putsch Kg",
+  "IBT Holdings, Inc",
+  "jin qian Chen",
+  "Shu Te Wu",
+  "Crank Brothers, Inc.",
+  "Crank Brothers, Inc.",
+  "Power Collection Entpr Co Ltd U",
+  "Crops Co Ltd",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Wagic, Inc.",
+  "Primera Marketing Inc.",
+  "Fix Manufacturing, Llc",
+  "Fix Manufacturing, Llc",
+  "Fix Manufacturing, Llc",
+  "Lee Chi Entpr Co Ltd",
+  "Thomas Williams",
+  "Thomas Williams",
+  "PNW Components LLC",
+  "Pnw Components, Llc",
+  "Yantai Greenery Tools Co., Ltd.",
+  "Hangzhou GreatStar Industrial Co. Ltd.",
+  "Hangzhou GreatStar Industrial Co. Ltd.",
+  "Hangzhou GreatStar Industrial Co. Ltd.",
+  "Yimai tong (Hangzhou) E-commerce Co., Ltd."
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US08/689,027",
+ "priority_date": "1996-07-30",
+ "filing_date": "1996-07-30",
+ "publication_date": "1998-01-27",
+ "grant_date": "1998-01-27",
+ "status": "Ceased",
+ "expiry_events": [
+  {
+   "date": "2016-07-30",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A tool combination includes two tool assemblies that may be secured together by an engagement between a dovetail slot and a dovetail. The tool assemblies each includes a number of rotatable tools. One of the tool assemblies includes a rib formed on one side. The other tool assembly includes a knob pivotally engaged in a housing. The knob includes a projection for engaging with the rib. A spring may bias the projection of the knob to engage with the rib so as to secure the tool assemblies together. The tool assemblies each includes a spanner for engaging with and for repairing bicycle tire.",
+ "family": [
+  "DE19632652C1",
+  "US5711042A"
+ ],
+ "cites": [
+  {
+   "pn": "US5303439A",
+   "title": "Multipurpose bicycle tool kit"
+  },
+  {
+   "pn": "US5313860A",
+   "title": "Compound tool"
+  },
+  {
+   "pn": "US5632056A",
+   "title": "Bicycle tool assembly"
+  },
+  {
+   "pn": "US5655242A",
+   "title": "Tool combination for a bicycle"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "USD412823S",
+   "title": "Tool handle"
+  },
+  {
+   "pn": "US6044508A",
+   "title": "Tire repair tool assemblies containing tire cement"
+  },
+  {
+   "pn": "USD423214S",
+   "title": "Clam shell tool box"
+  },
+  {
+   "pn": "USD427875S",
+   "title": "Compact tool combination"
+  },
+  {
+   "pn": "US6112351A",
+   "title": "Clam shell tool assembly apparatus"
+  },
+  {
+   "pn": "US6128981A",
+   "title": "Folding hand tool set"
+  },
+  {
+   "pn": "US6151999A",
+   "title": "Folding hand tool set with resilient grip"
+  },
+  {
+   "pn": "USD437541S1",
+   "title": "Multi-tool device"
+  },
+  {
+   "pn": "USD440141S1",
+   "title": "Mini tool assembly"
+  },
+  {
+   "pn": "US6286168B1",
+   "title": "Bicycle repair tool"
+  },
+  {
+   "pn": "USD459967S1",
+   "title": "Tool handle with holder"
+  },
+  {
+   "pn": "US6490954B2",
+   "title": "Tool handle for holding multiple tools of different sizes during use"
+  },
+  {
+   "pn": "DE20213614U1",
+   "title": "tooling"
+  },
+  {
+   "pn": "US6564678B1",
+   "title": "Combination of tool kits"
+  },
+  {
+   "pn": "US6574817B2",
+   "title": "Complex tool kit"
+  },
+  {
+   "pn": "USD476215S1",
+   "title": "Tool kit for bicycles"
+  },
+  {
+   "pn": "US6622329B2",
+   "title": "3-piece bicycle tool assembly"
+  },
+  {
+   "pn": "US6637061B1",
+   "title": "Combination tool assembly for bicycles and method of using same"
+  },
+  {
+   "pn": "US6751820B1",
+   "title": "Detachable combination tool"
+  },
+  {
+   "pn": "US6751819B2",
+   "title": "Tool assembly with a tire repairing wrench"
+  },
+  {
+   "pn": "US20040237732A1",
+   "title": "Fold up tool with center beam"
+  },
+  {
+   "pn": "US6868760B1",
+   "title": "Tool locking mechanism"
+  },
+  {
+   "pn": "USD515391S1",
+   "title": "Fold up tool with center beam"
+  },
+  {
+   "pn": "US7047847B2",
+   "title": "Toolkit with chain tool"
+  },
+  {
+   "pn": "USD542111S1",
+   "title": "Foldable tool kit"
+  },
+  {
+   "pn": "US20070122574A1",
+   "title": "Storage element for tools"
+  },
+  {
+   "pn": "US20070144314A1",
+   "title": "Tool set"
+  },
+  {
+   "pn": "USD549542S1",
+   "title": "Tool kit"
+  },
+  {
+   "pn": "USD572104S1",
+   "title": "Driver tool"
+  },
+  {
+   "pn": "US20080178716A1",
+   "title": "Hand tool with torque drive shaft"
+  },
+  {
+   "pn": "USD576465S1",
+   "title": "Foldable driver tool"
+  },
+  {
+   "pn": "CN100427275C",
+   "title": "folding tool set"
+  },
+  {
+   "pn": "US20080276765A1",
+   "title": "Hand tool with multiple bit storage and a method for using the same"
+  },
+  {
+   "pn": "US7481137B1",
+   "title": "Tool lug and locking system"
+  },
+  {
+   "pn": "US20090183604A1",
+   "title": "Universal ratcheting tool"
+  },
+  {
+   "pn": "US20090183609A1",
+   "title": "Radial foldout tool"
+  },
+  {
+   "pn": "US20090266731A1",
+   "title": "Tool handle for holding multiple tools of different sizes during use"
+  },
+  {
+   "pn": "USD605403S1",
+   "title": "Tool container"
+  },
+  {
+   "pn": "US20100132125A1",
+   "title": "Bike tool assemblage"
+  },
+  {
+   "pn": "USD622125S1",
+   "title": "Multi-tool device with screwdriver and flashlight"
+  },
+  {
+   "pn": "USD623037S1",
+   "title": "Radial foldout tool"
+  },
+  {
+   "pn": "US20100242688A1",
+   "title": "Hand tool with torque drive shaft"
+  },
+  {
+   "pn": "USD630918S1",
+   "title": "Universal ratcheting tool"
+  },
+  {
+   "pn": "US20110041255A1",
+   "title": "Foldable tool kit"
+  },
+  {
+   "pn": "DE102009044327A1",
+   "title": "Bicycle tool has folding tool set which has two side plates and predetermined tools, where tools are rotated and hinged between both side plates in pivotable manner"
+  },
+  {
+   "pn": "US20110173759A1",
+   "title": "Bicycle tool assembly"
+  },
+  {
+   "pn": "USD643273S1",
+   "title": "Ratcheting tool with a flip out handle"
+  },
+  {
+   "pn": "USD650257S1",
+   "title": "Multi functional hand tool"
+  },
+  {
+   "pn": "US20130014616A1",
+   "title": "Combination of control cabinet keys"
+  },
+  {
+   "pn": "US8359954B2",
+   "title": "Radial foldout tool with multiple types of tools and bit storage"
+  },
+  {
+   "pn": "USD677552S1",
+   "title": "Radial foldout tool with multiple types of tools and bit storage"
+  },
+  {
+   "pn": "US8430003B1",
+   "title": "High density tool and locking system"
+  },
+  {
+   "pn": "TWI396611B",
+   "title": "Changeable operating angle wrench set"
+  },
+  {
+   "pn": "TWI397459B",
+   "title": "Folding tool group"
+  },
+  {
+   "pn": "US8468916B2",
+   "title": "Biaxial foldout tool with multiple tools on a side and a rotational stop"
+  },
+  {
+   "pn": "US8499667B2",
+   "title": "Tool holder"
+  },
+  {
+   "pn": "TWI404606B",
+   "title": "X-fold tool group"
+  },
+  {
+   "pn": "TWI421157B",
+   "title": "Quick release tool set"
+  },
+  {
+   "pn": "US8621963B2",
+   "title": "Dual purpose flip-out and T handle"
+  },
+  {
+   "pn": "US20140165293A1",
+   "title": "Multiple tool"
+  },
+  {
+   "pn": "USD708036S1",
+   "title": "Biaxial foldout tool"
+  },
+  {
+   "pn": "USD708853S1",
+   "title": "Post lock tool holder for L-shaped wrenches"
+  },
+  {
+   "pn": "USD723276S1",
+   "title": "Post lock tool holder for L-shaped wrenches"
+  },
+  {
+   "pn": "US9089955B2",
+   "title": "Locking mechanism and tool device"
+  },
+  {
+   "pn": "US9120208B2",
+   "title": "Handled ratcheting tool with a flip out handle"
+  },
+  {
+   "pn": "US9193058B2",
+   "title": "Adjustable tool handle for holding a tool during use"
+  },
+  {
+   "pn": "US9193062B2",
+   "title": "Post lock tool holder for L-shaped wrenches"
+  },
+  {
+   "pn": "US9387579B2",
+   "title": "Adjustable tool handle for holding a tool during use"
+  },
+  {
+   "pn": "USD774869S1",
+   "title": "Multi-tool"
+  },
+  {
+   "pn": "US20170273446A1",
+   "title": "Buckle with removable multi-tool"
+  },
+  {
+   "pn": "TWI627094B",
+   "title": "Quick release device for bicycle wheel"
+  },
+  {
+   "pn": "US10723014B2",
+   "title": "Tool holder for holding multiple tools of different sizes"
+  },
+  {
+   "pn": "US20220212329A1",
+   "title": "Multi-tools"
+  },
+  {
+   "pn": "USD964142S1",
+   "title": "Shipboard multi-tool"
+  },
+  {
+   "pn": "USD1132699S1",
+   "title": "Allen wrench holder"
+  },
+  {
+   "pn": "USD1133821S1",
+   "title": "Holder for key wrenches"
+  },
+  {
+   "pn": "USD1133820S1",
+   "title": "Holder for key wrenches"
+  },
+  {
+   "pn": "USD1133819S1",
+   "title": "Holder for key wrenches"
+  },
+  {
+   "pn": "USD1133818S1",
+   "title": "Plastic holder for hex wrenches"
+  }
+ ],
+ "events": [
+  {
+   "date": "1996-07-30",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "1996-07-30",
+   "type": "priority",
+   "title": "Priority to US08/689,027"
+  },
+  {
+   "date": "1996-08-13",
+   "type": "priority",
+   "title": "Priority to DE19632652A"
+  },
+  {
+   "date": "1998-01-27",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1998-01-27",
+   "type": "publication",
+   "title": "Publication of US5711042A"
+  },
+  {
+   "date": "1999-04-08",
+   "type": "priority",
+   "title": "Priority to US09/288,175"
+  },
+  {
+   "date": "2016-07-30",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Ceased"
+  }
+ ]
+}

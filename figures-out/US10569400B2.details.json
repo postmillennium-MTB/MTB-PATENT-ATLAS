@@ -1,0 +1,150 @@
+{
+ "number": "US10569400B2",
+ "title": "Hand tool for assembling and disassembling roller chain",
+ "inventors": [
+  "Benjamin A. Wilson",
+  "Jason M. Overson",
+  "Jacob W. Scarpaci"
+ ],
+ "assignee_original": [
+  "Deka Products LP",
+  "雙餘實業股份有限公司",
+  "雙餘實業股份有限公司",
+  "Twin Martin Corp",
+  "Buermann Jr Henry",
+  "Bowers Charles E",
+  "Campagnolo S.R.L.",
+  "Coleman Bradley B.",
+  "Lopin Wang",
+  "Pedro's Inc.",
+  "Hung-Chen Huang",
+  "Min-Chi Yu",
+  "Chung-Tsun Kuo",
+  "Twin Martin Corp",
+  "Buermann Jr Henry",
+  "Bowers Charles E",
+  "Campagnolo S.R.L.",
+  "Coleman Bradley B.",
+  "Bradley B. Coleman",
+  "Lopin Wang",
+  "Pedro's Inc.",
+  "Starwinn Cycle Corporation",
+  "Hung-Chen Huang",
+  "Super B Precision Tools Co., Ltd.",
+  "Min-Chi Yu",
+  "Chung-Tsun Kuo"
+ ],
+ "assignee_current": [
+  "Deka Products LP"
+ ],
+ "application": "US15/473,793",
+ "priority_date": "2016-03-30",
+ "filing_date": "2017-03-30",
+ "publication_date": "2020-02-25",
+ "grant_date": "2020-02-25",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2037-08-20",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A hand tool for assembling and disassembling a work piece. The hand tool can be configured for assembling and disassembling a work piece having a plurality of linkable units. The hand tool can include a first work station where at least one assembling operation can be performed and a second work station where at least one disassembling operation can be performed.",
+ "family": [
+  "US10569400B2",
+  "US11597066B2",
+  "US20170282339A1",
+  "US20200171635A1"
+ ],
+ "cites": [
+  {
+   "pn": "US2895289A",
+   "title": "Chain link removing tool"
+  },
+  {
+   "pn": "US4833875A",
+   "title": "Roller chain assembling device"
+  },
+  {
+   "pn": "US5203158A",
+   "title": "Roller chain assembling and disassembling device"
+  },
+  {
+   "pn": "US6748637B2",
+   "title": "Tool for inserting and extracting pins of roller chains"
+  },
+  {
+   "pn": "US20040250528A1",
+   "title": "Width adjustable chain tool"
+  },
+  {
+   "pn": "US6988288B2",
+   "title": "Chain link remover for cycles"
+  },
+  {
+   "pn": "US20100307126A1",
+   "title": "Tool for extracting and inserting pins of roller chains"
+  },
+  {
+   "pn": "US20110061360A1",
+   "title": "Device for Assembling and Disassembling a Bicycle Chain"
+  },
+  {
+   "pn": "US20110179761A1",
+   "title": "Chain assembling-disassembling structure"
+  },
+  {
+   "pn": "US20130067708A1",
+   "title": "Position Adjustable Chain Tool"
+  }
+ ],
+ "cited_by": [],
+ "events": [
+  {
+   "date": "2017-03-30",
+   "type": "filed",
+   "title": "Application filed by Deka Products LP"
+  },
+  {
+   "date": "2017-03-30",
+   "type": "priority",
+   "title": "Priority to US15/473,793"
+  },
+  {
+   "date": "2017-10-05",
+   "type": "publication",
+   "title": "Publication of US20170282339A1"
+  },
+  {
+   "date": "2020-02-06",
+   "type": "priority",
+   "title": "Priority to US16/783,230"
+  },
+  {
+   "date": "2020-02-25",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2020-02-25",
+   "type": "publication",
+   "title": "Publication of US10569400B2"
+  },
+  {
+   "date": "2021-07-28",
+   "type": "reassignment",
+   "title": "Assigned to DEKA PRODUCTS LIMITED PARTNERSHIP"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2037-08-20",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}
