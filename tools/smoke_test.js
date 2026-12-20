@@ -256,7 +256,10 @@ const MIN_EXPECTED_CARDS = 1; // any of these terms returning 0 is itself suspic
      grid's open-card reordering losing a card, the saved choice, and the
      toggle's French label. */
   const VIEW_KEYS = ['grid', 'plate', 'tint', 'text'];
-  const showAll = () => page.evaluate(() => { activeTab = 'all'; renderTabs(); render(); });
+  /* render() builds a long list in batches (index.html, LIST BUILT IN BATCHES);
+     fillList() finishes it, so the counts below see every card. */
+  const showAll = () => page.evaluate(() => { activeTab = 'all'; renderTabs(); render(); fillList(); });
+  const finishList = () => page.evaluate(() => fillList());
 
   // Defaults by width, from a clean slate (no saved choice).
   for (const [w, h, want] of [[1280, 800, 'grid'], [390, 844, 'plate']]) {
@@ -279,6 +282,7 @@ const MIN_EXPECTED_CARDS = 1; // any of these terms returning 0 is itself suspic
     errors.length = 0;
     await page.click(`.view-btn[data-view="${v}"]`);
     await page.waitForTimeout(400);
+    await finishList();
     const attr = await page.getAttribute('#timeline', 'data-view');
     const cards = await page.locator('#timeline .card').count();
     const thumbs = await page.locator('#timeline .thumb').count();
@@ -295,6 +299,7 @@ const MIN_EXPECTED_CARDS = 1; // any of these terms returning 0 is itself suspic
   // thumbnail not generated yet, but CI should say so: run tools/make_thumbs.py.)
   await page.click('.view-btn[data-view="grid"]');
   await page.waitForTimeout(300);
+  await finishList();
   const thumbReport = await page.evaluate(async () => {
     const imgs = [...document.querySelectorAll('#timeline .thumb img[data-full]')];
     imgs.forEach(i => { i.loading = 'eager'; });

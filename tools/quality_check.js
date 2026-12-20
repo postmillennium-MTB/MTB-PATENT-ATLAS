@@ -116,10 +116,19 @@ function watch(page, label, sink) {
       activeTab = 'all'; renderTabs(); render();
       const tBuilt = performance.now();
       await twoFrames();
+      const tFirst = performance.now();
+      const firstCards = document.querySelectorAll('#timeline .card').length;
+      /* The rest of the list is built in background batches (index.html,
+         LIST BUILT IN BATCHES); wait for them, then measure the whole list. */
+      const t1 = performance.now();
+      while (listQueue) await new Promise(r => setTimeout(r, 20));
+      await twoFrames();
       return {
         build: Math.round(tBuilt - t0),
-        total: Math.round(performance.now() - t0),
+        total: Math.round(tFirst - t0),
+        firstCards,
         cards: document.querySelectorAll('#timeline .card').length,
+        rest: Math.round(performance.now() - t1),
         nodes: document.getElementsByTagName('*').length,
         htmlKB: Math.round(document.getElementById('timeline').innerHTML.length / 1024),
       };
@@ -133,7 +142,7 @@ function watch(page, label, sink) {
         searchQ = q; render();
         await twoFrames();
         const ms = Math.round(performance.now() - t0);
-        const shown = document.querySelectorAll('#timeline .card').length;
+        const shown = shownRefs.length; // cards in the result, built or still queued
         searchQ = ''; render();
         await twoFrames();
         return { q, ms, shown };
@@ -167,7 +176,8 @@ function watch(page, label, sink) {
     say(`| First paint | ${load.fcp ?? 'n/a'} ms |`);
     say(`| Page ready (DOMContentLoaded) | ${load.domReady} ms |`);
     say(`| Page loaded | ${load.load} ms |`);
-    say(`| Render every card (${full.cards} cards) | ${full.total} ms (${full.build} ms building HTML) |`);
+    say(`| First cards on screen (${full.firstCards} of ${full.cards}) | ${full.total} ms (${full.build} ms building HTML) |`);
+    say(`| Rest of the list, built in the background | ${full.rest} ms |`);
     say(`| Card list size | ${full.htmlKB} KB of HTML, ${full.nodes} page elements |`);
     searches.forEach(s => say(`| Search "${s.q}" (${s.shown} cards) | ${s.ms} ms |`));
     say(`| Scrolling the full list | ${Math.round(1000 / avg)} fps average, ${janky} of ${scroll.length} frames over ${JANK_FRAME_MS} ms |`);
