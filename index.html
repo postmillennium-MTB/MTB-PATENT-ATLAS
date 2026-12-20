@@ -7568,6 +7568,7 @@ function renderFights(){
       const title=decodeURIComponent(btn.dataset.ft);
       activeTab="all"; renderTabs(); render();
       requestAnimationFrame(()=>{
+        fillList();
         const cards=[...document.querySelectorAll(".card")];
         const target=cards.find(c=>c.querySelector(".t")?.textContent.trim()===title.trim())
                    ||cards.find(c=>c.querySelector(".t")?.textContent.includes(title.slice(0,20)));
@@ -8833,6 +8834,7 @@ function renderStats(){
     searchQ=''; const si=document.getElementById("searchInput"); if(si) si.value='';
     syncChipsToState(); activeTab="all"; renderTabs(); render();
     requestAnimationFrame(()=>{
+      fillList();
       const card=[...document.querySelectorAll("#timeline .card[data-y]")]
         .find(c=>{ const y=Number(c.dataset.y); return y>=from&&y<=to; });
       const target=card?.closest(".era")||card;
@@ -9003,7 +9005,102 @@ function paintWhere(n,total){
    walks this), and the card the URL names (#p=), i.e. the last one opened. */
 let shownRefs=[];
 let openRef=null;
+/* ======== LIST BUILT IN BATCHES ========
+   The All list can hold 1,000+ cards, and building every card's HTML at once
+   took 1.35 s on a slowed phone (CI quality check, 2026-12-20), with the page
+   frozen meanwhile. render() now builds the first LIST_FIRST_BATCH cards and
+   queues the rest; scheduleListStep() appends them LIST_BATCH at a time in
+   idle time, letting the browser paint and answer taps between steps. The whole list
+   still exists about a second later, so the browser's own find (Ctrl+F) and
+   anything else that reads the page see every card. Code that looks a card
+   or an era up by id calls fillList() first, which builds whatever is still
+   queued at once (jumpToCard, jumpToEra, stepCard, the Fights and stats
+   jumps, Back/Forward). Tours, the non-bike Rabbit Hole and the search's
+   "Best matches" block are short and are built whole, as before. */
+const LIST_FIRST_BATCH=60;  // cards built inside render(): a few screens of any view. Raise it and the first paint slows; lower it and a fast scroller may reach the end of what is built.
+const LIST_BATCH=20;        // cards per background step, ~25 ms each on a slowed phone. 80 made scrolling stutter while the list filled in (CI, 2026-12-20); smaller steps finish later but never hold a frame for long.
+const LIST_IDLE_MIN_MS=8;   // inside an idle period, start another step only while at least this much idle time is left
+const LIST_IDLE_TIMEOUT_MS=300; // longest wait for an idle period (e.g. during a long scroll) before a step runs anyway
+var listQueue=null;         // var, not let: hoisted, so a render() that runs before this line cannot hit the temporal dead zone. {tl, jobs, i, …} while cards remain to be built; null once the list is complete or replaced
+/* Builds the next n queued cards (Infinity = all of them). wire=false only for
+   the first batch, which render() wires along with the rest of the list. */
+function listStep(n,wire){
+  const q=listQueue; if(!q) return;
+  if(q.mark && !q.mark.isConnected){ listQueue=null; return; } // something else replaced #timeline
+  const end=Math.min(q.jobs.length,q.i+n);
+  while(q.i<end){
+    const e=q.jobs[q.i].e;
+    if(!q.grid && q.secEra!==e){
+      const sec=document.createElement("section");
+      sec.className="era"; sec.id=e.k;
+      sec.innerHTML=`<div class="era-head"><h2>${e.label}</h2><span class="count">${t("eraCount",q.counts.get(e))}</span></div><div class="tl"></div>`;
+      q.tl.appendChild(sec); q.secEra=e; q.secTl=sec.lastElementChild;
+    }
+    let html="";
+    while(q.i<end && q.jobs[q.i].e===e){
+      const j=q.jobs[q.i++];
+      html+=cardHTML(j.d,q.grid&&j.first?e.k:null,"lazy");
+    }
+    const tp=document.createElement("template");
+    tp.innerHTML=html;
+    if(wire!==false) wireListCards(tp.content);
+    (q.grid?q.gridTl:q.secTl).appendChild(tp.content);
+  }
+  if(!q.mark) q.mark=q.tl.lastElementChild;
+  if(q.i>=q.jobs.length) listQueue=null;
+}
+/* Steps run in the browser's idle time (requestIdleCallback) so they fall
+   between scroll frames rather than in them; where that is missing (older
+   Safari), one step per task via setTimeout. */
+function scheduleListStep(){
+  const q=listQueue; if(!q) return;
+  const run=dl=>{
+    if(listQueue!==q) return;
+    do{ listStep(LIST_BATCH); } while(listQueue===q && dl && dl.timeRemaining()>LIST_IDLE_MIN_MS);
+    scheduleListStep();
+  };
+  if(window.requestIdleCallback) requestIdleCallback(run,{timeout:LIST_IDLE_TIMEOUT_MS});
+  else setTimeout(run,0);
+}
+/* Builds every card still queued, at once. Call before looking a card up. */
+function fillList(){ if(listQueue) listStep(Infinity); }
+/* The per-card buttons, for a freshly built batch of cards (or the whole list). */
+function wireListCards(scope){
+  scope.querySelectorAll(".chead").forEach(h=>{
+    h.onclick=()=>userToggleCard(h.closest(".card"));
+  });
+  wireCardBody(scope); // bodies built eagerly (none today) get their buttons too
+  /* The thumbnail sits beside .chead, not inside it (see .chead-row), so it
+     forwards its click to the real button; keyboard and screen-reader users
+     already have .chead itself. */
+  scope.querySelectorAll(".thumb").forEach(el=>{
+    el.onclick=()=>el.closest(".card").querySelector(".chead").click();
+  });
+  scope.querySelectorAll(".card-fav-btn").forEach(b=>{
+    b.onclick=(e)=>{ e.stopPropagation(); toggleFav(b.dataset.ref, b); };
+  });
+  scope.querySelectorAll(".card-share-btn").forEach(b=>{
+    b.onclick=async(e)=>{
+      e.stopPropagation();
+      const url=cardShareUrl(b.dataset.ref);
+      if(await copyToClipboard(url)){
+        b.classList.add("copied");
+        setTimeout(()=>b.classList.remove("copied"),ANIMATION_CLEANUP_MS);
+      }
+    };
+  });
+  scope.querySelectorAll(".card-cite-btn").forEach(b=>{
+    b.onclick=async(e)=>{
+      e.stopPropagation();
+      if(await copyToClipboard(decodeURIComponent(b.dataset.cite))){
+        b.classList.add("copied");
+        setTimeout(()=>b.classList.remove("copied"),ANIMATION_CLEANUP_MS);
+      }
+    };
+  });
+}
 function render(){
+  listQueue=null; // drop any cards still queued from the previous list (see LIST BUILT IN BATCHES)
   if(typeof hideLinkNoticeOnMove==="function") hideLinkNoticeOnMove();
   openRef=null; // a re-render rebuilds every card closed
   if(typeof syncHash==="function") syncHash();
@@ -9064,57 +9161,28 @@ function render(){
         </section>`;
   }
   else{
-    if(viewMode==="grid"){
-      /* One continuous grid, no per-era sections: most eras hold only a card
-         or two, so a grid per era would be a string of nearly empty rows.
-         Each tile already carries its year, and the era bars above still jump
-         to an era via the data-era mark on its first card (see renderBars). */
-      tl.innerHTML=topHTML+`<div class="tl">${eras.map(e=>list.filter(d=>d.y>=e.from&&d.y<=e.to).map((d,i)=>cardHTML(d,i===0?e.k:null,"lazy")).join("")).join("")}</div>`;
-    } else {
-      tl.innerHTML=topHTML+eras.map(e=>{
-        const items=list.filter(d=>d.y>=e.from&&d.y<=e.to);
-        if(!items.length) return "";
-        return `<section class="era" id="${e.k}">
-          <div class="era-head"><h2>${e.label}</h2><span class="count">${t("eraCount",items.length)}</span></div>
-          <div class="tl">${items.map(d=>cardHTML(d,null,"lazy")).join("")}</div>
-        </section>`;
-      }).join("");
-    }
+    /* The era sections (list views) or one continuous grid are built in
+       batches: the first LIST_FIRST_BATCH cards here, the rest in the
+       background (see LIST BUILT IN BATCHES). In the grid there are no
+       per-era sections: most eras hold only a card or two, so a grid per era
+       would be a string of nearly empty rows. Each tile already carries its
+       year, and the era bars above still jump to an era via the data-era mark
+       on its first card (see renderBars). */
+    const grid=viewMode==="grid";
+    const jobs=[], counts=new Map();
+    eras.forEach(e=>{
+      const items=list.filter(d=>d.y>=e.from&&d.y<=e.to);
+      counts.set(e,items.length);
+      items.forEach((d,i)=>jobs.push({d,e,first:i===0}));
+    });
+    tl.innerHTML=topHTML+(grid?`<div class="tl"></div>`:"");
+    listQueue={tl,jobs,i:0,grid,counts,gridTl:grid?tl.lastElementChild:null,secEra:null,secTl:null,mark:null};
+    listStep(LIST_FIRST_BATCH,false); // render() wires these itself, just below
+    scheduleListStep();
   }
-  // expand/collapse
-  tl.querySelectorAll(".chead").forEach(h=>{
-    h.onclick=()=>userToggleCard(h.closest(".card"));
-  });
-  wireCardBody(tl); // bodies built eagerly (none today) get their buttons too
+  // expand/collapse, favorite, share and cite buttons on every card built so far
+  wireListCards(tl);
   tl.querySelectorAll(".nb-back").forEach(b=>{ b.onclick=()=>{ activeTab=DEFAULT_TAB; renderTabs(); render(); window.scrollTo({top:0}); }; });
-  /* The thumbnail sits beside .chead, not inside it (see .chead-row), so it
-     forwards its click to the real button; keyboard and screen-reader users
-     already have .chead itself. */
-  tl.querySelectorAll(".thumb").forEach(el=>{
-    el.onclick=()=>el.closest(".card").querySelector(".chead").click();
-  });
-  tl.querySelectorAll(".card-fav-btn").forEach(b=>{
-    b.onclick=(e)=>{ e.stopPropagation(); toggleFav(b.dataset.ref, b); };
-  });
-  tl.querySelectorAll(".card-share-btn").forEach(b=>{
-    b.onclick=async(e)=>{
-      e.stopPropagation();
-      const url=cardShareUrl(b.dataset.ref);
-      if(await copyToClipboard(url)){
-        b.classList.add("copied");
-        setTimeout(()=>b.classList.remove("copied"),ANIMATION_CLEANUP_MS);
-      }
-    };
-  });
-  tl.querySelectorAll(".card-cite-btn").forEach(b=>{
-    b.onclick=async(e)=>{
-      e.stopPropagation();
-      if(await copyToClipboard(decodeURIComponent(b.dataset.cite))){
-        b.classList.add("copied");
-        setTimeout(()=>b.classList.remove("copied"),ANIMATION_CLEANUP_MS);
-      }
-    };
-  });
   // counts + clear
   if(nbView){
     $("#resultCount").textContent=""; $("#clearAll").hidden=true;
@@ -9147,7 +9215,7 @@ function render(){
    filtered tabs the bar only scrolls, as before, so a dimmed bar doesn't
    silently wipe the reader's filters. */
 function jumpToEra(k){
-  const find=()=>document.getElementById(k)||document.querySelector(`[data-era="${k}"]`);
+  const find=()=>{ fillList(); return document.getElementById(k)||document.querySelector(`[data-era="${k}"]`); };
   const fromHome=activeTab==="stats"||activeTab==="fights"||activeTab==="match"||activeTab==="cite";
   if(fromHome){ activeTab="all"; renderTabs(); render(); }
   requestAnimationFrame(()=>{
@@ -9368,6 +9436,7 @@ function scrollToCard(card){
 }
 function jumpToCard(ref,opts){
   ref=REF_ALIASES[ref]||ref;
+  fillList();
   /* A link may name any family member listed in a card's nums[] (README,
      "Patent families and continuations"): send it to that family's card. */
   if(!document.getElementById("p-"+ref)&&!D.some(d=>cardRef(d)===ref)){ const fam=D.concat(NB).find(d=>(d.nums||[]).includes(ref)); if(fam) ref=cardRef(fam); }
@@ -9377,12 +9446,14 @@ function jumpToCard(ref,opts){
   if(!(opts&&opts.noHistory)) pushCardEntry();
   if(activeTab==="fights"||activeTab==="stats"||activeTab==="match"||activeTab==="cite"){ activeTab="all"; renderTabs(); render(); }
   requestAnimationFrame(()=>{
+    fillList();
     let target=document.getElementById("p-"+ref);
     if(!target){ // card may be filtered out, or (Favorites tab) simply not saved — reset and retry
       if(activeTab==="fav"){ activeTab="all"; renderTabs(); }
       clearFilterState();
       searchQ=''; const si=document.getElementById("searchInput"); if(si) si.value='';
       syncChipsToState(); render();
+      fillList();
       target=document.getElementById("p-"+ref);
     }
     if(target){
@@ -9487,6 +9558,7 @@ function stepCard(card,dir){
   if(!card) return;
   const i=shownRefs.indexOf(card.id.slice(2));
   const ref=i<0?null:shownRefs[i+dir];
+  fillList();
   const next=ref&&document.getElementById("p-"+ref);
   if(!next) return;
   setCardOpen(card,false);
@@ -9546,7 +9618,8 @@ window.addEventListener("popstate",()=>{
   const want=new URLSearchParams(location.hash.slice(1)).get("p");
   const sameView=hashSansCard(location.hash)===hashSansCard(currentHash());
   if(!sameView) applyHash();
-  else if(openRef){ const c=document.getElementById("p-"+openRef); if(c) setCardOpen(c,false); openRef=null; }
+  fillList();
+  if(sameView && openRef){ const c=document.getElementById("p-"+openRef); if(c) setCardOpen(c,false); openRef=null; }
   if(want){
     const c=document.getElementById("p-"+want);
     if(c && sameView){ setCardOpen(c,true); openRef=want; c.scrollIntoView({block:"start"}); }
