@@ -1,0 +1,123 @@
+{
+ "number": "JP5749298B2",
+ "title": "Head front lighting device",
+ "inventors": [
+  "太 山井",
+  "太 山井",
+  "林 良治",
+  "良治 林"
+ ],
+ "assignee_original": [
+  "Snow Peak Inc",
+  "Wen-Sung Lee",
+  "中強光電股份有限公司",
+  "国立大学法人島根大学",
+  "株式会社アスカカンパニー",
+  "Stephanie Draper",
+  "Aixia Bian",
+  "学校法人帝京大学",
+  "奥罗拉实验室有限公司",
+  "Nike, Inc.",
+  "Joseph Ganahl",
+  "5.11, Inc.",
+  "东莞市霍晶光电科技有限公司",
+  "Designs For Vision, Inc.",
+  "西安交通大学医学院第一附属医院",
+  "日本電通株式会社",
+  "湖南翰坤实业有限公司",
+  "Ober Alp S.P.A.",
+  "Contemporary Strategies Llc",
+  "Pfanner Schutzbekleidung Gmbh",
+  "(주)대안기술단",
+  "Malm Douglas E",
+  "Dainippon Screen Mfg Co Ltd",
+  "Dainippon Screen Mfg Co Ltd",
+  "Schwanz Kenneth H",
+  "Acp Japan Co Ltd",
+  "Michael Waters"
+ ],
+ "assignee_current": [
+  "Snow Peak Inc"
+ ],
+ "application": "JP2013144767A",
+ "priority_date": "2013-07-10",
+ "filing_date": "2013-07-10",
+ "publication_date": "2015-07-15",
+ "grant_date": "2015-07-15",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2033-07-10",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "",
+ "family": [
+  "CN104279429A",
+  "JP2015017335A",
+  "JP5749298B2",
+  "KR20150007197A",
+  "TW201502417A",
+  "US20150016094A1"
+ ],
+ "cites": [],
+ "cited_by": [],
+ "events": [
+  {
+   "date": "2013-07-10",
+   "type": "filed",
+   "title": "Application filed by Snow Peak Inc"
+  },
+  {
+   "date": "2013-07-10",
+   "type": "priority",
+   "title": "Priority to JP2013144767A"
+  },
+  {
+   "date": "2013-12-25",
+   "type": "priority",
+   "title": "Priority to TW102148183A"
+  },
+  {
+   "date": "2014-01-23",
+   "type": "priority",
+   "title": "Priority to KR1020140008413A"
+  },
+  {
+   "date": "2014-01-28",
+   "type": "priority",
+   "title": "Priority to US14/166,139"
+  },
+  {
+   "date": "2014-01-29",
+   "type": "priority",
+   "title": "Priority to CN201410043506.0A"
+  },
+  {
+   "date": "2015-01-29",
+   "type": "publication",
+   "title": "Publication of JP2015017335A"
+  },
+  {
+   "date": "2015-07-15",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2015-07-15",
+   "type": "publication",
+   "title": "Publication of JP5749298B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2033-07-10",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}
