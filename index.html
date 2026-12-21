@@ -6052,7 +6052,10 @@ function cardHTML(d,eraKey,part){
      used to call patentUrl(d.num) directly and so silently pointed a design
      entry at the same-numbered utility patent — wrong, and wrong in the way that
      reads as confirmed. One variable, one format rule, no third copy to forget. */
-  const numForUrl = d.num ? (pt==="design" ? `D${d.num}` : d.num) : null;
+  /* A design card's num is normally stored as bare digits (pt:"design" adds the D).
+     A few carry the D already ("D1122173"); don't add a second one, which would
+     make "DD1122173", East Germany's prefix, and a Google Patents link that opens nothing. */
+  const numForUrl = d.num ? (pt==="design" && !/^D/.test(d.num) ? `D${d.num}` : d.num) : null;
   const numPretty = numForUrl ? (/^[A-Z]{2}/.test(numForUrl)?(woLabel(numForUrl)||numForUrl):`US ${numForUrl.replace(/(\d{1,2})(\d{3})(\d{3})$/,"$1,$2,$3")}`) : null;
   /* "Cite this entry" — a plain-text citation string for readers who want
      to reference a specific patent outside the tool (this atlas is built
