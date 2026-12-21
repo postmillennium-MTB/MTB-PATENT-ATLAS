@@ -843,7 +843,7 @@ main{max-width:880px;margin:0 auto;padding:var(--sp-4) var(--sp-4) var(--sp-8);
 /* Card reading text: 16px (15px on phones) at ~68 characters a line. */
 .cbody p{font-size:var(--fs-base);line-height:var(--lh-read);margin-top:var(--sp-2);max-width:68ch}
 .cbody .why{font-size:var(--fs-base);color:var(--ink-soft);font-style:italic}
-.card-xref{color:var(--primary);font-weight:600;text-decoration:underline;text-underline-offset:2px}
+.card-xref,.card-ext{color:var(--primary);font-weight:600;text-decoration:underline;text-underline-offset:2px}
 .pull-quote{display:block;margin:var(--sp-2) 0;font-size:var(--fs-lg);line-height:var(--lh-ui);font-style:italic;color:var(--ink)}
 .pull-quote .attr{display:block;margin-top:var(--sp-1);font-size:var(--fs-sm);font-style:normal;color:var(--ink-soft)}
 .patent-fig{margin-top:var(--sp-3);border:1px solid var(--card-border);border-radius:var(--radius);overflow:hidden;background:#fff}
@@ -4398,7 +4398,7 @@ const ICON_PUZZLE = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" heig
 /* Citations tab (graph-star) and the two search boxes (binoculars). Both SVGs are
    as Jon supplied them from lucide.dev on 2026-11-13. */
 const ICON_ORBIT = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-orbit\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M20.341 6.484A10 10 0 0 1 10.266 21.85\" /><path d=\"M3.659 17.516A10 10 0 0 1 13.74 2.152\" /><circle cx=\"12\" cy=\"12\" r=\"3\" /><circle cx=\"19\" cy=\"5\" r=\"2\" /><circle cx=\"5\" cy=\"19\" r=\"2\" /></svg>";
-const ICON_TRAM_FRONT = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-tram-front\" aria-hidden=\"true\" focusable=\"false\"><rect width=\"16\" height=\"16\" x=\"4\" y=\"3\" rx=\"2\" /><path d=\"M4 11h16\" /><path d=\"M12 3v8\" /><path d=\"m8 19-2 3\" /><path d=\"m18 22-2-3\" /><path d=\"M8 15h.01\" /><path d=\"M16 15h.01\" /></svg>";
+const ICON_DIAGRAM_SANKEY = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-diagram-sankey\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M21 12c-2.534 0-4.058-.492-5.093-1.08-1.065-.606-1.823-1.425-2.736-2.52-.85-1.02-1.97-2.472-3.557-3.557C7.914 3.68 5.814 3 3 3a1 1 0 0 0-1 1v3a1 1 0 0 0 1 1c1.935 0 3.023.444 3.792.97.881.602 1.512 1.4 2.537 2.63.7.84 1.548 1.827 2.691 2.718\"/><path d=\"M3 16a1 1 0 0 0-1 1v3a1 1 0 0 0 1 1c10 0 10-4 18-4a1 1 0 0 0 1-1v-3a1 1 0 0 0-1-1c-8 0-8 4-18 4\"/><path d=\"M3 3h18a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-8.036\"/></svg>";
 const ICON_RULER_DIMENSION_LINE = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-ruler-dimension-line\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M10 15v-3\" /><path d=\"M14 15v-3\" /><path d=\"M18 15v-3\" /><path d=\"M2 8V4\" /><path d=\"M22 6H2\" /><path d=\"M22 8V4\" /><path d=\"M6 15v-3\" /><rect x=\"2\" y=\"12\" width=\"20\" height=\"8\" rx=\"2\" /></svg>";
 const ICON_MOUNTAIN = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-mountain\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M9.895 2.553a1 1 0 0 0-1.777-.021l-.061.135-6 17A1 1 0 0 0 3 21h18a1 1 0 0 0 .942-1.336l-5-14a1 1 0 0 0-1.717-.296l-1.208 1.993a1 1 0 0 1-1.752-.067z\" /></svg>";
 const ICON_GRAPH_STAR = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-graph-star icon-inline\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m12.342 9.316 1.764-3.527\"/><path d=\"m12.59 14.545 2.35 3.759\"/><path d=\"m13.982 12.332 4.03.447\"/><path d=\"M5.414 17.586 8.88 14.12\"/><path d=\"M9.025 9.742 5.317 5.505\"/><circle cx=\"11\" cy=\"12\" r=\"3\"/><circle cx=\"15\" cy=\"4\" r=\"2\"/><circle cx=\"16\" cy=\"20\" r=\"2\"/><circle cx=\"20\" cy=\"13\" r=\"2\"/><circle cx=\"4\" cy=\"19\" r=\"2\"/><circle cx=\"4\" cy=\"4\" r=\"2\"/></svg>";
@@ -5946,14 +5946,19 @@ const REF_ALIASES = {
 const CARD_LINK_RE = /\[\[card:([^|\]]+)\|([^\]]+)\]\]/g;
 /* Same prose markup for an outside page: [[link:https://…|link text]] opens in a
    new tab. https only, enforced by tools/verify_data.js, so a typo can't ship a
-   javascript: or relative URL. */
+   javascript: or relative URL. It gets its own class, a.card-ext, and never
+   a.card-xref: the delegated click listener below cancels every a.card-xref
+   click and jumps to its data-xref card. When outside links shared that class
+   (until 2026-12-21), a plain click on one jumped to an undefined card and
+   showed the "entry has moved" note instead of opening the page; only
+   right-click > open in new tab worked. Both classes share one CSS rule. */
 const EXT_LINK_RE = /\[\[link:(https:\/\/[^|\]]+)\|([^\]]+)\]\]/g;
 function cardLinks(str){
   return str==null ? str : str
     .replace(CARD_LINK_RE,(_,ref,label)=>
       `<a class="card-xref" href="#p=${encodeURIComponent(ref)}" data-xref="${ref}">${label}</a>`)
     .replace(EXT_LINK_RE,(_,url,label)=>
-      `<a class="card-xref" href="${url}" target="_blank" rel="noopener">${label}</a>`);
+      `<a class="card-ext" href="${url}" target="_blank" rel="noopener">${label}</a>`);
 }
 function stripCardLinks(str){
   return str==null ? str : str.replace(CARD_LINK_RE,"$2").replace(EXT_LINK_RE,"$2");
@@ -7303,7 +7308,7 @@ function renderCite(){
         <button type="button" data-cm-mode="web" aria-pressed="${CITE.mode==="web"}">${t("cmapModeWeb")}</button>
         <button type="button" data-cm-mode="year" aria-pressed="${CITE.mode==="year"}">${t("cmapModeYear")}</button>
       </div>
-      <div class="cm-seg cm-views" role="group" aria-label="${citeEsc(t("cmapViewAria"))}">${[["map",ICON_ORBIT,"cmapViewMap"],["metro",ICON_TRAM_FRONT,"cmapViewMetro"],["blueprint",ICON_RULER_DIMENSION_LINE,"cmapViewBlueprint"],["trail",ICON_MOUNTAIN,"cmapViewTrail"]].map(([v,ic,k])=>`<button type="button" data-cm-view="${v}" aria-pressed="${CITE.view===v}" aria-label="${citeEsc(t(k))}" title="${citeEsc(t(k))}">${ic}</button>`).join("")}</div>
+      <div class="cm-seg cm-views" role="group" aria-label="${citeEsc(t("cmapViewAria"))}">${[["map",ICON_ORBIT,"cmapViewMap"],["metro",ICON_DIAGRAM_SANKEY,"cmapViewMetro"],["blueprint",ICON_RULER_DIMENSION_LINE,"cmapViewBlueprint"],["trail",ICON_MOUNTAIN,"cmapViewTrail"]].map(([v,ic,k])=>`<button type="button" data-cm-view="${v}" aria-pressed="${CITE.view===v}" aria-label="${citeEsc(t(k))}" title="${citeEsc(t(k))}">${ic}</button>`).join("")}</div>
       <button type="button" class="cm-lucite" id="cmGrid" role="switch" aria-checked="${citeGridNow()}" aria-label="${citeEsc(t("cmapGridAria"))}"><span class="cm-lucite-track" aria-hidden="true"><span class="cm-lucite-thumb"></span></span>${t("cmapGrid")}</button>
       <div class="cm-seg" role="group" aria-label="${citeEsc(t("cmapDropAria"))}" title="${citeEsc(t("cmapDropLabel"))}">
         <button type="button" data-cm-drop="stay" aria-pressed="${CITE.drop==="stay"}">${t("cmapDropStay")}</button>
@@ -9602,9 +9607,11 @@ $("#linkNoticeClose").onclick=()=>{ $("#linkNotice").hidden=true; };
 /* In-page handler for cardLinks() anchors: open the target card the same way a
    Rabbit Hole or Patent Fights chip does, instead of following the href (which
    would only change the iframe's hash and not reliably open the card). The href
-   stays as a fallback for open-in-new-tab / copy-link. */
+   stays as a fallback for open-in-new-tab / copy-link. Only anchors that carry
+   data-xref are card links; anything else (an outside a.card-ext link) is left
+   to the browser. */
 document.addEventListener("click",e=>{
-  const a=e.target.closest&&e.target.closest("a.card-xref");
+  const a=e.target.closest&&e.target.closest("a.card-xref[data-xref]");
   if(!a) return;
   e.preventDefault();
   jumpToCard(a.dataset.xref);

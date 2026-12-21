@@ -235,9 +235,32 @@ const MIN_EXPECTED_CARDS = 1; // any of these terms returning 0 is itself suspic
   errors.length = 0;
   await page.evaluate(() => jumpToCard('boost-148-spacing-the-un-patent'));
   await page.waitForTimeout(500);
-  const ext = await page.locator('#p-boost-148-spacing-the-un-patent a.card-xref[target="_blank"][href^="https://www.pinkbike.com/"]').count();
+  const ext = await page.locator('#p-boost-148-spacing-the-un-patent a.card-ext[target="_blank"][href^="https://www.pinkbike.com/"]').count();
   console.log(`external prose link on Boost 148 card: ${ext}, errors: ${JSON.stringify(errors)}`);
   if (!ext || errors.length) { failed = true; console.error('::error::External [[link:]] did not render on the Boost 148 card.'); }
+
+  /* A plain left click on an outside link must open the page, not be caught by
+     the card-link click handler (which jumped to an undefined card and showed
+     the "entry has moved" note until 2026-12-21). The guide's address is
+     answered locally so this check needs no network. */
+  errors.length = 0;
+  await page.context().route('https://www.postmillenniumrenaissance.com/**', r => r.fulfill({ status: 200, contentType: 'text/html', body: '<p>guide</p>' }));
+  await page.evaluate(() => jumpToCard('12715482'));
+  await page.waitForTimeout(500);
+  const guideLink = page.locator('#p-12715482 a.card-ext[href="https://www.postmillenniumrenaissance.com/euro/"]').first();
+  const guideFound = await guideLink.count();
+  let popupUrl = '';
+  if (guideFound) {
+    const [popup] = await Promise.all([page.waitForEvent('popup', { timeout: 5000 }).catch(() => null), guideLink.click()]);
+    if (popup) { await popup.waitForLoadState().catch(() => {}); popupUrl = popup.url(); await popup.close(); }
+  }
+  await page.waitForTimeout(300);
+  const noticeShown = await page.locator('#linkNotice:not([hidden])').count();
+  console.log(`outside link click on easyLOOP card: link found ${guideFound}, opened ${popupUrl || 'nothing'}, moved-entry note shown ${noticeShown}, errors: ${JSON.stringify(errors)}`);
+  if (!guideFound || !popupUrl.startsWith('https://www.postmillenniumrenaissance.com/euro') || noticeShown || errors.length) {
+    failed = true;
+    console.error('::error::A plain click on an outside [[link:]] did not open its page (easyLOOP card, Europe guide link).');
+  }
 
   /* Old slug deep links must still open their card (REF_ALIASES in index.html). */
   for (const [oldRef, newRef] of [['priority-stillpoint-suspension-system', '20250256807'], ['hayes-hydraulic-disc-brake', '5390771'], ['isospeed-decoupler', '10086899']]) {
