@@ -283,6 +283,7 @@ All content lives in the `D` array near the top of the `<script>` block. Each en
   w: {en:"…", fr:"…"},        // editorial payoff — what changed because of this patent
   imgs: [{src:"pictures3/US1234567A.png", alt:{en,fr}, caption:{en,fr}}], // drawings, clearest first (older cards use img + imgAlt)
   long: {en,fr}, searchUrl, recordUrl // OPTIONAL, rare
+  note: {en,fr},                // OPTIONAL: Jon's own first-person note, shown first in the card ("A note from Jon:"); only Jon's words
 }
 ```
 
