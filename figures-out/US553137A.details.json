@@ -1,0 +1,63 @@
+{
+ "number": "US553137A",
+ "title": "John h",
+ "inventors": [],
+ "assignee_original": [
+  "Anstee Edward D",
+  "Fable Pets Inc.",
+  "Anstee Edward D",
+  "Edward David Anstee",
+  "Fable Pets Inc."
+ ],
+ "assignee_current": [],
+ "application": "",
+ "priority_date": "",
+ "filing_date": "",
+ "publication_date": "1896-01-14",
+ "grant_date": "1896-01-14",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "1913-01-14",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "",
+ "family": [
+  "US553137A"
+ ],
+ "cites": [],
+ "cited_by": [
+  {
+   "pn": "US20070137008A1",
+   "title": "Lockable coupling hook"
+  },
+  {
+   "pn": "US12219931B1",
+   "title": "Leash clip device and system"
+  }
+ ],
+ "events": [
+  {
+   "date": "1896-01-14",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1896-01-14",
+   "type": "publication",
+   "title": "Publication of US553137A"
+  },
+  {
+   "date": "1913-01-14",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}
