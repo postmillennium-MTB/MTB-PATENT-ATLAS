@@ -4406,6 +4406,7 @@ const ICON_BINOCULARS = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" 
 /* Citation map "Back" button (undo-dot): returns to the dot that was selected just before this one.
    The SVG is as Jon supplied it from lucide.dev on 2026-12-19. */
 const ICON_UNDO_DOT = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-undo-dot\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M21 17a9 9 0 0 0-15-6.7L3 13\"/><path d=\"M3 7v6h6\"/><circle cx=\"12\" cy=\"17\" r=\"1\"/></svg>";
+const ICON_REDO_DOT = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-redo-dot\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"12\" cy=\"17\" r=\"1\"/><path d=\"M21 7v6h-6\"/><path d=\"M3 17a9 9 0 0 1 9-9 9 9 0 0 1 6 2.3l3 2.7\"/></svg>";
 const ICON_CHEVRON_LEFT = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-left\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m15 18-6-6 6-6\"/></svg>";
 const ICON_CHEVRON_RIGHT = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-right\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m9 18 6-6-6-6\"/></svg>";
 const ICON_CHART = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chart-no-axes-combined icon-inline\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 16v5\"/><path d=\"M16 14.639V21\"/><path d=\"M20 10.656V21\"/><path d=\"m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15\"/><path d=\"M4 18.463V21\"/><path d=\"M8 14.656V21\"/></svg>";
@@ -4502,7 +4503,7 @@ const T = {
     cmapLegendAria:"Filter the map by category",
     cmapKeyExact:"cites that exact patent", cmapKeyFamily:"cites a relative in the same patent family", cmapNotInAtlas:"not in the atlas",
     cmapCanvasAria:"Network of atlas patents joined by citations. The same data is in the tables below.",
-    cmapBack:n=>`Back to ${n}`,
+    cmapBack:n=>`Back to ${n}`, cmapForward:n=>`Forward to ${n}`,
     cmapZoomIn:"Zoom in", cmapZoomOut:"Zoom out", cmapZoomFit:"Fit", cmapZoomFitAria:"Reset the view and fit the whole map", cmapSpin:"Auto-rotate",
     cmapSelDetails:"Details below", cmapSpread:"Spread out", cmapSpreadAria:"Fan out the patents connected to this one so each is easier to see", cmapSpreadBack:"Put back", cmapSpreadBackAria:"Return the fanned-out patents to where they were",
     cmapToolAria:"What dragging does", cmapToolRotate:"Rotate", cmapToolMove:"Move dots",
@@ -4720,7 +4721,7 @@ const T = {
     cmapLegendAria:"Filtrer la carte par catégorie",
     cmapKeyExact:"cite ce brevet précis", cmapKeyFamily:"cite un brevet de la même famille", cmapNotInAtlas:"hors atlas",
     cmapCanvasAria:"Réseau des brevets de l'atlas reliés par leurs citations. Les mêmes données figurent dans les tableaux ci-dessous.",
-    cmapBack:n=>`Retour à ${n}`,
+    cmapBack:n=>`Retour à ${n}`, cmapForward:n=>`Avancer vers ${n}`,
     cmapZoomIn:"Zoom avant", cmapZoomOut:"Zoom arrière", cmapZoomFit:"Tout", cmapZoomFitAria:"Rétablir la vue et afficher toute la carte", cmapSpin:"Rotation auto",
     cmapSelDetails:"Détails ci-dessous", cmapSpread:"Écarter", cmapSpreadAria:"Écarter les brevets reliés à celui-ci pour mieux les distinguer", cmapSpreadBack:"Remettre", cmapSpreadBackAria:"Remettre les brevets écartés à leur place",
     cmapToolAria:"Effet du glissement", cmapToolRotate:"Pivoter", cmapToolMove:"Déplacer les points",
@@ -6728,7 +6729,7 @@ const CITE_VIEW_PAL = {
 const CITE_LANE_SHORT = { en:{susp:"Suspension",fork:"Forks",drive:"Drivetrain",wheel:"Wheels",comp:"Components",emtb:"E-MTB",frame:"Frame",transport:"Transport",tech:"Tech"},
                           fr:{susp:"Suspension",fork:"Fourches",drive:"Transmission",wheel:"Roues",comp:"Composants",emtb:"VTTAE",frame:"Cadre",transport:"Transport",tech:"Tech"} };
 
-const CITE = { built:false, N:[], X:[], E:[], EX:[], top:[], mode:"web", view:citeLoadView(), lanes:[], tool:"move", drop:citeLoadDrop(), showExt:false, cats:null, sel:null, back:[], hover:null, q:"",
+const CITE = { built:false, N:[], X:[], E:[], EX:[], top:[], mode:"web", view:citeLoadView(), lanes:[], tool:"move", drop:citeLoadDrop(), showExt:false, cats:null, sel:null, back:[], fwd:[], hover:null, q:"",
   k:1, tx:0, ty:0, alpha:0, laidOut:false, W:0, H:0, raf:0, t0:0, C:{}, drag:{node:null,pan:false,moved:false,down:false,px:0,py:0,depth:0,pull:false}, pts:new Map(), pinch:0, ro:null,
   yaw:CITE_START_YAW, pitch:CITE_START_PITCH, cam:600, ox:0, zmin:0, zmax:1, spin:!window.matchMedia("(prefers-reduced-motion: reduce)").matches };
 
@@ -7128,6 +7129,7 @@ function citePanelHTML(){
    because the whole point is finding a dot that is lost in the cloud. */
 const CITE_BACK_MAX = 30;           // earlier selections remembered; the oldest drop off the bottom
 function citeRemember(next){        // call just before CITE.sel changes to next
+  CITE.fwd=[];                      // picking a new dot starts a new trail, so Forward has nothing left to redo
   const prev=CITE.sel, b=CITE.back;
   if(prev && prev!==next && b[b.length-1]!==prev) b.push(prev);
   if(b.length>CITE_BACK_MAX) b.shift();
@@ -7138,9 +7140,22 @@ function citeBackTarget(){          // the dot Back would return to, skipping an
   while(b.length && !vis.has(b[b.length-1])) b.pop();
   return b[b.length-1]||null;
 }
+function citeFwdTarget(){           // the dot Forward would go to (what Back just left), skipping any that are no longer drawn
+  const f=CITE.fwd, vis=new Set(citeNodes());
+  while(f.length && !vis.has(f[f.length-1])) f.pop();
+  return f[f.length-1]||null;
+}
 function citeBack(){
   const n=citeBackTarget(); if(!n){ citeSelChip(); return; }
-  CITE.back.pop(); citeSelect(n,true); citeFlyTo(n);
+  const here=CITE.sel; CITE.back.pop(); citeSelect(n,true);
+  if(here && here!==n) CITE.fwd.push(here);                // Back keeps the dot it leaves, so Forward can return to it
+  citeSelChip(); citeFlyTo(n);
+}
+function citeForward(){
+  const n=citeFwdTarget(); if(!n){ citeSelChip(); return; }
+  const here=CITE.sel; CITE.fwd.pop(); citeSelect(n,true);
+  if(here && here!==n) CITE.back.push(here);
+  citeSelChip(); citeFlyTo(n);
 }
 function citeSelect(n,fromBack){
   if(!fromBack) citeRemember(n||null);
@@ -7240,6 +7255,8 @@ function citeSelChip(){
   const n=CITE.sel; c.hidden=!n;
   const bk=document.getElementById("cmBack");
   if(bk){ const prev=n?citeBackTarget():null; bk.hidden=!prev; if(prev){ const lbl=t("cmapBack",citeTitle(prev)); bk.setAttribute("aria-label",lbl); bk.title=lbl; } }
+  const fw=document.getElementById("cmFwd");
+  if(fw){ const next=n?citeFwdTarget():null; fw.hidden=!next; if(next){ const lbl=t("cmapForward",citeTitle(next)); fw.setAttribute("aria-label",lbl); fw.title=lbl; } }
   if(n){
     const nb=citeNeighbors(n), cnt=new Set(nb.out.concat(nb.inn).map(o=>o.n)).size, back=!!(CITE.spread&&CITE.spread.node===n);
     const sp=(cnt>=2||back)?`<button type="button" data-cm-spread="1" aria-pressed="${back}" aria-label="${citeEsc(t(back?"cmapSpreadBackAria":"cmapSpreadAria"))}">${t(back?"cmapSpreadBack":"cmapSpread")}</button>`:"";
@@ -7281,7 +7298,7 @@ function renderCite(){
     <div class="cm-main">
       <div class="cm-stage" id="cmStage" data-view="${CITE.view}">
         <canvas id="cmCanvas" role="img" aria-label="${citeEsc(t("cmapCanvasAria"))}"></canvas>
-        <div class="cm-zoom"><button type="button" id="cmZin" aria-label="${citeEsc(t("cmapZoomIn"))}">+</button><button type="button" id="cmZout" aria-label="${citeEsc(t("cmapZoomOut"))}">−</button><button type="button" id="cmZfit" class="fit" aria-label="${citeEsc(t("cmapZoomFitAria"))}">${t("cmapZoomFit")}</button><button type="button" id="cmBack" class="back" hidden>${ICON_UNDO_DOT}</button></div>
+        <div class="cm-zoom"><button type="button" id="cmZin" aria-label="${citeEsc(t("cmapZoomIn"))}">+</button><button type="button" id="cmZout" aria-label="${citeEsc(t("cmapZoomOut"))}">−</button><button type="button" id="cmZfit" class="fit" aria-label="${citeEsc(t("cmapZoomFitAria"))}">${t("cmapZoomFit")}</button><button type="button" id="cmBack" class="back" hidden>${ICON_UNDO_DOT}</button><button type="button" id="cmFwd" class="back" hidden>${ICON_REDO_DOT}</button></div>
         <div class="cm-seg cm-tool" role="group" aria-label="${citeEsc(t("cmapToolAria"))}">
           <button type="button" data-cm-tool="rotate" aria-pressed="${CITE.tool==="rotate"}">${t("cmapToolRotate")}</button>
           <button type="button" data-cm-tool="move" aria-pressed="${CITE.tool==="move"}">${t("cmapToolMove")}</button>
@@ -7378,7 +7395,7 @@ function renderCite(){
   $("#cmZin").onclick=()=>citeZoomAt(CITE.W/2,CITE.H/2,1.4);
   $("#cmZout").onclick=()=>citeZoomAt(CITE.W/2,CITE.H/2,1/1.4);
   $("#cmZfit").onclick=()=>{ citeFit(true); citeDraw(); };
-  $("#cmBack").onclick=citeBack;
+  $("#cmBack").onclick=citeBack; $("#cmFwd").onclick=citeForward;
   $("#cmSpin").onclick=()=>{ CITE.spin=!CITE.spin; $("#cmSpin").setAttribute("aria-pressed",String(CITE.spin)); if(CITE.spin) citeRun(); };
   const q=$("#cmQ");
   q.oninput=()=>{ CITE.q=q.value.trim().toLowerCase(); if(CITE.sel) citeSelect(null); else citeDraw(); };
@@ -7404,7 +7421,7 @@ function renderCite(){
     const k=b.dataset.cmCat, all=Object.keys(CATS);
     if(CITE.cats.size===all.length) CITE.cats=new Set([k]);          // the first tap isolates one category
     else { CITE.cats.has(k)?CITE.cats.delete(k):CITE.cats.add(k); if(!CITE.cats.size) CITE.cats=new Set(all); }
-    CITE.sel=null; CITE.back=[]; renderCite();
+    CITE.sel=null; CITE.back=[]; CITE.fwd=[]; renderCite();
   });
   /* One delegated handler for every "select this dot" button (panel lists, tables) and "open the card". */
   tl.querySelector(".cm").onclick=e=>{
@@ -7441,7 +7458,7 @@ function citeHasCard(d){
 function openConstellation(ref){
   citeBuild();
   const n=ref&&CITE.N.find(x=>x.ref===ref);
-  CITE.focusRef=n?ref:null; CITE.q=""; CITE.sel=null; CITE.back=[];
+  CITE.focusRef=n?ref:null; CITE.q=""; CITE.sel=null; CITE.back=[]; CITE.fwd=[];
   CITE.cats=new Set(Object.keys(CATS));
   if(CITE.mode!=="web"){ CITE.mode="web"; CITE.laidOut=false; }
   activeTab="cite"; listTheme=null; renderTabs(); render();

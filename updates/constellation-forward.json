@@ -1,0 +1,3 @@
+{
+  "readme": "Constellation: the Back button now has a Forward partner (Lucide redo-dot icon). After going back to an earlier dot, Forward returns to the one you left; picking a new dot clears Forward. No card or count changed."
+}
