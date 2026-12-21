@@ -1,0 +1,184 @@
+{
+ "number": "US10940907B2",
+ "title": "Bicycle hydration system",
+ "inventors": [
+  "Keith Kimmel",
+  "Yann Duez",
+  "Daniel Lentz",
+  "Brenton Haven"
+ ],
+ "assignee_original": [
+  "Specialized Bicycle Components Inc",
+  "Neutron Holdings, Inc.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Group Lotus Limited",
+  "Group Lotus Limited",
+  "Canyon Bicycles Gmbh",
+  "Giant Manufacturing Co., Ltd.",
+  "巨大机械工业股份有限公司",
+  "The American Bicycle Group, LLC",
+  "Wery Shawn D",
+  "Holmes William A",
+  "Matic, Jr.; Thomas",
+  "Eden; Tom",
+  "E. Thomas Smerdon, Jr.",
+  "Nrz, Inc.",
+  "Todd Jonathan Hollis",
+  "Michael Rock",
+  "Specialized Bicycle Components, Inc.",
+  "Velopass, Llc",
+  "Gerald Dixon",
+  "Calvin Osborn",
+  "Ventum LLC",
+  "Spruzza Llc",
+  "Wery Shawn D",
+  "Holmes William A",
+  "Matic, Jr.; Thomas",
+  "Eden; Tom",
+  "E. Thomas Smerdon, Jr.",
+  "Nrz, Inc.",
+  "Todd Jonathan Hollis",
+  "Velopass, Llc",
+  "Michael Rock",
+  "Specialized Bicycle Components, Inc.",
+  "Spruzza Llc",
+  "Calvin Osborn",
+  "Gerald Dixon",
+  "Ventum LLC",
+  "Ventum LLC",
+  "Neutron Holdings, Inc."
+ ],
+ "assignee_current": [
+  "Specialized Bicycle Components Holding Co Inc"
+ ],
+ "application": "US15/992,843",
+ "priority_date": "2018-05-30",
+ "filing_date": "2018-05-30",
+ "publication_date": "2021-03-09",
+ "grant_date": "2021-03-09",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2038-12-16",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A bicycle comprises a frame assembly and a hydration system. The frame assembly includes a main frame and a fork assembly pivotally coupled to the main frame. The hydration system includes a reservoir supported by the frame assembly, a collapsible bladder positioned in the reservoir, and a hose coupled to the bladder and extending through a reservoir opening. The hose enters the main frame through a frame opening and passes through an inside of the main frame above a bottom bracket. The hose exits the main frame through a front opening and enters the fork assembly through a fork opening facing toward the front opening. The fork assembly can also include a nose piece in front of the headset bearing, wherein the hose passes between headset bearing and the nose piece. The fork assembly can also include a handlebar and a riser supporting the handlebar, wherein the hose passes through the riser.",
+ "family": [
+  "DE102019114018A1",
+  "US10940907B2",
+  "US20190367115A1"
+ ],
+ "cites": [
+  {
+   "pn": "US5158218A",
+   "title": "Pressurized fluid dispensing device"
+  },
+  {
+   "pn": "US5358142A",
+   "title": "Mouth-pressurized drinking bag"
+  },
+  {
+   "pn": "US5788134A",
+   "title": "Liquid carrying apparatus for bicycle"
+  },
+  {
+   "pn": "US5851017A",
+   "title": "Bicycle storage frame"
+  },
+  {
+   "pn": "US6401997B1",
+   "title": "Bicycle-mounted liquid storage and delivery system and support bracket"
+  },
+  {
+   "pn": "US6953135B2",
+   "title": "Liquid delivery apparatus for bicycle"
+  },
+  {
+   "pn": "US7631784B2",
+   "title": "Athletic hydration system for bicyclists"
+  },
+  {
+   "pn": "US20120259180A1",
+   "title": "Hydration and nutrition system"
+  },
+  {
+   "pn": "US8308179B2",
+   "title": "Bicycle with internal storage system"
+  },
+  {
+   "pn": "US8777075B2",
+   "title": "Combination hydration, nutrition, and pack apparatus for a bicycle"
+  },
+  {
+   "pn": "US9452800B1",
+   "title": "Bicycle-mounted personal hydration system"
+  },
+  {
+   "pn": "US9657727B2",
+   "title": "Water amusement and hydration bicycle"
+  },
+  {
+   "pn": "US20170203809A1",
+   "title": "Cycle Frame Fluid Reservoir"
+  },
+  {
+   "pn": "US9919324B2",
+   "title": "Bicycle hydration and cooling system"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20240278864A1",
+   "title": "Integrated seat and storage attachment for a scooter"
+  }
+ ],
+ "events": [
+  {
+   "date": "2018-05-30",
+   "type": "filed",
+   "title": "Application filed by Specialized Bicycle Components Inc"
+  },
+  {
+   "date": "2018-05-30",
+   "type": "priority",
+   "title": "Priority to US15/992,843"
+  },
+  {
+   "date": "2018-11-01",
+   "type": "reassignment",
+   "title": "Assigned to SPECIALIZED BICYCLE COMPONENTS, INC."
+  },
+  {
+   "date": "2019-05-24",
+   "type": "priority",
+   "title": "Priority to DE102019114018.8A"
+  },
+  {
+   "date": "2019-12-05",
+   "type": "publication",
+   "title": "Publication of US20190367115A1"
+  },
+  {
+   "date": "2021-03-09",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2021-03-09",
+   "type": "publication",
+   "title": "Publication of US10940907B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2038-12-16",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "number": "US6974144B2",
+ "title": "Bicycle front end arrangement forming electric power supply system",
+ "inventors": [
+  "Noriyuki Horiuchi"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Shimano Inc.",
+  "Eric Julliard",
+  "Prime View International Co., Ltd.",
+  "Wei-Ting Lin",
+  "Shimano Inc.",
+  "Barry Lewis",
+  "Taiyo Yuden Co., Ltd.",
+  "Specialized Bicycle Components, Inc.",
+  "Jochen Klieber",
+  "김승우",
+  "Innova Patent GmbH",
+  "株式会社シマノ",
+  "吴建军",
+  "Shimano Inc",
+  "Shimano Inc.",
+  "株式会社シマノ",
+  "ブリヂストンサイクル株式会社",
+  "株式会社シマノ",
+  "重庆龙科自动化机械设备研究院有限公司",
+  "Mavic Sas",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Zf Friedrichshafen Ag",
+  "Ming-Ta Tsai",
+  "Hernandez Badillo Wilfredo",
+  "Peter Heise",
+  "Answer Products, Inc.",
+  "Shing Chyoo Attend Industry Co., Ltd.",
+  "Shimano Inc",
+  "Kayaba Ind Co Ltd",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Sanyo Electric Co. Ltd",
+  "Shimano Inc.",
+  "Hernandez Badillo Wilfredo",
+  "Shing Chyoo Attend Industry Co., Ltd.",
+  "Peter Heise",
+  "Shimano, Inc.",
+  "Answer Products, Inc.",
+  "Shimano Inc",
+  "Kayaba Ind Co Ltd",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sanyo Electric Co. Ltd",
+  "Sanyo Electric Co Ltd",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Eric Julliard",
+  "Look Cycle International",
+  "Prime View International Co., Ltd.",
+  "Jochen Klieber",
+  "Jochen Klieber",
+  "Wei-Ting Lin",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano (Singapore) Pte Ltd.",
+  "Trek Bicycle Corporation",
+  "Barry Lewis",
+  "Taiyo Yuden Co., Ltd.",
+  "Shimano Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Innova Patent GmbH",
+  "김승우"
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US10/857,878",
+ "priority_date": "2003-06-27",
+ "filing_date": "2004-06-02",
+ "publication_date": "2005-12-13",
+ "grant_date": "2005-12-13",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2024-06-02",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle front fork is configured to reduce the risk that a poor connection occurs in a lead wire connecting an electricity generating mechanism to an electric device for ensuring reliable delivery of electric power to the electric device. The front fork has first and second fork blades, a fork crown, and a fork stem. The first and second fork blades are electrically connected to first and second electrodes, respectively. A front lamp is mounted to the fork crown. The fork crown has a spacer that electrically insulates the first fork blade and the second fork blade. The first fork blade has an attaching part where an end part of a cable extending from the electric device mounted to the fork crown can be attached.",
+ "family": [
+  "ATE305403T1",
+  "CN1576154A",
+  "DE602004000102D1",
+  "DE602004000102T2",
+  "EP1491433A1",
+  "EP1491433B1",
+  "JP2005014834A",
+  "JP3779702B2",
+  "TW200500259A",
+  "US20040262065A1",
+  "US6974144B2"
+ ],
+ "cites": [
+  {
+   "pn": "US4559462A",
+   "title": "Dynamo-electric cycle axle"
+  },
+  {
+   "pn": "DE19832348A1",
+   "title": "Bicycle generator with insulated spokes and fork"
+  },
+  {
+   "pn": "US6095542A",
+   "title": "Light-weight bicycle crown containing lightening bores"
+  },
+  {
+   "pn": "US6118196A",
+   "title": "Electrical generator attached to a bicycle wheel"
+  },
+  {
+   "pn": "JP2001213104A",
+   "title": "Bicycle hub"
+  },
+  {
+   "pn": "JP2002079979A",
+   "title": "Front fork for motorcycle"
+  },
+  {
+   "pn": "EP1188655A2",
+   "title": "Bicycle fork crown"
+  },
+  {
+   "pn": "US6409197B1",
+   "title": "Claw-pole dynamo and bicycle"
+  },
+  {
+   "pn": "EP1270389A2",
+   "title": "Bicycle hub dynamo"
+  },
+  {
+   "pn": "US6600411B2",
+   "title": "Bicycle electrical connector cord"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20060103107A1",
+   "title": "Bicycle suspension fork assembly"
+  },
+  {
+   "pn": "US20070108724A1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US20090156082A1",
+   "title": "Apparatus for Transferring Substrate"
+  },
+  {
+   "pn": "US20100282534A1",
+   "title": "Motorized Bicycle with Electric Generating Function"
+  },
+  {
+   "pn": "US20100301711A1",
+   "title": "Bicycle generator hub"
+  },
+  {
+   "pn": "US20110095506A1",
+   "title": "Bicycle steerer assembly having captured fork legs"
+  },
+  {
+   "pn": "US20110303471A1",
+   "title": "Bicycle hub with integrated motor"
+  },
+  {
+   "pn": "US20120091683A1",
+   "title": "Bicycle assembly with fork and method of manufacturing"
+  },
+  {
+   "pn": "US20120091684A1",
+   "title": "Frame element for guiding a line for a sprung two-wheeled vehicle frame"
+  },
+  {
+   "pn": "KR101210788B1",
+   "title": "Luminescence apparatus for wheel of bicycle"
+  },
+  {
+   "pn": "EP2623389B1",
+   "title": "Roller or carrier roller for cable railway systems"
+  },
+  {
+   "pn": "TWI611982B",
+   "title": "Bicycle power generation and power supply system"
+  }
+ ],
+ "events": [
+  {
+   "date": "2004-06-02",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2004-06-02",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO, INC."
+  },
+  {
+   "date": "2004-12-30",
+   "type": "publication",
+   "title": "Publication of US20040262065A1"
+  },
+  {
+   "date": "2005-12-13",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2005-12-13",
+   "type": "publication",
+   "title": "Publication of US6974144B2"
+  },
+  {
+   "date": "2024-06-02",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}
