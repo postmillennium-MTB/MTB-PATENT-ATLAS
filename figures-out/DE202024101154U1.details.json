@@ -1,0 +1,103 @@
+{
+ "number": "DE202024101154U1",
+ "title": "Steering stabilization system for bicycle handlebars",
+ "inventors": [],
+ "assignee_original": [
+  "Canyon Bicycles GmbH",
+  "Tien Hsin Industries Co., Ltd.",
+  "Kayaba Ind Co Ltd",
+  "Robert Bosch Gmbh",
+  "天心工业股份有限公司",
+  "Jochen Klieber",
+  "James E O'neill",
+  "Derk Frans Thijs",
+  "Jung-Chai Hsieh",
+  "Robert Bosch Gmbh",
+  "Jochen Klieber",
+  "Jochen Klieber",
+  "Jochen Klieber",
+  "優何 克里博",
+  "Kayaba Ind Co Ltd",
+  "Robert Bosch Gmbh",
+  "Jochen Klieber",
+  "天心工业股份有限公司"
+ ],
+ "assignee_current": [
+  "Canyon Bicycles GmbH"
+ ],
+ "application": "DE202024101154.6U",
+ "priority_date": "2024-03-08",
+ "filing_date": "2024-03-08",
+ "publication_date": "2025-06-11",
+ "grant_date": "",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2034-04-01",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "Steering stabilization system for bicycle handlebars, comprising: a head tube (24), a fork shaft (30) pivotably mounted in the head tube (24), a first magnetic device (20) connected in a rotationally fixed manner to the fork shaft (30), a second magnetic device (18) connected in a rotationally fixed manner to the head tube (24), each magnetic device (18, 20) having at least one diametrically magnetized ring magnet, and the magnetic devices (18, 20) being arranged relative to one another in such a way that a restoring moment is generated when the fork shaft (30) is rotated from a rest position.",
+ "family": [
+  "DE202024101154U1",
+  "EP4613621A1",
+  "US20250282443A1"
+ ],
+ "cites": [
+  {
+   "pn": "JP2001334983A",
+   "title": "Steering damper system"
+  },
+  {
+   "pn": "DE102017202938A1",
+   "title": "Damping a steering angle of a bicycle"
+  },
+  {
+   "pn": "CN219948466U",
+   "title": "Magnetic resistance bicycle head bowl"
+  },
+  {
+   "pn": "DE102022112237A1",
+   "title": "Device for actively providing a steering torque"
+  }
+ ],
+ "cited_by": [],
+ "events": [
+  {
+   "date": "2024-03-08",
+   "type": "filed",
+   "title": "Application filed by Canyon Bicycles GmbH"
+  },
+  {
+   "date": "2024-03-08",
+   "type": "priority",
+   "title": "Priority to DE202024101154.6U"
+  },
+  {
+   "date": "2025-02-18",
+   "type": "priority",
+   "title": "Priority to US19/055,993"
+  },
+  {
+   "date": "2025-03-10",
+   "type": "priority",
+   "title": "Priority to EP25162497.9A"
+  },
+  {
+   "date": "2025-06-11",
+   "type": "publication",
+   "title": "Publication of DE202024101154U1"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2034-04-01",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}
