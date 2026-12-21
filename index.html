@@ -7005,15 +7005,19 @@ function citeDraw(){
   else if(CITE.q){ ranked=ns.filter(citeMatches); want=ranked.slice(0,CITE_LABEL_NEIGHBOR_MAX); }
   else { want=CITE.top.filter(citeMatches); if(filtering) ranked=ns.filter(citeMatches).sort((a,b)=>(b.cin||0)-(a.cin||0)); }
   /* "Label other dots": with more than CITE_RELABEL_MIN dots highlighted, only a few can carry a name. Each press of the button
-     moves on to the best-ranked highlighted dots that have not been named yet in this round, naming as many as the first page
-     did; once every one has had a turn the round starts again. */
+     moves on to the best-ranked highlighted dots that have not been named yet in this round, up to as many as the first page
+     named; once every one has had a turn the round starts again. Names already shown only fill a page when fewer than a page
+     of unnamed dots can still be named (the end of a round). Before 2026-12-21 they filled any gap, so when unnamed dots sat
+     on the far side of the cloud or their labels clashed, a press repeated a name it had just shown. */
   const lit25=ranked&&ranked.length+(sel?1:0)>CITE_RELABEL_MIN;
   const rlSig=(sel?sel.i:-1)+"|"+CITE.q+"|"+[...CITE.cats].join()+"|"+spreadOn+"|"+view;
   if(CITE.relabel && (!lit25 || CITE.relabel.sig!==rlSig)) CITE.relabel=null;   // a different selection, search or filter starts over
   const rl=lit25?CITE.relabel:null;
   if(rl){
     const fresh=ranked.filter(n=>!rl.seen.has(n)), old=ranked.filter(n=>rl.seen.has(n));
-    want=(sel?[sel]:[]).concat(fresh,old); budget=rl.k;                          // the unseen first; if fewer than a page remain, the earliest ones fill it
+    const nameable=n=>spreadOn||citeNear(n)>CITE_LABEL_MIN_NEAR;              // the same far-side rule the labels below follow
+    const endOfRound=fresh.filter(nameable).length<rl.k;
+    want=(sel?[sel]:[]).concat(fresh,endOfRound?old:[]); budget=rl.k;             // the unseen first; only at the end of a round do the earliest ones fill the page
   }
   const bt=document.getElementById("cmLbl"); if(bt && bt.hidden===!!lit25) bt.hidden=!lit25;
   if(!spreadOn) want=want.filter(n=>n===sel||n===CITE.hover||citeNear(n)>CITE_LABEL_MIN_NEAR);   // no labels on the far side of the cloud (the fanned-out dots all sit flat to the screen)
