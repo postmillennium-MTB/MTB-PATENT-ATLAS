@@ -659,7 +659,7 @@ const MIN_EXPECTED_CARDS = 1; // any of these terms returning 0 is itself suspic
     })();
     console.log(`constellation Back and Forward buttons: Back returns to the first dot, Forward returns to the second, a new pick clears Forward: ${back.ok}`);
     if (!back.ok) { console.error(`::error::The constellation Back/Forward buttons misbehaved: ${JSON.stringify(back)}`); process.exitCode = 1; }
-    /* Label-other-dots button: hidden until more than 25 dots are highlighted; each press names a different set of the same size. */
+    /* Label-other-dots button: hidden until more than 25 dots are highlighted; each press names dots not just named (repeats only at the end of a round), never more than the first page. */
     const relabel = await (async () => {
       await p.evaluate(() => { citeSelect(null); CITE.back = []; CITE.fwd = []; });
       const hiddenNone = await p.evaluate(() => document.getElementById('cmLbl').hidden);
@@ -671,12 +671,18 @@ const MIN_EXPECTED_CARDS = 1; // any of these terms returning 0 is itself suspic
       await p.evaluate(r => citeSelect(CITE.N.find(n => n.ref === r)), big); await p.waitForTimeout(300);
       const shownBig = await p.evaluate(() => !document.getElementById('cmLbl').hidden);
       const set0 = await p.evaluate(() => CITE.lblDrawn.map(n => n.ref));
+      // Unnamed dots that can still carry a name (not on the far side of the cloud). With fewer than a page of them left, the round
+      // is ending and names already shown may fill the page, so a repeat is allowed only then.
+      const pool = await p.evaluate(() => { const shown = new Set(CITE.lblDrawn); const nb = citeNeighbors(CITE.sel);
+        return [...new Set(nb.out.concat(nb.inn).map(o => o.n))].filter(n => !shown.has(n) && citeNear(n) > CITE_LABEL_MIN_NEAR).length; });
       await p.click('#cmLbl'); await p.waitForTimeout(200);
       const set1 = await p.evaluate(() => CITE.lblDrawn.map(n => n.ref));
       const overlap = set1.filter(r => set0.includes(r)).length;
-      return { ok: hiddenNone && hiddenSmall && shownBig && set0.length > 0 && set1.length === set0.length && overlap === 0, hiddenNone, hiddenSmall, shownBig, set0, set1, overlap };
+      // A label that would cover another is skipped, so a page can name fewer dots than the first did, never more.
+      const endOfRound = pool < set0.length;
+      return { ok: hiddenNone && hiddenSmall && shownBig && set0.length > 0 && set1.length > 0 && set1.length <= set0.length && (overlap === 0 || endOfRound), hiddenNone, hiddenSmall, shownBig, set0, set1, overlap, pool };
     })();
-    console.log(`constellation label-other-dots button: hidden at 25 or fewer highlighted, shown above, a press names a different set of the same size: ${relabel.ok}`);
+    console.log(`constellation label-other-dots button: hidden at 25 or fewer highlighted, shown above, a press names different dots, no more than the first page: ${relabel.ok}`);
     if (!relabel.ok) { console.error(`::error::The constellation label-other-dots button misbehaved: ${JSON.stringify(relabel)}`); process.exitCode = 1; }
     console.log(`constellation touch: finger 15px off a dot pulls=${got.pull}, errors: ${JSON.stringify(errs)}`);
     if (!got.pull || errs.length) { console.error('::error::A fingertip near a constellation dot did not grab it.'); process.exitCode = 1; }
