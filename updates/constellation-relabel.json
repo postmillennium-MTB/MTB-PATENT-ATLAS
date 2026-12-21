@@ -1,0 +1,3 @@
+{
+  "readme": "Constellation: when more than 25 dots are highlighted (a selected dot's links, a search or a category filter), a new route-arrow button (Lucide route-arrow-right) names a different set of dots each press, the same number as the first set, and cycles through them all before starting over. Hidden at 25 or fewer. No card or count changed."
+}

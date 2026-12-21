@@ -4407,6 +4407,7 @@ const ICON_BINOCULARS = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" 
    The SVG is as Jon supplied it from lucide.dev on 2026-12-19. */
 const ICON_UNDO_DOT = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-undo-dot\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M21 17a9 9 0 0 0-15-6.7L3 13\"/><path d=\"M3 7v6h6\"/><circle cx=\"12\" cy=\"17\" r=\"1\"/></svg>";
 const ICON_REDO_DOT = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-redo-dot\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"12\" cy=\"17\" r=\"1\"/><path d=\"M21 7v6h-6\"/><path d=\"M3 17a9 9 0 0 1 9-9 9 9 0 0 1 6 2.3l3 2.7\"/></svg>";
+const ICON_ROUTE_ARROW_RIGHT = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-route-arrow-right\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m18 22 3-3-3-3\"/><path d=\"M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H21\"/><circle cx=\"6\" cy=\"5\" r=\"3\"/></svg>";
 const ICON_CHEVRON_LEFT = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-left\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m15 18-6-6 6-6\"/></svg>";
 const ICON_CHEVRON_RIGHT = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-right\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m9 18 6-6-6-6\"/></svg>";
 const ICON_CHART = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chart-no-axes-combined icon-inline\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 16v5\"/><path d=\"M16 14.639V21\"/><path d=\"M20 10.656V21\"/><path d=\"m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15\"/><path d=\"M4 18.463V21\"/><path d=\"M8 14.656V21\"/></svg>";
@@ -4503,7 +4504,7 @@ const T = {
     cmapLegendAria:"Filter the map by category",
     cmapKeyExact:"cites that exact patent", cmapKeyFamily:"cites a relative in the same patent family", cmapNotInAtlas:"not in the atlas",
     cmapCanvasAria:"Network of atlas patents joined by citations. The same data is in the tables below.",
-    cmapBack:n=>`Back to ${n}`, cmapForward:n=>`Forward to ${n}`,
+    cmapBack:n=>`Back to ${n}`, cmapForward:n=>`Forward to ${n}`, cmapRelabelAria:"Name a different set of the highlighted dots",
     cmapZoomIn:"Zoom in", cmapZoomOut:"Zoom out", cmapZoomFit:"Fit", cmapZoomFitAria:"Reset the view and fit the whole map", cmapSpin:"Auto-rotate",
     cmapSelDetails:"Details below", cmapSpread:"Spread out", cmapSpreadAria:"Fan out the patents connected to this one so each is easier to see", cmapSpreadBack:"Put back", cmapSpreadBackAria:"Return the fanned-out patents to where they were",
     cmapToolAria:"What dragging does", cmapToolRotate:"Rotate", cmapToolMove:"Move dots",
@@ -4721,7 +4722,7 @@ const T = {
     cmapLegendAria:"Filtrer la carte par catégorie",
     cmapKeyExact:"cite ce brevet précis", cmapKeyFamily:"cite un brevet de la même famille", cmapNotInAtlas:"hors atlas",
     cmapCanvasAria:"Réseau des brevets de l'atlas reliés par leurs citations. Les mêmes données figurent dans les tableaux ci-dessous.",
-    cmapBack:n=>`Retour à ${n}`, cmapForward:n=>`Avancer vers ${n}`,
+    cmapBack:n=>`Retour à ${n}`, cmapForward:n=>`Avancer vers ${n}`, cmapRelabelAria:"Nommer d'autres points parmi ceux en surbrillance",
     cmapZoomIn:"Zoom avant", cmapZoomOut:"Zoom arrière", cmapZoomFit:"Tout", cmapZoomFitAria:"Rétablir la vue et afficher toute la carte", cmapSpin:"Rotation auto",
     cmapSelDetails:"Détails ci-dessous", cmapSpread:"Écarter", cmapSpreadAria:"Écarter les brevets reliés à celui-ci pour mieux les distinguer", cmapSpreadBack:"Remettre", cmapSpreadBackAria:"Remettre les brevets écartés à leur place",
     cmapToolAria:"Effet du glissement", cmapToolRotate:"Pivoter", cmapToolMove:"Déplacer les points",
@@ -6680,6 +6681,7 @@ const CITE_LABEL_TOP_N = 12;        // always-labelled dots (the most cited)
 const CITE_SPREAD_LABELS = 12;      // after Spread out: most labels on a big screen (fewer on a phone, by the map's area)
 const CITE_SPREAD_LABEL_AREA = 32000; // px² of map per label after Spread out (390x500 phone ~6, desktop 12)
 const CITE_LABEL_NEIGHBOR_MAX = 24; // labels shown around a selected dot
+const CITE_RELABEL_MIN = 25;        // the "label other dots" button appears when more than this many dots are highlighted
 const CITE_TOP_ROWS = 15;           // rows in each table
 const CITE_SHORT_LABEL = 34;        // characters of a title drawn beside a dot
 const CITE_ZOOM_MIN = 0.25, CITE_ZOOM_MAX = 6;
@@ -6724,7 +6726,7 @@ const CITE_VIEW_PAL = {
 const CITE_LANE_SHORT = { en:{susp:"Suspension",fork:"Forks",drive:"Drivetrain",wheel:"Wheels",comp:"Components",emtb:"E-MTB",frame:"Frame",transport:"Transport",tech:"Tech"},
                           fr:{susp:"Suspension",fork:"Fourches",drive:"Transmission",wheel:"Roues",comp:"Composants",emtb:"VTTAE",frame:"Cadre",transport:"Transport",tech:"Tech"} };
 
-const CITE = { built:false, N:[], X:[], E:[], EX:[], top:[], mode:"web", view:citeLoadView(), lanes:[], tool:"move", drop:citeLoadDrop(), showExt:false, cats:null, sel:null, back:[], fwd:[], hover:null, q:"",
+const CITE = { built:false, N:[], X:[], E:[], EX:[], top:[], mode:"web", view:citeLoadView(), lanes:[], tool:"move", drop:citeLoadDrop(), showExt:false, cats:null, sel:null, back:[], fwd:[], relabel:null, lblDrawn:[], hover:null, q:"",
   k:1, tx:0, ty:0, alpha:0, laidOut:false, W:0, H:0, raf:0, t0:0, C:{}, drag:{node:null,pan:false,moved:false,down:false,px:0,py:0,depth:0,pull:false}, pts:new Map(), pinch:0, ro:null,
   yaw:CITE_START_YAW, pitch:CITE_START_PITCH, cam:600, ox:0, zmin:0, zmax:1, spin:!window.matchMedia("(prefers-reduced-motion: reduce)").matches };
 
@@ -6975,23 +6977,37 @@ function citeDraw(){
     if(n===sel||n===CITE.hover){ ctx.globalAlpha=1; citeDrawMark(ctx,n,rr,C,view,n===sel); }
   }
   ctx.globalAlpha=1;
-  let want, budget=Infinity;
+  let want, budget=Infinity, ranked=null;
   const spreadOn=!!(sel&&CITE.spread&&CITE.spread.node===sel);
   if(spreadOn){                                          // after Spread out: label the most relevant links that fit (see citeRelevance)
     budget=Math.max(3,Math.min(CITE_SPREAD_LABELS,Math.round(W*H/CITE_SPREAD_LABEL_AREA)));
     const fam=new Set(); for(const l of ls){ if(!l.fam) continue; if(l.s===sel) fam.add(l.d); if(l.d===sel) fam.add(l.s); }
     const rel=n=>(fam.has(n)?1e6:0)+(n.kind==="card"&&n.cat===sel.cat?1e4:0)+(n.cin||0)*10-Math.abs((n.y||0)-(sel.y||0))/100;
-    want=[sel].concat([...near].filter(n=>n!==sel).sort((a,b)=>rel(b)-rel(a)).slice(0,budget*3));
+    ranked=[...near].filter(n=>n!==sel).sort((a,b)=>rel(b)-rel(a));
+    want=[sel].concat(ranked.slice(0,budget*3));
   }
-  else if(sel) want=[sel].concat([...near].filter(n=>n!==sel).sort((a,b)=>(b.cin||0)-(a.cin||0)).slice(0,CITE_LABEL_NEIGHBOR_MAX));
-  else if(CITE.q) want=ns.filter(citeMatches).slice(0,CITE_LABEL_NEIGHBOR_MAX);
-  else want=CITE.top.filter(citeMatches);
+  else if(sel){ ranked=[...near].filter(n=>n!==sel).sort((a,b)=>(b.cin||0)-(a.cin||0)); want=[sel].concat(ranked.slice(0,CITE_LABEL_NEIGHBOR_MAX)); }
+  else if(CITE.q){ ranked=ns.filter(citeMatches); want=ranked.slice(0,CITE_LABEL_NEIGHBOR_MAX); }
+  else { want=CITE.top.filter(citeMatches); if(filtering) ranked=ns.filter(citeMatches).sort((a,b)=>(b.cin||0)-(a.cin||0)); }
+  /* "Label other dots": with more than CITE_RELABEL_MIN dots highlighted, only a few can carry a name. Each press of the button
+     moves on to the best-ranked highlighted dots that have not been named yet in this round, naming as many as the first page
+     did; once every one has had a turn the round starts again. */
+  const lit25=ranked&&ranked.length+(sel?1:0)>CITE_RELABEL_MIN;
+  const rlSig=(sel?sel.i:-1)+"|"+CITE.q+"|"+[...CITE.cats].join()+"|"+spreadOn+"|"+view;
+  if(CITE.relabel && (!lit25 || CITE.relabel.sig!==rlSig)) CITE.relabel=null;   // a different selection, search or filter starts over
+  const rl=lit25?CITE.relabel:null;
+  if(rl){
+    const fresh=ranked.filter(n=>!rl.seen.has(n)), old=ranked.filter(n=>rl.seen.has(n));
+    want=(sel?[sel]:[]).concat(fresh,old); budget=rl.k;                          // the unseen first; if fewer than a page remain, the earliest ones fill it
+  }
+  const bt=document.getElementById("cmLbl"); if(bt && bt.hidden===!!lit25) bt.hidden=!lit25;
   if(!spreadOn) want=want.filter(n=>n===sel||n===CITE.hover||citeNear(n)>CITE_LABEL_MIN_NEAR);   // no labels on the far side of the cloud (the fanned-out dots all sit flat to the screen)
   if(CITE.hover && !want.includes(CITE.hover)) want=[CITE.hover].concat(want);
-  if(!spreadOn) want.sort((a,b)=>(a===sel?-1:b===sel?1:a.sz-b.sz));    // the selected dot first, then nearest first, so near labels win overlaps
+  if(!spreadOn && !rl) want.sort((a,b)=>(a===sel?-1:b===sel?1:a.sz-b.sz));    // the selected dot first, then nearest first, so near labels win overlaps
   ctx.font=V?`${V.fw}${V.fs}px ${C.font}`:`600 12.5px ${C.font}`; ctx.textBaseline="middle"; ctx.textAlign="left";
-  const boxes=[];
+  const boxes=[], drawn=[];
   for(const n of want){
+    if(rl && budget<=0 && n!==sel && n!==CITE.hover) break;       // this page is full
     let s=citeLabel(n), tw=ctx.measureText(s).width; const rr=citeRad(n); let x=n.sx+rr+5, y=n.sy;
     const fit=room=>{ while(tw>room&&s.length>6){ s=s.slice(0,-2); tw=ctx.measureText(s+"…").width; if(tw<=room) s+="…"; } };   // shorten a name to the room there is
     const right=W-4-x, left=n.sx-rr-5-4;                  // room beside the dot on each side
@@ -7010,12 +7026,21 @@ function citeDraw(){
       const xl=n.sx-rr-5-tw, bl=[xl-2,y-8,xl+tw+2,y+8];
       if(spreadOn && n!==CITE.hover && xl>=2 && !clash(bl)){ x=xl; b[0]=bl[0]; b[2]=bl[2]; } else continue;
     }
-    if(spreadOn && n!==sel && n!==CITE.hover){ if(budget<=0) continue; budget--; }
+    if((spreadOn||rl) && n!==sel && n!==CITE.hover){ if(budget<=0) continue; budget--; }
+    if(n!==sel && n!==CITE.hover) drawn.push(n);
     boxes.push(b);
     ctx.lineWidth=3.5; ctx.strokeStyle=C.surface; ctx.lineJoin="round"; ctx.strokeText(s,x,y);
     ctx.fillStyle=C.ink; ctx.fillText(s,x,y);
   }
+  CITE.lblDrawn=drawn; CITE.lblSig=rlSig; if(rl) rl.fresh=drawn.filter(n=>!rl.seen.has(n)).length;
   if(view==="metro") citeDrawMetroBadges(ctx,C,H);
+}
+function citeRelabel(){            // the "label other dots" button: next round of names (see the note in citeDraw)
+  const d=CITE.lblDrawn||[]; let rl=CITE.relabel;
+  if(!rl) rl=CITE.relabel={k:Math.max(1,d.length),seen:new Set(),sig:CITE.lblSig,fresh:0};
+  for(const n of d) rl.seen.add(n);
+  citeDraw();
+  if(CITE.relabel&&CITE.relabel.fresh===0){ CITE.relabel.seen.clear(); citeDraw(); }   // every dot that can be named has had a turn: start the round again
 }
 /* ---- Views: the pieces citeDraw adds to the original map ---- */
 function citeDrawDot(ctx,n,rr,C,view){
@@ -7293,7 +7318,7 @@ function renderCite(){
     <div class="cm-main">
       <div class="cm-stage" id="cmStage" data-view="${CITE.view}">
         <canvas id="cmCanvas" role="img" aria-label="${citeEsc(t("cmapCanvasAria"))}"></canvas>
-        <div class="cm-zoom"><button type="button" id="cmZin" aria-label="${citeEsc(t("cmapZoomIn"))}">+</button><button type="button" id="cmZout" aria-label="${citeEsc(t("cmapZoomOut"))}">−</button><button type="button" id="cmZfit" class="fit" aria-label="${citeEsc(t("cmapZoomFitAria"))}">${t("cmapZoomFit")}</button><button type="button" id="cmBack" class="back" hidden>${ICON_UNDO_DOT}</button><button type="button" id="cmFwd" class="back" hidden>${ICON_REDO_DOT}</button></div>
+        <div class="cm-zoom"><button type="button" id="cmZin" aria-label="${citeEsc(t("cmapZoomIn"))}">+</button><button type="button" id="cmZout" aria-label="${citeEsc(t("cmapZoomOut"))}">−</button><button type="button" id="cmZfit" class="fit" aria-label="${citeEsc(t("cmapZoomFitAria"))}">${t("cmapZoomFit")}</button><button type="button" id="cmBack" class="back" hidden>${ICON_UNDO_DOT}</button><button type="button" id="cmFwd" class="back" hidden>${ICON_REDO_DOT}</button><button type="button" id="cmLbl" class="back" hidden aria-label="${citeEsc(t("cmapRelabelAria"))}" title="${citeEsc(t("cmapRelabelAria"))}">${ICON_ROUTE_ARROW_RIGHT}</button></div>
         <div class="cm-seg cm-tool" role="group" aria-label="${citeEsc(t("cmapToolAria"))}">
           <button type="button" data-cm-tool="rotate" aria-pressed="${CITE.tool==="rotate"}">${t("cmapToolRotate")}</button>
           <button type="button" data-cm-tool="move" aria-pressed="${CITE.tool==="move"}">${t("cmapToolMove")}</button>
@@ -7390,7 +7415,7 @@ function renderCite(){
   $("#cmZin").onclick=()=>citeZoomAt(CITE.W/2,CITE.H/2,1.4);
   $("#cmZout").onclick=()=>citeZoomAt(CITE.W/2,CITE.H/2,1/1.4);
   $("#cmZfit").onclick=()=>{ citeFit(true); citeDraw(); };
-  $("#cmBack").onclick=citeBack; $("#cmFwd").onclick=citeForward;
+  $("#cmBack").onclick=citeBack; $("#cmFwd").onclick=citeForward; $("#cmLbl").onclick=citeRelabel;
   $("#cmSpin").onclick=()=>{ CITE.spin=!CITE.spin; $("#cmSpin").setAttribute("aria-pressed",String(CITE.spin)); if(CITE.spin) citeRun(); };
   const q=$("#cmQ");
   q.oninput=()=>{ CITE.q=q.value.trim().toLowerCase(); if(CITE.sel) citeSelect(null); else citeDraw(); };

@@ -636,6 +636,25 @@ const MIN_EXPECTED_CARDS = 1; // any of these terms returning 0 is itself suspic
     })();
     console.log(`constellation Back and Forward buttons: Back returns to the first dot, Forward returns to the second, a new pick clears Forward: ${back.ok}`);
     if (!back.ok) { console.error(`::error::The constellation Back/Forward buttons misbehaved: ${JSON.stringify(back)}`); process.exitCode = 1; }
+    /* Label-other-dots button: hidden until more than 25 dots are highlighted; each press names a different set of the same size. */
+    const relabel = await (async () => {
+      await p.evaluate(() => { citeSelect(null); CITE.back = []; CITE.fwd = []; });
+      const hiddenNone = await p.evaluate(() => document.getElementById('cmLbl').hidden);
+      const big = await p.evaluate(() => { for (const x of CITE.N.slice().sort((a, b) => (b.cin || 0) - (a.cin || 0))) { const nb = citeNeighbors(x); if (new Set(nb.out.concat(nb.inn).map(o => o.n)).size > 25) return x.ref; } return null; });
+      const small = await p.evaluate(() => { for (const x of CITE.N) { const nb = citeNeighbors(x); const c = new Set(nb.out.concat(nb.inn).map(o => o.n)).size; if (c >= 2 && c < 10) return x.ref; } return null; });
+      if (!big || !small) return { ok: false, big, small };
+      await p.evaluate(r => citeSelect(CITE.N.find(n => n.ref === r)), small); await p.waitForTimeout(200);
+      const hiddenSmall = await p.evaluate(() => document.getElementById('cmLbl').hidden);
+      await p.evaluate(r => citeSelect(CITE.N.find(n => n.ref === r)), big); await p.waitForTimeout(300);
+      const shownBig = await p.evaluate(() => !document.getElementById('cmLbl').hidden);
+      const set0 = await p.evaluate(() => CITE.lblDrawn.map(n => n.ref));
+      await p.click('#cmLbl'); await p.waitForTimeout(200);
+      const set1 = await p.evaluate(() => CITE.lblDrawn.map(n => n.ref));
+      const overlap = set1.filter(r => set0.includes(r)).length;
+      return { ok: hiddenNone && hiddenSmall && shownBig && set0.length > 0 && set1.length === set0.length && overlap === 0, hiddenNone, hiddenSmall, shownBig, set0, set1, overlap };
+    })();
+    console.log(`constellation label-other-dots button: hidden at 25 or fewer highlighted, shown above, a press names a different set of the same size: ${relabel.ok}`);
+    if (!relabel.ok) { console.error(`::error::The constellation label-other-dots button misbehaved: ${JSON.stringify(relabel)}`); process.exitCode = 1; }
     console.log(`constellation touch: finger 15px off a dot pulls=${got.pull}, errors: ${JSON.stringify(errs)}`);
     if (!got.pull || errs.length) { console.error('::error::A fingertip near a constellation dot did not grab it.'); process.exitCode = 1; }
     await ctx.close();
