@@ -164,9 +164,12 @@ the page reads it; it is a behind-the-scenes list, and the card keeps its own
 **Bikepacking cards (`bikepacking: true`, since 2026-12-20).** A second hidden
 tag, at Jon's request, so a search for "bikepacking" finds the gear even when
 the word isn't in the card's text: bike-mounted racks, bags and pannier
-mounts, bike trailers and their hitches, and comfort parts added for long
-loaded rides. `passes()` adds the word to a tagged card's search text; nothing
-else on the page reads it, and the card keeps its own `cat`. Carriers that hold
+mounts, bike trailers and their hitches, hydration and in-frame storage, and
+comfort parts added for long loaded rides. It is an extra label, not a category:
+Jon noted (2026-12-21) that much of this gear crosses over between bikepacking
+and everyday mountain biking. So a tagged card keeps its own `cat`, shows in
+every regular view and filter, and counts as before. `passes()` adds the word to
+a tagged card's search text; nothing else on the page reads it. Carriers that hold
 bikes on a vehicle (car, roof and hitch racks) don't get it. `verify_data.js` checks it
 is `true`. List them with `grep -c '"bikepacking":true' index.html`.
 

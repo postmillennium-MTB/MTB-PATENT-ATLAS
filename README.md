@@ -269,7 +269,7 @@ All content lives in the `D` array near the top of the `<script>` block. Each en
   pt: "design",               // OPTIONAL: "design" changes the term rule and the number prefix
   cat: "susp",                // susp | fork | drive | wheel | comp | emtb | frame | transport | tech
   tool: true,                 // OPTIONAL, hidden: marks a repair/maintenance tool card (stands, multi-tools, truing, pumps, plug tools, cleaners, storage). keeps its own cat; not shown on the page
-  bikepacking: true,          // OPTIONAL, hidden: racks, bags, pannier mounts, trailers and other carry gear; not shown on the card, but a search for "bikepacking" finds it
+  bikepacking: true,          // OPTIONAL, hidden: an extra label, not a category. Racks, bags, pannier mounts, trailers, hydration and storage gear that serves bikepacking as well as everyday mountain biking. The card keeps its own cat and shows in every regular view; the tag only lets a search for "bikepacking" find it
   st: "active",               // active | expired | pending | unknown
   exp: 2017,                  // estimated expiry year from tools/patent_term.js (see Methodology), or null
   j: "DE",                    // OPTIONAL: omit entirely for US filings
