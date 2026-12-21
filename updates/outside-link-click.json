@@ -1,3 +1,0 @@
-{
-  "readme": "Fixed outside links inside cards. A plain click on a [[link:]] (for example \"See the European Bike Parks Guide\" on the easyLOOPsystem card) was caught by the card-to-card link handler, which looked for a card that doesn't exist and showed the \"entry has moved or been renamed\" note on the Atlas home; only right-click > open in new tab worked. Outside links now have their own class (a.card-ext) and the handler only takes links that name a card, so all 29 cards with outside links (Pinkbike, the PMR guides and tools, Wikipedia, archived pages and others) open their page in a new tab on a normal click. The smoke test now clicks the Europe guide link to keep it that way."
-}
