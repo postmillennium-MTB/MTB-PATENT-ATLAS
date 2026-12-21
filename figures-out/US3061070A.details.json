@@ -1,0 +1,133 @@
+{
+ "number": "US3061070A",
+ "title": "Fruit handling machine",
+ "inventors": [
+  "Laurence H Smith"
+ ],
+ "assignee_original": [
+  "Atlas Pacific Engineering Co",
+  "Ferrum Ag",
+  "Polaroid Corporation",
+  "Ashlock Company, A Division Of Vistan Corporation",
+  "湖南人泰食品有限公司",
+  "Axel Dinter",
+  "天津市山海关饮料有限公司",
+  "Jr George W Ashlock",
+  "Jr George W Ashlock",
+  "Jr George W Ashlock",
+  "Jr George W Ashlock",
+  "S & W Fine Foods Inc",
+  "Jr George W Ashlock",
+  "Jr George W Ashlock",
+  "Jr George W Ashlock",
+  "S & W Fine Foods Inc",
+  "Jr George W Ashlock",
+  "Ferrum Ag",
+  "Polaroid Corporation",
+  "Ashlock Company, A Division Of Vistan Corporation",
+  "Axel Dinter",
+  "Axel Dinter",
+  "湖南人泰食品有限公司",
+  "天津市山海关饮料有限公司"
+ ],
+ "assignee_current": [
+  "Atlas Pacific Engineering Co"
+ ],
+ "application": "US855938A",
+ "priority_date": "1957-07-26",
+ "filing_date": "1959-11-27",
+ "publication_date": "1962-10-30",
+ "grant_date": "1962-10-30",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "1979-10-30",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "",
+ "family": [
+  "US3061070A"
+ ],
+ "cites": [
+  {
+   "pn": "US2296490A",
+   "title": "Fruit orienting device"
+  },
+  {
+   "pn": "US2406311A",
+   "title": "Article orientation"
+  },
+  {
+   "pn": "US2528293A",
+   "title": "Feeding of cherries having stems attached"
+  },
+  {
+   "pn": "US2558205A",
+   "title": "Cherry pitter"
+  },
+  {
+   "pn": "US2742137A",
+   "title": "Fruit sorting device"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US4313373A",
+   "title": "Apparatus for pitting dates or the like"
+  },
+  {
+   "pn": "US4712974A",
+   "title": "Part positioning apparatus and method"
+  },
+  {
+   "pn": "US5577439A",
+   "title": "Apparatus for pitting prunes or dates"
+  },
+  {
+   "pn": "CN108145782A",
+   "title": "The production method that a kind of full-automatic potato puncher utilizes the sauce halogen potato of the full-automatic potato puncher"
+  },
+  {
+   "pn": "DE202017103821U1",
+   "title": "Machine for stoning fruit"
+  },
+  {
+   "pn": "CN114392808A",
+   "title": "Fruit crushing device for processing concentrated beverage pulp"
+  }
+ ],
+ "events": [
+  {
+   "date": "1959-11-27",
+   "type": "filed",
+   "title": "Application filed by Atlas Pacific Engineering Co"
+  },
+  {
+   "date": "1959-11-27",
+   "type": "priority",
+   "title": "Priority to US855938A"
+  },
+  {
+   "date": "1962-10-30",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1962-10-30",
+   "type": "publication",
+   "title": "Publication of US3061070A"
+  },
+  {
+   "date": "1979-10-30",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}
