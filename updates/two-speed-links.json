@@ -1,3 +1,8 @@
 {
-  "readme": "Cross-links between SRAM's HammerSchmidt crank gear (US 7,712,566) and Classified's two-speed rear hub (WO 2023/012,188 + US 12,497,133): both put a two-speed planetary gear in the drivetrain, one at the crank and one in the freehub."
+  "readme": "Classified's three hub cards merged into one: the Powershift two-speed rear hub, with US 12,497,133 (cassette and two-ratio hub transmission), US 12,163,561 (the load-shifting clutch) and EP 4,048,581 (parallel-path transmission, pending) on a single card. Old links to 12163561 and EP4048581 open the combined card. The combined card and SRAM's HammerSchmidt crank gear (US 7,712,566) now link to each other. A line about an SRAM two-speed hub application was dropped because its number could not be confirmed. Tier v (Google Patents records).",
+  "whats_new": {
+    "go": "WO2023012188",
+    "en": "Classified's two-speed rear hub is now one card covering all three of its patent families",
+    "fr": "Le moyeu arrière à deux vitesses de Classified tient désormais sur une seule fiche, avec ses trois familles de brevets"
+  }
 }
