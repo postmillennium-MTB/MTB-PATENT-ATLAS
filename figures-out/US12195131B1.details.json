@@ -1,0 +1,94 @@
+{
+ "number": "US12195131B1",
+ "title": "Cycle-mountable cargo retention apparatus",
+ "inventors": [
+  "Hunter Christian Carrig"
+ ],
+ "assignee_original": [
+  "Widefoot LLC",
+  "Neugent John J",
+  "Nuvo Enterprise Co. Ltd.",
+  "Philippe Gilardi",
+  "Tailfin Limited",
+  "Neugent John J",
+  "Nuvo Enterprise Co. Ltd.",
+  "Philippe Gilardi",
+  "Tailfin Limited"
+ ],
+ "assignee_current": [
+  "Widefoot LLC"
+ ],
+ "application": "US18/762,433",
+ "priority_date": "2024-07-02",
+ "filing_date": "2024-07-02",
+ "publication_date": "2025-01-14",
+ "grant_date": "2025-01-14",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2044-07-02",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "Various embodiments of the inventive cycle-mountable cargo retention apparatus may feature: a cargo cradle having a cradle longitudinal axis, a spine that defines a spine plane, and cargo support fastener holes established at respective non-zero cargo support fastener hole distances from the spine plane; and a cargo support that is removably fastenable to the cargo cradle with fasteners, where such fasteners, when the cargo support is fastened to the cargo cradle, define fastener centerlines that lie in an installed cargo support fastener plane that is perpendicular to the cradle longitudinal axis.",
+ "family": [
+  "US12195131B1"
+ ],
+ "cites": [
+  {
+   "pn": "US5040709A",
+   "title": "Water bottle and cage for a bicycle"
+  },
+  {
+   "pn": "US9643676B2",
+   "title": "Bottle holder for bicycle"
+  },
+  {
+   "pn": "EP3708474A1",
+   "title": "Device for transporting bottles or cans on a velocipede"
+  },
+  {
+   "pn": "US20230117805A1",
+   "title": "Bicycle frame mounting device"
+  }
+ ],
+ "cited_by": [],
+ "events": [
+  {
+   "date": "2024-07-02",
+   "type": "filed",
+   "title": "Application filed by Widefoot LLC"
+  },
+  {
+   "date": "2024-07-02",
+   "type": "priority",
+   "title": "Priority to US18/762,433"
+  },
+  {
+   "date": "2024-07-06",
+   "type": "reassignment",
+   "title": "Assigned to Widefoot LLC"
+  },
+  {
+   "date": "2025-01-14",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2025-01-14",
+   "type": "publication",
+   "title": "Publication of US12195131B1"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2044-07-02",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}
