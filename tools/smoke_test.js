@@ -624,11 +624,18 @@ const MIN_EXPECTED_CARDS = 1; // any of these terms returning 0 is itself suspic
       const pick = r => p.evaluate(ref => citeSelect(CITE.N.find(n => n.ref === ref)), r);
       await pick(a); const s1 = await read();
       await pick(b2); const s2 = await read();
+      const readF = () => p.evaluate(() => document.getElementById('cmFwd').hidden);
+      const f2 = await readF();
       await p.click('#cmBack'); await p.waitForTimeout(300); const s3 = await read();
-      return { ok: s1.hidden && !s2.hidden && s3.sel === a && s3.hidden, s1, s2, s3 };
+      const f3 = await readF();
+      await p.click('#cmFwd'); await p.waitForTimeout(300); const s4 = await read();
+      const f4 = await readF();
+      await p.click('#cmBack'); await p.waitForTimeout(300);
+      await pick(b2); const f5 = await readF();     // a fresh pick clears Forward
+      return { ok: s1.hidden && !s2.hidden && s3.sel === a && s3.hidden && f2 && !f3 && s4.sel === b2 && !s4.hidden && f4 && f5, s1, s2, s3, s4, f2, f3, f4, f5 };
     })();
-    console.log(`constellation Back button: hidden after one dot, shown after two, returns to the first: ${back.ok}`);
-    if (!back.ok) { console.error(`::error::The constellation Back button misbehaved: ${JSON.stringify(back)}`); process.exitCode = 1; }
+    console.log(`constellation Back and Forward buttons: Back returns to the first dot, Forward returns to the second, a new pick clears Forward: ${back.ok}`);
+    if (!back.ok) { console.error(`::error::The constellation Back/Forward buttons misbehaved: ${JSON.stringify(back)}`); process.exitCode = 1; }
     console.log(`constellation touch: finger 15px off a dot pulls=${got.pull}, errors: ${JSON.stringify(errs)}`);
     if (!got.pull || errs.length) { console.error('::error::A fingertip near a constellation dot did not grab it.'); process.exitCode = 1; }
     await ctx.close();
