@@ -319,7 +319,11 @@ wire a new pair on purpose, add it to both lists.
 **Linking to an outside page:** `[[link:https://…|link text]]` in `s`/`w`/`long`,
 same rules as the card token (stripped to plain text in search, Rabbit Holes and
 Patent Match). `https` only, hard-checked by `verify_data.js`. It does not check
-that the URL resolves; confirm that yourself before adding one.
+that the URL resolves; confirm that yourself before adding one. It renders as
+`a.card-ext` (new tab), never `a.card-xref`: the card-link click listener cancels
+`a.card-xref` clicks, so sharing the class made a plain click show the "entry has
+moved" note instead of opening the page (fixed 2026-12-21; `smoke_test.js` now
+clicks the Europe guide link on the easyLOOP card).
 
 **Changing an entry's `num` changes its deep link.** A `num:null` entry's `#p=`
 ref is a title slug; once it gets a number the ref becomes the number (and a
