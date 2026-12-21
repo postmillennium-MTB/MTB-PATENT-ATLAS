@@ -1,0 +1,1824 @@
+{
+ "number": "US10766563",
+ "title": "Rail suspension with integral shock and dampening mechanism",
+ "inventors": [
+  "Steven W. Hoogendoorn",
+  "Peter Zawistowski"
+ ],
+ "assignee_original": [
+  "YETI CYCLYING LLC",
+  "Yeti Cycling, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Cmh Plus Holdings Ltd.",
+  "Christopher Hudec",
+  "Darrell W Voss",
+  "Zhehan Wen",
+  "Joseph Hughes",
+  "Robert Ellis",
+  "Benjamin G Major",
+  "Edward H Leet",
+  "Charles G Stephenson",
+  "William S Harley",
+  "John Babis Jr",
+  "Haworth William Bartram",
+  "C L R Dunberg",
+  "George Edwin Rigby",
+  "Amasa T Ashton",
+  "Rigby George Edwin",
+  "Auto Wheel Coaster Company Inc",
+  "Nsu Werke Akt Ges",
+  "R Huret",
+  "J Huret",
+  "Fichtel & Sachs Ag",
+  "Bultaco Compania Espanola Espa",
+  "Macpike Kenneth A",
+  "Buell Erik F",
+  "Agence Nationale De Valorisation De La Recherche (Anvar)",
+  "Parlec, Inc.",
+  "Shimano Industrial Company Limited",
+  "Cortanze Andre",
+  "Shimano Industrial Company Limited",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Performance Industries, Inc.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Sercati S.A.R.L.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Performance Industries, Inc.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Huret Et Ses Fils",
+  "Honda Motor Co Ltd",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Performance Industries, Inc.",
+  "Performance Industries, Inc.",
+  "Shimano Industrial Company Limited",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Diafil International S.A.",
+  "Waugh David J",
+  "Shimano Industrial Company Limited",
+  "Suzuki Jidosha Kogyo Kabushiki Kaisha",
+  "Shimano Industrial Company Limited",
+  "Performance Industries, Inc.",
+  "Valentino Ribi",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Shuler Jerry N",
+  "Elf France",
+  "Prince Curtis L",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Mert Lawwill",
+  "Pitts Michael W",
+  "Shimano Industrial Company Limited",
+  "Silk Engineering (Derby) Limited",
+  "Campagnolo S.P.A.",
+  "Belil Creixelli Jose L",
+  "Hans Günter Helms",
+  "Alfons Van De Vel",
+  "Mert Lawwill",
+  "Schwinn Bicycle Company",
+  "Schwinn Bicycle Company",
+  "Gt Bicycles, Inc.",
+  "Gt Bicycles, Inc.",
+  "Prince Curtis L",
+  "Buell Motor Company, Inc.",
+  "Mert Lawwill",
+  "Gally, Otto, 82490 Farchant",
+  "Buell Motor Company, Inc.",
+  "Miyata Industry Co., Ltd.",
+  "Otto Gally",
+  "Pierre Blanchard",
+  "Kulhawik Joseph E",
+  "Byron P. Rifenburg",
+  "Bridgestone Cycle Co., Ltd.",
+  "Herchenröder, Michael, 64287 Darmstadt",
+  "Nobuo Ozaki",
+  "Gt Bicycles, Inc.",
+  "Williams; Richard L.",
+  "Smart; David G.",
+  "Lawwill; Mert",
+  "Buell Motor Company, Inc.",
+  "Gt Bicycles, Inc.",
+  "Rockshox, Inc.",
+  "Castellano; John P.",
+  "Hwang; Chiuon T.",
+  "Harald Kutzke",
+  "89908, Inc.",
+  "Outland Design Technologies, Inc.",
+  "Collins; Benjamin C.",
+  "Ozaki; Nobuo",
+  "Sram Corporation",
+  "Farris; Mark S.",
+  "Outland Design Techologies, Inc.",
+  "White; Douglas M.",
+  "Markus Storck",
+  "Kramer Massow Klaus",
+  "Beyond Beryllium Fabrications",
+  "Cannondale Corporation",
+  "Industrial Technology Research Institute",
+  "Klein Bicycle Corporation",
+  "Composites Liken Inc.",
+  "Composites Liken Inc.",
+  "Philippe Lesage",
+  "Ellsworth Anthony S",
+  "James B. Klassen",
+  "Schwinn Cycling & Fitness Inc.",
+  "Gt Bicycles, Inc.",
+  "Patterson; Richard A.",
+  "Schwinn Cycling & Fitness Inc.",
+  "Schwinn Cycling & Fitness Inc.",
+  "Sinclair; Christopher Jeffery",
+  "Adriano Rolle",
+  "Merida Industry Co., Ltd.",
+  "Promiles",
+  "Duhane Lam",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Carroll Ryan Michael",
+  "Christini Steven J.",
+  "Toptrail Limited",
+  "Giant Manufacturing Co., Ltd.",
+  "Chamberlain Jason L.",
+  "Fusion Bikes Gmbh",
+  "Greg M. Parigian",
+  "David Weagle",
+  "Specialized Bicycle Components, Inc.",
+  "Orbea S.Coop.Ltda.",
+  "Yung-Feng Hso",
+  "Shimano Inc.",
+  "Noel Buckley",
+  "Noel Buckley",
+  "Evans, David,",
+  "Wen-Pin Chang",
+  "Owen Chang",
+  "Owen Chang",
+  "Cycles Lapierre",
+  "Cycles Lapierre",
+  "Yeti Cycling, Llc",
+  "Christopher Alan Wickliffe",
+  "Felt Gmbh",
+  "Felt Racing, Llc",
+  "Santa Cruz Bicycles, Inc.",
+  "Giant Manufacturing Co., Ltd.",
+  "Neal Tate Saiki",
+  "Rocky Mountain Bicycles - A Division Of Procycle Group Inc.",
+  "Shimano Inc.",
+  "David Weagle",
+  "A-Pro Tech Co., Ltd.",
+  "Honda Motor Co., Ltd.",
+  "Santa Cruz Bicycles, Inc.",
+  "Frank Wadelton",
+  "Lu Daniel T F",
+  "Luis Arraiz",
+  "David Weagle",
+  "Ryan Michael Carroll",
+  "Specialized Bicycle Components, Inc.",
+  "Astro Engineering Co., Ltd.",
+  "Cyril Beaulieu",
+  "Merida Industry Co., Ltd.",
+  "Merida Industry Co., Ltd.",
+  "James Colegrove",
+  "Specialized Bicycle Components, Inc.",
+  "O'connor D Arcy",
+  "Specialized Bicycle Components, Inc.",
+  "Niner, Inc.",
+  "David Earle",
+  "Tanouye Ted K",
+  "Cycles Lapierre",
+  "Jurgen Falke",
+  "Stephen Huang",
+  "David Earle",
+  "Sophie Braun",
+  "Evil Bikes Llc",
+  "Trek Bicycle Corporation",
+  "Santa Cruz Bicycles, Inc.",
+  "Kona Usa, Inc.",
+  "Shimano Inc.",
+  "Chris Cocalis",
+  "O'connor D Arcy",
+  "Fox Factory, Inc.",
+  "Jochen Klieber",
+  "Giant Manufacturing Co. Ltd.",
+  "Currie Christopher S",
+  "Praxis Works LLC",
+  "Pascal Tribotte",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Shimano Inc.",
+  "Michael George Lewis",
+  "Mark Antony Higgon",
+  "Specialized Bicycle Components, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Niner, Inc.",
+  "Gibbs Technologies Ltd",
+  "Sotto, Llc",
+  "Peter Zawistowski",
+  "Mz Motor Co. Ltd.",
+  "Kang Alan H",
+  "Mark Antony Higgon",
+  "Emmanuel Antonot",
+  "Kinesis Industry Co., Ltd.",
+  "Cmh Plus Holdings Ltd.",
+  "Wick Werks, LLC",
+  "Specialized Bicycle Components, Inc.",
+  "Chang Hui Lin",
+  "Sotto Group LLC",
+  "Hudak Boris",
+  "Shimano Inc.",
+  "Edward Alsop",
+  "Aptera Motors, Inc.",
+  "Sotto Group LLC",
+  "Andy WUTHRICH",
+  "Yeti Cycling, Llc",
+  "Berthold Brian David",
+  "Dastrada Srl",
+  "Fox Factory, Inc.",
+  "Sotto Group LLC",
+  "A-Pro Tech Co., Ltd.",
+  "Bicycle Fabrications Llc",
+  "Iko Sportartikel",
+  "Befra Electronic, S.R.O",
+  "Winora-Staiger Gmbh",
+  "Sram, Llc",
+  "Hyundai Motor Company",
+  "Eurl Stephane Wagner Mecanique",
+  "Shimano Inc.",
+  "Cycles Lapierre",
+  "Shimano Inc.",
+  "Samuel Hu",
+  "Christopher Canfield",
+  "Wayne Lumpkin",
+  "Black Tsai",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Christopher Hudec",
+  "Warphen Serioza Claro",
+  "Industries Rad Inc.",
+  "Southall Timothy James",
+  "Darrell W. Voss",
+  "Goes Johannes Marie Quirinus",
+  "Paha Designs, Llc",
+  "Pisà Canyelles Roger",
+  "Specialized Bicycle Components, Inc.",
+  "Shimano Inc.",
+  "Canyon Bicycles Gmbh",
+  "Canyon Bicycles Gmbh",
+  "Campagnolo S.R.L.",
+  "Matthew ZUSY",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Yeti Cycling, Llc",
+  "Wick Werks, LLC",
+  "Yeti Cycling, Llc",
+  "Level One Engineering Llc",
+  "John Babis Jr",
+  "Joseph Hughes",
+  "Benjamin G Major",
+  "Robert Ellis",
+  "Edward H Leet",
+  "Charles G Stephenson",
+  "William S Harley",
+  "C L R Dunberg",
+  "Haworth William Bartram",
+  "George Edwin Rigby",
+  "Amasa T Ashton",
+  "Rigby George Edwin",
+  "Nsu Werke Akt Ges",
+  "Auto Wheel Coaster Company Inc",
+  "J Huret",
+  "R Huret",
+  "Fichtel & Sachs Ag",
+  "Bultaco Compania Espanola Espa",
+  "Agence Nationale De Valorisation De La Recherche (Anvar)",
+  "Macpike Kenneth A",
+  "Shimano Industrial Company Limited",
+  "Buell Erik F",
+  "Shimano Industrial Company Limited",
+  "Parlec, Inc.",
+  "Cortanze Andre",
+  "Shimano Industrial Company Limited",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Sercati S.A.R.L.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Performance Industries, Inc.",
+  "Performance Industries, Inc.",
+  "Performance Industries, Inc.",
+  "Performance Industries, Inc.",
+  "Honda Motor Co Ltd",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Performance Industries, Inc.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Diafil International S.A.",
+  "Huret Et Ses Fils",
+  "Valentino Ribi",
+  "Shimano Industrial Company Limited",
+  "Shimano Industrial Company Limited",
+  "Suzuki Jidosha Kogyo Kabushiki Kaisha",
+  "Shimano Industrial Company Limited",
+  "Waugh David J",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Prince Curtis L",
+  "Elf France",
+  "Shuler Jerry N",
+  "Silk Engineering (Derby) Limited",
+  "Belil Creixelli Jose L",
+  "Pitts Michael W",
+  "Mert Lawwill",
+  "Campagnolo S.P.A.",
+  "Alfons Van De Vel",
+  "Smart; David G.",
+  "Hans Günter Helms",
+  "Mert Lawwill",
+  "Otto Gally",
+  "Collins; Benjamin C.",
+  "Williams; Richard L.",
+  "Schwinn Bicycle Company",
+  "Schwinn Bicycle Company",
+  "Mert Lawwill",
+  "Lawwill; Mert",
+  "Bridgestone Cycle Co., Ltd.",
+  "89908, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Leitner; Horst",
+  "Buell Motor Company, Inc.",
+  "Gt Bicycles, Inc.",
+  "Buell Motor Company, Inc.",
+  "Buell Motor Company, Inc.",
+  "Miyata Industry Co., Ltd.",
+  "Prince Curtis L",
+  "Byron P. Rifenburg",
+  "Gt Bicycles, Inc.",
+  "Gt Bicycles, Inc.",
+  "Blanchard; Pierre",
+  "Pierre Blanchard",
+  "Nobuo Ozaki",
+  "Kulhawik Joseph E",
+  "Castellano; John P.",
+  "Gt Bicycles, Inc.",
+  "Gt Bicycles, Inc.",
+  "John P Castellano",
+  "Ozaki; Nobuo",
+  "Gally, Otto, 82490 Farchant",
+  "Farris; Mark S.",
+  "Rockshox, Inc.",
+  "Harald Kutzke",
+  "Herchenröder, Michael, 64287 Darmstadt",
+  "Hwang; Chiuon T.",
+  "Klassen James B.",
+  "Santa Cruz Bicycles, Inc.",
+  "James B. Klassen",
+  "Outland Design Techologies, Inc.",
+  "Outland Design Technologies, Inc.",
+  "Santa Cruz Bicycles, Inc.",
+  "OUTLAND SPORTS, Inc.",
+  "Sram Corporation",
+  "Beyond Beryllium Fabrications",
+  "Schwinn Cycling & Fitness Inc.",
+  "Schwinn Cycling & Fitness Inc.",
+  "Klein Bicycle Corporation",
+  "Markus Storck",
+  "White; Douglas M.",
+  "Klaus Kramer-Massow",
+  "Kramer Massow Klaus",
+  "Cannondale Corporation",
+  "Industrial Technology Research Institute",
+  "Composites Liken Inc.",
+  "Composites Liken Inc.",
+  "Mario Girard",
+  "Patterson; Richard A.",
+  "Philippe Lesage",
+  "Anthony S Ellsworth",
+  "Anthony S. Ellsworth",
+  "Ellsworth Anthony S",
+  "James B. Klassen",
+  "Gt Bicycles, Inc.",
+  "Schwinn Cycling & Fitness Inc.",
+  "Sinclair; Christopher Jeffery",
+  "Adriano Rolle",
+  "Shimano Inc.",
+  "Christopher Alan Wickliffe",
+  "Shimano Inc.",
+  "Greg M. Parigian",
+  "Fox Factory, Inc.",
+  "Merida Industry Co., Ltd.",
+  "Promiles",
+  "Promiles",
+  "Rocky Mountain Bicycles, A Division Of Procycle Group Inc.",
+  "Rocky Mountain Bicycles",
+  "Duhane Lam",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Ryan Michael Carroll",
+  "Carroll Ryan Michael",
+  "Ryan Michael Carroll",
+  "Christini Steven J.",
+  "Fusion Bikes Gmbh",
+  "Adrian Michael Griffiths",
+  "Toptrail Limited",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Chamberlain Jason L.",
+  "Specialized Bicycle Components, Inc.",
+  "Giant Manufacturing Co., Ltd.",
+  "Neal Tate Saiki",
+  "David Weagle",
+  "David Weagle",
+  "David Weagle",
+  "David Weagle",
+  "David Weagle",
+  "Dw-Link Incorporated",
+  "David Weagle",
+  "Orbea S.Coop.Ltda.",
+  "Yung-Feng Hso",
+  "Noel Buckley",
+  "Noel Buckley",
+  "Noel Buckley",
+  "Noel Buckley",
+  "Noel Buckley",
+  "Noel Buckley",
+  "Noel Buckley",
+  "Noel Buckley",
+  "Wen-Pin Chang",
+  "Evans, David,",
+  "Honda Motor Co., Ltd.",
+  "Giant Manufacturing Co., Ltd.",
+  "Giant Manufacturing Co., Ltd.",
+  "Owen Chang",
+  "Cycles Lapierre",
+  "Cycles Lapierre",
+  "Cycles Lapierre",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Felt Gmbh",
+  "Pascal Tribotte",
+  "O'connor D Arcy",
+  "Rocky Mountain Bicycles - A Division Of Procycle Group Inc.",
+  "Rocky Mountain Bicycles - A Division Of Procycle Group Inc.",
+  "Rocky Mountain Bicycles-A Division Of Procycle Group Inc.",
+  "David Weagle",
+  "Felt Racing, Llc",
+  "A-Pro Tech Co., Ltd.",
+  "Shimano Inc.",
+  "Owen Chang",
+  "Specialized Bicycle Components, Inc.",
+  "Santa Cruz Bicycles, Inc.",
+  "Santa Cruz Bicycles, Inc.",
+  "Santa Cruz Bicycles, Inc.",
+  "Santa Cruz Bicycles, Inc.",
+  "Santa Cruz Bicycles, Inc.",
+  "Santa Cruz Bicycles, Inc.",
+  "Santa Cruz Bicycles, Inc.",
+  "Santa Cruz Bicycles, Inc.",
+  "Santa Cruz Bicycles, Inc.",
+  "Santa Cruz Bicycles, Inc.",
+  "Frank Wadelton",
+  "Shimano, Inc.",
+  "Emmanuel Antonot",
+  "Astro Engineering Co., Ltd.",
+  "Split Pivot, Inc.",
+  "David Weagle",
+  "Split Pivot, Inc.",
+  "Luis Arraiz",
+  "Luis Arraiz",
+  "Lu Daniel T F",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Cyril Beaulieu",
+  "Decathlon",
+  "Sophie Braun",
+  "Merida Industry Co., Ltd.",
+  "Merida Industry Co., Ltd.",
+  "Merida Industry Co., Ltd.",
+  "James Colegrove",
+  "Trek Bicycle Corporation",
+  "Trek Bicycle Corporation",
+  "James Colegrove",
+  "Trek Bicycle Corporation",
+  "Trek Bicycle Corporation",
+  "Trek Bicycle Corp.",
+  "Giant Manufacturing Co. Ltd.",
+  "Shimano Inc.",
+  "O'connor D Arcy",
+  "Rocky Mountain Bicycles - A Division Of Procycle Group Inc.",
+  "Currie Christopher S",
+  "Specialized Bicycle Components, Inc.",
+  "Niner, Inc.",
+  "Niner, Inc.",
+  "Niner, Inc.",
+  "Niner, Inc.",
+  "Trek Bicycle Corporation",
+  "David Earle",
+  "A-Pro Tech Co., Ltd.",
+  "Cycles Lapierre",
+  "Cycles Lapierre",
+  "Kang Alan H",
+  "Tanouye Ted K",
+  "Tanouye Ted K",
+  "Sotto Group LLC",
+  "Jurgen Falke",
+  "Gibbs Technologies Ltd",
+  "Kona Usa, Inc.",
+  "David Earle",
+  "A-Pro Tech Co., Ltd",
+  "Evil Bikes Llc",
+  "David Weagle",
+  "Chris Cocalis",
+  "Chris Cocalis",
+  "Wick Werks, LLC",
+  "O'connor D Arcy",
+  "Specialized Bicycle Components, Inc.",
+  "Jochen Klieber",
+  "Jochen Klieber",
+  "Stephen Huang",
+  "Praxis Works LLC",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Sotto, Llc",
+  "Sotto Group, Llc",
+  "Eurl Stephane Wagner Mecanique",
+  "Michael George Lewis",
+  "Mark Antony Higgon",
+  "Sotto Group LLC",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Andy WUTHRICH",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Peter Zawistowski",
+  "Yeti Cycling, Llc",
+  "Mz Motor Co., Ltd.",
+  "Mz Motor Co. Ltd.",
+  "Mz Motor Co., Ltd.",
+  "Dastrada Srl",
+  "Mark Antony Higgon",
+  "Campagnolo S.R.L.",
+  "Sram, Llc",
+  "Paha Designs, Llc",
+  "Kinesis Industry Co., Ltd.",
+  "Christopher Hudec",
+  "Christopher Hudec",
+  "Christopher Hudec",
+  "Cmh Plus Holdings Ltd.",
+  "Christopher Hudec",
+  "Chang Hui Lin",
+  "Hudak Boris",
+  "Boris Hudák",
+  "Canyon Bicycles Gmbh",
+  "Edward Alsop",
+  "Trek Bicycle Corporation",
+  "Aptera Motors, Inc.",
+  "Yeti Cycling, Llc",
+  "Hyundai Motor Company",
+  "Berthold Brian David",
+  "Brian David Berthold",
+  "A-Pro Tech Co., Ltd.",
+  "Sotto Group LLC",
+  "Sotto Group LLC",
+  "Level One Engineering Llc",
+  "Level One Engineering Llc",
+  "Level One Engineering Llc",
+  "Bicycle Fabrications Llc",
+  "Bicycle Fabrications Llc",
+  "Iko Sportartikel",
+  "Christopher Canfield",
+  "Befra Electronic, S.R.O",
+  "Winora-Staiger Gmbh",
+  "Shimano Inc.",
+  "Matthew ZUSY",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "USUL Corporation",
+  "Darrell W. Voss",
+  "Wick Werks, LLC",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Cycles Lapierre",
+  "Samuel Hu",
+  "Samuel Hu",
+  "Specialized Bicycle Components, Inc.",
+  "Wayne Lumpkin",
+  "Wayne Lumpkin",
+  "Black Tsai",
+  "Warphen Serioza Claro",
+  "Industries Rad Inc.",
+  "Southall Timothy James",
+  "Goes Johannes Marie Quirinus",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Pisà Canyelles Roger",
+  "Cmh Plus Holdings Ltd.",
+  "Canyon Bicycles Gmbh",
+  "Level One Engineering Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc."
+ ],
+ "assignee_current": [
+  "YETI CYCLYING LLC",
+  "Yeti Cycling LLC"
+ ],
+ "application": "US14/157,339",
+ "priority_date": "2013-01-16",
+ "filing_date": "2014-01-16",
+ "publication_date": "2020-09-08",
+ "grant_date": "2020-09-08",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2034-01-16",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "Generally, examples described herein may take the form of a bicycle including a front frame, a rear frame operably associated with the front frame and configured for coupling to a rear wheel, and a suspension system operably associated with the front frame and the rear frame. The suspension system includes a first sliding body pivotally coupled to the rear frame and configured to travel in a first direction along a substantially linear travel path. The first sliding body also includes a dampening mechanism or a spring mechanism.",
+ "family": [
+  "US10766563B2",
+  "US20140197617A1"
+ ],
+ "cites": [
+  {
+   "pn": "US421748A",
+   "title": "Bicycle-fork"
+  },
+  {
+   "pn": "US519855A",
+   "title": "Clarence e"
+  },
+  {
+   "pn": "US591306A",
+   "title": "Bicycle-frame"
+  },
+  {
+   "pn": "US630232A",
+   "title": "Frame for bicycles, &c."
+  },
+  {
+   "pn": "US712784A",
+   "title": "Bicycle-frame."
+  },
+  {
+   "pn": "US724871A",
+   "title": "Spring-frame for bicycles."
+  },
+  {
+   "pn": "US944795A",
+   "title": "Frame for motor-cycles, bicycles, and the like."
+  },
+  {
+   "pn": "US1043269A",
+   "title": "Spring-frame for motor-cycles."
+  },
+  {
+   "pn": "US1068583A",
+   "title": "Frame for motor-cycles or like vehicles."
+  },
+  {
+   "pn": "US1168702A",
+   "title": "Shock-absorbing device for motor-cycles."
+  },
+  {
+   "pn": "GB191517336A",
+   "title": "Improvements in or relating to Milking Machines."
+  },
+  {
+   "pn": "US1220606A",
+   "title": "Spring-frame for motor-cycles."
+  },
+  {
+   "pn": "US1261440A",
+   "title": "Spring-frame for cycles and motor-cycles."
+  },
+  {
+   "pn": "US1283030A",
+   "title": "Spring-frame for motor-cycles."
+  },
+  {
+   "pn": "US1369356A",
+   "title": "Motorcycle"
+  },
+  {
+   "pn": "FR541520A",
+   "title": "Elastic suspension system for rear wheel of cycle or motorcycle"
+  },
+  {
+   "pn": "US2173520A",
+   "title": "Juvenile car"
+  },
+  {
+   "pn": "DE692011C",
+   "title": "Rear suspension for motorcycles"
+  },
+  {
+   "pn": "FR933079A",
+   "title": "Bicycle suspension"
+  },
+  {
+   "pn": "US3803933A",
+   "title": "Gear shift device particularly for bicycles"
+  },
+  {
+   "pn": "US3813955A",
+   "title": "Device for the accurate control of translatory movement and in particular of the translatory displacement of a bicycle chain from one chain wheel to the other"
+  },
+  {
+   "pn": "US3847028A",
+   "title": "Leaf spring biased derailleur arrangement"
+  },
+  {
+   "pn": "US3917313A",
+   "title": "Motorcycle suspension system"
+  },
+  {
+   "pn": "US3977697A",
+   "title": "Long travel rear wheel suspension system for motorcycle"
+  },
+  {
+   "pn": "US4058181A",
+   "title": "Motorcycle suspension systems"
+  },
+  {
+   "pn": "US4076271A",
+   "title": "Vehicle wheel suspension device"
+  },
+  {
+   "pn": "US4114918A",
+   "title": "Suspension system for wheel of a motor bike"
+  },
+  {
+   "pn": "US4241617A",
+   "title": "Derailleur for a bicycle"
+  },
+  {
+   "pn": "US4265329A",
+   "title": "Frameless motorcycle"
+  },
+  {
+   "pn": "US4279172A",
+   "title": "Derailleur for a bicycle"
+  },
+  {
+   "pn": "US4322088A",
+   "title": "Rear wheel suspension for a motorcycle"
+  },
+  {
+   "pn": "US4360214A",
+   "title": "Shock absorbing device for rear wheel of motorcycle"
+  },
+  {
+   "pn": "US4408674A",
+   "title": "Motorcycle drive wheel suspension system"
+  },
+  {
+   "pn": "US4410196A",
+   "title": "Suspension system for a motorvehicle wheel, particularly for a motorcycle wheel"
+  },
+  {
+   "pn": "US4415057A",
+   "title": "Rear wheel damper device for motorcycle"
+  },
+  {
+   "pn": "US4429760A",
+   "title": "Rear-wheel suspension device for a tricycle vehicle"
+  },
+  {
+   "pn": "US4433747A",
+   "title": "Motorcycle with improved rear suspension"
+  },
+  {
+   "pn": "US4463964A",
+   "title": "Rear suspension system for motor vehicles"
+  },
+  {
+   "pn": "US4463824A",
+   "title": "Drive wheel suspension system for motorcycle"
+  },
+  {
+   "pn": "US4485885A",
+   "title": "Rear suspension system for two-wheeled vehicles"
+  },
+  {
+   "pn": "US4500302A",
+   "title": "Derailler for a cycle having an orientable chain guiding device"
+  },
+  {
+   "pn": "US4506755A",
+   "title": "Rear suspension system for motorcycles"
+  },
+  {
+   "pn": "US4540193A",
+   "title": "Rear motorcycle fork"
+  },
+  {
+   "pn": "US4544044A",
+   "title": "Motorcycle drive wheel suspension system"
+  },
+  {
+   "pn": "US4558761A",
+   "title": "Motorcycle drive wheel suspension system"
+  },
+  {
+   "pn": "USRE32059E",
+   "title": "Rear derailleur and control wire guide"
+  },
+  {
+   "pn": "US4561519A",
+   "title": "Rear suspension for a motorcycle"
+  },
+  {
+   "pn": "US4574909A",
+   "title": "Suspension system for the rear wheel of a motorcycle"
+  },
+  {
+   "pn": "US4582343A",
+   "title": "Lightweight rear-wheel bicycle suspension"
+  },
+  {
+   "pn": "US4586913A",
+   "title": "Front derailleur for a bicycle"
+  },
+  {
+   "pn": "US4596302A",
+   "title": "Rear suspension mechanism for motorcycle"
+  },
+  {
+   "pn": "US4619633A",
+   "title": "Derailleur for a bicycle"
+  },
+  {
+   "pn": "US4621706A",
+   "title": "Motorcycle drive wheel suspension system"
+  },
+  {
+   "pn": "US4671525A",
+   "title": "Elastic suspension for the rear wheels of motor vehicles"
+  },
+  {
+   "pn": "US4673053A",
+   "title": "Frame-rear suspension assembly for a motorcycle and the like"
+  },
+  {
+   "pn": "US4679811A",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "US4702338A",
+   "title": "Suspension device for a vehicle wheel support arm and front-rear coupling system for said suspension"
+  },
+  {
+   "pn": "US4735277A",
+   "title": "Motorcycle drive wheel suspension system"
+  },
+  {
+   "pn": "US4744434A",
+   "title": "Wheel suspension system for motorcycles"
+  },
+  {
+   "pn": "US4789174A",
+   "title": "Suspension bicycle"
+  },
+  {
+   "pn": "US4789042A",
+   "title": "Constant tension device"
+  },
+  {
+   "pn": "USRE32924E",
+   "title": "Derailleur for a bicycle"
+  },
+  {
+   "pn": "US4830391A",
+   "title": "Motor cycle rising rate suspension"
+  },
+  {
+   "pn": "US4878884A",
+   "title": "Rear derailleur for bicycle gears"
+  },
+  {
+   "pn": "US4951791A",
+   "title": "Rear wheel suspension mechanism for motorcycles and the like vehicles"
+  },
+  {
+   "pn": "EP0422324A1",
+   "title": "Rear wheel suspension for one track vehicle especially for a motorcycle"
+  },
+  {
+   "pn": "US5011459A",
+   "title": "Wheel suspension for a wheel driven by an endless transmission"
+  },
+  {
+   "pn": "US5121937A",
+   "title": "Suspension bicycle"
+  },
+  {
+   "pn": "US5205572A",
+   "title": "Cycle rear suspension system"
+  },
+  {
+   "pn": "US5226674A",
+   "title": "Cycle rear suspension system"
+  },
+  {
+   "pn": "US5244224A",
+   "title": "Rocker arm rear suspension bicycle"
+  },
+  {
+   "pn": "US5259637A",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "US5282517A",
+   "title": "Drive wheel suspension system for a motorcycle"
+  },
+  {
+   "pn": "US5295702A",
+   "title": "Single sided cycle rear suspension system"
+  },
+  {
+   "pn": "US5299820A",
+   "title": "Bicycle front suspension"
+  },
+  {
+   "pn": "DE9405076U1",
+   "title": "Suspension bike"
+  },
+  {
+   "pn": "US5332246A",
+   "title": "Single sided cycle rear suspension system with vertical wheel mounting means"
+  },
+  {
+   "pn": "US5335929A",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US5354085A",
+   "title": "Sprung bicycle"
+  },
+  {
+   "pn": "WO1994022710A1",
+   "title": "Bicycle with a long stroke suspension"
+  },
+  {
+   "pn": "US5356165A",
+   "title": "Bicycle incorporating bifurcated frame"
+  },
+  {
+   "pn": "US5360078A",
+   "title": "Motorcycle torsion bar rear suspension"
+  },
+  {
+   "pn": "US5370411A",
+   "title": "Bicycle frame assembly"
+  },
+  {
+   "pn": "DE9416803U1",
+   "title": "Movable rear wheel suspension for bicycles with constant length of the power-transmitting chain section and support of the starting torque"
+  },
+  {
+   "pn": "JPH0725378A",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US5409249A",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "US5409248A",
+   "title": "Bicycle suspension"
+  },
+  {
+   "pn": "US5417445A",
+   "title": "Cycles"
+  },
+  {
+   "pn": "US5429380A",
+   "title": "Bicycle front suspension"
+  },
+  {
+   "pn": "US5435584A",
+   "title": "Cycle rear suspension with shock absorber built into frame lug"
+  },
+  {
+   "pn": "US5441292A",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "US5452910A",
+   "title": "Rear wheel suspension for a bicycle and bicycle equipped therewith"
+  },
+  {
+   "pn": "US5474318A",
+   "title": "Long-travel rear suspension system for bicycles"
+  },
+  {
+   "pn": "US5498013A",
+   "title": "Bicycle frame having shock absorbing device"
+  },
+  {
+   "pn": "DE4435482A1",
+   "title": "Rear wheel suspension for bicycle or motorcycle"
+  },
+  {
+   "pn": "US5509679A",
+   "title": "Rear suspension for bicycles"
+  },
+  {
+   "pn": "US5553881A",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "US5570896A",
+   "title": "Bicycle rear wheel suspension"
+  },
+  {
+   "pn": "US5597366A",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US5607367A",
+   "title": "Linear derailleur"
+  },
+  {
+   "pn": "US5611557A",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US5628524A",
+   "title": "Bicycle wheel travel path for selectively applying chainstay lengthening effect and apparatus for providing same"
+  },
+  {
+   "pn": "US5688200A",
+   "title": "Linear bicycle derailleur"
+  },
+  {
+   "pn": "WO1998003390A1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "WO1998018671A1",
+   "title": "Two wheeled vehicle, especially a bicycle"
+  },
+  {
+   "pn": "US5772228A",
+   "title": "Integrated rear suspension for a bicycle frame"
+  },
+  {
+   "pn": "US5791674A",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US5816966A",
+   "title": "Bicycle front deraileur with a smooth gear switching mechanism"
+  },
+  {
+   "pn": "US5826899A",
+   "title": "High performance suspension bicycle frameset"
+  },
+  {
+   "pn": "CA2293366A1",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "WO1998056645A1",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "FR2774966A1",
+   "title": "Rear suspension for mountain bike"
+  },
+  {
+   "pn": "WO1999044880A1",
+   "title": "Bicycle suspension apparatus and related method"
+  },
+  {
+   "pn": "EP0941917A2",
+   "title": "Bicycle"
+  },
+  {
+   "pn": "US5957473A",
+   "title": "Rear suspension bicycle"
+  },
+  {
+   "pn": "WO1999065760A1",
+   "title": "Bicycle with crank assembly suspension system"
+  },
+  {
+   "pn": "US6012999A",
+   "title": "Hydraulically-operated bicycle shifting system with positive pressure actuation"
+  },
+  {
+   "pn": "US6076845A",
+   "title": "Rear suspension for a bicycle having a flexible chain stay"
+  },
+  {
+   "pn": "US6102421A",
+   "title": "Rear suspension for a bicycle"
+  },
+  {
+   "pn": "US6131934A",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "EP1060979A2",
+   "title": "A bicycle frame with rear wheel suspension"
+  },
+  {
+   "pn": "US6439593B1",
+   "title": "Rear shock absorbing assembly for a bicycle"
+  },
+  {
+   "pn": "WO2003010042A1",
+   "title": "Two-wheeler with rear suspension"
+  },
+  {
+   "pn": "US20030038450A1",
+   "title": "Rear suspension system for two-wheeled vehicles, particularly bicycles"
+  },
+  {
+   "pn": "WO2003021129A1",
+   "title": "Inertia valve shock absorber"
+  },
+  {
+   "pn": "US6543799B2",
+   "title": "Bicycle suspension"
+  },
+  {
+   "pn": "US6629903B1",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US20040046355A1",
+   "title": "Rear bicycle suspension"
+  },
+  {
+   "pn": "US20040061305A1",
+   "title": "Rear wheel suspension system for a bicycle"
+  },
+  {
+   "pn": "WO2004045940A2",
+   "title": "Suspension systems"
+  },
+  {
+   "pn": "US6793230B1",
+   "title": "Shock absorbing frame assembly for a bicycle"
+  },
+  {
+   "pn": "US20040239071A1",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "US6845998B2",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US6871867B2",
+   "title": "Multi-linking, rear suspension system for two-wheeled motor vehicles"
+  },
+  {
+   "pn": "US20050067810A1",
+   "title": "Bicycle suspension systems"
+  },
+  {
+   "pn": "US20050067809A2",
+   "title": "Frame assembly for a bicycle"
+  },
+  {
+   "pn": "WO2005030565A1",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "US6877591B1",
+   "title": "Crank of a shock absorber for a bicycle"
+  },
+  {
+   "pn": "US6902504B2",
+   "title": "Cage plate adjusting mechanism for a bicycle rear derailleur"
+  },
+  {
+   "pn": "CA2980086A1",
+   "title": "Rear suspension system for bicycles"
+  },
+  {
+   "pn": "US20050184483A1",
+   "title": "Rear suspension system for bicycles"
+  },
+  {
+   "pn": "WO2005090149A1",
+   "title": "Cycle suspension assembly"
+  },
+  {
+   "pn": "US6955373B2",
+   "title": "Shock-absorbing frame for bicycle."
+  },
+  {
+   "pn": "US20050253357A1",
+   "title": "Bicycle with suspension"
+  },
+  {
+   "pn": "US20050285367A1",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "WO2006005687A1",
+   "title": "Rear suspension of a two-wheeled vehicle"
+  },
+  {
+   "pn": "US20060061059A1",
+   "title": "Rear suspension of a two-wheel vehicle or the like"
+  },
+  {
+   "pn": "WO2006032052A2",
+   "title": "Rear suspension system for a bicycle"
+  },
+  {
+   "pn": "US7025698B2",
+   "title": "Front derailleur with annular chain guide, bicycle and method of operation"
+  },
+  {
+   "pn": "WO2006061052A1",
+   "title": "Shock absorber system for a bicycle"
+  },
+  {
+   "pn": "US7066481B1",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "USRE39159E1",
+   "title": "Bicycle wheel travel path for selectively applying chainstay lengthening effect and apparatus for providing same"
+  },
+  {
+   "pn": "US20060181053A1",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US7100930B2",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "US20060197306A1",
+   "title": "Bicycle with rear suspension"
+  },
+  {
+   "pn": "US7104908B2",
+   "title": "Rear derailleur"
+  },
+  {
+   "pn": "US20060225942A1",
+   "title": "Vehicle suspension system for stable squat magnitude responses"
+  },
+  {
+   "pn": "US20060231360A1",
+   "title": "Pneumatic shock absorber with an ancillary air chamber"
+  },
+  {
+   "pn": "US7131511B2",
+   "title": "Motorcycle with a rear suspension having a pull shock track system"
+  },
+  {
+   "pn": "US20070108725A1",
+   "title": "Bicycle rear wheel suspension system with controlled variable shock rate"
+  },
+  {
+   "pn": "US20070194550A1",
+   "title": "Vehicle Wheel Suspension System"
+  },
+  {
+   "pn": "US20080054595A1",
+   "title": "Bicycle frame with a counter-rotating four bar linkage system"
+  },
+  {
+   "pn": "WO2008025950A1",
+   "title": "Bicycle suspension"
+  },
+  {
+   "pn": "US20080067772A1",
+   "title": "Vehicle suspension systems for seperated acceleration responses"
+  },
+  {
+   "pn": "US7350797B2",
+   "title": "Rear bicycle suspension"
+  },
+  {
+   "pn": "US7377535B2",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US7413208B2",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US20080217882A1",
+   "title": "Two-wheeled vehicle with rear suspension"
+  },
+  {
+   "pn": "US20080238031A1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US20080238030A1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US20080252040A1",
+   "title": "Bicycle rear wheel suspension system"
+  },
+  {
+   "pn": "WO2008130336A1",
+   "title": "Integrated bicycle shifting and suspension system"
+  },
+  {
+   "pn": "US20080303242A1",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "US20090001685A1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US20090026728A1",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "US20090072512A1",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "US20090250897A1",
+   "title": "Force channeling mountain bike rear suspension"
+  },
+  {
+   "pn": "WO2009121936A1",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US20090283986A1",
+   "title": "Rear fork"
+  },
+  {
+   "pn": "US7658394B1",
+   "title": "Rear suspension system for bicycles"
+  },
+  {
+   "pn": "US20100059965A1",
+   "title": "Bicycle suspension system employing highly predictable pedalling characteristics"
+  },
+  {
+   "pn": "US7677347B2",
+   "title": "Adjustable shock"
+  },
+  {
+   "pn": "WO2010033174A1",
+   "title": "Improved bicycle suspension systems"
+  },
+  {
+   "pn": "US7703785B2",
+   "title": "Bicycle derailleur system"
+  },
+  {
+   "pn": "US20100102531A1",
+   "title": "Bicycle rear suspension system with controlled variable shock rate"
+  },
+  {
+   "pn": "US7712757B2",
+   "title": "Suspension for mountain bicycles"
+  },
+  {
+   "pn": "US7722488B2",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US20100127473A1",
+   "title": "Suspension bicycle derailleur link"
+  },
+  {
+   "pn": "US20100156066A1",
+   "title": "Mountain bicycle having improved frame geometry"
+  },
+  {
+   "pn": "US7766135B2",
+   "title": "Front bicycle suspension assembly with inertia valve"
+  },
+  {
+   "pn": "WO2010103057A1",
+   "title": "Frame element for guiding a line for a sprung two-wheeled vehicle frame"
+  },
+  {
+   "pn": "US7806422B2",
+   "title": "Bicycle with a common pivot shock absorber"
+  },
+  {
+   "pn": "US7815207B2",
+   "title": "Rear wheel suspension system for a two-wheeled vehicle"
+  },
+  {
+   "pn": "WO2010121267A1",
+   "title": "Improved bicycle rear suspension system"
+  },
+  {
+   "pn": "US7837214B2",
+   "title": "Rear fork for bicycle"
+  },
+  {
+   "pn": "US20100327556A1",
+   "title": "Bicycle assembly with rear shock"
+  },
+  {
+   "pn": "US20100327554A1",
+   "title": "Bicycle assembly with gusset"
+  },
+  {
+   "pn": "US20100327553A1",
+   "title": "Bicycle shock with extension arms"
+  },
+  {
+   "pn": "US7891688B2",
+   "title": "Bicycle frame with articulating linkage mounting arrangement"
+  },
+  {
+   "pn": "US7914407B2",
+   "title": "Bicycle front derailleur assembly"
+  },
+  {
+   "pn": "US20110175310A1",
+   "title": "In-line off-road skateboard"
+  },
+  {
+   "pn": "US20110187078A1",
+   "title": "Rear suspension unit for after market use in folding bikes"
+  },
+  {
+   "pn": "US8006993B1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US8007383B2",
+   "title": "Low profile rear derailleur"
+  },
+  {
+   "pn": "US8012052B2",
+   "title": "Low profile rear derailleur with cable guide"
+  },
+  {
+   "pn": "US20110233892A1",
+   "title": "Bicycle Rear Suspension"
+  },
+  {
+   "pn": "US20110275256A1",
+   "title": "Improvements in or relating to amphibians"
+  },
+  {
+   "pn": "US8066297B2",
+   "title": "Bicycle rear suspension linkage"
+  },
+  {
+   "pn": "WO2012024697A1",
+   "title": "Link suspension system"
+  },
+  {
+   "pn": "WO2012027900A1",
+   "title": "Rear wheel suspension for a vehicle, in particular a bicycle"
+  },
+  {
+   "pn": "US8136829B1",
+   "title": "Force channelling centralization mountain bike and frame"
+  },
+  {
+   "pn": "WO2012063098A1",
+   "title": "Rear suspension unit for after market use in folding bikes"
+  },
+  {
+   "pn": "US20120223504A1",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "US20120228850A1",
+   "title": "Rear suspension system for bicycles"
+  },
+  {
+   "pn": "WO2012122634A1",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US8303443B2",
+   "title": "Six link front derailleur"
+  },
+  {
+   "pn": "US20120299268A1",
+   "title": "Bicycle shock with extension arms"
+  },
+  {
+   "pn": "EP2540609A1",
+   "title": "Rear derailleur for bicycle"
+  },
+  {
+   "pn": "US8382136B2",
+   "title": "Bicycle rear suspension system linkage"
+  },
+  {
+   "pn": "WO2013028138A2",
+   "title": "The bicycle, modifiable for uphill, downhill and/or trail conditions"
+  },
+  {
+   "pn": "US8419573B2",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US20130093160A1",
+   "title": "Adjustable Geometry Bicycle Rear Wheel Suspension System"
+  },
+  {
+   "pn": "US20130096781A1",
+   "title": "Vehicular wheel cover"
+  },
+  {
+   "pn": "US8430415B2",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "US8434776B2",
+   "title": "Bicycle frame with rear suspension system"
+  },
+  {
+   "pn": "WO2013078436A1",
+   "title": "Reciprocating rail movement suspension system"
+  },
+  {
+   "pn": "WO2013119616A1",
+   "title": "Suspension for mountain bicycles"
+  },
+  {
+   "pn": "US20130214503A1",
+   "title": "Devices To Let A Tilting Vehicle Lean When Driving And To Keep It Standing When Stopped"
+  },
+  {
+   "pn": "US20130249181A1",
+   "title": "Bicycle fork having lock-out, blow-off, and adjustable blow-off threshold"
+  },
+  {
+   "pn": "US20130249188A1",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "US8585070B2",
+   "title": "Shock-absorbing bicycle frame having two flexible members"
+  },
+  {
+   "pn": "WO2013192622A1",
+   "title": "Bicycle rear suspension with a two axis wheel path"
+  },
+  {
+   "pn": "WO2014009019A1",
+   "title": "Bicycle frame with pivotally mounted rear section"
+  },
+  {
+   "pn": "WO2014029759A1",
+   "title": "Electronically controlled suspension system, method for controlling a suspension system and computer program"
+  },
+  {
+   "pn": "US20140060950A1",
+   "title": "Bicycle, in particular mountain bike, with an electrical drive"
+  },
+  {
+   "pn": "US8678962B2",
+   "title": "Bicycle derailleur and method"
+  },
+  {
+   "pn": "US8727057B2",
+   "title": "Rear suspension for three-wheeled car"
+  },
+  {
+   "pn": "US8833785B2",
+   "title": "Clamping system for a vehicle fork with a suspension system"
+  },
+  {
+   "pn": "US20140318306A1",
+   "title": "Bicycle component control apparatus"
+  },
+  {
+   "pn": "WO2014202890A1",
+   "title": "Suspension system for a bicycle"
+  },
+  {
+   "pn": "US8932162B2",
+   "title": "Bicycle front derailleur"
+  },
+  {
+   "pn": "US20150054250A1",
+   "title": "One-piece connector for a shock-absorbing frame of a bicycle"
+  },
+  {
+   "pn": "US9061729B2",
+   "title": "Suspension system for wheeled vehicles"
+  },
+  {
+   "pn": "US20150175238A1",
+   "title": "Bicycle Frame Rear suspension with Flexing Frame Segment"
+  },
+  {
+   "pn": "US20150183487A1",
+   "title": "Control Device for the Rear Shock Absorber of a Bicycle"
+  },
+  {
+   "pn": "US9102379B2",
+   "title": "Actuator device for a bicycle gearshift and nut for such a device"
+  },
+  {
+   "pn": "US9127766B2",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US20150251724A1",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US9145185B1",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "US20150360743A1",
+   "title": "Mountain bicycle with rear suspension having neutral braking trajectory"
+  },
+  {
+   "pn": "WO2015196242A1",
+   "title": "A bicycle rear wheel suspension system"
+  },
+  {
+   "pn": "US9242693B2",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "WO2016036237A1",
+   "title": "Bicycle"
+  },
+  {
+   "pn": "US9327792B2",
+   "title": "Gear transmission and derailleur system"
+  },
+  {
+   "pn": "WO2016097433A1",
+   "title": "A suspension system for vehicles with at least two wheels"
+  },
+  {
+   "pn": "US9376156B2",
+   "title": "Bicycle frame with assymetric seat support"
+  },
+  {
+   "pn": "US9457871B2",
+   "title": "Bicycle front derailleur"
+  },
+  {
+   "pn": "US9469369B2",
+   "title": "Vehicle frame"
+  },
+  {
+   "pn": "US20160311493A1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US9505462B2",
+   "title": "Bicycle gearshift with improved precision control"
+  },
+  {
+   "pn": "US9598131B2",
+   "title": "Articulated two-wheeled vehicles"
+  },
+  {
+   "pn": "US9637199B2",
+   "title": "Bicycle gearshift with improved precision control"
+  },
+  {
+   "pn": "US9676446B2",
+   "title": "Bicycle derailleur gear, particularly a front derailleur gear, with improved reliability"
+  },
+  {
+   "pn": "US9758217B2",
+   "title": "Derailleur of a bicycle gearshift and method for electronically controlling a bicycle gearshift"
+  },
+  {
+   "pn": "US9821879B2",
+   "title": "Reciprocating rail movement suspension system"
+  },
+  {
+   "pn": "US9919765B2",
+   "title": "Single pivot front derailleur"
+  },
+  {
+   "pn": "US20180265165A1",
+   "title": "Vehicle Suspension Linkage"
+  },
+  {
+   "pn": "US20180297661A1",
+   "title": "Bicycle rear suspension system"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20230219650A1",
+   "title": "Vehicle suspension linkage"
+  },
+  {
+   "pn": "US20240158032A1",
+   "title": "Bicycle with compliant seat post interface"
+  },
+  {
+   "pn": "US20240227969A1",
+   "title": "Bicycle frame with vibration isolation"
+  },
+  {
+   "pn": "US12565274B2",
+   "title": "Bicycle seat with vibration isolation"
+  },
+  {
+   "pn": "US12715531B2",
+   "title": "Bicycle saddle with spring-based vibration isolation"
+  }
+ ],
+ "events": [
+  {
+   "date": "2014-01-16",
+   "type": "filed",
+   "title": "Application filed by YETI CYCLYING LLC"
+  },
+  {
+   "date": "2014-01-16",
+   "type": "priority",
+   "title": "Priority to US14/157,339"
+  },
+  {
+   "date": "2014-05-09",
+   "type": "reassignment",
+   "title": "Assigned to YETI CYCLYING, LLC"
+  },
+  {
+   "date": "2014-07-17",
+   "type": "publication",
+   "title": "Publication of US20140197617A1"
+  },
+  {
+   "date": "2020-09-08",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2020-09-08",
+   "type": "publication",
+   "title": "Publication of US10766563B2"
+  },
+  {
+   "date": "2020-09-18",
+   "type": "reassignment",
+   "title": "Assigned to YETI CYCLING, LLC"
+  },
+  {
+   "date": "2024-01-30",
+   "type": "reassignment",
+   "title": "Assigned to BOKF, NA DBA BOK FINANCIAL"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2034-01-16",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}
