@@ -843,7 +843,7 @@ main{max-width:880px;margin:0 auto;padding:var(--sp-4) var(--sp-4) var(--sp-8);
 /* Card reading text: 16px (15px on phones) at ~68 characters a line. */
 .cbody p{font-size:var(--fs-base);line-height:var(--lh-read);margin-top:var(--sp-2);max-width:68ch}
 .cbody .why{font-size:var(--fs-base);color:var(--ink-soft);font-style:italic}
-.card-xref{color:var(--primary);font-weight:600;text-decoration:underline;text-underline-offset:2px}
+.card-xref,.card-ext{color:var(--primary);font-weight:600;text-decoration:underline;text-underline-offset:2px}
 .pull-quote{display:block;margin:var(--sp-2) 0;font-size:var(--fs-lg);line-height:var(--lh-ui);font-style:italic;color:var(--ink)}
 .pull-quote .attr{display:block;margin-top:var(--sp-1);font-size:var(--fs-sm);font-style:normal;color:var(--ink-soft)}
 .patent-fig{margin-top:var(--sp-3);border:1px solid var(--card-border);border-radius:var(--radius);overflow:hidden;background:#fff}
@@ -5944,14 +5944,19 @@ const REF_ALIASES = {
 const CARD_LINK_RE = /\[\[card:([^|\]]+)\|([^\]]+)\]\]/g;
 /* Same prose markup for an outside page: [[link:https://…|link text]] opens in a
    new tab. https only, enforced by tools/verify_data.js, so a typo can't ship a
-   javascript: or relative URL. */
+   javascript: or relative URL. It gets its own class, a.card-ext, and never
+   a.card-xref: the delegated click listener below cancels every a.card-xref
+   click and jumps to its data-xref card. When outside links shared that class
+   (until 2026-12-21), a plain click on one jumped to an undefined card and
+   showed the "entry has moved" note instead of opening the page; only
+   right-click > open in new tab worked. Both classes share one CSS rule. */
 const EXT_LINK_RE = /\[\[link:(https:\/\/[^|\]]+)\|([^\]]+)\]\]/g;
 function cardLinks(str){
   return str==null ? str : str
     .replace(CARD_LINK_RE,(_,ref,label)=>
       `<a class="card-xref" href="#p=${encodeURIComponent(ref)}" data-xref="${ref}">${label}</a>`)
     .replace(EXT_LINK_RE,(_,url,label)=>
-      `<a class="card-xref" href="${url}" target="_blank" rel="noopener">${label}</a>`);
+      `<a class="card-ext" href="${url}" target="_blank" rel="noopener">${label}</a>`);
 }
 function stripCardLinks(str){
   return str==null ? str : str.replace(CARD_LINK_RE,"$2").replace(EXT_LINK_RE,"$2");
@@ -9560,9 +9565,11 @@ $("#linkNoticeClose").onclick=()=>{ $("#linkNotice").hidden=true; };
 /* In-page handler for cardLinks() anchors: open the target card the same way a
    Rabbit Hole or Patent Fights chip does, instead of following the href (which
    would only change the iframe's hash and not reliably open the card). The href
-   stays as a fallback for open-in-new-tab / copy-link. */
+   stays as a fallback for open-in-new-tab / copy-link. Only anchors that carry
+   data-xref are card links; anything else (an outside a.card-ext link) is left
+   to the browser. */
 document.addEventListener("click",e=>{
-  const a=e.target.closest&&e.target.closest("a.card-xref");
+  const a=e.target.closest&&e.target.closest("a.card-xref[data-xref]");
   if(!a) return;
   e.preventDefault();
   jumpToCard(a.dataset.xref);
