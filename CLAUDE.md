@@ -63,7 +63,10 @@ For his usual "batches of 7" request, see *Batches of 7* below instead.
 
 0. `git fetch origin main` and start from it. Run `node tools/verify_data.js`
    and read its **unreferenced drawings** list: Jon uploads sheets to
-   `pictures3/` through the web UI without saying so.
+   `pictures3/` through the web UI without saying so. `pictures3/` was at 580
+   files on 2026-12-22 (`ls pictures3 | wc -l`); at about 600 start `pictures4/`
+   and update README "Where drawings live" and the `pictures2/` row in
+   `docs/reference.md`.
 1. **Duplicates:** `node tools/entry.js find <number> <brand>`. A `num: null`
    placeholder for the same invention gets filled, not duplicated.
    **Families:** from one number, look up the whole family (`details.md`
@@ -104,9 +107,10 @@ For his usual "batches of 7" request, see *Batches of 7* below instead.
    also opens follow-up PRs: thumbnails (`thumbs.yml`), card link pages
    (`card-pages.yml`) and the citation map (`citation-map.yml`). Nothing to
    rebuild by hand. These need the repo setting Settings > Actions > General >
-   "Allow GitHub Actions to create and approve pull requests"; if it is off,
-   each run fails at its last step (seen 2026-12-11) and the work piles up
-   on its `*/auto` branch with no PR.
+   "Allow GitHub Actions to create and approve pull requests". It is on (the
+   `card-pages/auto` and `citation-map/auto` PRs open and merge
+   as of 2026-12-21). If it is ever off, each run fails at its last step (seen
+   2026-12-11) and the work piles up on its `*/auto` branch with no PR.
 
 ## Batches of 7 (Jon's standing batch request, since 2026-12-11)
 
@@ -174,6 +178,13 @@ a tagged card's search text; nothing else on the page reads it. Carriers that ho
 bikes on a vehicle (car, roof and hitch racks) don't get it. `verify_data.js` checks it
 is `true`. List them with `grep -c '"bikepacking":true' index.html`.
 
+**Not-a-bike cards** (the "Not a bike" Rabbit Hole) are not in `D`: they live
+in the separate `NB` array right after it, with drawings in
+`pictures-not-a-bike/`, and `entry.js add` does not write them (add one line by
+hand). They stay out of counts, search, Match, the Constellation and What's
+new; `why` is Jon's own note, never write it. Rules: "Non-bike Rabbit Hole" in
+`docs/reference.md`.
+
 Number formats, the two no-patent cases, `searchUrl`, `long`, card links and
 `REF_ALIASES`: `docs/card-checklist.md`, with the full rules under
 "The data model" in `docs/reference.md`.
@@ -203,6 +214,8 @@ egress is open.
 ```bash
 node tools/verify_data.js   # parse, schema, registries, links, wording, counts (CI runs it)
 node tools/smoke_test.js    # real browser: search, rabbit holes, views, tabs (CI runs it)
+                            # on a PR it clicks a sample of 20 brand/inventor chips; main,
+                            # nightly and SMOKE_FULL=1 click all of them
 node tools/quality_check.js # speed, missing files, console errors, accessibility (CI runs it; report in the job summary)
 node tools/sync_counts.js   # counts; runs on main after merge, not in PRs
 ```
