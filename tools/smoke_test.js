@@ -148,6 +148,19 @@ const MIN_EXPECTED_CARDS = 1; // any of these terms returning 0 is itself suspic
     }
   }
 
+  /* A country in the search box finds the cards made or based there. The easyLOOP card says Austria in both languages and its brand is
+     registered in BRAND_HQ, so "Austria" (and the French "Autriche") must list it (Jon, 2026-12-22). */
+  for (const [q, want] of [['Austria', '12715482'], ['Autriche', '12715482'], ['California', '12391334']]) {
+    errors.length = 0;
+    await page.fill('#searchInput', '');
+    await page.fill('#searchInput', q);
+    await page.waitForTimeout(400);
+    const hit = await page.evaluate(w => shownRefs.includes(w), want);
+    console.log(`country search "${q}" lists card ${want}: ${hit}, errors: ${JSON.stringify(errors)}`);
+    if (!hit || errors.length) { failed = true; console.error(`::error::search "${q}" did not list card ${want}.`); }
+  }
+  await page.fill('#searchInput', '');
+
   /* Patent numbers pasted in the shapes Google Patents, the USPTO and PDF
      front pages print must find their card first: publication numbers that
      only appear in prose and drawing names, kind codes, commas, slashes,
