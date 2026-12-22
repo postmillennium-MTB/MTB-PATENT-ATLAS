@@ -6,7 +6,7 @@
      node tools/entry.js find <text>...      duplicate check: matches num, nums, title, assignee, who
      node tools/entry.js show <ref>          one card as readable JSON (ref = number, num-N, or line:<n>)
      node tools/entry.js near <ref> [n]      the cards just before/after it (one line each), to pick placement
-     node tools/entry.js pics <num>...       drawings in pictures/ and pictures2/ for these numbers (and whether a thumbnail exists)
+     node tools/entry.js pics <num>...       drawings in pictures/, pictures2/, pictures3/ and pictures4/ for these numbers (and whether a thumbnail exists)
      node tools/entry.js template            a blank card to fill in
      node tools/entry.js add <file.json> --after <ref>
                                              insert the card(s) in the file (one object or an array) after <ref>
@@ -92,7 +92,7 @@ function checkOrDie(cards, allowDupNum) {
   if (bad) console.error('(warnings only; written anyway)');
 }
 const NEXT = `next: node tools/sync_counts.js && node tools/verify_data.js
-      new drawings: python3 tools/make_thumbs.py pictures3/<file>
+      new drawings: python3 tools/make_thumbs.py pictures4/<file>
       before the PR: node tools/smoke_test.js; add an updates/ note (CHANGELOG.md bullet and WHATS_NEW line) (required when cards are added)`;
 
 const TEMPLATE = {
@@ -105,7 +105,7 @@ const TEMPLATE = {
   s: { en: 'What it covers, filing/grant history, the mechanism.', fr: '…' },
   w: { en: 'Why it matters.', fr: '…' },
   imgs: [{
-    src: 'pictures3/US1234567B2.png',
+    src: 'pictures4/US1234567B2.png',
     alt: { en: 'Fig. 1 of US 1,234,567: what the drawing shows, with its reference numerals', fr: 'Fig. 1 de l\'US 1 234 567 : …' },
     caption: { en: 'Fig. 1 (US 1,234,567) — short label', fr: 'Fig. 1 (US 1 234 567) — légende courte' },
   }],
@@ -131,7 +131,7 @@ switch (cmd) {
   }
   case 'pics': {
     const files = [];   // "pictures/<name>" or "pictures2/<name>"
-    ['pictures', 'pictures2', 'pictures3', 'pictures-not-a-bike'].forEach(dn => { try { fs.readdirSync(path.join(ROOT, dn)).forEach(f => files.push(dn + '/' + f)); } catch (e) {} });
+    ['pictures', 'pictures2', 'pictures3', 'pictures4', 'pictures-not-a-bike'].forEach(dn => { try { fs.readdirSync(path.join(ROOT, dn)).forEach(f => files.push(dn + '/' + f)); } catch (e) {} });
     args.forEach(num => {
       const key = norm(num.replace(/^US/i, ''));
       /* A family card answers for all its numbers: drawings Jon uploads under

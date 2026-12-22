@@ -219,12 +219,12 @@ Canfield (Lance & Chris) · Dave Weagle · Horst Leitner · Joe Breeze · Josh A
 
 ## Where drawings live
 
-Patent drawings are in **`pictures/`**, **`pictures2/`** and **`pictures3/`**. GitHub's web view truncates a folder with more than 1,000 entries and stops accepting uploads to it, so on 2026-11-30 the drawings were split. `pictures/` holds the first 522 files (up to `US5550599A.png`) and is closed; `pictures2/` filled up after that and is closed too. On 2026-12-19 the last 131 files of `pictures2/` (from `US9404552B2.png` on) moved to `pictures3/`, bringing `pictures2/` back under 600.
+Patent drawings are in **`pictures/`**, **`pictures2/`**, **`pictures3/`** and **`pictures4/`**. GitHub's web view truncates a folder with more than 1,000 entries and stops accepting uploads to it, so on 2026-11-30 the drawings were split. `pictures/` holds the first 522 files (up to `US5550599A.png`) and is closed; `pictures2/` filled up after that and is closed too. On 2026-12-19 the last 131 files of `pictures2/` (from `US9404552B2.png` on) moved to `pictures3/`, bringing `pictures2/` back under 600. `pictures3/` reached 581 files on 2026-12-22, so new drawings go to `pictures4/` from that day.
 
-- **New bike drawings go in `pictures3/`.** A card's image path names the folder its file is in (`pictures3/US1234567A.png`).
+- **New bike drawings go in `pictures4/`.** A card's image path names the folder its file is in (`pictures4/US1234567A.png`).
 - A drawing uploaded to `pictures/` by mistake still works, but a check on every upload (**Drawings folder check** in the Actions tab) shows a warning so it can be moved.
 - Thumbnails stay together in `pictures/thumbs/`, named after the drawing, so a file name must be unique across all the drawing folders.
-- Each folder should stay under about 600 files; `node tools/verify_data.js` notes it when one gets close. Start `pictures4/` when `pictures3/` nears 600. Non-bike drawings live in `pictures-not-a-bike/`.
+- Each folder should stay under about 600 files; `node tools/verify_data.js` notes it when one gets close. Start `pictures5/` when `pictures4/` nears 600. Non-bike drawings live in `pictures-not-a-bike/`.
 
 ---
 
