@@ -1,0 +1,289 @@
+{
+ "number": "US9108485",
+ "title": "Adjustable blow-off suspension",
+ "inventors": [
+  "Andrew Laird",
+  "Robert C. Fox"
+ ],
+ "assignee_original": [
+  "Fox Factory Inc",
+  "Fox Factory, Inc.",
+  "PAL Suspension LLC",
+  "PAL Suspension LLC",
+  "Fox Factory, Inc.",
+  "Eko Sport, Inc.",
+  "江苏大学",
+  "Tenneco Automotive Operating Company Inc.",
+  "Fox Factory, Inc.",
+  "Tenneco Automotive Operating Company Inc.",
+  "Sram, Llc",
+  "GM Global Technology Operations LLC",
+  "Charles Curnutt",
+  "Fox Factory, Inc.",
+  "Donerre Amortisseur",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Progressive Suspension Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Robert C",
+  "Fox Factory, Inc.",
+  "Mcandrews Michael",
+  "Fox Factory, Inc.",
+  "Thompson Prod Inc",
+  "Berthold; Brian D.",
+  "Dt Swiss Ag",
+  "Realisation Dev Concept",
+  "Fox Factory, Inc.",
+  "Delphi Technologies, Inc.",
+  "Fox Factory, Inc.",
+  "Charles Curnutt",
+  "Donerre Amortisseur",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Progressive Suspension Inc.",
+  "Turner Technology Group",
+  "Fox Robert C",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Mcandrews Michael",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "PAL Suspension LLC",
+  "PAL Suspension LLC"
+ ],
+ "assignee_current": [
+  "Fox Factory Inc"
+ ],
+ "application": "US12/684,921",
+ "priority_date": "2009-01-09",
+ "filing_date": "2010-01-09",
+ "publication_date": "2015-08-18",
+ "grant_date": "2015-08-18",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2031-08-05",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "Altering the damping rate of a vehicle suspension damper. A pressure of a damping fluid is exerted against a second valve mechanism connected to the vehicle suspension damper. The pressure of the damping fluid is increased beyond a threshold of the second valve mechanism that is adjustable by an adjustment member. The adjustment member is exposed through a high pressure side of the vehicle suspension damper. The second valve mechanism is then opened.",
+ "family": [
+  "US10195919B2",
+  "US11065932B2",
+  "US11679641B2",
+  "US20100181709A1",
+  "US20150321533A1",
+  "US20170087953A1",
+  "US20190152285A1",
+  "US20210339597A1",
+  "US9108485B2",
+  "US9517675B2"
+ ],
+ "cites": [
+  {
+   "pn": "US5190126A",
+   "title": "Shock absorber with air cavity controlled orifices"
+  },
+  {
+   "pn": "US6135434A",
+   "title": "Shock absorber with positive and negative gas spring chambers"
+  },
+  {
+   "pn": "US6286641B1",
+   "title": "Oil brake"
+  },
+  {
+   "pn": "US6296092B1",
+   "title": "Position-sensitive shock absorber"
+  },
+  {
+   "pn": "US6360857B1",
+   "title": "Damping adjuster for shock absorber"
+  },
+  {
+   "pn": "US6581948B2",
+   "title": "Inertia valve shock absorber"
+  },
+  {
+   "pn": "US6604751B2",
+   "title": "Inertia valve shock absorber"
+  },
+  {
+   "pn": "US6978872B2",
+   "title": "Hydraulic dampers with pressure regulated control valve"
+  },
+  {
+   "pn": "US20060065496A1",
+   "title": "Inertia valve shock absorber"
+  },
+  {
+   "pn": "US7128192B2",
+   "title": "Inertia valve shock absorber"
+  },
+  {
+   "pn": "US20060289258A1",
+   "title": "Damper with pressure-sensitive compression damping"
+  },
+  {
+   "pn": "US7163222B2",
+   "title": "Bicycle fork having lock-out, blow-off, and adjustable blow-off threshold"
+  },
+  {
+   "pn": "US20090000889A1",
+   "title": "Bicycle damper"
+  },
+  {
+   "pn": "US7699146B1",
+   "title": "Suspension damper having inertia valve and user adjustable pressure-relief"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US10195919B2",
+   "title": "Adjustable blow-off suspension"
+  },
+  {
+   "pn": "US10214071B1",
+   "title": "Vehicle suspension system with multi-stage hydraulic cylinder assemblies and external spring packs"
+  },
+  {
+   "pn": "US10737545B1",
+   "title": "Vehicle suspension system with multi-stage hydraulic cylinder assemblies and external spring packs"
+  }
+ ],
+ "events": [
+  {
+   "date": "2010-01-09",
+   "type": "priority",
+   "title": "Priority to US12/684,921"
+  },
+  {
+   "date": "2010-01-09",
+   "type": "filed",
+   "title": "Application filed by Fox Factory Inc"
+  },
+  {
+   "date": "2010-03-26",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INCORPORATED"
+  },
+  {
+   "date": "2010-07-22",
+   "type": "publication",
+   "title": "Publication of US20100181709A1"
+  },
+  {
+   "date": "2011-10-26",
+   "type": "reassignment",
+   "title": "Assigned to COMPASS GROUP DIVERSIFIED HOLDINGS LLC"
+  },
+  {
+   "date": "2013-08-14",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INC."
+  },
+  {
+   "date": "2013-08-15",
+   "type": "reassignment",
+   "title": "Assigned to SUNTRUST BANK, AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2013-08-22",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INC."
+  },
+  {
+   "date": "2015-07-21",
+   "type": "priority",
+   "title": "Priority to US14/804,512"
+  },
+  {
+   "date": "2015-08-18",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2015-08-18",
+   "type": "publication",
+   "title": "Publication of US9108485B2"
+  },
+  {
+   "date": "2016-12-09",
+   "type": "priority",
+   "title": "Priority to US15/374,932"
+  },
+  {
+   "date": "2019-01-18",
+   "type": "priority",
+   "title": "Priority to US16/251,981"
+  },
+  {
+   "date": "2019-06-04",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INC."
+  },
+  {
+   "date": "2019-06-05",
+   "type": "reassignment",
+   "title": "Assigned to BANK OF AMERICA, N.A., AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2021-07-12",
+   "type": "priority",
+   "title": "Priority to US17/373,397"
+  },
+  {
+   "date": "2022-04-05",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "2022-04-13",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INC."
+  },
+  {
+   "date": "2025-10-27",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2031-08-05",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

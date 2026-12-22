@@ -1,0 +1,195 @@
+{
+ "number": "US9540067",
+ "title": "Automatic shock absorber system for a bicycle",
+ "inventors": [
+  "Min-Chang Chen",
+  "Chung-Wei Lin"
+ ],
+ "assignee_original": [
+  "Giant Manufacturing Co Ltd",
+  "Shimano Inc.",
+  "Vorn AG",
+  "David Watson",
+  "David Watson",
+  "Christopher Hudec",
+  "パイオニア株式会社",
+  "Shimano Inc.",
+  "Body Rocket Ltd",
+  "Zf Friedrichshafen Ag",
+  "Hartmann Dirck T",
+  "Group Lotus Plc",
+  "Manitou Mountain Bikes, Inc.",
+  "Rockshox, Inc.",
+  "Deka Products Limited Partnership",
+  "K2 Bike Inc.",
+  "Bohn; David D.",
+  "Voss Darrell W.",
+  "Thieltges Gary Peter",
+  "Deka Products Limited Partnership",
+  "Fox Factory, Inc.",
+  "Deka Products Limited Partnership",
+  "Cycles Lapierre",
+  "Shimano Inc.",
+  "Belon Engineering, Inc.",
+  "Hartmann Dirck T",
+  "Group Lotus Plc",
+  "Deka Products Limited Partnership",
+  "Manitou Mountain Bikes, Inc.",
+  "Manitou Mountain Bikes, Inc.",
+  "Rockshox, Inc.",
+  "Bohn; David D.",
+  "K2 Bike Inc.",
+  "Deka Products Limited Partnership",
+  "Deka Products Limited Partnership",
+  "Voss Darrell W.",
+  "Voss Darrell W",
+  "Fox Factory, Inc.",
+  "Thieltges Gary Peter",
+  "Cycles Lapierre",
+  "Belon Engineering, Inc.",
+  "Shimano Inc.",
+  "David Watson",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "David Watson",
+  "Vorn AG"
+ ],
+ "assignee_current": [
+  "Giant Manufacturing Co Ltd"
+ ],
+ "application": "US14/685,087",
+ "priority_date": "2015-04-13",
+ "filing_date": "2015-04-13",
+ "publication_date": "2017-01-10",
+ "grant_date": "2017-01-10",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2035-04-13",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "An apparatus for automatically controlling a shock absorber system for a bicycle comprises a position sensor system configured to detect information indicative of a position of a rider of the bicycle and a controller in communication with the position sensor system. The controller adjusts the shock absorber system based on the detected information. The adjusting of the shock absorber system can include adjusting a damping force of the shock absorber system and/or adjusting sag of the shock absorber system.",
+ "family": [
+  "US20160297496A1",
+  "US9540067B2"
+ ],
+ "cites": [
+  {
+   "pn": "US4881750A",
+   "title": "ATB shock absorber"
+  },
+  {
+   "pn": "US5217246A",
+   "title": "Control system for controlling the suspension of a land vehicle"
+  },
+  {
+   "pn": "US5445401A",
+   "title": "Suspension fork for bicycles"
+  },
+  {
+   "pn": "US5456480A",
+   "title": "Fork suspension with variable hydraulic damping"
+  },
+  {
+   "pn": "US5975225A",
+   "title": "Transportation vehicles with stability enhancement using CG modification"
+  },
+  {
+   "pn": "US6026939A",
+   "title": "Shock absorber with stanchion mounted bypass damping"
+  },
+  {
+   "pn": "US6149174A",
+   "title": "Electronically controlled bicycle suspension apparatus"
+  },
+  {
+   "pn": "US20020180166A1",
+   "title": "Vehicles and methods using center of gravity and mass shift control system"
+  },
+  {
+   "pn": "US20040074720A1",
+   "title": "Motion stabilized mounts"
+  },
+  {
+   "pn": "US7275607B2",
+   "title": "Control of a personal transporter based on user position"
+  },
+  {
+   "pn": "US20070262555A1",
+   "title": "Bicycle Suspension Assembly With Inertia Valve and External Controller"
+  },
+  {
+   "pn": "US7407175B2",
+   "title": "Multiple-passenger transporter"
+  },
+  {
+   "pn": "US8286982B2",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US8825322B1",
+   "title": "Bicycle component controlling apparatus"
+  },
+  {
+   "pn": "US20150053494A1",
+   "title": "Rotation sensor for an electrical bike pedal"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20200269941A1",
+   "title": "Control device for telescopic apparatus"
+  },
+  {
+   "pn": "EP4464579A1",
+   "title": "Bicycle computer, training system comprising a bicycle and a bicycle computer and training method"
+  },
+  {
+   "pn": "US12162553B2",
+   "title": "Device for adjusting a seat position of a bicycle seat"
+  },
+  {
+   "pn": "US12403970B2",
+   "title": "Device for adjusting a seat position of a bicycle seat"
+  }
+ ],
+ "events": [
+  {
+   "date": "2015-04-13",
+   "type": "filed",
+   "title": "Application filed by Giant Manufacturing Co Ltd"
+  },
+  {
+   "date": "2015-04-13",
+   "type": "priority",
+   "title": "Priority to US14/685,087"
+  },
+  {
+   "date": "2016-10-13",
+   "type": "publication",
+   "title": "Publication of US20160297496A1"
+  },
+  {
+   "date": "2017-01-10",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2017-01-10",
+   "type": "publication",
+   "title": "Publication of US9540067B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2035-04-13",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "number": "US6631915",
+ "title": "Bicycle fork travel limiter",
+ "inventors": [
+  "Darek C. Barefoot"
+ ],
+ "assignee_original": [
+  "Eko Sport Inc",
+  "Kuo Yung-Pin",
+  "Jerzy Mydlarz",
+  "Hui-Hsiung Chen",
+  "Marzell Maier",
+  "Thomas Peter Nuzzo",
+  "Jonathan Newman",
+  "Boris Hudak",
+  "本田技研工業株式会社",
+  "煤炭科学研究总院有限公司",
+  "Simons Stephen W",
+  "Wayne Bynoe",
+  "Richardson Technologies, Ltd.",
+  "Exedy Corporation",
+  "Rockshox, Inc.",
+  "Rockshox, Inc.",
+  "Answer Products, Inc.",
+  "Marzocchi S.P.A.",
+  "Simons Stephen W",
+  "Richardson Technologies, Ltd.",
+  "Wayne Bynoe",
+  "Exedy Corporation",
+  "Rockshox, Inc.",
+  "Rockshox, Inc.",
+  "Marzocchi S.P.A.",
+  "Answer Products, Inc.",
+  "Kuo Yung-Pin",
+  "Jerzy Mydlarz",
+  "Delphi Technologies, Inc.",
+  "Delphi Technologies, Inc.",
+  "Hui-Hsiung Chen",
+  "Hui-Hsiung Chen",
+  "Marzell Maier",
+  "Marzell Maier",
+  "Thomas Peter Nuzzo",
+  "Jonathan Newman"
+ ],
+ "assignee_current": [
+  "Eko Sport Inc"
+ ],
+ "application": "US09/920,107",
+ "priority_date": "2000-08-02",
+ "filing_date": "2001-08-01",
+ "publication_date": "2003-10-14",
+ "grant_date": "2003-10-14",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2021-08-01",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle fork travel limiter that limits the maximum extension of the fork, but permits the fork to function as a shock-absorbing unit. A ratchet rod with teeth on the side thereof connects to the upper member of one leg of the fork. A shuttle is slidably mounted to a neutral shaft mounted to the lower member, and contains two pawls that engage and disengage from the teeth based upon the rotational position of the ratchet rod. A coil spring biases the shuttle upwardly toward the ratchet rod. The ratchet rod can move downwardly when the fork is compressed, but upon release of the compression on the fork, the shuttle, with its pawls engaging the teeth, prevents rebound of the upper member other than through a shortened stroke.",
+ "family": [
+  "US20020074769A1",
+  "US6631915B2"
+ ],
+ "cites": [
+  {
+   "pn": "US4807860A",
+   "title": "Motorcycle front fork anti-cavity damping system"
+  },
+  {
+   "pn": "US5301969A",
+   "title": "Bicycle with jumping capability"
+  },
+  {
+   "pn": "US5332068A",
+   "title": "Self contained automatic terrain condition adjusting shock absorber"
+  },
+  {
+   "pn": "US5911428A",
+   "title": "Bicycle suspension fork"
+  },
+  {
+   "pn": "US6095541A",
+   "title": "Adjustable gas spring suspension system"
+  },
+  {
+   "pn": "US6105987A",
+   "title": "Valve mechanism for damping system"
+  },
+  {
+   "pn": "US6120049A",
+   "title": "Bicycle shock absorber including lockout means"
+  },
+  {
+   "pn": "US6260832B1",
+   "title": "Shock absorber with adjustable compression and rebound"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6767024B1",
+   "title": "Front suspension system with lock device"
+  },
+  {
+   "pn": "US20050082785A1",
+   "title": "Front suspension for vehicles with front steerable wheel"
+  },
+  {
+   "pn": "US20070090624A1",
+   "title": "Travel adjustable front suspension fork"
+  },
+  {
+   "pn": "US20150239524A1",
+   "title": "Device for shortening the spring path of a suspension fork"
+  },
+  {
+   "pn": "US9580135B1",
+   "title": "Vehicle suspension system packing apparatus"
+  },
+  {
+   "pn": "US12515757B2",
+   "title": "Bicycle cable-wrap prevention device"
+  }
+ ],
+ "events": [
+  {
+   "date": "2001-08-01",
+   "type": "filed",
+   "title": "Application filed by Eko Sport Inc"
+  },
+  {
+   "date": "2001-08-01",
+   "type": "priority",
+   "title": "Priority to US09/920,107"
+  },
+  {
+   "date": "2001-08-01",
+   "type": "reassignment",
+   "title": "Assigned to EKO SPORT, INC."
+  },
+  {
+   "date": "2002-06-20",
+   "type": "publication",
+   "title": "Publication of US20020074769A1"
+  },
+  {
+   "date": "2003-10-14",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2003-10-14",
+   "type": "publication",
+   "title": "Publication of US6631915B2"
+  },
+  {
+   "date": "2021-08-01",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}

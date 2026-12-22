@@ -1,0 +1,406 @@
+{
+ "number": "US11110993",
+ "title": "Damping device adapted for integration within a gearshifting system",
+ "inventors": [
+  "Brandon Rodgers",
+  "Jasper Lewin"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Tien Hsin Industries Co., Ltd.",
+  "天心工業股份有限公司",
+  "Hazem Nihad Hamed",
+  "Ewellix AB",
+  "Sram, Llc",
+  "Hazem Nihad Hamed",
+  "Tien Hsin Industries Co., Ltd.",
+  "Henri Juy",
+  "Colbert Ralph G",
+  "Shimano, Inc.",
+  "Patterson; Richard A.",
+  "Patterson; Richard A.",
+  "Guthrie; Ryan G.",
+  "Campagnolo Srl",
+  "Shimano Inc.",
+  "Valentino Campagnolo",
+  "Campagnolo Srl",
+  "Campagnolo Srl",
+  "Shimano, Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Campagnolo Srl",
+  "Shimano Inc.",
+  "Maverick American Llc",
+  "Reynolds Mark A",
+  "James Colegrove",
+  "Southco, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Sram, Llc",
+  "Campagnolo S.R.I.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Tronxyz Technology Co., Ltd.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Lee Chi Enterprises Company Ltd.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Sram, Llc",
+  "Th Industries Co., Ltd.",
+  "Sram, Llc",
+  "Henri Juy",
+  "Colbert Ralph G",
+  "Shimano, Inc.",
+  "Patterson; Richard A.",
+  "Patterson; Richard A.",
+  "Guthrie; Ryan G.",
+  "Valentino Campagnolo",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Campagnolo Srl",
+  "Campagnolo Srl",
+  "Campagnolo Srl",
+  "Shimano, Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo Srl",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Southco, Inc.",
+  "Southco, Inc.",
+  "Maverick American Llc",
+  "Reynolds Mark A",
+  "James Colegrove",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Sram, Llc",
+  "Campagnolo S.R.I.",
+  "Campagnolo S.R.L.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Tronxyz Technology Co., Ltd.",
+  "Tronxyz Technology Co., Ltd.",
+  "Shimano Inc.",
+  "Lee Chi Enterprises Company Ltd.",
+  "Lee Chi Enterprises Company Ltd.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Th Industries Co., Ltd.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Tien Hsin Industries Co., Ltd."
+ ],
+ "assignee_current": [
+  "Archer Components LLC"
+ ],
+ "application": "US16/264,308",
+ "priority_date": "2017-09-13",
+ "filing_date": "2019-01-31",
+ "publication_date": "2021-09-07",
+ "grant_date": "2021-09-07",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2038-02-07",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A damping device includes an annular chamber rotatably coupled with the gear selection assembly; a rotating element rotatably coupled with the chamber and fixedly coupled with a gear guide pulley of the gear selection device; and a damping grease volume, the damping grease volume contained under pressure between the chamber and the rotating element and adapted to transfer force between the chamber and to the rotating element. The damping device may be adapted for integration within a gear selection device and for coupling with a linear actuator of the gear selection device. The damping device may be coupled with both a chain pulley of the gear selection device and the linear actuator, wherein the damping device positions the chain pulley within the gear selection device as driven by the linear actuator. The gear selection device may be attached to or comprised within a wheeled vehicle, such as a bicycle.",
+ "family": [
+  "US11110993B2",
+  "US20190233054A1"
+ ],
+ "cites": [
+  {
+   "pn": "US4627827A",
+   "title": "Device for the assembly especially of the joint of the chain-guide tensioning arm of the speed change gears for bicycles and similar vehicles"
+  },
+  {
+   "pn": "US5213548A",
+   "title": "Gear shifting system for derailleur equipped bicycle"
+  },
+  {
+   "pn": "US5577969A",
+   "title": "Shifting apparatus for operating front and rear derailleurs with a single manual level"
+  },
+  {
+   "pn": "US6012999A",
+   "title": "Hydraulically-operated bicycle shifting system with positive pressure actuation"
+  },
+  {
+   "pn": "US6042495A",
+   "title": "Hydraulically-operated bicycle shifting and braking systems"
+  },
+  {
+   "pn": "US6135904A",
+   "title": "Bicycle derailleur chain damper"
+  },
+  {
+   "pn": "US20020061797A1",
+   "title": "Actuating apparatus for a bicycle derailleur, with coupling connected to the driven shaft"
+  },
+  {
+   "pn": "US6394921B1",
+   "title": "Cage plate adjusting mechanism for a bicycle rear derailleur"
+  },
+  {
+   "pn": "US6623389B1",
+   "title": "Gear shift device for bicycles"
+  },
+  {
+   "pn": "US6634971B2",
+   "title": "Process for controlling gear shifting in a cycle, and corresponding system and components"
+  },
+  {
+   "pn": "US6679797B2",
+   "title": "Front derailleur for bicycle with electrical motor and gear reducer"
+  },
+  {
+   "pn": "US20040166972A1",
+   "title": "Bicycle shift control apparatus that prevents undesirable chain angles"
+  },
+  {
+   "pn": "US20050043129A1",
+   "title": "Method for carrying out a multiple gear-shifting in an electronically servo-assisted bicycle gearshift and related gearshift"
+  },
+  {
+   "pn": "US6884190B2",
+   "title": "Bicycle shift control device that inhibits the generation of a second shift signal after the generation of a first shift signal"
+  },
+  {
+   "pn": "US20050098978A1",
+   "title": "Bicycle control apparatus that sets a bicycle transmission to a predetermined gear ratio"
+  },
+  {
+   "pn": "US20050227798A1",
+   "title": "Apparatus for adjusting a position of a bicycle derailleur"
+  },
+  {
+   "pn": "US6988739B2",
+   "title": "Electronically servo-assisted bicycle gearshift and related method"
+  },
+  {
+   "pn": "US20060100045A1",
+   "title": "Apparatus for mounting a bicycle electrical component"
+  },
+  {
+   "pn": "US20060189423A1",
+   "title": "Bicycle gear shifting control apparatus"
+  },
+  {
+   "pn": "US7223189B2",
+   "title": "Electronically servo-assisted bicycle gearshift and related method"
+  },
+  {
+   "pn": "US20070137361A1",
+   "title": "Bicycle operating component with electrical shift control switch"
+  },
+  {
+   "pn": "US20070219029A1",
+   "title": "Fluid dampening chain tensioning device"
+  },
+  {
+   "pn": "US20080032835A1",
+   "title": "Multiple Sprocket Chain Guide For Front Bicycle Derailleur"
+  },
+  {
+   "pn": "US20090045601A1",
+   "title": "Bicycle derailleur system"
+  },
+  {
+   "pn": "US20090133219A1",
+   "title": "Drop-in damped hinge module"
+  },
+  {
+   "pn": "US20090210118A1",
+   "title": "Bicycle component calibration device"
+  },
+  {
+   "pn": "US20090315692A1",
+   "title": "Wireless bicycle communication device"
+  },
+  {
+   "pn": "US20120258827A1",
+   "title": "Motion resisting apparatus for a bicycle derailleur"
+  },
+  {
+   "pn": "US20130203532A1",
+   "title": "Derailleur With Damping Assembly"
+  },
+  {
+   "pn": "US20140032067A1",
+   "title": "Method for electronically controlling a bicycle gearshift and electronically servo-assisted bicycle gearshift"
+  },
+  {
+   "pn": "US20140102237A1",
+   "title": "Electronic shifting systems and methods"
+  },
+  {
+   "pn": "US20140287856A1",
+   "title": "Electric front derailleur"
+  },
+  {
+   "pn": "US20140303857A1",
+   "title": "Bicycle derailleur adjusting apparatus"
+  },
+  {
+   "pn": "US9039551B2",
+   "title": "Rear derailleur device for a bicycle shifting system"
+  },
+  {
+   "pn": "US9228643B2",
+   "title": "Chain tensioning device"
+  },
+  {
+   "pn": "US20160046352A1",
+   "title": "Bicycle Rear Derailleur with a Damper Assembly"
+  },
+  {
+   "pn": "US9377089B2",
+   "title": "Chain tensioning device"
+  },
+  {
+   "pn": "US20160186474A1",
+   "title": "Damping hinge structure and foldable electronic device"
+  },
+  {
+   "pn": "US20160288878A1",
+   "title": "Rear derailleur"
+  },
+  {
+   "pn": "US9669900B2",
+   "title": "Chain tensioning device"
+  },
+  {
+   "pn": "US20170174289A1",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US9714067B1",
+   "title": "Bicycle chain device"
+  },
+  {
+   "pn": "US20170355423A1",
+   "title": "Derailleur with damper of the chain guide"
+  },
+  {
+   "pn": "US20180346058A1",
+   "title": "Damper for a bicycle component"
+  },
+  {
+   "pn": "US10252772B2",
+   "title": "Electronic shifting device and bicycle using the same"
+  },
+  {
+   "pn": "US10435111B2",
+   "title": "Fluid damper for a bicycle component"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20230227123A1",
+   "title": "Rear derailleur"
+  },
+  {
+   "pn": "US20240253736A1",
+   "title": "Damper for a bicycle component"
+  },
+  {
+   "pn": "US12617493B1",
+   "title": "Rear derailleur with damping function"
+  }
+ ],
+ "events": [
+  {
+   "date": "2017-09-13",
+   "type": "external-priority",
+   "title": "Priority claimed from US15/703,273"
+  },
+  {
+   "date": "2018-12-12",
+   "type": "external-priority",
+   "title": "Priority claimed from US16/218,467"
+  },
+  {
+   "date": "2019-01-31",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2019-01-31",
+   "type": "priority",
+   "title": "Priority to US16/264,308"
+  },
+  {
+   "date": "2019-08-01",
+   "type": "publication",
+   "title": "Publication of US20190233054A1"
+  },
+  {
+   "date": "2021-09-07",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2021-09-07",
+   "type": "publication",
+   "title": "Publication of US11110993B2"
+  },
+  {
+   "date": "2023-03-29",
+   "type": "reassignment",
+   "title": "Assigned to ARCHER COMPONENTS LLC"
+  },
+  {
+   "date": "2023-03-29",
+   "type": "reassignment",
+   "title": "Assigned to ARCHER COMPONENTS, LLC"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2038-02-07",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

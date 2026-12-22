@@ -1,0 +1,239 @@
+{
+ "number": "US8684388",
+ "title": "Head tube weld joint",
+ "inventors": [
+  "Chuck Teixeira"
+ ],
+ "assignee_original": [
+  "Specialized Bicycle Components Inc",
+  "Suzuki Motor Corporation",
+  "Honda Motor Co., Ltd.",
+  "Hyundai Motor Company",
+  "Gator Products, Inc.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Look S.A.",
+  "Cannondale Corporation",
+  "Moore James D",
+  "Bianchi U.S.A., Inc.",
+  "Medi-Dyne Ince.",
+  "Westbroek; Wido",
+  "Rocky Mountain Bicycles, A Division Of Procycle Group Inc.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Astro Engineering Co., Ltd.",
+  "Merida Industry Co., Ltd.",
+  "Rocky Mountain Bicycles - A Division Of Procycle Group Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "本田技研工業株式会社",
+  "刘弄瑛",
+  "Powerlasers Ltd.",
+  "Gator Products, Inc.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Look S.A.",
+  "Moore James D",
+  "Cannondale Corporation",
+  "Bianchi U.S.A., Inc.",
+  "Medi-Dyne Ince.",
+  "Westbroek; Wido",
+  "Rocky Mountain Bicycles, A Division Of Procycle Group Inc.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Astro Engineering Co., Ltd.",
+  "Merida Industry Co., Ltd.",
+  "Rocky Mountain Bicycles - A Division Of Procycle Group Inc.",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Suzuki Motor Corporation",
+  "Suzuki Motor Corporation",
+  "Honda Motor Co., Ltd.",
+  "Hyundai Motor Company"
+ ],
+ "assignee_current": [
+  "Specialized Bicycle Components Holding Co Inc"
+ ],
+ "application": "US13/685,598",
+ "priority_date": "2012-11-26",
+ "filing_date": "2012-11-26",
+ "publication_date": "2014-04-01",
+ "grant_date": "2014-04-01",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2032-11-26",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle having a first tube with a first tube portion and a first weld portion. The first tube portion has a first tube portion thickness and the first weld portion has a first weld portion thickness. The first weld portion has a first mating surface. A second tube having a second tube portion and a second weld portion. The second tube portion has a second tube portion thickness and the second weld portion has a second weld portion thickness. The second weld portion has a second mating surface. The first mating surface is positioned adjacent to the second mating surface, forming a weld interface between the first tube and the second tube. A weld bead formed along the weld interface coupling the first weld portion and the second weld portion.",
+ "family": [
+  "CN103832527A",
+  "CN103832527B",
+  "DE102013019176A1",
+  "DE102013019176B4",
+  "ITMI20131951A1",
+  "TW201427858A",
+  "TWI525012B",
+  "US8684388B1"
+ ],
+ "cites": [
+  {
+   "pn": "US4140204A",
+   "title": "Two-tube muffler and method of manufacture"
+  },
+  {
+   "pn": "US4699233A",
+   "title": "Vehicle body frame of motor bicycle"
+  },
+  {
+   "pn": "EP0399075A1",
+   "title": "Bicycle frame and method for its manufacture"
+  },
+  {
+   "pn": "US5249818A",
+   "title": "Method of making frames from tubular members and frames made by the method"
+  },
+  {
+   "pn": "US5255932A",
+   "title": "Superefficient bicycle structure"
+  },
+  {
+   "pn": "US5423564A",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US5980505A",
+   "title": "Overlapping welds for catheter constructions"
+  },
+  {
+   "pn": "US6060682A",
+   "title": "Overlapping joint for laser welding of tailored blanks"
+  },
+  {
+   "pn": "US6375210B1",
+   "title": "Head tube junction on a bicycle"
+  },
+  {
+   "pn": "US6481522B1",
+   "title": "Frame structure for motorcycle"
+  },
+  {
+   "pn": "US7052029B2",
+   "title": "Frame assembly for a bicycle"
+  },
+  {
+   "pn": "US7059620B2",
+   "title": "Frame assembly for a bicycle"
+  },
+  {
+   "pn": "US7377535B2",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US7413208B2",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US7494146B2",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US7635141B2",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "US8042822B2",
+   "title": "Bicycle frame with improved weld joint"
+  },
+  {
+   "pn": "US8167327B2",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US8272656B2",
+   "title": "Frame structure of a vehicle"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20140265230A1",
+   "title": "Frame structure for saddle-ridden-type vehicle"
+  },
+  {
+   "pn": "US9327790B2",
+   "title": "Vehicle body frame for a saddle-ride vehicle, and motorcycle including same"
+  },
+  {
+   "pn": "US9908582B1",
+   "title": "Bicycle frame structure having rear frame and front frame"
+  }
+ ],
+ "events": [
+  {
+   "date": "2012-11-26",
+   "type": "filed",
+   "title": "Application filed by Specialized Bicycle Components Inc"
+  },
+  {
+   "date": "2012-11-26",
+   "type": "priority",
+   "title": "Priority to US13/685,598"
+  },
+  {
+   "date": "2012-12-20",
+   "type": "reassignment",
+   "title": "Assigned to SPECIALIZED BICYCLE COMPONANTS, INC."
+  },
+  {
+   "date": "2013-01-04",
+   "type": "reassignment",
+   "title": "Assigned to SPECIALIZED BICYCLE COMPONENTS, INC."
+  },
+  {
+   "date": "2013-11-18",
+   "type": "priority",
+   "title": "Priority to DE102013019176.9A"
+  },
+  {
+   "date": "2013-11-21",
+   "type": "priority",
+   "title": "Priority to TW102142515A"
+  },
+  {
+   "date": "2013-11-22",
+   "type": "priority",
+   "title": "Priority to IT001951A"
+  },
+  {
+   "date": "2013-11-26",
+   "type": "priority",
+   "title": "Priority to CN201310611238.3A"
+  },
+  {
+   "date": "2014-04-01",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2014-04-01",
+   "type": "publication",
+   "title": "Publication of US8684388B1"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2032-11-26",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}

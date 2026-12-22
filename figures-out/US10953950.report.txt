@@ -1,0 +1,187 @@
+patent: US10953950
+source: https://patentimages.storage.googleapis.com/f2/7d/5e/6cf98c64de20d4/US10953950.pdf
+pages: 46
+per-page extracted text length: {1: 2475, 2: 188, 3: 204, 4: 554, 5: 532, 6: 154, 7: 164, 8: 154, 9: 166, 10: 173, 11: 354, 12: 395, 13: 331, 14: 172, 15: 183, 16: 314, 17: 202, 18: 546, 19: 192, 20: 499, 21: 501, 22: 179, 23: 172, 24: 219, 25: 6880, 26: 7066, 27: 7358, 28: 7815, 29: 7663, 30: 7568, 31: 7881, 32: 7558, 33: 7774, 34: 7845, 35: 7467, 36: 7808, 37: 7508, 38: 7693, 39: 7716, 40: 7583, 41: 7572, 42: 7791, 43: 7688, 44: 7593, 45: 6247, 46: 2731}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+US010953950B2
+
+( 12 ) United States Patent
+
+( 10) Patent No .:
+
+( 54 ) BICYCLE ELECTRIC DEVICE AND
+
+( 71 ) Applicant: SHIMANO INC . , Sakai ( JP )
+( 72 ) Inventors : Atsushi Komatsu , Sakai ( JP ) ;
+Takafumi Nishino , Sakai (JP) ; Yuta
+
+( 58 ) Field of Classification Search
+CPC
+B62K 23/02 ; B62K 25/08 ; B62M 9/132 ;
+B62M 9/122 ; B62M 25/08
+
+Kurokawa , Sakai (JP )
+
+USPC
+
+Subject to any disclaimer, the term of this
+U.S.C. 154 (b ) by 262 days .
+
+( 56 )
+
+References Cited
+U.S. PATENT DOCUMENTS
+
+patent is extended or adjusted under 35
+
+( 21 ) Appl. No .: 15 /453,830
+Mar. 8 , 2017
+
+(51 ) Int. Ci.
+
+B62K 23/02
+
+( 2006.01 )
+
+B62M 9/122
+
+( 2010.01 )
+( 2006.01 )
+( 2006.01 )
+( 2010.01 )
+
+B62K 25/08
+B62M 25/08
+B62M 9/132
+B62K 25/04
+B62 ) 1/08
+B62K 25/28
+
+8,925,933 B2 * 1/2015 Haugen
+
+280/221
+B60G 13/14
+280 / 5.515
+
+3/2014 Shipman et al .
+3/2014 Wesling et al .
+
+Primary Examiner Jacob D Knutson
+
+(74 ) Attorney , Agent, or Firm — Mori & Ward , LLP
+ABSTRACT
+
+( 57 )
+
+( 2020.01 )
+
+( 52 ) U.S. Ci .
+
+B62K 23/02 (2013.01 ) ; B62K 25/08
+(2013.01 ) ; B62M 9/122 ( 2013.01 ) ; B62M
+9/132 (2013.01 ) ; B62M 25/08 (2013.01 ) ; B62 )
+
+A bicycle electric device comprises an electric actuator, a
+controller, and a switch . The electric actuator is configured
+to be operated in response to an operation of a bicycle
+electric operating device. The controller has a pairing mode
+in which the controller receives identification information of
+at least one electric telescopic apparatus. The switch is
+electrically connected to the controller to set the controller
+to the pairing mode based on a user input received by the
+switch .
+
+19 Claims , 23 Drawing Sheets
+
+12
+14
+
+16
+
+(RD) SP FS
+
+B2
+
+B3
+
+-BC3
+
+BC2 (R1 - R12)
+
+B62M 25/08
+
+* cited by examiner
+
+( 2006.01 )
+( 2020.01 )
+( 2020.01 )
+
+B62J 45/00
+B62J 45/40
+
+B62J 1/00
+
+2016/0311499 A1 * 10/2016 Kasai
+
+(2006.01 )
+( 2006.01 )
+
+B62J 43/00
+
+8,550,551 B2 * 10/2013 Shirai
+
+2014/0087901 A1
+2014/0088828 A1
+
+Prior Publication Data
+Sep. 13, 2018
+US 2018/0257736 A1
+
+CPC
+
+280 / 288.1
+
+See application file for complete search history .
+
+( 73 ) Assignee : SHIMANO INC . , Sakai ( JP )
+
+(22) Filed :
+( 65 )
+
+Mar. 23 , 2021
+
+43/00 ( 2020.02 ) ; B62J 45/00 (2020.02 ) ; B62J
+45/40 (2020.02 ) ; B62 ) 2001/085 ( 2013.01 ) ;
+B62K 25/28 (2013.01 ) ; B62K 2025/045
+(2013.01 ) ; B62K 2025/047 (2013.01 )
+
+BICYCLE WIRELESS CONTROL SYSTEM
+
+( * ) Notice :
+
+US 10,953,950 B2
+
+(45 ) Date of Patent :
+
+Komatsu et al .
+
+-10
+
+B
+
+-B4
+
+B5
+RS
+
+B1
+
+250 BC11
+G
+
+B
+
+- BC1
+
+

@@ -1,0 +1,349 @@
+{
+ "number": "US9518630",
+ "title": "Bicycle air spring",
+ "inventors": [
+  "Michael McAndrews",
+  "Brian Lampman"
+ ],
+ "assignee_original": [
+  "Specialized Bicycle Components Inc",
+  "Kyb Motorcycle Suspension Co., Ltd.",
+  "Specialized Bicycle Components, Inc.",
+  "Eko Sport, Inc.",
+  "Robert Bosch Gmbh",
+  "Gebhard Charles Wager",
+  "三菱瓦斯化学株式会社",
+  "Taiwan Hodaka Industrial Co., Ltd.",
+  "Ｋｙｂモーターサイクルサスペンション株式会社",
+  "Ｋｙｂモーターサイクルサスペンション株式会社",
+  "Galderma S.A.",
+  "Ｋｙｂモーターサイクルサスペンション株式会社",
+  "Zhejiang Right Digital Tech Co Ltd",
+  "Zhejiang Right Digital Tech Co Ltd",
+  "Samsung Electronics Co., Ltd.",
+  "Fox Factory, Inc.",
+  "Suspension Direct Inc.",
+  "北京京西重工有限公司",
+  "福建金汉科技有限公司",
+  "Universal Air, Inc.",
+  "Specialized Bicycle Components Holding Company, Inc.",
+  "Dnm Industry Co., Ltd.",
+  "Cane Creek Cycling Components, Inc.",
+  "Peter W Kane",
+  "Devillers Rene",
+  "Tokico Ltd",
+  "Kayaba K.K.",
+  "Avm, Inc.",
+  "Boge Aktiengesellschaft",
+  "Englund; Arlo C.",
+  "Same Bon Co Ltd",
+  "Fox Factory, Inc.",
+  "Avraham Y. Levi",
+  "Mannesmann Sachs Ag",
+  "Mark A. Popjoy",
+  "Yeti Cycling, Llc",
+  "Vincenzo F Costa",
+  "Zf Sachs Ag",
+  "A-Pro Tech Co., Ltd.",
+  "Turner Technology Group",
+  "Wootten Dennis K",
+  "Joshua Benjamin Yablon",
+  "Wootten Dennis K",
+  "Mario Galasso",
+  "Great Lakes Sound & Vibration, Inc.",
+  "Dominique Crasset",
+  "Mario Galasso",
+  "Ericksen Everet O",
+  "Andrew Laird",
+  "Gas Spring Company, Division Of Fichtel & Sachs Industries, Inc.",
+  "Stabilus Gmbh, 5400 Koblenz",
+  "Rockshox, Inc.",
+  "Lillbacka Jetair Oy",
+  "Specialized Bicycle Components, Inc.",
+  "Trek Bicycle Corp.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Messier Bugatti Dowty",
+  "Peter W Kane",
+  "Devillers Rene",
+  "Tokico Ltd",
+  "Kayaba K.K.",
+  "Avm, Inc.",
+  "Boge Aktiengesellschaft",
+  "Englund; Arlo C.",
+  "Fox Factory, Inc.",
+  "Same Bon Co Ltd",
+  "Avraham Y. Levi",
+  "Mannesmann Sachs Ag",
+  "Mark A. Popjoy",
+  "Turner Technology Group",
+  "Zf Sachs Ag",
+  "Yeti Cycling, Llc",
+  "Vincenzo F Costa",
+  "A-Pro Tech Co., Ltd.",
+  "Wootten Dennis K",
+  "Wootten Dennis K",
+  "Mario Galasso",
+  "Andrew Laird",
+  "Joshua Benjamin Yablon",
+  "Dominique Crasset",
+  "Mario Galasso",
+  "Great Lakes Sound & Vibration, Inc.",
+  "Ericksen Everet O",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Kyb Motorcycle Suspension Co., Ltd.",
+  "Kyb Motorcycle Suspension Co., Ltd.",
+  "Eko Sport, Inc.",
+  "Robert Bosch Gmbh",
+  "Gebhard Charles Wager",
+  "Gebhard Charles Wager"
+ ],
+ "assignee_current": [
+  "Specialized Bicycle Components Holding Co Inc"
+ ],
+ "application": "US13/957,327",
+ "priority_date": "2013-08-01",
+ "filing_date": "2013-08-01",
+ "publication_date": "2016-12-13",
+ "grant_date": "2016-12-13",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2033-08-08",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "An air spring comprising a pressurized first chamber including a gas, a first piston adjacent the first chamber and configured to slideably move relative to the first chamber, pressurized second chamber adjacent the first piston and opposite the first chamber, the air spring configured such that the first piston moves towards the first chamber during compression of the air spring and the first piston moves away from the first chamber during extension of the air spring, wherein as said first piston moves towards the first chamber during compression of the air spring, said first piston pushes at least a portion of said gas within said first chamber in a direction opposite said first piston, a second piston configured to slideably move relative to the first chamber, a pressurized third chamber adjacent the second piston and opposite the first chamber.",
+ "family": [
+  "AU2014204517A1",
+  "AU2014204517B2",
+  "AU2014204517C1",
+  "EP2843256A2",
+  "EP2843256A3",
+  "EP2843256B1",
+  "EP3220003A1",
+  "EP3220003B1",
+  "TW201518159A",
+  "TW201808709A",
+  "TW201838862A",
+  "TWI613118B",
+  "TWI639530B",
+  "US10029758B2",
+  "US20150034436A1",
+  "US20170050698A1",
+  "US20180312213A1",
+  "US9518630B2"
+ ],
+ "cites": [
+  {
+   "pn": "US1904372A",
+   "title": "Pneumatic shock absorber"
+  },
+  {
+   "pn": "US2956796A",
+   "title": "Suspension systems for motor vehicles"
+  },
+  {
+   "pn": "JPS5250474A",
+   "title": "Gas spring"
+  },
+  {
+   "pn": "US4159756A",
+   "title": "Adjusting device for damping force of rear shock-absorbers of motorcycles"
+  },
+  {
+   "pn": "US4718647A",
+   "title": "Pneumatic counterbalance with dual force"
+  },
+  {
+   "pn": "US5285877A",
+   "title": "Impact damper"
+  },
+  {
+   "pn": "US5775677A",
+   "title": "Air or gas sprung and dampened shock absorber"
+  },
+  {
+   "pn": "TW390124U",
+   "title": "Buoyancy adjusting structure for the float"
+  },
+  {
+   "pn": "US6135434A",
+   "title": "Shock absorber with positive and negative gas spring chambers"
+  },
+  {
+   "pn": "US6202807B1",
+   "title": "Speed controlling hydraulic dampener"
+  },
+  {
+   "pn": "US6474629B2",
+   "title": "Suspension system for motor vehicles"
+  },
+  {
+   "pn": "US6698729B2",
+   "title": "Gas spring having a controllable output force"
+  },
+  {
+   "pn": "WO2006032052A2",
+   "title": "Rear suspension system for a bicycle"
+  },
+  {
+   "pn": "US7017893B1",
+   "title": "Pull-type suspension"
+  },
+  {
+   "pn": "US7036802B2",
+   "title": "Self-pumping hydropneumatic suspension strut"
+  },
+  {
+   "pn": "US20060231360A1",
+   "title": "Pneumatic shock absorber with an ancillary air chamber"
+  },
+  {
+   "pn": "US20080106012A1",
+   "title": "Hydraulic dampers with pressure regulated control valve"
+  },
+  {
+   "pn": "US20090236807A1",
+   "title": "Methods and apparatus for suspending vehicles"
+  },
+  {
+   "pn": "US20100044975A1",
+   "title": "Vehicle suspension damper"
+  },
+  {
+   "pn": "US20100244340A1",
+   "title": "Methods and apparatus for combined variable damping and variable spring rate suspension"
+  },
+  {
+   "pn": "US20100276906A1",
+   "title": "Suspension system for a vehicle"
+  },
+  {
+   "pn": "US20110101579A1",
+   "title": "Multi-Stage Telescopic Shock Absorber"
+  },
+  {
+   "pn": "US20110155524A1",
+   "title": "Device for compensating for the volume of the body of a hydraulic suspension shock-absorbing device"
+  },
+  {
+   "pn": "US20110215551A1",
+   "title": "Methods and apparatus for vehicle suspension having multiple gas volumes"
+  },
+  {
+   "pn": "US20120305350A1",
+   "title": "Methods and apparatus for position sensitive suspension damping"
+  },
+  {
+   "pn": "US20130134687A1",
+   "title": "Methods and apparatus for suspending vehicles"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20160363185A1",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US20170050698A1",
+   "title": "Bicycle air spring"
+  },
+  {
+   "pn": "US10145436B2",
+   "title": "Rear suspension having an air component and an oil component"
+  },
+  {
+   "pn": "DE102017211644A1",
+   "title": "Shock absorber with adjustable spring characteristic, control method, control unit and two-wheeler"
+  },
+  {
+   "pn": "US20220325771A1",
+   "title": "Combined shock absorber and gas spring"
+  }
+ ],
+ "events": [
+  {
+   "date": "2013-08-01",
+   "type": "filed",
+   "title": "Application filed by Specialized Bicycle Components Inc"
+  },
+  {
+   "date": "2013-08-01",
+   "type": "priority",
+   "title": "Priority to US13/957,327"
+  },
+  {
+   "date": "2014-07-03",
+   "type": "reassignment",
+   "title": "Assigned to SPECIALIZED BICYCLE COMPONENTS, INC."
+  },
+  {
+   "date": "2014-07-11",
+   "type": "priority",
+   "title": "Priority to EP14176665.9A"
+  },
+  {
+   "date": "2014-07-11",
+   "type": "priority",
+   "title": "Priority to EP16184832.0A"
+  },
+  {
+   "date": "2014-07-18",
+   "type": "priority",
+   "title": "Priority to AU2014204517A"
+  },
+  {
+   "date": "2014-07-30",
+   "type": "priority",
+   "title": "Priority to TW107126119A"
+  },
+  {
+   "date": "2014-07-30",
+   "type": "priority",
+   "title": "Priority to TW106142716A"
+  },
+  {
+   "date": "2014-07-30",
+   "type": "priority",
+   "title": "Priority to TW103126072A"
+  },
+  {
+   "date": "2015-02-05",
+   "type": "publication",
+   "title": "Publication of US20150034436A1"
+  },
+  {
+   "date": "2016-11-08",
+   "type": "priority",
+   "title": "Priority to US15/346,609"
+  },
+  {
+   "date": "2016-12-13",
+   "type": "publication",
+   "title": "Publication of US9518630B2"
+  },
+  {
+   "date": "2016-12-13",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2018-07-05",
+   "type": "priority",
+   "title": "Priority to US16/028,132"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2033-08-08",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

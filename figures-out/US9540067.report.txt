@@ -1,0 +1,155 @@
+patent: US9540067
+source: https://patentimages.storage.googleapis.com/7e/97/42/f7d490f2bb0132/US9540067.pdf
+pages: 23
+per-page extracted text length: {1: 2355, 2: 58, 3: 216, 4: 433, 5: 401, 6: 58, 7: 58, 8: 67, 9: 98, 10: 86, 11: 105, 12: 317, 13: 283, 14: 568, 15: 0, 16: 268, 17: 6304, 18: 7543, 19: 7851, 20: 7708, 21: 7690, 22: 7480, 23: 4891}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+USO0954.0067B2
+
+(12) United States Patent
+Chen et al.
+
+(10) Patent No.:
+
+(54) AUTOMATIC SHOCK ABSORBER SYSTEM
+
+5,445,401 A
+
+FOR A BICYCLE
+- --
+
+(71) Applicant:
+
+NT
+MAN EATRING CO.
+, Taichung Hsien (TW)
+
+10/1995 Turner
+
+5,975,225. A
+
+11/1999 Kamen
+
+6,026,939 A
+
+6,149,174. A
+
+Jan. 10, 2017
+
+8/1995 Bradbury
+
+5,456,480 A
+
+5,509,677 A
+
+4/1996 Bradbury
+
+2/2000 Girvin
+
+1 1/2000 Bohn
+7,275,607 B2 * 10/2007 Kamen .................. A63C 1701
+al
+18O, 7.1
+7,350,787 B2 4/2008 Voss
+
+(72) Inventors: Min-Chang Chen, Taichung (TW);
+Chung-Wei Lin, Taichung (TW)
+
+(73) Assignee: GIANT MANUFACTURING CO.
+LTD, Taichung Hsien (TW)
+
+(*) Notice:
+
+US 9,540,067 B2
+
+(45) Date of Patent:
+
+7,407, 175 B2 *
+
+8/2008 Kamen .................. B62D 51/02
+
+8,286,982 B2
+8,825,322 B 1
+
+10/2012 Plantet
+9/2014 Ikemoto
+
+180,218
+
+Subject to any disclaimer, the term of this
+
+2002/018016.6 A1* 12/2002 Voss ......................... Bo:g
+
+past
+l SS adjusted under 35
+.S.C. 154(b) by 0 days.
+
+2004/0074720 A1* 4/2004 Thieltges .............. F16F5022
+188,318
+2007,0262555 A1* 11/2007 Fox ........................ B62K 25/04
+
+(21) Appl. No.: 14/685,087
+
+280/276
+
+2015.0053494 A1
+
+(22) Filed:
+Apr. 13, 2015
+(65)
+Prior Publication Data
+US 2016/0297496 A1 Oct. 13, 2016
+
+(51) Int. Cl.
+B62K 25/00
+B62K 2L/00
+
+(2006.01)
+(2006.01)
+
+2/2015 Belon ...................... GO1B 7.30
+
+180,206.3
+* cited by examiner
+
+Primary Examiner — Tyler Paige
+(74) Attorney, Agent, or Firm — Vierra Magen Marcus
+LLP
+
+(52) U.S. Cl.
+CPC ........... B62K 25/00 (2013.01); B62K 2207/00
+
+(57)
+ABSTRACT
+An apparatus for automatically controlling a shock absorber
+
+(2013.01)
+(58) Field of Classification Search
+USPC ............................................. 701/37; 280/276
+See application file for complete search history.
+
+System for a bicycle comprises a position sensor System
+configured to detect information indicative of a position of
+a rider of the bicycle and a controller in communication with
+the position sensor System. The controller adjusts the shock
+absorber system based on the detected information. The
+adjusting of the shock absorber system can include adjusting
+
+(56)
+
+References Cited
+U.S. PATENT DOCUMENTS
+M
+4,881,750 A
+
+11, 1989 Hartmann
+
+5,217,246 A
+
+6, 1993 Williams
+
+a damping force of the shock absorber system and/or adjust
+ing sag of the shock absorber system.
+15 Claims, 15 Drawing Sheets
+
+

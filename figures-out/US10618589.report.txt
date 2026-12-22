@@ -1,0 +1,235 @@
+patent: US10618589
+source: https://patentimages.storage.googleapis.com/82/73/b7/1ac59205333294/US10618589.pdf
+pages: 47
+per-page extracted text length: {1: 2831, 2: 206, 3: 159, 4: 314, 5: 180, 6: 315, 7: 148, 8: 229, 9: 193, 10: 171, 11: 417, 12: 385, 13: 141, 14: 233, 15: 167, 16: 278, 17: 179, 18: 283, 19: 169, 20: 279, 21: 169, 22: 392, 23: 148, 24: 282, 25: 203, 26: 201, 27: 284, 28: 143, 29: 293, 30: 201, 31: 389, 32: 181, 33: 6801, 34: 6576, 35: 7305, 36: 7771, 37: 7536, 38: 7449, 39: 7514, 40: 7126, 41: 7515, 42: 7329, 43: 7460, 44: 7428, 45: 6437, 46: 5830, 47: 1792}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+US010618589B2
+
+United States Patent
+
+(10 ) Patent No.: US 10,618,589 B2
+(45 ) Date of Patent:
+Apr. 14 , 2020
+
+Hara et al.
+
+(56 )
+
+(54 ) BICYCLE SEATPOST ASSEMBLY
+
+References Cited
+U.S. PATENT DOCUMENTS
+
+(71 ) Applicant: SHIMANO INC., Sakai ( JP )
+Matsuda , Sakai ( JP )
+(73 ) Assignee : SHIMANO INC ., Sakai ( JP )
+( * ) Notice : Subject to any disclaimer, the term of this
+
+U.S.C. 154 (b ) by 0 days.
+(21 ) Appl. No .: 15 /851,688
+Dec. 21 , 2017
+
+5/2013 Hara
+
+2013/0221713 A1 *
+
+8/2013 Pelot
+
+B62J 1/08
+
+2018/0186419 A1 *
+
+7/2018 Shipman
+
+2018/0194418 A1 *
+2018/0244330 A1 *
+2018/0257737 A1 *
+
+7/2018 Bowers
+8/2018 Shirai
+9/2018 Komatsu
+
+701/49
+B62J 1/02
+297 / 15.13
+B62J 1/08
+B62 ) 1/02
+
+B62J 1/08
+B62J 1/08
+B62J 1/08
+B62K 25/08
+B62 ) 1/08
+B62J 1/08
+B62J 1/08
+
+9/2018 Eberlberger
+
+B62K 25/08
+B62K 19/36
+
+2018/0274562 A1 * 9/2018 Chambers
+2018/0334212 A1 * 11/2018 Bowers
+
+F15B 7/08
+B62J 1/04
+
+2018/0273123 A1 *
+
+Prior Publication Data
+US 2019/0193802 A1 Jun . 27 , 2019
+
+FOREIGN PATENT DOCUMENTS
+
+(51) Int. Ci.
+B62 ) 1/08
+B62 ) 99/00
+
+(2006.01 )
+
+B62M 25/08
+
+(2006.01 )
+(2010.01 )
+(2006.01 )
+
+DE
+
+Primary Examiner — Timothy J Brindley
+(74 ) Attorney, Agent, or Firm — Mori & Ward , LLP
+
+( 2006.01)
+(2006.01)
+
+B62M 25/00
+(52) U.S. CI.
+
+4/2017
+10/2013
+
+* cited by examiner
+
+( 2006.01)
+
+G08C 17/02
+
+102016011108
+2657113
+
+EP
+
+(2020.01)
+
+B62M 9/122
+G08C 17/00
+B62K 23/00
+
+CPC
+
+2013/0138302 A1 *
+
+2017/0096186 A1 * 4/2017 Lai
+2017/0274949 A1 * 9/2017 Pittens
+2017/0341692 A1 * 11/2017 Shirai
+2017/0341705 A1 * 11/2017 Tsuchizawa
+2018/0001953 A1 * 1/2018 Winefordner
+2018/0079462 A1 * 3/2018 Shirai
+
+patent is extended or adjusted under 35
+
+(22 ) Filed :
+(65 )
+
+1/2017 Shirai
+
+9,540,063 B1
+
+( 72 ) Inventors: Nobukatsu Hara , Sakai ( JP ); Hiroshi
+
+( 57 )
+
+B62 ) 99/00 (2013.01); B62 ) 1/08
+
+( 2013.01) ; B62K 23/00 (2013.01 ); B62M
+9/122 ( 2013.01); B62M 25/08 (2013.01);
+G08C 17700 (2013.01); G08C 17/02
+(2013.01); B62J 2001/085 (2013.01); B62 )
+2099/004 (2013.01); B62M 2025/006
+(2013.01)
+
+(58) Field of Classification Search
+CPC
+B62J 2001/085 ; B62 ) 1/08
+
+ABSTRACT
+
+A bicycle seatpost assembly comprises an electric actuator
+a state of the bicycle seatpost assembly between a lock state
+where a total length of the bicycle seatpost assembly is
+invariable , and an adjustable state where the total length of
+the bicycle seatpost assembly is variable. The seatpost
+controller is configured to control the electric actuator to
+maintain the adjustable state during an adjustment period
+selectable from a plurality of predetermined adjustment
+periods.
+and a seatpost controller. The electric actuator is to change
+
+See application file for complete search history .
+
+18 Claims, 31 Drawing Sheets
+RC1
+
+RCIL
+
+SD
+
+H
+
+10
+
+12
+
+18
+
+RCIR
+
+U3
+
+U2
+
+SW2
+-SW1
+
+SW3
+
+-BF
+CS3
+
+16
+
+CS1 U1
+CS2
+
+CP
+
+WCO
+
+ED3 ED
+WC3 ED1
+
+10
+120
+
+50
+
+ED2
+-62
+
+RD
+
+52
+
+60
+
+
