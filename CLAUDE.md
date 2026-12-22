@@ -44,7 +44,7 @@ It is over 4 MB (about a million tokens; ~3 MB of it is the card data). Every ca
 node tools/entry.js find <number|brand|word>...  # duplicate check, with line numbers
 node tools/entry.js show <ref>                   # one card, readable
 node tools/entry.js near <ref>                   # neighbours, to choose placement
-node tools/entry.js pics <number>...             # drawings in pictures/, pictures2/, pictures3/ and pictures-not-a-bike/ for these numbers
+node tools/entry.js pics <number>...             # drawings in pictures/ to pictures4/ and pictures-not-a-bike/ for these numbers
 node tools/entry.js template                     # blank card
 node tools/entry.js add card.json --after <ref>  # insert (validates first)
 node tools/entry.js replace <ref> card.json      # swap one card
@@ -63,9 +63,12 @@ For his usual "batches of 7" request, see *Batches of 7* below instead.
 
 0. `git fetch origin main` and start from it. Run `node tools/verify_data.js`
    and read its **unreferenced drawings** list: Jon uploads sheets to
-   `pictures3/` through the web UI without saying so. `pictures3/` was at 580
-   files on 2026-12-22 (`ls pictures3 | wc -l`); at about 600 start `pictures4/`
-   and update README "Where drawings live" and the `pictures2/` row in
+   `pictures3/` or `pictures4/` through the web UI without saying so.
+   `pictures3/` is full (581 files on 2026-12-22); new drawings go in
+   `pictures4/` (`ls pictures4 | wc -l`). At about 600 start `pictures5/`:
+   add it to `PIC_DIRS` in `tools/verify_data.js`, the folder list in
+   `tools/entry.js`, the path triggers in `.github/workflows/thumbs.yml` and
+   `card-pages.yml`, README "Where drawings live" and the `pictures2/` row in
    `docs/reference.md`.
 1. **Duplicates:** `node tools/entry.js find <number> <brand>`. A `num: null`
    placeholder for the same invention gets filled, not duplicated.
@@ -93,7 +96,7 @@ For his usual "batches of 7" request, see *Batches of 7* below instead.
    (facts, brand-first title, `hook`, `clever`, `s`, `w`, images). Place it
    next to related cards (`entry.js near`). Register new `who[]` names in
    `BRANDS`/`INVENTORS` first. Add with `node tools/entry.js add`.
-5. `python3 tools/make_thumbs.py pictures3/<new first drawing>` for each.
+5. `python3 tools/make_thumbs.py pictures4/<new first drawing>` for each.
 6. `node tools/verify_data.js` and `node tools/smoke_test.js`
    (`cd tools && npm install` once).
 7. **Don't edit the shared lines**: not the end of CHANGELOG.md, not the top of
@@ -150,7 +153,7 @@ For his usual "batches of 7" request, see *Batches of 7* below instead.
   who: ["Trek"],      // filter tags; must be registered
   conf: "v",          // v verified | m story confirmed, number not | l draft
   hook:{en,fr}, clever:{en,fr}, s:{en,fr}, w:{en,fr},
-  imgs: [{src:"pictures3/US1234567A.png", alt:{en,fr}, caption:{en,fr}}],  // or img + imgAlt
+  imgs: [{src:"pictures4/US1234567A.png", alt:{en,fr}, caption:{en,fr}}],  // or img + imgAlt
   long:{en,fr}, searchUrl, recordUrl, nogp   // optional, rare
   note:{en,fr},       // optional: Jon's own words, shown first as "A note from Jon:"; never write one for him
 }

@@ -470,8 +470,8 @@ console.log('\npre-1995 patent-term mismatches (informational, not blocking):',
 const IMG_EXT = /\.(png|jpe?g|webp|gif|svg)$/i;
 const picDir = path.join(repoRoot, 'pictures');
 /* Drawings are split across folders so none passes GitHub's 1,000-entry
-   listing limit. pictures/ and pictures2/ are full; new uploads go to pictures3/. */
-const PIC_DIRS = ['pictures', 'pictures2', 'pictures3', 'pictures-not-a-bike'];  // pictures-not-a-bike/ = the non-bike Rabbit Hole (NB); pictures3/ = bike drawings
+   listing limit. pictures/, pictures2/ and pictures3/ are full; new uploads go to pictures4/. */
+const PIC_DIRS = ['pictures', 'pictures2', 'pictures3', 'pictures4', 'pictures-not-a-bike'];  // pictures-not-a-bike/ = the non-bike Rabbit Hole (NB); pictures3/ and pictures4/ = bike drawings
 const usedImgs = new Set([...html.matchAll(/(?:pictures[0-9]*|pictures-not-a-bike)\/([^"'\\\s]+)/g)].map(m => m[1]));
 const patentKey = f => f.replace(IMG_EXT, '').replace(/\.\d+$/, '');
 const usedKeys = new Set([...usedImgs].map(patentKey));
@@ -484,11 +484,11 @@ PIC_DIRS.forEach(dn => {
   if (all.length > 600) console.log(`  NOTE: ${dn}/ holds ${all.length} entries (keep under ~600; GitHub's web view truncates at 1,000)`);
   all.filter(f => IMG_EXT.test(f)).forEach(f => picFiles.push({ dn, f }));
   if (dn === 'pictures') {
-    /* pictures/ is closed at the files in tools/pictures_original.txt; new drawings go in pictures3/. */
+    /* pictures/ is closed at the files in tools/pictures_original.txt; new drawings go in pictures4/. */
     try {
       const orig = new Set(fs.readFileSync(path.join(repoRoot, 'tools', 'pictures_original.txt'), 'utf8').split('\n').filter(Boolean));
       const added = all.filter(f => IMG_EXT.test(f) && !orig.has(f));
-      if (added.length) console.log(`  WARNING: new drawing(s) in pictures/ -- move to pictures3/: ${added.join(', ')}`);
+      if (added.length) console.log(`  WARNING: new drawing(s) in pictures/ -- move to pictures4/: ${added.join(', ')}`);
     } catch (e) { /* list missing: skip */ }
   }
 });
