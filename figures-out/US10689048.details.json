@@ -1,0 +1,162 @@
+{
+ "number": "US10689048",
+ "title": "Bicycle with suspended crank and saddle",
+ "inventors": [
+  "Christopher P. D'Aluisio"
+ ],
+ "assignee_original": [
+  "Specialized Bicycle Components Inc",
+  "Ming Suey Precision Industrial Co., Ltd.",
+  "Specialized Bicycle Components, Inc.",
+  "Shuler Jerry N",
+  "Buell Motor Company, Inc.",
+  "Rockshox, Inc.",
+  "Outland Design Techologies, Inc.",
+  "Beyond Beryllium Fabrications",
+  "Gt Bicycles, Inc.",
+  "Busby; James S.",
+  "Gt Bicycles, Inc.",
+  "Ezryd, Llc",
+  "Currie Christopher S",
+  "Specialized Bicycle Components, Inc.",
+  "Flow Ag",
+  "Darrell W. Voss",
+  "Shuler Jerry N",
+  "Buell Motor Company, Inc.",
+  "Rockshox, Inc.",
+  "Outland Design Techologies, Inc.",
+  "Beyond Beryllium Fabrications",
+  "Busby; James S.",
+  "Gt Bicycles, Inc.",
+  "Gt Bicycles, Inc.",
+  "Ezryd, Llc",
+  "Currie Christopher S",
+  "Specialized Bicycle Components, Inc.",
+  "Flow Ag",
+  "Darrell W. Voss",
+  "Ming Suey Precision Industrial Co., Ltd."
+ ],
+ "assignee_current": [
+  "Specialized Bicycle Components Holding Co Inc"
+ ],
+ "application": "US15/876,964",
+ "priority_date": "2018-01-22",
+ "filing_date": "2018-01-22",
+ "publication_date": "2020-06-23",
+ "grant_date": "2020-06-23",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2038-06-18",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A bicycle comprises a main frame and a suspension assembly coupled to the main frame. The suspension assembly includes a dynamic crank support and a spring mechanism. The dynamic crank support is movable from an uncompressed position to a compressed position. The spring mechanism biases the dynamic crank support toward the uncompressed position. The suspension assembly further comprises a dynamic seat support coupled for movement with the dynamic crank support. For example, the dynamic seat support and the dynamic crank support can be rigidly coupled to each other and cooperatively form one bar of a four-bar linkage. An eccentric assembly is supported by the main frame and rotates about a first axis. The eccentric assembly pivotally supports the dynamic crank support for rotation about a second axis offset from the first axis. The spring mechanism preferably comprises a spring secured between the main frame and the eccentric assembly to rotationally bias the eccentric assembly.",
+ "family": [
+  "US10689048B2",
+  "US20190225291A1"
+ ],
+ "cites": [
+  {
+   "pn": "US4679811A",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "US5435584A",
+   "title": "Cycle rear suspension with shock absorber built into frame lug"
+  },
+  {
+   "pn": "US5452910A",
+   "title": "Rear wheel suspension for a bicycle and bicycle equipped therewith"
+  },
+  {
+   "pn": "US5628524A",
+   "title": "Bicycle wheel travel path for selectively applying chainstay lengthening effect and apparatus for providing same"
+  },
+  {
+   "pn": "US5772228A",
+   "title": "Integrated rear suspension for a bicycle frame"
+  },
+  {
+   "pn": "US6036213A",
+   "title": "Bicycle with shock absorbing rear assembly and common chain stay/shock absorber mounting bracket"
+  },
+  {
+   "pn": "US6073950A",
+   "title": "Bicycle with crank assembly suspension system"
+  },
+  {
+   "pn": "US6099010A",
+   "title": "Bicycle with crank assembly suspension system"
+  },
+  {
+   "pn": "US6349957B2",
+   "title": "Shock absorber for cycle and methodology incorporating the same"
+  },
+  {
+   "pn": "US7815207B2",
+   "title": "Rear wheel suspension system for a two-wheeled vehicle"
+  },
+  {
+   "pn": "US7891688B2",
+   "title": "Bicycle frame with articulating linkage mounting arrangement"
+  },
+  {
+   "pn": "US20160257371A1",
+   "title": "Two-wheeled vehicle with rear-wheel suspension"
+  },
+  {
+   "pn": "US20160368559A1",
+   "title": "Vehicle Terrain-Tracking Systems"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US11124258B2",
+   "title": "Bicycle bottom bracket set"
+  }
+ ],
+ "events": [
+  {
+   "date": "2018-01-22",
+   "type": "filed",
+   "title": "Application filed by Specialized Bicycle Components Inc"
+  },
+  {
+   "date": "2018-01-22",
+   "type": "priority",
+   "title": "Priority to US15/876,964"
+  },
+  {
+   "date": "2018-12-29",
+   "type": "reassignment",
+   "title": "Assigned to SPECIALIZED BICYCLE COMPONENTS, INC."
+  },
+  {
+   "date": "2019-07-25",
+   "type": "publication",
+   "title": "Publication of US20190225291A1"
+  },
+  {
+   "date": "2020-06-23",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2020-06-23",
+   "type": "publication",
+   "title": "Publication of US10689048B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2038-06-18",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

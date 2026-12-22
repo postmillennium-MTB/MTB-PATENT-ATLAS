@@ -1,0 +1,261 @@
+{
+ "number": "US10343748",
+ "title": "Electronic rear derailleur for bicycle",
+ "inventors": [
+  "Vince Tsai",
+  "Alfredo Sala"
+ ],
+ "assignee_original": [
+  "TH INDUSTRIES Co Ltd",
+  "Tien Hsin Industries Co., Ltd",
+  "彥豪金屬工業股份有限公司",
+  "Shimano Inc.",
+  "天心工業股份有限公司",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo Srl",
+  "Sram, Llc",
+  "Sram德国有限公司",
+  "珠海蓝图运动科技股份有限公司",
+  "Shimano Inc.",
+  "Ad-Ii Engineering Inc.",
+  "California Progressive Prod",
+  "California Progressive Products, Inc.",
+  "Maeda Industries, Ltd.",
+  "Shimano Industrial Company Limited",
+  "Shimano Inc.",
+  "F.S.A. S.R.L.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Tien Hsin Industries Co., Ltd.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Tektro Technology Corporation",
+  "Praxis Works LLC",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Campagnolo S.R.L.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Ad-Ii Engineering Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "California Progressive Prod",
+  "California Progressive Products, Inc.",
+  "Maeda Industries, Ltd.",
+  "Shimano Industrial Company Limited",
+  "Shimano Inc.",
+  "F.S.A. S.R.L.",
+  "F.S.A. S.R.L.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Tien Hsin Industries Co., Ltd.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Tektro Technology Corporation",
+  "Praxis Works LLC",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Campagnolo S.R.L.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Ad-Ii Engineering Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Tien Hsin Industries Co., Ltd"
+ ],
+ "assignee_current": [
+  "TH INDUSTRIES Co Ltd"
+ ],
+ "application": "US15/654,683",
+ "priority_date": "2017-07-19",
+ "filing_date": "2017-07-19",
+ "publication_date": "2019-07-09",
+ "grant_date": "2019-07-09",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2038-03-06",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "An electronic rear derailleur includes a driving unit, a gearbox, a base portion, and a derailleur portion. The gearbox includes a biasing member, a first power gear, a second power gear, a first passive gear, and a second passive gear. The first power gear connects with the driving unit. Force is transmitted from the first power gear to the second power gear through the biasing member. The second power gear meshes the first passive gear and the second passive gear. The first passive gear and the second passive gear are respectively used to allow relative rotation between the gearbox and the derailleur portion with respect to the base portion, whereby the chain of a bicycle can be moved to engage with different sprockets to achieve the purpose of shifting.",
+ "family": [
+  "US10343748B2",
+  "US20190023351A1"
+ ],
+ "cites": [
+  {
+   "pn": "US3863512A",
+   "title": "Shift mechanism for derailleur drive"
+  },
+  {
+   "pn": "US4041788A",
+   "title": "Electrical control for derailleur drive"
+  },
+  {
+   "pn": "US4469479A",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US4601682A",
+   "title": "Derailleur for a bicycle"
+  },
+  {
+   "pn": "US20020187867A1",
+   "title": "Hydraulic gear shift mechanism"
+  },
+  {
+   "pn": "US20070216130A1",
+   "title": "Bicycle Change Gear Mechanism"
+  },
+  {
+   "pn": "US20080227572A1",
+   "title": "Electrically operated derailleur with force overload protection"
+  },
+  {
+   "pn": "US20090210118A1",
+   "title": "Bicycle component calibration device"
+  },
+  {
+   "pn": "US20090215561A1",
+   "title": "Electrically operated derailleur with a power storing mechanism"
+  },
+  {
+   "pn": "US20090240858A1",
+   "title": "Wireless communication apparatus"
+  },
+  {
+   "pn": "US20120149509A1",
+   "title": "Actuator device for a bicycle gearshift and nut for such a device"
+  },
+  {
+   "pn": "US20140087901A1",
+   "title": "Rear derailleur"
+  },
+  {
+   "pn": "US20150111675A1",
+   "title": "Electromechanical rear derailleur"
+  },
+  {
+   "pn": "US20150259031A1",
+   "title": "Electronic rear derailleur"
+  },
+  {
+   "pn": "US20160152301A1",
+   "title": "Derailleur of a bicycle gearshift and method for electronically controlling a bicycle gearshift"
+  },
+  {
+   "pn": "US20160152303A1",
+   "title": "Derailleur of a bicycle gearshift and method for electronically controlling a bicycle gearshift"
+  },
+  {
+   "pn": "US20160375959A1",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US20170066501A1",
+   "title": "Belt-aligned derailleur"
+  },
+  {
+   "pn": "US9656723B1",
+   "title": "Electrical bicycle derailleur"
+  },
+  {
+   "pn": "US20170197685A1",
+   "title": "Chain guide sensor and methods of controling a bicycle"
+  },
+  {
+   "pn": "US20170320541A1",
+   "title": "Actuator device for a bicycle gearshift and respective bicycle gearshift"
+  },
+  {
+   "pn": "US20170334519A1",
+   "title": "Electric front derailleur"
+  },
+  {
+   "pn": "US20170343063A1",
+   "title": "Clutch unit of bicycle derailleur"
+  },
+  {
+   "pn": "US20180237104A1",
+   "title": "Bicycle electric rear derailleur"
+  },
+  {
+   "pn": "US20180244345A1",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US20180274623A1",
+   "title": "Fluid damper for a bicycle component"
+  },
+  {
+   "pn": "US20180354586A1",
+   "title": "Electric bicycle derailleur"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US11472509B2",
+   "title": "Rear deraileur of bicycle"
+  }
+ ],
+ "events": [
+  {
+   "date": "2017-07-19",
+   "type": "filed",
+   "title": "Application filed by TH INDUSTRIES Co Ltd"
+  },
+  {
+   "date": "2017-07-19",
+   "type": "priority",
+   "title": "Priority to US15/654,683"
+  },
+  {
+   "date": "2017-07-19",
+   "type": "reassignment",
+   "title": "Assigned to TH INDUSTRIES CO., LTD."
+  },
+  {
+   "date": "2019-01-24",
+   "type": "publication",
+   "title": "Publication of US20190023351A1"
+  },
+  {
+   "date": "2019-07-09",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2019-07-09",
+   "type": "publication",
+   "title": "Publication of US10343748B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2038-03-06",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}
