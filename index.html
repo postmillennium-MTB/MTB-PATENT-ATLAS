@@ -370,7 +370,12 @@ header::before{
 .lw-brand{flex:1;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 .lw-yr{font-family:var(--font-mono);font-size:var(--fs-label);color:var(--ink-soft);flex:none}
 .lw-foot{display:flex;justify-content:space-between;align-items:center;gap:var(--sp-2);margin-top:var(--sp-2)}
-.lw-count{font-family:var(--font-mono);font-size:var(--fs-2xs);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft)}
+.lw-count{font-family:var(--font-mono);font-size:var(--fs-2xs);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);min-width:0}
+.lw-actions{display:flex;gap:var(--sp-2);flex:none}
+/* "Show all": every tile shows, including 7+ that the phone layout hides. A theme too small to have more to reveal hides the button (see landingAllState). */
+.lw-grid.lw-all .lw-tile:nth-child(n+7){display:flex}
+.lw-all[data-fits="all"]{display:none}
+@media(min-width:640px){.lw-all[data-fits="wide"]{display:none}}
 /* Capped so the 3x3 fits one desktop screen with the rabbit holes peeking
    below it; uncapped, a 1280px window made each tile ~400px wide. */
 @media(min-width:640px){
@@ -4585,6 +4590,7 @@ const T = {
     statsTitle:"Atlas by the numbers",
     homeHolesH:"Pick a rabbit hole", homeReadStory:"Read the story →",
     wallThemesAria:"Picture themes", wallShuffle:"Shuffle", wallShuffleAria:"Show other drawings from this theme",
+    wallShowAll:"Show all", wallShowAllAria:n=>`Show all ${n} drawings in this theme`, wallShowFewer:"Show fewer", wallShowFewerAria:"Show fewer drawings from this theme",
     wallCount:n=>`${n} drawings in this theme`, wallTileAria:(brand,y,title)=>`${brand}, ${y}: ${title}`,
     homeKicker:(n,first,now)=>`${n} patents · ${first}–${now} · every one sourced`,
     homeHeadline:"Who invented your bike?",
@@ -4803,6 +4809,7 @@ const T = {
     statsTitle:"L'atlas en chiffres",
     homeHolesH:"Choisissez une piste", homeReadStory:"Lire l'histoire →",
     wallThemesAria:"Thèmes en images", wallShuffle:"Mélanger", wallShuffleAria:"Afficher d'autres dessins de ce thème",
+    wallShowAll:"Tout afficher", wallShowAllAria:n=>`Afficher les ${n} dessins de ce thème`, wallShowFewer:"Afficher moins", wallShowFewerAria:"Afficher moins de dessins de ce thème",
     wallCount:n=>`${n} dessins dans ce thème`, wallTileAria:(brand,y,title)=>`${brand}, ${y} : ${title}`,
     homeKicker:(n,first,now)=>`${n} brevets · ${first}–${now} · tous sourcés`,
     homeHeadline:"Qui a inventé votre vélo ?",
@@ -8524,6 +8531,10 @@ const LANDING_START_FROM_URL=(()=>{
   catch(e){ return null; }
 })();
 let landingKey=null, landingChosen=!!LANDING_START_FROM_URL, landingTiles=null;
+/* "Show all": the theme whose whole pool is on the wall, oldest first, instead of the few random tiles. Keyed by
+   theme so that picking another chip ends it with nothing else having to reset it; Shuffle and "Show fewer" clear it. */
+let landingAllKey=null;
+const landingShowingAll=()=>landingAllKey!==null && landingAllKey===landingKey;
 /* True once the reader has left the default theme (a chip, or a link that
    lands elsewhere): from then on every chip row shows, not just the default's.
    It stays true for the visit, so going back to the default keeps all rows. */
@@ -8567,6 +8578,7 @@ function landingTheme(){
 }
 function landingPick(){
   const th=landingTheme(); if(!th) return [];
+  if(landingShowingAll()) return landingPool(th).slice().sort((a,b)=>a.y-b.y||cardRef(a).localeCompare(cardRef(b)));   // the same order on every call, in either language
   if(!landingTiles){
     const a=landingPool(th).slice();
     for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; }
@@ -8617,11 +8629,23 @@ function landingWhere(th){
   const name=th.sub ? `${tx(th.label)} ${tx(th.sub)}` : tx(th.label);
   return `${row?tx(row.label)+" · ":""}${name} · ${t("wallCount",landingPool(th).length)}`;
 }
+/* The "Show all" button: its words, its aria state, and whether it has anything to add. On a phone only 6 tiles show and from 640px 9 do
+   (see .lw-tile:nth-child(n+7)), so a theme of 9 or fewer has nothing more to reveal at that width and the button hides itself there (CSS, data-fits). */
+function landingAllState(th){
+  const n=landingPool(th).length, on=landingShowingAll();
+  return {on, fits:n<=LANDING_WALL_MIN?"all":n<=LANDING_WALL_TILES?"wide":"", text:t(on?"wallShowFewer":"wallShowAll"), aria:t(on?"wallShowFewerAria":"wallShowAllAria",n)};
+}
+function landingSyncAll(th){
+  const b=$("#lwAll"); if(!b||!th) return;
+  const a=landingAllState(th);
+  b.textContent=a.text; b.setAttribute("aria-label",a.aria); b.setAttribute("aria-expanded",String(a.on));
+  if(a.fits) b.dataset.fits=a.fits; else delete b.dataset.fits;
+}
 function landingTilesHTML(){
   return landingPick().map((d,i)=>{
     const src=firstDrawing(d), brand=landingBrand(d);
     return `<button type="button" class="lw-tile" data-lwi="${i}" aria-label="${mgEsc(t("wallTileAria",brand,d.y,stripCardLinks(tx(d.t))))}">
-      <span class="lw-pic"><img src="${thumbSrc(src)}" data-full="${src}" onerror="thumbFallback(this)" alt="" decoding="async"></span>
+      <span class="lw-pic"><img src="${thumbSrc(src)}" data-full="${src}" onerror="thumbFallback(this)" alt="" decoding="async"${landingShowingAll()?' loading="lazy"':""}></span>
       <span class="lw-cap">${stDotHTML(d)}<span class="lw-brand">${mgEsc(brand)}</span><span class="lw-yr">${d.y}</span></span>
     </button>`;
   }).join("");
@@ -8631,9 +8655,12 @@ function landingWallHTML(){
   const chips=landingChipsHTML(); // may set landingRowsOpen
   return `<section class="home-sec lw" id="landingWall">
     <div class="lw-rows${landingRowsOpen?" lw-open":""}" id="lwChips" role="group" aria-label="${t("wallThemesAria")}">${chips}</div>
-    <div class="lw-grid" id="lwGrid">${landingTilesHTML()}</div>
+    <div class="lw-grid${landingShowingAll()?" lw-all":""}" id="lwGrid">${landingTilesHTML()}</div>
     <div class="lw-foot"><span class="lw-count" id="lwCount">${landingWhere(th)}</span>
-      <button type="button" class="mini-btn lw-shuffle" id="lwShuffle" aria-label="${t("wallShuffleAria")}">${t("wallShuffle")}</button></div>
+      <span class="lw-actions">
+        <button type="button" class="mini-btn lw-all" id="lwAll" aria-controls="lwGrid"${(a=>`${a.fits?` data-fits="${a.fits}"`:""} aria-expanded="${a.on}" aria-label="${mgEsc(a.aria)}">${a.text}`)(landingAllState(th))}</button>
+        <button type="button" class="mini-btn lw-shuffle" id="lwShuffle" aria-label="${t("wallShuffleAria")}">${t("wallShuffle")}</button>
+      </span></div>
   </section>`;
 }
 /* Opens a wall tile's card in a list of just that theme's drawings, so
@@ -8715,6 +8742,8 @@ function paintLandingWall(){
   const grid=$("#lwGrid"), chips=$("#lwChips"), count=$("#lwCount"), th=landingTheme();
   if(!grid||!th) return;
   grid.innerHTML=landingTilesHTML();
+  grid.classList.toggle("lw-all",landingShowingAll());
+  landingSyncAll(th);
   playIn(grid);
   chips.querySelectorAll(".lw-chip").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lw===th.key)));
   count.textContent=landingWhere(th);
@@ -8734,7 +8763,15 @@ function wireLandingWall(){
     const d=landingPick()[Number(b.dataset.lwi)];
     if(d) openInTheme(landingKey,cardRef(d));
   };
-  if(shuffle) shuffle.onclick=()=>{ landingTiles=null; paintLandingWall(); };
+  /* Collapsing from the bottom of a long grid would leave the reader far below the wall, so bring the wall back into view. */
+  const collapsed=wasAll=>{ if(wasAll) $("#landingWall")?.scrollIntoView({block:"nearest"}); };
+  if(shuffle) shuffle.onclick=()=>{ const was=landingShowingAll(); landingAllKey=null; landingTiles=null; paintLandingWall(); collapsed(was); };
+  const all=$("#lwAll");
+  if(all) all.onclick=()=>{
+    const was=landingShowingAll();
+    landingAllKey=was?null:landingKey;
+    paintLandingWall(); collapsed(was);
+  };
   // Bring the selected chip into view if a deep link picked one off-screen in its row.
   const on=chips.querySelector('[aria-pressed="true"]'), sc=on&&on.parentNode;
   if(sc && sc.scrollWidth>sc.clientWidth) sc.scrollLeft=Math.max(0,on.offsetLeft-sc.offsetLeft-16);

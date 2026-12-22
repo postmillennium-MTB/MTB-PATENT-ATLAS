@@ -543,7 +543,41 @@ const MIN_EXPECTED_CARDS = 1; // any of these terms returning 0 is itself suspic
     }
     await ctx.close();
   }
-  for (const [url, want] of [['?start=litigation', 'litigation'], ['#start=drivetrains', 'drivetrains'], ['#start=hubs-wheels', 'hubs-wheels'], ['#start=rear-2020s', 'rear-2020s'], ['?start=no-such-theme', null], ['', null]]) {
+  /* "Show all": the wall's button puts every drawing of the theme on screen (oldest first, all visible even on a
+     phone, where tiles 7+ are normally hidden), "Show fewer" brings the same few back, and Shuffle or another
+     theme ends it. */
+  {
+    const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
+    const p = await ctx.newPage();
+    const errs = [];
+    p.on('pageerror', e => errs.push(e.message));
+    await p.goto(filePath + '#start=rear-2010s');
+    await p.waitForTimeout(700);
+    const read = () => p.evaluate(() => {
+      const tiles = [...document.querySelectorAll('#lwGrid .lw-tile')], b = document.getElementById('lwAll');
+      const yrs = tiles.map(t => +t.querySelector('.lw-yr').textContent);
+      return { dom: tiles.length, visible: tiles.filter(t => t.offsetParent !== null).length, sorted: yrs.every((y, i) => !i || yrs[i - 1] <= y),
+               expanded: b.getAttribute('aria-expanded'), pool: landingPool(landingTheme()).length, refs: landingPick().map(cardRef).join() };
+    });
+    const a = await read();
+    await p.click('#lwAll'); await p.waitForTimeout(300);
+    const b = await read();
+    await p.click('#lwAll'); await p.waitForTimeout(300);
+    const c = await read();
+    await p.click('#lwAll'); await p.waitForTimeout(200); await p.click('#lwShuffle'); await p.waitForTimeout(300);
+    const d = await read();
+    await p.click('#lwAll'); await p.waitForTimeout(200); await p.click('.lw-chip[data-lw="front"]'); await p.waitForTimeout(300);
+    const e = await read();
+    const good = a.expanded === 'false' && a.dom === 9
+      && b.expanded === 'true' && b.dom === b.pool && b.visible === b.pool && b.sorted
+      && c.expanded === 'false' && c.refs === a.refs
+      && d.expanded === 'false' && d.dom === 9
+      && e.expanded === 'false' && e.dom === 9;
+    console.log(`landing Show all: ${a.dom} -> ${b.dom} of ${b.pool} (${b.visible} visible, oldest first ${b.sorted}) -> back to the same ${c.dom}; Shuffle collapses ${d.dom}; new theme collapses ${e.dom}; errors: ${JSON.stringify(errs)}`);
+    if (!good || errs.length) { failed = true; console.error('::error::The landing wall "Show all" button misbehaved.'); }
+    await ctx.close();
+  }
+  for (const [url, want] of [['?start=litigation', 'litigation'],['#start=drivetrains', 'drivetrains'], ['#start=hubs-wheels', 'hubs-wheels'], ['#start=rear-2020s', 'rear-2020s'], ['?start=no-such-theme', null], ['', null]]) {
     const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
     const p = await ctx.newPage();
     const errs = [];
