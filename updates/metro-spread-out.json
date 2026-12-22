@@ -1,0 +1,3 @@
+{
+  "readme": "Constellation, Metro view: Spread out now keeps every neighbour on its own category line instead of pulling it off into a ring. Each line's neighbours take separate rows (never nearer another line than their own) so their names do not overlap, the line is drawn through the moved stations, and the view zooms to frame the named ones. Years stay true; only on a screen too narrow to fit them at a readable zoom are the empty gaps between them shortened. Put back returns every station. Map, Blueprint and Trail map are unchanged. Smoke test covers it. Checked in a desktop and a phone-sized browser, not on a real iPhone."
+}

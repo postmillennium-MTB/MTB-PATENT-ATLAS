@@ -7005,9 +7005,7 @@ function citeDraw(){
   const spreadOn=!!(sel&&CITE.spread&&CITE.spread.node===sel);
   if(spreadOn){                                          // after Spread out: label the most relevant links that fit (see citeRelevance)
     budget=Math.max(3,Math.min(CITE_SPREAD_LABELS,Math.round(W*H/CITE_SPREAD_LABEL_AREA)));
-    const fam=new Set(); for(const l of ls){ if(!l.fam) continue; if(l.s===sel) fam.add(l.d); if(l.d===sel) fam.add(l.s); }
-    const rel=n=>(fam.has(n)?1e6:0)+(n.kind==="card"&&n.cat===sel.cat?1e4:0)+(n.cin||0)*10-Math.abs((n.y||0)-(sel.y||0))/100;
-    ranked=[...near].filter(n=>n!==sel).sort((a,b)=>rel(b)-rel(a));
+    ranked=citeSpreadRank(sel,near,ls);
     want=[sel].concat(ranked.slice(0,budget*3));
   }
   else if(sel){ ranked=[...near].filter(n=>n!==sel).sort((a,b)=>(b.cin||0)-(a.cin||0)); want=[sel].concat(ranked.slice(0,CITE_LABEL_NEIGHBOR_MAX)); }
@@ -7111,6 +7109,16 @@ function citeDrawTerrain(ctx,ns,dim){
 }
 /* Metro: decade bands and year labels behind, one line per category through its stations (octilinear jogs), badges pinned at the left edge. */
 const citeMetroX = y => y<1970?(y-1970)*CITE_METRO_OLD_PX:(y-1970)*CITE_METRO_YEAR_PX;
+/* A line runs through its stations in year order. After Spread out a few may have slid along it (shortened year gaps): they are then
+   merged back in by their new position, so the line does not double back across the map. */
+function citeLaneOrder(L){
+  if(!CITE.spread) return L.ids;
+  const slid=n=>n.x!==n.hx; if(!L.ids.some(slid)) return L.ids;
+  const mv=L.ids.filter(slid).sort((a,b)=>a.x-b.x), out=[]; let j=0;
+  for(const n of L.ids){ if(slid(n)) continue; while(j<mv.length&&mv[j].x<=n.x) out.push(mv[j++]); out.push(n); }
+  while(j<mv.length) out.push(mv[j++]);
+  return out;
+}
 function citeDrawMetroBack(ctx,C,W,H){
   const k=CITE.k, tx=CITE.tx, step=k<.35?20:10; let lastX=-1e9;
   ctx.font=`700 11px ${C.font}`; ctx.textAlign="center"; ctx.textBaseline="top";
@@ -7124,7 +7132,7 @@ function citeDrawMetroBack(ctx,C,W,H){
   for(const L of CITE.lanes){
     const on=CITE.cats.has(L.cat); ctx.globalAlpha=on?(sel||CITE.q?.5:1):.12; ctx.strokeStyle=CAT_COLORS[L.cat]; ctx.lineWidth=Math.max(3,Math.min(5.5,6.5*Math.pow(k,.6)));
     ctx.beginPath(); let px=0,py=0,first=true;
-    for(const n of L.ids){ if(n.pinned||n.held) continue;
+    for(const n of citeLaneOrder(L)){ if(n.pinned||n.held) continue;
       const x=n.sx, y=n.sy;
       if(first){ ctx.moveTo(x,y); first=false; }
       else { const dx=x-px, dy=y-py, ad=Math.abs(dy);
@@ -7234,6 +7242,72 @@ function citeSpreadTween(items,v0,v1,done){
   const step=now=>{ if(activeTab!=="cite") return; const u=Math.min(1,(now-t0)/CITE_SPREAD_MS); if(u<1){ apply(citeEase(u)); requestAnimationFrame(step); } else fin(); };
   requestAnimationFrame(step);
 }
+/* Which of a selected dot's neighbours deserve a name first after Spread out: family relatives, then the same line, then the most cited, then the closest in years. */
+function citeSpreadRank(sel,cands,ls){
+  const fam=new Set(); for(const l of ls){ if(!l.fam) continue; if(l.s===sel) fam.add(l.d); if(l.d===sel) fam.add(l.s); }
+  const rel=n=>(fam.has(n)?1e6:0)+(n.kind==="card"&&n.cat===sel.cat?1e4:0)+(n.cin||0)*10-Math.abs((n.y||0)-(sel.y||0))/100;
+  return [...cands].filter(n=>n!==sel).sort((a,b)=>rel(b)-rel(a));
+}
+/* Metro: Spread out keeps every neighbour on its own line. Each line's neighbours that carry a name take separate rows
+   (CITE_METRO_SPREAD_ROW_PX apart, at most CITE_METRO_SPREAD_ROWS either side of the line's centre, and never nearer another line
+   than their own) so no name sits on another, and the view zooms to frame them. A station keeps its year unless the named dots
+   could not then fit at a readable zoom (a 1910s patent cited by 2010s ones on a phone): the empty gaps between them are
+   shortened, order kept and the chosen dot anchored. The line is still drawn through the moved stations (citeDrawMetroBack).
+   Rows are packed in screen pixels, so packing and zoom are solved together: pack at a zoom, see what zoom fits, repack, until
+   they agree. Returns the moves for citeSpreadTween and the view they end in. */
+const CITE_METRO_SPREAD_ROW_PX = 18;    // between two stations stacked on one line
+const CITE_METRO_SPREAD_ROWS = 5;       // rows used either side of a line's centre (fewer where the next line is close)
+const CITE_METRO_SPREAD_KMIN = .2;      // never zoom out further than this to fit the named dots
+const CITE_METRO_SPREAD_KREAD = .4;     // below this zoom the years are squeezed instead
+const CITE_METRO_SPREAD_PAD = { l:96, r:20, t:58, b:30 };   // the left clears the line badges, the top the selection chip
+function citeSpreadMetro(c,list){
+  const W=CITE.W, H=CITE.H, V=CITE_VIEW_PAL.metro, P=CITE_METRO_SPREAD_PAD, ctx=document.getElementById("cmCanvas").getContext("2d");
+  ctx.font=`${V.fw}${V.fs}px ${V.font}`;
+  const lane=new Map(CITE.lanes.map(L=>[L.cat,L])), all=[c].concat(list).filter(n=>lane.has(n.cat));
+  const ranked=citeSpreadRank(c,list,citeLinks()), rk=new Map(ranked.map((n,i)=>[n,i]));
+  const budget=Math.max(3,Math.min(CITE_SPREAD_LABELS,Math.round(W*H/CITE_SPREAD_LABEL_AREA))), named=new Set(ranked.slice(0,budget)); named.add(c);
+  const lw=new Map(all.map(n=>[n,named.has(n)?Math.min(260,ctx.measureText(citeLabel(n)).width)+14:12]));   // px a station and its name take up to its right
+  const fitSet=all.filter(n=>named.has(n));                                                               // the view frames the dots that get a name; the rest are spread but may lie off screen
+  const res0=Math.min(.3*W,Math.max(...fitSet.map(n=>lw.get(n))));                                        // room kept for a name when deciding whether the years must be squeezed
+  const xs=[...new Set(fitSet.map(n=>n.x))].sort((a,b)=>a-b), gaps=xs.slice(1).map((x,i)=>x-xs[i]), spanMax=Math.max(80,(W-P.l-P.r-res0)/CITE_METRO_SPREAD_KREAD);
+  const total=g=>gaps.reduce((t0,d)=>t0+Math.min(d,g),0);
+  let G=Infinity; if(total(Infinity)>spanMax){ let lo=12, hi=spanMax; for(let i=0;i<24;i++){ const m=(lo+hi)/2; if(total(m)>spanMax) hi=m; else lo=m; } G=lo; }   // longest gap kept between two named dots
+  const ic=xs.indexOf(c.x), by=[]; by[ic]=c.x;
+  for(let i=ic+1;i<xs.length;i++) by[i]=by[i-1]+Math.min(gaps[i-1],G);
+  for(let i=ic-1;i>=0;i--) by[i]=by[i+1]-Math.min(gaps[i],G);
+  const mapX=x=>{ if(G===Infinity) return x; const j=xs.findIndex(v=>v>=x);
+    if(j<0) return by[xs.length-1]+x-xs[xs.length-1]; if(j===0||xs[j]===x) return by[j]+x-xs[j];
+    return by[j-1]+(x-xs[j-1])*(by[j]-by[j-1])/(xs[j]-xs[j-1]); };
+  const nx=new Map(all.map(n=>[n,mapX(n.x)]));
+  const pack=k=>{
+    const pitch=CITE_METRO_SPREAD_ROW_PX/k, pos=new Map();
+    for(const [cat,L] of lane){
+      const mine=all.filter(n=>n.cat===cat); if(!mine.length) continue;
+      const lim=.42*Math.min(Infinity,...CITE.lanes.filter(M=>M!==L).map(M=>Math.abs(M.cy-L.cy)));       // a station stays nearer its own line than any other
+      const slots0=[]; for(let j=-CITE_METRO_SPREAD_ROWS;j<=CITE_METRO_SPREAD_ROWS;j++) if(Math.abs(j*pitch)<=lim) slots0.push(L.cy+j*pitch);
+      const placed=[];
+      if(c.cat===cat){ placed.push({x0:nx.get(c)-6/k,x1:nx.get(c)+lw.get(c)/k,y:c.y_}); pos.set(c,c.y_); }     // the chosen dot stays put
+      for(const n of mine.filter(o=>o!==c).sort((a,b)=>rk.get(a)-rk.get(b))){
+        const x0=nx.get(n)-6/k, x1=nx.get(n)+lw.get(n)/k;
+        const slots=slots0.slice().sort((a,b)=>Math.abs(a-n.y_)-Math.abs(b-n.y_)||Math.abs(a-L.cy)-Math.abs(b-L.cy));   // the free row nearest where it already is
+        const y=slots.find(s=>!placed.some(p=>Math.abs(p.y-s)<pitch*.9&&p.x0<x1&&p.x1>x0));
+        const ny=y===undefined?n.y_:y; placed.push({x0,x1,y:ny}); pos.set(n,ny);                            // no free row: it stays where it is
+      }
+    }
+    return pos;
+  };
+  const fit=pos=>{
+    let xa=1e9, xb=-1e9, ya=1e9, yb=-1e9;
+    for(const n of fitSet){ const y=pos.has(n)?pos.get(n):n.y_, x=nx.get(n); xa=Math.min(xa,x); xb=Math.max(xb,x); ya=Math.min(ya,y); yb=Math.max(yb,y); }
+    const res=Math.min(.3*W,Math.max(...fitSet.filter(n=>nx.get(n)===xb).map(n=>lw.get(n))));            // room for the right-most name (the drawing flips or shortens it if there is less)
+    const kx=xb>xa?Math.max(1,W-P.l-P.r-res)/(xb-xa):Infinity, ky=yb>ya?(H-P.t-P.b)/(yb-ya):Infinity, k=Math.max(CITE_METRO_SPREAD_KMIN,Math.min(2.4,kx,ky));
+    const span=(xb-xa)*k+res;
+    return { k, tx:P.l+Math.max(0,W-P.l-P.r-span)/2-xa*k, ty:P.t+Math.max(0,H-P.t-P.b-(yb-ya)*k)/2-ya*k };
+  };
+  let k=fit(new Map()).k, pos=pack(k), v=fit(pos);
+  for(let i=0;i<8&&v.k<k*.97;i++){ k=v.k; pos=pack(k); v=fit(pos); }                                          // a tighter packing needs more room: settle the two together
+  return { items:all.map(n=>({n,a:[n.x,n.y_,n.z],b:[nx.get(n),pos.has(n)?pos.get(n):n.y_,0]})), view:v };
+}
 function citeSpread(){
   const c=CITE.sel; if(!c||!CITE.W) return;
   CITE.spin=false; const sb=document.getElementById("cmSpin"); if(sb) sb.setAttribute("aria-pressed","false");
@@ -7248,6 +7322,13 @@ function citeSpread(){
   const sp0=CITE.spread, saved=sp0?sp0.saved.filter(o=>o.n!==c&&!list.includes(o.n)):[];   // a spread of another dot stays as it was; its put-back data is dropped
   const keep=new Map(); [c].concat(list).forEach(n=>keep.set(n,{n,x:n.x,y_:n.y_,z:n.z,pinned:!!n.pinned}));
   const view={k:CITE.k,tx:CITE.tx,ty:CITE.ty};
+  if(CITE.view==="metro"){                                // the metro keeps every neighbour on its own line (see citeSpreadMetro); nothing is pinned, so each line still runs through its stations
+    const plan=citeSpreadMetro(c,list);
+    CITE.spread={node:c,saved:saved.concat([...keep.values()]),view};
+    citeSelChip();
+    citeSpreadTween(plan.items,{k:CITE.k,tx:CITE.tx,ty:CITE.ty},plan.view,()=>citeSyncReset());
+    return;
+  }
   const cy=Math.cos(CITE.yaw), sy=Math.sin(CITE.yaw), cp=Math.cos(CITE.pitch), sp=Math.sin(CITE.pitch);
   const R=[cy,0,sy], U=[sp*sy,cp,-sp*cy];                 // screen-right and screen-down, in cloud coordinates: rings lie flat to the screen
   const fan=list.length<=CITE_SPREAD_FAN_MAX;               // a few neighbours fan out to one side (the right) instead of ringing the dot: labels then have the open side to themselves

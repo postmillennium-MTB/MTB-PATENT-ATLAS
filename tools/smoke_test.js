@@ -693,6 +693,31 @@ const MIN_EXPECTED_CARDS = 1; // any of these terms returning 0 is itself suspic
     })();
     console.log(`constellation Back and Forward buttons: Back returns to the first dot, Forward returns to the second, a new pick clears Forward: ${back.ok}`);
     if (!back.ok) { console.error(`::error::The constellation Back/Forward buttons misbehaved: ${JSON.stringify(back)}`); process.exitCode = 1; }
+    /* Metro Spread out: the neighbours separate but every one stays on its own line (the nearest line centre is its own), nothing is pinned,
+       the chosen dot and some neighbours are on screen, and Put back returns every station exactly. */
+    const metroSpread = await (async () => {
+      await p.evaluate(() => { citeSelect(null); CITE.back = []; CITE.fwd = []; citeSetView('metro'); });
+      await p.waitForTimeout(600);
+      const ref = await p.evaluate(() => { for (const x of CITE.N) { const nb = citeNeighbors(x); const c = new Set(nb.out.concat(nb.inn).map(o => o.n)).size; if (c >= 5 && c <= 9) return x.ref; } return null; });
+      if (!ref) return { ok: false, ref };
+      await p.evaluate(r => { const n = CITE.N.find(x => x.ref === r); citeSelect(n); citeFlyTo(n); }, ref); await p.waitForTimeout(1200);
+      const orig = await p.evaluate(() => CITE.N.map(n => [n.ref, n.x, n.y_]));
+      await p.click('[data-cm-spread]'); await p.waitForTimeout(1400);
+      const r = await p.evaluate(() => {
+        const c = CITE.sel, nb = citeNeighbors(c), list = [...new Set(nb.out.concat(nb.inn).map(o => o.n))], L = CITE.lanes;
+        const nearest = y => L.reduce((a, l) => Math.abs(l.cy - y) < Math.abs(a.cy - y) ? l : a).cat;
+        const on = n => n.sx >= 0 && n.sx <= CITE.W && n.sy >= 0 && n.sy <= CITE.H;
+        return { offLine: [c].concat(list).filter(n => nearest(n.y_) !== n.cat).length, pinned: list.filter(n => n.pinned).length, moved: list.filter(n => Math.abs(n.y_ - n.hy) > .5 || Math.abs(n.x - n.hx) > .5).length,
+                 selOn: on(c), nOn: list.filter(on).length, putBack: document.querySelector('[data-cm-spread]').textContent === t('cmapSpreadBack') };
+      });
+      await p.click('[data-cm-spread]'); await p.waitForTimeout(1400);
+      const left = await p.evaluate(o => { const m = new Map(o.map(a => [a[0], a])); return CITE.N.filter(n => Math.abs(m.get(n.ref)[1] - n.x) > .5 || Math.abs(m.get(n.ref)[2] - n.y_) > .5).length; }, orig);
+      await p.evaluate(() => { citeSelect(null); CITE.back = []; CITE.fwd = []; citeSetView('map'); });
+      await p.waitForTimeout(600);
+      return Object.assign({ ok: r.offLine === 0 && r.pinned === 0 && r.moved > 0 && r.selOn && r.nOn >= 3 && r.putBack && left === 0, left }, r);
+    })();
+    console.log(`constellation Metro Spread out keeps neighbours on their lines: ${metroSpread.ok} (${JSON.stringify(metroSpread)})`);
+    if (!metroSpread.ok) { console.error(`::error::Spread out in the Metro view misbehaved: ${JSON.stringify(metroSpread)}`); process.exitCode = 1; }
     /* Label-other-dots button: hidden until more than 25 dots are highlighted; each press names dots not just named (repeats only at the end of a round), never more than the first page. */
     const relabel = await (async () => {
       await p.evaluate(() => { citeSelect(null); CITE.back = []; CITE.fwd = []; });
