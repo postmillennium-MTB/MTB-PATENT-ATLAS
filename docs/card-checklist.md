@@ -38,6 +38,14 @@ broken, so you don't have to police them by eye.
       pre-grant publication of a granted application, no abandoned
       applications (name those in `s`). `exp` = latest expiry of a granted
       member in force; `s` says which member ends when if they differ.
+- [ ] **Made in.** When a product is made in the country it was invented in
+      (USA, Canada, Germany, Austria, France, Switzerland…) and a source says
+      so (the maker's own page or "Made in …" marking, a review), say it in
+      `w` with the source linked, e.g. "made in Chino, California, USA". No
+      source, no line: never infer a country of manufacture. Taiwan and China
+      are so common that they are not mentioned unless they are part of the
+      story (Jon, 2026-12-22). Brand's headquarters country/state goes in
+      `BRAND_HQ`, so searching "Austria" or "California" finds the card.
 - [ ] New `who[]` names registered in `BRANDS` / `INVENTORS` first. **(checked)**
       Inventors only for recurring, notable people.
 
