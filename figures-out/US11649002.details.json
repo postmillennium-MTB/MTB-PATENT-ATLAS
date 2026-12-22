@@ -1,0 +1,348 @@
+{
+ "number": "US11649002",
+ "title": "Seat post control system",
+ "inventors": [
+  "Christopher Shipman",
+  "Brian Jordan",
+  "Sage Hahn"
+ ],
+ "assignee_original": [
+  "SRAM LLC",
+  "Greenroom Holdings Ltd.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Giant Manufacturing Co., Ltd.",
+  "David Watson",
+  "J.D Components Co., Ltd.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "D3 Innovation Inc.",
+  "Fox Factory, Inc.",
+  "Bmc Switzerland Ag",
+  "D3 Innovation Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "D3 Innovation Inc.",
+  "川崎車両株式会社",
+  "株式会社シマノ",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Fox Robert C",
+  "Specialized Bicycle Components",
+  "Fox Factory, Inc.",
+  "广州市完美车业有限公司",
+  "乐视体育文化产业发展（北京）有限公司",
+  "Specialized Bicycle Components, Inc.",
+  "Shimano Inc.",
+  "島野股份有限公司",
+  "程炽坤",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "日商島野股份有限公司",
+  "Sram, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "David Watson",
+  "Shimano Inc.",
+  "DT Swiss AG",
+  "Shimano Inc.",
+  "Crank Brothers, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Fox Robert C",
+  "Specialized Bicycle Components",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "乐视体育文化产业发展（北京）有限公司",
+  "島野股份有限公司",
+  "Shimano Inc.",
+  "广州市完美车业有限公司",
+  "Sram, Llc",
+  "什拉姆有限责任公司",
+  "美商速聯有限責任公司",
+  "Shimano Inc.",
+  "日商島野股份有限公司",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "程炽坤",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "David Watson",
+  "Shimano Inc.",
+  "DT Swiss AG",
+  "Shimano Inc.",
+  "Crank Brothers, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "David Watson",
+  "David Watson",
+  "Greenroom Holdings Ltd.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Giant Manufacturing Co., Ltd.",
+  "Giant Manufacturing Co., Ltd.",
+  "Shimano Inc.",
+  "J.D Components Co., Ltd.",
+  "J.D Components Co., Ltd.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc"
+ ],
+ "assignee_current": [
+  "SRAM LLC"
+ ],
+ "application": "US16/451,391",
+ "priority_date": "2018-11-02",
+ "filing_date": "2019-06-25",
+ "publication_date": "2023-05-16",
+ "grant_date": "2023-05-16",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2041-04-11",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A seat post assembly includes a seat post that is electrically adjustable in height. The adjustability may be based on one or more pressures sensed by one or more sensors within the seat post assembly, respectively. The disclosed seat post assembly includes an electronics module. The electronics module may be carried under the seat or saddle and may include a pressure sensor or pressure sensor circuitry.",
+ "family": [
+  "CN111137380A",
+  "DE102019007232A1",
+  "TW202023882A",
+  "TWI805863B",
+  "US11649002B2",
+  "US12312034B2",
+  "US20200140029A1",
+  "US20230211845A1"
+ ],
+ "cites": [
+  {
+   "pn": "US20060289258A1",
+   "title": "Damper with pressure-sensitive compression damping"
+  },
+  {
+   "pn": "TW201006719A",
+   "title": "Vertically adjustable bicycle assembly"
+  },
+  {
+   "pn": "US20130221713A1",
+   "title": "Seat post"
+  },
+  {
+   "pn": "CN105882801A",
+   "title": "Front fork intelligent lock device"
+  },
+  {
+   "pn": "CN105882807A",
+   "title": "Saddle lifting device and bicycle"
+  },
+  {
+   "pn": "EP3081473A1",
+   "title": "Adjustable saddle post system"
+  },
+  {
+   "pn": "US9540063B1",
+   "title": "Bicycle actuation structure and bicycle seatpost assembly"
+  },
+  {
+   "pn": "TW201713539A",
+   "title": "Bicycle and electrical seatpost assembly"
+  },
+  {
+   "pn": "CN107662674A",
+   "title": "It is a kind of can power seat height shared bicycle"
+  },
+  {
+   "pn": "US20180186419A1",
+   "title": "Adjustable seatpost"
+  },
+  {
+   "pn": "US20180244330A1",
+   "title": "Bicycle telescopic apparatus"
+  },
+  {
+   "pn": "TW201832979A",
+   "title": "Bicycle electric telescopic apparatus, bicycle power supply system, and bicycle electric component system"
+  },
+  {
+   "pn": "US20190002050A1",
+   "title": "Seat post assembly"
+  },
+  {
+   "pn": "US20190039669A1",
+   "title": "Adjustable assembly for a bicycle"
+  },
+  {
+   "pn": "US20190061852A1",
+   "title": "Height adjustable seatpost assembly"
+  },
+  {
+   "pn": "US20190061851A1",
+   "title": "Electric seatpost assembly"
+  },
+  {
+   "pn": "US20190193800A1",
+   "title": "Bicycle telescopic apparatus"
+  },
+  {
+   "pn": "US20190193802A1",
+   "title": "Bicycle seatpost assembly"
+  },
+  {
+   "pn": "US20190233041A1",
+   "title": "Device for adjusting a seat position of a bicycle seat"
+  },
+  {
+   "pn": "DE102019106615A1",
+   "title": "TELESCOPE DEVICE"
+  },
+  {
+   "pn": "EP3552941A1",
+   "title": "Bicycle, bicycle module, and method"
+  },
+  {
+   "pn": "US20190351966A1",
+   "title": "Telescopic apparatus for human-powered vehicle, height adjustable seatpost, and bicycle component control system"
+  },
+  {
+   "pn": "US20190367114A1",
+   "title": "Height adjustable seat post"
+  },
+  {
+   "pn": "US20200023918A1",
+   "title": "Fluid flow control structure for a telescopic apparatus of a human powered vehicle"
+  },
+  {
+   "pn": "US20200079453A1",
+   "title": "Actuation device and telescopic apparatus"
+  },
+  {
+   "pn": "US20210403111A1",
+   "title": "Pneumatic only height adjust seat post assembly"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20230192208A1",
+   "title": "Device for adjusting a seat position of a bicycle seat"
+  },
+  {
+   "pn": "US20230264771A1",
+   "title": "Seat post assembly with an adjustable stroke"
+  },
+  {
+   "pn": "US20240166285A1",
+   "title": "Seat post assembly with automatic power connector"
+  },
+  {
+   "pn": "US20240367740A1",
+   "title": "Seat post, bicycle and travel spacer installing method"
+  },
+  {
+   "pn": "US12162553B2",
+   "title": "Device for adjusting a seat position of a bicycle seat"
+  },
+  {
+   "pn": "US20250065971A1",
+   "title": "Telescopic seat post for bicycle"
+  },
+  {
+   "pn": "US20250100640A1",
+   "title": "Height adjustable seat posts for bicycles"
+  },
+  {
+   "pn": "US20250100638A1",
+   "title": "Height adjustable seat posts for bicycles"
+  },
+  {
+   "pn": "US20250115323A1",
+   "title": "Height adjustable seat posts for bicycles"
+  },
+  {
+   "pn": "US12589818B2",
+   "title": "Rider-posture changing assembly for human-powered vehicle"
+  }
+ ],
+ "events": [
+  {
+   "date": "2019-06-25",
+   "type": "filed",
+   "title": "Application filed by SRAM LLC"
+  },
+  {
+   "date": "2019-06-25",
+   "type": "priority",
+   "title": "Priority to US16/451,391"
+  },
+  {
+   "date": "2019-06-25",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2019-10-17",
+   "type": "priority",
+   "title": "Priority to DE102019007232.4A"
+  },
+  {
+   "date": "2019-10-18",
+   "type": "priority",
+   "title": "Priority to TW108137691A"
+  },
+  {
+   "date": "2019-11-01",
+   "type": "priority",
+   "title": "Priority to CN201911058073.5A"
+  },
+  {
+   "date": "2020-05-07",
+   "type": "publication",
+   "title": "Publication of US20200140029A1"
+  },
+  {
+   "date": "2023-03-09",
+   "type": "priority",
+   "title": "Priority to US18/181,174"
+  },
+  {
+   "date": "2023-05-16",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2023-05-16",
+   "type": "publication",
+   "title": "Publication of US11649002B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2041-04-11",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

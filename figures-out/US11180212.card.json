@@ -1,0 +1,32 @@
+{
+  "y": 2018,
+  "g": 2021,
+  "t": {
+    "en": "TODO Brand-first title (US11180212)",
+    "fr": "TODO"
+  },
+  "a": "Toyoto SHIRAI / Shimano Inc",
+  "num": "11180212",
+  "cat": "TODO",
+  "st": "active",
+  "exp": 2038,
+  "b": [],
+  "who": [],
+  "conf": "v",
+  "hook": {
+    "en": "TODO",
+    "fr": "TODO"
+  },
+  "clever": {
+    "en": "TODO",
+    "fr": "TODO"
+  },
+  "s": {
+    "en": "TODO",
+    "fr": "TODO"
+  },
+  "w": {
+    "en": "TODO",
+    "fr": "TODO"
+  }
+}

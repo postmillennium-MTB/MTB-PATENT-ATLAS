@@ -1,0 +1,238 @@
+{
+ "number": "US9631714",
+ "title": "Bicycle sprocket and bicycle crank assembly",
+ "inventors": [
+  "Etsuyoshi Watarai",
+  "Kenji Kamada",
+  "Koji Yuasa"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Sr Suntour Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Eko Sport Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "米兰达兄弟有限公司",
+  "Campagnolo Srl",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "株式会社シマノ",
+  "Shimano Inc.",
+  "Shimano Industrial Company Limited",
+  "Shimano Corporation",
+  "Lii; Jia-Miin",
+  "Shimano Inc.",
+  "Wickliffe Christopher A",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Wolf Tooth Components, LLC",
+  "Shimano Industrial Co",
+  "株式会社シマノ",
+  "Shimano, Inc.",
+  "Fichtel & Sachs Ag",
+  "Su, Bor Lin, Da Yia Hsiang, Taichung",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano, Inc.",
+  "Campagnolo S.r.l.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano Industrial Company Limited",
+  "Shimano Corporation",
+  "Lii; Jia-Miin",
+  "Shimano Inc.",
+  "Wickliffe Christopher A",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Wolf Tooth Components, LLC",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Sr Suntour Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc."
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US14/667,601",
+ "priority_date": "2015-03-24",
+ "filing_date": "2015-03-24",
+ "publication_date": "2017-04-25",
+ "grant_date": "2017-04-25",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2035-09-04",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A bicycle sprocket comprises a sprocket body and a chain engagement structure. The chain engagement structure includes a plurality of sprocket teeth. The plurality of sprocket teeth include at least one first tooth and at least one second tooth. The at least one first tooth has a first tooth top extending non-parallel to a sprocket-plane perpendicular to a rotational center axis when viewed from a radial direction of the bicycle sprocket. The at least one first tooth has a first axial chain-engagement width that is larger than an inner link space defined between a pair of inner link plates of a bicycle chain and smaller than an outer link space defined between a pair of outer link plates of the bicycle chain. The at least one second tooth has a second axial chain-engagement width that is smaller than the inner link space.",
+ "family": [
+  "CN106005228A",
+  "CN106005228B",
+  "DE102016002319A1",
+  "DE102016002319B4",
+  "TW201634834A",
+  "TWI681137B",
+  "US20160280325A1",
+  "US9631714B2"
+ ],
+ "cites": [
+  {
+   "pn": "US4181033A",
+   "title": "Sprocket for bicycles"
+  },
+  {
+   "pn": "US5085620A",
+   "title": "Multi-gear cluster for bicycle"
+  },
+  {
+   "pn": "US6139456A",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20040043855A1",
+   "title": "Top sprocket for a rear sprocket assembly and rear sprocket assembly for a bicycle"
+  },
+  {
+   "pn": "US20070049437A1",
+   "title": "Bicycle chain rings"
+  },
+  {
+   "pn": "US20130139642A1",
+   "title": "Chainring"
+  },
+  {
+   "pn": "US20140013900A1",
+   "title": "Bicycle front sprocket"
+  },
+  {
+   "pn": "US20150226308A1",
+   "title": "Sprocket"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20180187766A1",
+   "title": "Method for manufacturing a single chainring"
+  },
+  {
+   "pn": "US20190017586A1",
+   "title": "Bicycle sprocket assembly"
+  },
+  {
+   "pn": "US10800482B2",
+   "title": "Bicycle crank arm and insert therefore"
+  },
+  {
+   "pn": "US11009112B2",
+   "title": "Bicycle front sprocket"
+  },
+  {
+   "pn": "US11014628B2",
+   "title": "Cinch direct mount 2X ring system"
+  },
+  {
+   "pn": "US11359709B2",
+   "title": "Chainring"
+  },
+  {
+   "pn": "US11680633B2",
+   "title": "Chainring"
+  },
+  {
+   "pn": "US12145691B2",
+   "title": "Crank impact and wear protection article"
+  },
+  {
+   "pn": "US12227262B2",
+   "title": "Mid-sprocket assembly"
+  }
+ ],
+ "events": [
+  {
+   "date": "2015-03-24",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2015-03-24",
+   "type": "priority",
+   "title": "Priority to US14/667,601"
+  },
+  {
+   "date": "2015-03-24",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO INC."
+  },
+  {
+   "date": "2016-02-01",
+   "type": "priority",
+   "title": "Priority to TW105103182A"
+  },
+  {
+   "date": "2016-02-26",
+   "type": "priority",
+   "title": "Priority to DE102016002319.8A"
+  },
+  {
+   "date": "2016-03-18",
+   "type": "priority",
+   "title": "Priority to CN201610158453.6A"
+  },
+  {
+   "date": "2016-09-29",
+   "type": "publication",
+   "title": "Publication of US20160280325A1"
+  },
+  {
+   "date": "2017-04-25",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2017-04-25",
+   "type": "publication",
+   "title": "Publication of US9631714B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2035-09-04",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

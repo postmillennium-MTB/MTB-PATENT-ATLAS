@@ -1,0 +1,288 @@
+{
+ "number": "US11448283",
+ "title": "Main piston boost valve in a vehicle damper",
+ "inventors": [
+  "Rick STRICKLAND"
+ ],
+ "assignee_original": [
+  "Fox Factory Inc",
+  "Fox Factory, Inc.",
+  "Audi Ag",
+  "Fox Factory, Inc.",
+  "Dr. Ing. H.C. F. Porsche Aktiengesellschaft",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "北京京西重工有限公司",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Goodyear Aerospace Corporation",
+  "Tokico Ltd.",
+  "Mts Systems Corporation",
+  "Mannesmann Sachs Ag",
+  "Mannesmann Sachs Ag",
+  "Bauerfeind Ag",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Kayaba Industry Co., Ltd.",
+  "Beijing West Industries, Co., Ltd.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Goodyear Aerospace Corporation",
+  "Tokico Ltd.",
+  "Mts Systems Corporation",
+  "Mannesmann Sachs Ag",
+  "Mannesmann Sachs Ag",
+  "Fox Factory, Inc.",
+  "Bauerfeind Ag",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Kayaba Industry Co., Ltd.",
+  "Beijing West Industries, Co., Ltd.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Audi Ag",
+  "Audi Ag",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Dr. Ing. H.C. F. Porsche Aktiengesellschaft",
+  "Dr. Ing. H.C. F. Porsche Aktiengesellschaft"
+ ],
+ "assignee_current": [
+  "Fox Factory Inc"
+ ],
+ "application": "US16/862,156",
+ "priority_date": "2019-04-29",
+ "filing_date": "2020-04-29",
+ "publication_date": "2022-09-20",
+ "grant_date": "2022-09-20",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2040-07-08",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A vehicle damper assembly is disclosed. The damper includes a cylinder having an inner diameter (ID). A rod and a piston, the piston coupled to the rod and configured to divide the cylinder into a compression side and a rebound side. An electronic valve assembly including an electronic valve body coupled with the rod on the compression side of the piston. The electronic valve body having an electronic valve body outer diameter (OD). A boost valve having a boost valve body, a boost valve area located between the electronic valve body and the boost valve body, the boost valve having a boost valve OD. The boost valve OD is larger than the electronic valve body OD, such that the boost valve is configured to allow the electronic valve assembly to operate within said cylinder ID that is too large for the electronic valve body OD.",
+ "family": [
+  "US11448283B2",
+  "US11796030B2",
+  "US20200340545A1",
+  "US20230003275A1"
+ ],
+ "cites": [
+  {
+   "pn": "US3986118A",
+   "title": "Simplified wheel speed transducer"
+  },
+  {
+   "pn": "US5368142A",
+   "title": "Damping force control type of hydraulic shock absorber"
+  },
+  {
+   "pn": "US5952823A",
+   "title": "Magnetostrictive linear displacement transducer for a shock absorber"
+  },
+  {
+   "pn": "US6135250A",
+   "title": "Hydropneumatic vibration damper of variable damping force"
+  },
+  {
+   "pn": "US6305512B1",
+   "title": "Valve which reacts as a function of pressure, especially for a vibration damper"
+  },
+  {
+   "pn": "US20050258009A1",
+   "title": "Controllable motion damper"
+  },
+  {
+   "pn": "US7374028B2",
+   "title": "Damper with pressure-sensitive compression damping"
+  },
+  {
+   "pn": "US8627932B2",
+   "title": "Bypass for a suspension damper"
+  },
+  {
+   "pn": "US8641052B2",
+   "title": "Suspension device"
+  },
+  {
+   "pn": "US8678148B2",
+   "title": "Dual spring variable valving system"
+  },
+  {
+   "pn": "US8857580B2",
+   "title": "Remotely operated bypass for a suspension damper"
+  },
+  {
+   "pn": "US9033122B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US9239090B2",
+   "title": "Suspension damper with remotely-operable valve"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20210260951A1",
+   "title": "Suspension with hydraulic preload adjust"
+  },
+  {
+   "pn": "US20220118814A1",
+   "title": "Spring damper apparatus for a vehicle, in particular for a motor vehicle, and vehicle having at least one such spring damper apparatus"
+  },
+  {
+   "pn": "US20230003275A1",
+   "title": "Main piston boost valve in a vehicle damper"
+  },
+  {
+   "pn": "DE102023107020B3",
+   "title": "Damping system and motor vehicle"
+  },
+  {
+   "pn": "US11878678B2",
+   "title": "Vehicle having adjustable suspension"
+  },
+  {
+   "pn": "US11879542B2",
+   "title": "Continuously variable transmission"
+  },
+  {
+   "pn": "US11884117B2",
+   "title": "Vehicle having adjustable compression and rebound damping"
+  },
+  {
+   "pn": "US11904648B2",
+   "title": "Adjustable suspensions and vehicle operation for off-road recreational vehicles"
+  },
+  {
+   "pn": "US11912096B2",
+   "title": "Adjustable vehicle suspension system"
+  },
+  {
+   "pn": "US12007014B2",
+   "title": "Continuously variable transmission"
+  },
+  {
+   "pn": "US12291069B2",
+   "title": "Vehicle having suspension with continuous damping control"
+  },
+  {
+   "pn": "US12325432B2",
+   "title": "System and method for controlling a vehicle"
+  },
+  {
+   "pn": "US12391116B2",
+   "title": "Adjustable performance for a vehicle"
+  },
+  {
+   "pn": "US12397878B2",
+   "title": "Systems and methods of adjustable suspensions for off-road recreational vehicles"
+  },
+  {
+   "pn": "US12504070B2",
+   "title": "Electronically-controlled continuously variable transmission for a utility vehicle"
+  },
+  {
+   "pn": "US12636925B2",
+   "title": "Vehicle airborne state detection and suspension and CVT compensation"
+  }
+ ],
+ "events": [
+  {
+   "date": "2020-04-29",
+   "type": "filed",
+   "title": "Application filed by Fox Factory Inc"
+  },
+  {
+   "date": "2020-04-29",
+   "type": "priority",
+   "title": "Priority to US16/862,156"
+  },
+  {
+   "date": "2020-04-29",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INC."
+  },
+  {
+   "date": "2020-10-29",
+   "type": "publication",
+   "title": "Publication of US20200340545A1"
+  },
+  {
+   "date": "2022-04-05",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "2022-09-12",
+   "type": "priority",
+   "title": "Priority to US17/942,836"
+  },
+  {
+   "date": "2022-09-20",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2022-09-20",
+   "type": "publication",
+   "title": "Publication of US11448283B2"
+  },
+  {
+   "date": "2025-10-27",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2040-07-08",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

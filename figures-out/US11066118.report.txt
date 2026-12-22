@@ -1,0 +1,187 @@
+patent: US11066118
+source: https://patentimages.storage.googleapis.com/41/39/e8/17f03288b340c5/US11066118.pdf
+pages: 17
+per-page extracted text length: {1: 2629, 2: 437, 3: 151, 4: 200, 5: 228, 6: 458, 7: 835, 8: 6562, 9: 7249, 10: 7207, 11: 7844, 12: 7036, 13: 7751, 14: 7894, 15: 7887, 16: 6380, 17: 3396}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+US011066118B2
+
+( 12 ) Katsuki
+Unitedet alStates
+Patent
+.
+
+( 10) Patent No .: US 11,066,118 B2
+(45 ) Date of Patent :
+Jul . 20 , 2021
+
+( 54 ) BICYCLE SEATPOST SYSTEM
+
+( 56 )
+
+U.S. PATENT DOCUMENTS
+
+( 71 ) Applicant: Shimano Inc. , Osaka ( JP )
+( 72 ) Inventors: Takuya Katsuki , Osaka (JP ) ; Yasuhiro
+Tsuchizawa, Osaka (JP ) ; Kenji
+Kamada , Osaka ( JP ) ; Tomohiro
+Kondo , Osaka ( JP )
+
+9,422,018 B2
+
+9,592,882 B2
+
+Subject to any disclaimer, the term of this
+patent is extended or adjusted under 35
+U.S.C. 154 (b ) by 471 days .
+
+( 21 ) Appl. No .: 15 /880,974
+(22 ) Filed :
+Jan. 26 , 2018
+
+10,040,499 B2 * 8/2018 Hara
+10,328,827 B2 * 6/2019 Knox
+
+2015/0197308 A1 *
+
+7/2015 Butora
+
+2016/0176463 A1 *
+
+6/2016 McPherson
+
+B62J 1/08
+BOON 2/39
+B62K 19/36
+280 /288.4
+
+B62J 1/06
+280/283
+
+2016/0304146 Al 10/2016 Teixeira et al .
+2016/0304157 A1 * 10/2016 Craven
+2016/0368559 A1 * 12/2016 Voss
+
+2018/0105222 A1 * 4/2018 Tepass
+
+2018/0265059 A1 *
+
+9/2018 D'Addetta
+
+2018/0334212 A1 * 11/2018 Bowers
+
+2019/0193800 A1 *
+
+( 65 )
+
+8/2016 Pelot et al .
+
+3/2017 Butora et al .
+
+2012/0274043 A1 * 11/2012 Lee
+
+( 73 ) Assignee : Shimano Inc. , Osaka ( JP )
+( * ) Notice :
+
+References Cited
+
+Prior Publication Data
+US 2019/0233040 A1 Aug. 1 , 2019
+
+6/2019 Hara
+
+B62J 1/10
+
+297/215.15
+B62M 6/50
+B62K 19/32
+B62 ) 1/08
+B60T 8/261
+B62K 3/02
+B62J 1/10
+
+FOREIGN PATENT DOCUMENTS
+AT
+DE
+
+( 51 ) Int. Ci.
+
+517859 Al
+
+10 2015 204 880 A1
+2 476 605 A1
+
+5/2017
+9/2016
+
+B62 ) 1/08
+
+( 2006.01 )
+
+EP
+
+B62 ) 99/00
+B62J 45/20
+B62J 45/40
+
+( 2020.01 )
+( 2020.01 )
+( 2020.01 )
+( 2020.01 )
+
+* cited by examiner
+Primary Examiner — Dale Moyer
+(74 ) Attorney, Agent, or Firm Global IP Counselors ,
+
+B62 ) 45/415
+
+( 52 ) U.S. CI .
+CPC
+
+B62 ) 1/08 (2013.01 ) ; B62 ) 99/00
+
+(2013.01 ) ; B62J 45/20 ( 2020.02 ) ; B62J 45/40
+( 2020.02 ) ; B62J 45/4151 (2020.02 ) ; B62 )
+2001/085 (2013.01)
+( 58 ) Field of Classification Search
+CPC
+B62J 1/08 ; B62J 99/00 ; B62J 2001/085 ;
+B62J 2099/0013 ; B62J 2099/002 ; B62J
+
+1/06 ; B62K 2207/02 ; B62K 19/36 ; B62K
+
+45/40 ; B62K 45/412 ; B62K 45/414 ;
+B62K 45/415 ; B62K 45/4151 ; B62K
+45/4152
+
+See application file for complete search history .
+
+VP ,PP
+
+LLP
+
+( 57 )
+
+ABSTRACT
+
+A bicycle seatpost system is basically provided with a height
+adjustable seatpost and an electronic controller. The height
+adjustable seatpost includes an electric actuator. The elec
+tronic controller is configured to control the electric actuator
+to change a height of the height adjustable seatpost in
+accordance with detected information about a change of
+orientation of a bicycle relative to a ground .
+21 Claims , 6 Drawing Sheets
+a
+
+-R
+
+H
+
+FW
+
+CP
+
+7/2012
+
+

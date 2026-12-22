@@ -1,0 +1,308 @@
+{
+ "number": "US9517811",
+ "title": "Bicycle bottom bracket assembly",
+ "inventors": [
+  "Shingo Shiraishi",
+  "Takashi Furuya",
+  "Etsuyoshi Watarai",
+  "Yoshiaki Ando"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Campagnolo S.R.L.",
+  "Safran Aircraft Engines",
+  "Specialized Bicycle Components, Inc.",
+  "Shimano Inc.",
+  "Ming Suey Precision Industrial Co., Ltd.",
+  "Fox Factory, Inc.",
+  "The Hive Global, Inc.",
+  "The Hive Global, Inc.",
+  "The Hive Global, Inc.",
+  "The Hive Global Inc.",
+  "The Hive Global Inc.",
+  "拓肯兴业股份有限公司",
+  "中国航发贵阳发动机设计研究所",
+  "苏州贝帝诗运动科技有限公司",
+  "Wilber F Hawes",
+  "Matsushita Electric Industrial Co Ltd",
+  "Edouard Dubied & Cie Sa",
+  "Thun Alfred H",
+  "Compagnolo S.P.A.",
+  "Chiang; Douglas",
+  "Chi; Yi C.",
+  "Hoffman; Joachim",
+  "Chiang; Douglas",
+  "Douglas Chiang",
+  "Wen-Hwa Lin",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Gokiso Giken Co., Ltd",
+  "Shimano Inc.",
+  "Nordiska Kullager Ab",
+  "Nash Engineering Co",
+  "Nsk Ltd.",
+  "Truvativ Int'l Co., Ltd.",
+  "Shimano, Inc.",
+  "Honeywell International Inc.",
+  "Schaeffler Kg",
+  "Shimano Inc.",
+  "Skf Ab",
+  "Wilber F Hawes",
+  "Matsushita Electric Industrial Co Ltd",
+  "Edouard Dubied & Cie Sa",
+  "Thun Alfred H",
+  "Compagnolo S.P.A.",
+  "Chi; Yi C.",
+  "Chiang; Douglas",
+  "Hoffman; Joachim",
+  "Chiang; Douglas",
+  "Douglas Chiang",
+  "Wen-Hwa Lin",
+  "Shimano, Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Gokiso Giken Co., Ltd",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "坎培诺洛有限公司",
+  "Campagnolo S.R.L.",
+  "坎培诺洛有限公司",
+  "Campagnolo S.R.L.",
+  "Safran Aircraft Engines",
+  "Ming Suey Precision Industrial Co., Ltd.",
+  "Specialized Bicycle Components, Inc.",
+  "The Hive Global, Inc.",
+  "The Hive Global, Inc.",
+  "The Hive Global Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "The Hive Global, Inc.",
+  "The Hive Global, Inc.",
+  "The Hive Global Inc."
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US14/745,878",
+ "priority_date": "2015-06-22",
+ "filing_date": "2015-06-22",
+ "publication_date": "2016-12-13",
+ "grant_date": "2016-12-13",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2035-06-22",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle bottom bracket assembly having a rotational central axis includes a support member, a bearing unit and a radially inward force reducing structure. The support member includes a hanger mounting portion and a bearing mounting portion. The bearing mounting portion is configured to be at least partly positioned within a hanger part of a bicycle frame. The bearing unit includes an outer race, an inner race and at least one roller element disposed between the outer and inner races in a radial direction with respect to the rotational central axis. The outer race is fixed to the bearing mounting portion of the support member. The radially inward force reducing structure reduces a radially inward force being transmitted to the bearing unit.",
+ "family": [
+  "CN106256677A",
+  "CN106256677B",
+  "DE102016005920A1",
+  "TW201700338A",
+  "TWI665121B",
+  "US10155564B2",
+  "US20160368562A1",
+  "US20170073038A1",
+  "US9517811B1"
+ ],
+ "cites": [
+  {
+   "pn": "US547629A",
+   "title": "Otto cullmann"
+  },
+  {
+   "pn": "US651662A",
+   "title": "Crank-hanger for bicycles."
+  },
+  {
+   "pn": "US3578829A",
+   "title": "Bottom bracket for bicycle"
+  },
+  {
+   "pn": "US4252384A",
+   "title": "Cycle crank gear assembly including replaceable cartridge"
+  },
+  {
+   "pn": "US4651590A",
+   "title": "Bicycle pedal bearing assembly"
+  },
+  {
+   "pn": "US4825719A",
+   "title": "Bearing mechanism in the pedal of bicycles and suchlike"
+  },
+  {
+   "pn": "US5476327A",
+   "title": "Bottom bracket for a bicycle"
+  },
+  {
+   "pn": "US5632561A",
+   "title": "Bearing assembly for a bottom bracket of a bicycle"
+  },
+  {
+   "pn": "US5975768A",
+   "title": "Pedal bearing system for bicycle"
+  },
+  {
+   "pn": "US6095691A",
+   "title": "Crank axle for bicycle"
+  },
+  {
+   "pn": "US6386765B1",
+   "title": "Bottom bracket having a hollow shaft with larger diameter"
+  },
+  {
+   "pn": "US6474192B2",
+   "title": "Bottom bracket bearing axle mounting arrangement"
+  },
+  {
+   "pn": "US6755095B2",
+   "title": "Bicycle crank assembly and assembly tools"
+  },
+  {
+   "pn": "US7503700B2",
+   "title": "Bicycle bottom bracket assembly"
+  },
+  {
+   "pn": "US7610832B2",
+   "title": "Bicycle component and method for making such a component"
+  },
+  {
+   "pn": "US8246064B2",
+   "title": "Bicycle crank assembly"
+  },
+  {
+   "pn": "US8393794B1",
+   "title": "Bicycle bottom bracket assembly"
+  },
+  {
+   "pn": "US8590421B2",
+   "title": "Bicycle bottom bracket assembly and adapter device for such an assembly"
+  },
+  {
+   "pn": "US20150329170A1",
+   "title": "Crankshaft device for bicycle"
+  },
+  {
+   "pn": "US9228613B2",
+   "title": "Bicycle bottom bracket assembly"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20190085899A1",
+   "title": "Bearing cup for a bicycle bottom bracket assembly and bicycle bottom bracket assembly comprising said bearing cup"
+  },
+  {
+   "pn": "FR3073558A1",
+   "title": "BEARING BLOCK EQUIPPED FOR TURBOMACHINE"
+  },
+  {
+   "pn": "USD911880S1",
+   "title": "Bottom bracket shroud for ebike"
+  },
+  {
+   "pn": "US10940910B2",
+   "title": "Bicycle component and mounting structure for bicycle component"
+  },
+  {
+   "pn": "US11124258B2",
+   "title": "Bicycle bottom bracket set"
+  },
+  {
+   "pn": "US20220411011A1",
+   "title": "Seal structures"
+  },
+  {
+   "pn": "US20230012006A1",
+   "title": "Seal for bicycle crank with differential chainring motion"
+  },
+  {
+   "pn": "US11780521B2",
+   "title": "Telescopic bicycle seatpost with adjustable uncompressed resting height"
+  },
+  {
+   "pn": "US11932351B2",
+   "title": "Conical bicycle cassette sprocket structure"
+  },
+  {
+   "pn": "US12233975B2",
+   "title": "Telescopic bicycle seatpost with adjustable height and fixed frame insertion"
+  },
+  {
+   "pn": "US12643343B2",
+   "title": "Hub system, method and device with adjustable deadband"
+  }
+ ],
+ "events": [
+  {
+   "date": "2015-06-22",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2015-06-22",
+   "type": "priority",
+   "title": "Priority to US14/745,878"
+  },
+  {
+   "date": "2015-06-22",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO INC."
+  },
+  {
+   "date": "2016-05-13",
+   "type": "priority",
+   "title": "Priority to DE102016005920.6A"
+  },
+  {
+   "date": "2016-05-23",
+   "type": "priority",
+   "title": "Priority to TW105116014A"
+  },
+  {
+   "date": "2016-06-06",
+   "type": "priority",
+   "title": "Priority to CN201610391511.XA"
+  },
+  {
+   "date": "2016-11-04",
+   "type": "priority",
+   "title": "Priority to US15/343,561"
+  },
+  {
+   "date": "2016-12-13",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2016-12-13",
+   "type": "publication",
+   "title": "Publication of US9517811B1"
+  },
+  {
+   "date": "2016-12-22",
+   "type": "publication",
+   "title": "Publication of US20160368562A1"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2035-06-22",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}

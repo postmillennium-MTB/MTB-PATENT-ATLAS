@@ -1,0 +1,718 @@
+{
+ "number": "US10710662",
+ "title": "Saddle adjustment system",
+ "inventors": [
+  "Jeffrey K. Bowers",
+  "Brian D. Robinson",
+  "Ian McPherson"
+ ],
+ "assignee_original": [
+  "Specialized Bicycle Components Inc",
+  "Specialized Bicycle Components, Inc.",
+  "久鼎金屬實業股份有限公司",
+  "Greenroom Holdings Ltd.",
+  "Fox Factory, Inc.",
+  "Noel Dolotallas",
+  "David Watson",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Bayerische Motoren Werke Aktiengesellschaft",
+  "野寶科技股份有限公司",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "株式会社シマノ",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "David Watson",
+  "The Research Foundation For The State University Of New York",
+  "Shimano Inc.",
+  "Öhlins Racing AB",
+  "Shimano Inc.",
+  "國家中山科學研究院",
+  "홍경숙",
+  "Trek Bicycle Corporation",
+  "The Hive Global, Inc.",
+  "The Hive Global, Inc.",
+  "久鼎金屬實業股份有限公司",
+  "The Hive Global Inc.",
+  "Repeat Bikes Ab",
+  "The Hive Global, Inc.",
+  "宏碁股份有限公司",
+  "Glory Wheel Enterprise Co., Ltd.",
+  "金盛元興業股份有限公司",
+  "劲锋铁马股份有限公司",
+  "Raphael Schlanger",
+  "Services Catalys Inc.",
+  "Frank W Schwinn",
+  "Taihei Ind Co Ltd",
+  "Cunningham Charles B",
+  "Musto Mario S",
+  "Yach Thomas L",
+  "Jean-François Fauvet",
+  "T.J.S.W. Inc.",
+  "Kao Yu Chien",
+  "Holman Michael J",
+  "Link Wilhelm Kg",
+  "Sanderson; Mark B.",
+  "Hsin Lung Accessories Co. Ltd.",
+  "Rendall; Barry A.",
+  "L.H. Thomson Company, Inc.",
+  "Zurfluh; Louis",
+  "Yukio Isoda",
+  "Defreitas; Renato J.",
+  "Becker; William R.",
+  "Syncros Applied Technology Incorporated",
+  "Voss; Darrell W.",
+  "Kalloy Industrial Co., Ltd.",
+  "Rai; Kuljeet Singh",
+  "Maret; Kevin L.",
+  "Dynamic Composite Taiwan Ltd",
+  "Austin A. Walsh",
+  "Menayan Jesse M.",
+  "Javier Barandiaran Salaberria",
+  "Selle Tech Industrial Co., Ltd.",
+  "Burch Driver",
+  "Wayne Sicz",
+  "Maverick American Llc",
+  "Udo Ochendalski",
+  "Pietro Bertelloni",
+  "Campagnolo S.R.L.",
+  "Roizen Forrest L",
+  "Chao-Chuan Chen",
+  "ZIMMERMANN, Jörg",
+  "Hsin Lung Accessories Co Ltd",
+  "Selle Royal S.P.A.",
+  "有限会社藤原车轮",
+  "Cannondale Bicycle Corporation",
+  "Kind Shock Hi Tech Co Ltd",
+  "Chosen Co., Ltd.",
+  "Specialized Bicycle Components, Inc.",
+  "Jung Yu Hsu",
+  "Mackenroth Joshua D",
+  "Chun Choo Kim",
+  "Jochen Klieber",
+  "Konno Hosei:Kk",
+  "Rolf Singenberger",
+  "Jung-Yu Hsu",
+  "Kim Chun-Choo",
+  "Specialized Bicycle Components, Inc.",
+  "Kim Chun-Choo",
+  "Chun Choo Kim",
+  "David Le Sueur Nicholas",
+  "Brennan James S",
+  "Fox Factory, Inc.",
+  "Canyon Bicycles Gmbh",
+  "Tien Hsin Industries Co., Ltd.",
+  "Kind Shock Hi-Tech Co., Ltd.",
+  "Giant Manufacturing Co., Ltd.",
+  "Shimano Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Marius Lötscher",
+  "Jung Yu Hsu",
+  "Stephen Phythian",
+  "李思嘉",
+  "Ming Cycle Industrial Co., Ltd.",
+  "Woo Sick Jun",
+  "Calfee Design",
+  "Jet Sport Industrial Co., Ltd.",
+  "Jong Tae Choi",
+  "William Sloan",
+  "Chang-yong Lee",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Specialized Bicycle Components, Inc.",
+  "Jung Yu Hsu",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Taiwan Hodaka Industrial Co., Ltd.",
+  "Maelstrom Innovations",
+  "Creven Co., Ltd",
+  "Nine Point Eight Inc.",
+  "Frank W Schwinn",
+  "Taihei Ind Co Ltd",
+  "Cunningham Charles B",
+  "Musto Mario S",
+  "Yach Thomas L",
+  "T.J.S.W. Inc.",
+  "Jean-François Fauvet",
+  "Kao Yu Chien",
+  "Sanderson; Mark B.",
+  "Holman Michael J",
+  "Link Wilhelm Kg",
+  "Hsin Lung Accessories Co. Ltd.",
+  "Zurfluh; Louis",
+  "Voss; Darrell W.",
+  "Rendall; Barry A.",
+  "L.H. Thomson Company, Inc.",
+  "Yukio Isoda",
+  "Becker; William R.",
+  "Syncros Applied Technology Incorporated",
+  "Defreitas; Renato J.",
+  "Maret; Kevin L.",
+  "Rai; Kuljeet Singh",
+  "Kalloy Industrial Co., Ltd.",
+  "Austin A. Walsh",
+  "Dynamic Composite Taiwan Ltd",
+  "Javier Barandiaran Salaberria",
+  "Menayan Jesse M.",
+  "Pietro Bertelloni",
+  "Wayne Sicz",
+  "Selle Tech Industrial Co., Ltd.",
+  "Burch Driver",
+  "Roizen Forrest L",
+  "Maverick American Llc",
+  "Selle Royal S.P.A.",
+  "Selle Royal S.P.A.",
+  "Udo Ochendalski",
+  "Udo Ochendalski",
+  "有限会社藤原车轮",
+  "Campagnolo S.R.L.",
+  "Chao-Chuan Chen",
+  "Brennan James S",
+  "Chun Choo Kim",
+  "Jung Yu Hsu",
+  "Chosen Co., Ltd.",
+  "Rolf Singenberger",
+  "Cannondale Bicycle Corporation",
+  "ZIMMERMANN, Jörg",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Hsin Lung Accessories Co Ltd",
+  "Mackenroth Joshua D",
+  "Fox Factory, Inc.",
+  "Jochen Klieber",
+  "Konno Hosei:Kk",
+  "Jung Yu Hsu",
+  "Jung Yu Hsu",
+  "Kind Shock Hi Tech Co Ltd",
+  "Ming Cycle Industrial Co., Ltd.",
+  "Kind Shock Hi-Tech Co., Ltd.",
+  "Jung-Yu Hsu",
+  "Kim Chun-Choo",
+  "Chun Choo Kim",
+  "Chang-yong Lee",
+  "Chun Choo Kim",
+  "Kim Chun-Choo",
+  "Chun Choo Kim",
+  "Chun Choo Kim",
+  "Specialized Bicycle Components, Inc.",
+  "William Sloan",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Andrew Laird",
+  "Fox Factory, Inc.",
+  "Woo Sick Jun",
+  "Canyon Bicycles Gmbh",
+  "Jong Tae Choi",
+  "Jong Tae Choi",
+  "Jung Yu Hsu",
+  "Tien Hsin Industries Co., Ltd.",
+  "Jet Sport Industrial Co., Ltd.",
+  "Giant Manufacturing Co., Ltd.",
+  "Specialized Bicycle Components, Inc.",
+  "Marius Lötscher",
+  "David Le Sueur Nicholas",
+  "Calfee Design",
+  "Shimano Inc.",
+  "Jung Yu Hsu",
+  "Shimano Inc.",
+  "Stephen Phythian",
+  "Tien Hsin Industries Co., Ltd.",
+  "李思嘉",
+  "Maelstrom Innovations",
+  "Creven Co., Ltd",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Taiwan Hodaka Industrial Co., Ltd.",
+  "Nine Point Eight Inc.",
+  "Shimano Inc.",
+  "David Watson",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Greenroom Holdings Ltd.",
+  "David Watson",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "久鼎金屬實業股份有限公司",
+  "Noel Dolotallas",
+  "Noel Dolotallas",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc"
+ ],
+ "assignee_current": [
+  "Specialized Bicycle Components Holding Co Inc"
+ ],
+ "application": "US15/531,852",
+ "priority_date": "2014-12-18",
+ "filing_date": "2015-12-16",
+ "publication_date": "2020-07-14",
+ "grant_date": "2020-07-14",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2036-08-29",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A bicycle assembly comprises a saddle adjustment assembly, the saddle adjustment assembly comprising: a saddle post configured to attach to a bicycle frame; an actuating member slidably coupled with the saddle post such that the actuating member can translate, in a direction parallel to a longitudinal axis of the saddle post, between at least first and second predetermined positions, the actuating member comprising a saddle angle locking device that selectively locks the actuating member in the first and second predetermined positions; and a saddle support arm configured to couple to a bicycle saddle, the saddle support arm rotatably coupled to the saddle post and the actuating member such that translation of the actuating member with respect to the saddle post causes the saddle support arm to rotate with respect to the saddle post.",
+ "family": [
+  "AU2015364633A1",
+  "EP3233616A2",
+  "EP3233616B1",
+  "TW201636256A",
+  "US10710662B2",
+  "US20180334212A1",
+  "WO2016100572A2",
+  "WO2016100572A3"
+ ],
+ "cites": [
+  {
+   "pn": "US2167912A",
+   "title": "Cycle-saddle supporting means"
+  },
+  {
+   "pn": "US3758154A",
+   "title": "Plastic saddle for bicycle"
+  },
+  {
+   "pn": "US4155590A",
+   "title": "Bicycle seat post"
+  },
+  {
+   "pn": "US5007675A",
+   "title": "Fore-and-aft adjuster for bicycle seat"
+  },
+  {
+   "pn": "US5048891A",
+   "title": "Seat position changing apparatus for a bicycle or cycle-type machine"
+  },
+  {
+   "pn": "EP0542650A1",
+   "title": "Device for mounting and automatic positioning of a bicycle saddle"
+  },
+  {
+   "pn": "US5236169A",
+   "title": "Adjustable height shock absorbing bicycle seat mounting post assembly"
+  },
+  {
+   "pn": "US5295727A",
+   "title": "Bicycle seat adjusting device"
+  },
+  {
+   "pn": "US5346235A",
+   "title": "Bicycle seat post seating and clearance positioning system"
+  },
+  {
+   "pn": "DE4401980A1",
+   "title": "Bicycle saddle with height adjustment and suspension"
+  },
+  {
+   "pn": "US5441327A",
+   "title": "Adjustable bicycle seat"
+  },
+  {
+   "pn": "US5466042A",
+   "title": "Bicycle seat post with an adjusting mechanism"
+  },
+  {
+   "pn": "US5618052A",
+   "title": "Bicycle attachment"
+  },
+  {
+   "pn": "US5664829A",
+   "title": "Lightweight high strength bicycle seat post and associated clamp including seat angle indicating indicia"
+  },
+  {
+   "pn": "US5713555A",
+   "title": "Saddle support especially for a bicycle"
+  },
+  {
+   "pn": "JPH1059238A",
+   "title": "Bicycle saddle height adjustment mechanism"
+  },
+  {
+   "pn": "US5826935A",
+   "title": "Automatic bicycle seat adjuster"
+  },
+  {
+   "pn": "US5829733A",
+   "title": "Adjustable height shock absorbing bicycle seat mounting assembly"
+  },
+  {
+   "pn": "US5915784A",
+   "title": "Adjustable seat assembly"
+  },
+  {
+   "pn": "US5988741A",
+   "title": "Bicycle seat post flare post"
+  },
+  {
+   "pn": "US6039394A",
+   "title": "Pivotable seat structure for a bicycle"
+  },
+  {
+   "pn": "US6050585A",
+   "title": "Bicycle seat power adjustable mechanism"
+  },
+  {
+   "pn": "US6095538A",
+   "title": "Suspension seat post for a bicycle seat"
+  },
+  {
+   "pn": "TW478462U",
+   "title": "Improvement of upright tube for bicycle seat"
+  },
+  {
+   "pn": "US6354557B1",
+   "title": "Adjustable bicycles seat height assembly"
+  },
+  {
+   "pn": "US20030227198A1",
+   "title": "Adjustable saddle slide assembly"
+  },
+  {
+   "pn": "US20040036327A1",
+   "title": "Device for regulating the position of bicycle seats"
+  },
+  {
+   "pn": "US6702376B1",
+   "title": "Tilting angle-adjustable bicycle saddle"
+  },
+  {
+   "pn": "US6827397B1",
+   "title": "Adjustable bicycle seat"
+  },
+  {
+   "pn": "US7025522B2",
+   "title": "Adjustable bicycle seat post assembly"
+  },
+  {
+   "pn": "US7083180B2",
+   "title": "Adjustable bicycle seat assemblies and methods of use"
+  },
+  {
+   "pn": "DE102005038565A1",
+   "title": "Device for adjusting the angle of a tilt angle of a saddle"
+  },
+  {
+   "pn": "US7267401B2",
+   "title": "Seat for a two-wheeled vehicle"
+  },
+  {
+   "pn": "US20070286671A1",
+   "title": "Bicycle seat post"
+  },
+  {
+   "pn": "US7322645B2",
+   "title": "Bicycle seat rail clamping shafts and mounting systems"
+  },
+  {
+   "pn": "US20080081743A1",
+   "title": "Cushion adjusting assembly of an exercise machine"
+  },
+  {
+   "pn": "DE202008007503U1",
+   "title": "3-point Bicycle Suspension Seat"
+  },
+  {
+   "pn": "TWM352491U",
+   "title": "Bicycle seat cushion angle adjustment structure"
+  },
+  {
+   "pn": "US20090127898A1",
+   "title": "Seat Structure, Particularly for Cycle and Human Body Support Frames"
+  },
+  {
+   "pn": "CN101454195A",
+   "title": "Saddle lifting device for bicycle"
+  },
+  {
+   "pn": "US20090192673A1",
+   "title": "Bicycle user interface system and method of operation thereof"
+  },
+  {
+   "pn": "TWM365308U",
+   "title": "Bicycle seat stand pipe structure with adjustable capability"
+  },
+  {
+   "pn": "US7621595B1",
+   "title": "Bicycle seat having position and angle adjustment functions"
+  },
+  {
+   "pn": "US20090324327A1",
+   "title": "Vertically adjustable bicycle assembly"
+  },
+  {
+   "pn": "US7673936B2",
+   "title": "Adjustable bicycle seat assembly"
+  },
+  {
+   "pn": "US20100187870A1",
+   "title": "Variable height and lateral position suspension seat post assembly"
+  },
+  {
+   "pn": "US20100194156A1",
+   "title": "Angle adjusting device for bicycle saddle"
+  },
+  {
+   "pn": "US20100207351A1",
+   "title": "Adjustable-Length Seat Post"
+  },
+  {
+   "pn": "JP2010274896A",
+   "title": "Parts that hold the bicycle carrier frame."
+  },
+  {
+   "pn": "US20100320814A1",
+   "title": "Support and holding device for bicycle saddle"
+  },
+  {
+   "pn": "US20110097139A1",
+   "title": "Longitudinally adjustable assembly for a bicycle seat"
+  },
+  {
+   "pn": "US20110127813A1",
+   "title": "Angle adjuster for bicycle seat"
+  },
+  {
+   "pn": "US20110210231A1",
+   "title": "Bicycle seat with resilient support"
+  },
+  {
+   "pn": "US20110221245A1",
+   "title": "Angle adjuster for bicycle seat"
+  },
+  {
+   "pn": "US20110254329A1",
+   "title": "Angle adjustment device for bicycle saddle"
+  },
+  {
+   "pn": "TWM416586U",
+   "title": "Bicycle seat post capable of easy height and position adjustment"
+  },
+  {
+   "pn": "US8079772B1",
+   "title": "Multi-position bicycle seat post assembly"
+  },
+  {
+   "pn": "EP2402239A1",
+   "title": "Adjustable seat post"
+  },
+  {
+   "pn": "US20120032414A1",
+   "title": "Seatpost"
+  },
+  {
+   "pn": "US20120139207A1",
+   "title": "Adjustable seat post for bicycle"
+  },
+  {
+   "pn": "US8197002B2",
+   "title": "Seat adjustment device for bike"
+  },
+  {
+   "pn": "US20120181824A1",
+   "title": "Seat adjusting module"
+  },
+  {
+   "pn": "US8246065B1",
+   "title": "Height adjustable seatpost assembly"
+  },
+  {
+   "pn": "US20120228906A1",
+   "title": "Adjustable assembly for a bicycle"
+  },
+  {
+   "pn": "EP2514659A1",
+   "title": "Adjustment device for a bicycle saddle"
+  },
+  {
+   "pn": "US8308124B2",
+   "title": "Control device for adjustable bicycle seat"
+  },
+  {
+   "pn": "GB2493248A",
+   "title": "Adjustable bicycle bench seat"
+  },
+  {
+   "pn": "CN202728404U",
+   "title": "Multifunctional bicycle"
+  },
+  {
+   "pn": "US8414070B2",
+   "title": "Saddle adjusting device"
+  },
+  {
+   "pn": "US20130123074A1",
+   "title": "Bike saddle structure in which the oscillation angle and height of a bike saddle are adjustable, and exercise bicycle comprising same"
+  },
+  {
+   "pn": "US8459682B2",
+   "title": "Seat post receptacle for power and circuitry elements"
+  },
+  {
+   "pn": "US8480170B2",
+   "title": "Apparatus for positioning a saddle of an exercise bike"
+  },
+  {
+   "pn": "US20130207424A1",
+   "title": "Apparatus for adjusting saddle retaining angle of bicycle"
+  },
+  {
+   "pn": "US8544947B2",
+   "title": "Bicycle fitting apparatus and method"
+  },
+  {
+   "pn": "US8641073B2",
+   "title": "Apparatus for adjusting the height of a saddle for a bicycle"
+  },
+  {
+   "pn": "US8781690B2",
+   "title": "Bicycle seat position indicator"
+  },
+  {
+   "pn": "US8833848B2",
+   "title": "Bicycle seat height adjustment method"
+  },
+  {
+   "pn": "US8894025B2",
+   "title": "Multi-position adjustable height seat post"
+  },
+  {
+   "pn": "US20150034779A1",
+   "title": "Saddle adjustment system"
+  },
+  {
+   "pn": "US9073592B2",
+   "title": "Height adjustable seat tube with oil storage unit"
+  },
+  {
+   "pn": "US9422018B2",
+   "title": "Seat post"
+  },
+  {
+   "pn": "US9452798B2",
+   "title": "Bicycle seatpost assembly"
+  },
+  {
+   "pn": "US9567027B2",
+   "title": "Bicycle seat post height adjustment mechanism"
+  },
+  {
+   "pn": "US9663167B2",
+   "title": "Seat post dynamic fit device, stem dynamic fit device and seat post and stem dynamic fit system"
+  },
+  {
+   "pn": "US9783252B2",
+   "title": "Apparatus for adjusting bicycle saddle angle in seated position while driving"
+  },
+  {
+   "pn": "US10189522B2",
+   "title": "Systems and methods for supporting telescoping elements"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20210163092A1",
+   "title": "Bicycle with compliant seat post interface"
+  },
+  {
+   "pn": "TWI746208B",
+   "title": "Automatic lifting device"
+  },
+  {
+   "pn": "US20230192208A1",
+   "title": "Device for adjusting a seat position of a bicycle seat"
+  },
+  {
+   "pn": "US11745817B2",
+   "title": "Offset bushings and alignment features of a dropper seatpost assembly"
+  },
+  {
+   "pn": "US20240043082A1",
+   "title": "Multi-position and orientation saddle attachment device"
+  },
+  {
+   "pn": "US12162553B2",
+   "title": "Device for adjusting a seat position of a bicycle seat"
+  },
+  {
+   "pn": "US12269548B2",
+   "title": "Travel adjust system for dropper seatposts"
+  },
+  {
+   "pn": "US12269547B2",
+   "title": "Seat post assembly with automatic power connector"
+  },
+  {
+   "pn": "US12291297B2",
+   "title": "Height adjustable seat posts for bicycles"
+  },
+  {
+   "pn": "US12703448B2",
+   "title": "Height adjustable seat posts for bicycles"
+  },
+  {
+   "pn": "US12735133B2",
+   "title": "Travel adjust features for a dropper seatpost assembly"
+  },
+  {
+   "pn": "US12815274B2",
+   "title": "Height adjustable seat posts for bicycles"
+  }
+ ],
+ "events": [
+  {
+   "date": "2015-12-16",
+   "type": "filed",
+   "title": "Application filed by Specialized Bicycle Components Inc"
+  },
+  {
+   "date": "2015-12-16",
+   "type": "priority",
+   "title": "Priority to US15/531,852"
+  },
+  {
+   "date": "2018-11-22",
+   "type": "publication",
+   "title": "Publication of US20180334212A1"
+  },
+  {
+   "date": "2020-07-14",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2020-07-14",
+   "type": "publication",
+   "title": "Publication of US10710662B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2036-08-29",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

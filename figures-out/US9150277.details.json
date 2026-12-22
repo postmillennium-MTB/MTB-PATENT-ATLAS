@@ -1,0 +1,221 @@
+{
+ "number": "US9150277",
+ "title": "Bicycle crank assembly",
+ "inventors": [
+  "Atsuhiro Emura",
+  "Etsuyoshi Watarai"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "MIRANDA & IRMAO, LDa",
+  "Marcin GOLEC",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "ZUMA Innovation, S.L.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Gehl Company",
+  "Shimano Industrial Company Limited",
+  "Shimano Industrial Company Limited",
+  "Shimano Inc.",
+  "Tsubakimoto Chain Co.",
+  "Tsubakimoto Chain Co.",
+  "Sram, Llc",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "Shimano, Inc.",
+  "Shimano Kk",
+  "Shimano Inc.",
+  "Gehl Company",
+  "Shimano Industrial Company Limited",
+  "Shimano Industrial Company Limited",
+  "Shimano Inc.",
+  "Tsubakimoto Chain Co.",
+  "Tsubakimoto Chain Co.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "MIRANDA & IRMAO, LDa",
+  "MIRANDA & IRMAO, LDa",
+  "MIRANDA & IRMAO, LDa",
+  "MIRANDA & IRMAO, LDa",
+  "Marcin GOLEC"
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US14/149,168",
+ "priority_date": "2014-01-07",
+ "filing_date": "2014-01-07",
+ "publication_date": "2015-10-06",
+ "grant_date": "2015-10-06",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2034-02-22",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A bicycle crank assembly includes a crank arm and at least one sprocket. The sprocket includes a set of regular teeth and a set of first and second teeth. The first teeth have a first chain engaging tooth width for engaging outer links of a bicycle chain. The second teeth have a second chain engaging tooth width for engaging inner links of the bicycle chain. The first chain engaging tooth width is greater than the second chain engaging tooth width. The regular teeth have a third chain engaging tooth width being smaller than the first chain engaging tooth width. The regular teeth are disposed along at least one of top and bottom dead center areas with respect to the crank arm. The first and second teeth are disposed along at least between the top and bottom dead center areas with respect to the crank arm.",
+ "family": [
+  "CN104760655A",
+  "CN104760655B",
+  "DE102014019528A1",
+  "DE102014019528B4",
+  "TW201527169A",
+  "TWI614180B",
+  "US20150191214A1",
+  "US9150277B2"
+ ],
+ "cites": [
+  {
+   "pn": "US4174642A",
+   "title": "Chain drive including sprocket having alternate wide and narrow teeth"
+  },
+  {
+   "pn": "US4384865A",
+   "title": "Sprocket for a bicycle"
+  },
+  {
+   "pn": "US4598608A",
+   "title": "Gear crank for a bicycle"
+  },
+  {
+   "pn": "US6666786B2",
+   "title": "Chamfered sprocket assembly"
+  },
+  {
+   "pn": "US20070054768A1",
+   "title": "Sintered sprocket with protrusions"
+  },
+  {
+   "pn": "US20130109519A1",
+   "title": "Sprocket and Chain Transmission"
+  },
+  {
+   "pn": "US20130139642A1",
+   "title": "Chainring"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20140338494A1",
+   "title": "Bicycle sprocket and bicycle crank assembly"
+  },
+  {
+   "pn": "US9540070B2",
+   "title": "Bicycle sprocket and bicycle crank assembly"
+  },
+  {
+   "pn": "US20170146109A1",
+   "title": "Sprocket wheel for a bicycle drive"
+  },
+  {
+   "pn": "US9963196B2",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20180178880A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US10378637B2",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US10703441B2",
+   "title": "Drive arrangement for a bicycle"
+  },
+  {
+   "pn": "US11339865B2",
+   "title": "Narrow—wide teeth chainring"
+  },
+  {
+   "pn": "US11718368B1",
+   "title": "Bicycle chainring and a bicycle comprising the bicycle chainring"
+  }
+ ],
+ "events": [
+  {
+   "date": "2014-01-07",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2014-01-07",
+   "type": "priority",
+   "title": "Priority to US14/149,168"
+  },
+  {
+   "date": "2014-01-07",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO INC."
+  },
+  {
+   "date": "2014-03-24",
+   "type": "priority",
+   "title": "Priority to TW103110899A"
+  },
+  {
+   "date": "2014-04-16",
+   "type": "priority",
+   "title": "Priority to CN201410151460.4A"
+  },
+  {
+   "date": "2014-12-23",
+   "type": "priority",
+   "title": "Priority to DE102014019528.7A"
+  },
+  {
+   "date": "2015-07-09",
+   "type": "publication",
+   "title": "Publication of US20150191214A1"
+  },
+  {
+   "date": "2015-10-06",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2015-10-06",
+   "type": "publication",
+   "title": "Publication of US9150277B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2034-02-22",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

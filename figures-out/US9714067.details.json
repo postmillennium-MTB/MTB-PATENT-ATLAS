@@ -1,0 +1,534 @@
+{
+ "number": "US9714067",
+ "title": "Bicycle chain device",
+ "inventors": [
+  "Nobukatsu Hara"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Brandon Rodgers",
+  "Sram Deutschland, Gmbh",
+  "Hazem Nihad Hamed",
+  "Brandon Rodgers",
+  "Eko Sport, Inc.",
+  "Sram Deutschland Gmbh",
+  "Eko Sport, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Joseph W Wechsler",
+  "Wechsler Joseph W",
+  "Agence Nationale De Valorisation De La Recherche (Anvar)",
+  "Darby Jack B",
+  "Darby Jack B",
+  "Darby Jack B",
+  "Socard; Didier",
+  "Barnett; Robert L.",
+  "Gilbert; Raymond D.",
+  "Sram Corporation",
+  "Shimano, Inc.",
+  "Gustav Magenwirth Gmbh & Co.",
+  "Lahat; Chaim",
+  "Oliver Design Corp.",
+  "W. David Westergard",
+  "Robert L. Barnett",
+  "Barnett Robert L.",
+  "Tatsuya Kawakami",
+  "Campagnolo Srl",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano, Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Herve Baumann",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Jimmy Gross",
+  "Shimano Inc.",
+  "Reynolds Mark A",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano, Inc.",
+  "Patterson Bicycle Transmission Llc",
+  "Joseph Savola",
+  "Shimano Inc.",
+  "Paha Designs, Llc",
+  "Shimano, Inc.",
+  "Paha Designs, Llc",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Paha Designs, Llc",
+  "Franck Jean Savard",
+  "Shimano Inc.",
+  "Wick Werks, LLC",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Rogus Thomas E",
+  "Blanchard; Pierre",
+  "Joshua Paris",
+  "Bramham, Benjamin",
+  "Jon Heim",
+  "Honda Motor Co., Ltd.",
+  "Honda Motor Co Ltd",
+  "本田技研工業株式会社",
+  "Campagnolo S.R.L.",
+  "本田技研工業株式会社",
+  "Sram, Llc",
+  "Eko Sport, Inc.",
+  "托马斯·博伊勒",
+  "Shimano Inc.",
+  "Gamut Usa",
+  "Campagnolo Srl",
+  "Campagnolo Srl",
+  "Shimano Inc.",
+  "兰溪轮峰车料有限公司",
+  "D3 Innovation Inc.",
+  "Shimano Inc.",
+  "Joseph W Wechsler",
+  "Wechsler Joseph W",
+  "Agence Nationale De Valorisation De La Recherche (Anvar)",
+  "Darby Jack B",
+  "Darby Jack B",
+  "Darby Jack B",
+  "Socard; Didier",
+  "Shimano, Inc.",
+  "Barnett; Robert L.",
+  "Gilbert; Raymond D.",
+  "Sram Corporation",
+  "Gustav Magenwirth Gmbh & Co.",
+  "Lahat; Chaim",
+  "W. David Westergard",
+  "Oliver Design Corp.",
+  "Robert L. Barnett",
+  "Campagnolo Srl",
+  "Robert L. Barnett",
+  "Barnett Robert L.",
+  "Tatsuya Kawakami",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Shimano, Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Herve Baumann",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Jimmy Gross",
+  "Reynolds Mark A",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Patterson Bicycle Transmission Llc",
+  "Shimano Inc.",
+  "Joseph Savola",
+  "Franck Jean Savard",
+  "Paha Designs, Llc",
+  "Paha Designs, Llc",
+  "Paha Designs, Llc",
+  "Shimano, Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Wick Werks, LLC",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland, Gmbh",
+  "Brandon Rodgers",
+  "Brandon Rodgers",
+  "Brandon Rodgers",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Hazem Nihad Hamed",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc."
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US15/055,644",
+ "priority_date": "2016-02-29",
+ "filing_date": "2016-02-29",
+ "publication_date": "2017-07-25",
+ "grant_date": "2017-07-25",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2036-02-29",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle chain device that includes a mounting bracket configured to be affixed to a bicycle. The bicycle has a solitary bicycle front sprocket. A cage is movably mounted to the mounting bracket so that the cage is positioned adjacent to the front sprocket. The cage has a chain-receiving slot, through which a bicycle chain passes. The cage is configured to move in accordance with a shifting operation of a bicycle rear derailleur to maintain alignment with a chain to prevent the chain from falling off the sprocket.",
+ "family": [
+  "DE102017103713A1",
+  "TW201730047A",
+  "TW201946833A",
+  "TWI672248B",
+  "TWI719592B",
+  "US10589821B2",
+  "US20170274961A1",
+  "US9714067B1"
+ ],
+ "cites": [
+  {
+   "pn": "US3901095A",
+   "title": "Bicycle gear shift"
+  },
+  {
+   "pn": "US3965763A",
+   "title": "Bicycle gear shift"
+  },
+  {
+   "pn": "US4384864A",
+   "title": "Selector for a bicycle derailleur and derailleur equipped with such a device"
+  },
+  {
+   "pn": "US4412828A",
+   "title": "Control means for shifting gears on dual shift bicycles"
+  },
+  {
+   "pn": "US4619631A",
+   "title": "Control means for shifting gears on dual shift bicycles"
+  },
+  {
+   "pn": "US4728316A",
+   "title": "Control means for shifting gears on dual shift bicycles"
+  },
+  {
+   "pn": "US5447475A",
+   "title": "Device and process for synchronous control of bicycle derailleurs"
+  },
+  {
+   "pn": "US5460576A",
+   "title": "Bicycle chain guide"
+  },
+  {
+   "pn": "US5571056A",
+   "title": "Derailleur cable collet"
+  },
+  {
+   "pn": "US5649877A",
+   "title": "Linear derailleur"
+  },
+  {
+   "pn": "US5653649A",
+   "title": "Shifting apparatus for operating front and rear derailleurs with a single manual lever"
+  },
+  {
+   "pn": "US5803848A",
+   "title": "Gear change system"
+  },
+  {
+   "pn": "US5865062A",
+   "title": "Method and device for speed control of a bicycle"
+  },
+  {
+   "pn": "US6007441A",
+   "title": "Automatic gear shifting mechanism for multi-speed manually powered vehicles"
+  },
+  {
+   "pn": "US6173982B1",
+   "title": "Self aligning crank assembly and method"
+  },
+  {
+   "pn": "US6354973B1",
+   "title": "Chain guide apparatus for bicycle"
+  },
+  {
+   "pn": "US20020160869A1",
+   "title": "Chain guide apparatus for bicycle"
+  },
+  {
+   "pn": "US20030064840A1",
+   "title": "Assisting apparatus for changing speeds in a bicycle transmission"
+  },
+  {
+   "pn": "US6569045B1",
+   "title": "Gear-change system including a sensor device for detecting the operation of a gear change for bicycles"
+  },
+  {
+   "pn": "US20040005950A1",
+   "title": "Assisting apparatus for changing speeds in a bicycle transmission"
+  },
+  {
+   "pn": "US20040005948A1",
+   "title": "Shift control device for a bicycle transmission"
+  },
+  {
+   "pn": "US20040043851A1",
+   "title": "Method and apparatus for preventing improper shifting of a bicycle transmission"
+  },
+  {
+   "pn": "US6726586B2",
+   "title": "Motorized bicycle actuator assembly"
+  },
+  {
+   "pn": "US20050043129A1",
+   "title": "Method for carrying out a multiple gear-shifting in an electronically servo-assisted bicycle gearshift and related gearshift"
+  },
+  {
+   "pn": "US6899649B2",
+   "title": "Motor unit for an assisting apparatus for changing speeds in a bicycle transmission"
+  },
+  {
+   "pn": "US20050187049A1",
+   "title": "Electronically servo-assisted bicycle gearshift and related method"
+  },
+  {
+   "pn": "US20050215367A1",
+   "title": "Bicycle transmission"
+  },
+  {
+   "pn": "US20050255950A1",
+   "title": "Apparatus for controlling a bicycle gear shift device based on movement of the device"
+  },
+  {
+   "pn": "US7011590B2",
+   "title": "Shift assist apparatus for a bicycle transmission"
+  },
+  {
+   "pn": "FR2881199A1",
+   "title": "MECHANICAL CHAIN TRANSMISSION"
+  },
+  {
+   "pn": "US20060189423A1",
+   "title": "Bicycle gear shifting control apparatus"
+  },
+  {
+   "pn": "US20070037645A1",
+   "title": "Bicycle derailleur apparatus with a supported power supply"
+  },
+  {
+   "pn": "US20070062323A1",
+   "title": "Bicycle control cable fixing device"
+  },
+  {
+   "pn": "US20070184925A1",
+   "title": "Motorized bicycle derailleur assembly"
+  },
+  {
+   "pn": "US20070207885A1",
+   "title": "Electronic derailleur control system"
+  },
+  {
+   "pn": "US20070265121A1",
+   "title": "Drive chain motion stabilizer"
+  },
+  {
+   "pn": "US7306531B2",
+   "title": "Electric bicycle derailleur"
+  },
+  {
+   "pn": "US20080032835A1",
+   "title": "Multiple Sprocket Chain Guide For Front Bicycle Derailleur"
+  },
+  {
+   "pn": "US20080132364A1",
+   "title": "Electric derailleur motor unit"
+  },
+  {
+   "pn": "US7547263B2",
+   "title": "Apparatus for adjusting a position of a bicycle control device"
+  },
+  {
+   "pn": "US7553247B2",
+   "title": "Electronically servo-assisted bicycle gearshift and related method"
+  },
+  {
+   "pn": "US7798929B2",
+   "title": "Method and apparatus for controlling a bicycle transmission to compensate for power supply characteristics"
+  },
+  {
+   "pn": "US20110079982A1",
+   "title": "Spiral Rotor Chain Shifting System"
+  },
+  {
+   "pn": "US20110230287A1",
+   "title": "Chain lateral travel limiter"
+  },
+  {
+   "pn": "US8025597B2",
+   "title": "Bicycle component position correcting device"
+  },
+  {
+   "pn": "US20120214628A1",
+   "title": "Gear transmission and derrailleur system"
+  },
+  {
+   "pn": "US20120258827A1",
+   "title": "Motion resisting apparatus for a bicycle derailleur"
+  },
+  {
+   "pn": "US20130008282A1",
+   "title": "Floating front ring"
+  },
+  {
+   "pn": "US20130053196A1",
+   "title": "Chain guide assembly with movable member"
+  },
+  {
+   "pn": "US8491428B2",
+   "title": "Bicycle structure"
+  },
+  {
+   "pn": "US8550942B2",
+   "title": "Bicycle shifting control apparatus"
+  },
+  {
+   "pn": "US20140121047A1",
+   "title": "Electric derailleur motor unit and motorized derailleur"
+  },
+  {
+   "pn": "US20140155206A1",
+   "title": "Gear transmission and derailleur system"
+  },
+  {
+   "pn": "US20140179470A1",
+   "title": "Device for a bicycle provided with chain wheels and sprockets"
+  },
+  {
+   "pn": "US8777788B2",
+   "title": "Bicycle component positioning device"
+  },
+  {
+   "pn": "US20140274507A1",
+   "title": "Single pivot front derailleur"
+  },
+  {
+   "pn": "US8998756B2",
+   "title": "Apparatus for adjusting a position of a bicycle derailleur"
+  },
+  {
+   "pn": "US9008923B2",
+   "title": "Bicycle derailleur adjusting apparatus"
+  },
+  {
+   "pn": "US9037368B2",
+   "title": "Method for electronically controlling a bicycle gearshift and electronically servo-assisted bicycle gearshift"
+  },
+  {
+   "pn": "US20150274253A1",
+   "title": "Bicycle crank assembly"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20180127058A1",
+   "title": "Wireless sprocket shifting control system"
+  },
+  {
+   "pn": "US10451165B2",
+   "title": "Chainring"
+  },
+  {
+   "pn": "US11046390B2",
+   "title": "Automatic bicycle shifter and electrical derailleur"
+  },
+  {
+   "pn": "US11110993B2",
+   "title": "Damping device adapted for integration within a gearshifting system"
+  },
+  {
+   "pn": "US20220106015A1",
+   "title": "Rotationally-Engaging Two-Piece Upper Chain Guide"
+  },
+  {
+   "pn": "US11312449B2",
+   "title": "Electromechanical derailleur"
+  },
+  {
+   "pn": "US12054223B2",
+   "title": "Slidingly-engaging two-piece upper chain guide"
+  }
+ ],
+ "events": [
+  {
+   "date": "2016-02-29",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2016-02-29",
+   "type": "priority",
+   "title": "Priority to US15/055,644"
+  },
+  {
+   "date": "2016-02-29",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO INC."
+  },
+  {
+   "date": "2016-12-28",
+   "type": "priority",
+   "title": "Priority to TW105143484A"
+  },
+  {
+   "date": "2016-12-28",
+   "type": "priority",
+   "title": "Priority to TW108129321A"
+  },
+  {
+   "date": "2017-02-23",
+   "type": "priority",
+   "title": "Priority to DE102017103713.6A"
+  },
+  {
+   "date": "2017-06-12",
+   "type": "priority",
+   "title": "Priority to US15/619,548"
+  },
+  {
+   "date": "2017-07-25",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2017-07-25",
+   "type": "publication",
+   "title": "Publication of US9714067B1"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2036-02-29",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}
