@@ -1,0 +1,193 @@
+{
+ "number": "US9132885",
+ "title": "Bicycle derailleur",
+ "inventors": [
+  "Marcus Auer"
+ ],
+ "assignee_original": [
+  "SRAM LLC",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Paha Designs, Llc",
+  "Paha Designs, Llc",
+  "Paha Designs, Llc",
+  "Zike, Llc",
+  "Shimano Inc.",
+  "Juy Lucien Charles Hippolyte",
+  "Shimano Industrial Company, Limited",
+  "Shimano Industrial Co., Ltd., Sakai, Osaka",
+  "Sram Corporation",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano (Singapore) Private Limited",
+  "Campagnolo Tullio",
+  "Shimano Industrial Co",
+  "Douglas Chiang",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Juy Lucien Charles Hippolyte",
+  "Shimano Industrial Company, Limited",
+  "Shimano Industrial Co., Ltd., Sakai, Osaka",
+  "Shimano Industrial Company Limited",
+  "Shimano, Inc.",
+  "Sram Corporation",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano (Singapore) Private Limited",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc."
+ ],
+ "assignee_current": [
+  "SRAM Deutschland GmbH",
+  "SRAM LLC"
+ ],
+ "application": "US12/567,887",
+ "priority_date": "2008-09-29",
+ "filing_date": "2009-09-28",
+ "publication_date": "2015-09-15",
+ "grant_date": "2015-09-15",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2032-06-10",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A derailleur is configured to be mounted to a bicycle frame. The derailleur includes a clamp mountable to the bicycle frame. The clamp includes a first end having a threaded portion receiving a clamp fastener for tightening of the clamp about the bicycle frame. A base member is connected to the clamp and includes a bore receiving the clamp fastener. A chain guide receives and laterally displaces a chain. First and second link members pivotably connect the base member and the chain guide. One of the link members includes an opening aligned with the bore such that the clamp fastener passes through the opening and into the bore of the base member.",
+ "family": [
+  "CN101712366A",
+  "CN101712366B",
+  "DE102008049360A1",
+  "EP2168865A2",
+  "EP2168865A3",
+  "EP2168865B1",
+  "EP2669169A1",
+  "EP2669169B1",
+  "TW201016543A",
+  "TWI527733B",
+  "US20100081527A1",
+  "US9132885B2"
+ ],
+ "cites": [
+  {
+   "pn": "GB787446A",
+   "title": "Improvements in or relating to derailleur type change speed devices for cycles and like vehicles"
+  },
+  {
+   "pn": "US4223562A",
+   "title": "Front derailleur for a bicycle"
+  },
+  {
+   "pn": "DE3515589A1",
+   "title": "BRACKET FOR ATTACHING BICYCLE PARTS TO A BICYCLE FRAME"
+  },
+  {
+   "pn": "US5607367A",
+   "title": "Linear derailleur"
+  },
+  {
+   "pn": "US5624336A",
+   "title": "Front derailleur with independently movable chain guide plates"
+  },
+  {
+   "pn": "US6146298A",
+   "title": "Band adapter for front derailleur"
+  },
+  {
+   "pn": "US6629903B1",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US20040157690A1",
+   "title": "Bicycle front derailleur"
+  },
+  {
+   "pn": "US6902503B2",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US6962544B2",
+   "title": "Front derailleur for a bicycle"
+  },
+  {
+   "pn": "DE102007008326A1",
+   "title": "Kettenumwerferbefestigung"
+  },
+  {
+   "pn": "US7438657B2",
+   "title": "Bicycle front derailleur"
+  },
+  {
+   "pn": "US7503863B2",
+   "title": "Bicycle derailleur motor unit assembly"
+  },
+  {
+   "pn": "US7722486B2",
+   "title": "Top/bottom pull bicycle front derailleur"
+  },
+  {
+   "pn": "EP1944230B1",
+   "title": "Bicycle front derailleur"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US11787506B2",
+   "title": "Derailleur for human-powered vehicle"
+  }
+ ],
+ "events": [
+  {
+   "date": "2009-09-28",
+   "type": "filed",
+   "title": "Application filed by SRAM LLC"
+  },
+  {
+   "date": "2009-10-16",
+   "type": "reassignment",
+   "title": "Assigned to SRAM DEUTSCHLAND GMBH"
+  },
+  {
+   "date": "2010-04-01",
+   "type": "publication",
+   "title": "Publication of US20100081527A1"
+  },
+  {
+   "date": "2015-09-15",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2015-09-15",
+   "type": "publication",
+   "title": "Publication of US9132885B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2032-06-10",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}
