@@ -1,0 +1,395 @@
+{
+ "number": "US5607367",
+ "title": "Linear derailleur",
+ "inventors": [
+  "Sam Patterson"
+ ],
+ "assignee_original": [
+  "SRAM LLC",
+  "Sram Corporation",
+  "White; Douglas M.",
+  "White; Douglas M.",
+  "Patterson; Richard A.",
+  "Speed Control, Inc.",
+  "Shimano, Inc.",
+  "Wickliffe Christopher Alan",
+  "Shimano Inc.",
+  "Wickliffe Christopher A",
+  "Sram Deutschland Gmbh",
+  "Paha Designs, Llc",
+  "Paha Designs, Llc",
+  "Paha Designs, LLC",
+  "Paha Designs, Llc",
+  "Wick Werks, LLC",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Yeti Cycling, Llc",
+  "Paha Designs, Llc",
+  "珠海迪瑞乐科技有限公司",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cyclying, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Ad-Ii Engineering Inc.",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Weiss Thomas J",
+  "Sram Corporation",
+  "Sram Corporation",
+  "E.B.T., Inc.",
+  "Sram Corporation",
+  "Weiss Thomas J",
+  "E.B.T., Inc.",
+  "Sram Corporation",
+  "Sram Corporation",
+  "Sram Corp",
+  "Sram Corporation",
+  "Sram Corporation",
+  "Sram Corporation",
+  "White; Douglas M.",
+  "White Douglas M",
+  "White; Douglas M.",
+  "Patterson; Richard A.",
+  "Shimano, Inc.",
+  "Speed Control, Inc.",
+  "Wickliffe Christopher Alan",
+  "Wickliffe Christopher A",
+  "Christopher Alan Wickliffe",
+  "Wickliffe Christopher A",
+  "Christopher Alan Wickliffe",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Yeti Cycling, Llc",
+  "SRAM Deutschland GmbH",
+  "Sram, Llc",
+  "Sram德国有限公司",
+  "Sram Deutschland Gmbh",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Paha Designs, Llc",
+  "Paha Designs, Llc",
+  "Paha Designs, Llc",
+  "帕哈设计有限责任公司",
+  "Paha Designs, Llc",
+  "Paha Designs, Llc",
+  "Paha Designs, Llc",
+  "Paha Designs, Llc",
+  "Paha Designs, Llc",
+  "Paha Designs, LLC",
+  "帕哈设计有限责任公司",
+  "Yeti Cyclying, Llc",
+  "Wick Werks, LLC",
+  "Wick Werks, LLC",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Yeti Design, Llc",
+  "Yeti Design, Llc",
+  "Yeti Design, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Design, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "珠海迪瑞乐科技有限公司",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Ad-Ii Engineering Inc."
+ ],
+ "assignee_current": [
+  "Bank of America NA",
+  "SRAM LLC"
+ ],
+ "application": "US08/517,231",
+ "priority_date": "1995-08-21",
+ "filing_date": "1995-08-21",
+ "publication_date": "1997-03-04",
+ "grant_date": "1997-03-04",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2015-08-21",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A linear derailleur for positioning a drive chain in response to displacement of a control cable. The derailleur includes a linear actuator having a substantially uniform actuation ratio over the range of motion of the actuator and, hence, derailleur. The linear actuator also has a mean actuation ratio over its range of motion equal to Cos θ:1, where θ equals the angle of inclination of the actuator.",
+ "family": [
+  "TW332184B",
+  "US5607367A"
+ ],
+ "cites": [
+  {
+   "pn": "US4469478A",
+   "title": "Shift mechanism for bicycles"
+  },
+  {
+   "pn": "US5102372A",
+   "title": "Bicycle derailleur cable actuating system"
+  },
+  {
+   "pn": "US5197927A",
+   "title": "Bicycle derailleur cable actuating system"
+  },
+  {
+   "pn": "US5356348A",
+   "title": "Electronic transmission control system for a bicycle or the like"
+  },
+  {
+   "pn": "US5524501A",
+   "title": "Detent spring for rotatable grip actuating system"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US5674142A",
+   "title": "Control cable adjustment device"
+  },
+  {
+   "pn": "US5688200A",
+   "title": "Linear bicycle derailleur"
+  },
+  {
+   "pn": "US5779580A",
+   "title": "Front bicycle derailleur"
+  },
+  {
+   "pn": "US6012999A",
+   "title": "Hydraulically-operated bicycle shifting system with positive pressure actuation"
+  },
+  {
+   "pn": "USD422194S",
+   "title": "Shift mechanism"
+  },
+  {
+   "pn": "US6277044B1",
+   "title": "Front derailleur with protective plate and connecting band"
+  },
+  {
+   "pn": "US20020177498A1",
+   "title": "Front derailleur with annular chain guide, bicycle and method of operation"
+  },
+  {
+   "pn": "US20040127314A1",
+   "title": "Top pull type front derailleur"
+  },
+  {
+   "pn": "US20060019782A1",
+   "title": "Front derailleur and chain guide"
+  },
+  {
+   "pn": "US20100081527A1",
+   "title": "Bicycle Derailleur"
+  },
+  {
+   "pn": "WO2012103454A1",
+   "title": "Gear transmission and derrailleur system"
+  },
+  {
+   "pn": "US20130137541A1",
+   "title": "Gear transmission and derrailleur system"
+  },
+  {
+   "pn": "EP2711289A1",
+   "title": "Gear transmission and derrailleur system"
+  },
+  {
+   "pn": "US20140155206A1",
+   "title": "Gear transmission and derailleur system"
+  },
+  {
+   "pn": "US20140274507A1",
+   "title": "Single pivot front derailleur"
+  },
+  {
+   "pn": "US20140349794A1",
+   "title": "Bicycle front derailleur"
+  },
+  {
+   "pn": "US20150018146A1",
+   "title": "Front derailleur"
+  },
+  {
+   "pn": "US20160167740A1",
+   "title": "Linear derailleur mechanism"
+  },
+  {
+   "pn": "US20160318582A1",
+   "title": "Gear transmission and derailleur system"
+  },
+  {
+   "pn": "CN109703688A",
+   "title": "Bicycle derailleur mechanism and bicycle derailleur"
+  },
+  {
+   "pn": "US10293881B2",
+   "title": "Rear suspension system for a bicycle"
+  },
+  {
+   "pn": "US10343742B2",
+   "title": "Link suspension system"
+  },
+  {
+   "pn": "US10766563B2",
+   "title": "Rail suspension with integral shock and dampening mechanism"
+  },
+  {
+   "pn": "US10822048B2",
+   "title": "Reciprocating rail movement suspension system"
+  },
+  {
+   "pn": "US10926830B2",
+   "title": "Vehicle suspension linkage"
+  },
+  {
+   "pn": "US11173983B2",
+   "title": "Vehicle suspension linkage"
+  },
+  {
+   "pn": "US11891155B2",
+   "title": "Bicycle front derailleur"
+  },
+  {
+   "pn": "US12077241B2",
+   "title": "Multi-body vehicle suspension linkage"
+  },
+  {
+   "pn": "US12145684B2",
+   "title": "Constrained multiple instantaneous velocity center linkage assembly for vehicle suspension"
+  },
+  {
+   "pn": "US12384484B2",
+   "title": "Integrated motor mount and suspension pivot"
+  },
+  {
+   "pn": "US12522316B2",
+   "title": "Vehicle suspension linkage"
+  },
+  {
+   "pn": "US12617488B2",
+   "title": "Two-wheeled vehicle with configurable idler"
+  }
+ ],
+ "events": [
+  {
+   "date": "1995-08-21",
+   "type": "filed",
+   "title": "Application filed by SRAM LLC"
+  },
+  {
+   "date": "1995-08-21",
+   "type": "priority",
+   "title": "Priority to US08/517,231"
+  },
+  {
+   "date": "1995-08-21",
+   "type": "reassignment",
+   "title": "Assigned to SRAM CORPORATION, AN ILLINOIS CORPORATION"
+  },
+  {
+   "date": "1996-01-24",
+   "type": "priority",
+   "title": "Priority to TW085100925A"
+  },
+  {
+   "date": "1996-07-22",
+   "type": "priority",
+   "title": "Priority to US08/681,294"
+  },
+  {
+   "date": "1997-03-04",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1997-03-04",
+   "type": "publication",
+   "title": "Publication of US5607367A"
+  },
+  {
+   "date": "1998-08-03",
+   "type": "reassignment",
+   "title": "Assigned to LASALLE NATIONAL BANK"
+  },
+  {
+   "date": "2000-11-22",
+   "type": "reassignment",
+   "title": "Assigned to BANK OF AMERICA, N.A., AS AGENT, A NATIONAL BANKING ASSOCIATION"
+  },
+  {
+   "date": "2001-04-30",
+   "type": "reassignment",
+   "title": "Assigned to BANK OF AMERICA, N.A., AS AGENT"
+  },
+  {
+   "date": "2007-11-13",
+   "type": "reassignment",
+   "title": "Assigned to SRAM CORPORATION"
+  },
+  {
+   "date": "2007-11-14",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK N.A., AS AGENT"
+  },
+  {
+   "date": "2008-10-01",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2008-10-01",
+   "type": "reassignment",
+   "title": "Assigned to SRAM CORPORATION"
+  },
+  {
+   "date": "2008-10-03",
+   "type": "reassignment",
+   "title": "Assigned to GENERAL ELECTRIC CAPITAL CORPORATION, AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2011-06-30",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2011-09-02",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A. AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2011-09-02",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A., AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2013-04-19",
+   "type": "reassignment",
+   "title": "Assigned to COMPOSITECH, INC., SRAM, LLC"
+  },
+  {
+   "date": "2015-08-21",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

@@ -1,0 +1,244 @@
+{
+ "number": "US6145184",
+ "title": "Method of manufacturing hollow bicycle crank arm",
+ "inventors": [
+  "Masahiro Yamanaka"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Douglas Chiang",
+  "Campagnolo Srl",
+  "Campagnolo Srl",
+  "Cheng-Xun Jiang",
+  "Zeng Jie Dong",
+  "Compositech, Inc.",
+  "Shimano Inc.",
+  "Saint Jean Industries",
+  "Sram, Llc",
+  "株式会社シマノ",
+  "Cannondale Corporation",
+  "Campagnolo Srl",
+  "Campagnolo Spa",
+  "Campagnolo Srl",
+  "Cheng-Xun Jiang",
+  "Frank Hermansen",
+  "Yu, Chai-chi",
+  "Sifcor",
+  "Gigantex Composite Technologies Co Ltd",
+  "Look Cycle Int",
+  "江苏中联铝业有限公司",
+  "Craig Edwards",
+  "Saint Jean Ind",
+  "Martinrea Honsel Germany Gmbh",
+  "Shimano Inc.",
+  "南车眉山车辆有限公司",
+  "The Hive Global, Inc",
+  "网络全球公司",
+  "大连旅桑实业有限公司",
+  "劲锋铁马股份有限公司",
+  "Saint Jean Industries",
+  "The Hive Global, Inc.",
+  "The Hive Global Inc.",
+  "The Hive Global, Inc.",
+  "鼎镁新材料科技股份有限公司",
+  "劲锋铁马股份有限公司",
+  "Takeshi Arai",
+  "Konishiroku Photo Ind Co Ltd",
+  "松下電器産業株式会社",
+  "Nissan Motor Co Ltd",
+  "Look Sté.",
+  "Kansai Nippon Denki Software Kk",
+  "Amiet Alick G",
+  "Ocean State International, Inc.",
+  "John Trenerry",
+  "Durham; Roger O.",
+  "Alyn Corporation",
+  "Sakai Chemical Industry Co",
+  "Kastan B Linn",
+  "Yamanouchi Pharmaceut Co Ltd",
+  "Cook Gary B",
+  "Ricoh Co Ltd",
+  "株式会社シマノ",
+  "Greg Burns",
+  "株式会社シマノ",
+  "Dotek Corporation",
+  "Shimano Inc.",
+  "Takeshi Arai",
+  "Konishiroku Photo Ind Co Ltd",
+  "松下電器産業株式会社",
+  "Nissan Motor Co Ltd",
+  "Look Sté.",
+  "Michel Bezin",
+  "Kansai Nippon Denki Software Kk",
+  "Amiet Alick G",
+  "John Trenerry",
+  "Ocean State International, Inc.",
+  "Durham; Roger O.",
+  "Alyn Corporation",
+  "Douglas Chiang",
+  "Campagnolo Srl",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L",
+  "Campagnolo Srl",
+  "Compositech, Inc.",
+  "Compositech, Inc.",
+  "Cheng-Xun Jiang",
+  "Jie Dong Zeng",
+  "Zeng Jie Dong",
+  "Saint Jean Industries",
+  "Saint Jean Industries",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc"
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US09/337,956",
+ "priority_date": "1996-12-27",
+ "filing_date": "1999-06-22",
+ "publication_date": "2000-11-14",
+ "grant_date": "2000-11-14",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2017-12-18",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "In a method of manufacturing a hollow bicycle crank arm, a sand mold core is positioned into a casting mold so that a melt space is formed around the sand mold core, molten metal is poured into the casting mold, and the molten metal is solidified to form a crank billet. Sand is preferably removed through an opening in the crank billet. This may be accomplished by drilling the crank billet to form the pedal attachment hole in a location that communicates with the sand mold and then removing sand through the pedal attachment hole.",
+ "family": [
+  "CN1092585C",
+  "CN1092586C",
+  "CN1186750A",
+  "CN1190069A",
+  "DE69728124D1",
+  "DE69728124T2",
+  "EP0850825A2",
+  "EP0850825A3",
+  "EP0850825B1",
+  "JP3149374B2",
+  "JPH10181665A",
+  "TW368486B",
+  "US6058803A",
+  "US6145184A"
+ ],
+ "cites": [
+  {
+   "pn": "JPS5893554A",
+   "title": "Production of light alloy crank for bicycle"
+  },
+  {
+   "pn": "JPS60137691A",
+   "title": "Thermal transfer recording medium"
+  },
+  {
+   "pn": "JPS61131391A",
+   "title": "Riod sealer"
+  },
+  {
+   "pn": "JPS61150691A",
+   "title": "Ac motor controller"
+  },
+  {
+   "pn": "EP0270388A1",
+   "title": "Pedal crank for a bicycle"
+  },
+  {
+   "pn": "JPH0218652A",
+   "title": "Data concentration system"
+  },
+  {
+   "pn": "US5125288A",
+   "title": "Arcuate bicyle crank lever apparatus"
+  },
+  {
+   "pn": "US5179873A",
+   "title": "Bicycle crank assembly"
+  },
+  {
+   "pn": "US5197353A",
+   "title": "Crank and spider assembly for bicycle"
+  },
+  {
+   "pn": "US5623856A",
+   "title": "Bicycle crank arm with internal flange"
+  },
+  {
+   "pn": "US5803151A",
+   "title": "Soluble core method of manufacturing metal cast products"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6508002B1",
+   "title": "Bicycle crank arm and method of making same"
+  },
+  {
+   "pn": "US20030019324A1",
+   "title": "Bicycle crank and method for manufacturing said crank"
+  },
+  {
+   "pn": "US20030037638A1",
+   "title": "Process for the production of a crank lever for a bicycle"
+  },
+  {
+   "pn": "US6612033B1",
+   "title": "Method for making hollow bicycle cranks"
+  },
+  {
+   "pn": "US20050050986A1",
+   "title": "Method for manufacturing integrated bicycle crank arm and spider assembly and the crank arm and spider assembly made thereby"
+  },
+  {
+   "pn": "US20050145061A1",
+   "title": "High performance bicycle crank"
+  },
+  {
+   "pn": "EP2420436A1",
+   "title": "Bicycle crank assembly"
+  },
+  {
+   "pn": "US20130098575A1",
+   "title": "Process for manufacturing forgings made of light alloy, incorporating solid or thinned-down sections"
+  },
+  {
+   "pn": "US12280852B2",
+   "title": "Bicycle crank arm"
+  }
+ ],
+ "events": [
+  {
+   "date": "1999-06-22",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "1999-06-22",
+   "type": "priority",
+   "title": "Priority to US09/337,956"
+  },
+  {
+   "date": "2000-11-14",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2000-11-14",
+   "type": "publication",
+   "title": "Publication of US6145184A"
+  },
+  {
+   "date": "2017-12-18",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

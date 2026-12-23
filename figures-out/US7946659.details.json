@@ -1,0 +1,211 @@
+{
+ "number": "US7946659",
+ "title": "Thru-axle system for wheel securement",
+ "inventors": [
+  "Michael Grätz"
+ ],
+ "assignee_original": [
+  "Liteville GmbH",
+  "Eko Sport, Inc.",
+  "Kurt Manufacturing Company, Inc.",
+  "Kurt Manufacturing Company, Inc.",
+  "Perrin Stacy Rodriguez",
+  "Shimano Inc.",
+  "Hayes Bicycle Group, Inc.",
+  "Fox Factory, Inc.",
+  "Rose Versand Gmbh",
+  "Fvv Gmbh & Co. Kg",
+  "Zeg Zweirad-Einkaufs-Genossenschaft Eg",
+  "Cycles Lapierre",
+  "MG Components GmbH & Co. KG",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "SRAM Deutschland GmbH",
+  "Sram Deutschland Gmbh",
+  "銘穗精密工業有限公司",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Bestetti Giuseppe",
+  "Wang San Hai",
+  "Keyin En Cho, Ltd.",
+  "Campagnolo S.R.L.",
+  "Schlanger; Raphael",
+  "Mark Yu",
+  "Answer Products, Inc.",
+  "Shimano Inc.",
+  "Sram Corporation",
+  "Shimano Inc.",
+  "Answer Products, Inc.",
+  "Laiti Michel",
+  "Cannondale Corporation",
+  "Gt Bicycles, Inc. A Calif. Corporation",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "Roadmaster Corporation",
+  "Campagnolo Srl",
+  "Shimano, Inc.",
+  "Specialized Bicycle Components",
+  "Shimano Inc.",
+  "Klieber, Jochen",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Bestetti Giuseppe",
+  "Wang San Hai",
+  "Keyin En Cho, Ltd.",
+  "Schlanger; Raphael",
+  "Campagnolo S.R.L.",
+  "Mark Yu",
+  "Answer Products, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Sram Corporation",
+  "Answer Products, Inc.",
+  "Shimano Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Kurt Manufacturing Company, Inc.",
+  "Kurt Manufacturing Company, Inc.",
+  "Perrin Stacy Rodriguez"
+ ],
+ "assignee_current": [],
+ "application": "US12/114,276",
+ "priority_date": "2007-05-05",
+ "filing_date": "2008-05-02",
+ "publication_date": "2011-05-24",
+ "grant_date": "2011-05-24",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2028-07-13",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A thru-axle system installs a wheel on a hub disposed between a pair of dropouts of a frame or fork. An axle ( 10 ) extends between dropouts and supports a wheel on a hub ( 60 ). The axle has a first end with at least one radially protruding shoulder ( 12 ). The second end has a thread ( 16 ) for engaing a threaded sleeve ( 5 ). A bushing ( 20 ) between the radially protruding shoulder ( 12 ) and the other dropout has a central bore with first and second inner diameters. Its first inner diameter is large enough to admit the radially protruding shoulder and the second diameter is large enough to admit the axle portion of the axle. The bushing ( 20 ) has an external tapered surface ( 22 ) facing the other dropout for transmitting an axial force acting on the shoulder to the bushing and from the bushing to the first dropout.",
+ "family": [
+  "ATE512872T1",
+  "ATE518741T1",
+  "CA2686442A1",
+  "CA2686442C",
+  "CN101702897A",
+  "CN101702897B",
+  "DE202007006451U1",
+  "EP1990265A1",
+  "EP1990265B1",
+  "EP1990265B2",
+  "EP2158120A1",
+  "EP2158120B1",
+  "US20080272645A1",
+  "US20100137082A1",
+  "US7946659B2",
+  "US8491427B2",
+  "WO2008135518A1"
+ ],
+ "cites": [
+  {
+   "pn": "CH272136A",
+   "title": "Dispositivo di innesto e disinnesto rapido dei forcellini sui perni delle ruote di biciclette, specially per biciclette da corsa."
+  },
+  {
+   "pn": "US4632415A",
+   "title": "Fork ends and hub of bicycle"
+  },
+  {
+   "pn": "US5492211A",
+   "title": "Bicycle freewheel gear cluster mounting structure"
+  },
+  {
+   "pn": "US5997104A",
+   "title": "Device for rotatably supporting a hub of a bicycle wheel"
+  },
+  {
+   "pn": "US6089675A",
+   "title": "Quick release bicycle hub assembly"
+  },
+  {
+   "pn": "US6264285B1",
+   "title": "Free-wheel hub transmission mechanism"
+  },
+  {
+   "pn": "US6412803B1",
+   "title": "Front fork for cycles"
+  },
+  {
+   "pn": "EP1452435A2",
+   "title": "Bicycle hub axle"
+  },
+  {
+   "pn": "WO2005051753A1",
+   "title": "Axle assembly for mounting a wheel to a vehicle"
+  },
+  {
+   "pn": "US20080197600A1",
+   "title": "Bicycle quick release adapter and bicycle fork using the same"
+  },
+  {
+   "pn": "US7494145B2",
+   "title": "Axle with non-round tapered ends affixed into fork leg dropouts with openings that match the axle ends for a bicycle fork"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US8820853B1",
+   "title": "Wheel axle assembly"
+  },
+  {
+   "pn": "US9656719B1",
+   "title": "Axle arrangement for a rear hub of a bicycle"
+  },
+  {
+   "pn": "US10633053B1",
+   "title": "Axle arrangement for a bicycle"
+  },
+  {
+   "pn": "US12103641B2",
+   "title": "Bicycle belt or chain tensioner and internally geared hub conversion kit"
+  }
+ ],
+ "events": [
+  {
+   "date": "2008-05-02",
+   "type": "filed",
+   "title": "Application filed by Liteville GmbH"
+  },
+  {
+   "date": "2008-07-09",
+   "type": "reassignment",
+   "title": "Assigned to LITEVILLE GMBH"
+  },
+  {
+   "date": "2008-11-06",
+   "type": "publication",
+   "title": "Publication of US20080272645A1"
+  },
+  {
+   "date": "2009-03-12",
+   "type": "reassignment",
+   "title": "Assigned to KLIEBER, JOCHEN"
+  },
+  {
+   "date": "2011-05-24",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2011-05-24",
+   "type": "publication",
+   "title": "Publication of US7946659B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2028-07-13",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

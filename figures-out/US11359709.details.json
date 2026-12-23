@@ -1,0 +1,1443 @@
+{
+ "number": "US11359709",
+ "title": "Chainring",
+ "inventors": [
+  "Paul KLAWER",
+  "Wesley E. Allinger",
+  "Jason KENNETT"
+ ],
+ "assignee_original": [
+  "Fox Factory Inc",
+  "Race Face Prerformance Products Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Gemini Composites S L",
+  "Miranda & Irmão Lda.",
+  "Deere & Co",
+  "Dayton Cycle Company Ltd",
+  "Us Rubber Co",
+  "Frank A Militana",
+  "Wells Martin",
+  "Link Belt Co",
+  "Rex Chainbelt Inc",
+  "Pitney Bowes Inc",
+  "Shimano Industrial Co",
+  "Pino International Ltd",
+  "Marcel Peyrard",
+  "Consolidated Foods Corporation",
+  "Addicks Lyle F",
+  "Gehl Company",
+  "Mosley Earnest D",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Shimano Industrial Company, Ltd.",
+  "Shimano Industrial Company, Limited",
+  "Etablissements A. Haubtmann S.A., 42003 Saint Etienne",
+  "Shimano Industrial Co",
+  "Kastan B Linn",
+  "Le Simplex",
+  "Shimano Industrial Company Limited",
+  "Shimano Industrial Company Limited",
+  "Sugino Cycle Industries, Ltd.",
+  "Sugino Cycle Industries, Ltd.",
+  "B. Linn Kastan",
+  "Shimano Industrial Co",
+  "Winnett Boyd",
+  "Shimano Industrial Company Limited",
+  "Shimano Industrial Company Limited",
+  "Shimano Industrial Company Limited",
+  "Thun Alfred Heinrich",
+  "Jepmar Research",
+  "Jiri Krampera",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Shimano Industrial Company Limited",
+  "Huffy Corporation",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Firma Carl Freudenberg",
+  "Kawasaki Jukogyo Kabushiki Kaisha",
+  "Campagnolo S.R.L.",
+  "Danial Parachinni",
+  "Fichtel & Sachs Ag",
+  "Lancaster; Joseph L.",
+  "Fichtel & Sachs Ag",
+  "Shimano Inc",
+  "Fichtel & Sachs Ag",
+  "Shimano, Inc.",
+  "Sram De Gmbh",
+  "Tsubakimoto Chain Co.",
+  "Tracer Company, Ltd.",
+  "Tmj Properties, L.L.C.",
+  "Joh. Winklhofer & Soehne Gmbh Co. Kg",
+  "Sram Deutschland Gmbh",
+  "Shimano, Inc.",
+  "Bartolozzi; Attilio",
+  "Shimano, Inc.",
+  "Sunstar Giken Kabushiki Kaisha",
+  "Storck Bicycle Gmbh",
+  "Kannegieser Hermann Josef",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Jiang, Chen-Xun, Dali, Taichung",
+  "Cheng-Xun Jiang",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Campagnolo Srl",
+  "Nichols David J.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Campagnolo Srl",
+  "Cheng-Hsun Chiang",
+  "Shimano Inc.",
+  "Young James D",
+  "Frank Hermansen",
+  "Artur Preis",
+  "Yi-Ling Wen",
+  "Shimano Inc.",
+  "Shimano,Inc.",
+  "Smith Garrett A.",
+  "Lee Cheng M.",
+  "Campagnolo, S.R.L.",
+  "Tomas Andel",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "L.L.S. Lavorazioni Leghe Speciali di Pea Dr. Ennio",
+  "Wen-Yao Chang",
+  "株式会社岛野",
+  "A-Ping Lin",
+  "Campagnolo S.R.I.",
+  "Campagnolo S.R.I.",
+  "Wickliffe Christopher A",
+  "Tsubakimoto Chain Co.",
+  "Young James D",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Renthal Limited",
+  "Douglas Chiang",
+  "Campagnolo S.R.L.",
+  "Compositech, Inc.",
+  "Bear Corporation",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Tsubakimoto Chain Co.",
+  "Campagnolo S.R.L.",
+  "Rotor Componentes Tecnológicos, S.L.",
+  "于建峰",
+  "CAMPAGNOLO S.r.l.",
+  "CAMPAGNOLO S.r.l.",
+  "Yugen Kaisha Hama International",
+  "株式会社岛野马来西亚配件厂有限公司",
+  "Look Cycle International",
+  "Carlos Tsai",
+  "Thompson Scott C",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Tsubakimoto Chain Co.",
+  "Chang Hui Lin",
+  "Douglas Chiang",
+  "Tsubakimoto Chain Co.",
+  "Douglas Chiang",
+  "Campagnolo S.R.L.",
+  "Bear Corporation",
+  "Shimano Inc.",
+  "Robert Masterton Smith",
+  "Tsubakimoto Chain Co.",
+  "Tsubakimoto Chain Co.",
+  "Rotor Componentes Tecnológicos S.L.",
+  "Seiko Epson Corporation",
+  "Sram Deutschland Gmbh",
+  "Shimano, Inc.",
+  "3T Design Limited",
+  "Smith Robert M",
+  "Shimano, Inc.",
+  "The Gates Corporation",
+  "TWDT Precision Co., Ltd.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Tsubakimoto Chain Co.",
+  "Atomic22 Limited",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Tsubakimoto Chain Co.",
+  "Sram, Llc",
+  "Mxc Gmbh",
+  "Teijin Limited",
+  "Hyundai Motor Company",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Honda Motor Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Tien Hsin Industries Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Th Industries Co., Ltd.",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Fox Factory, Inc.",
+  "Eko Sport, Inc.",
+  "Shimano Inc.",
+  "The Hive Global, Inc",
+  "Fox Factory, Inc.",
+  "Wick Werks, LLC",
+  "Godo Kaisha IP Bridge",
+  "Vivasports Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Franklin J. Day",
+  "Shimano Inc.",
+  "The Hive Global, Inc",
+  "Campagnolo S.R.L.",
+  "Sram, Llc",
+  "O'Reilly Enterprises, Inc.",
+  "Shimano Inc.",
+  "Hh-Cloyes, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland, Gmbh",
+  "Fisette Hazel",
+  "株式会社シマノ",
+  "Pinion Gmbh",
+  "Fineschnitt Gmbh",
+  "Trek Bicycle Corporation",
+  "徐州斯特龙新型建筑材料有限公司",
+  "Sram, Llc",
+  "Rotor Componentes Tecnológicos,S.L.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "美商速聯有限責任公司",
+  "Shimano Inc.",
+  "Deere & Co",
+  "Dayton Cycle Company Ltd",
+  "Us Rubber Co",
+  "Wells Martin",
+  "Frank A Militana",
+  "Rex Chainbelt Inc",
+  "Link Belt Co",
+  "Pitney Bowes Inc",
+  "Shimano Industrial Co",
+  "Marcel Peyrard",
+  "Consolidated Foods Corporation",
+  "Pino International Ltd",
+  "Addicks Lyle F",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Shimano Industrial Co",
+  "Shimano Industrial Company Limited",
+  "Gehl Company",
+  "Shimano Industrial Company, Ltd.",
+  "Mosley Earnest D",
+  "Shimano Industrial Company, Limited",
+  "Le Simplex",
+  "Shimano Industrial Company Limited",
+  "Kastan B Linn",
+  "Etablissements A. Haubtmann S.A., 42003 Saint Etienne",
+  "Shimano Industrial Company Limited",
+  "Shimano Industrial Co",
+  "Sugino Cycle Industries, Ltd.",
+  "Sugino Cycle Industries, Ltd.",
+  "Shimano Industrial Company Limited",
+  "Winnett Boyd",
+  "Shimano Industrial Company Limited",
+  "B. Linn Kastan",
+  "Jiri Krampera",
+  "Thun Alfred Heinrich",
+  "Jepmar Research",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Kawasaki Jukogyo Kabushiki Kaisha",
+  "Shimano Industrial Company Limited",
+  "Shimano Industrial Co",
+  "Huffy Corporation",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Campagnolo S.R.L.",
+  "Firma Carl Freudenberg",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Fichtel & Sachs Ag",
+  "Danial Parachinni",
+  "Lancaster; Joseph L.",
+  "Fichtel & Sachs Ag",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Fichtel & Sachs Ag",
+  "Tsubakimoto Chain Co.",
+  "Storck Bicycle Gmbh",
+  "Sunstar Giken Kabushiki Kaisha",
+  "Joh. Winklhofer & Soehne Gmbh Co. Kg",
+  "Shimano Inc",
+  "Sram Deutschland Gmbh",
+  "Tracer Company, Ltd.",
+  "Sram De Gmbh",
+  "Shimano, Inc.",
+  "Bartolozzi; Attilio",
+  "Tmj Properties, L.L.C.",
+  "Kannegieser Hermann Josef",
+  "Shimano,Inc.",
+  "Shimano, Inc.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Compositech, Inc.",
+  "Artur Preis",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo Srl",
+  "Nichols David J.",
+  "Cheng-Xun Jiang",
+  "Tomas Andel",
+  "Campagnolo Srl",
+  "Cheng-Hsun Chiang",
+  "Jiang, Chen-Xun, Dali, Taichung",
+  "Young James D",
+  "Frank Hermansen",
+  "Wen-Yao Chang",
+  "Campagnolo S.R.L.",
+  "Yi-Ling Wen",
+  "Shimano Inc",
+  "Shimano Inc.",
+  "Sram Deutschland, Gmbh",
+  "Smith Garrett A.",
+  "Lee Cheng M.",
+  "Campagnolo, S.R.L.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "L.L.S. Lavorazioni Leghe Speciali di Pea Dr. Ennio",
+  "Smith Robert M",
+  "Seiko Epson Corporation",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Thompson Scott C",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "A-Ping Lin",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.I.",
+  "Chang Hui Lin",
+  "Bear Corporation",
+  "Bear Corporation",
+  "Campagnolo S.R.I.",
+  "Shimano, Inc.",
+  "Wick Werks, LLC",
+  "Tsubakimoto Chain Co.",
+  "Wick Werks, LLC",
+  "Wickliffe Christopher A",
+  "Young James D",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Renthal Limited",
+  "Douglas Chiang",
+  "Douglas Chiang",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Tsubakimoto Chain Co.",
+  "Rotor Componentes Tecnológicos, S.L.",
+  "CAMPAGNOLO S.r.l.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo Srl",
+  "Campagnolo S.R.L.",
+  "CAMPAGNOLO S.r.l.",
+  "Robert Masterton Smith",
+  "于建峰",
+  "Yugen Kaisha Hama International",
+  "Sram Deutschland Gmbh",
+  "Tsubakimoto Chain Co.",
+  "株式会社岛野马来西亚配件厂有限公司",
+  "Shimano Components (Malaysia) Sdn. Bhd.",
+  "Shimano Components (Malaysia) Sdn. Bhd.",
+  "Tsubakimoto Chain Co.",
+  "Look Cycle International",
+  "Carlos Tsai",
+  "Douglas Chiang",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Tsubakimoto Chain Co.",
+  "Tsubakimoto Chain Co.",
+  "3T Design Limited",
+  "Sram, Llc",
+  "Tsubakimoto Chain Co.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Rotor Componentes Tecnológicos S.L.",
+  "The Gates Corporation",
+  "Sram Deutschland Gmbh",
+  "Atomic22 Limited",
+  "Mxc Gmbh",
+  "TWDT Precision Co., Ltd.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Tsubakimoto Chain Co.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Teijin Limited",
+  "The Hive Global, Inc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Sram, Llc",
+  "Hyundai Motor Company",
+  "Shimano Inc.",
+  "島野股份有限公司",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Honda Motor Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Eko Sport, Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Godo Kaisha IP Bridge",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Hh-Cloyes, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Th Industries Co., Ltd.",
+  "Th Industries Co., Ltd.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "The Hive Global, Inc",
+  "福克斯制造有限公司",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Vivasports Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "O'Reilly Enterprises, Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Franklin J. Day",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Sram, Llc"
+ ],
+ "assignee_current": [
+  "Fox Factory Inc"
+ ],
+ "application": "US16/708,061",
+ "priority_date": "2018-12-18",
+ "filing_date": "2019-12-09",
+ "publication_date": "2022-06-14",
+ "grant_date": "2022-06-14",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2040-07-18",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A chainring is disclosed. The chainring includes a plurality of teeth about the outer perimeter of the chainring; and a chain retention feature at a root of one or more of the plurality of teeth and traversing at least a portion of a circumference of the chainring, the chain retention feature to align with at least a portion of a roller chain and assist in a retention of the roller chain on the chainring.",
+ "family": [
+  "US11359709B2",
+  "US12060929B2",
+  "US20200200253A1",
+  "US20230015350A1"
+ ],
+ "cites": [
+  {
+   "pn": "US588577A",
+   "title": "Sprocket-and-chain gearing"
+  },
+  {
+   "pn": "FR904975A",
+   "title": "Advanced fixing device for cycle cranksets"
+  },
+  {
+   "pn": "US2451690A",
+   "title": "Two-part sprocket"
+  },
+  {
+   "pn": "FR946276A",
+   "title": "Improvements to the assembly of the bottom bracket axle and the connecting rods of a cycle"
+  },
+  {
+   "pn": "US2793571A",
+   "title": "Suction press roll"
+  },
+  {
+   "pn": "US3168836A",
+   "title": "Sprocket with a replaceable wear rim for a crawler type vehicle"
+  },
+  {
+   "pn": "US3200665A",
+   "title": "Gears"
+  },
+  {
+   "pn": "US3272027A",
+   "title": "Integral gear and drive eccentric unit"
+  },
+  {
+   "pn": "US3304796A",
+   "title": "Plastic hub and insert assembly for wheels and sprockets"
+  },
+  {
+   "pn": "US3371549A",
+   "title": "Resilient rotary driving elements and system thereof"
+  },
+  {
+   "pn": "US3815439A",
+   "title": "Multi-speed transmission front gear system"
+  },
+  {
+   "pn": "US3903754A",
+   "title": "Bicycle crank hub assembly"
+  },
+  {
+   "pn": "US3905248A",
+   "title": "Front chain-wheel arrangement for bicycles"
+  },
+  {
+   "pn": "US3987539A",
+   "title": "Method of making a molded commutator"
+  },
+  {
+   "pn": "US4144773A",
+   "title": "Bicycle sprocket wheel"
+  },
+  {
+   "pn": "US4174642A",
+   "title": "Chain drive including sprocket having alternate wide and narrow teeth"
+  },
+  {
+   "pn": "US4240303A",
+   "title": "Chain sprocket with opposite frangible side guide plates"
+  },
+  {
+   "pn": "US4261214A",
+   "title": "Chain noise preventing device"
+  },
+  {
+   "pn": "USRE30758E",
+   "title": "Pedal-actuated bicycle gear shift means"
+  },
+  {
+   "pn": "US4318310A",
+   "title": "Gear crank apparatus for a bicycle"
+  },
+  {
+   "pn": "US4331043A",
+   "title": "Gear crank for a bicycle"
+  },
+  {
+   "pn": "DE3130258A1",
+   "title": "One-piece arrangement, comprising at least one toothed lock washer with or without a chain guard for pedal cranks of bicycles or similar vehicles, as well as a process for the production thereof"
+  },
+  {
+   "pn": "GB2005363B",
+   "title": "Multi-speed sprocket and bicycle with such a sprocket"
+  },
+  {
+   "pn": "US4358967A",
+   "title": "Foot operated crank assembly"
+  },
+  {
+   "pn": "US4392841A",
+   "title": "Guide sprocket wheel, more particularly for the gear shift devices of bicycles and the like"
+  },
+  {
+   "pn": "US4439172A",
+   "title": "Chain gear and crank mounting assembly"
+  },
+  {
+   "pn": "US4446753A",
+   "title": "Adjustable length crank arm for a bicycle"
+  },
+  {
+   "pn": "US4453924A",
+   "title": "Front gear for bicycles"
+  },
+  {
+   "pn": "US4475894A",
+   "title": "Front sprocket wheel having chain guard for bicycles"
+  },
+  {
+   "pn": "US4545691A",
+   "title": "Bicycle crank bearing assembly"
+  },
+  {
+   "pn": "FR2501615B1",
+   "title": "ORGAN BRAKE BICYCLE CRANKSET FIXING SCREW"
+  },
+  {
+   "pn": "US4583422A",
+   "title": "Pedal crank and chain wheel assembly for bicycles"
+  },
+  {
+   "pn": "US4594910A",
+   "title": "Gear crank for a bicycle"
+  },
+  {
+   "pn": "US4598608A",
+   "title": "Gear crank for a bicycle"
+  },
+  {
+   "pn": "US4608878A",
+   "title": "Reduced-weight gear crank"
+  },
+  {
+   "pn": "DE3531030A1",
+   "title": "Bottom bracket ball bearing for bicycles"
+  },
+  {
+   "pn": "US4722722A",
+   "title": "Rotatable drive member formed from injection molded plastics material with preform insert"
+  },
+  {
+   "pn": "EP0144984B1",
+   "title": "Chain-shifting gear-change for a bicycle"
+  },
+  {
+   "pn": "US4867733A",
+   "title": "Chain drive system"
+  },
+  {
+   "pn": "US4889521A",
+   "title": "Multistage sprocket assembly for a bicycle"
+  },
+  {
+   "pn": "US5003840A",
+   "title": "Cover for the driving sprocket of a bicycle"
+  },
+  {
+   "pn": "US5192249A",
+   "title": "Multi-stage sprocket assembly for bicycle"
+  },
+  {
+   "pn": "US5192248A",
+   "title": "Multi-stage sprocket assembly for bicycle"
+  },
+  {
+   "pn": "EP0538780A1",
+   "title": "Chain shift aiding structure for a bicycle sprocket assembly"
+  },
+  {
+   "pn": "US5224903A",
+   "title": "Chain wheel having a shrink ring made of a polymer material"
+  },
+  {
+   "pn": "US5226469A",
+   "title": "Composite structures and methods of manufacturing the same"
+  },
+  {
+   "pn": "US5246402A",
+   "title": "Pedal crank/gear assembly for a bicycle"
+  },
+  {
+   "pn": "US5285701A",
+   "title": "Gearing mechanism for high speed bicycles"
+  },
+  {
+   "pn": "US5362278A",
+   "title": "Chain driving mechanism for a bicycle or the like"
+  },
+  {
+   "pn": "US5451198A",
+   "title": "Roller with replaceable sleeve"
+  },
+  {
+   "pn": "US5738603A",
+   "title": "Derailleur"
+  },
+  {
+   "pn": "JPH10181662A",
+   "title": "Bicycle crank arm"
+  },
+  {
+   "pn": "US5830096A",
+   "title": "Bicycle and a bicycle having a bicycle power train"
+  },
+  {
+   "pn": "US5852954A",
+   "title": "Bicycle crank arm parts/assembly and assembly tools"
+  },
+  {
+   "pn": "DE19751879A1",
+   "title": "Pedal bearing unit for bicycle"
+  },
+  {
+   "pn": "US5908364A",
+   "title": "Chain drive mechanism having noise preventing structure"
+  },
+  {
+   "pn": "US5935033A",
+   "title": "Multi-stage sprocket assembly for bicycle"
+  },
+  {
+   "pn": "US5947852A",
+   "title": "Sprocket or gear with metal hub"
+  },
+  {
+   "pn": "US5984817A",
+   "title": "Chain wheel"
+  },
+  {
+   "pn": "US6007442A",
+   "title": "Multiple sprocket for a bicycle gear shifting mechanism"
+  },
+  {
+   "pn": "US6013001A",
+   "title": "Bicycle sprocket having recesses beneath chain receiving edges"
+  },
+  {
+   "pn": "US6022284A",
+   "title": "Apparatus for changing gear ratio in bicycles, especially in race bicycles"
+  },
+  {
+   "pn": "US6102821A",
+   "title": "Multiple sprocket assembly for a bicycle"
+  },
+  {
+   "pn": "US6203462B1",
+   "title": "Sprocket"
+  },
+  {
+   "pn": "US6202506B1",
+   "title": "Bicycle crank"
+  },
+  {
+   "pn": "DE19954432A1",
+   "title": "Pedal drive for bicycles, training cycles, pedal boats and any pedal powered vehicle"
+  },
+  {
+   "pn": "US20020086753A1",
+   "title": "Chamfered sprocket assembly"
+  },
+  {
+   "pn": "EP1270393A1",
+   "title": "Bicycle crank and method for manufacturing said crank"
+  },
+  {
+   "pn": "EP1281609A2",
+   "title": "Process for the production of a crank lever for a bicycle"
+  },
+  {
+   "pn": "DE20218755U1",
+   "title": "Bicycle chain drive sprocket wheel has outer aluminium rim around carbon composite inner section"
+  },
+  {
+   "pn": "US6564675B1",
+   "title": "Crank arm for bicycles"
+  },
+  {
+   "pn": "US20030097900A1",
+   "title": "Seal assembly for a bicycle bottom bracket"
+  },
+  {
+   "pn": "US6572500B2",
+   "title": "Bicycle sprocket with chain support projections"
+  },
+  {
+   "pn": "EP1352825A1",
+   "title": "Connection component for bicycles"
+  },
+  {
+   "pn": "US20030199351A1",
+   "title": "Interchangeable motorcycle sprocket ring"
+  },
+  {
+   "pn": "US6656072B2",
+   "title": "Chain transmission assembly"
+  },
+  {
+   "pn": "US20040070166A1",
+   "title": "Sprocket support member for a bicycle sprocket assembly"
+  },
+  {
+   "pn": "US20040092352A1",
+   "title": "Bicycle chain wheel assembly"
+  },
+  {
+   "pn": "EP1426282A2",
+   "title": "Bicycle crank assembly and assembly tools"
+  },
+  {
+   "pn": "US20040204274A1",
+   "title": "Asymmetric sprocket assembly with metal cushion rings"
+  },
+  {
+   "pn": "US20040200314A1",
+   "title": "Bicycle crank arm"
+  },
+  {
+   "pn": "US20050009656A1",
+   "title": "Chain wheel"
+  },
+  {
+   "pn": "US20050014590A1",
+   "title": "Sprocket for a bicycle"
+  },
+  {
+   "pn": "US20050032596A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20050039570A1",
+   "title": "Drive mechanism for a bicycle transmission assist mechanism"
+  },
+  {
+   "pn": "US20050081678A1",
+   "title": "Bicycle crank assembly"
+  },
+  {
+   "pn": "US20050090349A1",
+   "title": "Integrally formed gear set with a plurality of gears"
+  },
+  {
+   "pn": "US20050199092A1",
+   "title": "Insert for a bicycle pedal crank, pedal crank comprising such an insert and methods suitable for making such an insert and such a pedal crank"
+  },
+  {
+   "pn": "US20050233850A1",
+   "title": "Lightweight sprocket"
+  },
+  {
+   "pn": "US20050282672A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20050282671A1",
+   "title": "Shift assist projection for bicycle sprocket"
+  },
+  {
+   "pn": "EP1619417A2",
+   "title": "Sprocket"
+  },
+  {
+   "pn": "US7080574B2",
+   "title": "Crank structure for bicycle pedal"
+  },
+  {
+   "pn": "CN1830722A",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20060210734A1",
+   "title": "Composite material tube with inlaid element"
+  },
+  {
+   "pn": "US20060288819A1",
+   "title": "Coupling profile between a central axle of a bottom bracket of bicycle transmission and a pedal crank"
+  },
+  {
+   "pn": "US20070034043A1",
+   "title": "Bicycle component of composite material with inserts and relative manufacturing process"
+  },
+  {
+   "pn": "US20070049437A1",
+   "title": "Bicycle chain rings"
+  },
+  {
+   "pn": "US20070054768A1",
+   "title": "Sintered sprocket with protrusions"
+  },
+  {
+   "pn": "US20070111833A1",
+   "title": "Roller chain sprocket having an improved tooth form and metal cushion rings"
+  },
+  {
+   "pn": "US20070129193A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20070137425A1",
+   "title": "Asymmetrical coupling profile between a central axle of a bottom bracket of a bicycle transmission and a pedal crank"
+  },
+  {
+   "pn": "US20070173364A1",
+   "title": "Sprocket"
+  },
+  {
+   "pn": "US20070186718A1",
+   "title": "Bicycle cranks composed of composite material and metal parts and method for making the same"
+  },
+  {
+   "pn": "US20070199403A1",
+   "title": "Bicycle pedal crank, intermediate product and method for manufacturing such a pedal crank"
+  },
+  {
+   "pn": "US7263914B2",
+   "title": "High performance bicycle crank"
+  },
+  {
+   "pn": "US7267030B2",
+   "title": "Bicycle crank assembly"
+  },
+  {
+   "pn": "US20070227294A1",
+   "title": "Bicycle crank arm assembly and related elements"
+  },
+  {
+   "pn": "US20070227293A1",
+   "title": "Bicycle crank arm assembly and related elements"
+  },
+  {
+   "pn": "US20070265122A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20070270261A1",
+   "title": "Roller chain transmission device"
+  },
+  {
+   "pn": "US20070283781A1",
+   "title": "Bicycle crank arm assembly"
+  },
+  {
+   "pn": "WO2007147909A1",
+   "title": "Bicycle connecting rod and pedal/bottom bracket bearing assembly"
+  },
+  {
+   "pn": "CN200999089Y",
+   "title": "Bicycle driving tooth-plate"
+  },
+  {
+   "pn": "EP1884461A2",
+   "title": "Right crank arm assembly for a bicycle and crank arm thereof"
+  },
+  {
+   "pn": "EP1884460A2",
+   "title": "Right crank arm assembly for a bicycle and crank arm and front sprocket thereof"
+  },
+  {
+   "pn": "US20080120845A1",
+   "title": "Roller, moving unit and method of producing roller"
+  },
+  {
+   "pn": "CN101224782A",
+   "title": "bicycle sprocket assembly"
+  },
+  {
+   "pn": "US20080207369A1",
+   "title": "Bicycle crankset with two chainrings"
+  },
+  {
+   "pn": "US20080272572A1",
+   "title": "Composite Carbon Fiber Bicycle Crank and Its Method of manufacture"
+  },
+  {
+   "pn": "US7462120B1",
+   "title": "Warped chain ring gear used in a bicycle chain transfer"
+  },
+  {
+   "pn": "US20080314193A1",
+   "title": "Crank arm assembly and related crank arm and element for transmitting torque from the crank arm to a bicycle chain"
+  },
+  {
+   "pn": "US20090042681A1",
+   "title": "Set of sprockets for a bicycle rear wheel and sprocket assembly comprising such a set"
+  },
+  {
+   "pn": "US20090042682A1",
+   "title": "Sprocket module for a bicycle and sprocket assembly comprising such a module"
+  },
+  {
+   "pn": "US20090105024A1",
+   "title": "Chain transmission"
+  },
+  {
+   "pn": "US7530290B2",
+   "title": "Crank for cycles"
+  },
+  {
+   "pn": "US20090236777A1",
+   "title": "Method for Manufacturing Bicycle Crank"
+  },
+  {
+   "pn": "US20090247337A1",
+   "title": "Chain transmission device"
+  },
+  {
+   "pn": "US20090243160A1",
+   "title": "Bicycle Cranks Composed of Composite Material and Metal Parts and Method for Making the Same"
+  },
+  {
+   "pn": "US7610832B2",
+   "title": "Bicycle component and method for making such a component"
+  },
+  {
+   "pn": "US20100064845A1",
+   "title": "Bicycle Crank Assembly"
+  },
+  {
+   "pn": "US7686721B2",
+   "title": "Bicycle chainring"
+  },
+  {
+   "pn": "US20100093494A1",
+   "title": "Method and apparatus for measuring and monitoring torque exerted during pedalling of a bicycle or the like equipment"
+  },
+  {
+   "pn": "US7699733B2",
+   "title": "Chain transmission device"
+  },
+  {
+   "pn": "US7713156B2",
+   "title": "Chain transmission device"
+  },
+  {
+   "pn": "WO2010136135A1",
+   "title": "Fixation system using a double-threaded bolt"
+  },
+  {
+   "pn": "US20100326233A1",
+   "title": "Bicycle crank assembly"
+  },
+  {
+   "pn": "US7883437B2",
+   "title": "Sprocket"
+  },
+  {
+   "pn": "US7942771B2",
+   "title": "Bicycle sprocket apparatus with a shift inhibiting structure"
+  },
+  {
+   "pn": "US20110126666A1",
+   "title": "Crank set for a bicycle"
+  },
+  {
+   "pn": "US8025304B2",
+   "title": "Drive mechanisms for human-powered machines"
+  },
+  {
+   "pn": "US8057338B2",
+   "title": "Bicycle sprocket apparatus with reinforcement between sprockets"
+  },
+  {
+   "pn": "US8070632B2",
+   "title": "Torsional Compensator"
+  },
+  {
+   "pn": "US20110319209A1",
+   "title": "Integrated bicycle chainring assembly"
+  },
+  {
+   "pn": "US8096908B2",
+   "title": "Bicycle sprocket with a laterally projecting gear change tooth"
+  },
+  {
+   "pn": "EP2423091A1",
+   "title": "Bicycle Crank Assembly"
+  },
+  {
+   "pn": "US8226511B2",
+   "title": "Bicycle sprocket tooth with a shift assist radius greater than a reference tooth radius"
+  },
+  {
+   "pn": "US8298104B2",
+   "title": "Timing chain driving system"
+  },
+  {
+   "pn": "US20130011215A1",
+   "title": "Security fastener"
+  },
+  {
+   "pn": "US20130087013A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20130139642A1",
+   "title": "Chainring"
+  },
+  {
+   "pn": "US20130184110A1",
+   "title": "Chainring"
+  },
+  {
+   "pn": "US8550944B2",
+   "title": "Multi-speed sprocket assembly"
+  },
+  {
+   "pn": "US8882619B2",
+   "title": "Sprocket for rear wheel of a bicycle"
+  },
+  {
+   "pn": "US20140335987A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US8888631B2",
+   "title": "Sprocket and chain transmission"
+  },
+  {
+   "pn": "US20150082939A1",
+   "title": "Bicycle crank arm and chainring carrier assembly"
+  },
+  {
+   "pn": "US9033835B2",
+   "title": "Sprocket"
+  },
+  {
+   "pn": "US20150152231A1",
+   "title": "Composite Base Material"
+  },
+  {
+   "pn": "US20150176692A1",
+   "title": "Sprocket"
+  },
+  {
+   "pn": "US20150198231A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20150210352A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20150211623A1",
+   "title": "Bi-metallic sprocket, and method of making same"
+  },
+  {
+   "pn": "US20150210353A1",
+   "title": "Rotatable annular bicycle component and bicycle rear sprocket"
+  },
+  {
+   "pn": "US20150217834A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "DE102015005673A1",
+   "title": "Bicycle component, bicycle shaft member, rear bicycle sprocket assembly, and bicycle lever member"
+  },
+  {
+   "pn": "US20150337943A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20150362057A1",
+   "title": "Clad Chainring"
+  },
+  {
+   "pn": "US20150360749A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US9308967B2",
+   "title": "Multiple sprocket assembly for a bicycle"
+  },
+  {
+   "pn": "US20160114859A1",
+   "title": "Bicycle cogset"
+  },
+  {
+   "pn": "US9440706B2",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20160272279A1",
+   "title": "Bicycle rear sprocket assembly"
+  },
+  {
+   "pn": "US9463844B2",
+   "title": "Bicycle sprocket and bicycle sprocket assembly"
+  },
+  {
+   "pn": "US9540070B2",
+   "title": "Bicycle sprocket and bicycle crank assembly"
+  },
+  {
+   "pn": "US20170029066A1",
+   "title": "Bicycle sprocket, bicycle rear sprocket, and bicycle multiple sprocket assembly"
+  },
+  {
+   "pn": "US9580144B2",
+   "title": "Sprocket assembly for a bicycle"
+  },
+  {
+   "pn": "US9631714B2",
+   "title": "Bicycle sprocket and bicycle crank assembly"
+  },
+  {
+   "pn": "US20170146109A1",
+   "title": "Sprocket wheel for a bicycle drive"
+  },
+  {
+   "pn": "US20170174288A1",
+   "title": "Detachable chainring assembly"
+  },
+  {
+   "pn": "US20170183060A1",
+   "title": "Drive arrangement of a bicycle having a multi-sprocket arrangement"
+  },
+  {
+   "pn": "US9719590B2",
+   "title": "Chainring"
+  },
+  {
+   "pn": "US9725133B2",
+   "title": "Bicycle crank arm and insert therefore"
+  },
+  {
+   "pn": "US20170234418A1",
+   "title": "Alternating tooth chain ring"
+  },
+  {
+   "pn": "US20170247081A1",
+   "title": "Bicycle sprocket and bicycle sprocket assembly"
+  },
+  {
+   "pn": "US20170274960A1",
+   "title": "Bicycle crank with spindle attachment structure"
+  },
+  {
+   "pn": "CA2964058A1",
+   "title": "Bicycle front sprocket"
+  },
+  {
+   "pn": "US9791033B2",
+   "title": "Bicycle chain rings with ramps"
+  },
+  {
+   "pn": "US20180037296A1",
+   "title": "Rotation transmission mechanism and bicycle provided with same"
+  },
+  {
+   "pn": "US20180043203A1",
+   "title": "Transmission Device For Bodybuilding Device or Bicycle"
+  },
+  {
+   "pn": "US20180057106A1",
+   "title": "Bicycle crank arm"
+  },
+  {
+   "pn": "DE202017107695U1",
+   "title": "Bicycle crank linkage"
+  },
+  {
+   "pn": "US20180079467A1",
+   "title": "Bicycle front sprocket assembly"
+  },
+  {
+   "pn": "US9944351B2",
+   "title": "Device for shifting the chain on a front chain wheel for a bicycle"
+  },
+  {
+   "pn": "US9963196B2",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20180127057A1",
+   "title": "Bicycle crank assembly and bicycle sprocket assembly"
+  },
+  {
+   "pn": "US20180134340A1",
+   "title": "Bicycle front sprocket, bicycle crank assembly, and bicycle drive train"
+  },
+  {
+   "pn": "US9994285B2",
+   "title": "Multiple bicycle sprocket assembly"
+  },
+  {
+   "pn": "US10040510B2",
+   "title": "Bicycle sprocket and multiple bicycle sprocket assembly"
+  },
+  {
+   "pn": "US20180231060A1",
+   "title": "Shaft element of a bicycle bottom bracket, as well as crank arm assembly and bottom bracket assembly comprising such a shaft element"
+  },
+  {
+   "pn": "US10053186B2",
+   "title": "Rear wheel sprocket arrangement"
+  },
+  {
+   "pn": "US10059400B2",
+   "title": "Multiple bicycle sprocket assembly"
+  },
+  {
+   "pn": "US20180347680A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US10155566B2",
+   "title": "Interchangeable bicycle sprocket"
+  },
+  {
+   "pn": "US20180362113A1",
+   "title": "Crank arm drive regulating mechanism"
+  },
+  {
+   "pn": "US20190017586A1",
+   "title": "Bicycle sprocket assembly"
+  },
+  {
+   "pn": "US10221887B2",
+   "title": "Self locking bearing preload adjuster"
+  },
+  {
+   "pn": "US20190085899A1",
+   "title": "Bearing cup for a bicycle bottom bracket assembly and bicycle bottom bracket assembly comprising said bearing cup"
+  },
+  {
+   "pn": "US20190185108A1",
+   "title": "Sprocket assembly"
+  },
+  {
+   "pn": "US20190210677A1",
+   "title": "Balance Bike Conversion Systems"
+  },
+  {
+   "pn": "US10358186B2",
+   "title": "Bicycle sprocket and bicycle sprocket assembly"
+  },
+  {
+   "pn": "US10359107B2",
+   "title": "Roller chain sprocket with resilient cushion rings having improved durability and noise characteristics"
+  },
+  {
+   "pn": "US10359106B2",
+   "title": "Bicycle sprocket and bicycle sprocket assembly"
+  },
+  {
+   "pn": "US10407127B2",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US10443685B2",
+   "title": "Low-noise chain"
+  }
+ ],
+ "cited_by": [],
+ "events": [
+  {
+   "date": "2019-12-09",
+   "type": "filed",
+   "title": "Application filed by Fox Factory Inc"
+  },
+  {
+   "date": "2019-12-09",
+   "type": "priority",
+   "title": "Priority to US16/708,061"
+  },
+  {
+   "date": "2019-12-09",
+   "type": "reassignment",
+   "title": "Assigned to FOX FACTORY, INC."
+  },
+  {
+   "date": "2020-06-25",
+   "type": "publication",
+   "title": "Publication of US20200200253A1"
+  },
+  {
+   "date": "2022-04-05",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "2022-06-13",
+   "type": "priority",
+   "title": "Priority to US17/839,333"
+  },
+  {
+   "date": "2022-06-14",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2022-06-14",
+   "type": "publication",
+   "title": "Publication of US11359709B2"
+  },
+  {
+   "date": "2025-10-27",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2040-07-18",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

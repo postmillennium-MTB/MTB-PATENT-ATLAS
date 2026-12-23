@@ -1,0 +1,223 @@
+{
+ "number": "US9150281",
+ "title": "Bicycle rear derailleur",
+ "inventors": [
+  "Sota Yamaguchi",
+  "Shinya Oseto",
+  "Takeshi MURASAKA"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Campagnolo S.R.L.",
+  "Jonathan K. Harris",
+  "義大利商坎帕克諾羅公司",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "The Cycle Group",
+  "兰溪轮峰车料有限公司",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Campagnolo Srl",
+  "台灣微轉股份有限公司",
+  "Juy Lucien Charles Hippolyte",
+  "Juy Lucien",
+  "Shimano Industrial Co",
+  "Shimano Industrial Company Limited",
+  "Shimano, Inc.",
+  "Sram Corporation",
+  "Sram Corporation",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Sram Corporation",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "株式会社シマノ",
+  "Shimano Inc.",
+  "Juy Lucien Charles Hippolyte",
+  "Juy Lucien",
+  "Shimano Industrial Co",
+  "Shimano Industrial Company Limited",
+  "Shimano, Inc.",
+  "Sram Corporation",
+  "Sram Corporation",
+  "Sram Corp",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Sram Corporation",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "義大利商坎帕克諾羅公司",
+  "Jonathan K. Harris",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L."
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US13/246,001",
+ "priority_date": "2011-09-27",
+ "filing_date": "2011-09-27",
+ "publication_date": "2015-10-06",
+ "grant_date": "2015-10-06",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2032-07-02",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A bicycle rear derailleur is basically provided with a base member, a cable operated structure, a movable member and a biasing member. The movable member is movably supported to the base member by the cable operated structure to move between a plurality of shift stage positions with respect to the base member. The biasing member is interposed between the first and second link members such that the movable member is biased towards one of a top shift stage position and a low shift stage position. The cable operated structure and the biasing member configured balance an operation energy used for shifting between each of the shift stage positions.",
+ "family": [
+  "CN103010394A",
+  "CN103010394B",
+  "EP2574539A2",
+  "EP2574539A3",
+  "EP2574539B1",
+  "TW201313543A",
+  "TWI523792B",
+  "US20130079184A1",
+  "US9150281B2"
+ ],
+ "cites": [
+  {
+   "pn": "US3181383A",
+   "title": "Change speed gear control devices for bicycles and similar chain driven vehicles"
+  },
+  {
+   "pn": "US3364763A",
+   "title": "Change speed gear control device"
+  },
+  {
+   "pn": "US3535950A",
+   "title": "Exposed speed change mechanism for a bicycle"
+  },
+  {
+   "pn": "US4259873A",
+   "title": "Derailleur"
+  },
+  {
+   "pn": "US5518456A",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US5533937A",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US5620383A",
+   "title": "Bicycle derailleur and actuating system"
+  },
+  {
+   "pn": "US5860880A",
+   "title": "Low normal bicycle derailleur which allows lateral movement of the chain guide toward the rear wheel in response to a force directed laterally towards the rear wheel"
+  },
+  {
+   "pn": "US5897451A",
+   "title": "Bicycle derailleur having operating forces disposed on opposite sides of a link pivot"
+  },
+  {
+   "pn": "US6093122A",
+   "title": "Hybrid spring for bicycle derailleurs"
+  },
+  {
+   "pn": "US6290621B1",
+   "title": "Derailleur for a bicycle"
+  },
+  {
+   "pn": "US20050187048A1",
+   "title": "Gear reduction apparatus for a bicycle component"
+  },
+  {
+   "pn": "US6997835B2",
+   "title": "Electrically operated derailleur with power storing mechanism"
+  },
+  {
+   "pn": "US7290458B2",
+   "title": "Bicycle derailleur with a motor disposed within a linkage mechanism"
+  },
+  {
+   "pn": "US7527571B2",
+   "title": "Rear derailleur for bicycle"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20180281899A1",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US10793222B1",
+   "title": "Bicycle derailleur having upper and lower alignment assemblies"
+  },
+  {
+   "pn": "TWI753981B",
+   "title": "Rear derailleur of a bicycle"
+  }
+ ],
+ "events": [
+  {
+   "date": "2011-09-27",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2011-09-27",
+   "type": "priority",
+   "title": "Priority to US13/246,001"
+  },
+  {
+   "date": "2011-09-27",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO INC."
+  },
+  {
+   "date": "2012-03-20",
+   "type": "priority",
+   "title": "Priority to TW101109573A"
+  },
+  {
+   "date": "2012-05-30",
+   "type": "priority",
+   "title": "Priority to CN201210172593.0A"
+  },
+  {
+   "date": "2012-09-19",
+   "type": "priority",
+   "title": "Priority to EP12185101.8A"
+  },
+  {
+   "date": "2013-03-28",
+   "type": "publication",
+   "title": "Publication of US20130079184A1"
+  },
+  {
+   "date": "2015-10-06",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2015-10-06",
+   "type": "publication",
+   "title": "Publication of US9150281B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2032-07-02",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+patent: US8505393
+source: https://patentimages.storage.googleapis.com/89/9b/3c/5fb67b485b18fb/US8505393.pdf
+pages: 13
+per-page extracted text length: {1: 2766, 2: 571, 3: 0, 4: 57, 5: 92, 6: 77, 7: 57, 8: 6739, 9: 7415, 10: 7402, 11: 6990, 12: 7113, 13: 768}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+US008505.393B2
+
+(12) United States Patent
+
+(10) Patent No.:
+(45) Date of Patent:
+
+Meyer
+(54)
+
+CRANKSET BASED BICYCLE POWER
+MEASUREMENT
+
+(75) Inventor: James Isaac Meyer, Spearfish, SD (US)
+(73) Assignee: SRAM, LLC, Chicago, IL (US)
+(*) Notice:
+
+Subject to any disclaimer, the term of this
+patent is extended or adjusted under 35
+U.S.C. 154(b) by 22 days.
+
+DE
+EP
+
+Prior Publication Data
+
+US 2012/OO177O1 A1
+
+5,766,106 A *
+
+6/1998 Edwards ....................... 474,160
+
+5,767.404 A
+5,894,094. A
+5,900,703 A
+
+6/1998 Kaiser et al.
+4/1999 Kuchler et al.
+5, 1999 Li
+
+6,038.933 A
+
+3/2000 Meyer
+
+6,173,801 B1
+6,418,797 B1
+6,447,421 B1
+
+1/2001 Kakutani et al.
+7/2002 Ambrosina et al.
+9, 2002 Wren
+
+6,487.932 B2
+
+12/2002 McLlraith
+
+6,557,657 B2
+6,935,157 B2
+7,024,948 B2
+
+5/2003 Persson
+8, 2005 Miller
+4/2006 Eilersen
+
+FOREIGN PATENT DOCUMENTS
+
+Oct. 4, 2011
+
+(65)
+
+Aug. 13, 2013
+
+(Continued)
+
+(21) Appl. No.: 13/252,740
+(22) Filed:
+
+US 8,505.393 B2
+
+Jan. 26, 2012
+
+Related U.S. Application Data
+(63) Continuation of application No. 1 1/935,891, filed on
+
+42O8522
+1154253
+
+9, 1993
+11, 2001
+
+Primary Examiner — Harshad R Patel
+Assistant Examiner — Jonathan Dunlap
+(74) Attorney, Agent, or Firm — Milan Milosevic: Lisa
+Serdynski; Steven Courtright
+
+Nov. 6, 2007, now Pat. No. 8,065,926.
+
+(60) Provisional application No. 60/864,431, filed on Nov.
+6, 2006.
+
+(51)
+(52)
+
+Int. C.
+GOIL I/22
+GOIL 3/00
+U.S. C.
+
+(2006.01)
+(2006.01)
+
+first crank arm and a second crank arm. An inboard end of
+
+73/862. 627
+Field of Classification Search
+
+USPC ......... 73/862.041-862.045, 862.08, 862.191,
+
+73/862.627–862.629, 862.29, 862.31, 862.321,
+73/862.338
+
+See application file for complete search history.
+(56)
+
+References Cited
+U.S. PATENT DOCUMENTS
+5,027.303 A
+6, 1991. Witte
+5,560,266 A
+10, 1996 Shikimori et al.
+
+ABSTRACT
+
+The present application relates to an input torque measuring
+device for a drive train of a bicycle. The drive train includes a
+
+USPC ............ 73/862.338; 73/862.325; 73/862.621;
+
+(58)
+
+(57)
+
+each crank arm is rotatably mounted to the bicycle at a bottom
+bracket of the bicycle. At least one chain ring is configured to
+rotate a driven wheel of the bicycle. A spider is connected to
+the first crank arm adjacent the bottom bracket and extends
+out to the at least one chain ring. The spider is configured to
+transmit force applied to the crank arms directly to the at least
+one chain ring. The spider may include a plurality of sensors
+configured to respond to the force applied by the spider to the
+at least one chain ring. The sensors produce an electronic
+signal relative to the force transmitted by the spider to the at
+least one chain ring and a processor configured to receive the
+electronic signals from each sensor of the Spider.
+15 Claims, 5 Drawing Sheets
+
+

@@ -1,0 +1,543 @@
+{
+ "number": "US8006574",
+ "title": "Crankset based bicycle power measurement",
+ "inventors": [
+  "James Meyer"
+ ],
+ "assignee_original": [
+  "SRAM LLC",
+  "Baker David A",
+  "Sony Corporation",
+  "Sram. Llc",
+  "Alan Francis Cote",
+  "Hong-Jun Xu",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Minebea Co., Ltd.",
+  "Shimano Inc.",
+  "Toshio Tetsuka",
+  "Pioneer Corporation",
+  "Shimano Inc.",
+  "Slipstream Bicycles, Llc",
+  "Foundation Fitness, LLC",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Fisher Controls International Llc",
+  "Foundation Fitness, LLC",
+  "Saris Cycling Group, Inc.",
+  "Shimano Inc.",
+  "Icon Health & Fitness, Inc.",
+  "TWDT Precision Co., Ltd.",
+  "Shimano Inc.",
+  "Campagnolo S.r.l.",
+  "Shimano Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Shimano Inc.",
+  "Giant Manufacturing Co., Ltd.",
+  "Bota Systems AG",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Industrial Technology Research Institute",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Schaeffler Kg",
+  "Saris Cycling Group, Inc.",
+  "Alan Cote",
+  "Breakaway Innovations Pty Ltd",
+  "Club Kong Co Ltd",
+  "Tacx B V",
+  "Vp Components Co., Ltd.",
+  "Icon Health & Fitness, Inc.",
+  "Polar Electro Oy",
+  "Specialized Bicycle Components, Inc.",
+  "Foundation Fitness, LLC",
+  "Storck Bicycle Gmbh",
+  "Breakaway Innovations Pty Ltd",
+  "Transense Tech Plc",
+  "Sram, Llc",
+  "爱康保健健身有限公司",
+  "爱康保健健身有限公司",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Sram, Llc",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Sram, Llc",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "美商愛康運動與健康公司",
+  "美商愛康運動與健康公司",
+  "美商愛康運動與健康公司",
+  "美商速聯有限責任公司",
+  "美商速聯有限責任公司",
+  "昆山攀登电子科技有限公司",
+  "昆山攀登电子科技有限公司",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Witte Don C",
+  "Yamaha Motor Europe, N.V.",
+  "Robert Bosch Gmbh",
+  "Edwards; Craig H.",
+  "Bayerische-Motoren Werke Aktiengesellschaft",
+  "Li; Tsan Kuang",
+  "Mts Systems Corporation",
+  "Sanyo Electric Co., Ltd.",
+  "Graber Products, Inc.",
+  "Nicholas D. Wren",
+  "Mcilraith Terry E.",
+  "Stephen R. Persson",
+  "Lanham Gregory T.",
+  "Larry D. Miller",
+  "Shimano Inc.",
+  "A&D Company, Limited",
+  "Nils Aage Juul Eilersen",
+  "Alain Constans",
+  "Wu Donald P H",
+  "Tim Prestidge",
+  "Grand Valley State University",
+  "Witte Don C",
+  "Yamaha Motor Europe, N.V.",
+  "Robert Bosch Gmbh",
+  "Edwards; Craig H.",
+  "Li; Tsan Kuang",
+  "Bayerische-Motoren Werke Aktiengesellschaft",
+  "Sanyo Electric Co., Ltd.",
+  "Mts Systems Corporation",
+  "Graber Products, Inc.",
+  "Nicholas D. Wren",
+  "Alain Constans",
+  "Mcilraith Terry E.",
+  "Stephen R. Persson",
+  "Nils Aage Juul Eilersen",
+  "Larry D. Miller",
+  "Lanham Gregory T.",
+  "Forza, Inc.",
+  "Shimano Inc.",
+  "A&D Company, Limited",
+  "Wu Donald P H",
+  "Tim Prestidge",
+  "Grand Valley State University",
+  "Sram. Llc",
+  "Sram, Llc",
+  "Baker David A",
+  "Lat-Lon, Llc",
+  "Lat-Lon, Llc.",
+  "Baker David A",
+  "Sony Corporation",
+  "Sony Corporation",
+  "Alan Francis Cote",
+  "Foundation Fitness, LLC",
+  "Foundation Fitness, LLC",
+  "Hong-Jun Xu",
+  "Hong-Jun Xu",
+  "Pioneer Corporation",
+  "Pioneer Corporation",
+  "Foundation Fitness, LLC",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Toshio Tetsuka",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Minebea Co., Ltd.",
+  "Minebea Mitsumi Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Slipstream Bicycles, Llc",
+  "Fisher Controls International Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Saris Cycling Group, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Shimano Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Shimano Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Giant Manufacturing Co., Ltd.",
+  "TWDT Precision Co., Ltd.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.r.l.",
+  "Shimano Inc.",
+  "Bota Systems AG",
+  "Bota Systems AG",
+  "Industrial Technology Research Institute",
+  "Shimano Inc."
+ ],
+ "assignee_current": [
+  "SRAM LLC"
+ ],
+ "application": "US12/142,984",
+ "priority_date": "2007-11-06",
+ "filing_date": "2008-06-20",
+ "publication_date": "2011-08-30",
+ "grant_date": "2011-08-30",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2028-11-27",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "The present application relates to an input torque measuring device for a drive train of a bicycle. The drive train includes a first crank arm and a second crank arm. An inboard end of each crank arm is rotatably mounted to the bicycle at a bottom bracket of the bicycle. At least one chain ring is configured to rotate a driven wheel of the bicycle. A spider is connected to the first crank arm adjacent the bottom bracket and extends out to the at least one chain ring. The chain ring is attached to the spider by a fastener extending through a bushing within an opening of the spider. Sensors may be attached to the spider or the crank arms and may be directly connected to a flexible circuit board. The sensors, the flexible circuit boards and other components of the input torque measuring device may be encapsulated in a protective material.",
+ "family": [
+  "US20090119032A1",
+  "US8006574B2"
+ ],
+ "cites": [
+  {
+   "pn": "US5027303A",
+   "title": "Measuring apparatus for pedal-crank assembly"
+  },
+  {
+   "pn": "US5560266A",
+   "title": "Mechanism for driving a transporting device having frame"
+  },
+  {
+   "pn": "US5767404A",
+   "title": "Rotation rate sensor with a flexible printed circuit board"
+  },
+  {
+   "pn": "US5766106A",
+   "title": "Crankset assembly"
+  },
+  {
+   "pn": "US5894094A",
+   "title": "Wheel force measuring hub assembly"
+  },
+  {
+   "pn": "US5900703A",
+   "title": "Motor control system of electrical-motorized bicycle"
+  },
+  {
+   "pn": "US6038933A",
+   "title": "Multi-axis load cell"
+  },
+  {
+   "pn": "US6173801B1",
+   "title": "Manually operated travelling vehicle with auxiliary power"
+  },
+  {
+   "pn": "US6418797B1",
+   "title": "Apparatus and method for sensing power in a bicycle"
+  },
+  {
+   "pn": "US6447421B1",
+   "title": "Device to provide continuously variable gearing"
+  },
+  {
+   "pn": "US6487932B2",
+   "title": "Elastic bicycle crank apparatus"
+  },
+  {
+   "pn": "US6557657B2",
+   "title": "Add-on disc assembly for bicycle hub"
+  },
+  {
+   "pn": "US20050178210A1",
+   "title": "Load measurement apparatus and methods utilizing torque sensitive link for pedal powered devices"
+  },
+  {
+   "pn": "US6935157B2",
+   "title": "Anti-bob system for cycles"
+  },
+  {
+   "pn": "US20050282672A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20060037409A1",
+   "title": "Rotary type component force measuring device"
+  },
+  {
+   "pn": "US7024948B2",
+   "title": "Sealed load cell"
+  },
+  {
+   "pn": "US20060082090A1",
+   "title": "Steering wheel sensitivity brake control"
+  },
+  {
+   "pn": "US7240586B2",
+   "title": "Auxiliary power unit starting apparatus for an electric bicycle"
+  },
+  {
+   "pn": "US20090043534A1",
+   "title": "Dimensional measurement probe"
+  },
+  {
+   "pn": "US20090120210A1",
+   "title": "Bicycle torque measuring system"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20090299550A1",
+   "title": "Orientation-based wireless sensing apparatus"
+  },
+  {
+   "pn": "US20110239788A1",
+   "title": "Torque sensor and robot apparatus"
+  },
+  {
+   "pn": "US20120017701A1",
+   "title": "Crankset based bicycle power measurement"
+  },
+  {
+   "pn": "US20120042725A1",
+   "title": "Method and Apparatus for Measuring Pedaling Dynamics of a Cyclist"
+  },
+  {
+   "pn": "US20130014596A1",
+   "title": "Force measuring device for a bicycle"
+  },
+  {
+   "pn": "US20130233092A1",
+   "title": "Bicycle crank arm"
+  },
+  {
+   "pn": "US20130233126A1",
+   "title": "Bicycle crank arm with an input force processing apparatus"
+  },
+  {
+   "pn": "DE102013101960A1",
+   "title": "Bicycle crank arm of bicycle crank assembly mounted in road bicycle, has sensor supporting element in which power sensor device is supported, which is provided in cavities of the crank units"
+  },
+  {
+   "pn": "DE102013014098A1",
+   "title": "Pedal force measuring device"
+  },
+  {
+   "pn": "US8689645B2",
+   "title": "Bicycle crank arm"
+  },
+  {
+   "pn": "US8833182B2",
+   "title": "Bicycle input force processing apparatus"
+  },
+  {
+   "pn": "US20140283622A1",
+   "title": "Power meter, power measurement method, program and storage medium"
+  },
+  {
+   "pn": "DE102015001621A1",
+   "title": "crank"
+  },
+  {
+   "pn": "US9315071B2",
+   "title": "Bicycle wheel system"
+  },
+  {
+   "pn": "US9417144B2",
+   "title": "Apparatus, system and method for power measurement"
+  },
+  {
+   "pn": "US9463358B2",
+   "title": "Pedaling state detecting apparatus"
+  },
+  {
+   "pn": "US9580138B2",
+   "title": "Bicycle crank assembly"
+  },
+  {
+   "pn": "US9688348B2",
+   "title": "Hydraulic hose fitting and hydraulic device"
+  },
+  {
+   "pn": "US9771126B2",
+   "title": "Bicycle crank assembly"
+  },
+  {
+   "pn": "US9773966B2",
+   "title": "Piezoelectric sensor for bicycle component"
+  },
+  {
+   "pn": "US9874485B2",
+   "title": "Valve stem connector with integrated stem force measurement"
+  },
+  {
+   "pn": "US9921118B2",
+   "title": "Apparatus, system and method for power measurement at a crank axle and crank arm"
+  },
+  {
+   "pn": "US9964456B2",
+   "title": "System for estimating total power input by a bicyclist using a single sided power meter system"
+  },
+  {
+   "pn": "US10000253B1",
+   "title": "Bicycle crank assembly"
+  },
+  {
+   "pn": "US10279212B2",
+   "title": "Strength training apparatus with flywheel and related methods"
+  },
+  {
+   "pn": "US10286978B1",
+   "title": "Bicycle crank arm with strain gauge"
+  },
+  {
+   "pn": "US10458868B2",
+   "title": "Bicycle crank arm assembly"
+  },
+  {
+   "pn": "EP3566939A1",
+   "title": "Bicycle component made of composite material and related manufacturing process"
+  },
+  {
+   "pn": "US10505588B2",
+   "title": "Bicycle component with wireless communication"
+  },
+  {
+   "pn": "US10500473B2",
+   "title": "Console positioning"
+  },
+  {
+   "pn": "US10561894B2",
+   "title": "Treadmill with removable supports"
+  },
+  {
+   "pn": "US10661114B2",
+   "title": "Body weight lift mechanism on treadmill"
+  },
+  {
+   "pn": "US10675913B2",
+   "title": "Bicycle wheel hub with power meter"
+  },
+  {
+   "pn": "US10729965B2",
+   "title": "Audible belt guide in a treadmill"
+  },
+  {
+   "pn": "US10953305B2",
+   "title": "Strength exercise mechanisms"
+  },
+  {
+   "pn": "US11029225B1",
+   "title": "Electronic device, crank assembly with electronic device and drive train including crank assembly with electronic device"
+  },
+  {
+   "pn": "US11135474B2",
+   "title": "Crank apparatus, bicycle and stationary exercise bicycle"
+  },
+  {
+   "pn": "US20210372872A1",
+   "title": "Torque and force transducer"
+  },
+  {
+   "pn": "US11214331B2",
+   "title": "Bicycle component provided with a temperature-compensated stress/strain sensor"
+  },
+  {
+   "pn": "US11377169B2",
+   "title": "Bicycle crankarm and related crankset"
+  },
+  {
+   "pn": "US11401002B2",
+   "title": "Bicycle crankarm having a stress/strain detector for a torque meter or a power meter, and methods for manufacturing and using the crankarm"
+  },
+  {
+   "pn": "US11543312B2",
+   "title": "Spindle shaft device with torque sensor"
+  },
+  {
+   "pn": "US11597469B2",
+   "title": "Bicycle crankarm provided with electric/electronic system"
+  },
+  {
+   "pn": "US12715534B2",
+   "title": "Electrical device and rotational device of human-powered vehicle"
+  }
+ ],
+ "events": [
+  {
+   "date": "2007-11-06",
+   "type": "external-priority",
+   "title": "Priority claimed from US11/935,891"
+  },
+  {
+   "date": "2008-06-20",
+   "type": "filed",
+   "title": "Application filed by SRAM LLC"
+  },
+  {
+   "date": "2008-06-20",
+   "type": "priority",
+   "title": "Priority to US12/142,984"
+  },
+  {
+   "date": "2009-05-07",
+   "type": "publication",
+   "title": "Publication of US20090119032A1"
+  },
+  {
+   "date": "2011-05-06",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2011-05-12",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2011-08-30",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2011-08-30",
+   "type": "publication",
+   "title": "Publication of US8006574B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2028-11-27",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}
