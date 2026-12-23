@@ -1,0 +1,398 @@
+{
+ "number": "US9921118",
+ "title": "Apparatus, system and method for power measurement at a crank axle and crank arm",
+ "inventors": [
+  "Andrew P. Lull",
+  "Patrick A. Warner"
+ ],
+ "assignee_original": [
+  "Foundation Fitness LLC",
+  "Foundation Fitness, LLC",
+  "TWDT Precision Co., Ltd.",
+  "PalTorc, Inc.",
+  "Bion Inc.",
+  "Campagnolo S.R.L.",
+  "Sram, Llc",
+  "Yu-Yu Chen",
+  "Tq-Systems Gmbh",
+  "Foundation Fitness, LLC",
+  "Saris Cycling Group, Inc.",
+  "アルプス電気株式会社",
+  "株式会社シマノ",
+  "4Iiii Innovations Inc.",
+  "Level Engineering, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "巨大機械工業股份有限公司",
+  "Campagnolo S.R.L.",
+  "纳恩博（北京）科技有限公司",
+  "英屬開曼群島商睿能創意公司",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "四艾创新公司",
+  "Shimano Inc.",
+  "Ulrich Schoberer",
+  "Witte Don C",
+  "Petzke, Wolfgang, Dipl.-Ing., 80634 München",
+  "Amtec Corporation",
+  "Robert Bosch Gmbh",
+  "Wolfgang Petzke",
+  "Polar Electro Oy",
+  "Shimano, Inc.",
+  "Siegfried Herbold",
+  "Polar Electro Oy",
+  "Vock Curtis A.",
+  "Eilersen Nils A.J.",
+  "A&D Company, Limited",
+  "Lassanske Todd W",
+  "Shimano, Inc.",
+  "Gruben Kreg G",
+  "Saris Cycling Group, Inc.",
+  "Campagnolo S.R.L.",
+  "Yuan-Hsin Huang",
+  "James Meyer",
+  "James Isaac Meyer",
+  "Saris Cycling Group, Inc.",
+  "George David O'neill",
+  "Robert Masterton Smith",
+  "Rotor Components Technologies, S.L.",
+  "Saris Cycling Group, Inc.",
+  "Polar Electro Oy",
+  "Grand Valley State University",
+  "Mark Fisher",
+  "Shimano Inc.",
+  "Silicon Valley Micro E Corporation",
+  "Polar Electro Oy",
+  "Saris Cycling Group, Inc.",
+  "Foundation Fitness, LLC",
+  "Grassi Michael J",
+  "Yvan Philippe Gilles Pesenti",
+  "Atlin Aps",
+  "Foundation Fitness, LLC",
+  "Rotor Componentes Technologicos S.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Dyno Pro Llc",
+  "Ulrich Schoberer",
+  "Witte Don C",
+  "Robert Bosch Gmbh",
+  "Amtec Corporation",
+  "Petzke, Wolfgang, Dipl.-Ing., 80634 München",
+  "Polar Electro Oy",
+  "Wolfgang Petzke",
+  "Polar Electro Oy",
+  "Vock Curtis A.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Eilersen Nils A.J.",
+  "Siegfried Herbold",
+  "Lassanske Todd W",
+  "Saris Cycling Group, Inc.",
+  "A&D Company, Limited",
+  "Rotor Components Technologies, S.L.",
+  "Saris Cycling Group, Inc.",
+  "Gruben Kreg G",
+  "Robert Masterton Smith",
+  "James Isaac Meyer",
+  "Campagnolo S.R.L.",
+  "Yuan-Hsin Huang",
+  "Mark Fisher",
+  "James Meyer",
+  "Sram, Llc",
+  "Grand Valley State University",
+  "Saris Cycling Group, Inc.",
+  "Polar Electro Oy",
+  "Garmin Switzerland Gmbh",
+  "George David O'neill",
+  "Saris Cycling Group, Inc.",
+  "Saris Cycling Group, Inc.",
+  "Shimano Inc.",
+  "Silicon Valley Micro E Corporation",
+  "Polar Electro Oy",
+  "Foundation Fitness, LLC",
+  "Grassi Michael J",
+  "Foundation Fitness, LLC",
+  "Foundation Fitness, LLC",
+  "PalTorc, Inc.",
+  "TWDT Precision Co., Ltd.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Bion Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Tq-Systems Gmbh",
+  "Yu-Yu Chen",
+  "Yu-Yu Chen"
+ ],
+ "assignee_current": [
+  "Giant Manufacturing Co Ltd",
+  "Foundation Fitness LLC"
+ ],
+ "application": "US14/011,297",
+ "priority_date": "2012-01-23",
+ "filing_date": "2013-08-27",
+ "publication_date": "2018-03-20",
+ "grant_date": "2018-03-20",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2033-03-15",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A power measurement assembly mounted within an axle. In a specific example, the axle is a spindle that is interconnects the cranks of a bicycle, exercise, bicycle, or other fitness equipment. The power measurement assembly may include strain gauges connected with an appropriate circuit (e.g., Wheatstone bridge) that provides an output of the force on the axle by a rider pedaling the crank. In the case of an axle, the strain gauges measure the torsion due to the applied torque on the crank. The value is converted to a power value by a processor and that value is then wirelessly transmitted for display. The processor and/or the transmitter may be mounted within the axle. A separate power measurement assembly may be mounted on one of the cranks, which may include its own processor and transmitter or may take advantage of the processor and transmitter within the axle.",
+ "family": [
+  "US10571349B2",
+  "US20140165744A1",
+  "US20180209862A1",
+  "US9921118B2"
+ ],
+ "cites": [
+  {
+   "pn": "EP0386005A1",
+   "title": "Powermeter for a crank drive."
+  },
+  {
+   "pn": "US5027303A",
+   "title": "Measuring apparatus for pedal-crank assembly"
+  },
+  {
+   "pn": "DE9415162U1",
+   "title": "Electronic device for determining pedaling force"
+  },
+  {
+   "pn": "US5591908A",
+   "title": "Torque monitor for training bicyclists"
+  },
+  {
+   "pn": "US5767404A",
+   "title": "Rotation rate sensor with a flexible printed circuit board"
+  },
+  {
+   "pn": "DE10007841A1",
+   "title": "Force and power measuring device for pedal crank of bicycle, includes resistance strain gauge that determines the resultant force by measuring the shear deformation of the crank pin"
+  },
+  {
+   "pn": "US6356848B1",
+   "title": "Method and apparatus for measuring power output and for measuring tension and vibrational frequency of a elongate flexible member"
+  },
+  {
+   "pn": "US20030097901A1",
+   "title": "Bicycle crank assembly and assembly tools"
+  },
+  {
+   "pn": "US20040007082A1",
+   "title": "Torque testing device"
+  },
+  {
+   "pn": "US6684713B2",
+   "title": "Measuring force transmitted by force transmission equipment"
+  },
+  {
+   "pn": "US20050080566A1",
+   "title": "Product integrity systems and associated methods"
+  },
+  {
+   "pn": "US20050132820A1",
+   "title": "Sealed load cell"
+  },
+  {
+   "pn": "US20060037409A1",
+   "title": "Rotary type component force measuring device"
+  },
+  {
+   "pn": "US20060079382A1",
+   "title": "Exercise device with power input measuring capability and user applied resistance mechanism"
+  },
+  {
+   "pn": "US20070137428A1",
+   "title": "Bicycle crank axle with a radial projection"
+  },
+  {
+   "pn": "US20070137307A1",
+   "title": "Electromechanical force-magnitude, force-angle sensor"
+  },
+  {
+   "pn": "US7408447B2",
+   "title": "Wireless, passive wheel-speed and cadence detection system"
+  },
+  {
+   "pn": "US20080236293A1",
+   "title": "Instrument-equipped bicycle component and detection unit for equipping such a component"
+  },
+  {
+   "pn": "US20080245180A1",
+   "title": "Assembly structure of treading crank and spindle tube of the bike"
+  },
+  {
+   "pn": "US20090119032A1",
+   "title": "Crankset based bicycle power measurement"
+  },
+  {
+   "pn": "US20090120208A1",
+   "title": "Crankset based bicycle power measurement"
+  },
+  {
+   "pn": "US7585258B2",
+   "title": "Power sensing eddy current resistance unit for an exercise device"
+  },
+  {
+   "pn": "US20100024590A1",
+   "title": "System and device for measuring and analyzing forces applied by a cyclist on a pedal of a bicycle"
+  },
+  {
+   "pn": "US20100093494A1",
+   "title": "Method and apparatus for measuring and monitoring torque exerted during pedalling of a bicycle or the like equipment"
+  },
+  {
+   "pn": "US7749117B2",
+   "title": "Ovoid chainrings for optimising conventional pedaling"
+  },
+  {
+   "pn": "US7775128B2",
+   "title": "Cassette-based power meter"
+  },
+  {
+   "pn": "US7792648B2",
+   "title": "System for determining pedalling effort of bicycle"
+  },
+  {
+   "pn": "US7806006B2",
+   "title": "Bicycle torque measuring system"
+  },
+  {
+   "pn": "US20100263468A1",
+   "title": "Crank arm with strain amplifier"
+  },
+  {
+   "pn": "EP2248715A2",
+   "title": "Bicycle bottom bracket force sensor"
+  },
+  {
+   "pn": "US20110040500A1",
+   "title": "Bicycle power meter with frame mounted sensor"
+  },
+  {
+   "pn": "US20110041626A1",
+   "title": "Pedalling Measurement"
+  },
+  {
+   "pn": "US7975561B1",
+   "title": "Chain ring power sensor for a bicycle"
+  },
+  {
+   "pn": "US20120214646A1",
+   "title": "Apparatus, system and method for power measurement"
+  },
+  {
+   "pn": "US20130024137A1",
+   "title": "Torque sensor"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20180209862A1",
+   "title": "Apparatus, system and method for power measurement at a crank axle and crank arm"
+  },
+  {
+   "pn": "US10286978B1",
+   "title": "Bicycle crank arm with strain gauge"
+  },
+  {
+   "pn": "US10479445B2",
+   "title": "Smart crank control for E-bike"
+  },
+  {
+   "pn": "EP3628377A1",
+   "title": "Direct force measurement device for crank"
+  },
+  {
+   "pn": "US11214331B2",
+   "title": "Bicycle component provided with a temperature-compensated stress/strain sensor"
+  },
+  {
+   "pn": "US20230055332A1",
+   "title": "Bicycle axle assembly including a power meter"
+  },
+  {
+   "pn": "US20230134323A1",
+   "title": "Signal detection device for bicycle pedal"
+  },
+  {
+   "pn": "US20240175768A1",
+   "title": "External force measurement system, measurement method and electrically assisted bicycle"
+  }
+ ],
+ "events": [
+  {
+   "date": "2012-01-23",
+   "type": "external-priority",
+   "title": "Priority claimed from US13/356,487"
+  },
+  {
+   "date": "2013-08-27",
+   "type": "filed",
+   "title": "Application filed by Foundation Fitness LLC"
+  },
+  {
+   "date": "2013-08-27",
+   "type": "priority",
+   "title": "Priority to US14/011,297"
+  },
+  {
+   "date": "2013-11-25",
+   "type": "reassignment",
+   "title": "Assigned to Foundation Fitness, LLC"
+  },
+  {
+   "date": "2014-06-19",
+   "type": "publication",
+   "title": "Publication of US20140165744A1"
+  },
+  {
+   "date": "2018-03-19",
+   "type": "priority",
+   "title": "Priority to US15/925,520"
+  },
+  {
+   "date": "2018-03-20",
+   "type": "publication",
+   "title": "Publication of US9921118B2"
+  },
+  {
+   "date": "2018-03-20",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2020-02-24",
+   "type": "priority",
+   "title": "Priority to US16/799,702"
+  },
+  {
+   "date": "2025-03-20",
+   "type": "reassignment",
+   "title": "Assigned to SPIA CYCLING INC."
+  },
+  {
+   "date": "2025-03-20",
+   "type": "reassignment",
+   "title": "Assigned to GIANT MANUFACTURING CO., LTD."
+  },
+  {
+   "date": "2025-08-19",
+   "type": "reassignment",
+   "title": "Assigned to GIANT MANUFACTURING CO., LTD."
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2033-03-15",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

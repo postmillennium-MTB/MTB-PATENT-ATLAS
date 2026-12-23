@@ -1,0 +1,151 @@
+patent: US9921118
+source: https://patentimages.storage.googleapis.com/8b/f0/5e/6ddd5c95effe31/US9921118.pdf
+pages: 34
+per-page extracted text length: {1: 2756, 2: 2965, 3: 150, 4: 147, 5: 163, 6: 159, 7: 155, 8: 144, 9: 153, 10: 178, 11: 91, 12: 91, 13: 77, 14: 166, 15: 120, 16: 78, 17: 108, 18: 102, 19: 146, 20: 142, 21: 137, 22: 131, 23: 147, 24: 102, 25: 238, 26: 364, 27: 6600, 28: 7589, 29: 7619, 30: 7834, 31: 7481, 32: 7446, 33: 7371, 34: 1273}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+TOMMUNETOTHRUM
+US009921118B2
+
+(12) United States Patent
+
+( 10) Patent No.:
+
+Lull et al.
+
+(54 ) APPARATUS, SYSTEM AND METHOD FOR
+POWER MEASUREMENT AT A CRANK
+AXLE AND CRANK ARM
+
+( 56 )
+
+( 71 ) Applicant: Foundation Fitness, LLC , Portland ,
+OR (US )
+(72) Inventors : Andrew P . Lull, Boulder, CO (US );
+
+Mar. 20 , 2018
+
+References Cited
+U . S . PATENT DOCUMENTS
+A61B 5 /222
+5 ,027 ,303 A * 6 /1991 Witte
+5 ,591,908 A
+
+482 / 8
+
+1/ 1997 Reid
+(Continued )
+
+Patrick A . Warner , Boulder, CO (US)
+
+( 73 ) Assignee : FOUNDATION FITNESS , LLC ,
+Portland , OR (US)
+( * ) Notice : Subject to any disclaimer, the term of this
+patent is extended or adjusted under 35
+U . S . C . 154 (b ) by 417 days .
+
+(21) Appl. No.: 14 /011,297
+
+FOREIGN PATENT DOCUMENTS
+DE
+DE
+
+DE
+
+9415162
+10007842
+
+10007841
+
+11/ 1994
+9 / 2001
+
+(Continued )
+
+OTHER PUBLICATIONS
+Wakeham ,Keith , “ The Power Meter Origin ” pp . 1 -8, Aug. 12 , 2012 ,
+( http ://keithhack .blogspot.com /2012 /08 /the -power-meter -origin .
+
+html).
+
+(22 ) Filed : Aug . 27 , 2013
+Prior Publication Data
+(65 )
+US 2014 /0165744 A1 Jun . 19 , 2014
+
+(Continued )
+Primary Examiner — Sundhara Ganesan
+Assistant Examiner — Shila Jalalzadeh Abyane
+
+Related U .S . Application Data
+(63 ) Continuation -in -part of application No. 13 /356 , 487,
+filed on Jan . 23 , 2012 , now Pat. No. 9,417 , 144 .
+(Continued )
+
+(74 ) Attorney, Agent, or Firm — Polsinelli PC
+ABSTRACT
+(57)
+
+A power measurement assembly mounted within an axle . In
+
+a specific example, the axle is a spindle that is interconnects
+the cranks of a bicycle , exercise , bicycle , or other fitness
+equipment. The power measurement assembly may include
+strain gauges connected with an appropriate circuit ( e . g .,
+
+(51) Int. CI.
+
+GOIL 3 /24
+A61B 5 / 22
+
+US 9,921,118 B2
+
+(45 ) Date of Patent:
+
+Wheatstone bridge) that provides an output of the force on
+
+( 2006 .01)
+
+( 2006 .01 )
+(Continued )
+
+(52) U .S . CI.
+CPC .......... GOIL 3/242 (2013.01); A63B 24/0087
+
+( 2013.01); A63B 2022/0611 (2013.01);
+(Continued )
+
+(58 ) Field of Classification Search
+USPC ..............
+............ 482 /1 , 5 ; 702/44
+
+the axle by a rider pedaling the crank . In the case of an axle ,
+the strain gauges measure the torsion due to the applied
+torque on the crank . The value is converted to a power value
+by a processor and that value is then wirelessly transmitted
+for display . The processor and /or the transmitter may be
+
+mounted within the axle. A separate power measurement
+assembly may be mounted on one of the cranks, which may
+
+include its own processor and transmitter or may take
+advantage of the processor and transmitter within the axle .
+
+See application file for complete search history.
+
+25 Claims, 24 Drawing Sheets
+20
+
+MANDA
+
+Amage MA
+20
+agen
+
+AGE
+
+260 28
+
+18B
+
+
