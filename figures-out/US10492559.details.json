@@ -1,0 +1,264 @@
+{
+ "number": "US10492559",
+ "title": "Helmet with removable chin bar",
+ "inventors": [
+  "Paul A. Kele",
+  "David M. Thompson"
+ ],
+ "assignee_original": [
+  "Bell Sports Inc",
+  "Bell Sports, Inc.",
+  "Kido Sports Co., Ltd.",
+  "Bell Sports, Inc.",
+  "Uvex Sports GmbH & Co. KG",
+  "100% Speedlab, Llc",
+  "Cardo Systems, Ltd.",
+  "Fox Head, Inc.",
+  "Dongguan City EON Sporting Goods Co., Ltd.",
+  "ABUS August Bremicker Söhne KG",
+  "Technowill",
+  "Bombardier Recreational Products Inc.",
+  "Bombardier Recreational Products Inc.",
+  "Fox Head, Inc.",
+  "Hjc Corp.",
+  "Marco Cianfanelli",
+  "Revision Military S.A.R.L.",
+  "Marzell Maier",
+  "Revision Military S.A.R.L.",
+  "Revision Military S.A.R.L.",
+  "Marco Cianfanelli",
+  "Revision Military S.A.R.L.",
+  "Revision Military S.A.R.L.",
+  "Marzell Maier",
+  "Marzell Wilhelm Maier",
+  "Revision Military S.A.R.L.",
+  "Bell Sports, Inc.",
+  "Bell Sports, Inc.",
+  "Bell Sports, Inc.",
+  "Bell Sports, Inc.",
+  "Fox Head, Inc.",
+  "Fox Head, Inc.",
+  "Fox Head, Inc.",
+  "100% Speedlab, Llc",
+  "100% Speedlab, Llc",
+  "Kido Sports Co., Ltd.",
+  "Kido Sports Co., Ltd.",
+  "Uvex Sports GmbH & Co. KG",
+  "Cardo Systems, Ltd.",
+  "Cardo Systems, Ltd.",
+  "Cardo Systems, Ltd.",
+  "Cardo Systems, Ltd.",
+  "Cardo Systems, Ltd.",
+  "Technowill",
+  "Technowill",
+  "Dongguan City EON Sporting Goods Co., Ltd.",
+  "Bombardier Recreational Products Inc.",
+  "Bombardier Recreational Products Inc.",
+  "Hjc Corp.",
+  "Fox Head, Inc.",
+  "ABUS August Bremicker Söhne KG",
+  "ABUS August Bremicker Söhne KG"
+ ],
+ "assignee_current": [
+  "Bell Sports Inc"
+ ],
+ "application": "US15/702,300",
+ "priority_date": "2016-09-12",
+ "filing_date": "2017-09-12",
+ "publication_date": "2019-12-03",
+ "grant_date": "2019-12-03",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2038-01-11",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A helmet comprising a helmet body and a chin bar is disclosed. The helmet body comprises an opening and two attachment anchors located opposite each other proximate a leading edge of the opening. Each attachment anchor comprises a pivot socket and a lock support. The chin bar comprises two opposing ends, each releasably coupled to a different attachment anchor. Each end of the chin bar comprises a locking mechanism engaged with a lock support of a different attachment anchor, and a pivot arm releasably and pivotally coupled to the pivot socket of the different attachment anchor. The chin bar is pivotable between a first angle and a second angle with respect to the helmet body, and the pivot arms are releasable from the pivot sockets of the helmet body while the locking mechanisms of the chin bar are disengaged from the lock supports of the helmet body.",
+ "family": [
+  "US10492559B1"
+ ],
+ "cites": [
+  {
+   "pn": "US4769857A",
+   "title": "Integral helmet fitted with a chin piece which may be lifted by forward shifting and swinging movements"
+  },
+  {
+   "pn": "US20120317706A1",
+   "title": "Ballistic and Impact Protective Military Helmet Assembly"
+  },
+  {
+   "pn": "WO2013097943A1",
+   "title": "Safety helmet, in particular for cyclists"
+  },
+  {
+   "pn": "US20150135417A1",
+   "title": "Mandible guard adjustment system"
+  },
+  {
+   "pn": "US20150245682A1",
+   "title": "Ballistic and impact protective system for military helmet assembly"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20190045874A1",
+   "title": "Helmet with airflow ventilation through an earpad"
+  },
+  {
+   "pn": "US20200178639A1",
+   "title": "Chin guard positioning assembly and helmet having the same"
+  },
+  {
+   "pn": "US11129432B2",
+   "title": "Enduro mountain biking chin bar"
+  },
+  {
+   "pn": "EP3928651A1",
+   "title": "Helmet"
+  },
+  {
+   "pn": "US11337482B2",
+   "title": "Chinbar attachment systems and methods"
+  },
+  {
+   "pn": "US20220218064A1",
+   "title": "Magnetic fastening device"
+  },
+  {
+   "pn": "US11510452B2",
+   "title": "In-molded helmet chinbar"
+  },
+  {
+   "pn": "EP4179909A1",
+   "title": "Helmet with split type skeleton structure"
+  },
+  {
+   "pn": "US20240188669A1",
+   "title": "Modular helmet system"
+  },
+  {
+   "pn": "US20240298734A1",
+   "title": "Hard hat having an articulated cheek plate"
+  },
+  {
+   "pn": "USD1071361S1",
+   "title": "Helmet"
+  },
+  {
+   "pn": "USD1071360S1",
+   "title": "Helmet"
+  },
+  {
+   "pn": "USD1121892S1",
+   "title": "Helmet"
+  },
+  {
+   "pn": "US12827410B2",
+   "title": "Locking means for chin guard"
+  }
+ ],
+ "events": [
+  {
+   "date": "2017-09-12",
+   "type": "priority",
+   "title": "Priority to US15/702,300"
+  },
+  {
+   "date": "2017-09-12",
+   "type": "filed",
+   "title": "Application filed by Bell Sports Inc"
+  },
+  {
+   "date": "2017-12-28",
+   "type": "reassignment",
+   "title": "Assigned to BELL SPORTS, INC."
+  },
+  {
+   "date": "2018-11-19",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION, AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2018-11-20",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION, AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2018-11-29",
+   "type": "reassignment",
+   "title": "Assigned to GACP FINANCE CO., LLC"
+  },
+  {
+   "date": "2019-07-11",
+   "type": "reassignment",
+   "title": "Assigned to NORTHSTAR OUTDOORS, LLC, FORMERLY KNOWN AS JIMMY STYKS LLC, STONEY POINT PRODUCTS, INC., MICHAELS OF OREGON CO., C Preme Limited LLC, GOLD TIP, LLC, BEE STINGER, LLC, FEDERAL CARTRIDGE COMPANY, MILLETT INDUSTRIES, BUSHNELL HOLDINGS, INC., VISTA OUTDOOR OPERATIONS LLC, Night Optics USA, Inc., EAGLE INDUSTRIES UNLIMITED, INC., VISTA OUTDOOR INC., BELL SPORTS, INC., LOGAN OUTDOOR PRODUCTS, LLC, BUSHNELL INC., CAMELBAK PRODUCTS, LLC"
+  },
+  {
+   "date": "2019-12-03",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2019-12-03",
+   "type": "publication",
+   "title": "Publication of US10492559B1"
+  },
+  {
+   "date": "2021-04-01",
+   "type": "reassignment",
+   "title": "Assigned to CAPITAL ONE, NATIONAL ASSOCIATION, AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2021-04-01",
+   "type": "reassignment",
+   "title": "Assigned to VISTA OUTDOOR OPERATIONS LLC/ARMY/PPI, C Preme Limited LLC, VISTA OUTDOOR OPERATIONS LLC, BEE STINGER, LLC, LOGAN OUTDOOR PRODUCTS, LLC, CAMELBAK PRODUCTS, LLC, EAGLE INDUSTRIES UNLIMITED, INC., BUSHNELL CORPORATION, FEDERAL CARTRIDGE COMPANY, GOLD TIP, LLC, VISTA OUTDOOR OPERATIONS LLC/SWRI/IRA, STONEY POINT PRODUCTS, INC., BELL SPORTS, INC., MILLETT INDUSTRIES, BUSHNELL HOLDINGS, INC., BUSHNELL INC., JIMMY STYKS LLC, Night Optics USA, Inc., MICHAELS OF OREGON CO."
+  },
+  {
+   "date": "2022-08-05",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A., AS THE ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2024-04-01",
+   "type": "reassignment",
+   "title": "Assigned to GOLD TIP, LLC, BUSHNELL HOLDINGS, INC., VISTA OUTDOOR OPERATIONS LLC, LOGAN OUTDOOR PRODUCTS, LLC, BUSHNELL INC., SIMMS FISHING PRODUCTS LLC, MILLETT INDUSTRIES, INC., EAGLE INDUSTRIES UNLIMITED, INC., FEDERAL CARTRIDGE COMPANY, CAMELBAK PRODUCTS, LLC, AMMUNITION OPERATIONS LLC, MICHAELS OF OREGON CO., Stone Glacier, Inc., WAWGD NEWCO, LLC, FOX HEAD, INC., BELL SPORTS, INC., C Preme Limited LLC"
+  },
+  {
+   "date": "2024-11-27",
+   "type": "reassignment",
+   "title": "Assigned to CAMELBAK PRODUCTS, LLC, STONEY POINT PRODUCTS, INC., BELL SPORTS, INC., BEE STINGER, LLC, BUSHNELL HOLDINGS, INC., BUSHNELL INC., MILLETT INDUSTRIES, INC., GOLD TIP, LLC, MICHAELS OF OREGON CO., LOGAN OUTDOOR PRODUCTS, LLC, C Preme Limited LLC, EAGLE INDUSTRIES UNLIMITED, INC., VISTA OUTDOOR OPERATIONS LLC, FEDERAL CARTRIDGE COMPANY, AMMUNITION OPERATIONS LLC"
+  },
+  {
+   "date": "2025-01-03",
+   "type": "reassignment",
+   "title": "Assigned to BELL SPORTS, INC., LOGAN OUTDOOR PRODUCTS, LLC, VISTA OUTDOOR OPERATIONS LLC, CAMELBAK PRODUCTS, LLC, BUSHNELL INC., BUSHNELL HOLDINGS, INC."
+  },
+  {
+   "date": "2025-01-03",
+   "type": "reassignment",
+   "title": "Assigned to FORTRESS CREDIT CORP., AS COLLATERAL AGENT"
+  },
+  {
+   "date": "2025-07-25",
+   "type": "reassignment",
+   "title": "Assigned to CAPITAL ONE, NATIONAL ASSOCIATION, AS THE ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2025-09-17",
+   "type": "reassignment",
+   "title": "Assigned to BELL SPORTS LLC"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2038-01-11",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

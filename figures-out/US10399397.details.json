@@ -1,0 +1,216 @@
+{
+ "number": "US10399397",
+ "title": "Device and method for inflating and repairing tires and other inflatables",
+ "inventors": [
+  "James M Kerner",
+  "Ryan B. Kerner",
+  "James R. Shary"
+ ],
+ "assignee_original": [
+  "United States Thermoelectric Consortium",
+  "Rexpair Industry Ltd",
+  "Louis Chuang",
+  "Illinois Tool Works Inc.",
+  "Jesse Clement Bunch",
+  "Illinois Tool Works Inc.",
+  "Illinois Tool Works Inc.",
+  "Illinois Tool Works Inc.",
+  "Illinois Tool Works Inc.",
+  "Illinois Tool Works Inc.",
+  "United States Thermoelectric Consortium",
+  "Thomas Wood",
+  "Mould Flying Industrial Co., Ltd.",
+  "Renault Sas",
+  "Canyon Bicycles Gmbh",
+  "極點股份有限公司",
+  "Hurst Poynton George",
+  "極點股份有限公司",
+  "Bib Creative Co., Ltd.",
+  "The Bike Hangar Llc",
+  "優聚力企業股份有限公司",
+  "Quentin C Bufogle",
+  "Kerr Chemicals Inc",
+  "A Thompson",
+  "Will Conrad A",
+  "Ying-Che Huang",
+  "United States Thermoelectric Consortium",
+  "United States Thermoelectric Consortium (USTC)",
+  "Tuo-Jen Chen",
+  "Wolber",
+  "Schmidt Andrew C",
+  "Reebok International Ltd.",
+  "Wu Shu Mu",
+  "Luo-Ping Wang",
+  "United States Thermoelectric Consortium",
+  "Bell Sports, Inc.",
+  "Quentin C Bufogle",
+  "Kerr Chemicals Inc",
+  "A Thompson",
+  "Will Conrad A",
+  "Ying-Che Huang",
+  "United States Thermoelectric Consortium",
+  "United States Thermoelectric Consortium (USTC)",
+  "Tuo-Jen Chen",
+  "Jesse Clement Bunch",
+  "Louis Chuang",
+  "Rexpair Industry Ltd",
+  "Illinois Tool Works Inc.",
+  "Illinois Tool Works Inc.",
+  "Illinois Tool Works Inc.",
+  "Illinois Tool Works Inc.",
+  "Illinois Tool Works Inc.",
+  "Illinois Tool Works Inc."
+ ],
+ "assignee_current": [
+  "United States Thermoelectric Consortium"
+ ],
+ "application": "US15/732,489",
+ "priority_date": "2016-11-21",
+ "filing_date": "2017-11-20",
+ "publication_date": "2019-09-03",
+ "grant_date": "2019-09-03",
+ "status": "Active - Reinstated",
+ "expiry_events": [
+  {
+   "date": "2037-11-20",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "Devices are taught for filling a tire with air, gas or a liquid and repairing the tire. In one embodiment, the tire repair tool discloses an transmittal control section, with the transmittal control section comprising a proximal end, the proximal end having an opening a distal end, with the distal end having a centralized opening to align with a punctureable seal at a proximal end of a gas cartridge; a passageway positioned between the proximal end of the gas cartridge and the distal end; and a puncture tool which can puncture the punctureable seal of the gas cartridge. The puncture tool is positioned at the distal end of the transmittal control section along the air passage way. An insertion tube comprises an air inlet at a distal end of the insertion tube which is connected to the opening of the proximal end of the transmittal control section. A gas outlet passes air from a gas cartridge through the air passage way through the transmittal control section into the air inlet of the insertion tube and through the gas outlet.",
+ "family": [
+  "US10399397B2",
+  "US10821789B2",
+  "US10913317B2",
+  "US10940725B2",
+  "US20180141396A1",
+  "US20190389259A1",
+  "US20200062054A1",
+  "US20200198417A1",
+  "US20200223267A9"
+ ],
+ "cites": [
+  {
+   "pn": "US2812783A",
+   "title": "Device for injecting chemicals into vehicle tires and the like"
+  },
+  {
+   "pn": "US2925103A",
+   "title": "Valve assembly"
+  },
+  {
+   "pn": "US3834433A",
+   "title": "Cartridge-actuated device for inflating tires and the like"
+  },
+  {
+   "pn": "US5012954A",
+   "title": "Tire inflation system"
+  },
+  {
+   "pn": "US20110284124A1",
+   "title": "High-Pressure Inflation Pump"
+  },
+  {
+   "pn": "US8707829B2",
+   "title": "Tire repair kit"
+  },
+  {
+   "pn": "US9067368B2",
+   "title": "Tire repair kit"
+  },
+  {
+   "pn": "US20150258970A1",
+   "title": "Tire inflator"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "EP4019236A1",
+   "title": "Tire repair kit system and method"
+  },
+  {
+   "pn": "US11673438B2",
+   "title": "Bicycle tire repair device"
+  },
+  {
+   "pn": "EP4296045A1",
+   "title": "Tire repair tool"
+  },
+  {
+   "pn": "US12385197B1",
+   "title": "Tire deflation device"
+  },
+  {
+   "pn": "USD1135581S1",
+   "title": "Tool handle"
+  },
+  {
+   "pn": "USD1138642S1",
+   "title": "Tool handle"
+  },
+  {
+   "pn": "USD1138641S1",
+   "title": "Tool handle"
+  },
+  {
+   "pn": "USD1147809S1",
+   "title": "Plugger"
+  },
+  {
+   "pn": "USD1158396S1",
+   "title": "Reamer"
+  }
+ ],
+ "events": [
+  {
+   "date": "2017-11-20",
+   "type": "filed",
+   "title": "Application filed by United States Thermoelectric Consortium"
+  },
+  {
+   "date": "2017-11-20",
+   "type": "priority",
+   "title": "Priority to US15/732,489"
+  },
+  {
+   "date": "2018-05-24",
+   "type": "publication",
+   "title": "Publication of US20180141396A1"
+  },
+  {
+   "date": "2019-08-28",
+   "type": "priority",
+   "title": "Priority to US16/602,196"
+  },
+  {
+   "date": "2019-08-28",
+   "type": "priority",
+   "title": "Priority to US16/602,197"
+  },
+  {
+   "date": "2019-09-03",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2019-09-03",
+   "type": "publication",
+   "title": "Publication of US10399397B2"
+  },
+  {
+   "date": "2019-11-20",
+   "type": "priority",
+   "title": "Priority to US16/602,680"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active - Reinstated"
+  },
+  {
+   "date": "2037-11-20",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}

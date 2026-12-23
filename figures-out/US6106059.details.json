@@ -1,0 +1,703 @@
+{
+ "number": "US6106059",
+ "title": "Bicycle saddle with cut out",
+ "inventors": [
+  "Roger Minkow",
+  "Lance J. Bohlen",
+  "Robert F. Egger"
+ ],
+ "assignee_original": [
+  "Specialized Bicycle Components Inc",
+  "Trek Bicycle Corporation",
+  "Paul M. Yates",
+  "Specialized Bicycle Components, Inc.",
+  "Paul M. Yates",
+  "Paul M. Yates",
+  "Paul M. Yates",
+  "Bob Turudich",
+  "Raymond J. Kuipers",
+  "Specialized Bycicle Components, Inc.",
+  "Steifensand Gernot M.",
+  "Body Dynamics Consulting, Inc.",
+  "Pandozy Raffaele M",
+  "Buchel Gmbh & Co. Faharzeugteilefabrik Kg.",
+  "Tylor Garland",
+  "Carl Bird",
+  "Louis Chuang",
+  "Pandozy Raffaele M",
+  "Jia-Pin Chen",
+  "Jeri Rutherford",
+  "Louis Chuang",
+  "Louis Chuang",
+  "Selle Royal S.P.A.",
+  "Louis Chuang",
+  "Selle Royal S.P.A.",
+  "Staszak Jeffrey R",
+  "Damon Rinard",
+  "Louis Chuang",
+  "Louis Chuang",
+  "Bst Enterprises, Inc.",
+  "Bst Enterprises, Inc.",
+  "Jon A. Marceleno",
+  "High End Seating Solutions",
+  "Tast-Wet Huan",
+  "Haemonetics Corporation",
+  "Vincent Robert Marcel",
+  "セッレ・エッセエンメピ・ソチエタ・イン・アッコマンディタ・センプリチェ・ディ・マウリツィオ・スキアヴォーン",
+  "S R Schwary",
+  "S R Schwary",
+  "Altr Ergo, Llc",
+  "Velo Enterprise Co., Ltd.",
+  "Edge Cycling Technologies LLC",
+  "University Of Southampton",
+  "Trek Bicycle Corporation",
+  "John Kenney",
+  "Ts Tech Co., Ltd.",
+  "Ddk Group Co., Ltd., Taiwan Branch",
+  "Patrick B. O'Shea",
+  "Selle Italia S.R.L.",
+  "Slate Mark J",
+  "Specialized Bicycle Components, Inc.",
+  "Ddk Group Co., Ltd., Taiwan Branch",
+  "Yong Joo Kim",
+  "Airhawk International, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Airhawk International, Llc",
+  "Airhawk International, Llc",
+  "Airhawk International, Llc",
+  "Airhawk International, Llc",
+  "Huan Co., Ltd.",
+  "Selle Smp S.A.S. Di Franco Schiavon",
+  "Specialized Bicycle Components, Inc.",
+  "Huan Co., Ltd.",
+  "Yue'e Xia",
+  "Trek Bicycle Corporation",
+  "Paul M. Yates",
+  "Tsai-Yun Yu",
+  "Tom Milton",
+  "Mjd Innovations, Llc",
+  "M D A Francesco Riondato",
+  "Mendez Raymond F",
+  "Selle Royal Spa",
+  "Baker Damian R",
+  "赵国志",
+  "M D A Francesco Riondato",
+  "维乐工业股份有限公司",
+  "Tampa Bay Recreation, Llc",
+  "Adams Mfg. Corp.",
+  "Adams Mfg. Corp.",
+  "shi-yuan Zeng",
+  "Tampa Bay Recreation, Llc",
+  "Tsai-Wei Huang",
+  "Tsat Wet Huan",
+  "Tsat Wet Huan",
+  "Tampa Bay Recreation, Llc",
+  "Ism Saddles, Llc",
+  "Ism Saddles, Llc",
+  "Tampa Bay Recreation, Llc",
+  "艾和美",
+  "Ism Saddles, Llc",
+  "Ism Saddles, Llc",
+  "Ism Saddles, Llc",
+  "Ism Saddles, Llc",
+  "Ism Saddles, Llc",
+  "Ism Saddles, Llc",
+  "Ism Saddles, Llc",
+  "埃里克·C·杰伊",
+  "Ism Saddles, Llc",
+  "Ism Saddles, Llc",
+  "伊斯姆座垫有限责任公司",
+  "Ism Saddles, Llc",
+  "Ism Saddles, Llc",
+  "維樂工業股份有限公司",
+  "Ism Saddles, Llc",
+  "Ism Saddles, Llc",
+  "Ism Saddles, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Ergon International Gmbh",
+  "Ism Saddles, Llc",
+  "Ism Saddles, Llc",
+  "Ergon International Gmbh",
+  "Ism Saddles, Llc",
+  "Ism Saddles, Llc",
+  "Tetro Ltd.",
+  "Ism Saddles, Llc",
+  "Adamo Island Saddles, Llc",
+  "Adamo Island Saddles, Llc",
+  "Adamo Island Saddles, Llc",
+  "Jesse D Moore",
+  "Troxel Mfg Company",
+  "Persons-Majestic Manufacturing Company",
+  "Kashima Saddle Manufacturing Co., Ltd.",
+  "Fortunato Fugazzi",
+  "West Iii Robert V",
+  "Alden Laboratories",
+  "Yates Paul M",
+  "Ballard Thomas B",
+  "Chiarella Michele A",
+  "Georgena Terry",
+  "Alden Laboratories, Inc.",
+  "SELLE ITALIA S.r.l.",
+  "Inmotion, Inc.",
+  "Selle Tech Ind., Co., Ltd., Ta-Chia Chen, Taichung",
+  "Martin David Walker",
+  "Paul Damian Nelson",
+  "Soleil Moudiky Joh Richard",
+  "John Boultbee Brooks",
+  "Haniel & Lueg Gmbh",
+  "Ernest F Pohl",
+  "Mertens & Co Kg",
+  "Troxel Mfg Co",
+  "Hoffacker Bernhard J",
+  "Golden Robert C",
+  "Schwinn Bicycle Company",
+  "Beylet Daniel",
+  "Rollman Bruce L",
+  "Yach Thomas L",
+  "Supracor Systems, Inc.",
+  "Chiarella Marie Therese",
+  "Cameron Russell S",
+  "General Motors Corporation",
+  "Yach; Thomas L.",
+  "Selle San Marco Di Girardi Com",
+  "Cy Young Industries, Inc.",
+  "Howard; Charles R.",
+  "Howard; Charles R.",
+  "Volvo Ab",
+  "陽一 遠藤",
+  "Trek Bicycle Corporation",
+  "Culbertson; Russell D.",
+  "Hybrid Styling Ltd",
+  "Katz; David L.",
+  "Lee; Ralph",
+  "Nakahara; Toshikazu",
+  "Georgena Terry",
+  "Jesse D Moore",
+  "Troxel Mfg Company",
+  "Persons-Majestic Manufacturing Company",
+  "Chiarella Michele A",
+  "Kashima Saddle Manufacturing Co., Ltd.",
+  "Fortunato Fugazzi",
+  "West Iii Robert V",
+  "Alden Laboratories",
+  "Yates Paul M",
+  "Ballard Thomas B",
+  "Alden Laboratories, Inc.",
+  "Georgena Terry",
+  "Inmotion, Inc.",
+  "SELLE ITALIA S.r.l.",
+  "Bigolin; Giuseppe",
+  "Selle Tech Ind., Co., Ltd., Ta-Chia Chen, Taichung",
+  "Martin David Walker",
+  "Paul Damian Nelson",
+  "Soleil Moudiky Joh Richard",
+  "Trek Bicycle Corporation",
+  "Specialized Bycicle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Paul M. Yates",
+  "Bob Turudich",
+  "Paul M. Yates",
+  "Paul M. Yates",
+  "Paul M. Yates",
+  "Steifensand Gernot M.",
+  "Raymond J. Kuipers",
+  "Body Dynamics Consulting, Inc.",
+  "Cohen Joshua Dov",
+  "Joshua Dov Cohen",
+  "Tylor Garland",
+  "Pandozy Raffaele M",
+  "Pandozy Raffaele M",
+  "Raffaele Martini Pandozy",
+  "Buchel Gmbh & Co. Faharzeugteilefabrik Kg.",
+  "Carl Bird",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Selle Royal S.P.A.",
+  "Selle Royal Spa",
+  "Louis Chuang",
+  "Louis Chuang",
+  "Louis Chuang",
+  "Louis Chuang",
+  "Louis Chuang",
+  "Louis Chuang",
+  "Selle Royal Spa",
+  "Selle Royal S.P.A.",
+  "Louis Chuang",
+  "Louis Chuang",
+  "Jia-Pin Chen",
+  "Jia-Pin Chen",
+  "Jeri Rutherford",
+  "Jeri Rutherford",
+  "Louis Chuang",
+  "Louis Chuang",
+  "Staszak Jeffrey R",
+  "Trek Bicycle Corporation",
+  "Damon Rinard",
+  "Bst Enterprises, Inc.",
+  "Bst Enterprises, Inc.",
+  "Haemonetics Corporation",
+  "Haemonetics Corporation",
+  "Jon A. Marceleno",
+  "Ts Tech Co., Ltd.",
+  "High End Seating Solutions",
+  "High End Seating Solutions, Llc",
+  "セッレ・エッセエンメピ・ソチエタ・イン・アッコマンディタ・センプリチェ・ディ・マウリツィオ・スキアヴォーン",
+  "Vincent Robert Marcel",
+  "Tast-Wet Huan",
+  "Altr Ergo, Llc",
+  "S R Schwary",
+  "S R Schwary",
+  "Velo Enterprise Co., Ltd.",
+  "Trek Bicycle Corporation",
+  "John Kenney",
+  "Edge Cycling Technologies LLC",
+  "University Of Southampton",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Patrick B. O'Shea",
+  "Ddk Group Co., Ltd., Taiwan Branch",
+  "Ddk Group Co., Ltd., Taiwan Branch",
+  "Selle Italia S.R.L.",
+  "Mark J. Slate",
+  "Slate Mark J",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components Holding Company, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Huan Co., Ltd.",
+  "Yong Joo Kim",
+  "Selle Smp S.A.S. Di Franco Schiavon",
+  "Selle Smp S.A.S. Di Franco Schiavon",
+  "Airhawk International, Llc",
+  "Airhawk International, Llc",
+  "Airhawk International, Llc",
+  "Airhawk International, Llc",
+  "Huan Co., Ltd.",
+  "Airhawk International, Llc",
+  "Airhawk International, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Yue'e Xia"
+ ],
+ "assignee_current": [
+  "General Electric Co"
+ ],
+ "application": "US09/452,546",
+ "priority_date": "1997-10-18",
+ "filing_date": "1999-12-01",
+ "publication_date": "2000-08-22",
+ "grant_date": "2000-08-22",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2018-10-14",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle seat with a base having a front which broadens towards a rear that has a notched groove. A connector is attached to the base.",
+ "family": [
+  "AU1099399A",
+  "CN1276765A",
+  "EP1024992A1",
+  "US20020003364A1",
+  "US6106059A",
+  "US6244655B1",
+  "WO1999020517A1"
+ ],
+ "cites": [
+  {
+   "pn": "US576310A",
+   "title": "Mary f"
+  },
+  {
+   "pn": "US594451A",
+   "title": "wheeler"
+  },
+  {
+   "pn": "US630911A",
+   "title": "Bicycle-saddle."
+  },
+  {
+   "pn": "US3185522A",
+   "title": "Saddle construction"
+  },
+  {
+   "pn": "USD282219S",
+   "title": "Cycle seat or similar article"
+  },
+  {
+   "pn": "US4768826A",
+   "title": "Saddle for bicycle"
+  },
+  {
+   "pn": "WO1988009738A1",
+   "title": "Inflatable saddle, particularly for bicycles"
+  },
+  {
+   "pn": "US4898422A",
+   "title": "Arrowhead bicycle saddle"
+  },
+  {
+   "pn": "US4952439A",
+   "title": "Padding device"
+  },
+  {
+   "pn": "US5011222A",
+   "title": "Orthotic cycle saddle"
+  },
+  {
+   "pn": "US5074618A",
+   "title": "Bicycle seat"
+  },
+  {
+   "pn": "US5108076A",
+   "title": "Anatomical multilayer bicycle seat"
+  },
+  {
+   "pn": "US5165752A",
+   "title": "Bicycle saddle for women"
+  },
+  {
+   "pn": "US5286082A",
+   "title": "Anatomically compensating cycle saddle"
+  },
+  {
+   "pn": "EP0603138A1",
+   "title": "Improved saddle for sports bicycles"
+  },
+  {
+   "pn": "US5356205A",
+   "title": "Seat assembly with a defined flexure region, venting or support nodules"
+  },
+  {
+   "pn": "DE9415509U1",
+   "title": "Bicycle saddle that can absorb shocks from a variety of directions"
+  },
+  {
+   "pn": "US5645315A",
+   "title": "Cycle saddle for a female"
+  },
+  {
+   "pn": "WO1998025810A1",
+   "title": "Bicycle seat"
+  },
+  {
+   "pn": "WO1998031584A1",
+   "title": "Seat assembly for a cycle"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6231122B1",
+   "title": "Bicycle saddle"
+  },
+  {
+   "pn": "US6257662B1",
+   "title": "Lounge bicycle saddle"
+  },
+  {
+   "pn": "USD446031S1",
+   "title": "Bicycle saddle"
+  },
+  {
+   "pn": "USD454259S1",
+   "title": "Slotted lounge bicycle saddle"
+  },
+  {
+   "pn": "USD456157S1",
+   "title": "Slotted holed lounge bicycle saddle"
+  },
+  {
+   "pn": "USD456623S1",
+   "title": "Lounge bicycle saddle"
+  },
+  {
+   "pn": "US6422647B1",
+   "title": "Bicycle seat"
+  },
+  {
+   "pn": "US6450572B1",
+   "title": "Total comfort bicycle saddle"
+  },
+  {
+   "pn": "USD463676S1",
+   "title": "Bicycle saddle"
+  },
+  {
+   "pn": "US20020175553A1",
+   "title": "Set of office chairs"
+  },
+  {
+   "pn": "WO2003062035A1",
+   "title": "Load deformable bicycle seat"
+  },
+  {
+   "pn": "US20060071516A1",
+   "title": "Male bike or exerciser seat"
+  },
+  {
+   "pn": "US20060076808A1",
+   "title": "Bicycle seat"
+  },
+  {
+   "pn": "US7059674B2",
+   "title": "Bicycle saddle"
+  },
+  {
+   "pn": "US20060218809A1",
+   "title": "Saddle fit system and method"
+  },
+  {
+   "pn": "US20070108808A1",
+   "title": "Bicycle saddle"
+  },
+  {
+   "pn": "US20070152481A1",
+   "title": "Anatomically supportive bicycle seat"
+  },
+  {
+   "pn": "US20070210625A1",
+   "title": "Bicycle saddle assembly"
+  },
+  {
+   "pn": "US20070290534A1",
+   "title": "Seat"
+  },
+  {
+   "pn": "US20080007099A1",
+   "title": "Bicycle Saddle"
+  },
+  {
+   "pn": "US20080179925A1",
+   "title": "Bicycle saddle"
+  },
+  {
+   "pn": "US20080203782A1",
+   "title": "Saddle With Quick-Connection Means to Attach Bicycle Accessories"
+  },
+  {
+   "pn": "EP1972531A1",
+   "title": "Bicycle saddle"
+  },
+  {
+   "pn": "US20080277979A1",
+   "title": "Ultra Light Saddle Structure, Particularly For Pedal-Driven Vehicles And Process For Making Its Support Frame"
+  },
+  {
+   "pn": "US20090124935A1",
+   "title": "Bicycle Seat Sizer And Positioning Device"
+  },
+  {
+   "pn": "US20090212608A1",
+   "title": "Bicycle seat system"
+  },
+  {
+   "pn": "US20090261632A1",
+   "title": "Bicycle Saddle"
+  },
+  {
+   "pn": "US7661757B2",
+   "title": "Bicycle saddle"
+  },
+  {
+   "pn": "USD640476S1",
+   "title": "Motorcycle seat cover"
+  },
+  {
+   "pn": "USD640880S1",
+   "title": "Motorcycle seat cover"
+  },
+  {
+   "pn": "US8973986B1",
+   "title": "Bicycle saddle to reduce perineal pressure"
+  },
+  {
+   "pn": "US20150298753A1",
+   "title": "Motorcycle seat and method of making same"
+  },
+  {
+   "pn": "USD751834S1",
+   "title": "Bicycle saddle"
+  },
+  {
+   "pn": "US9302042B2",
+   "title": "System and method for collecting platelets and anticipating plasma return"
+  },
+  {
+   "pn": "USD760507S1",
+   "title": "Bicycle seat"
+  },
+  {
+   "pn": "JP2016523770A",
+   "title": "Bicycle saddle"
+  },
+  {
+   "pn": "USD787210S1",
+   "title": "Cycle seat"
+  },
+  {
+   "pn": "USD787211S1",
+   "title": "Cycle seat"
+  },
+  {
+   "pn": "US20170274950A1",
+   "title": "Adjustable-width cycling saddle"
+  },
+  {
+   "pn": "EP3348459A1",
+   "title": "Method for making a bicycle saddle"
+  },
+  {
+   "pn": "US20190092409A1",
+   "title": "Cycling saddles with concave features for supporting pelvic anatomy"
+  },
+  {
+   "pn": "WO2019063994A1",
+   "title": "Penile compression device"
+  },
+  {
+   "pn": "USD846896S1",
+   "title": "Saddle"
+  },
+  {
+   "pn": "USD846898S1",
+   "title": "Bicycle saddle (seat)"
+  },
+  {
+   "pn": "US10308302B2",
+   "title": "Cushioning-material structure for vehicle seat"
+  },
+  {
+   "pn": "US10442484B1",
+   "title": "Bike saddle incorporating with bio-gel structure"
+  },
+  {
+   "pn": "US10464624B2",
+   "title": "Padded laminate bicycle seat"
+  },
+  {
+   "pn": "USD875411S1",
+   "title": "Bicycle saddle"
+  },
+  {
+   "pn": "WO2020061396A1",
+   "title": "Bicycle saddle with through-hole handle"
+  },
+  {
+   "pn": "US10633048B2",
+   "title": "Bicycle saddle with multi-density zones"
+  },
+  {
+   "pn": "US10882576B2",
+   "title": "Bike saddle incorporating with bio-gel structure"
+  },
+  {
+   "pn": "USD919313S1",
+   "title": "Bicycle saddle"
+  },
+  {
+   "pn": "US11173975B1",
+   "title": "Bicycle seat assembly with improved comfort and support"
+  },
+  {
+   "pn": "US11186336B2",
+   "title": "Bicycle saddle"
+  },
+  {
+   "pn": "USD979264S1",
+   "title": "Air cushion for a bicycle seat"
+  },
+  {
+   "pn": "USD979263S1",
+   "title": "Bicycle seat pan"
+  },
+  {
+   "pn": "USD979266S1",
+   "title": "Bicycle seat pan"
+  },
+  {
+   "pn": "USD979265S1",
+   "title": "Air cushion for a bicycle seat"
+  },
+  {
+   "pn": "USD988018S1",
+   "title": "Bicycle saddle"
+  },
+  {
+   "pn": "US20230182427A1",
+   "title": "Process for manufacturing a bicycle saddle"
+  },
+  {
+   "pn": "USD990180S1",
+   "title": "Bicycle saddle"
+  },
+  {
+   "pn": "US11912362B2",
+   "title": "Bicycle saddle"
+  },
+  {
+   "pn": "USD1123424S1",
+   "title": "Bike seat cushion"
+  }
+ ],
+ "events": [
+  {
+   "date": "1999-12-01",
+   "type": "filed",
+   "title": "Application filed by Specialized Bicycle Components Inc"
+  },
+  {
+   "date": "1999-12-01",
+   "type": "priority",
+   "title": "Priority to US09/452,546"
+  },
+  {
+   "date": "2000-05-31",
+   "type": "priority",
+   "title": "Priority to US09/583,348"
+  },
+  {
+   "date": "2000-08-22",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2000-08-22",
+   "type": "publication",
+   "title": "Publication of US6106059A"
+  },
+  {
+   "date": "2000-09-28",
+   "type": "reassignment",
+   "title": "Assigned to BANK OF AMERICA, N.A., AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2001-06-11",
+   "type": "priority",
+   "title": "Priority to US09/878,719"
+  },
+  {
+   "date": "2001-07-12",
+   "type": "reassignment",
+   "title": "Assigned to SPECIALIZED BICYCLE COMPONENTS, INC."
+  },
+  {
+   "date": "2001-07-12",
+   "type": "reassignment",
+   "title": "Assigned to GENERAL ELECTRIC CAPITAL CORPORATION, AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2018-10-14",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+patent: US10532785
+source: https://patentimages.storage.googleapis.com/cd/26/06/9671820809aad6/US10532785.pdf
+pages: 9
+per-page extracted text length: {1: 3047, 2: 655, 3: 505, 4: 633, 5: 6758, 6: 7493, 7: 7890, 8: 7154, 9: 5452}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+US010532785B2
+
+(12) United States Patent
+
+( 10 ) Patent No.: US 10,532,785 B2
+(45 ) Date of Patent:
+* Jan. 14 , 2020
+
+Stillman et al.
+
+(52) U.S. CI.
+
+(54 ) WHEEL TELEMETRY MONITORING
+
+CPC
+
+SYSTEM
+
+(71) Applicant: TTB INNOVATIONS, LLC , Oro
+Valley , AZ (US )
+
+( 72 ) Inventors : Kurt Stillman , Oro Valley, AZ (US );
+
+G06K 19/0717 ; H04W 4/027 ; B62J
+2099/0013 ; B62J 2099/002; B62J
+2099/004; B62K 2207/00 ; B62K 2208/00
+USPC
+73 /862.325
+See application file for complete search history.
+CPC
+
+Chris Harriman, Tucson , AZ (US)
+( 73 ) Assignee : TTB INNOVATIONS, LLC , Tucson ,
+AZ (US)
+( * ) Notice : Subject to any disclaimer , the term of this
+patent is extended or adjusted under 35
+U.S.C. 154 (b ) by 0 days .
+
+(56 )
+
+References Cited
+
+U.S. PATENT DOCUMENTS
+6,157,890 A
+
+This patent is subject to a terminal dis
+
+9,796,219 B2 10/2017 Chong et al.
+10,040,509 B1 * 8/2018 Lee
+10,105,998 B2 10/2018 Heng
+2010/0198453 Al * 8/2010 Dorogusker
+
+(21) Appl. No .: 16 /248,620
+( 22 ) Filed : Jan. 15 , 2019
+
+2012/0330572 A1 12/2012 Longman
+
+(57 )
+
+( 2006.01)
+( 2018.01)
+
+ABSTRACT
+
+mation to a rider includes a wheel-mounted portion and a
+control unit in wireless communication . The wheel-mounted
+portion is attached to one or both bicycle wheels and
+includes an accelerometer, pressure sensor, and /or tempera
+ture sensor and a programmable microcontroller. The accel
+erometer monitors movement of the wheel(s) in one ormore
+of the x-, y-, and z- planes. Accelerometer data , (and option
+ally tire pressure data and/ or temperature data ), is transmit
+ted to the control unit for monitoring and /or data logging .
+Movement of a previously motionless bicycle may also be
+used to trigger an alarm when the control unit is not detected
+within a predetermined distance from the bicycle .
+18 Claims, 2 Drawing Sheets
+
+16 , 2016 .
+
+GO6K 19/07
+H04W 4/02
+B62 ) 99/00
+
+(2009.01)
+
+Wireless Electronic Device
+Pressure Sensor
+
+1stMicrocontroller
+
+Temp Sensor
+
+2.4GHz Radio
+Modem
+
+112
+111
+
+115
+
+Accelerometer
+
+116
+
+Processor
+
+114
+2.4GHz Transceiver
+
+Memory
+
+Antenna
+
+118
+
+113
+
+117
+
+110
+RF Transmission
+Control Unit
+
+Memory
+
+2.4GHz Transceiver Antenna
+121
+
+125
+
+2rd Microcontroller
+122
+
+Display
+Interface
+123
+
+120
+100
+
+B62M 6/45
+B60C 23/0452
+A63B 24/0062
+701/31.4
+702/44
+
+A wheel telemetry system providing a set of riding infor
+
+(60 ) Provisional application No. 62/ 396,027, filed on Sep.
+( 2006.01)
+( 2006.01 )
+
+B60C 23/0433
+
+(74 ) Attorney, Agent, or Firm — Hayes Soloway P.C.
+
+Related U.S. Application Data
+(63 ) Continuation of application No. 15 /707,501, filed on
+Sep. 18 , 2017 , now Pat. No. 10,179,621 .
+
+G06K 19/00
+B62H 5/20
+
+340/988
+116 /62.1
+
+(Continued )
+Primary Examiner Max H Noori
+
+Prior Publication Data
+US 2019/0144060 A1 May 16 , 2019
+
+(51) Int. Ci.
+
+12/2000 Nakai
+
+6,490,507 B1 12/2002 Campagnolo
+
+claimer .
+
+(65)
+
+B62H 5/20 ( 2013.01); G06K 19/0717
+
+(2013.01); H04W 4/027 (2013.01); B62J
+2099/002 (2013.01); B62J 2099/004 ( 2013.01 );
+B62J 2099/0013 ( 2013.01) ; B62K 2207/00
+(2013.01); B62K 2208/00 (2013.01)
+(58 ) Field of Classification Search
+
+

@@ -1,0 +1,178 @@
+{
+ "number": "US10179621",
+ "title": "Wheel telemetry monitoring system",
+ "inventors": [
+  "Kurt Stillman",
+  "Chris Harriman"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Rehab2Fit Technologies, Inc.",
+  "Rehab2Fit Technologies, Inc.",
+  "Rom Technologies, Inc.",
+  "Rehab2Fit Technologies, Inc.",
+  "Rehab2Fit Technologies, Inc.",
+  "Rehab2Fit Technologies Inc.",
+  "Rehab2Fit Technologies, Inc.",
+  "Rehab2Fit Technologies, Inc.",
+  "Rehab2Fit Technologies, Inc.",
+  "Rehab2Fit Technologies, Inc.",
+  "上海电机学院",
+  "Rehab2Fit Technologies, Inc.",
+  "Nxp Usa, Inc.",
+  "Rom Technologies, Inc.",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Campagnolo Srl",
+  "David John Longman",
+  "Apple Inc.",
+  "Liviu Popa-Simil",
+  "Sheng-Chia Optical Co., Ltd.",
+  "Shenzhen Qianhai Livall Iot Technology Co., Ltd.",
+  "Sony Corporation",
+  "Shimano Inc.",
+  "Vanhawks Inc.",
+  "Beijing Xiaomi Mobile Software Co., Ltd.",
+  "Salutica Allied Solutions Sdn Bhd",
+  "Hany Ramez Nassef",
+  "Aurora Flight Sciences Corporation",
+  "Salutica Allied Solutions Sdn. Bhd.",
+  "Salutica Allied Solutions Sdn Bhd",
+  "Kent State University",
+  "Ford Global Technologies, Llc",
+  "Wen-Sung Lee",
+  "Wen-Sung Lee",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Campagnolo Srl",
+  "Apple Inc.",
+  "David John Longman",
+  "Sony Corporation",
+  "Shenzhen Qianhai Livall Iot Technology Co., Ltd.",
+  "Liviu Popa-Simil",
+  "Vanhawks Inc.",
+  "Sheng-Chia Optical Co., Ltd.",
+  "Shimano Inc.",
+  "Beijing Xiaomi Mobile Software Co., Ltd."
+ ],
+ "assignee_current": [
+  "Statcap LLC"
+ ],
+ "application": "US15/707,501",
+ "priority_date": "2016-09-16",
+ "filing_date": "2017-09-18",
+ "publication_date": "2019-01-15",
+ "grant_date": "2019-01-15",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2037-09-18",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A wheel telemetry system providing a set of riding information to a rider, while riding a bicycle, by measuring the acceleration of the wheel(s) of the bicycle with respect to one or more of the x-, y-, or z-axes is disclosed. The system features a wheel-mounted portion and a control unit in wireless communication. The wheel-mounted portion is attached to one or both bicycle wheels and comprises an accelerometer, pressure sensor, and/or temperature sensor as well as a programmable microcontroller. The accelerometer monitors the movement of the wheel(s) in one or more of the x-, y-, and z-planes. Accelerometer data, (and optionally the tire pressure data and/or the temperature data), is transmitted to the control unit for monitoring and/or data logging. Movement of a previously motionless bicycle may also be used to trigger an alarm when the control unit is not detected within a predetermined distance from the bicycle.",
+ "family": [
+  "US10179621B2",
+  "US10532785B2",
+  "US20180079461A1",
+  "US20190144060A1"
+ ],
+ "cites": [
+  {
+   "pn": "US6157890A",
+   "title": "Motorcycle navigation system"
+  },
+  {
+   "pn": "US6490507B1",
+   "title": "Computer for bicycles and method for obtaining riding information"
+  },
+  {
+   "pn": "US20120330572A1",
+   "title": "Cyclic Cranked System Method and Related Devices"
+  },
+  {
+   "pn": "US20130144464A1",
+   "title": "Systems and methods for integrating a portable electronic device with a bicycle"
+  },
+  {
+   "pn": "US20160023081A1",
+   "title": "Method and accessories to enhance riding experience on vehicles with human propulsion"
+  },
+  {
+   "pn": "US20170003311A1",
+   "title": "Method for Detecting Bicycle Pedaling Frequencies"
+  },
+  {
+   "pn": "US20170097375A1",
+   "title": "Bicycle Pedaling Frequency Sensor"
+  },
+  {
+   "pn": "US20170115319A1",
+   "title": "Rotation rate detecting apparatus, rotation rate detecting method, and program"
+  },
+  {
+   "pn": "US20170295319A1",
+   "title": "Bicycle image capturing device and controller for bicycle image capturing device"
+  },
+  {
+   "pn": "US20170334522A1",
+   "title": "Network-enabled bicycles, bicycles interconnected into a mesh network, electronic devices for bicycles and related methods"
+  },
+  {
+   "pn": "US20170371335A1",
+   "title": "Method and device for safety driving"
+  }
+ ],
+ "cited_by": [],
+ "events": [
+  {
+   "date": "2017-09-18",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2017-09-18",
+   "type": "priority",
+   "title": "Priority to US15/707,501"
+  },
+  {
+   "date": "2018-03-22",
+   "type": "publication",
+   "title": "Publication of US20180079461A1"
+  },
+  {
+   "date": "2019-01-15",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2019-01-15",
+   "type": "priority",
+   "title": "Priority to US16/248,620"
+  },
+  {
+   "date": "2019-01-15",
+   "type": "publication",
+   "title": "Publication of US10179621B2"
+  },
+  {
+   "date": "2019-02-12",
+   "type": "reassignment",
+   "title": "Assigned to Stillman, Kurt"
+  },
+  {
+   "date": "2020-02-06",
+   "type": "reassignment",
+   "title": "Assigned to STATCAP LLC"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2037-09-18",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}

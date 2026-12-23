@@ -1,0 +1,776 @@
+{
+ "number": "US9217265",
+ "title": "Joint lock",
+ "inventors": [
+  "Thomas Muller",
+  "Martin Hommel"
+ ],
+ "assignee_original": [
+  "ABUS August Bremicker Soehne KG",
+  "Grouphomesafe Limited",
+  "Grouphomesafe Limited",
+  "Sinox Co., Ltd",
+  "Sinox Co., Ltd",
+  "ABUS August Bremicker Söhne KG",
+  "ABUS August Bremicker Söhne KG",
+  "Abus August Bremicker Sohne Kg",
+  "Knox Associates, Inc.",
+  "ABUS August Bremicker Söhne KG",
+  "Yiwu Ledong Network Technology Co., Ltd.",
+  "ABUS August Bremicker Söhne KG",
+  "Cheng-Yu Tsai",
+  "Altor Locks, Llc",
+  "ABUS August Bremicker Söhne KG",
+  "ABUS August Bremicker Söhne KG",
+  "Lobster Lock, Llc",
+  "ABUS August Bremicker Söhne Kommanditgesellschaft",
+  "Cheng-Yu Tsai",
+  "温州市金福锁业有限公司",
+  "Stanley N Lewis",
+  "Russell",
+  "J White",
+  "P Miller",
+  "Promo Pat Inc",
+  "Fort Lock Corp",
+  "Lewis E. Huddleston",
+  "Stephen Lee Thorne",
+  "Gerald William Fletcher",
+  "Kryptonite Corporation",
+  "Delmotte Roland",
+  "Joseph Szep",
+  "Unican Security Systems, Ltd.",
+  "Fort Lock Corporation",
+  "Neiman Sa",
+  "Kabushiki Kaisha Aiaishi",
+  "Video Cassette Lock (Uk) Limited",
+  "Aug. Winkhaus GmbH & Co KG, 4404 Telgte",
+  "Kuo Li Tsao",
+  "Omnilock Incorporated",
+  "Basta Lasefabrik A/S",
+  "ABUS August Bremicker Söhne KG, 5802 Wetter",
+  "Sherwood Phifer",
+  "I I C:Kk",
+  "Maureen Warner",
+  "Kabushiki Kaisha Aiaishi",
+  "Suzuki Motor Corp",
+  "Brio Corporation",
+  "Clover Co., Ltd.",
+  "Hwang; Meei-Lih",
+  "Kwakernaat Pieter",
+  "Kuo; Li-Tsao",
+  "Kabushiki Kaisha Aiaishi",
+  "Winner International Royalty Corporation",
+  "I I C:Kk",
+  "I I C:Kk",
+  "I I C:Kk",
+  "Daniel Laliberte",
+  "Winner International Royalty Corporation",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Chang; Charlie",
+  "I.P. Innovative Products S.R.L.",
+  "Chang; Kuo-Chou",
+  "Robert Hughes",
+  "Howard Berger Co., Inc.",
+  "Fu-Ben Kan",
+  "Master Lock Company",
+  "Jay S Derman",
+  "Cheng-Tao Tsai",
+  "Jan Einicke",
+  "Bremicker Soehne Kg A",
+  "St. Amand Rino",
+  "Waterson Chen",
+  "Jan Einicke",
+  "ABUS August Bremicker Söhne KG",
+  "Bremicker Soehne Kg A",
+  "Vito Robert A.",
+  "Robert A. Vito",
+  "Weinraub Enterprises, Inc.",
+  "ABUS August Bremicker Söhne KG",
+  "Yarra Ridge Pty., Ltd.",
+  "Hui-Hua Hsieh",
+  "Chun-Te Yu",
+  "Lambert Kuo",
+  "Chris Childres",
+  "ABUS August Bremicker Söhne KG",
+  "Larry Twigger",
+  "Chun-Hsien Wu",
+  "ABUS August Bremicker Söhne KG",
+  "ABUS August Bremicker Söhne KG",
+  "Luma Industrias, S.A.",
+  "Stone George W",
+  "Dobert, Bernhard",
+  "Dobert, Bernhard",
+  "TAP Ltd., Jalan Bahasa",
+  "Frantz Donald R",
+  "Robert James Douglas Reeves",
+  "Su Wen-Chun",
+  "Wu, Chun-Hsien",
+  "Chun-Hsien Wu",
+  "Abus August Bremicker Soehne Kg",
+  "优护国际企业股份有限公司",
+  "TAP Ltd., Jalan Bahasa",
+  "Yaniv Shabtay",
+  "Rerlly Industry Co Ltd",
+  "Tap Ltd.",
+  "TAP Ltd., Jalan Bahasa",
+  "ABUS August Bremicker Söhne KG",
+  "Ingersoll-Rand Company",
+  "Sinoxlock (Kunshan) Co., Ltd.",
+  "Tap Ltd.",
+  "Sinox Co., Ltd.",
+  "Master Lock Company Llc",
+  "Hans-Peter Moers",
+  "Crops Co., Ltd.",
+  "Chun Te Yu",
+  "Master Lock Company Llc",
+  "John Loughlin",
+  "Vulcan Sports Co., Ltd.",
+  "潘杰",
+  "上海市民办双翼学校",
+  "Stanley N Lewis",
+  "Russell",
+  "J White",
+  "Lewis E. Huddleston",
+  "P Miller",
+  "Stephen Lee Thorne",
+  "Promo Pat Inc",
+  "Kryptonite Corporation",
+  "Fort Lock Corp",
+  "Gerald William Fletcher",
+  "Delmotte Roland",
+  "Joseph Szep",
+  "Fort Lock Corporation",
+  "Unican Security Systems, Ltd.",
+  "Neiman Sa",
+  "Video Cassette Lock (Uk) Limited",
+  "Kabushiki Kaisha Aiaishi",
+  "Aug. Winkhaus GmbH & Co KG, 4404 Telgte",
+  "Aug. Winkhaus GmbH & Co. KB",
+  "Basta Lasefabrik A/S",
+  "Kuo Li Tsao",
+  "Omnilock Incorporated",
+  "Sherwood Phifer",
+  "Maureen Warner",
+  "Kwakernaat Pieter",
+  "Rene Leichel",
+  "Brio Corporation",
+  "Clover Co., Ltd.",
+  "ABUS August Bremicker Söhne KG, 5802 Wetter",
+  "I I C:Kk",
+  "Kabushiki Kaisha Aiaishi",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Suzuki Motor Corp",
+  "Hwang; Meei-Lih",
+  "Winner International Royalty Corporation",
+  "Kuo; Li-Tsao",
+  "Kabushiki Kaisha Aiaishi",
+  "I I C:Kk",
+  "I I C:Kk",
+  "I I C:Kk",
+  "Daniel Laliberte",
+  "Chang; Charlie",
+  "I.P. Innovative Products S.R.L.",
+  "Winner International Royalty Corporation",
+  "Robert Hughes",
+  "Chang; Kuo-Chou",
+  "Fu-Ben Kan",
+  "Howard Berger Co., Inc.",
+  "Master Lock Company",
+  "Waterson Chen",
+  "Yarra Ridge Pty., Ltd.",
+  "Jay S Derman",
+  "Jan Einicke",
+  "Cheng-Tao Tsai",
+  "Bremicker Soehne Kg A",
+  "St. Amand Rino",
+  "Jan Einicke",
+  "Bremicker Soehne Kg A",
+  "ABUS August Bremicker Söhne KG",
+  "Vito Robert A.",
+  "Robert A. Vito",
+  "Weinraub Enterprises, Inc.",
+  "ABUS August Bremicker Söhne KG",
+  "Chris Childres",
+  "Chun-Te Yu",
+  "Hui-Hua Hsieh",
+  "Lambert Kuo",
+  "Yaniv Shabtay",
+  "ABUS August Bremicker Söhne KG",
+  "Larry Twigger",
+  "Chun-Hsien Wu",
+  "Robert James Douglas Reeves",
+  "Frantz Donald R",
+  "ABUS August Bremicker Söhne KG",
+  "ABUS August Bremicker Söhne KG",
+  "Luma Industrias, S.A.",
+  "Stone George W",
+  "Su Wen-Chun",
+  "Dobert, Bernhard",
+  "Dobert, Bernhard",
+  "Abus August Bremicker Soehne Kg",
+  "Abus August Bremicker Soehne Kg",
+  "TAP Ltd., Jalan Bahasa",
+  "Wu, Chun-Hsien",
+  "Chun-Hsien Wu",
+  "TAP Ltd., Jalan Bahasa",
+  "Ingersoll-Rand Company",
+  "Master Lock Company Llc",
+  "优护国际企业股份有限公司",
+  "Rerlly Industry Co Ltd",
+  "Abus August Bremicker Sohne Kg",
+  "ABUS August Bremicker Söhne KG",
+  "ABUS August Bremicker Söhne KG.",
+  "Abus August Bremicker Sohne Kg",
+  "Tap Ltd.",
+  "John Loughlin",
+  "Tap Ltd.",
+  "TAP Ltd., Jalan Bahasa",
+  "Sinoxlock (Kunshan) Co., Ltd.",
+  "Sinoxlock (Kunshan) Co., Ltd.",
+  "Tap Ltd.",
+  "Sinox Co., Ltd.",
+  "Sinox Co., Ltd.",
+  "Hans-Peter Moers",
+  "Chun Te Yu",
+  "Master Lock Company Llc",
+  "Crops Co., Ltd.",
+  "Vulcan Sports Co., Ltd.",
+  "Grouphomesafe Limited",
+  "Grouphomesafe Limited",
+  "Grouphomesafe Limited",
+  "Grouphomesafe Limited",
+  "Sinox Co., Ltd",
+  "Sinox Co., Ltd",
+  "ABUS August Bremicker Söhne KG",
+  "Abus August Bremicker Sohne Kg",
+  "ABUS August Bremicker Söhne KG",
+  "ABUS August Bremicker Söhne KG",
+  "Knox Associates, Inc.",
+  "Knox Associates, Inc.",
+  "ABUS August Bremicker Söhne KG",
+  "ABUS August Bremicker Söhne KG",
+  "Yiwu Ledong Network Technology Co., Ltd.",
+  "ABUS August Bremicker Söhne KG",
+  "ABUS August Bremicker Söhne KG",
+  "Cheng-Yu Tsai"
+ ],
+ "assignee_current": [
+  "ABUS August Bremicker Soehne KG"
+ ],
+ "application": "US14/292,011",
+ "priority_date": "2013-06-05",
+ "filing_date": "2014-05-30",
+ "publication_date": "2015-12-22",
+ "grant_date": "2015-12-22",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2034-05-30",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A joint lock comprises a lock body and a joint bar hoop, wherein the lock body accommodates a lock cylinder and a latch which is selectably movable by the lock cylinder from a locked position into a release position and wherein the joint bar hoop comprises a plurality of joint bars pivotally linked to one another, wherein a first end of the joint bar hoop has an elongate closing bar which can be introduced into an introduction opening of the lock body and which can be locked in the lock body by means of the latch. The joint lock is characterized in that the lock body furthermore accommodates a preloading device which preloads the latch into the locking position, with the latch being temporarily movable against the preloading from the locking position into the release position by introduction of the locking bar into the lock body, with the preloading device being adapted to move the latch back into the locking position again when the locking bar is completely introduced into the lock body.",
+ "family": [
+  "CN104234543A",
+  "CN104234543B",
+  "DE102013210475A1",
+  "DK2811089T3",
+  "DK3054068T3",
+  "EP2811089A2",
+  "EP2811089A3",
+  "EP2811089A8",
+  "EP2811089B1",
+  "EP3054068A1",
+  "EP3054068B1",
+  "ES2717719T3",
+  "ES2773924T3",
+  "US20140360233A1",
+  "US9217265B2"
+ ],
+ "cites": [
+  {
+   "pn": "US2848886A",
+   "title": "Door latch assembly"
+  },
+  {
+   "pn": "US3068682A",
+   "title": "Padlock with dual blockers"
+  },
+  {
+   "pn": "US3747376A",
+   "title": "Bar lock linkage"
+  },
+  {
+   "pn": "US3754418A",
+   "title": "Lock apparatus"
+  },
+  {
+   "pn": "US3834746A",
+   "title": "Drawer and cabinet safety lock"
+  },
+  {
+   "pn": "US3855824A",
+   "title": "Key retaining lock"
+  },
+  {
+   "pn": "CA967775A",
+   "title": "Wheel lock for motorcycles and the like"
+  },
+  {
+   "pn": "US3908414A",
+   "title": "Bicycle locking harness"
+  },
+  {
+   "pn": "US3959995A",
+   "title": "Ski lock"
+  },
+  {
+   "pn": "CA1018788A",
+   "title": "Lock for bicycles and the like"
+  },
+  {
+   "pn": "FR2349012A1",
+   "title": "Bicycle wheel anti-theft attachment - has looped frame which fits round wheel rim and includes integral key or combination lock"
+  },
+  {
+   "pn": "CA1083843A",
+   "title": "Universal lock bar"
+  },
+  {
+   "pn": "US4290279A",
+   "title": "Padlock with interchangeable cylinder"
+  },
+  {
+   "pn": "US4325238A",
+   "title": "Cable lock"
+  },
+  {
+   "pn": "FR2503077A1",
+   "title": "Two wheeled vehicle anti theft frame - has open pivoted parallelogram with pair of ends closed by barrel lock"
+  },
+  {
+   "pn": "US4760718A",
+   "title": "Wheel lock for vehicles"
+  },
+  {
+   "pn": "US4763784A",
+   "title": "Devices for preventing unauthorized use of video-cassettes"
+  },
+  {
+   "pn": "DE8816431U1",
+   "title": "Long shackle lock"
+  },
+  {
+   "pn": "US4888967A",
+   "title": "Bicycle lock"
+  },
+  {
+   "pn": "US5027628A",
+   "title": "Lockable quick-release mechanism"
+  },
+  {
+   "pn": "US5197310A",
+   "title": "Lock for locking a spoked wheel of a bicycle"
+  },
+  {
+   "pn": "DE9307702U1",
+   "title": "Safety device"
+  },
+  {
+   "pn": "US5265451A",
+   "title": "Motorcycle lock"
+  },
+  {
+   "pn": "JPH0626258A",
+   "title": "Motorcycle anti-theft device"
+  },
+  {
+   "pn": "US5325689A",
+   "title": "Antitheft device for use on bicycles"
+  },
+  {
+   "pn": "EP0638473A1",
+   "title": "Locking device"
+  },
+  {
+   "pn": "JPH0769258A",
+   "title": "Motorcycle anti-theft device"
+  },
+  {
+   "pn": "US5408212A",
+   "title": "Multi-mode combination alarm and locking apparatus for bicycles, motorcycles and the like"
+  },
+  {
+   "pn": "US5406811A",
+   "title": "Locking apparatus for vehicles"
+  },
+  {
+   "pn": "US5447043A",
+   "title": "Lock assembly with flexible shackle"
+  },
+  {
+   "pn": "EP0675995A1",
+   "title": "LOCK."
+  },
+  {
+   "pn": "US5475993A",
+   "title": "Linkage lock device"
+  },
+  {
+   "pn": "EP0689987A1",
+   "title": "Locking device"
+  },
+  {
+   "pn": "US5488844A",
+   "title": "Security device"
+  },
+  {
+   "pn": "JPH08105261A",
+   "title": "Motorcycle anti-theft device"
+  },
+  {
+   "pn": "JPH08128245A",
+   "title": "Anti-theft device for motorcycles"
+  },
+  {
+   "pn": "JPH08142951A",
+   "title": "Anti-theft device"
+  },
+  {
+   "pn": "CA2164654A1",
+   "title": "Motorcycle lock"
+  },
+  {
+   "pn": "US5709113A",
+   "title": "Self-storing security device"
+  },
+  {
+   "pn": "US5732577A",
+   "title": "Vehicle wheel lock"
+  },
+  {
+   "pn": "US5823021A",
+   "title": "Structure of padlock"
+  },
+  {
+   "pn": "US5913906A",
+   "title": "Folding anti-theft device"
+  },
+  {
+   "pn": "US5964107A",
+   "title": "Lock"
+  },
+  {
+   "pn": "CA2249278A1",
+   "title": "Cycle lock"
+  },
+  {
+   "pn": "US6176110B1",
+   "title": "Vehicle steering wheel locking device"
+  },
+  {
+   "pn": "US6192720B1",
+   "title": "Locking structure"
+  },
+  {
+   "pn": "US6389857B1",
+   "title": "Push-button steering wheel lock"
+  },
+  {
+   "pn": "US6427499B1",
+   "title": "Portable equipment security device"
+  },
+  {
+   "pn": "US20020139153A1",
+   "title": "Lock with a support helping to extend locking range"
+  },
+  {
+   "pn": "DE10104850C1",
+   "title": "Anti-theft device for a bicycle comprises several adjoining securing elements made of high-tensile material, a locking cylinder, and a locking bolt joined to form a closed loop"
+  },
+  {
+   "pn": "DE10117927A1",
+   "title": "Chains, cable or articulated lock"
+  },
+  {
+   "pn": "US20030074933A1",
+   "title": "Bicycle lock in the saddle post"
+  },
+  {
+   "pn": "US6574999B2",
+   "title": "Padlock with a U-shaped lock casing"
+  },
+  {
+   "pn": "DE10162284A1",
+   "title": "Anti-theft device for a bicycle comprises several adjoining securing elements made of high-tensile material, a locking cylinder, and a locking bolt joined to form a closed loop"
+  },
+  {
+   "pn": "EP1353029A1",
+   "title": "Lock"
+  },
+  {
+   "pn": "DE10215532A1",
+   "title": "Stirrup lock, for a bicycle/motor cycle, has a lock body, at one end, with a holder to take and grip an inserted plug at the other end"
+  },
+  {
+   "pn": "US20040040347A1",
+   "title": "Tamper resistant lock"
+  },
+  {
+   "pn": "US6718802B2",
+   "title": "Tamper resistant lock"
+  },
+  {
+   "pn": "US6725692B2",
+   "title": "Firearm lock assembly"
+  },
+  {
+   "pn": "DE10249222A1",
+   "title": "Articulated bar bracket and padlock"
+  },
+  {
+   "pn": "US6813913B2",
+   "title": "Padlocks"
+  },
+  {
+   "pn": "US6820448B1",
+   "title": "Bike and motorcycle padlock"
+  },
+  {
+   "pn": "US20050155395A1",
+   "title": "Hanging lock structure"
+  },
+  {
+   "pn": "US6923027B1",
+   "title": "Cable lock assembly to ensure stable linear movement of the latch bolt"
+  },
+  {
+   "pn": "US6990839B1",
+   "title": "Adjustable landing gear locking device"
+  },
+  {
+   "pn": "DE102004052463A1",
+   "title": "Two wheeler lock e.g. frame lock, has body with two turning bolts, which engage at locking bolt in different directions in locking position, and drive dog driving turning bolts opposite to one another for releasing locking bolt"
+  },
+  {
+   "pn": "CA2489031A1",
+   "title": "Locking mechanism for motorcycle"
+  },
+  {
+   "pn": "CA2534763A1",
+   "title": "Tire lock"
+  },
+  {
+   "pn": "DE202005013390U1",
+   "title": "Holder for a bicycle accessory, e.g. storage pocket, drinking bottle or lock comprises a pressing surface for placing on a tubular section of the bicycle and having lamellae which are slanted in relation to the pressing surface"
+  },
+  {
+   "pn": "DE102005040066A1",
+   "title": "Lock for bicycle has multiple rods connected to lock housing with lateral receiver to engage end of one rod"
+  },
+  {
+   "pn": "US20070101779A1",
+   "title": "Padlock device for the shaft of two-wheeled vehicles"
+  },
+  {
+   "pn": "US20070144223A1",
+   "title": "Public and private use lockable bicycle rack hanger for frame and tires"
+  },
+  {
+   "pn": "DE202007008047U1",
+   "title": "Flexible bicycle lock, has multiple modified one sided chain links, which exists loops in both ends that is joined by adding process and two ends possesses normal chain links"
+  },
+  {
+   "pn": "DE202007009865U1",
+   "title": "Flexible bike lock with maximum safety and minimal weight"
+  },
+  {
+   "pn": "DE202007011170U1",
+   "title": "holder"
+  },
+  {
+   "pn": "US20080196454A1",
+   "title": "Universal lock Assembly"
+  },
+  {
+   "pn": "US7418844B2",
+   "title": "Lock with integral pump"
+  },
+  {
+   "pn": "US7437898B2",
+   "title": "Lock device"
+  },
+  {
+   "pn": "DE202008010482U1",
+   "title": "Cylinder lock with a multi-joint unit"
+  },
+  {
+   "pn": "US7481084B1",
+   "title": "Foldable lock structure"
+  },
+  {
+   "pn": "US20090025437A1",
+   "title": "Joint rod lock"
+  },
+  {
+   "pn": "CN201321764Y",
+   "title": "folding lock"
+  },
+  {
+   "pn": "DE102009025951A1",
+   "title": "Lock for theft protection of e.g. bicycle, has locking head mounted at preset retaining angle with respect to longitudinal direction of locking rod, where form-fit connection is formed in locking body, when head is locked with retainer"
+  },
+  {
+   "pn": "US20090320531A1",
+   "title": "Bicycle Lock"
+  },
+  {
+   "pn": "TW201018608A",
+   "title": "Lock (IV)"
+  },
+  {
+   "pn": "DE102009026058B3",
+   "title": "Foldable lock for bicycle, has end handle segment connected with lock body in torque-proof manner, and handle retaining part with segment retainer for another end handle segment supported in body in rotatable manner around longitudinal axis"
+  },
+  {
+   "pn": "DE202010005487U1",
+   "title": "Folding"
+  },
+  {
+   "pn": "DE102009030036A1",
+   "title": "folding lock"
+  },
+  {
+   "pn": "US20110265526A1",
+   "title": "Portable lock with modular cable"
+  },
+  {
+   "pn": "US20110308282A1",
+   "title": "Foldable lock"
+  },
+  {
+   "pn": "DE102010036636A1",
+   "title": "Folding lock has slider that is displaced between open position and closed position by operation of release pin"
+  },
+  {
+   "pn": "US20120151973A1",
+   "title": "Linkage Lock"
+  },
+  {
+   "pn": "US8302435B2",
+   "title": "Pin locking device"
+  },
+  {
+   "pn": "DE102011102723A1",
+   "title": "Folding lock i.e. bicycle lock, for connecting frame of bicycle with street light, has outer and inner outer area segments formed as common shaft that enables insertion of closing pin into closing body during operation of lock"
+  },
+  {
+   "pn": "US8505342B1",
+   "title": "Bicycle lock structure with dual latch"
+  },
+  {
+   "pn": "US20140047872A1",
+   "title": "Dual-Key Lock"
+  },
+  {
+   "pn": "US20140060126A1",
+   "title": "Locking arrangements"
+  },
+  {
+   "pn": "US8776560B2",
+   "title": "Bike link for securing a bike"
+  },
+  {
+   "pn": "US8881559B1",
+   "title": "Foldable lock"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "USD762440S1",
+   "title": "Lock"
+  },
+  {
+   "pn": "USD762441S1",
+   "title": "Lock"
+  },
+  {
+   "pn": "US9752354B2",
+   "title": "Chain lock"
+  },
+  {
+   "pn": "US10017965B2",
+   "title": "Chain lock"
+  },
+  {
+   "pn": "USD825313S1",
+   "title": "Bicycle lock"
+  },
+  {
+   "pn": "US20180354573A1",
+   "title": "Holder for a two-wheeler lock"
+  },
+  {
+   "pn": "USD835967S1",
+   "title": "Folding lock"
+  },
+  {
+   "pn": "US10801233B2",
+   "title": "Fluid guard and absorber for locking devices"
+  },
+  {
+   "pn": "US20200370334A1",
+   "title": "Joint lock"
+  },
+  {
+   "pn": "USD976081S1",
+   "title": "Lock"
+  },
+  {
+   "pn": "US20240337138A1",
+   "title": "Lock"
+  },
+  {
+   "pn": "EP4647569A1",
+   "title": "Folding lock"
+  }
+ ],
+ "events": [
+  {
+   "date": "2014-05-30",
+   "type": "filed",
+   "title": "Application filed by ABUS August Bremicker Soehne KG"
+  },
+  {
+   "date": "2014-07-18",
+   "type": "reassignment",
+   "title": "Assigned to ABUS AUGUST BREMICKER SOHNE KG"
+  },
+  {
+   "date": "2014-12-11",
+   "type": "publication",
+   "title": "Publication of US20140360233A1"
+  },
+  {
+   "date": "2015-12-22",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2015-12-22",
+   "type": "publication",
+   "title": "Publication of US9217265B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2034-05-30",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}

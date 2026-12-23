@@ -1,0 +1,281 @@
+{
+ "number": "US10532785",
+ "title": "Wheel telemetry monitoring system",
+ "inventors": [
+  "Kurt Stillman",
+  "Chris Harriman"
+ ],
+ "assignee_original": [
+  "Ttb Innovations LLC",
+  "Rehab2Fit Technologies, Inc.",
+  "Rehab2Fit Technologies, Inc.",
+  "Rehab2Fit Technologies, Inc.",
+  "Rehab2Fit Technologies, Inc.",
+  "Rehab2Fit Technologies, Inc.",
+  "Rehab2Fit Technologies, Inc.",
+  "Rehab2Fit Technologies, Inc.",
+  "Rehab2Fit Technologies Inc.",
+  "Rehab2Fit Technologies, Inc.",
+  "Rom Technologies, Inc.",
+  "Rom Technologies, Inc.",
+  "Rom Technologies, Inc.",
+  "上海电机学院",
+  "Nxp Usa, Inc.",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Campagnolo Srl",
+  "Apple Inc.",
+  "David John Longman",
+  "Hany Ramez Nassef",
+  "Salutica Allied Solutions SDN.BHD.",
+  "Liviu Popa-Simil",
+  "Sheng-Chia Optical Co., Ltd.",
+  "Ford Global Technologies, Llc",
+  "Shenzhen Qianhai Livall Iot Technology Co., Ltd.",
+  "Sony Corporation",
+  "Shimano Inc.",
+  "Salutica Allied Solutions Sdn. Bhd.",
+  "Vanhawks Inc.",
+  "Aurora Flight Sciences Corporation",
+  "Angela L. Ridgel",
+  "Wen-Sung Lee",
+  "Wen-Sung Lee",
+  "Salutica Allied Solutions Sdn. Bhd.",
+  "北京小米移动软件有限公司",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Campagnolo Srl",
+  "Apple Inc.",
+  "Apple Inc.",
+  "David John Longman",
+  "Salutica Allied Solutions SDN.BHD.",
+  "Hany Ramez Nassef",
+  "Aurora Flight Sciences Corporation",
+  "Sony Corporation",
+  "Salutica Allied Solutions Sdn. Bhd.",
+  "Shenzhen Qianhai Livall Iot Technology Co., Ltd.",
+  "Liviu Popa-Simil",
+  "Salutica Allied Solutions Sdn. Bhd.",
+  "Vanhawks Inc.",
+  "Angela L. Ridgel",
+  "Sheng-Chia Optical Co., Ltd.",
+  "Ford Global Technologies, Llc",
+  "Shimano Inc.",
+  "Wen-Sung Lee",
+  "Wen-Sung Lee",
+  "Rehab2Fit Technologies, Inc.",
+  "Rehab2Fit Technologies, Inc.",
+  "Rehab2Fit Technologies, Inc.",
+  "Rehab2Fit Technologies, Inc.",
+  "Rehab2Fit Technologies, Inc.",
+  "Rehab2Fit Technologies Inc.",
+  "Rehab2Fit Technologies, Inc.",
+  "Rom Technologies, Inc.",
+  "Rehab2Fit Technologies, Inc.",
+  "Rehab2Fit Technologies, Inc.",
+  "Rehab2Fit Technologies, Inc.",
+  "Rom Technologies, Inc.",
+  "Rom Technologies, Inc."
+ ],
+ "assignee_current": [
+  "Statcap LLC"
+ ],
+ "application": "US16/248,620",
+ "priority_date": "2016-09-16",
+ "filing_date": "2019-01-15",
+ "publication_date": "2020-01-14",
+ "grant_date": "2020-01-14",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2037-09-18",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A wheel telemetry system providing a set of riding information to a rider includes a wheel-mounted portion and a control unit in wireless communication. The wheel-mounted portion is attached to one or both bicycle wheels and includes an accelerometer, pressure sensor, and/or temperature sensor and a programmable microcontroller. The accelerometer monitors movement of the wheel(s) in one or more of the x-, y-, and z-planes. Accelerometer data, (and optionally tire pressure data and/or temperature data), is transmitted to the control unit for monitoring and/or data logging. Movement of a previously motionless bicycle may also be used to trigger an alarm when the control unit is not detected within a predetermined distance from the bicycle.",
+ "family": [
+  "US10179621B2",
+  "US10532785B2",
+  "US20180079461A1",
+  "US20190144060A1"
+ ],
+ "cites": [
+  {
+   "pn": "US6157890A",
+   "title": "Motorcycle navigation system"
+  },
+  {
+   "pn": "US6490507B1",
+   "title": "Computer for bicycles and method for obtaining riding information"
+  },
+  {
+   "pn": "US20100198453A1",
+   "title": "Systems and Methods for Integrating a Portable Electronic Device with a Bicycle"
+  },
+  {
+   "pn": "US20120330572A1",
+   "title": "Cyclic Cranked System Method and Related Devices"
+  },
+  {
+   "pn": "US20140195103A1",
+   "title": "Energy harvesting power output measurement apparatus and methods for cycling"
+  },
+  {
+   "pn": "US20150222740A1",
+   "title": "Wireless alerting system for personal area asset supervision"
+  },
+  {
+   "pn": "US20160023081A1",
+   "title": "Method and accessories to enhance riding experience on vehicles with human propulsion"
+  },
+  {
+   "pn": "US20170003311A1",
+   "title": "Method for Detecting Bicycle Pedaling Frequencies"
+  },
+  {
+   "pn": "US20170021827A1",
+   "title": "Bicycle stability control methods and systems"
+  },
+  {
+   "pn": "US20170097375A1",
+   "title": "Bicycle Pedaling Frequency Sensor"
+  },
+  {
+   "pn": "US20170115319A1",
+   "title": "Rotation rate detecting apparatus, rotation rate detecting method, and program"
+  },
+  {
+   "pn": "US20170295319A1",
+   "title": "Bicycle image capturing device and controller for bicycle image capturing device"
+  },
+  {
+   "pn": "US9796219B2",
+   "title": "Wireless tire monitoring system"
+  },
+  {
+   "pn": "US20170334522A1",
+   "title": "Network-enabled bicycles, bicycles interconnected into a mesh network, electronic devices for bicycles and related methods"
+  },
+  {
+   "pn": "US20170371355A1",
+   "title": "Autonomous Cargo Delivery System"
+  },
+  {
+   "pn": "US20180036593A1",
+   "title": "Bike System For Use In Rehabilitation Of A Patient"
+  },
+  {
+   "pn": "US20180154980A1",
+   "title": "Control device for an electric bicycle"
+  },
+  {
+   "pn": "US10040509B1",
+   "title": "Control system for electric bicycles"
+  },
+  {
+   "pn": "US10105998B2",
+   "title": "Wireless tire monitoring device"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20230001268A1",
+   "title": "Method and system for using artificial intelligence to independently adjust resistance of pedals based on leg strength"
+  },
+  {
+   "pn": "US11801423B2",
+   "title": "Method and system for using artificial intelligence to interact with a user of an exercise device during an exercise session"
+  },
+  {
+   "pn": "US11801419B2",
+   "title": "System, method and apparatus for rehabilitation and exercise with multi-configurable accessories"
+  },
+  {
+   "pn": "US11833393B2",
+   "title": "System and method for using an exercise machine to improve completion of an exercise"
+  },
+  {
+   "pn": "US11896540B2",
+   "title": "Method and system for implementing an exercise protocol for osteogenesis and/or muscular hypertrophy"
+  },
+  {
+   "pn": "US11904207B2",
+   "title": "Method and system for using artificial intelligence to present a user interface representing a user's progress in various domains"
+  },
+  {
+   "pn": "US11957956B2",
+   "title": "System, method and apparatus for rehabilitation and exercise"
+  },
+  {
+   "pn": "US11957960B2",
+   "title": "Method and system for using artificial intelligence to adjust pedal resistance"
+  },
+  {
+   "pn": "US12102878B2",
+   "title": "Method and system for using artificial intelligence to determine a user's progress during interval training"
+  },
+  {
+   "pn": "US12592308B2",
+   "title": "System and method for an artificial intelligence engine that uses a multi-disciplinary data source to determine comorbidity information pertaining to users and to generate exercise plans for desired user goals"
+  },
+  {
+   "pn": "US12661554B2",
+   "title": "Method and system for using artificial intelligence to onboard a user for an exercise plan"
+  },
+  {
+   "pn": "US12779285B2",
+   "title": "Systems and methods for using artificial intelligence to dynamically create an exercise program based on a user energy score"
+  }
+ ],
+ "events": [
+  {
+   "date": "2019-01-15",
+   "type": "filed",
+   "title": "Application filed by Ttb Innovations LLC"
+  },
+  {
+   "date": "2019-01-15",
+   "type": "priority",
+   "title": "Priority to US16/248,620"
+  },
+  {
+   "date": "2019-04-10",
+   "type": "reassignment",
+   "title": "Assigned to TTB INNOVATIONS, LLC"
+  },
+  {
+   "date": "2019-05-16",
+   "type": "publication",
+   "title": "Publication of US20190144060A1"
+  },
+  {
+   "date": "2020-01-14",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2020-01-14",
+   "type": "publication",
+   "title": "Publication of US10532785B2"
+  },
+  {
+   "date": "2020-02-06",
+   "type": "reassignment",
+   "title": "Assigned to STATCAP LLC"
+  },
+  {
+   "date": "2020-02-06",
+   "type": "reassignment",
+   "title": "Assigned to STILLMAN, KURT ROBERT"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  },
+  {
+   "date": "2037-09-18",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}

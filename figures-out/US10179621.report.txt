@@ -1,0 +1,214 @@
+patent: US10179621
+source: https://patentimages.storage.googleapis.com/11/fd/7f/efa0d91080afc4/US10179621.pdf
+pages: 10
+per-page extracted text length: {1: 3301, 2: 318, 3: 869, 4: 624, 5: 6932, 6: 7586, 7: 7873, 8: 7452, 9: 7329, 10: 216}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+US010179621B2
+
+( 12 ) United States Patent
+
+( 10 ) Patent No.: US 10 , 179,621 B2
+
+(54 ) WHEEL TELEMETRY MONITORING
+
+USPC ................................................... 73 /862.
+See application file for complete search history.
+
+(45) Date of Patent:
+
+Stillman et al.
+SYSTEM
+
+(71 ) Applicants :Kurt Stillman , Oro Valley, AZ (US);
+
+References Cited
+
+(56 )
+
+Chris Harriman , Tucson, AZ (US )
+
+Jan. 15 , 2019
+
+U .S . PATENT DOCUMENTS
+
+( 72 ) Inventors: Kurt Stillman , Oro Valley, AZ (US );
+
+6 ,157,890 A * 12 /2000 Nakai
+
+Chris Harriman , Tucson , AZ (US )
+
+B62J 99/00
+
+340 /988
+116 /62 . 1
+
+( * ) Notice : Subject to any disclaimer, the term of this
+
+6 ,490 , 507 B1 * 12/ 2002 Campagnolo ............ B623 99/ 00
+
+U .S .C . 154 (b ) by 0 days.
+
+2012/0330572 A1* 12/2012 Longman ................. B62M 3 / 00
+702/ 44
+2013 /0144464 A1* 6 /2013 Dorogusker ....... A63B 24/0062
+
+patent is extended or adjusted under 35
+
+(21) Appl. No.: 15 /707,501
+
+701/ 1
+
+2016 /0023081 A1 * 1/2016 Popa - Simil ............ A63B 69/ 16
+700 /91
+2017 /0003311 A1* 1/2017 Lay . .................. GOLC 22 /002
+
+(22) Filed :
+
+Sep . 18, 2017
+
+(65)
+
+Prior Publication Data
+
+2017 / 0097375 A1 *
+
+Primary Examiner — Masoud H Noori
+
+Related U .S . Application Data
+
+ABSTRACT
+(57 )
+A wheel telemetry system providing a set of riding infor
+mation to a rider, while riding a bicycle , by measuring the
+acceleration of the wheel(s ) of the bicycle with respect to
+
+(60 ) Provisional application No . 62/ 396 ,027 , filed on Sep .
+16 , 2016 .
+
+B62H 5 / 00
+
+B62H 5 /20
+
+G06K 19 /07
+H04W 4 / 02
+
+............ G01P 15 /0802
+
+( Continued )
+
+US 2018 /0079461 A1 Mar. 22, 2018
+
+(51) Int. Cl.
+
+4 /2017 Liu
+
+( 2006 .01)
+( 2006 .01)
+(2006 .01)
+(2018 .01)
+
+one or more of the x -, y -, or z -axes is disclosed . The system
+features a wheel-mounted portion and a control unit in
+wireless communication . The wheel -mounted portion is
+
+attached to one or both bicycle wheels and comprises an
+
+B62 ) 99 /00
+
+( 2009.01)
+(52 ) U .S . CI.
+CPC ........... B62H 5 / 20 ( 2013.01) ; G06K 19 / 0717
+(2013.01 ); H04W 47027 (2013 .01); B62)
+
+accelerometer, pressure sensor, and /or temperature sensor as
+well as a programmable microcontroller. The accelerometer
+
+monitors the movement of the wheel(s ) in one or more of the
+
+X -, y -, and z - planes . Accelerometer data , ( and optionally the
+
+2099/ 002 (2013 .01); B62J 2099/004 (2013.01);
+
+tire pressure data and /or the temperature data ), is transmitted
+to the control unit for monitoring and /or data logging.
+
+B62 ) 2099/ 0013 ( 2013.01) ; B62K 2207 / 00
+
+(2013 .01 ); B62K 2208 /00 (2013.01)
+(58 ) Field of Classification Search
+
+Movement of a previously motionless bicycle may also be
+used to trigger an alarm when the control unit is not detected
+
+CPC ..... B62H 5 /20 ; G06K 19 /0717 ; H04W 4 /027 ;
+
+within a predetermined distance from the bicycle .
+
+B62J 2099 / 0013 ; B62J 2099 /004 ; B62K
+
+19 Claims, 2 Drawing Sheets
+
+2207 /00 ; B62K 2208 /00
+.
+
+.
+
+. .
+
+..
+
+Wireless Electronic Device
+
+?
+
+.
+
+.
+
+Pressure Sensor
+
+1stMicrocontroller
+
+Temp Sensor
+112
+
+2 .4GHz Radio
+Modem
+
+111
+
+115
+
+Accelerometer
+Processor
+114
+
+2.4GHz Transceiver
+Antenna 117
+
+Memory
+118
+113
+
+RF Transmission
+ControlUnit
+
+Memory
+
+2 .4GHz Transceiver Antenna121
+
+125
+
+2nd Microcontroller
+
+122
+
+Display
+
+Interface
+
+123
+120
+
+
