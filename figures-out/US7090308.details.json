@@ -1,0 +1,481 @@
+{
+ "number": "US7090308",
+ "title": "Axle assembly for mounting a wheel to a vehicle",
+ "inventors": [
+  "Russell Rose",
+  "Edward Herrington",
+  "John Reid",
+  "James Osborne"
+ ],
+ "assignee_original": [
+  "SRAM LLC",
+  "D Aluisio Chris",
+  "Answer Products, Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Chin-Chao Chang",
+  "Sakae Engineering Inc.",
+  "Fox Factory, Inc.",
+  "Sylvestor Yen",
+  "Jones Christopher S",
+  "Specialized Bicycle Components, Inc.",
+  "Chin-Chao Chang",
+  "Chin-Chao Chang",
+  "Dylan Howes",
+  "Chin-Chao Chang",
+  "Eko Sport, Inc.",
+  "Shimano Inc.",
+  "National Taipei University Of Technology",
+  "Goodrich Corporation",
+  "Ulrich Fahl",
+  "Shun Xin Co., Ltd.",
+  "Porsche Ebike Performance Gmbh",
+  "Sram Corporation",
+  "Simon Charles Bartlett",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Grätz, Michael",
+  "Trek Bicycle Corporation",
+  "Gustav Magenwirth Gmbh & Co. Kg",
+  "Gustav Magenwirth Gmbh & Co. Kg",
+  "Raphael Schlanger",
+  "Rose Versand Gmbh",
+  "Viacyte, Inc.",
+  "Raphael Schlanger",
+  "Patrik Voegtli",
+  "A Pro Tech Co Ltd",
+  "Showa Corporation",
+  "Cycles Lapierre",
+  "Raphael Schlanger",
+  "Mavic Sas",
+  "Ulrich Fahl",
+  "株式会社シマノ",
+  "Ulrich Fahl",
+  "Campagnolo Srl",
+  "GM Global Technology Operations LLC",
+  "Tune Gmbh",
+  "Showa Corporation",
+  "Tune Gmbh",
+  "Janik Voth",
+  "Paul N Goodrich",
+  "Sylvester Bobo",
+  "Schwinn Bicycle Co",
+  "Shimano Industrial Co",
+  "Far Out Products Ltd.",
+  "Maeda Industries, Ltd.",
+  "Phillips Harley V",
+  "K.W. Hochschorner Gmbh",
+  "S.A.F.E.-Q.R. Corporation",
+  "Kayaba Ind Co Ltd",
+  "S.A.F.E.-Q.R. Corporation",
+  "S.A.F.E.-Q.R. Corporation",
+  "Stewart; Christopher R.",
+  "S.A.F.E.-Q.R. Corporation",
+  "Cal M. Phillips",
+  "John V. Stewart",
+  "Richard C. Everett",
+  "Marzocchi, S.P.A.",
+  "Michael L. Denby",
+  "Sigla Spa P",
+  "マエダ工業株式会社",
+  "Toge-Dübel A.Gerhard GmbH, 8500 Nürnberg",
+  "F E Qr Corp Sa",
+  "李绍朋",
+  "捷安特(中国)有限公司",
+  "Sram Corporation",
+  "Paul N Goodrich",
+  "Sylvester Bobo",
+  "Schwinn Bicycle Co",
+  "Shimano Industrial Co",
+  "Far Out Products Ltd.",
+  "Maeda Industries, Ltd.",
+  "K.W. Hochschorner Gmbh",
+  "Phillips Harley V",
+  "S.A.F.E.-Q.R. Corporation",
+  "Stewart; Christopher R.",
+  "Kayaba Ind Co Ltd",
+  "S.A.F.E.-Q.R. Corporation",
+  "S.A.F.E.-Q.R. Corporation",
+  "S.A.F.E.-Q.R. Corporation",
+  "John V. Stewart",
+  "Cal M. Phillips",
+  "Marzocchi, S.P.A.",
+  "Richard C. Everett",
+  "Michael L. Denby",
+  "D Aluisio Chris",
+  "Specialized Bicycle Components, Inc.",
+  "Answer Products, Inc.",
+  "Answer Products, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Andrew Laird",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Andrew Laird",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Chin-Chao Chang",
+  "Chin-Chao Chang",
+  "Sakae Engineering Inc.",
+  "Sakae Engineering Inc.",
+  "Sylvestor Yen",
+  "Sylvester Yen",
+  "Fox Factory, Inc.",
+  "Fox Factory, Incorporated",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Andrew Laird",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Jones Christopher S",
+  "Hayes Bicycle Group, Inc.",
+  "Hayes Bicycle Group Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Chin-Chao Chang",
+  "Chin-Chao Chang",
+  "Chin-Chao Chang",
+  "Chin-Chao Chang",
+  "Dylan Howes",
+  "Trek Bicycle Corporation",
+  "Chin-Chao Chang",
+  "Chin-Chao Chang",
+  "Shimano Inc.",
+  "Ulrich Fahl",
+  "National Taipei University Of Technology",
+  "National Taipei University Of Technology",
+  "Goodrich Corporation",
+  "Goodrich Corporation",
+  "Goodrich Corporation",
+  "Shun Xin Co., Ltd.",
+  "Shun Xin Co., Ltd.",
+  "Porsche Ebike Performance Gmbh",
+  "Porsche Ebike Performance Gmbh"
+ ],
+ "assignee_current": [
+  "SRAM LLC"
+ ],
+ "application": "US10/707,157",
+ "priority_date": "2003-11-24",
+ "filing_date": "2003-11-24",
+ "publication_date": "2006-08-15",
+ "grant_date": "2006-08-15",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2023-11-24",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "An axle assembly connecting a wheel assembly to a vehicle frame. The axle assembly includes a tubular body having first and seconds connectable to the vehicle frame and open-ended slots disposed proximate at least one of the first and second ends of the tubular body. An expansion element is engageable with the tubular body to radially deform the tubular body at a mounting point to the vehicle frame. This configuration provides a rigid connection between the axle assembly and the vehicle frame in both the linear and radial directions.",
+ "family": [
+  "CN102582755A",
+  "CN102582755B",
+  "CN1784336A",
+  "CN1784336B",
+  "DE602004016153D1",
+  "EP1633622A1",
+  "EP1633622B1",
+  "TW200523142A",
+  "TWI243762B",
+  "US20050110335A1",
+  "US7090308B2",
+  "WO2005051753A1"
+ ],
+ "cites": [
+  {
+   "pn": "US622766A",
+   "title": "harris"
+  },
+  {
+   "pn": "US711205A",
+   "title": "Adjustable bicycle saddle-post."
+  },
+  {
+   "pn": "US720658A",
+   "title": "Bicycle seat-post."
+  },
+  {
+   "pn": "US3807761A",
+   "title": "Safety mounting for quick-release hubs"
+  },
+  {
+   "pn": "US3873162A",
+   "title": "Hub mounting means for bicycle"
+  },
+  {
+   "pn": "US4028915A",
+   "title": "Lever arm lock for quick release hub assembly"
+  },
+  {
+   "pn": "US4789206A",
+   "title": "Quick-release type clamping assembly for bicycle hub"
+  },
+  {
+   "pn": "US5165762A",
+   "title": "Bicycle wheel quick-release apparatus"
+  },
+  {
+   "pn": "US5249879A",
+   "title": "Quick release for a bicycle"
+  },
+  {
+   "pn": "US5383716A",
+   "title": "Quick-release bicycle axle fastener"
+  },
+  {
+   "pn": "JPH08175453A",
+   "title": "Axle connection structure"
+  },
+  {
+   "pn": "US5567020A",
+   "title": "Quick-release bicycle axle fastener"
+  },
+  {
+   "pn": "US5653512A",
+   "title": "Quick-release bicycle axle fastener nut"
+  },
+  {
+   "pn": "US5673925A",
+   "title": "Quick release skewer system"
+  },
+  {
+   "pn": "US5961186A",
+   "title": "Quick-release bicycle axle fastener"
+  },
+  {
+   "pn": "US6241322B1",
+   "title": "Quick-release bicycle axle fastener nut"
+  },
+  {
+   "pn": "US6260931B1",
+   "title": "Safe quick-release bicycle axle fastener"
+  },
+  {
+   "pn": "US6276760B1",
+   "title": "Quick release hub for cycle wheel"
+  },
+  {
+   "pn": "US6454363B1",
+   "title": "Wheel hub assembly"
+  },
+  {
+   "pn": "US6742849B1",
+   "title": "Quick release assembly"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20070145814A1",
+   "title": "Bicycle wheel and release mechanism"
+  },
+  {
+   "pn": "US20080116658A1",
+   "title": "Axle with non-round tapered ends affixed into fork leg dropouts with openings that match the axle ends for a bicycle fork"
+  },
+  {
+   "pn": "US20080191545A1",
+   "title": "Axles, Such as for Bicycles"
+  },
+  {
+   "pn": "US20080211296A1",
+   "title": "Bicycle quick release structure"
+  },
+  {
+   "pn": "US20080284127A1",
+   "title": "Bicycle wheel securing structure"
+  },
+  {
+   "pn": "US20090121538A1",
+   "title": "Quick release device with biasing unit"
+  },
+  {
+   "pn": "US20090140571A1",
+   "title": "Axle assembly"
+  },
+  {
+   "pn": "EP2123549A2",
+   "title": "Methods and apparatus for releasably supporting a vehicle wheel assembly"
+  },
+  {
+   "pn": "US20100133021A1",
+   "title": "Collapsible axle for velocipede"
+  },
+  {
+   "pn": "US20110049968A1",
+   "title": "Apparatus for twist-to-lock retention of a wheel"
+  },
+  {
+   "pn": "US8075010B2",
+   "title": "Rear axle system for bicycle"
+  },
+  {
+   "pn": "US20120321373A1",
+   "title": "Quick-release device"
+  },
+  {
+   "pn": "US20120321370A1",
+   "title": "Quick-release device"
+  },
+  {
+   "pn": "US20130033096A1",
+   "title": "Bicycle Wheel Quick Release Assembly With Clockable Handle"
+  },
+  {
+   "pn": "US20130334871A1",
+   "title": "Quick-release device for use on a bicycle"
+  },
+  {
+   "pn": "US8820853B1",
+   "title": "Wheel axle assembly"
+  },
+  {
+   "pn": "DE102014113143A1",
+   "title": "Fahrradradbefestigungsvorrichtung"
+  },
+  {
+   "pn": "US20170066284A1",
+   "title": "Quick release apparatus for bicycle tire or tube"
+  },
+  {
+   "pn": "US20170096216A1",
+   "title": "Axle saddle"
+  },
+  {
+   "pn": "US10173747B2",
+   "title": "Quick release through axle with locking elements for bikes"
+  },
+  {
+   "pn": "US20220009585A1",
+   "title": "Bicycle quick release device"
+  },
+  {
+   "pn": "DE102022103627A1",
+   "title": "Driving device for an electric bicycle and electric bicycle"
+  }
+ ],
+ "events": [
+  {
+   "date": "2003-11-24",
+   "type": "filed",
+   "title": "Application filed by SRAM LLC"
+  },
+  {
+   "date": "2003-11-24",
+   "type": "priority",
+   "title": "Priority to US10/707,157"
+  },
+  {
+   "date": "2004-03-03",
+   "type": "reassignment",
+   "title": "Assigned to SRAM CORPORATION"
+  },
+  {
+   "date": "2004-11-16",
+   "type": "priority",
+   "title": "Priority to TW093135094A"
+  },
+  {
+   "date": "2004-11-24",
+   "type": "priority",
+   "title": "Priority to CN2004800118385A"
+  },
+  {
+   "date": "2004-11-24",
+   "type": "priority",
+   "title": "Priority to CN201210056562.9A"
+  },
+  {
+   "date": "2004-11-24",
+   "type": "priority",
+   "title": "Priority to DE602004016153T"
+  },
+  {
+   "date": "2004-11-24",
+   "type": "priority",
+   "title": "Priority to EP04812336A"
+  },
+  {
+   "date": "2004-11-24",
+   "type": "priority",
+   "title": "Priority to PCT/US2004/039796"
+  },
+  {
+   "date": "2005-05-26",
+   "type": "publication",
+   "title": "Publication of US20050110335A1"
+  },
+  {
+   "date": "2006-08-15",
+   "type": "publication",
+   "title": "Publication of US7090308B2"
+  },
+  {
+   "date": "2006-08-15",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2007-11-14",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK N.A., AS AGENT"
+  },
+  {
+   "date": "2008-10-01",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2008-10-01",
+   "type": "reassignment",
+   "title": "Assigned to SRAM CORPORATION"
+  },
+  {
+   "date": "2008-10-03",
+   "type": "reassignment",
+   "title": "Assigned to GENERAL ELECTRIC CAPITAL CORPORATION, AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2011-06-30",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2011-09-02",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A., AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2011-09-02",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A. AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2013-04-19",
+   "type": "reassignment",
+   "title": "Assigned to COMPOSITECH, INC., SRAM, LLC"
+  },
+  {
+   "date": "2023-11-24",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

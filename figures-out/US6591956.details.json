@@ -1,0 +1,237 @@
+{
+ "number": "US6591956",
+ "title": "Bicycle freewheel hub supported on a central drive cylinder",
+ "inventors": [
+  "John J. Neugent"
+ ],
+ "assignee_original": [
+  "Cane Creek Cycling Components Inc",
+  "Hidetoshi Toyoda",
+  "D Aluisio Christopher P",
+  "Joy Industrial Co., Ltd.",
+  "ChristiansonSystems, Inc.",
+  "Adriano Agostini",
+  "Elkins Stephen Michael",
+  "Veselin Mandaric",
+  "North Arrow Enterprises, Llc",
+  "Christianson Systems, Inc.",
+  "Frank W Schwinn",
+  "Fichtel & Sachs Ag",
+  "Stelber Ind Inc",
+  "Fichtel & Sachs Ag",
+  "Maeda Industries, Ltd.",
+  "Sansin Engineering, Inc.",
+  "Chen; Chun-Hsung",
+  "Rader, Iii; H. John",
+  "Fu; Chueh-Kuo",
+  "Mcconaghy; Robert F.",
+  "Lin; Tsun-Huo",
+  "Fichtel & Sachs Ag",
+  "Kirk; Friedrich",
+  "Kun Teng Industry Co., Ltd.",
+  "Kun Teng Industry Co., Ltd.",
+  "Frank W Schwinn",
+  "Fichtel & Sachs Ag",
+  "Fichtel & Sachs Ag",
+  "Stelber Ind Inc",
+  "Maeda Industries, Ltd.",
+  "Sansin Engineering, Inc.",
+  "Rader, Iii; H. John",
+  "Chen; Chun-Hsung",
+  "Mcconaghy; Robert F.",
+  "Fu; Chueh-Kuo",
+  "Lin; Tsun-Huo",
+  "Fichtel & Sachs Ag",
+  "Kirk; Friedrich",
+  "Kun Teng Industry Co., Ltd.",
+  "Kun Teng Industry Co., Ltd.",
+  "Hidetoshi Toyoda",
+  "Honda Motor Co., Ltd.",
+  "D Aluisio Christopher P",
+  "Specialized Bicycle Components, Inc.",
+  "Joy Industrial Co., Ltd.",
+  "Joy Industrial Co., Ltd.",
+  "Christianson Systems Inc",
+  "Christianson Systems, Inc.",
+  "Christianson Systems Inc",
+  "ChristiansonSystems, Inc.",
+  "Christianson Systems Inc",
+  "Christianson Systems, Inc.",
+  "Adriano Agostini",
+  "Veselin Mandaric",
+  "Elkins Stephen Michael",
+  "Stephen Michael ELKINS",
+  "Stephen Michael ELKINS",
+  "Christianson Systems, Inc.",
+  "Christianson Systems, Inc.",
+  "North Arrow Enterprises, Llc",
+  "North Arrow Enterprises, Llc"
+ ],
+ "assignee_current": [
+  "Cane Creek Cycling Components Inc"
+ ],
+ "application": "US10/134,938",
+ "priority_date": "2002-04-29",
+ "filing_date": "2002-04-29",
+ "publication_date": "2003-07-15",
+ "grant_date": "2003-07-15",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2022-04-29",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "An inner cylinder 5 supports and drives a hub shell 1 . A sprocket hub 10 is rigidly mounted on one end of the cylinder, and may be integral with it. A bearing 2 at each end of the axle supports the cylinder and sprocket hub for rotation about the axle 1 Outer bearings 16 between the cylinder and hub shell rotationally supported hub shell. A circular ratchet 8 in the interior of the hub shell, and corresponding pawls 6 on the exterior of the cylinder, drive the hub shell when torque is applied to th sprocket hub, and allow the shell to freewheel otherwise. A more central position of the pawl drive in the hub shell compare to prior designs reduces twist of the shell. Wide separation of the bearings supporting the sprocket hub and cylinder provide a highly stable sprocket hub. These features maximize transmission efficiency and reliability.",
+ "family": [
+  "CA2385286A1",
+  "US6591956B1"
+ ],
+ "cites": [
+  {
+   "pn": "US593688A",
+   "title": "Coasting-hub for cycles"
+  },
+  {
+   "pn": "US2394112A",
+   "title": "Freewheeling device"
+  },
+  {
+   "pn": "US3182529A",
+   "title": "Dual-speed hub"
+  },
+  {
+   "pn": "US3650363A",
+   "title": "Bicycle clutch and parts associated therewith"
+  },
+  {
+   "pn": "US3661034A",
+   "title": "Multiple-speed hub"
+  },
+  {
+   "pn": "US4913500A",
+   "title": "Bicycle hub"
+  },
+  {
+   "pn": "US5163740A",
+   "title": "Bicycle unit hub"
+  },
+  {
+   "pn": "US5458223A",
+   "title": "Bicycle hub unit"
+  },
+  {
+   "pn": "US5485905A",
+   "title": "Lightweight overrunning clutch assembly"
+  },
+  {
+   "pn": "US5513733A",
+   "title": "Bicycle hub unit with bearing-receivers for mounting a cylinder drive in a hub shell thereof"
+  },
+  {
+   "pn": "US5515957A",
+   "title": "Uni-directional transmission with positive engagement and disengagement features"
+  },
+  {
+   "pn": "US5518096A",
+   "title": "Rear hub transmission mechanism for bicycles"
+  },
+  {
+   "pn": "US5738197A",
+   "title": "Freewheel hub for bicycles"
+  },
+  {
+   "pn": "US6065580A",
+   "title": "Heavy duty freewheel hub for bicycles"
+  },
+  {
+   "pn": "US6260681B1",
+   "title": "Free-wheel hub transmission mechanism"
+  },
+  {
+   "pn": "US6401895B1",
+   "title": "Freewheeling hub device for a bicycle"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20040222693A1",
+   "title": "Wheel structure and wheel mounting method"
+  },
+  {
+   "pn": "US20090191996A1",
+   "title": "Cogset assembly for a bicycle"
+  },
+  {
+   "pn": "US20110220449A1",
+   "title": "Bicycle hub assembly with two bearings"
+  },
+  {
+   "pn": "US9102197B2",
+   "title": "Freewheel hub"
+  },
+  {
+   "pn": "ITUB20154243A1",
+   "title": "HUB ASSEMBLY FOR WHEEL SUPPORT"
+  },
+  {
+   "pn": "WO2021038196A1",
+   "title": "Wheel hub"
+  },
+  {
+   "pn": "US11208171B2",
+   "title": "Drive assembly for a bicycle"
+  },
+  {
+   "pn": "US20250020242A1",
+   "title": "Adjustable pipe support"
+  },
+  {
+   "pn": "WO2024229119A3",
+   "title": "Bicycle hub"
+  }
+ ],
+ "events": [
+  {
+   "date": "2002-04-29",
+   "type": "filed",
+   "title": "Application filed by Cane Creek Cycling Components Inc"
+  },
+  {
+   "date": "2002-04-29",
+   "type": "priority",
+   "title": "Priority to US10/134,938"
+  },
+  {
+   "date": "2002-05-07",
+   "type": "priority",
+   "title": "Priority to CA002385286A"
+  },
+  {
+   "date": "2003-05-14",
+   "type": "reassignment",
+   "title": "Assigned to CANE CREEK CYCLING COMPONENTS, INC."
+  },
+  {
+   "date": "2003-07-15",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2003-07-15",
+   "type": "publication",
+   "title": "Publication of US6591956B1"
+  },
+  {
+   "date": "2022-04-29",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}
