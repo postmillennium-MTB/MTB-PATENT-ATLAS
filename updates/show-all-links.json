@@ -1,8 +1,0 @@
-{
-  "readme": "Cards: an open card's facts strip now ends with small \"Show all\" links for its brand tags and its category (e.g. Show all: GT · Rear Suspension); a click opens that filtered list, Back returns to the card, and each link is shareable (#tab=brand&brand=GT). No card data changed.",
-  "whats_new": {
-    "go": "5797613",
-    "en": "Each card now has small \"Show all\" links to every card from the same brand or category",
-    "fr": "Chaque fiche a désormais de petits liens « Tout voir » vers toutes les fiches de la même marque ou catégorie"
-  }
-}
