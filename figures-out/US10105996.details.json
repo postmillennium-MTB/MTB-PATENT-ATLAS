@@ -1,0 +1,116 @@
+{
+ "number": "US10105996",
+ "title": "Inner tube protective device",
+ "inventors": [
+  "David Merritt",
+  "Jeffery HODSDON",
+  "Robert BREEDING"
+ ],
+ "assignee_original": [
+  "RJ Engineering Enterprises Inc",
+  "Jeffrey P Douglas",
+  "Dunlop Rubber Co",
+  "Ya'acov Amitai",
+  "Mannesmann Aktiengesellschaft",
+  "Hosking; Christopher J.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Rahier Christophe B",
+  "Jeffrey P. Douglas",
+  "Dunlop Rubber Co",
+  "Ya'acov Amitai",
+  "Mannesmann Aktiengesellschaft",
+  "Hosking; Christopher J.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Rahier Christophe B",
+  "Jeffrey P. Douglas"
+ ],
+ "assignee_current": [
+  "RJ Engineering Enterprises Inc"
+ ],
+ "application": "US14/029,362",
+ "priority_date": "2013-09-17",
+ "filing_date": "2013-09-17",
+ "publication_date": "2018-10-23",
+ "grant_date": "2018-10-23",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2033-12-16",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "Embodiments of the present invention provide a novel solution for preventing pinch flats and installation flats incurred by an inner tube as a result of the wheel striking an object. Embodiments are directed to an inner tube protector that fits within a tire and provides mechanical protection to the inner tube against tire strikes. Embodiments may include an inner region adapted to support an inner tube installed around a rim of a wheel. Additionally, embodiments may include an outer region adapted for insertion within and against the rim lip of the rim which provide protection to the inner tube responsive to the wheel striking an object. As such, embodiments may be positioned between the rim and inner tube in a manner that dulls an edge of the rim lip and, thereby, provides protection to the inner tube when compressed against the otherwise sharp edges of the rim lip.",
+ "family": [
+  "US10105996B2",
+  "US20150075690A1"
+ ],
+ "cites": [
+  {
+   "pn": "GB787784A",
+   "title": "Improvements in or relating to sealing means for tubeless pneumatic tyres"
+  },
+  {
+   "pn": "EP0603730A1",
+   "title": "Protecting means for tubes"
+  },
+  {
+   "pn": "US5632528A",
+   "title": "Vehicle wheel with tire"
+  },
+  {
+   "pn": "US5679184A",
+   "title": "Pneumatic mountain bicycle or motorcycle tire having an inner tube compression puncture prevention device"
+  },
+  {
+   "pn": "US6186206B1",
+   "title": "Tire tube with pinch protection"
+  },
+  {
+   "pn": "US20080149249A1",
+   "title": "Tire With Sidewall Reinforcement"
+  },
+  {
+   "pn": "EP2173572B1",
+   "title": "Pneumatic sealing ring having an inner tube and expandable liner for a tube-type tire"
+  }
+ ],
+ "cited_by": [],
+ "events": [
+  {
+   "date": "2013-09-17",
+   "type": "filed",
+   "title": "Application filed by RJ Engineering Enterprises Inc"
+  },
+  {
+   "date": "2013-09-17",
+   "type": "priority",
+   "title": "Priority to US14/029,362"
+  },
+  {
+   "date": "2015-03-19",
+   "type": "publication",
+   "title": "Publication of US20150075690A1"
+  },
+  {
+   "date": "2018-10-23",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2018-10-23",
+   "type": "publication",
+   "title": "Publication of US10105996B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  },
+  {
+   "date": "2033-12-16",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

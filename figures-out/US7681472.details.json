@@ -1,0 +1,220 @@
+{
+ "number": "US7681472",
+ "title": "Bicycle shifter",
+ "inventors": [
+  "Martin Weiss"
+ ],
+ "assignee_original": [
+  "SRAM LLC",
+  "James Shapiro",
+  "Paha Designs, Llc",
+  "Paha Designs, Llc",
+  "Campagnolo S.R.L.",
+  "Paha Designs, Llc",
+  "Gevenalle, Inc",
+  "广东洛梵狄智能科技有限公司",
+  "Sram Corporation",
+  "Chen; Fu H.",
+  "Sram De Gmbh",
+  "Sram Deutschland Gmbh",
+  "Chang; Wen-Pin",
+  "Ritchey Designs, Inc.",
+  "Sram Deutschland Gmbh",
+  "Wen-Pin Chang",
+  "Chan-Hua Feng",
+  "Sram De Gmbh",
+  "AD II Engineering Inc.",
+  "Lin, Yung Sung, Tantz, Taichung",
+  "Wesling Kevin F.",
+  "Po-Cheng Chen",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Int Standard Electric Corp",
+  "Sram Corp",
+  "Sram Deutschland Gmbh",
+  "Sram Corporation",
+  "Chen; Fu H.",
+  "Sram De Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Ritchey Designs, Inc.",
+  "Chang; Wen-Pin",
+  "AD II Engineering Inc.",
+  "Wen-Pin Chang",
+  "Chan-Hua Feng",
+  "Sram De Gmbh",
+  "Sram Deutschland Gmbh",
+  "Wesling Kevin F.",
+  "Sram Corporation",
+  "Lin, Yung Sung, Tantz, Taichung",
+  "Po-Cheng Chen",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "James Shapiro",
+  "Paha Designs, Llc",
+  "Paha Designs, Llc",
+  "Paha Designs, Llc",
+  "Gevenalle, Inc",
+  "Campagnolo S.R.L."
+ ],
+ "assignee_current": [
+  "SRAM Deutschland GmbH",
+  "SRAM LLC"
+ ],
+ "application": "US11/686,912",
+ "priority_date": "2006-03-15",
+ "filing_date": "2007-03-15",
+ "publication_date": "2010-03-23",
+ "grant_date": "2010-03-23",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2027-07-16",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A shifter for a bicycle transmission that includes a spring element that functions as a preloaded spring for cable-release operations and a detent pawl. The shifter also includes a housing having a detent contour, a cable spool for winding and unwinding a control cable thereon, and an actuator. The actuator includes a release element, a spring seat and a driver. The spring element includes a detent pawl, a base and a spool driver. The detent pawl is engageable with the detent contour to maintain the shifter in a current detent position. The base is supported by the spring seat and the spool driver is operatively engages and rotates the spool.",
+ "family": [
+  "CN101037133A",
+  "CN101037133B",
+  "DE102006011855A1",
+  "EP1834868A2",
+  "EP1834868A3",
+  "EP1834868B1",
+  "TW200744889A",
+  "TWI391291B",
+  "US20070214908A1",
+  "US7681472B2"
+ ],
+ "cites": [
+  {
+   "pn": "US5524501A",
+   "title": "Detent spring for rotatable grip actuating system"
+  },
+  {
+   "pn": "US5615580A",
+   "title": "Bicycle gear selector mechanism"
+  },
+  {
+   "pn": "DE19734682A1",
+   "title": "Rotary indexing selector switch e.g. for bicycle transmission selection"
+  },
+  {
+   "pn": "US5988008A",
+   "title": "Device for shifting bicycle gears"
+  },
+  {
+   "pn": "US6021688A",
+   "title": "Twist handlebar for controlling the derailleur of a bicyle"
+  },
+  {
+   "pn": "US6067875A",
+   "title": "Handlebar-mounted bicycle shifter system and method"
+  },
+  {
+   "pn": "US6145407A",
+   "title": "Click-stop gear shift for bicycles"
+  },
+  {
+   "pn": "US6209413B1",
+   "title": "Shifter for operating derailleur cable of a bicycle derailleur mechanism"
+  },
+  {
+   "pn": "US20020000136A1",
+   "title": "Grip gear-shifter for actuating derailleur of bicycle"
+  },
+  {
+   "pn": "DE10043612A1",
+   "title": "Switch for a bike"
+  },
+  {
+   "pn": "US6389920B1",
+   "title": "Mechanism for easy and precise control of gear shifting device of bicycle"
+  },
+  {
+   "pn": "DE20214523U1",
+   "title": "Handlebar shift device for operating a bicycle derailleur system"
+  },
+  {
+   "pn": "US20030221506A1",
+   "title": "Bicycle gear shifter having separate shift control members for cable pull and release"
+  },
+  {
+   "pn": "US20040069089A1",
+   "title": "Handle mounted bicycles derailleur controller"
+  },
+  {
+   "pn": "US20050126329A1",
+   "title": "Shifter for a bicycle transmission"
+  },
+  {
+   "pn": "DE102005014007A1",
+   "title": "Switching mechanism for actuating bicycle`s multi gear box, has catcher supporting in catch contour at cable reel/ switch housing, and acceleration spring fixed to reel/housing, where spring and catcher are designed as spiral spring"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "WO2012009683A1",
+   "title": "Remote bike brake"
+  },
+  {
+   "pn": "US9033833B2",
+   "title": "Gear transmission and derailleur system"
+  },
+  {
+   "pn": "US9327792B2",
+   "title": "Gear transmission and derailleur system"
+  },
+  {
+   "pn": "US10160515B2",
+   "title": "Device for actuating the front derailleur of a bicycle"
+  },
+  {
+   "pn": "US10207772B2",
+   "title": "Gear transmission and derailleur system"
+  },
+  {
+   "pn": "US10239581B2",
+   "title": "Bicycle brake and shift lever assembly"
+  }
+ ],
+ "events": [
+  {
+   "date": "2007-03-15",
+   "type": "filed",
+   "title": "Application filed by SRAM LLC"
+  },
+  {
+   "date": "2007-03-30",
+   "type": "reassignment",
+   "title": "Assigned to SRAM DEUTSCHLAND GMBH"
+  },
+  {
+   "date": "2007-09-20",
+   "type": "publication",
+   "title": "Publication of US20070214908A1"
+  },
+  {
+   "date": "2010-03-23",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2010-03-23",
+   "type": "publication",
+   "title": "Publication of US7681472B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  },
+  {
+   "date": "2027-07-16",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

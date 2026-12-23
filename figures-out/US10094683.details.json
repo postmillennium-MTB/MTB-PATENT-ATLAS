@@ -1,0 +1,178 @@
+{
+ "number": "US10094683",
+ "title": "Magnetically actuated pressure sensitive suspension position sensor",
+ "inventors": [
+  "Robert J. Przykucki",
+  "Randy Fette"
+ ],
+ "assignee_original": [
+  "Motion Instruments Inc",
+  "成都宏明电子股份有限公司",
+  "Shimano Inc.",
+  "Sanchez Soler, Francisco",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Ocd Innovations Llc",
+  "Copal Company Limited",
+  "Alfred Teves Gmbh",
+  "Sensitron, Inc.",
+  "Takuhiro Kondo",
+  "Aisin Seiki Kabushiki Kaisha",
+  "Immersion Corporation",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Parker-Hannifin Corporation",
+  "Fisher Controls International Llc",
+  "Copal Company Limited",
+  "Alfred Teves Gmbh",
+  "Sensitron, Inc.",
+  "Immersion Corporation",
+  "Takuhiro Kondo",
+  "Aisin Seiki Kabushiki Kaisha",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Parker-Hannifin Corporation",
+  "Fisher Controls International Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "成都宏明电子股份有限公司",
+  "Sanchez Soler, Francisco",
+  "SÁNCHEZ SOLER, Francisco",
+  "Francisco Soler",
+  "SÁNCHEZ SOLER, Francisco",
+  "Ocd Innovations Llc"
+ ],
+ "assignee_current": [
+  "Specialized Bicycle Components Holding Co Inc"
+ ],
+ "application": "US15/595,921",
+ "priority_date": "2017-05-15",
+ "filing_date": "2017-05-15",
+ "publication_date": "2018-10-09",
+ "grant_date": "2018-10-09",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2037-05-15",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "An elongated pressure sensitive potentiometer is disposed alongside and generally parallel to a reciprocating suspension component, such as a shock absorber, and between a steel track and a rolling or static magnet. The track and contained potentiometer extend from a mount at or near the top of a cylinder of the shock absorber to a point beyond the magnet when the shock absorber is in an uncompressed state. The mount couples the track to the shaft, parallel to and spaced apart from the shaft. Magnet attraction of the track compresses the potentiometer between the track and magnet.",
+ "family": [
+  "US10094683B1"
+ ],
+ "cites": [
+  {
+   "pn": "US4425557A",
+   "title": "Non-contact magnetic potentiometer"
+  },
+  {
+   "pn": "US5464079A",
+   "title": "Two-tube shock absorber"
+  },
+  {
+   "pn": "US6392527B1",
+   "title": "Impact detection system"
+  },
+  {
+   "pn": "US20050212189A1",
+   "title": "Electromagnetic shock absorber"
+  },
+  {
+   "pn": "US20080290624A1",
+   "title": "Suspension apparatus"
+  },
+  {
+   "pn": "US7978186B2",
+   "title": "Mechanisms for control knobs and other interface devices"
+  },
+  {
+   "pn": "US20110298399A1",
+   "title": "Damper system for vehicle"
+  },
+  {
+   "pn": "US8616066B2",
+   "title": "Electronic readout for piston-type differential pressure gauge"
+  },
+  {
+   "pn": "US20160025765A1",
+   "title": "Control device position feedback with accelerometer"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "CN111458057A",
+   "title": "High-precision force and linear displacement sensor and detection method thereof"
+  },
+  {
+   "pn": "US20210394850A1",
+   "title": "Bicycle Telescopic Apparatus"
+  },
+  {
+   "pn": "EP3943374A1",
+   "title": "Rear suspension device, system and method for a bicycle"
+  },
+  {
+   "pn": "US11945539B2",
+   "title": "Dual sided suspension assembly for a cycle wheel"
+  },
+  {
+   "pn": "US12258095B2",
+   "title": "Cycle suspension with rotation sensor"
+  },
+  {
+   "pn": "US12344346B2",
+   "title": "Cycle suspension with travel indicator"
+  },
+  {
+   "pn": "US20260104177A1",
+   "title": "Hvac drain line and pan cleaning system and method"
+  }
+ ],
+ "events": [
+  {
+   "date": "2017-05-15",
+   "type": "filed",
+   "title": "Application filed by Motion Instruments Inc"
+  },
+  {
+   "date": "2017-05-15",
+   "type": "priority",
+   "title": "Priority to US15/595,921"
+  },
+  {
+   "date": "2018-09-07",
+   "type": "reassignment",
+   "title": "Assigned to MOTION INSTRUMENTS, INC."
+  },
+  {
+   "date": "2018-10-09",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2018-10-09",
+   "type": "publication",
+   "title": "Publication of US10094683B1"
+  },
+  {
+   "date": "2026-10-06",
+   "type": "reassignment",
+   "title": "Assigned to SPECIALIZED BICYCLE COMPONENTS, INC."
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2037-05-15",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}

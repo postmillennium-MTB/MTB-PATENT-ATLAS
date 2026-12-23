@@ -1,0 +1,197 @@
+patent: US9116922
+source: https://patentimages.storage.googleapis.com/18/a3/4c/349a98534cdfce/US9116922.pdf
+pages: 31
+per-page extracted text length: {1: 2761, 2: 4068, 3: 107, 4: 182, 5: 87, 6: 133, 7: 81, 8: 82, 9: 80, 10: 77, 11: 58, 12: 355, 13: 68, 14: 126, 15: 245, 16: 194, 17: 172, 18: 210, 19: 28, 20: 6782, 21: 8008, 22: 7871, 23: 7790, 24: 7872, 25: 7502, 26: 7634, 27: 7589, 28: 7774, 29: 6955, 30: 6794, 31: 1771}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+USOO911 6922B2
+
+(12) United States Patent
+Shaw et al.
+
+(10) Patent No.:
+
+US 9,116,922 B2
+
+(45) Date of Patent:
+
+*Aug. 25, 2015
+
+(54) DEFINING AND MATCHING SEGMENTS
+
+(75) Inventors:
+
+t R
+
+7,080,065 B1* 7/2006 Kothuri et al. ........................ 1.1
+2/2010 Lee et al.
+7/2010 Colley et al.
+7,828,697
+B1 1 1/2010 Oberrieder et al.
+7,901.292 B1 3/2011 Ulhir et al.
+7,662,064 B2
+7,756,639 B2
+
+Eith AUS);
+
+avis Kitchel, Norwich, VT (US)
+
+(73) Assignee: Strava, Inc., San Francisco, CA (US)
+(*) Notice:
+
+(Continued)
+
+Subject to any disclaimer, the term of this
+
+past ity
+
+FOREIGN PATENT DOCUMENTS
+
+used under 35
+
+wo
+
+2008105651
+
+This patent is Subject to a terminal dis-
+
+9,2008
+
+OTHER PUBLICATIONS
+
+claimer.
+
+Author Unknown, RouteBoxer Documentation: Examples, down
+
+(21) Appl. No.: 13/077.410
+
+loaded from http://google-maps-utility-library-v3.googlecode.com/
+
+(22) Filed:
+
+Svn?trunk/routeboxer/docs/examples.html, document date Mar. 7,
+2011 (Example 1).
+
+Mar. 31, 2011
+
+(65)
+
+Prior Publication Data
+
+US 2012/O254226A1
+
+(Continued)
+
+Oct. 4, 2012
+
+(51) G06F
+Int. Cl.7700
+
+(2006.01)
+
+C
+SSiStantfami
+Examiner — SNS
+er anu M1t1Kllbeen
+
+G06F 7/30
+
+(2006.01)
+
+(74) Attorney, Agent, or Firm — Van Pelt, Yi & James LLP
+
+GOIC 2L/00
+
+(2006.01)
+
+(52) U.S. Cl.
+
+CPC. G06F 1730271 (2013.01); G06F 1730241
+
+(7)
+
+O
+
+(2013.01)
+
+Defining and matching segments is disclosed. In some
+
+(58) Field of Classification Search
+CPC. G04G 17/04: GO1C 21/00; G06F 17/30041:
+G06F 17/30595; G01S 19/19; G01S 5/0072:
+G06Q 10/06
+USPC ........ 701/32.4, 412,527, 400, 410, 429, 433,
+
+embodiments, defining and matching segments includes
+receiving a user defined segment via a user interface input;
+and determining a matching effort (e.g., which can include a
+set of Geographic Positioning System (GPS) data) to the
+segment using a processor. In some embodiments, the data
+
+701/461, 466,521,532,533; 707/918,
+
+associated with the effort includes one or more of the follow
+
+707/E17.014, 758,687,695, 769;
+340/995.19; 700/91; 71.5/716
+See application file for complete search history.
+
+ing: heart rate, speed, time, and power. In some embodiments,
+defining and matching segments further includes storing data
+associated with the matching effort with the segment. In some
+embodiments, the user defined segment is based at least in
+part in uploaded GPS data. In some embodiments, the user
+defined segment is based at least in part on selected points on
+a map application.
+
+O
+
+(56)
+
+O
+
+References Cited
+U.S. PATENT DOCUMENTS
+5,552,990 A
+6,366,927 B1
+6,453,235 B1
+
+ABSTRACT
+
+9, 1996. Ihara et al.
+4/2002 Meek et al.
+9, 2002 Endo et al.
+
+26 Claims, 17 Drawing Sheets
+Start
+
+-First
+
+Threshold
+
+1s2
+
+Yes
+
+Loose Match to Segment
+
+155
+
+is
+
+Second
+threshold
+
+No
+
+Start and
+
+Nd
+
+Yes
+
+Tight Match to Segment
+
+34
+
+

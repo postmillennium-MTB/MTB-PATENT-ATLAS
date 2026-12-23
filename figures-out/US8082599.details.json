@@ -1,0 +1,410 @@
+{
+ "number": "US8082599",
+ "title": "Body protecting device",
+ "inventors": [
+  "Peter Sajic"
+ ],
+ "assignee_original": [
+  "Lloyd Scotland Ltd",
+  "Dow Global Technologies Inc.",
+  "Dow Global Technologies Inc.",
+  "Dow Global Technologies Llc",
+  "Cohen Elie",
+  "Noggin Group LLC",
+  "Smith Optics, Inc.",
+  "John George Lloyd",
+  "Tomasz Arkusz",
+  "Smith Optics, Inc.",
+  "Smith Optics, Inc.",
+  "Smith Optics, Inc.",
+  "Turtle Shell Protective Systems Llc",
+  "Smith Optics, Inc.",
+  "Smith Optics, Inc.",
+  "Smith Optics, Inc.",
+  "Tomasz Arkusz",
+  "Adidas Ag",
+  "Gentex Corporation",
+  "Turtle Shell Protective Systems Llc",
+  "Lloyd",
+  "憲路 小山",
+  "住ベテクノプラスチック株式会社",
+  "Учреждение Российской академии наук Государственный научный центр Российской Федерации-Институт медико-биологических проблем Российской академии наук (ГНЦ РФ-ИМБП РАН)",
+  "Latecoere",
+  "Viconic Defense Inc.",
+  "Oakwood Energy Management, Inc.",
+  "Philip R. Harris",
+  "Dräger Safety AG & Co. KGaA",
+  "工程阻拦系统公司",
+  "Bell Sports, Inc.",
+  "Oakwood Energy Management, Inc.",
+  "강릉원주대학교산학협력단",
+  "David A. Guerra",
+  "Bell Sports, Inc.",
+  "George Lloyd John",
+  "Isis Innovation",
+  "Steven Christopher CARTON",
+  "Major League Baseball Properties, Inc.",
+  "Федеральное государственное бюджетное образовательное учреждение высшего профессионального образования \"Тольяттинский государственный университет\" (ТГУ)",
+  "宇都宮 哲",
+  "Choon Kee Lee",
+  "William STECK",
+  "Choon Kee Lee",
+  "Choon Kee Lee",
+  "Svein Kleiven",
+  "Xenith, Llc",
+  "현대자동차주식회사",
+  "Eurofoam S R L",
+  "Lionhead Helmet Intellectual Properties, Lp",
+  "George TFE SCP",
+  "George TFE SCP",
+  "George TFE SCP",
+  "Lionhead Helmet Intellectual Properties, Lp",
+  "Lionhead Helmet Intellectual Properties, Lp",
+  "Stirling Moulded Composites Ltd",
+  "Lionhead Helmet Intellectual Properties, Lp",
+  "Owens Corning Fiberglass Corp",
+  "Peter W Bothwell",
+  "C Townsend",
+  "Mine Safety Appliances Co",
+  "Mine Safety Appliances Co",
+  "Coignac Pierre",
+  "Kálmán Györy",
+  "Figgie International Inc.",
+  "A-T-O Inc.",
+  "Figgie International Inc.",
+  "Figgie International Inc.",
+  "Figgie International, Inc.",
+  "Brine, Christopher, Andrew",
+  "Dunn Eric S",
+  "Ciba-Geigy Corporation",
+  "Trauma-Lite Limited",
+  "Second Chance Body Armor, Inc.",
+  "Huels Aktiengesellschaft",
+  "Trauma-Lite Limited",
+  "Srikrishna Talluri",
+  "Sportsfactory Consulting Limited",
+  "Toagosei Chem Ind Co Ltd",
+  "株式会社村井",
+  "Claude Morin",
+  "Kufner Textilwerke GmbH, 8000 München",
+  "Московский Технологический Институт Легкой Промышленности",
+  "Yoshidatsukasa Kk",
+  "河西工業株式会社",
+  "Gerhard Sperber",
+  "Sutoriito Design Shiya:Kk",
+  "Tubus Bauer Gmbh",
+  "Takashizu Iwashimizu",
+  "Opt:Kk",
+  "Takatsugu Oizumi",
+  "株式会社デサント",
+  "株式会社デサント",
+  "Takatsugu Oizumi",
+  "文章 呉",
+  "Owens Corning Fiberglass Corp",
+  "Peter W Bothwell",
+  "C Townsend",
+  "Mine Safety Appliances Co",
+  "Mine Safety Appliances Co",
+  "Coignac Pierre",
+  "Figgie International Inc.",
+  "A-T-O Inc.",
+  "Kálmán Györy",
+  "Figgie International Inc.",
+  "Figgie International Inc.",
+  "Figgie International, Inc.",
+  "Dunn Eric S",
+  "Brine, Christopher, Andrew",
+  "Ciba-Geigy Corporation",
+  "Huels Aktiengesellschaft",
+  "Trauma-Lite Limited",
+  "Trauma-Lite Limited",
+  "Second Chance Body Armor, Inc.",
+  "Sportsfactory Consulting Limited",
+  "Srikrishna Talluri",
+  "Srikrishna Talluri",
+  "Noggin Group LLC",
+  "Dow Global Technologies Inc.",
+  "Dow Global Technologies Inc.",
+  "Cohen Elie",
+  "Dow Global Technologies Llc",
+  "Turtle Shell Protective Systems Llc",
+  "Turtle Shell Protective Systems Llc",
+  "Turtle Shell Protective Systems Llc",
+  "Smith Optics, Inc.",
+  "Smith Sport Optics, Inc.",
+  "Smith Optics, Inc.",
+  "Smith Optics, Inc.",
+  "Smith Optics, Inc.",
+  "Smith Optics, Inc.",
+  "Smith Optics, Inc.",
+  "Smith Sport Optics, Inc.",
+  "John George Lloyd",
+  "Tomasz Arkusz",
+  "Tomasz Arkusz",
+  "Tomasz Arkusz",
+  "Smith Optics, Inc.",
+  "Gentex Corporation",
+  "Smith Optics, Inc.",
+  "Smith Optics, Inc.",
+  "Smith Optics, Inc.",
+  "Turtle Shell Protective Systems Llc",
+  "Turtle Shell Protective Systems Llc",
+  "Adidas Ag"
+ ],
+ "assignee_current": [
+  "Lloyd Scotland Ltd"
+ ],
+ "application": "US10/583,343",
+ "priority_date": "2003-12-20",
+ "filing_date": "2004-12-07",
+ "publication_date": "2011-12-27",
+ "grant_date": "2011-12-27",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2027-10-30",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A body protecting device for wearing by a user comprising an array of energy absorbing cells, wherein each cell comprises a tube, and wherein substantially each tube has a side wall which is near or adjacent to the side wall of at least another tube, and wherein substantially each tube is configured such that the orientation of the tube is substantially maintained when a load is applied parallel to the axis of the tube.",
+ "family": [
+  "ATE398940T1",
+  "ATE519391T1",
+  "AU2004304701A1",
+  "AU2004304701B2",
+  "BRPI0417869A",
+  "CA2552415A1",
+  "CA2552415C",
+  "DE602004014638D1",
+  "EP1694152A2",
+  "EP1694152B1",
+  "EP1762150A2",
+  "EP1762150A3",
+  "EP1762150B1",
+  "ES2309590T3",
+  "HK1091104A1",
+  "JP2007515568A",
+  "JP2011137282A",
+  "MXPA06006800A",
+  "RU2006126156A",
+  "RU2010105087A",
+  "RU2390288C2",
+  "RU2455912C2",
+  "US20080120764A1",
+  "US8082599B2",
+  "WO2005060778A2",
+  "WO2005060778A3"
+ ],
+ "cites": [
+  {
+   "pn": "US2477852A",
+   "title": "Structural panel construction"
+  },
+  {
+   "pn": "US3447163A",
+   "title": "Safety helmets"
+  },
+  {
+   "pn": "US3811130A",
+   "title": "Headwear construction"
+  },
+  {
+   "pn": "US3829900A",
+   "title": "Safety hat energy absorbing liner"
+  },
+  {
+   "pn": "US3877076A",
+   "title": "Safety hat energy absorbing liner"
+  },
+  {
+   "pn": "FR2370448A2",
+   "title": "Rigid cap for safety helmet - has core consisting of honeycomb of cells separated by intermediate walls"
+  },
+  {
+   "pn": "EP0048442A1",
+   "title": "Safety helmet"
+  },
+  {
+   "pn": "EP0047712B1",
+   "title": "Shock attenuation system for headgear"
+  },
+  {
+   "pn": "US4484364A",
+   "title": "Shock attenuation system for headgear"
+  },
+  {
+   "pn": "US4534068A",
+   "title": "Shock attenuation system"
+  },
+  {
+   "pn": "US4558470A",
+   "title": "Shock attenuation system"
+  },
+  {
+   "pn": "US4627114A",
+   "title": "Shock attenuation structure"
+  },
+  {
+   "pn": "WO1994000031A1",
+   "title": "Safety helmets"
+  },
+  {
+   "pn": "US5349893A",
+   "title": "Impact absorbing armor"
+  },
+  {
+   "pn": "US5518796A",
+   "title": "Near-surface enhancement of honeycomb sandwich structures to improve durability using a foaming fiber-filled adhesive"
+  },
+  {
+   "pn": "EP0881064A2",
+   "title": "Protective element"
+  },
+  {
+   "pn": "US5918309A",
+   "title": "Blunt force resistant structure for a protective garment"
+  },
+  {
+   "pn": "US5942307A",
+   "title": "Lightweight building board"
+  },
+  {
+   "pn": "US6336220B1",
+   "title": "Protective element"
+  },
+  {
+   "pn": "US7089602B2",
+   "title": "Multi-layered, impact absorbing, modular helmet"
+  },
+  {
+   "pn": "US7150217B2",
+   "title": "Protective body armor"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "WO2011011705A2",
+   "title": "A coated container device, method of making the same"
+  },
+  {
+   "pn": "WO2011068525A1",
+   "title": "Extruder screw"
+  },
+  {
+   "pn": "WO2012015624A1",
+   "title": "Low-density web and method of applying an additive composition thereto"
+  },
+  {
+   "pn": "US20120266365A1",
+   "title": "Helmet using shock absorbing material"
+  },
+  {
+   "pn": "US8533869B1",
+   "title": "Energy absorbing helmet underwear"
+  },
+  {
+   "pn": "US20150047110A1",
+   "title": "Helmet with shock absorbing inserts"
+  },
+  {
+   "pn": "US20150196074A1",
+   "title": "Body Protection"
+  },
+  {
+   "pn": "US20150237942A1",
+   "title": "Methods and apparatus for a head covering device with increased air circulation"
+  },
+  {
+   "pn": "USD752294S1",
+   "title": "Helmet"
+  },
+  {
+   "pn": "USD752814S1",
+   "title": "Helmet"
+  },
+  {
+   "pn": "USD773120S1",
+   "title": "Helmet"
+  },
+  {
+   "pn": "US9642410B2",
+   "title": "Helmet with external shock wave dampening panels"
+  },
+  {
+   "pn": "USD795500S1",
+   "title": "Helmet"
+  },
+  {
+   "pn": "USD817553S1",
+   "title": "Helmet"
+  },
+  {
+   "pn": "USD822905S1",
+   "title": "Helmet"
+  },
+  {
+   "pn": "US10631588B2",
+   "title": "Methods and apparatus for a head covering device with increased air circulation"
+  },
+  {
+   "pn": "USD892446S1",
+   "title": "Swimming cap"
+  },
+  {
+   "pn": "US11089832B2",
+   "title": "Helmet impact attenuation article"
+  },
+  {
+   "pn": "US11134738B2",
+   "title": "Helmet with external flexible cage"
+  }
+ ],
+ "events": [
+  {
+   "date": "2003-12-20",
+   "type": "external-priority",
+   "title": "Priority claimed from GB0329612A"
+  },
+  {
+   "date": "2004-04-23",
+   "type": "external-priority",
+   "title": "Priority claimed from GB0409065A"
+  },
+  {
+   "date": "2004-12-07",
+   "type": "filed",
+   "title": "Application filed by Lloyd Scotland Ltd"
+  },
+  {
+   "date": "2007-08-27",
+   "type": "reassignment",
+   "title": "Assigned to LLOYD (SCOTLAND) LIMITED"
+  },
+  {
+   "date": "2008-05-29",
+   "type": "publication",
+   "title": "Publication of US20080120764A1"
+  },
+  {
+   "date": "2011-12-27",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2011-12-27",
+   "type": "publication",
+   "title": "Publication of US8082599B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2027-10-30",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

@@ -1,0 +1,2056 @@
+{
+ "number": "US9770642",
+ "title": "Flexible cushioning pads, items incorporating such pads, and methods of making and using",
+ "inventors": [
+  "Daniel M. Wyner",
+  "Richard B. Fox",
+  "Thomas Cafaro",
+  "Stephanie Thorn",
+  "Ami Newsham",
+  "David Foster"
+ ],
+ "assignee_original": [
+  "G Form LLC",
+  "Ts Tech Co., Ltd.",
+  "翔旭國際股份有限公司",
+  "Xtech Protective Equipment Llc",
+  "Thin Gold Line, Inc.",
+  "Nike, Inc.",
+  "Proactive Solutions Management, LLC",
+  "Out West-Livin' Wild, Llc",
+  "Tommyco Kneepads, Inc.",
+  "Out West-Livin' Wild, Llc",
+  "鲁泰纺织股份有限公司",
+  "Shark-Eye Llc",
+  "G-Form, LLC",
+  "G-Form, LLC",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "G-Form, LLC",
+  "G-Form Llc",
+  "Tbl Licensing Llc",
+  "Tbl Licensing Llc",
+  "G Form Llc",
+  "G-Form, LLC",
+  "G-Form, LLC",
+  "G-Form, LLC",
+  "Patrick Kitowski",
+  "G-Form, LLC",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Moor Innovative Technologies, Llc",
+  "Nike, Inc.",
+  "Impactwear International, Lllp",
+  "Technogel Italia Srl",
+  "Skydex Technologies, Inc.",
+  "美国圣戈班性能塑料公司",
+  "Motoskiveez, LLC",
+  "Ass Armor, LLC",
+  "Harvest Moon Inventions, LLC",
+  "G形式有限责任公司",
+  "Bauer Hockey Corp.",
+  "吴晓明",
+  "东莞市捷进安防用品有限公司",
+  "G-Form, LLC",
+  "吴宪章",
+  "Bing-Zhong Zhong",
+  "Edmund Coffin",
+  "Adidas Ag",
+  "马杰",
+  "Nike, Inc.",
+  "Bauer Hockey Ltd.",
+  "Telas B.V.",
+  "Albion Sports Technology Pty Ltd",
+  "Albion Sports Technology Pty Ltd",
+  "Smc Mouldings Ltd",
+  "Matscitechno Licensing Company",
+  "Alexandra G. Hammerberg",
+  "杭州大方工具有限公司",
+  "Production Passau Inc",
+  "G-Form Llc",
+  "Inmarket B V",
+  "Purdue Research Foundation",
+  "昆明医科大学第二附属医院",
+  "Wilson Sporting Goods Co.",
+  "Michael H. Panosian",
+  "Thin Gold Line, Inc.",
+  "이승우",
+  "주식회사 타누스",
+  "Park & Diamond Inc.",
+  "Hippiez, Llc",
+  "Keto Pty Ltd",
+  "Coffinardi & Delpanno Industries Srl",
+  "Christopher Laramee",
+  "G-Form, LLC",
+  "G-Form, LLC",
+  "G-Form, LLC",
+  "Rajinder Atwal",
+  "G-Form, LLC",
+  "A E Little & Company",
+  "Michael J Condylis",
+  "Harry Aronstam",
+  "J W Landenberger & Co",
+  "Mylec Inc",
+  "George A Hollman",
+  "The Jacobs Corporation",
+  "Hettick Lon R",
+  "Sacks M",
+  "U.S. Philips Corporation",
+  "Casco Marketing Corporation",
+  "Ganshaw Samuel H",
+  "Pomeranz Mark L",
+  "Curtis R Stephen",
+  "The Kendall Company",
+  "Schneider David P",
+  "Nippon Kokan Kk <Nkk>",
+  "Sinisalo Sport Oy",
+  "The Gold Belt Line, Inc.",
+  "Deroyal Industries, Inc.",
+  "Andrä, Johann, 8000 München",
+  "Point Blank Body Armor, Inc.",
+  "Adams Mark B",
+  "Sport Maska Inc.",
+  "O'neill, Inc.",
+  "Vesty",
+  "Döttling, Dorothee, 7000 Stuttgart",
+  "Takuma Co Ltd",
+  "Krent Edward D",
+  "Chiarella Michele A",
+  "Dowty Armourshield Limited",
+  "Supracor Systems, Inc.",
+  "Andrade Bruce M D",
+  "Schering-Plough Healthcare Products, Inc.",
+  "Uvex Winter Optik GmbH, 90766 Fürth",
+  "Emil S. Wuertz",
+  "Hein Gericke GmbH, 40589 Düsseldorf",
+  "Beiersdorf Ag",
+  "Paffett Nicholas B",
+  "Park; Andrew D.",
+  "Irwin Toy Limited",
+  "Hein Gericke Gmbh & Co. Kg",
+  "Zade; Isimail Y.",
+  "Tytex A/S",
+  "Crash Pads, Inc.",
+  "Huang; Cheng-Yen",
+  "Beth Israel Hospital",
+  "Jofa Ab",
+  "Safariland Ltd., Inc.",
+  "Hipco, Inc.",
+  "Wacoal Corp.",
+  "The Procter & Gamble Company",
+  "Mcdavid Knee Guard, Inc.",
+  "Mah; Jung Y.",
+  "Kendall Orthotics",
+  "Prevent Products, Inc.",
+  "Harrison; Craig R.",
+  "Safariland Ltd., Inc.",
+  "Hein Gericke GmbH",
+  "Rousseau; Wm. Richard",
+  "Pacific Safety Products, Inc.",
+  "The Procter & Gamble Company",
+  "Snyder; Randy Bruce",
+  "Hein Gericke GmbH",
+  "Lee; Jonathan D.",
+  "Wako Pure Chemical Industries, Ltd.",
+  "Rollerblade, Inc.",
+  "Farahany; Amir H.",
+  "Gray; James C.",
+  "Safariland Ltd., Inc.",
+  "Ts Tech Co., Ltd.",
+  "F. Lli Citterio S.P.A.",
+  "Yates; Paul M.",
+  "Yates; Paul M.",
+  "Adidas-Salomon Ag",
+  "Fogelberg; Val O.",
+  "Gehring Textiles Inc",
+  "Sport Maska Inc.",
+  "Targus Group International",
+  "Second Chance Body Armor, Inc.",
+  "Team Wendy, Llc",
+  "Spalding Sports Worldwide, Inc.",
+  "Kathleen L. Coalter",
+  "Edward L. Gardiner",
+  "Prevent Products, Inc.",
+  "Second Chance Body Armor, Inc.",
+  "Spalding Sports Worldwide, Inc.",
+  "Asics Corp",
+  "Gunze Limited",
+  "Kimberly-Clark Worldwide, Inc.",
+  "Daniel P. Farrell",
+  "Laura Crane",
+  "Applied Elastomerics, Inc.",
+  "Louis Garneau",
+  "刘添安",
+  "Weille Et Fils Ets",
+  "Plum Enterprises, Inc.",
+  "Hardt John C.",
+  "Kimberly-Clark Worldwide, Inc.",
+  "Bob Turudich",
+  "Hector Cantu, Jr.",
+  "Mark Hubert Alvin",
+  "Cleveland Clinic Foundation",
+  "Hwi Kim",
+  "Paul M. Yates",
+  "Davis John W.",
+  "Rawlings Sporting Goods Company, Inc.",
+  "Poe Charles A.",
+  "Pittsburgh Plastics Manufacturing, Inc.",
+  "Lashoto Henry G.",
+  "Louis Garneau",
+  "Schering-Plough Healthcare Products, Inc.",
+  "Euroin di Paludetto Renato",
+  "Extrude Hone Corporation",
+  "Weissenborn, Stephanie",
+  "Spotrend Co., Ltd.",
+  "Jacob A. Martinez And John C. Hardt",
+  "Mjd Innovations, L.L.C.",
+  "Wayne B. Sargent",
+  "E-Z Gard Industries, Inc..",
+  "Tadin Anthony G.",
+  "Otto Bock Scandinavia Ab",
+  "Thomas Jeffry Lesosky",
+  "Terry Alan Vernoy",
+  "Baychar",
+  "Schering Plough Healthcare Products, Inc.",
+  "Accu-Med Technologies, Inc.",
+  "Michael Melts",
+  "Khantzis Carlos A.",
+  "Lourdes M. Dillard",
+  "Impact Innovative Products, Llc",
+  "Futago Shoji Co., Ltd.",
+  "Andrew D. Park",
+  "Fallgard, Llc",
+  "Louis Garneau",
+  "Ellis Frampton E Iii",
+  "Remploy Limited",
+  "Franklin Sports, Inc.",
+  "Nikola Lakic",
+  "Dreamwell, Ltd.",
+  "Polcek Norma E",
+  "Liquicell Technologies, Inc.",
+  "Impact Innovative Products, Llc",
+  "Hillerich & Bradsby Co.",
+  "Pti Materials Llc",
+  "Antonino Alfieri",
+  "Impact Innovative Products, Llc",
+  "The Timberland Company",
+  "Thomas Jeffry Lesosky",
+  "Impact Innovative Products, Llc",
+  "Andrews Elizabeth M",
+  "株式会社アシックス",
+  "Hillerich & Bradsby Co.",
+  "Solid Water Holdings",
+  "Sheryl Rudolph",
+  "Werner Schwarze",
+  "Lundy Charles E Jr",
+  "Larson Rick G",
+  "Travel Caddy, Inc.",
+  "The Hanson Group, Llc",
+  "Tytex A/S",
+  "Cheskin Melvyn P",
+  "The Grandoe Corporation",
+  "Louis Garneau",
+  "Fernando Héctor Andujar",
+  "林豊棋",
+  "The United States Of America As Represented By The Secretary Of The Navy",
+  "Fox Richard B",
+  "Soren Vindriis",
+  "Travel Caddy, Inc., D/B/A Travelon",
+  "Pacific Market International, Llc",
+  "Travel Caddy, Inc.",
+  "Design Blue Ltd.",
+  "Shock Doctor, Inc.",
+  "Polyworks, Inc.",
+  "李大任",
+  "Patrick Brassill",
+  "Ла Пуэнтик Интернэшнл, Лтд",
+  "Spencer Brycen L",
+  "Schering-Plough Healthcare Products, Inc.",
+  "Haskin Marvin E",
+  "Design Blue Limited",
+  "Nitto Denko Corporation",
+  "Smith Charles A",
+  "Maria Antonietta Fusco",
+  "Polyworks, Inc.",
+  "Athena Pacific, Llc",
+  "University Of Delaware",
+  "Keiko Imai",
+  "Toklat Originals, Inc.",
+  "Harald Scheffer",
+  "Carina Jonsson",
+  "Sidi Sport S.R.L.",
+  "Ginger Guerra",
+  "Fox Racing, Inc.",
+  "Matthew Aaron Sonner",
+  "Jeffrey Sasaki",
+  "Brian Edward Kamradt",
+  "World Properties, Inc.",
+  "hong-ming Zhang",
+  "Lenzing Aktiengesellschaft",
+  "Honeywell International Inc.",
+  "Lineweight Llc",
+  "Polyworks, Incorporated",
+  "Honeywell International Inc.",
+  "Comfihips, Llc",
+  "Nordt Development Co., Llc",
+  "Shock Doctor, Inc.",
+  "Samsill Corporation",
+  "Nordt Development Co., Ltd.",
+  "Design Blue Limited",
+  "Schering-Plough Healthcare Products, Inc",
+  "Brightwake Limited",
+  "Shock Doctor, Inc.",
+  "Spenco Medical Corporation",
+  "Biomod Inc.",
+  "Dainese S.p.A.",
+  "Patrick Noel Daly",
+  "Siebert, Birgit",
+  "Lilo Ben-Zicron",
+  "Polyworks, Incorporated",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Travel Caddy, Inc.",
+  "Fiegener John D",
+  "Busi Giovanni S.R.L.",
+  "Nike, Inc.",
+  "Soldier Technology and Armor Research Industries, LLC",
+  "Warwick Mills, Inc.",
+  "Nike, Inc.",
+  "Shock Doctor, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Brian Edward Kamradt",
+  "Nike, Inc.",
+  "Milliken & Company",
+  "E. I. Du Pont De Nemours And Company",
+  "Shock Doctor, Inc.",
+  "Anderson Kenneth K",
+  "Cocona, Inc.",
+  "Under Armour, Inc.",
+  "E. I. Du Pont De Nemours And Company",
+  "Intellectual Property Holdings, Llc",
+  "Shock Doctor, Inc.",
+  "刘先德",
+  "Shock Doctor, Inc.",
+  "Tytex A/S",
+  "Scott Sports S.A.",
+  "Warrior Sports, Inc.",
+  "Poc Sweden Ab",
+  "G-Form, LLC",
+  "Honeywell International Inc.",
+  "Dow Corning Corporation",
+  "John Saranga",
+  "Shock Doctor, Inc.",
+  "John Saranga",
+  "Adidas AG",
+  "Pro-Systems S.p.A.",
+  "G-Form, LLC",
+  "Nike, Inc.",
+  "Damian Loth",
+  "Shock Doctor, Inc.",
+  "Shock Doctor, Inc.",
+  "Gerry Hogg",
+  "Shock Doctor, Inc.",
+  "Shock Doctor, Inc.",
+  "Shock Doctor, Inc.",
+  "Supracor, Inc.",
+  "Shock Doctor, Inc.",
+  "Innovation Dynamics LLC",
+  "Shock Doctor, Inc.",
+  "FotoFinder Systems GmbH",
+  "Nicolon Corporation d/b/a TenCate Geosynthetics North America",
+  "Hexonia Gmbh",
+  "G-Form, LLC",
+  "Wright Materials Research Co.",
+  "G-Form, LLC",
+  "Storelli Sports Llc",
+  "Nike, Inc.",
+  "G-Form, LLC",
+  "G-Form, LLC",
+  "Paul Boye Technologies",
+  "G-Form, LLC",
+  "Nordt Development Co., Llc",
+  "Intellectual Property Holdings, Llc",
+  "Turadj Taghavinia",
+  "Iw Nz Holdings Limited",
+  "Design Blue Limited",
+  "Stance, Inc.",
+  "G-Form, LLC",
+  "G-Form, LLC",
+  "Pinwrest Development Group, Llc",
+  "有限会社 川端製作所",
+  "Easton Sports",
+  "シャープ株式会社",
+  "Daiken Trade & Ind Co Ltd",
+  "モリト株式会社",
+  "Kazuo Izawa",
+  "Racer Sporting Goods Co Ltd",
+  "Mizuno Corp",
+  "X3D Technologies Gmbh",
+  "Tumi, Inc.",
+  "本田技研工業株式会社",
+  "Jones Grant B",
+  "ゼット株式会社",
+  "A E Little & Company",
+  "Michael J Condylis",
+  "Harry Aronstam",
+  "J W Landenberger & Co",
+  "Mylec Inc",
+  "The Jacobs Corporation",
+  "George A Hollman",
+  "Sacks M",
+  "Hettick Lon R",
+  "U.S. Philips Corporation",
+  "Casco Marketing Corporation",
+  "Schneider David P",
+  "Ganshaw Samuel H",
+  "Pomeranz Mark L",
+  "The Kendall Company",
+  "Curtis R Stephen",
+  "Nippon Kokan Kk <Nkk>",
+  "Andrä, Johann, 8000 München",
+  "Chiarella Michele A",
+  "The Gold Belt Line, Inc.",
+  "Sinisalo Sport Oy",
+  "Deroyal Industries, Inc.",
+  "O'neill, Inc.",
+  "Sport Maska Inc.",
+  "Adams Mark B",
+  "Point Blank Body Armor, Inc.",
+  "Andrade Bruce M D",
+  "Vesty",
+  "Takuma Co Ltd",
+  "Krent Edward D",
+  "クレント，エドワード ディー．",
+  "Krent; Edward D.",
+  "Krent Edward D",
+  "Supracor Systems, Inc.",
+  "Beiersdorf Ag",
+  "Döttling, Dorothee, 7000 Stuttgart",
+  "Wako Pure Chemical Industries, Ltd.",
+  "Schering-Plough Healthcare Products, Inc.",
+  "Dowty Armourshield Limited",
+  "Hipco, Inc.",
+  "Hein Gericke Gmbh & Co. Kg",
+  "Hein Gericke GmbH, 40589 Düsseldorf",
+  "Beth Israel Hospital",
+  "Crash Pads, Inc.",
+  "Irwin Toy Limited",
+  "Jofa Ab",
+  "Safariland Ltd., Inc.",
+  "Emil S. Wuertz",
+  "Paffett Nicholas B",
+  "Mah; Jung Y.",
+  "Zade; Isimail Y.",
+  "Applied Elastomerics, Inc.",
+  "Prevent Products, Inc.",
+  "Park; Andrew D.",
+  "Uvex Winter Optik GmbH, 90766 Fürth",
+  "Mcdavid Knee Guard, Inc.",
+  "Wacoal Corp.",
+  "Tytex A/S",
+  "Kendall Orthotics",
+  "Pacific Safety Products, Inc.",
+  "Rousseau; Wm. Richard",
+  "Gray; James C.",
+  "Huang; Cheng-Yen",
+  "The Procter & Gamble Company",
+  "Adidas-Salomon Ag",
+  "F. Lli Citterio S.P.A.",
+  "Ts Tech Co., Ltd.",
+  "Snyder; Randy Bruce",
+  "Second Chance Body Armor, Inc.",
+  "Harrison; Craig R.",
+  "Safariland Ltd., Inc.",
+  "Safariland Ltd., Inc.",
+  "Baychar",
+  "Solid Water Holdings",
+  "Hein Gericke GmbH",
+  "Gunze Limited",
+  "Lee; Jonathan D.",
+  "The Procter & Gamble Company",
+  "普罗克特和甘保尔公司",
+  "The Procter & Gamble Company",
+  "Hein Gericke GmbH",
+  "Rollerblade, Inc.",
+  "Farahany; Amir H.",
+  "Yates; Paul M.",
+  "Kimberly-Clark Worldwide, Inc.",
+  "Targus Group International",
+  "Team Wendy, Llc",
+  "Gehring Textiles Inc",
+  "Yates; Paul M.",
+  "Cleveland Clinic Foundation",
+  "Second Chance Body Armor, Inc.",
+  "Sport Maska Inc.",
+  "Extrude Hone Corporation",
+  "Fogelberg; Val O.",
+  "Accu-Med Technologies, Inc.",
+  "Asics Corp",
+  "Kathleen L. Coalter",
+  "Daniel P. Farrell",
+  "Edward L. Gardiner",
+  "Ellis Frampton E Iii",
+  "Spalding Sports Worldwide, Inc.",
+  "Spalding Sports Worldwide, Inc.",
+  "Antonino Alfieri",
+  "Laura Crane",
+  "Schering-Plough Healthcare Products",
+  "Laura Crane",
+  "Prevent Products, Inc.",
+  "Plum Enterprises, Inc.",
+  "Louis Garneau",
+  "Lourdes M. Dillard",
+  "Weille Et Fils Ets",
+  "Kimberly-Clark Worldwide, Inc.",
+  "Bob Turudich",
+  "Hardt John C.",
+  "Louis Garneau",
+  "Wayne B. Sargent",
+  "Mark Hubert Alvin",
+  "Spotrend Co., Ltd.",
+  "刘添安",
+  "Paul M. Yates",
+  "Schering-Plough Healthcare Products, Inc.",
+  "Pti Materials Llc",
+  "Davis John W.",
+  "Design Blue Ltd.",
+  "Design Blue Ltd.,",
+  "Design Blue Ltd.",
+  "Poe Charles A.",
+  "Hector Cantu, Jr.",
+  "Pittsburgh Plastics Manufacturing, Inc.",
+  "Zona James B",
+  "Futago Shoji Co., Ltd.",
+  "Hwi Kim",
+  "Lashoto Henry G.",
+  "Rawlings Sporting Goods Company, Inc.",
+  "Liquicell Technologies, Inc.",
+  "Euroin di Paludetto Renato",
+  "Cocona, Inc.",
+  "Remploy Limited",
+  "Michael Melts",
+  "Nikola Lakic",
+  "Terry Alan Vernoy",
+  "Thomas Jeffry Lesosky",
+  "Thomas Jeffry Lesosky",
+  "Jacob A. Martinez And John C. Hardt",
+  "Mjd Innovations, L.L.C.",
+  "Toklat Originals, Inc.",
+  "E-Z Gard Industries, Inc..",
+  "Tadin Anthony G.",
+  "Otto Bock Scandinavia Ab",
+  "University Of Delaware",
+  "Design Blue Limited",
+  "Grisoni Bernard F",
+  "Schering Plough Healthcare Products, Inc.",
+  "Impact Innovative Products, Llc",
+  "Impact Innovative Products, Llc",
+  "Andrews Elizabeth M",
+  "Impact Innovative Products, Llc",
+  "Weissenborn, Stephanie",
+  "Khantzis Carlos A.",
+  "Franklin Sports, Inc.",
+  "Tytex A/S",
+  "Andrew D. Park",
+  "Shock Doctor, Inc.",
+  "Shock Doctor, Inc.",
+  "Shock Doctor, Inc.",
+  "Shock Doctor, Inc.",
+  "Shock Doctor Inc.",
+  "Fallgard, Llc",
+  "Louis Garneau",
+  "Louis Garneau",
+  "Ла Пуэнтик Интернэшнл, Лтд",
+  "The United States Of America As Represented By The Secretary Of The Navy",
+  "Hillerich & Bradsby Co.",
+  "Impact Innovative Products, Llc",
+  "Dreamwell, Ltd.",
+  "Nordt Development Co., Ltd.",
+  "Nordt Development Co., Llc",
+  "Nordt Development Co., Llc",
+  "Polcek Norma E",
+  "Travel Caddy, Inc.",
+  "Travel Caddy, Inc.",
+  "Travel Caddy, Inc.",
+  "Travel Caddy, Inc., D/B/A Travelon",
+  "Travel Caddy, Inc.",
+  "Travel Caddy, Inc.",
+  "Intellectual Property Holdings, Llc",
+  "Poc Sweden Ab",
+  "Hillerich & Bradsby Co.",
+  "The Timberland Company",
+  "Tytex A/S",
+  "Shock Doctor, Inc.",
+  "Pinwrest Development Group, Llc",
+  "Matthew Aaron Sonner",
+  "Sidi Sport S.R.L.",
+  "Sheryl Rudolph",
+  "Werner Schwarze",
+  "Lundy Charles E Jr",
+  "Harald Scheffer",
+  "World Properties, Inc.",
+  "Larson Rick G",
+  "The Hanson Group, Llc",
+  "Keiko Imai",
+  "Cheskin Melvyn P",
+  "Fox Racing, Inc.",
+  "Maria Antonietta Fusco",
+  "The Grandoe Corporation",
+  "Fox Richard B",
+  "Polyworks, Incorporated",
+  "Dow Corning Corporation",
+  "Honeywell International Inc.",
+  "Nike, Inc.",
+  "Brightwake Limited",
+  "Fernando Héctor Andujar",
+  "Lenzing Aktiengesellschaft",
+  "Warwick Mills, Inc.",
+  "株式会社アシックス",
+  "Schering-Plough Healthcare Products, Inc.",
+  "Design Blue Limited",
+  "Soren Vindriis",
+  "Honeywell International Inc.",
+  "林豊棋",
+  "Polyworks, Inc.",
+  "Nike, Inc.",
+  "Patrick Brassill",
+  "G-Form, LLC",
+  "Polyworks, Inc.",
+  "G-Form, LLC",
+  "Polyworks, Inc.",
+  "G-Form, LLC",
+  "Spencer Brycen L",
+  "Haskin Marvin E",
+  "Pacific Market International, Llc",
+  "Nitto Denko Corporation",
+  "Smith Charles A",
+  "Athena Pacific, Llc",
+  "Supracor, Inc.",
+  "Spenco Medical Corporation",
+  "Warrior Sports, Inc.",
+  "Carina Jonsson",
+  "李大任",
+  "Ginger Guerra",
+  "Nike, Inc.",
+  "Jeffrey Sasaki",
+  "Honeywell International Inc.",
+  "Polyworks, Inc",
+  "Polyworks, Incorporated",
+  "E. I. Du Pont De Nemours And Company",
+  "ConfiHips, LLC",
+  "Comfihips, Llc",
+  "Biomod Inc.",
+  "Shock Doctor, Inc.",
+  "Samsill Corporation",
+  "Milliken & Company",
+  "Schering-Plough Healthcare Products, Inc",
+  "Brian Edward Kamradt",
+  "hong-ming Zhang",
+  "John Saranga",
+  "Brian Edward Kamradt",
+  "Kamradt Brian E",
+  "Nike, Inc.",
+  "Dainese S.p.A.",
+  "Patrick Noel Daly",
+  "Patrick Noel Daly",
+  "Lilo Ben-Zicron",
+  "Lineweight Llc",
+  "Busi Giovanni S.R.L.",
+  "Fiegener John D",
+  "Adidas AG",
+  "Adidas AG",
+  "Shock Doctor, Inc.",
+  "Nike, Inc.",
+  "Wright Materials Research Co.",
+  "Shock Doctor, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "E. I. Du Pont De Nemours And Company",
+  "Soldier Technology and Armor Research Industries, LLC",
+  "Anderson Kenneth K",
+  "Under Armour, Inc.",
+  "Shock Doctor, Inc.",
+  "Shock Doctor, Inc.",
+  "Shock Doctor, Inc.",
+  "Siebert, Birgit",
+  "Shock Doctor, Inc.",
+  "Shock Doctor, Inc.",
+  "Shock Doctor, Inc.",
+  "Intellectual Property Holdings, Llc",
+  "G-Form, LLC",
+  "G-Form, LLC",
+  "FotoFinder Systems GmbH",
+  "G-Form, LLC",
+  "G-Form, LLC",
+  "G-Form, LLC",
+  "Pro-Systems S.p.A.",
+  "Shock Doctor, Inc.",
+  "Nike, Inc.",
+  "Damian Loth",
+  "Paul Boye Technologies",
+  "Shock Doctor, Inc.",
+  "Innovation Dynamics LLC",
+  "刘先德",
+  "Shock Doctor, Inc.",
+  "Gerry Hogg",
+  "Shock Doctor, Inc.",
+  "Shock Doctor, Inc.",
+  "Shock Doctor, Inc.",
+  "Nicolon Corporation d/b/a TenCate Geosynthetics North America",
+  "G-Form, LLC",
+  "G-Form, LLC",
+  "G-Form, LLC",
+  "G-Form, LLC",
+  "John Saranga",
+  "Scott Sports S.A.",
+  "Storelli Sports Llc",
+  "G-Form, LLC",
+  "G-Form, LLC",
+  "G-Form, LLC",
+  "G-Form, LLC",
+  "G-Form, LLC",
+  "Hexonia Gmbh",
+  "Iw Nz Holdings Limited",
+  "Stance, Inc.",
+  "Design Blue Limited",
+  "G-Form, LLC",
+  "Turadj Taghavinia",
+  "Ts Tech Co., Ltd.",
+  "Xtech Protective Equipment Llc",
+  "翔旭國際股份有限公司",
+  "Proactive Solutions Management, LLC",
+  "Thin Gold Line, Inc.",
+  "Out West-Livin' Wild, Llc",
+  "Nike, Inc.",
+  "Out West-Livin' Wild, Llc",
+  "Tommyco Kneepads, Inc."
+ ],
+ "assignee_current": [
+  "G Form LLC"
+ ],
+ "application": "US15/208,581",
+ "priority_date": "2010-08-11",
+ "filing_date": "2016-07-12",
+ "publication_date": "2017-09-26",
+ "grant_date": "2017-09-26",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2031-08-11",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "Disclosed herein are conformable protection pads, which can be integrated into articles such as clothing and protective cases. An exemplary cushioning pad can include an upper layer and a lower layer and cushioning material therebetween in a first cushioning region and one or more second cushioning regions, and one or more grooves between the first cushioning region and the second cushioning regions to enable articulation of the second cushioning regions relative to the first cushioning region.",
+ "family": [
+  "AU2011289321A1",
+  "AU2011289321B2",
+  "AU2016204255A1",
+  "AU2018201029A1",
+  "AU2018201029B2",
+  "AU2018204915A1",
+  "BR112013003368A2",
+  "CA2807987A1",
+  "CA2807987C",
+  "CN103153602A",
+  "CN103153602B",
+  "CN106617374A",
+  "CN106617374B",
+  "EA028487B1",
+  "EA201390229A1",
+  "EP2603378A1",
+  "EP2603378A4",
+  "EP2603378B1",
+  "IL224664B",
+  "IL264200A",
+  "IL264200B",
+  "JP2013535304A",
+  "JP2017006688A",
+  "JP2019052412A",
+  "JP5976646B2",
+  "KR101916227B1",
+  "KR20130096269A",
+  "MX2013001638A",
+  "MX352694B",
+  "MX391328B",
+  "NZ607978A",
+  "SG187799A1",
+  "TW201228691A",
+  "TW201713399A",
+  "TWI549727B",
+  "TWI607786B",
+  "US20120084896A1",
+  "US20160316828A1",
+  "US20160317898A1",
+  "US9770642B2",
+  "US9782662B2",
+  "US9908028B2",
+  "WO2012021737A1",
+  "ZA201301746B"
+ ],
+ "cites": [
+  {
+   "pn": "US822138A",
+   "title": "Arch-supporter."
+  },
+  {
+   "pn": "US1462534A",
+   "title": "Arch supporter"
+  },
+  {
+   "pn": "US1596347A",
+   "title": "Shoe-tread-forming sheet and mold therefor"
+  },
+  {
+   "pn": "US2771691A",
+   "title": "Cushioned foot protector"
+  },
+  {
+   "pn": "US3772704A",
+   "title": "Protective pad for the leg and ankle"
+  },
+  {
+   "pn": "US3921222A",
+   "title": "Rib cage protector pad"
+  },
+  {
+   "pn": "US3997214A",
+   "title": "Bicycle seat"
+  },
+  {
+   "pn": "US4084586A",
+   "title": "Tubular support for enclosing a body member"
+  },
+  {
+   "pn": "GB1556245A",
+   "title": "Protective shields"
+  },
+  {
+   "pn": "US4292735A",
+   "title": "Method of manufacturing a coplanar photocoupler"
+  },
+  {
+   "pn": "US4306315A",
+   "title": "Shin guard"
+  },
+  {
+   "pn": "US4397636A",
+   "title": "Body surfing shirt"
+  },
+  {
+   "pn": "US4471538A",
+   "title": "Shock absorbing devices using rheopexic fluid"
+  },
+  {
+   "pn": "US4476858A",
+   "title": "Shoe-foot interface"
+  },
+  {
+   "pn": "US4481679A",
+   "title": "Rib protector"
+  },
+  {
+   "pn": "US4602384A",
+   "title": "Aquatic attack protection suit and material therefor"
+  },
+  {
+   "pn": "JPS6226193A",
+   "title": "Elimination of ice formed on upper structure of ship"
+  },
+  {
+   "pn": "US4700407A",
+   "title": "Protective garment"
+  },
+  {
+   "pn": "US4751748A",
+   "title": "Shin guards"
+  },
+  {
+   "pn": "US4788972A",
+   "title": "Padding for an orthopedic support device"
+  },
+  {
+   "pn": "DE8524366U1",
+   "title": "Shock protection pads, especially for attachment to shock-sensitive body parts of athletes"
+  },
+  {
+   "pn": "US4989266A",
+   "title": "Body armor insert"
+  },
+  {
+   "pn": "US5007111A",
+   "title": "Shock absorbing boot and cushioning material"
+  },
+  {
+   "pn": "US5007108A",
+   "title": "Chest protector"
+  },
+  {
+   "pn": "US5052053A",
+   "title": "Garment for aquatic activities having increased elasticity and method of making same"
+  },
+  {
+   "pn": "GB2246282A",
+   "title": "Improvements in protective clothing"
+  },
+  {
+   "pn": "DE9110695U1",
+   "title": "Spinal armor"
+  },
+  {
+   "pn": "JPH04110505A",
+   "title": "Corrosion preventing method of boiler"
+  },
+  {
+   "pn": "WO1992005717A1",
+   "title": "Body protective device"
+  },
+  {
+   "pn": "US5108076A",
+   "title": "Anatomical multilayer bicycle seat"
+  },
+  {
+   "pn": "WO1993002332A1",
+   "title": "Impact/resistant non-metallic shield"
+  },
+  {
+   "pn": "US5203607A",
+   "title": "Bicycle seat"
+  },
+  {
+   "pn": "US5233845A",
+   "title": "Three dimensional, detailed, sculptured jewelry"
+  },
+  {
+   "pn": "US5282326A",
+   "title": "Removeable innersole for footwear"
+  },
+  {
+   "pn": "DE9412960U1",
+   "title": "Knee protection device, especially for motorcyclists"
+  },
+  {
+   "pn": "CA2120178A1",
+   "title": "Unitarily constructed carpet flange with self-closing flap covers for a floor box wiring fitting"
+  },
+  {
+   "pn": "DE9218532U1",
+   "title": "Protector"
+  },
+  {
+   "pn": "US5419161A",
+   "title": "Articular bandage having waxy structure inserts"
+  },
+  {
+   "pn": "USD360285S",
+   "title": "Knee pad"
+  },
+  {
+   "pn": "US5443883A",
+   "title": "Ballistic panel"
+  },
+  {
+   "pn": "US5477559A",
+   "title": "Extensible shin guard"
+  },
+  {
+   "pn": "US5477558A",
+   "title": "Multilayer grooved protector for body joints"
+  },
+  {
+   "pn": "US5497511A",
+   "title": "Protective pants for the hip"
+  },
+  {
+   "pn": "WO1996020615A1",
+   "title": "Trousers with hip protectors"
+  },
+  {
+   "pn": "US5551082A",
+   "title": "Protective athletic pants having diagonal protect pads around hip, buttocks and thigh areas"
+  },
+  {
+   "pn": "US5594954A",
+   "title": "Knee-pad and elbow-pad"
+  },
+  {
+   "pn": "US5599290A",
+   "title": "Bone fracture prevention garment and method"
+  },
+  {
+   "pn": "US5611080A",
+   "title": "Limb protector"
+  },
+  {
+   "pn": "US5619748A",
+   "title": "Ballistic vest"
+  },
+  {
+   "pn": "US5636377A",
+   "title": "Hip protection device for the elderly"
+  },
+  {
+   "pn": "US5640714A",
+   "title": "Lower leg protection garment formed from materials having strong and weak straining forces"
+  },
+  {
+   "pn": "WO1997033493A1",
+   "title": "Flexible lightweight protective pad"
+  },
+  {
+   "pn": "US5689836A",
+   "title": "Athletic protective undergarment"
+  },
+  {
+   "pn": "US5689828A",
+   "title": "Protective glove for baseball"
+  },
+  {
+   "pn": "US5713143A",
+   "title": "Orthotic system"
+  },
+  {
+   "pn": "US5717997A",
+   "title": "Hip pad for protecting greater trochanter from impact"
+  },
+  {
+   "pn": "US5720518A",
+   "title": "Universal bike and exercycle seat cushion accessory"
+  },
+  {
+   "pn": "US5724670A",
+   "title": "Multi-component ballistic vest"
+  },
+  {
+   "pn": "EP0846425A1",
+   "title": "Protector for motorcyclists"
+  },
+  {
+   "pn": "US5789327A",
+   "title": "Armor panel"
+  },
+  {
+   "pn": "US5796028A",
+   "title": "Soft body armor"
+  },
+  {
+   "pn": "WO1998041118A1",
+   "title": "Flexible lightweight protective pad with energy absorbing inserts"
+  },
+  {
+   "pn": "US5819312A",
+   "title": "Hand protection device"
+  },
+  {
+   "pn": "EP0872190A2",
+   "title": "Protector with fastening means"
+  },
+  {
+   "pn": "US5829073A",
+   "title": "Toilet training kit"
+  },
+  {
+   "pn": "US5834273A",
+   "title": "Heat-stable and water soluble modified enzymes"
+  },
+  {
+   "pn": "USD406407S",
+   "title": "Elbow guard"
+  },
+  {
+   "pn": "US5918310A",
+   "title": "Body protective garment"
+  },
+  {
+   "pn": "US5921945A",
+   "title": "Splint/therapeutic device"
+  },
+  {
+   "pn": "US5926842A",
+   "title": "Ballistic vest"
+  },
+  {
+   "pn": "US5943706A",
+   "title": "Helmet"
+  },
+  {
+   "pn": "US6000055A",
+   "title": "Multiaxial, multilayer fabric suitable for being used for ballistic uses and process for producing said fabric"
+  },
+  {
+   "pn": "US6007149A",
+   "title": "Bicycle saddle with adjustable cushioning"
+  },
+  {
+   "pn": "US6030035A",
+   "title": "Cushioned bicycle saddle with contoured seat"
+  },
+  {
+   "pn": "US6065152A",
+   "title": "Athletic shin guard"
+  },
+  {
+   "pn": "US6079056A",
+   "title": "Air cushioning device for sports use"
+  },
+  {
+   "pn": "US6103641A",
+   "title": "Blunt trauma reduction fabric for body armor"
+  },
+  {
+   "pn": "USD430362S",
+   "title": "Protective elbow pad"
+  },
+  {
+   "pn": "US6131734A",
+   "title": "Carrying case for portable computer and impact resistant cushions for use therein"
+  },
+  {
+   "pn": "US6151710A",
+   "title": "Multi-component lightweight ballistic resistant garment"
+  },
+  {
+   "pn": "US6154889A",
+   "title": "Protective helmet"
+  },
+  {
+   "pn": "US6176025B1",
+   "title": "Cushioning system for golf shoes"
+  },
+  {
+   "pn": "US6192519B1",
+   "title": "Athletic sports pad"
+  },
+  {
+   "pn": "US6196986B1",
+   "title": "Foot protector for sand soccer"
+  },
+  {
+   "pn": "US6195809B1",
+   "title": "Hip-pad for protection of greater trochanter"
+  },
+  {
+   "pn": "US6219842B1",
+   "title": "Combined puncture resistant and a ballistic resistant protective garment"
+  },
+  {
+   "pn": "US20010015022A1",
+   "title": "Cushioning system for golf shoes"
+  },
+  {
+   "pn": "US6279160B1",
+   "title": "Knee and elbow protector"
+  },
+  {
+   "pn": "US6282729B1",
+   "title": "Waist protection member"
+  },
+  {
+   "pn": "US6289524B1",
+   "title": "Padded protective garment"
+  },
+  {
+   "pn": "US6295654B1",
+   "title": "Protective sports garment"
+  },
+  {
+   "pn": "US20010045028A1",
+   "title": "Gel insoles with lower heel and toe recesses having thin spring walls"
+  },
+  {
+   "pn": "US6324703B1",
+   "title": "Strong, soft, tear resistant insulating compositions and composites for extreme cold weather use"
+  },
+  {
+   "pn": "US20010052146A1",
+   "title": "Seat pad for cyclist pant, and process of manufacture thereof"
+  },
+  {
+   "pn": "CN2487255Y",
+   "title": "A fully cushioned, ventilated functional shoe"
+  },
+  {
+   "pn": "FR2815519A3",
+   "title": "Body protector, comprises slabs of synthetic foam enclosed between two layers of supple material, one being resistant to abrasion"
+  },
+  {
+   "pn": "US6408446B1",
+   "title": "Protective garment for the hip area"
+  },
+  {
+   "pn": "US20020092203A1",
+   "title": "Insole with rebounding and cushioning areas and adjustable arch support"
+  },
+  {
+   "pn": "US20020092199A1",
+   "title": "Disposable shoe liner"
+  },
+  {
+   "pn": "US6422647B1",
+   "title": "Bicycle seat"
+  },
+  {
+   "pn": "USD463886S1",
+   "title": "Shin and knee guard"
+  },
+  {
+   "pn": "US20020139009A1",
+   "title": "Phat tongueTM"
+  },
+  {
+   "pn": "US6460207B1",
+   "title": "Anti-SIDS pediatric headrest"
+  },
+  {
+   "pn": "USD472678S1",
+   "title": "Shin guard"
+  },
+  {
+   "pn": "US6547327B1",
+   "title": "Breathable cushion"
+  },
+  {
+   "pn": "US20030070321A1",
+   "title": "Insert molding apparatus and method"
+  },
+  {
+   "pn": "US6560781B1",
+   "title": "Baseball catcher's foot and toe guard"
+  },
+  {
+   "pn": "US20030121180A1",
+   "title": "Elastomeric, energy management cushion"
+  },
+  {
+   "pn": "US20030136025A1",
+   "title": "Footwear insoles"
+  },
+  {
+   "pn": "US20030167548A1",
+   "title": "Body protective device"
+  },
+  {
+   "pn": "US20030188373A1",
+   "title": "High breathability cyclist hand glove"
+  },
+  {
+   "pn": "US6631568B2",
+   "title": "Insole for fitness and recreational walking"
+  },
+  {
+   "pn": "EP1369149A1",
+   "title": "Protection device"
+  },
+  {
+   "pn": "US6701529B1",
+   "title": "Smart padding system utilizing an energy absorbent medium and articles made therefrom"
+  },
+  {
+   "pn": "DE20315786U1",
+   "title": "Torso protection device for motorcyclists, cyclists and riders on horseback comprise plates which consist of a carbon-fiber composite and are insertable into a vest type garment"
+  },
+  {
+   "pn": "US6729164B2",
+   "title": "Sporting stocking and knitting method thereof"
+  },
+  {
+   "pn": "US20040118017A1",
+   "title": "Insole with improved cushioning and anatomical centering device"
+  },
+  {
+   "pn": "US20040161989A1",
+   "title": "Anti-projectile barrier fabric and method"
+  },
+  {
+   "pn": "US6786126B2",
+   "title": "Ballistic resistant materials and method of manufacture"
+  },
+  {
+   "pn": "US20040181971A1",
+   "title": "Footbed"
+  },
+  {
+   "pn": "US20040194344A1",
+   "title": "User-customizable insoles for footwear and method of customizing insoles"
+  },
+  {
+   "pn": "WO2004089132A1",
+   "title": "Joint protector and protective pad therefore"
+  },
+  {
+   "pn": "US6820279B2",
+   "title": "Kneepad"
+  },
+  {
+   "pn": "US6852102B1",
+   "title": "Disposable adult undergarment affording hip protection"
+  },
+  {
+   "pn": "US20050034330A1",
+   "title": "Running shoes, hiking shoes and boots, snowboard boots, alpine boots, hiking boots, and the like, having waterproof/breathable moisture transfer characteristics"
+  },
+  {
+   "pn": "US20050039349A1",
+   "title": "Ball of foot shoe inserts"
+  },
+  {
+   "pn": "US6861379B1",
+   "title": "Breathable neoprene substitute"
+  },
+  {
+   "pn": "US6859948B2",
+   "title": "Hip protector system"
+  },
+  {
+   "pn": "US20050086838A1",
+   "title": "Shoe sole to improve walking, sensory response of the toes, and help develop leg muscles"
+  },
+  {
+   "pn": "US6891078B1",
+   "title": "Therapeutic compressive cushions having buckwheat hulls therein"
+  },
+  {
+   "pn": "USD505534S1",
+   "title": "Sports glove"
+  },
+  {
+   "pn": "US6912729B2",
+   "title": "Leg guard"
+  },
+  {
+   "pn": "EP1550836A1",
+   "title": "Non-ceramic hard armor composite"
+  },
+  {
+   "pn": "US20050203454A1",
+   "title": "Hip protection device"
+  },
+  {
+   "pn": "US20050210570A1",
+   "title": "Seat pad for cyclist garment and method of manufacture"
+  },
+  {
+   "pn": "US20050217142A1",
+   "title": "Shoe sole orthotic structures and computer controlled compartments"
+  },
+  {
+   "pn": "US20050234380A1",
+   "title": "Proection pad for the trochantheric region and device comprising the pad"
+  },
+  {
+   "pn": "US6959453B2",
+   "title": "Hockey glove"
+  },
+  {
+   "pn": "US6976321B1",
+   "title": "Adjustable air cushion insole with additional upper chamber"
+  },
+  {
+   "pn": "US20060010608A1",
+   "title": "Mattress with removable top"
+  },
+  {
+   "pn": "US20060026867A1",
+   "title": "Cushioned insole"
+  },
+  {
+   "pn": "US20060026864A1",
+   "title": "Ultra-thin liquid-filled insole interface"
+  },
+  {
+   "pn": "US7000259B2",
+   "title": "Sports glove with padding"
+  },
+  {
+   "pn": "US7000253B1",
+   "title": "Glove with wrist protector"
+  },
+  {
+   "pn": "US7010811B1",
+   "title": "Lightweight soft body-armor product"
+  },
+  {
+   "pn": "US7022096B1",
+   "title": "Ankle pad"
+  },
+  {
+   "pn": "USD518623S1",
+   "title": "Glove pad"
+  },
+  {
+   "pn": "US20060107553A1",
+   "title": "Shoe footbed system and method with interchangeable cartridges"
+  },
+  {
+   "pn": "US7096508B2",
+   "title": "Kneepad"
+  },
+  {
+   "pn": "US7100216B2",
+   "title": "Garment with energy dissipating conformable padding"
+  },
+  {
+   "pn": "US7107626B1",
+   "title": "Yoga socks"
+  },
+  {
+   "pn": "JP3125428U",
+   "title": "protector"
+  },
+  {
+   "pn": "US7114189B1",
+   "title": "Knee protector"
+  },
+  {
+   "pn": "US20060228538A1",
+   "title": "Waterproof/breathable technical apparel"
+  },
+  {
+   "pn": "US20060230488A1",
+   "title": "Equestrian riding breeches garment and method for its manufacture"
+  },
+  {
+   "pn": "US20060277801A1",
+   "title": "Insole"
+  },
+  {
+   "pn": "US20070022630A1",
+   "title": "Arch support insole"
+  },
+  {
+   "pn": "US20070028487A1",
+   "title": "Under Vehicle Snow-Shovel"
+  },
+  {
+   "pn": "US7181770B2",
+   "title": "Knee pad construction"
+  },
+  {
+   "pn": "US20070066786A1",
+   "title": "Methods of preparing and using polyurea elastomers"
+  },
+  {
+   "pn": "US20070067895A1",
+   "title": "Device for protecting of the hips"
+  },
+  {
+   "pn": "US20070107261A1",
+   "title": "Shoe insole"
+  },
+  {
+   "pn": "US20070124960A1",
+   "title": "Multilayered footwear"
+  },
+  {
+   "pn": "US20070174953A1",
+   "title": "Seat pad for cyclist garment and method of manufacture"
+  },
+  {
+   "pn": "EP1847796A1",
+   "title": "A stratum to be used in ballistic elements and a ballistic element containing it"
+  },
+  {
+   "pn": "CN200976876Y",
+   "title": "Multifunctional Chip Pad"
+  },
+  {
+   "pn": "US7300893B2",
+   "title": "Armor including a strain rate hardening elastomer"
+  },
+  {
+   "pn": "US20080034614A1",
+   "title": "Methods of making polymeric articles and polymeric articles formed thereby"
+  },
+  {
+   "pn": "US20080047164A1",
+   "title": "Cushioning insole adjustment kit"
+  },
+  {
+   "pn": "US20080072359A1",
+   "title": "Knee pad constructions"
+  },
+  {
+   "pn": "USD566484S1",
+   "title": "Food container"
+  },
+  {
+   "pn": "US7376978B2",
+   "title": "Knee pad construction"
+  },
+  {
+   "pn": "US7381460B2",
+   "title": "Energy absorbing material"
+  },
+  {
+   "pn": "USD572430S1",
+   "title": "Shorts having stripes"
+  },
+  {
+   "pn": "US20080166524A1",
+   "title": "Thermoformed cushioning material and method of making"
+  },
+  {
+   "pn": "CN201088697Y",
+   "title": "Pad for human body recoverying"
+  },
+  {
+   "pn": "US20080184467A1",
+   "title": "Athletic protective undergarment"
+  },
+  {
+   "pn": "RU2335260C2",
+   "title": "Elastic material for compression bandages and analogous products"
+  },
+  {
+   "pn": "US20080256687A1",
+   "title": "Helmet"
+  },
+  {
+   "pn": "US20080271340A1",
+   "title": "Gel Insole"
+  },
+  {
+   "pn": "US20080299163A1",
+   "title": "Anti-Fomitic Device Incorporating Anti-Microbial Metals"
+  },
+  {
+   "pn": "USD582608S1",
+   "title": "Protective pad for sportswear"
+  },
+  {
+   "pn": "EP2014702A1",
+   "title": "Resin for optical semiconductor element encapsulation containing polyborosiloxane"
+  },
+  {
+   "pn": "US20090025254A1",
+   "title": "Orthotic insole assembly"
+  },
+  {
+   "pn": "US20090025255A1",
+   "title": "Plantar wearable with open shoes"
+  },
+  {
+   "pn": "US20090039688A1",
+   "title": "Cushioning medallions, methods of making and methods of using"
+  },
+  {
+   "pn": "US20090049712A1",
+   "title": "Orthotic foot device with removable support components and method of making same"
+  },
+  {
+   "pn": "US7498276B2",
+   "title": "Advanced body armor utilizing shear thickening fluids"
+  },
+  {
+   "pn": "US20090056002A1",
+   "title": "Shock Absorbent for Protective Pad and Protective Pad and Protective Clothes Using the Same"
+  },
+  {
+   "pn": "US7500274B1",
+   "title": "Equestrian pants"
+  },
+  {
+   "pn": "US20090077707A1",
+   "title": "Shin Guard"
+  },
+  {
+   "pn": "WO2009041907A1",
+   "title": "Device for protection"
+  },
+  {
+   "pn": "US7516562B2",
+   "title": "Multi-function cycling shoe"
+  },
+  {
+   "pn": "US20090094856A1",
+   "title": "Integrated, cumulative-force-mitigating apparatus, system, and method for substantially-inclined shoes"
+  },
+  {
+   "pn": "US7530182B2",
+   "title": "Molded gasket for footwear"
+  },
+  {
+   "pn": "US20090119817A1",
+   "title": "Ballistic elbow and knee guards"
+  },
+  {
+   "pn": "US20090126066A1",
+   "title": "Kneepad with protective flexible outer cover"
+  },
+  {
+   "pn": "USD593258S1",
+   "title": "Shin guard"
+  },
+  {
+   "pn": "US20090162651A1",
+   "title": "Silicone compositions, methods of manufacture, and articles formed therefrom"
+  },
+  {
+   "pn": "TWM361240U",
+   "title": "Protector structure of bicycle pants"
+  },
+  {
+   "pn": "US20090186189A1",
+   "title": "Hydroentangled Product Comprising Cellulose Fibers"
+  },
+  {
+   "pn": "US7601654B2",
+   "title": "Molded ballistic panel with enhanced structural performance"
+  },
+  {
+   "pn": "USD602210S1",
+   "title": "Knee or elbow protector"
+  },
+  {
+   "pn": "US20090255625A1",
+   "title": "Deep draw method of making impact and vibration absorbing articles and the articles formed thereby"
+  },
+  {
+   "pn": "US7622405B1",
+   "title": "High performance same fiber composite hybrids by varying resin content only"
+  },
+  {
+   "pn": "US20090307829A1",
+   "title": "Compliant impact protection pad"
+  },
+  {
+   "pn": "US7637884B2",
+   "title": "Shirt, pants and jumpsuit having expandable framework"
+  },
+  {
+   "pn": "US20100095433A1",
+   "title": "Hockey short with integral garter"
+  },
+  {
+   "pn": "WO2010044849A1",
+   "title": "Transparent carrying case for portable electronic devices"
+  },
+  {
+   "pn": "US7708708B2",
+   "title": "Donning potentiating support with expandable framework fastened to garment"
+  },
+  {
+   "pn": "US20100132099A1",
+   "title": "Energy absorbing blends"
+  },
+  {
+   "pn": "US20100146816A1",
+   "title": "Footwear insole for high heel shoes"
+  },
+  {
+   "pn": "US20100159192A1",
+   "title": "Adhesive laminates and applications thereof"
+  },
+  {
+   "pn": "US7757307B2",
+   "title": "Jock support short"
+  },
+  {
+   "pn": "US20100205831A1",
+   "title": "Triple Density Gel Insole"
+  },
+  {
+   "pn": "US20100226947A1",
+   "title": "Articles of manufacture releasing an active ingredient"
+  },
+  {
+   "pn": "EP2229828A1",
+   "title": "Wearable protection device"
+  },
+  {
+   "pn": "WO2010106103A1",
+   "title": "Cushion, kit and method of manufacture"
+  },
+  {
+   "pn": "DE202010005301U1",
+   "title": "Elastic pants for gymnastics training with a somersault belt"
+  },
+  {
+   "pn": "US20100269237A1",
+   "title": "Balistic Jacket and Protective Panels System"
+  },
+  {
+   "pn": "US7827704B2",
+   "title": "Methods of making polymeric articles and polymeric articles formed thereby"
+  },
+  {
+   "pn": "USD626719S1",
+   "title": "Compression shorts"
+  },
+  {
+   "pn": "USD626718S1",
+   "title": "Compression shorts"
+  },
+  {
+   "pn": "US7845017B2",
+   "title": "Knee pad constructions"
+  },
+  {
+   "pn": "US20100306908A1",
+   "title": "Lacrosse shirt and protective pad assembly"
+  },
+  {
+   "pn": "WO2010140177A1",
+   "title": "Sock with one or more pockets"
+  },
+  {
+   "pn": "USD628769S1",
+   "title": "Compression shorts"
+  },
+  {
+   "pn": "USD630385S1",
+   "title": "Shin guard protection system"
+  },
+  {
+   "pn": "US7874239B2",
+   "title": "Mosaic extremity protection system with transportable solid elements"
+  },
+  {
+   "pn": "US7891026B1",
+   "title": "Athletic garment with articulated body protective underlayer"
+  },
+  {
+   "pn": "USD633279S1",
+   "title": "Hockey short"
+  },
+  {
+   "pn": "USD633688S1",
+   "title": "Compression shorts"
+  },
+  {
+   "pn": "US20110061154A1",
+   "title": "Cushioning Elements For Apparel And Other Products"
+  },
+  {
+   "pn": "US20110067160A1",
+   "title": "Apparel Incorporating A Protective Element"
+  },
+  {
+   "pn": "US7917971B2",
+   "title": "Energy absorbing and displacing structure for athletic protective equipment"
+  },
+  {
+   "pn": "US7937768B2",
+   "title": "Flexible shin guard"
+  },
+  {
+   "pn": "US7958812B2",
+   "title": "Flexible spike and ballistic resistant panel"
+  },
+  {
+   "pn": "WO2011082201A1",
+   "title": "Enhanced lightweight ballistic materials"
+  },
+  {
+   "pn": "US20110167548A1",
+   "title": "Chest protector"
+  },
+  {
+   "pn": "US20110167529A1",
+   "title": "Padded arm and leg protectors"
+  },
+  {
+   "pn": "US20110180744A1",
+   "title": "Exothermic-Enhanced Articles and Methods for Making the Same"
+  },
+  {
+   "pn": "US20110209275A1",
+   "title": "Padding arrangement and method of making the same"
+  },
+  {
+   "pn": "US8015617B1",
+   "title": "Ballistic resistant body armor articles"
+  },
+  {
+   "pn": "US8039078B2",
+   "title": "Energy-absorbing pads"
+  },
+  {
+   "pn": "US20110252549A1",
+   "title": "Compression undergarment"
+  },
+  {
+   "pn": "CN202027317U",
+   "title": "Bowl mat"
+  },
+  {
+   "pn": "US20110283432A1",
+   "title": "Wrist guard with stiffener elements"
+  },
+  {
+   "pn": "US8065753B2",
+   "title": "Garment protection device and method for reducing the risk of bone fracture"
+  },
+  {
+   "pn": "DE202011109220U1",
+   "title": "Upper body protector for neck protectors"
+  },
+  {
+   "pn": "US8108951B2",
+   "title": "Wearable protective body appliance"
+  },
+  {
+   "pn": "US20120036619A1",
+   "title": "Helmet"
+  },
+  {
+   "pn": "WO2012021737A1",
+   "title": "Flexible cushioning pads, items incorporating such pads, and methods of making and using"
+  },
+  {
+   "pn": "US8124548B2",
+   "title": "Low weight and high durability soft body armor composite using silicone-based topical treatments"
+  },
+  {
+   "pn": "US8129293B2",
+   "title": "Impregnated flexible sheet material"
+  },
+  {
+   "pn": "USD656278S1",
+   "title": "Knee and shin protector"
+  },
+  {
+   "pn": "USD656685S1",
+   "title": "Wrist guard with stiffeners"
+  },
+  {
+   "pn": "US8141169B2",
+   "title": "Leg protection device"
+  },
+  {
+   "pn": "EP2436278A2",
+   "title": "Pad for a garment, padded garment and method"
+  },
+  {
+   "pn": "EP2439480A1",
+   "title": "Composite material for ballistic protection and method of preparation thereof"
+  },
+  {
+   "pn": "US20120090197A1",
+   "title": "Vibration dampening and pressure relieving innersole for cycling shoe"
+  },
+  {
+   "pn": "US20120096616A1",
+   "title": "Shin Guard Sleeve"
+  },
+  {
+   "pn": "US20120102613A1",
+   "title": "Compression sock"
+  },
+  {
+   "pn": "US20120111343A1",
+   "title": "Custom mouthguard"
+  },
+  {
+   "pn": "USD663072S1",
+   "title": "Soft chest protector"
+  },
+  {
+   "pn": "USD663102S1",
+   "title": "Pair of shorts"
+  },
+  {
+   "pn": "USD663101S1",
+   "title": "Compression undergarment"
+  },
+  {
+   "pn": "USD663486S1",
+   "title": "Custom mouthguard"
+  },
+  {
+   "pn": "USD663485S1",
+   "title": "Custom mouthguard"
+  },
+  {
+   "pn": "US20120174748A1",
+   "title": "Lightweight armor and ballistic projectile defense apparatus"
+  },
+  {
+   "pn": "US20120180181A1",
+   "title": "Compression shirt with roll-over sleeve"
+  },
+  {
+   "pn": "US20120198604A1",
+   "title": "Helmet omnidirectional energy management systems"
+  },
+  {
+   "pn": "USD665949S1",
+   "title": "Chest protector"
+  },
+  {
+   "pn": "USD669587S1",
+   "title": "External lens for cell phones"
+  },
+  {
+   "pn": "US20130011623A1",
+   "title": "Monolithic three-dimensional composite and method of making same"
+  },
+  {
+   "pn": "DE202013100788U1",
+   "title": "protector"
+  },
+  {
+   "pn": "US20130061377A1",
+   "title": "Slideable and abrasion resistant flexible impact absorbing cushioning pads, clothing incorporating such pads, and methods of making and using"
+  },
+  {
+   "pn": "US8408114B1",
+   "title": "Balistic shield"
+  },
+  {
+   "pn": "USD684323S1",
+   "title": "Soccer shin guard"
+  },
+  {
+   "pn": "US20130185839A1",
+   "title": "Leg guard assembly"
+  },
+  {
+   "pn": "US8499987B2",
+   "title": "Support element for a carry strap"
+  },
+  {
+   "pn": "WO2013116157A1",
+   "title": "Breathable impact absorbing cushioning and constructions"
+  },
+  {
+   "pn": "US20130244526A1",
+   "title": "Protective impact absorbing structures with internal reinforcement and materials therefor"
+  },
+  {
+   "pn": "US20130269075A1",
+   "title": "Conformable device for protecting a joint area of the human body"
+  },
+  {
+   "pn": "USD693064S1",
+   "title": "Mixed martial arts shinguard"
+  },
+  {
+   "pn": "US8672864B2",
+   "title": "Body support for spanning a hinge joint of the body comprising an elastically stretchable framework"
+  },
+  {
+   "pn": "US8726424B2",
+   "title": "Energy management structure"
+  },
+  {
+   "pn": "DE202014006528U1",
+   "title": "Multi-part, movably constructed leg-protector that can adapt to the movements of the player at the same time"
+  },
+  {
+   "pn": "WO2014153300A2",
+   "title": "Hip protective undergarments"
+  },
+  {
+   "pn": "USD717499S1",
+   "title": "Knee pad"
+  },
+  {
+   "pn": "US20140331387A1",
+   "title": "High performance sport socks including multiple fabrics, and methods of making and using same"
+  },
+  {
+   "pn": "US20150082523A1",
+   "title": "Breathable impact absorbing cushioning and constructions"
+  },
+  {
+   "pn": "US20150296899A1",
+   "title": "Limb protectors, methods of making and methods of using"
+  },
+  {
+   "pn": "US9254433B2",
+   "title": "Impact distributing mechanism"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US10144470B2",
+   "title": "Vehicle seat"
+  },
+  {
+   "pn": "TWI692409B",
+   "title": "Manufacture method of a buffer pad and the buffer pad"
+  },
+  {
+   "pn": "USD928417S1",
+   "title": "Protective pad"
+  },
+  {
+   "pn": "US20230332870A1",
+   "title": "Progressive stiffness energy distributing suspension of impact plate"
+  },
+  {
+   "pn": "US20250302140A1",
+   "title": "Vacuum system for article of footwear or apparel"
+  },
+  {
+   "pn": "US12507754B2",
+   "title": "Padded facemask shield"
+  },
+  {
+   "pn": "US12635738B2",
+   "title": "Outdoor base layer including integrated knee protection"
+  },
+  {
+   "pn": "US20260150919A1",
+   "title": "Knee pad"
+  },
+  {
+   "pn": "USD1135195S1",
+   "title": "Kneepad"
+  }
+ ],
+ "events": [
+  {
+   "date": "2016-07-12",
+   "type": "filed",
+   "title": "Application filed by G Form LLC"
+  },
+  {
+   "date": "2016-07-12",
+   "type": "priority",
+   "title": "Priority to US15/208,581"
+  },
+  {
+   "date": "2016-11-03",
+   "type": "publication",
+   "title": "Publication of US20160316828A1"
+  },
+  {
+   "date": "2017-09-26",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2017-09-26",
+   "type": "publication",
+   "title": "Publication of US9770642B2"
+  },
+  {
+   "date": "2017-12-13",
+   "type": "reassignment",
+   "title": "Assigned to ROSENTHAL & ROSENTHAL, INC."
+  },
+  {
+   "date": "2017-12-13",
+   "type": "reassignment",
+   "title": "Assigned to ROSENTHAL & ROSENTHAL, INC."
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2031-08-11",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}

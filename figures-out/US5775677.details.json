@@ -1,0 +1,861 @@
+{
+ "number": "US5775677",
+ "title": "Air or gas sprung and dampened shock absorber",
+ "inventors": [
+  "Arlo C. Englund"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Rockshox, Inc.",
+  "Rockshox, Inc.",
+  "Fox Factory, Inc.",
+  "Giant Mfg. Co., Ltd",
+  "K2 Bike, Inc.",
+  "Yevgeny Antonovsky",
+  "Dt Swiss Ag",
+  "Henry Graf",
+  "Maurer Sohne Gmbh & Co. Kg",
+  "Kayaba Industry Co., Ltd.",
+  "Dana Corporation",
+  "Yevgeny Antonovsky",
+  "Maverick American Llc",
+  "Fox Robert C.",
+  "Henry Graf",
+  "Ivers Douglas E.",
+  "Bell Helicopter Textron Inc",
+  "Arvinmeritor Technology, Llc",
+  "Henry Graf",
+  "Fox Factory, Inc.",
+  "Bfs Diversified Products, Llc",
+  "Diebolt International, Inc.",
+  "Gartner Bill J",
+  "Jose Gonzalez",
+  "Kayaba Industry Co., Ltd.",
+  "Fox Factory, Inc.",
+  "Mario Galasso",
+  "Hayes Bicycle Group, Inc.",
+  "Robust Systems Solutions, LLC",
+  "Mikkel Rolf Olof Niia",
+  "Andrew Laird",
+  "Firestone Industrial Products Company, Llc",
+  "姜雨",
+  "Specialized Bicycle Components, Inc.",
+  "Textron Innovations Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Eko Sport, Inc.",
+  "Trindade de Sousa Monteiro, Luciano",
+  "Eko Sport Inc.",
+  "Eko Sport, Inc.",
+  "卫德义",
+  "Showa Corporation",
+  "Eko Sport, Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Eko Sport, Inc.",
+  "Joshua J. Angell",
+  "Caterpillar Inc.",
+  "Kyb Corporation",
+  "Eko Sport, Inc.",
+  "Fox Factory, Inc.",
+  "Eko Sport, Inc.",
+  "Alfred Franklin Nibecker",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Henry Wenneborg Jr",
+  "Oran B Blankenship",
+  "Christian Wilson",
+  "Floyd L Reynolds",
+  "Julius Eisenbrand",
+  "Standard Computing Scale Company",
+  "Cosentino Joseph",
+  "Lucius F Wendelstadt",
+  "Braithwaite I & Son Eng Ltd",
+  "Charles R Post",
+  "Mercier Jean",
+  "George A Applegarth",
+  "Bendix-Westinghouse Automotive Air Brake Company",
+  "Koning Arie Adrianus De",
+  "Moulton Consultants Ltd",
+  "Bougeard Arthur",
+  "Archie L Albers",
+  "W E Hennells Company Inc",
+  "Guyton Ellis Hornsby",
+  "Chrysler France",
+  "Verin Ag",
+  "Stabilus Gmbh",
+  "Hector Oscar Duran",
+  "Arnold A. Cowan",
+  "Hennells Ransom J",
+  "Uhls Jimmie J",
+  "Lew Yon S",
+  "The United States Of America As Represented By The Secretary Of The Army",
+  "Stabilus Gmbh",
+  "Tokico Ltd.",
+  "Kayaba Kogyo Kabushiki Kaisha",
+  "Enidine Incorporated",
+  "Lew Yon S",
+  "Rail Car America, Inc.",
+  "Hartmann Dirck T",
+  "Sadao Kawamura",
+  "S.A.M.M. - Societe D'applications Des Machines Motrices",
+  "Guenther Hahn",
+  "Hartmann Dirck T",
+  "Costa Vince F",
+  "John Wang",
+  "Stabilus Gmbh",
+  "Rockshox, Inc.",
+  "Dan Ken Industrial Co., Ltd.",
+  "Jones Gwyndaf M",
+  "Nifco, Inc.",
+  "Axelson, Inc.",
+  "Boge Ag",
+  "Moore James D",
+  "Chen Tsai L",
+  "Diebolt International, Inc.",
+  "Browning Michael R S",
+  "Edmund Reeves",
+  "Halson Designs, Inc.",
+  "Stromsholmens Mekaniska Verkstad Ab",
+  "Manitou Mountain Bikes, Inc.",
+  "Chen; Tsai-Lie",
+  "Avm, Inc.",
+  "Manitou Mountain Bikes, Inc.",
+  "Showa Corporation",
+  "Stromsholmens Mekaniska Verkstad Ab",
+  "Avm, Inc.",
+  "Bendix-Westinghouse Automotive Air Brake Company",
+  "Henry Wenneborg Jr",
+  "Oran B Blankenship",
+  "Christian Wilson",
+  "Floyd L Reynolds",
+  "Julius Eisenbrand",
+  "Standard Computing Scale Company",
+  "Cosentino Joseph",
+  "Charles R Post",
+  "Lucius F Wendelstadt",
+  "Mercier Jean",
+  "Braithwaite I & Son Eng Ltd",
+  "George A Applegarth",
+  "Koning Arie Adrianus De",
+  "Bougeard Arthur",
+  "Moulton Consultants Ltd",
+  "Archie L Albers",
+  "W E Hennells Company Inc",
+  "Guyton Ellis Hornsby",
+  "Chrysler France",
+  "Arnold A. Cowan",
+  "Verin Ag",
+  "Stabilus Gmbh",
+  "Hector Oscar Duran",
+  "Hennells Ransom J",
+  "Uhls Jimmie J",
+  "Lew Yon S",
+  "Lew Yon S",
+  "The United States Of America As Represented By The Secretary Of The Army",
+  "Stabilus Gmbh",
+  "Tokico Ltd.",
+  "Kayaba Kogyo Kabushiki Kaisha",
+  "Enidine Incorporated",
+  "Sadao Kawamura",
+  "S.A.M.M. - Societe D'applications Des Machines Motrices",
+  "Rail Car America, Inc.",
+  "Guenther Hahn",
+  "Stabilus Gmbh",
+  "Hartmann Dirck T",
+  "Nifco, Inc.",
+  "Rockshox Inc",
+  "Rockshox, Inc.",
+  "Hartmann Dirck T",
+  "Costa Vince F",
+  "John Wang",
+  "Browning Michael R S",
+  "Boge Ag",
+  "Jones Gwyndaf M",
+  "Axelson, Inc.",
+  "Dan Ken Industrial Co., Ltd.",
+  "Stromsholmens Mekaniska Verkstad Ab",
+  "Moore James D",
+  "Diebolt International, Inc.",
+  "Edmund Reeves",
+  "Chen Tsai L",
+  "Showa Corporation",
+  "Manitou Mountain Bikes, Inc.",
+  "Manitou Mountain Bikes, Inc.",
+  "Stromsholmens Mekaniska Verkstad Ab",
+  "Chen; Tsai-Lie",
+  "Halson Designs, Inc.",
+  "Avm, Inc.",
+  "Avm, Inc.",
+  "Rockshox, Inc.",
+  "Rockshox, Inc.",
+  "Fox Factory, Inc.",
+  "K2 Bike, Inc.",
+  "Giant Mfg. Co., Ltd",
+  "Warsaw Orthopedic, Inc.",
+  "Henry Graf",
+  "Sdgi Holdings, Inc.",
+  "Henry Graf",
+  "Maverick American Llc",
+  "Kayaba Industry Co., Ltd.",
+  "Henry Graf",
+  "Warsaw Orthopedic, Inc.",
+  "Dt Swiss Ag",
+  "Dt Swiss Inc.",
+  "Dana Corporation",
+  "Maurer Sohne Gmbh & Co. Kg",
+  "Yevgeny Antonovsky",
+  "Yevgeny Antonovsky",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Robert C.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Robert C",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Ivers Douglas E.",
+  "Bell Helicopter Textron Inc",
+  "Arvinmeritor Technology, Llc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Hayes Bicycle Group, Inc.",
+  "Bfs Diversified Products, Llc",
+  "Bfs Diversified Products, Llc",
+  "Diebolt International, Inc.",
+  "Dadco, Inc.",
+  "Gartner Bill J",
+  "Penske Racing Shocks",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Andrew Laird",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Mario Galasso",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Jose Gonzalez",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Robust Systems Solutions, LLC",
+  "Kayaba Industry Co., Ltd.",
+  "Kayaba Industry Co., Ltd.",
+  "Stromsholmen Ab",
+  "Mikkel Rolf Olof Niia",
+  "Textron Innovations Inc.",
+  "Firestone Industrial Products Company, Llc",
+  "Firestone Industrial Products Company, Llc",
+  "美商史比塞自行車組件公司",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "史比塞自行車組件公司",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "姜雨",
+  "Trindade de Sousa Monteiro, Luciano",
+  "卢西亚诺特林达德·德·索萨蒙泰罗",
+  "Showa Corporation",
+  "Fox Factory, Inc.",
+  "Joshua J. Angell",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "卫德义",
+  "Kyb Corporation",
+  "Kyb Corporation",
+  "Fox Factory, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Eko Sport, Inc.",
+  "Caterpillar Inc.",
+  "Caterpillar Inc.",
+  "Alfred Franklin Nibecker",
+  "Sram, Llc"
+ ],
+ "assignee_current": [
+  "Cane Creek Cycling Components Inc"
+ ],
+ "application": "US08/631,853",
+ "priority_date": "1995-02-07",
+ "filing_date": "1996-04-12",
+ "publication_date": "1998-07-07",
+ "grant_date": "1998-07-07",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2015-02-07",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "An air or gas sprung and dampened shock absorber for a bicycle is set forth comprising a cylinder having a closed end and an open end forming a compression chamber, a shaft having a closed end and an open end, the open end of the shaft being reciprocally received within the cylinder through the open end of the cylinder, a piston sealingly positioned in the open end of the shaft and slidably and sealingly positioned adjacent an inner surface of the cylinder forming a rebound chamber in the shaft and a gas spring chamber formed between an outer surface of the shaft and an inner surface of the cylinder wherein the gas spring chamber communicates with the rebound chamber during at least a portion of the compression and rebound stroke of the shock absorber. The shock absorber further includes a compression plate sealingly received in the shaft with an axial position of the compression plate being selectively moveable within the shaft for varying a total volume of the shock absorber. Alternatively, an air or gas sprung and dampened shock absorber for a bicycle may comprise a first chamber having a first closed end and a second open end, a second chamber having a closed first end and a se",
+ "family": [
+  "US5775677A"
+ ],
+ "cites": [
+  {
+   "pn": "US675912A",
+   "title": "Artificial limb."
+  },
+  {
+   "pn": "US920251A",
+   "title": "Dash-pot."
+  },
+  {
+   "pn": "US967285A",
+   "title": "Shock-absorber."
+  },
+  {
+   "pn": "US1135923A",
+   "title": "Shock-absorber."
+  },
+  {
+   "pn": "US1205433A",
+   "title": "Shock-absorber."
+  },
+  {
+   "pn": "US1212322A",
+   "title": "Dash-pot."
+  },
+  {
+   "pn": "US1318749A",
+   "title": "Max haeberleiit"
+  },
+  {
+   "pn": "US1618326A",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "FR670589A",
+   "title": "Shock absorber for vehicle springs"
+  },
+  {
+   "pn": "US1877543A",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US2032189A",
+   "title": "Automatic time release device"
+  },
+  {
+   "pn": "US2061170A",
+   "title": "Dash pot control device"
+  },
+  {
+   "pn": "US2101265A",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US2148891A",
+   "title": "Plunger valve"
+  },
+  {
+   "pn": "CA448266A",
+   "title": "Fluid pressure control mechanism"
+  },
+  {
+   "pn": "US2678114A",
+   "title": "Shock absorber with adjustable valve"
+  },
+  {
+   "pn": "US3083038A",
+   "title": "Telescopic spring suspension systems for the front wheels of bicycles, mopeds, motor scooters and motor cycles"
+  },
+  {
+   "pn": "US3147967A",
+   "title": "Pneumatic shock absorber"
+  },
+  {
+   "pn": "US3260515A",
+   "title": "Double acting buffer air cylinder"
+  },
+  {
+   "pn": "US3379430A",
+   "title": "Twin piston pneumatic spring"
+  },
+  {
+   "pn": "US3459441A",
+   "title": "Air cushion shock absorber for bicycles,motorcycles and similar vehicles"
+  },
+  {
+   "pn": "US3706362A",
+   "title": "Telescopic hydraulic damper"
+  },
+  {
+   "pn": "DE2421007A1",
+   "title": "Gas spring of pipe construction - has inner pipe with seal and outer pipe filled with pressurized gas"
+  },
+  {
+   "pn": "US4030716A",
+   "title": "Pneumatic suspension element"
+  },
+  {
+   "pn": "US4030715A",
+   "title": "Pneumatic shock absorber for suspension of cars and/or similar vehicles"
+  },
+  {
+   "pn": "US4036335A",
+   "title": "Adjustable shock absorber"
+  },
+  {
+   "pn": "US4057236A",
+   "title": "Energy absorber"
+  },
+  {
+   "pn": "US4153266A",
+   "title": "Air shock apparatus for motorcycles"
+  },
+  {
+   "pn": "US4226167A",
+   "title": "Air-spring return air cylinder"
+  },
+  {
+   "pn": "US4325468A",
+   "title": "Suspension control valve using coned spring disks"
+  },
+  {
+   "pn": "US4438833A",
+   "title": "Piston for a pneumatic, hydraulic, or hydropneumatic installation"
+  },
+  {
+   "pn": "US4596320A",
+   "title": "Hydraulic damper"
+  },
+  {
+   "pn": "US4735401A",
+   "title": "Switching valve device in an air suspension"
+  },
+  {
+   "pn": "US4742898A",
+   "title": "Shock absorber with gas charged return spring"
+  },
+  {
+   "pn": "US4759260A",
+   "title": "Super reliable air-spring return air cylinder"
+  },
+  {
+   "pn": "US4805517A",
+   "title": "Gas return railway car hydraulic cushioning unit and method of converting a spring return unit"
+  },
+  {
+   "pn": "US4815763A",
+   "title": "Shock absorber for mountain bicycles"
+  },
+  {
+   "pn": "US4834223A",
+   "title": "Valve structure for telescopic hydraulic damper"
+  },
+  {
+   "pn": "US4859006A",
+   "title": "Hydropneumatic jack"
+  },
+  {
+   "pn": "DE3813021A1",
+   "title": "Gas spring"
+  },
+  {
+   "pn": "US4881750A",
+   "title": "ATB shock absorber"
+  },
+  {
+   "pn": "US4936424A",
+   "title": "Hydraulic shock absorber with pressure sensitive external valving"
+  },
+  {
+   "pn": "US4935985A",
+   "title": "Return apparatus"
+  },
+  {
+   "pn": "US4948104A",
+   "title": "Gas spring"
+  },
+  {
+   "pn": "US4971344A",
+   "title": "Bicycle with a front fork wheel suspension"
+  },
+  {
+   "pn": "US5088705A",
+   "title": "Bicycle shock-absorbing apparatus"
+  },
+  {
+   "pn": "US5098114A",
+   "title": "Pivotless human-powered vehicle suspension system"
+  },
+  {
+   "pn": "US5104098A",
+   "title": "Cylinder type air damper"
+  },
+  {
+   "pn": "US5140894A",
+   "title": "Gas spring actuator"
+  },
+  {
+   "pn": "US5195766A",
+   "title": "Bicycle with front fork suspension"
+  },
+  {
+   "pn": "US5248159A",
+   "title": "Lightweight self-adjusting semihydraulic suspension system"
+  },
+  {
+   "pn": "US5284352A",
+   "title": "Compression-adjustable bicycle shock-absorbing apparatus"
+  },
+  {
+   "pn": "US5303906A",
+   "title": "Gas spring"
+  },
+  {
+   "pn": "US5308099A",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US5320375A",
+   "title": "Interruptible shock absorber suspension for bicycles"
+  },
+  {
+   "pn": "US5417446A",
+   "title": "Air damping for bicycle shock absorbing fork"
+  },
+  {
+   "pn": "US5435530A",
+   "title": "Gas spring which after compression has a time delayed return to its original length"
+  },
+  {
+   "pn": "US5445401A",
+   "title": "Suspension fork for bicycles"
+  },
+  {
+   "pn": "US5449189A",
+   "title": "Delayed-return suspension fork for a bicycle"
+  },
+  {
+   "pn": "US5460251A",
+   "title": "Adjustable speed gas spring"
+  },
+  {
+   "pn": "US5470090A",
+   "title": "Precision suspension fork for bicylces"
+  },
+  {
+   "pn": "US5478099A",
+   "title": "Bicycle wheel fork assembly"
+  },
+  {
+   "pn": "US5588641A",
+   "title": "Gas spring which after compression has a time delayed return to its original length"
+  },
+  {
+   "pn": "US5628496A",
+   "title": "Pneumatic spring"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6095541A",
+   "title": "Adjustable gas spring suspension system"
+  },
+  {
+   "pn": "US6105988A",
+   "title": "Adjustable suspension system having positive and negative springs"
+  },
+  {
+   "pn": "US6135434A",
+   "title": "Shock absorber with positive and negative gas spring chambers"
+  },
+  {
+   "pn": "US6286642B1",
+   "title": "Fluid regulating device for use with a shock-absorbing cylinder to obtain a variable shock absorbing effect"
+  },
+  {
+   "pn": "US6382370B1",
+   "title": "Shock absorber with an adjustable lock-out value and two-stage flow restriction"
+  },
+  {
+   "pn": "US6454061B1",
+   "title": "High frequency shock absorber and accelerator"
+  },
+  {
+   "pn": "US20020175035A1",
+   "title": "Suspension system for bicycles"
+  },
+  {
+   "pn": "US20030009226A1",
+   "title": "Device and assembly for intervertebral stabilisation"
+  },
+  {
+   "pn": "US20030042088A1",
+   "title": "Force absorption device"
+  },
+  {
+   "pn": "US6543754B2",
+   "title": "Air spring"
+  },
+  {
+   "pn": "US6561325B2",
+   "title": "Vehicle suspension with remote spring"
+  },
+  {
+   "pn": "US6612410B1",
+   "title": "High frequency shock absorber and accelerator"
+  },
+  {
+   "pn": "US6615960B1",
+   "title": "Fluid damped shock absorber and method"
+  },
+  {
+   "pn": "US20030234144A1",
+   "title": "On-the-fly adjustable air spring"
+  },
+  {
+   "pn": "US20040116927A1",
+   "title": "Intervertebral stabilizing device"
+  },
+  {
+   "pn": "US20050040574A1",
+   "title": "Pneumatic surface effect damper"
+  },
+  {
+   "pn": "WO2005021990A3",
+   "title": "Dual spring rate damper"
+  },
+  {
+   "pn": "US20060163017A1",
+   "title": "Hollow rod monotube shock absorber"
+  },
+  {
+   "pn": "US20080065078A1",
+   "title": "Intervertebral stabilising device"
+  },
+  {
+   "pn": "US20080179796A1",
+   "title": "Travel control for a gas spring and gas spring having very short travel modes"
+  },
+  {
+   "pn": "US20080284072A1",
+   "title": "Gas spring assembly"
+  },
+  {
+   "pn": "US20090072453A1",
+   "title": "Gas spring with guide"
+  },
+  {
+   "pn": "US20090200760A1",
+   "title": "Dual rate gas spring shock absorber"
+  },
+  {
+   "pn": "US20090267316A1",
+   "title": "Bicycle shock assemblies"
+  },
+  {
+   "pn": "US20110056781A1",
+   "title": "Fluid pressure shock absorber"
+  },
+  {
+   "pn": "US20110204549A1",
+   "title": "Gas spring curve control in an adjustable volume gas pressurized device"
+  },
+  {
+   "pn": "US20110215551A1",
+   "title": "Methods and apparatus for vehicle suspension having multiple gas volumes"
+  },
+  {
+   "pn": "US8123006B1",
+   "title": "Lightweight gas spring design with volume compensator incorporated into a suspension fork for two wheeled vehicles"
+  },
+  {
+   "pn": "US8196723B1",
+   "title": "Pneumatic damper"
+  },
+  {
+   "pn": "US20130038004A1",
+   "title": "Gas spring with temperature compensation"
+  },
+  {
+   "pn": "US20130134687A1",
+   "title": "Methods and apparatus for suspending vehicles"
+  },
+  {
+   "pn": "US20140095015A1",
+   "title": "Indicator of estimated spring life as well as gas spring assembly, system and method"
+  },
+  {
+   "pn": "CN104019174A",
+   "title": "High-pressure sealed nitrogen spring"
+  },
+  {
+   "pn": "US20150034436A1",
+   "title": "Bicycle air spring"
+  },
+  {
+   "pn": "US9188190B2",
+   "title": "Temperature adaptive fluid damping system"
+  },
+  {
+   "pn": "US9186950B2",
+   "title": "Methods and apparatus for combined variable damping and variable spring rate suspension"
+  },
+  {
+   "pn": "US9188188B2",
+   "title": "Vehicle suspension damper"
+  },
+  {
+   "pn": "US9415653B2",
+   "title": "Gas spring with travel control"
+  },
+  {
+   "pn": "US9573649B2",
+   "title": "Ramp control for a front fork of a bicycle"
+  },
+  {
+   "pn": "EP3141763A1",
+   "title": "A locking system for an actuating cylinder and an actuating cylinder"
+  },
+  {
+   "pn": "US9731574B2",
+   "title": "Shock absorber gas spring seal"
+  },
+  {
+   "pn": "US9981712B2",
+   "title": "Shock absorber incorporating a floating piston"
+  },
+  {
+   "pn": "CN108343698A",
+   "title": "Damper"
+  },
+  {
+   "pn": "US10082188B2",
+   "title": "Suspension apparatus"
+  },
+  {
+   "pn": "US10156279B2",
+   "title": "Annular valve"
+  },
+  {
+   "pn": "US20190234435A1",
+   "title": "Hydraulic device and vehicle"
+  },
+  {
+   "pn": "US10941828B2",
+   "title": "Gas spring with travel control"
+  },
+  {
+   "pn": "US11008062B2",
+   "title": "Suspension including coil spring and ambient air cushion"
+  },
+  {
+   "pn": "US11173982B2",
+   "title": "Active air spring"
+  },
+  {
+   "pn": "US20220009302A1",
+   "title": "Clevis-ended suspension strut manufactured without welds"
+  },
+  {
+   "pn": "US20220065324A1",
+   "title": "Fluid pressure shock absorber"
+  },
+  {
+   "pn": "US11376913B2",
+   "title": "Shock absorber incorporating a floating piston"
+  },
+  {
+   "pn": "US11644079B2",
+   "title": "Multi-mode air shock"
+  },
+  {
+   "pn": "US11835107B2",
+   "title": "Combined air spring and damper"
+  },
+  {
+   "pn": "US11959529B1",
+   "title": "Allow air springs to be self-charging"
+  },
+  {
+   "pn": "US11970041B2",
+   "title": "Adjustable air chamber for a shock"
+  },
+  {
+   "pn": "US20250326458A1",
+   "title": "Front forks for bicycles"
+  }
+ ],
+ "events": [
+  {
+   "date": "1996-04-12",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "1996-04-12",
+   "type": "priority",
+   "title": "Priority to US08/631,853"
+  },
+  {
+   "date": "1997-04-10",
+   "type": "priority",
+   "title": "Priority to IDP971195A"
+  },
+  {
+   "date": "1998-07-07",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1998-07-07",
+   "type": "publication",
+   "title": "Publication of US5775677A"
+  },
+  {
+   "date": "2001-12-06",
+   "type": "reassignment",
+   "title": "Assigned to CANE CREEK CYCLING COMPONENTS, INC."
+  },
+  {
+   "date": "2015-02-07",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

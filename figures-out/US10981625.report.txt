@@ -1,0 +1,176 @@
+patent: US10981625
+source: https://patentimages.storage.googleapis.com/28/7b/b2/d1abfc420bf61b/US10981625.pdf
+pages: 40
+per-page extracted text length: {1: 2480, 2: 697, 3: 175, 4: 184, 5: 113, 6: 110, 7: 112, 8: 102, 9: 105, 10: 110, 11: 102, 12: 102, 13: 153, 14: 200, 15: 107, 16: 228, 17: 188, 18: 159, 19: 231, 20: 98, 21: 103, 22: 134, 23: 128, 24: 120, 25: 120, 26: 85, 27: 162, 28: 93, 29: 125, 30: 114, 31: 6551, 32: 6906, 33: 7707, 34: 7671, 35: 7776, 36: 7720, 37: 7557, 38: 7448, 39: 6813, 40: 1394}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+US010981625B2
+
+( 12 ) Brown
+Unitedet alStates
+Patent
+.
+
+( 10) Patent No .: US 10,981,625 B2
+Apr. 20 , 2021
+(45 ) Date of Patent :
+( 56 )
+
+( 54 ) BICYCLE REAR DERAILLEUR
+
+U.S. PATENT DOCUMENTS
+
+( 71 ) Applicant: SRAM , LLC , Chicago , IL (US )
+( 72 ) Inventors: Joshua Brown , Chicago , IL (US ) ; Paul
+Feuerstein , Brookfield , IL (US ); David
+Reyes , Chicago , IL (US )
+( 73 ) Assignee : SRAM , LLC , Chicago , IL (US )
+( * ) Notice : Subject to any disclaimer, the term of this
+patent is extended or adjusted under 35
+U.S.C. 154 ( b ) by 0 days.
+( 21 ) Appl. No .: 16 /146,203
+Sep. 28 , 2018
+( 22 ) Filed :
+(65 )
+
+References Cited
+5,494,307 A * 2/1996 Anderson
+
+6,623,389 B1 9/2003 Campagnolo
+7,679,494 B2 * 3/2010 Fujii
+8,137,223 B2
+8,241,158 B2 *
+
+3/2012 Watarai et al.
+8/2012 Ishikawa
+
+9,381,974 B2
+9,394,030 B2
+9,616,964 B2
+9,676,444 B2
+9,890,838 B2 *
+9,963,197 B2
+10,220,913 B2 *
+2005/0067808 A1 *
+
+7/2016 Katsura et al .
+
+Prior Publication Data
+US 2019/0100280 A1
+Apr. 4 , 2019
+
+CPC
+
+B62J 99/00
+340/432
+B62M 25/08
+474/80
+
+4/2017 Kasai
+
+2/2018 Shipman
+
+5/2018 Watarai et al .
+3/2019 Kitamura
+3/2005 Uno
+
+F16H 9/06
+B623 6/06
+B62M 9/122
+280/260
+
+FOREIGN PATENT DOCUMENTS
+103693155
+
+CN
+CN
+
+104554605
+
+4/2014
+4/2015
+
+(Continued )
+Primary Examiner Michael R Mansen
+Assistant Examiner Robert T Reese
+
+ABSTRACT
+
+( 57 )
+
+(2010.01 )
+
+A bicycle rear derailleur or gear changer may include a
+mounting portion mountable to a bicycle frame, an electrical
+portion attached to the mounting portion and including
+power supply alignment and attachment features, and an
+
+( 2010.01 )
+( 2013.01 )
+
+B62M 1/36
+( 52 ) U.S. CI .
+
+280/236
+
+(Continued )
+
+Related U.S. Application Data
+( 63 ) Continuation - in -part of application No. 15 /722,712 ,
+filed on Oct. 2 , 2017 .
+(51 ) Int . Cl .
+B62M 9/122
+B62M 9/125
+
+7/2016 Shipman et al .
+6/2017 Shipman et al .
+
+B62M 9/122
+
+electrical cable electrically connected to the electrical por
+
+B62M 9/122 ( 2013.01 ) ; B62M 1/36
+( 2013.01 ) ; B62M 9/125 (2013.01 )
+
+tion and electrically connectable to a printed circuit board
+(PCB ) of a movable member movably coupleable to the
+mounting portion . The mounting portion and the electrical
+portion may be formed of different materials.
+20 Claims , 28 Drawing Sheets
+
+( 58 ) Field of Classification Search
+CPC
+B62M 9/121 ; B62M 9/122 ; B62M 9/125 ;
+
+B62M 9/126 ; B62M 1/38 ; B62N 9/124
+See application file for complete search history.
+
+21
+
+86A
+
+144
+
+136
+
+180
+
+96
+
+1308
+
+136
+
+125
+
+126
+
+155
+1328
+15A
+
+157
+
+1528
+
+

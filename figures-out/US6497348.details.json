@@ -1,0 +1,970 @@
+{
+ "number": "US6497348",
+ "title": "Hydration system with improved fluid delivery system",
+ "inventors": [
+  "Barley A. Forsman",
+  "Robert Choi"
+ ],
+ "assignee_original": [
+  "CamelBak Products Inc",
+  "Forsman Barley A.",
+  "Mares Vincent C.",
+  "Robert Choi",
+  "Robert Choi",
+  "Shih-Sheng Yang",
+  "Bmf Gmbh",
+  "Fiskars Brands, Inc.",
+  "Dennis B. Brown",
+  "Forsman Barley A.",
+  "Camelbak Products Inc",
+  "Chien-Ping Lien",
+  "Playtex Products, Inc.",
+  "Jeffrey Streeter",
+  "Paul Fletcher",
+  "Taiwan Vertex Production Corp.",
+  "The Outdoor Recreation Group",
+  "William Elkins",
+  "Robert Choi",
+  "Michael Horito",
+  "Fiskars Brands, Inc.",
+  "Fiskars Brands, Inc.",
+  "Brown Dennis B",
+  "Wagenknecht Terry L",
+  "Bw Technologies Ltd.",
+  "L'oreal",
+  "Errol Martin",
+  "Hydrapak, Inc.",
+  "Roger Cleveland Golf Co., Inc.",
+  "D B Industries, Inc.",
+  "Pur Water Purification Products, Inc.",
+  "Fiskars Brands, Inc.",
+  "Fiskars Brands, Inc.",
+  "Pur Water Purification Products Inc.",
+  "Pur Water Purification Products, Inc.",
+  "Camelbak Products, Llc",
+  "Roux Phillip D",
+  "Fiskars Brands, Inc.",
+  "Hewitt Paul B",
+  "Harvey Elliott Berger",
+  "Rubbermaid Commercial Products, Llc",
+  "Monete, Llc",
+  "Parazynski Scott E",
+  "Darosa Olavo",
+  "Camelbak Products, Llc",
+  "Chien-Ping Lien",
+  "Roxanne Ferreiro",
+  "Chien-Ping Lien",
+  "D. Wheatley Enterprise, Inc.",
+  "Roxanne Ferreiro",
+  "Sean Patrick O'Sullivan",
+  "Arctic Innovations, Llc",
+  "Sagan Industries Llc",
+  "D B Industries, Llc",
+  "Dgm Creations Llc",
+  "Dgm Creations Llc",
+  "Nike, Inc.",
+  "Dgm Creations Llc",
+  "Derwin A. Harris",
+  "Dgm Creations Llc",
+  "Rx Hydration, Inc.",
+  "Samuel Hall",
+  "Camelbak Products, Llc",
+  "Camelbak Products, Llc",
+  "Matthew J Steele",
+  "通用汽车环球科技运作有限责任公司",
+  "Camelbak Products, Llc",
+  "Arapaho Technologies Inc.",
+  "Camelbak Products, Llc",
+  "Camelbak Products, Llc",
+  "Dgm Creations Llc",
+  "Rainmaker Solutions, Inc.",
+  "Rainmaker Solutions, Inc.",
+  "Camelbak Products, Llc",
+  "William August Holmes",
+  "Camelbak Products, Llc",
+  "Calor",
+  "Guarany Indústria E Comércio Ltda.",
+  "The Jaaw Group, Llc",
+  "Samsonite Ip Holdings S.A R.L.",
+  "Hydrapak Llc",
+  "Brandon Johnson",
+  "Samsonite Ip Holdings S.A R.L.",
+  "Wolfe Leslie A.",
+  "Stone Gary R.",
+  "Patricia Dorton",
+  "Simple Matter, Inc.",
+  "Junnie Junice Cooper-Barr",
+  "Leonard B. Wood",
+  "David M. Dodgen",
+  "Cornelius, Inc.",
+  "William L. Austin",
+  "Matthew Hoskins",
+  "Cornelius, Inc.",
+  "Cornelius, Inc.",
+  "Marmon Foodservice Technologies, Inc.",
+  "Mi-Fab Manufacturing, Llc",
+  "Marshal D Corley",
+  "William B Osborne",
+  "Edward D Andrews",
+  "Charpiat Corp",
+  "Lacher Seline Inc",
+  "Joseph A Hull",
+  "C Kish",
+  "Noyce R",
+  "Glusker Peter D",
+  "Hall John O",
+  "Holmes William A",
+  "Motsenbocker Gregg A",
+  "Cardiosearch, Inc.",
+  "Eger Douglas R",
+  "Nelson Steve R",
+  "Fastrak Systems, Inc.",
+  "Bikestream, Inc.",
+  "Fawcett Roger R",
+  "Gordon Ronald Tripp",
+  "D. B. Smith & Co., Inc.",
+  "Holmes William A",
+  "Skis Rossignol S.A.",
+  "Ultimate Direction, Inc.",
+  "Tchen; Jian P.",
+  "Leres; Stalios C.",
+  "Z Industry, Inc.",
+  "Carnel; Christopher Paul",
+  "Bekkedahl; James",
+  "Fastrak Systems, Inc.",
+  "Ho; Kuo-Ping",
+  "Bianchi International",
+  "Bio Targeting, Inc.",
+  "Becton Dickinson & Company",
+  "Aptargroup, Inc.",
+  "Lien; Chien-Ping",
+  "O'hara Robert J.",
+  "Source Vagabond Systems, Inc.",
+  "Marshal D Corley",
+  "William B Osborne",
+  "Edward D Andrews",
+  "Charpiat Corp",
+  "Lacher Seline Inc",
+  "Joseph A Hull",
+  "Noyce R",
+  "C Kish",
+  "Holmes William A",
+  "Hall John O",
+  "Glusker Peter D",
+  "Motsenbocker Gregg A",
+  "Cardiosearch, Inc.",
+  "Eger Douglas R",
+  "Nelson Steve R",
+  "D. B. Smith & Co., Inc.",
+  "Fastrak Systems, Inc.",
+  "Fawcett Roger R",
+  "Bikestream, Inc.",
+  "Gordon Ronald Tripp",
+  "Skis Rossignol S.A.",
+  "Holmes William A",
+  "Ultimate Direction, Inc.",
+  "Tchen; Jian P.",
+  "Z Industry, Inc.",
+  "Bianchi International",
+  "Leres; Stalios C.",
+  "Ho; Kuo-Ping",
+  "Bekkedahl; James",
+  "Source Vagabond Systems, Inc.",
+  "Carnel; Christopher Paul",
+  "Fastrak Systems, Inc.",
+  "Becton Dickinson & Company",
+  "Bio Targeting, Inc.",
+  "Lien; Chien-Ping",
+  "O'hara Robert J.",
+  "Aptargroup, Inc.",
+  "Dennis B. Brown",
+  "Robert Choi",
+  "Robert Choi",
+  "Robert Choi",
+  "Camelbak Products Inc",
+  "Camelbak Products, Llc",
+  "Bmf Gmbh",
+  "Mares Vincent C.",
+  "Camelbak Products, Llc",
+  "Forsman Barley A.",
+  "Shih-Sheng Yang",
+  "Playtex Products, Inc.",
+  "Playtex Products, Inc.",
+  "Chien-Ping Lien",
+  "Fiskars Brands, Inc.",
+  "Fiskars Brands, Inc.",
+  "Camelbak Products, Llc",
+  "Bw Technologies Ltd.",
+  "The Outdoor Recreation Group",
+  "Camelbak Products, Llc",
+  "Camelbak Products Llc",
+  "Forsman Barley A.",
+  "Jeffrey Streeter",
+  "The Lighthouse For The Blind, Inc.",
+  "Paul Fletcher",
+  "Fiskars Brands, Inc.",
+  "William Elkins",
+  "Biocool Technologies, Llc",
+  "William Elkins",
+  "Biocool Technologies, Llc",
+  "Taiwan Vertex Production Corp.",
+  "Taiwan Vertex Production Corp.",
+  "Michael Horito",
+  "Michael Horito",
+  "Fiskars Brands, Inc.",
+  "Fiskars Brands, Inc.",
+  "Camelbak Products, Llc",
+  "Camelbak Products, Llc",
+  "Camelbak Products, Llc",
+  "Camelbak Products, Llc",
+  "Camelbak Products, Llc",
+  "Camelbak Products, Llc",
+  "Camelbak Products, Llc",
+  "Camelbak Products, Llc",
+  "Brown Dennis B",
+  "Roux Phillip D",
+  "Wagenknecht Terry L",
+  "L'oreal",
+  "Hewitt Paul B",
+  "Errol Martin",
+  "Hydrapak, Inc.",
+  "Pur Water Purification Products Inc.",
+  "Pur Water Purification Products, Inc.",
+  "Pur Water Purification Products, Inc.",
+  "Pur Water Purification Products, Inc.",
+  "Pur Water Purification Products, Inc.",
+  "The Procter & Gamble Company",
+  "Pur Water Purification Products, Inc.",
+  "The Procter & Gamble Company",
+  "D B Industries, Inc.",
+  "Fiskars Brands, Inc.",
+  "Fiskars Brands, Inc.",
+  "Roger Cleveland Golf Co., Inc.",
+  "D. Wheatley Enterprise, Inc.",
+  "Harvey Elliott Berger",
+  "Harvey Elliott Berger",
+  "Monete, Llc",
+  "Monete, Llc",
+  "Rubbermaid Commercial Products, Llc",
+  "Rubbermaid Commercial Products, Llc",
+  "Parazynski Scott E",
+  "The United States Of America As Represented By The Administrator Of The National Aeronautics And Space Administration",
+  "Roxanne Ferreiro",
+  "Camelbak Products, Llc",
+  "Darosa Olavo",
+  "Chien-Ping Lien",
+  "Chien-Ping Lien",
+  "Roxanne Ferreiro",
+  "Chien-Ping Lien",
+  "Chien-Ping Lien",
+  "Arctic Innovations, Llc",
+  "Sean Patrick O'Sullivan",
+  "Rx Hydration, Inc.",
+  "D B Industries, Llc",
+  "Samuel Hall",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Sagan Industries Llc",
+  "Dgm Creations Llc",
+  "Dgm Creations Llc",
+  "Camelbak Products, Llc",
+  "Camelbak Products, Llc",
+  "Calor",
+  "Rainmaker Solutions, Inc.",
+  "Rainmaker Solutions, Inc.",
+  "Derwin A. Harris",
+  "Dgm Creations Llc",
+  "Dgm Creations Llc",
+  "Dgm Creations Llc",
+  "Matthew J Steele",
+  "Rainmaker Solutions, Inc.",
+  "William August Holmes",
+  "Camelbak Products, Llc",
+  "Camelbak Products, Llc",
+  "通用汽车环球科技运作有限责任公司",
+  "Camelbak Products, Llc",
+  "Camelbak Products, Llc",
+  "Camelbak Products, Llc",
+  "Camelbak Products, Llc",
+  "Camelbak Products, Llc",
+  "Guarany Indústria E Comércio Ltda.",
+  "Camelbak Products, Llc",
+  "Camelbak Products, Llc",
+  "The Jaaw Group, Llc",
+  "Samsonite Ip Holdings S.A R.L.",
+  "Arapaho Technologies Inc.",
+  "Arapaho Technologies Inc.",
+  "Arapaho Technologies Inc.",
+  "Arapaho Technologies Inc.",
+  "Samsonite Ip Holdings S.A R.L.",
+  "Samsonite Ip Holdings S.A R.L.",
+  "Hydrapak Llc",
+  "Brandon Johnson"
+ ],
+ "assignee_current": [
+  "CamelBak Products LLC"
+ ],
+ "application": "US09/902,792",
+ "priority_date": "2000-07-10",
+ "filing_date": "2001-07-10",
+ "publication_date": "2002-12-24",
+ "grant_date": "2002-12-24",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2021-07-10",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A personal hydration system with a flow-restricting device. The hydration system includes a fluid reservoir configured to store fluid and a tube assembly that is coupled to the reservoir and configured to deliver fluid to a user's mouth, such as via a mouthpiece. The system further includes a flow-restricting device that is configured to selectively restrict the flow of drink fluid between the reservoir and the mouthpiece. In some embodiments, the flow-restricting device includes a body and a rotatable core.",
+ "family": [
+  "US20020074369A1",
+  "US6497348B2"
+ ],
+ "cites": [
+  {
+   "pn": "US274447A",
+   "title": "William-kentish"
+  },
+  {
+   "pn": "US1326966A",
+   "title": "Respirator-valve"
+  },
+  {
+   "pn": "US1637635A",
+   "title": "Lubricant-transporting receptacle"
+  },
+  {
+   "pn": "US2013358A",
+   "title": "Knapsack water bag"
+  },
+  {
+   "pn": "US2380372A",
+   "title": "Portable container for compressed gases"
+  },
+  {
+   "pn": "US2684787A",
+   "title": "Transportable dispensing container for carbonated beverages"
+  },
+  {
+   "pn": "US2738907A",
+   "title": "Self-closing cap for collapsible tubes and the like"
+  },
+  {
+   "pn": "US2802608A",
+   "title": "Sealed valve dispensing device"
+  },
+  {
+   "pn": "US3819151A",
+   "title": "Flexible valve"
+  },
+  {
+   "pn": "US3822720A",
+   "title": "Flow control assembly"
+  },
+  {
+   "pn": "US4139130A",
+   "title": "Canteen belt"
+  },
+  {
+   "pn": "US4189075A",
+   "title": "Packframe-canteen"
+  },
+  {
+   "pn": "US4193518A",
+   "title": "Portable water carrier and dispenser"
+  },
+  {
+   "pn": "US4420097A",
+   "title": "Portable liquid dispenser with carrying case"
+  },
+  {
+   "pn": "US4526298A",
+   "title": "Sport hydration system"
+  },
+  {
+   "pn": "US4629098A",
+   "title": "Portable liquid dispenser"
+  },
+  {
+   "pn": "US4739905A",
+   "title": "Beverage dispensing device"
+  },
+  {
+   "pn": "US5060833A",
+   "title": "Camel back"
+  },
+  {
+   "pn": "US5062591A",
+   "title": "Pressurized potable beverage drinking system"
+  },
+  {
+   "pn": "US5085349A",
+   "title": "Resilient valve and dispensing system for bicyclists"
+  },
+  {
+   "pn": "GB2249775A",
+   "title": "Flexible liquid container"
+  },
+  {
+   "pn": "US5115947A",
+   "title": "Collapsible water tank"
+  },
+  {
+   "pn": "US5358142A",
+   "title": "Mouth-pressurized drinking bag"
+  },
+  {
+   "pn": "US5400934A",
+   "title": "Rucksack"
+  },
+  {
+   "pn": "US5427290A",
+   "title": "Water pouch backpack"
+  },
+  {
+   "pn": "US5431308A",
+   "title": "Apparatus for storing and dispensing fluids for use by an athlete"
+  },
+  {
+   "pn": "US5595325A",
+   "title": "Portable liquid supply"
+  },
+  {
+   "pn": "US5645404A",
+   "title": "Personal fluid dispensing device"
+  },
+  {
+   "pn": "US5722573A",
+   "title": "Portable system for delivering a drinking beverage"
+  },
+  {
+   "pn": "US5755368A",
+   "title": "Liquid dispensing apparatus for bicyclists and skaters"
+  },
+  {
+   "pn": "US5803333A",
+   "title": "Pack with easy-access pocket"
+  },
+  {
+   "pn": "US5806726A",
+   "title": "Water dispenser for supplying water to the mouth of bicyclists"
+  },
+  {
+   "pn": "US5816457A",
+   "title": "Hydration system"
+  },
+  {
+   "pn": "US5940880A",
+   "title": "Apparatus and method for providing coolant water to the head during exercise"
+  },
+  {
+   "pn": "US5948364A",
+   "title": "Ball and socket closure for specimen collection container"
+  },
+  {
+   "pn": "US6062435A",
+   "title": "Valved dispensing system with priming liquid loss prevention"
+  },
+  {
+   "pn": "US6085947A",
+   "title": "Soft type mouthpiece with water releasing and water stopping functions"
+  },
+  {
+   "pn": "US6220490B1",
+   "title": "Drinking vest"
+  },
+  {
+   "pn": "US6247619B1",
+   "title": "Flexible container for storing and dispensing liquids"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20040000570A1",
+   "title": "Strap management system, packs and hydration systems incorporating the same"
+  },
+  {
+   "pn": "US20040007605A1",
+   "title": "Pack frame assembly and hydration systems incorporating the same"
+  },
+  {
+   "pn": "US20040079775A1",
+   "title": "Personal hydration system with component connectivity"
+  },
+  {
+   "pn": "US20040089301A1",
+   "title": "Personal hydration system with component connectivity"
+  },
+  {
+   "pn": "US6742681B1",
+   "title": "Structure of a water outlet valve for water bag mouthpieces"
+  },
+  {
+   "pn": "US20050023306A1",
+   "title": "Closeable dispensing device for dispensing a liquid, viscous or pasty medium contained in a container"
+  },
+  {
+   "pn": "US20050029319A1",
+   "title": "Personal hydration system"
+  },
+  {
+   "pn": "US6854888B1",
+   "title": "Multispout flask with pump"
+  },
+  {
+   "pn": "US20050035160A1",
+   "title": "Waist-mounted hydration system"
+  },
+  {
+   "pn": "WO2003031315A3",
+   "title": "Personal hydration system with component connectivity"
+  },
+  {
+   "pn": "USD505540S1",
+   "title": "Water bag"
+  },
+  {
+   "pn": "US20050218242A1",
+   "title": "Spill proof straw"
+  },
+  {
+   "pn": "US20050239027A1",
+   "title": "Multiple use ski trainer and the like"
+  },
+  {
+   "pn": "US20050241641A1",
+   "title": "Personal hydration device"
+  },
+  {
+   "pn": "US20050263610A1",
+   "title": "Water supply device for outdoor activities"
+  },
+  {
+   "pn": "USD517308S1",
+   "title": "Bladder with a tethered top and hose"
+  },
+  {
+   "pn": "US20060191063A1",
+   "title": "Garment for a cooling and hydration system"
+  },
+  {
+   "pn": "US20060231561A1",
+   "title": "Personal hydration system with component connectivity"
+  },
+  {
+   "pn": "US20070012733A1",
+   "title": "Bite valve retainer"
+  },
+  {
+   "pn": "USD538030S1",
+   "title": "Personal hydration system reservoir"
+  },
+  {
+   "pn": "USD539028S1",
+   "title": "Personal hydration system reservoir"
+  },
+  {
+   "pn": "US20070075094A1",
+   "title": "Articulated bite valve"
+  },
+  {
+   "pn": "US20070083984A1",
+   "title": "Bottle carrying trousers"
+  },
+  {
+   "pn": "US20070090319A1",
+   "title": "Valves for drinking vessels"
+  },
+  {
+   "pn": "US20070145080A1",
+   "title": "Packaging and dispensing device, in particular for a reservoir of limited capacity"
+  },
+  {
+   "pn": "US20070187442A1",
+   "title": "Doggy camelback"
+  },
+  {
+   "pn": "US20070280565A1",
+   "title": "Reservoir system and method"
+  },
+  {
+   "pn": "US20080047857A1",
+   "title": "Golf bag"
+  },
+  {
+   "pn": "US20080156839A1",
+   "title": "Safety harness pouch"
+  },
+  {
+   "pn": "USD576250S1",
+   "title": "Dispenser cartridge and pitcher"
+  },
+  {
+   "pn": "US20080277433A1",
+   "title": "Modular personal hydration and storage system"
+  },
+  {
+   "pn": "USD581152S1",
+   "title": "Personal hydration system reservoir"
+  },
+  {
+   "pn": "USD586880S1",
+   "title": "Faucet mount housing"
+  },
+  {
+   "pn": "USD591389S1",
+   "title": "Dispensing nipple"
+  },
+  {
+   "pn": "US7533783B2",
+   "title": "Drink bottles with bite-actuated mouthpieces"
+  },
+  {
+   "pn": "US20090211000A1",
+   "title": "Body Armor"
+  },
+  {
+   "pn": "US7600656B2",
+   "title": "Personal hydration system"
+  },
+  {
+   "pn": "US7665156B1",
+   "title": "Hydration and motorcycle protection combination system"
+  },
+  {
+   "pn": "US20100065584A1",
+   "title": "Inline Fluid Dispenser"
+  },
+  {
+   "pn": "USD613497S1",
+   "title": "Backpack"
+  },
+  {
+   "pn": "US20100282182A1",
+   "title": "Portable pet bathing device"
+  },
+  {
+   "pn": "US20110101050A1",
+   "title": "Apparatus and methods for fluid storage and delivery"
+  },
+  {
+   "pn": "US20110131713A1",
+   "title": "Hydrating baseball chest protectors"
+  },
+  {
+   "pn": "WO2011071659A1",
+   "title": "Personal hydration systems, dryer mechanisms for use with personal hydration sytems, and methods of drying personal hydration system reservoirs"
+  },
+  {
+   "pn": "US20110162740A1",
+   "title": "Mixing device for individual hydration unit"
+  },
+  {
+   "pn": "USD648934S1",
+   "title": "Disposable water on demand bag"
+  },
+  {
+   "pn": "US20120055956A1",
+   "title": "Hydration device"
+  },
+  {
+   "pn": "US8276785B1",
+   "title": "NBC/CBRNE personal hydration system"
+  },
+  {
+   "pn": "US8444021B1",
+   "title": "Water on demand bag"
+  },
+  {
+   "pn": "US8851324B2",
+   "title": "Drinking cup with a straw connected to the bottom of the cup"
+  },
+  {
+   "pn": "US9624089B1",
+   "title": "Cold weather hydration systems, devices, components and methods"
+  },
+  {
+   "pn": "US20170121069A1",
+   "title": "Quick connect mouthpiece for liquid container"
+  },
+  {
+   "pn": "US9707421B2",
+   "title": "Energy absorber cover"
+  },
+  {
+   "pn": "USD802294S1",
+   "title": "Hydration sleeve"
+  },
+  {
+   "pn": "USD802293S1",
+   "title": "Hydration sleeve"
+  },
+  {
+   "pn": "US20170332756A1",
+   "title": "Convertible Carrying Bag"
+  },
+  {
+   "pn": "USD809285S1",
+   "title": "Disposable hydration bladder"
+  },
+  {
+   "pn": "USD813528S1",
+   "title": "Wearable hydration system"
+  },
+  {
+   "pn": "USD822952S1",
+   "title": "Garment with integrated hydration system"
+  },
+  {
+   "pn": "US10053356B2",
+   "title": "Systems, kits and methods for hands free, on demand, oral delivery of materials"
+  },
+  {
+   "pn": "US10080859B1",
+   "title": "Shoulder strap with raceway for medical tubing"
+  },
+  {
+   "pn": "USD830050S1",
+   "title": "Hydration system"
+  },
+  {
+   "pn": "US10165846B1",
+   "title": "Backpacks with cooperatively adjusted hip belts and compression straps"
+  },
+  {
+   "pn": "US10179726B2",
+   "title": "Wirelessly-activated and controlled portable hydration systems, devices, components and methods"
+  },
+  {
+   "pn": "CN109515279A",
+   "title": "Beverage container keeps device assembly"
+  },
+  {
+   "pn": "US10358270B1",
+   "title": "Closure assemblies and drink containers including the same"
+  },
+  {
+   "pn": "US10421655B1",
+   "title": "Portable hydration system"
+  },
+  {
+   "pn": "USD862985S1",
+   "title": "Beverage container"
+  },
+  {
+   "pn": "USD864658S1",
+   "title": "Beverage container closure"
+  },
+  {
+   "pn": "US10463139B2",
+   "title": "Hydration sleeve and bladder and related systems and methods"
+  },
+  {
+   "pn": "US10492552B2",
+   "title": "Hydration and audio system"
+  },
+  {
+   "pn": "US10502351B2",
+   "title": "Wireless actuation system for hydration system"
+  },
+  {
+   "pn": "US10532862B2",
+   "title": "Closure assemblies with distinct dispensing modes and drink containers including the same"
+  },
+  {
+   "pn": "US10578219B1",
+   "title": "Breathe and drink and safely swallow bite valve"
+  },
+  {
+   "pn": "USD881639S1",
+   "title": "Beverage container closure"
+  },
+  {
+   "pn": "USD911605S1",
+   "title": "Water tank chamber"
+  },
+  {
+   "pn": "USD923881S1",
+   "title": "Fire fighting apparatus"
+  },
+  {
+   "pn": "US11428504B2",
+   "title": "Body armor system"
+  },
+  {
+   "pn": "US11432640B2",
+   "title": "Hydration reservoir with handle"
+  },
+  {
+   "pn": "USD995208S1",
+   "title": "Beverage container adapter"
+  },
+  {
+   "pn": "US20230255276A1",
+   "title": "Cooling Garment Device"
+  },
+  {
+   "pn": "USD1035823S1",
+   "title": "Hydration reservoir"
+  }
+ ],
+ "events": [
+  {
+   "date": "2001-07-10",
+   "type": "filed",
+   "title": "Application filed by CamelBak Products Inc"
+  },
+  {
+   "date": "2001-07-10",
+   "type": "priority",
+   "title": "Priority to US09/902,792"
+  },
+  {
+   "date": "2001-09-20",
+   "type": "reassignment",
+   "title": "Assigned to CAMELBAK PRODUCTS, INC."
+  },
+  {
+   "date": "2002-06-20",
+   "type": "publication",
+   "title": "Publication of US20020074369A1"
+  },
+  {
+   "date": "2002-12-24",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2002-12-24",
+   "type": "publication",
+   "title": "Publication of US6497348B2"
+  },
+  {
+   "date": "2003-11-25",
+   "type": "reassignment",
+   "title": "Assigned to BNP PARIBAS"
+  },
+  {
+   "date": "2003-12-22",
+   "type": "reassignment",
+   "title": "Assigned to CAMELBAK PRODUCTS, INC."
+  },
+  {
+   "date": "2003-12-23",
+   "type": "reassignment",
+   "title": "Assigned to CAMELBAK PRODUCTS, LLC"
+  },
+  {
+   "date": "2005-02-05",
+   "type": "reassignment",
+   "title": "Assigned to BNP PARIBAS, AS ADMINISTRATIVE AGENT UNDER TERM LOAN CREDIT AGREEMENT"
+  },
+  {
+   "date": "2008-04-29",
+   "type": "reassignment",
+   "title": "Assigned to BNP PARIBAS, AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2010-06-22",
+   "type": "reassignment",
+   "title": "Assigned to CAMELBAK PRODUCTS, LLC"
+  },
+  {
+   "date": "2010-06-24",
+   "type": "reassignment",
+   "title": "Assigned to BNP PARIBAS"
+  },
+  {
+   "date": "2011-09-01",
+   "type": "reassignment",
+   "title": "Assigned to CAMELBAK PRODUCTS, LLC"
+  },
+  {
+   "date": "2011-09-12",
+   "type": "reassignment",
+   "title": "Assigned to COMPASS GROUP DIVERSIFIED HOLDINGS LLC"
+  },
+  {
+   "date": "2013-07-02",
+   "type": "reassignment",
+   "title": "Assigned to COMPASS GROUP DIVERSIFIED HOLDINGS LLC"
+  },
+  {
+   "date": "2013-07-12",
+   "type": "reassignment",
+   "title": "Assigned to CAMELBAK PRODUCTS, LLC"
+  },
+  {
+   "date": "2015-08-03",
+   "type": "reassignment",
+   "title": "Assigned to CAMELBAK PRODUCTS, LLC, CAMELBAK INTERNATIONAL, LLC"
+  },
+  {
+   "date": "2015-08-13",
+   "type": "reassignment",
+   "title": "Assigned to BANK OF AMERICA, N.A."
+  },
+  {
+   "date": "2016-04-12",
+   "type": "reassignment",
+   "title": "Assigned to BANK OF AMERICA, N.A."
+  },
+  {
+   "date": "2018-11-19",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION, AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2018-11-20",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION, AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2018-11-29",
+   "type": "reassignment",
+   "title": "Assigned to GACP FINANCE CO., LLC"
+  },
+  {
+   "date": "2018-12-17",
+   "type": "reassignment",
+   "title": "Assigned to PRIMOS, INC., OPT HOLDINGS, INC., MIKE'S HOLDING COMPANY, FEDERAL CARTRIDGE COMPANY, VISTA COMMERCIAL AMMUNITION HOLDINGS COMPANY INC., JIMMY STYKS, LLC, EAGLE INDUSTRIES UNLIMITED, INC., Night Optics USA, Inc., CALIBER COMPANY, MICHAELS OF OREGON CO., TASCO HOLDINGS, INC., BUSHNELL GROUP HOLDINGS, INC., CAMELBAK PRODUCTS, LLC, BUSHNELL, INC., VISTA OUTDOOR INC., GOLD TIP, LLC, SAVAGE SPORTS HOLDINGS, INC., SAVAGE SPORTS CORPORATION, OLD WSR, INC., VISTA OUTDOOR OPERATIONS LLC, VISTA COMMERCIAL AMMUNITION COMPANY INC., EAGLE NEW BEDFORD, INC., Serengeti Eyewear, Inc., BOLLE AMERICA, INC., SAVAGE ARMS, INC., BUSHNELL HOLDINGS, INC., DOUBLE BULL ARCHERY, INC., EAGLE MAYAGUEZ, LLC, CAMELBAK ACQUISITION CORPORATION, STONEY POINT PRODUCTS, INC., TASCO OPTICS CORPORATION, MILLETT INDUSTRIES, SAVAGE RANGE SYSTEMS, INC., BOLLE, INC., VISTA OUTDOOR SALES LLC, BEE STINGER, LLC"
+  },
+  {
+   "date": "2019-07-11",
+   "type": "reassignment",
+   "title": "Assigned to BELL SPORTS, INC., VISTA OUTDOOR OPERATIONS LLC, MILLETT INDUSTRIES, NORTHSTAR OUTDOORS, LLC, FORMERLY KNOWN AS JIMMY STYKS LLC, GOLD TIP, LLC, MICHAELS OF OREGON CO., EAGLE INDUSTRIES UNLIMITED, INC., CAMELBAK PRODUCTS, LLC, BEE STINGER, LLC, STONEY POINT PRODUCTS, INC., BUSHNELL INC., BUSHNELL HOLDINGS, INC., LOGAN OUTDOOR PRODUCTS, LLC, FEDERAL CARTRIDGE COMPANY, C Preme Limited LLC, VISTA OUTDOOR INC., Night Optics USA, Inc."
+  },
+  {
+   "date": "2019-10-25",
+   "type": "reassignment",
+   "title": "Assigned to BUSHNELL INC., EAGLE INDUSTRIES UNLIMITED, INC., STONEY POINT PRODUCTS, INC., Night Optics USA, Inc., MILLETT INDUSTRIES, BUSHNELL HOLDINGS, INC., BEE STINGER, LLC, NORTHSTAR OUTDOORS, LLC (FKA JIMMY STYKS LLC), FEDERAL CARTRIDGE COMPANY, LOGAN OUTDOOR PRODUCTS, LLC, MICHAELS OF OREGON CO., GOLD TIP, LLC, VISTA OUTDOOR INC., VISTA OUTDOOR OPERATIONS LLC, C Preme Limited LLC, BELL SPORTS, INC., CAMELBAK PRODUCTS, LLC"
+  },
+  {
+   "date": "2021-04-01",
+   "type": "reassignment",
+   "title": "Assigned to GOLD TIP, LLC, FEDERAL CARTRIDGE COMPANY, VISTA OUTDOOR OPERATIONS LLC/SWRI/IRA, C Preme Limited LLC, BUSHNELL HOLDINGS, INC., STONEY POINT PRODUCTS, INC., CAMELBAK PRODUCTS, LLC, BUSHNELL INC., VISTA OUTDOOR OPERATIONS LLC, BEE STINGER, LLC, EAGLE INDUSTRIES UNLIMITED, INC., BELL SPORTS, INC., MILLETT INDUSTRIES, LOGAN OUTDOOR PRODUCTS, LLC, JIMMY STYKS LLC, MICHAELS OF OREGON CO., VISTA OUTDOOR OPERATIONS LLC/ARMY/PPI, BUSHNELL CORPORATION, Night Optics USA, Inc."
+  },
+  {
+   "date": "2021-04-01",
+   "type": "reassignment",
+   "title": "Assigned to CAPITAL ONE, NATIONAL ASSOCIATION, AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2021-07-10",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "2024-11-27",
+   "type": "reassignment",
+   "title": "Assigned to MILLETT INDUSTRIES, INC., BUSHNELL HOLDINGS, INC., BELL SPORTS, INC., C Preme Limited LLC, FEDERAL CARTRIDGE COMPANY, BEE STINGER, LLC, BUSHNELL INC., MICHAELS OF OREGON CO., CAMELBAK PRODUCTS, LLC, GOLD TIP, LLC, AMMUNITION OPERATIONS LLC, EAGLE INDUSTRIES UNLIMITED, INC., STONEY POINT PRODUCTS, INC., VISTA OUTDOOR OPERATIONS LLC, LOGAN OUTDOOR PRODUCTS, LLC"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}
