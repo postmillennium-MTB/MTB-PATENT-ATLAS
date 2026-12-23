@@ -1,0 +1,275 @@
+{
+ "number": "US8490995",
+ "title": "Suspension adjustment actuator apparatus",
+ "inventors": [
+  "Matthew Hunt",
+  "Bernd Kretschmer",
+  "Kevin F. Wesling"
+ ],
+ "assignee_original": [
+  "SRAM LLC",
+  "Wolf Tooth Components, LLC",
+  "Wolf Tooth Components, LLC",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Denk Engineering Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "本田技研工業株式会社",
+  "Shimano Inc.",
+  "Spinner Industry Co Ltd",
+  "Sram, Llc",
+  "Kind Shock Hi-Tech Co., Ltd.",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "Sram, Llc",
+  "Dnm Industry Co., Ltd.",
+  "Dt Swiss Ag",
+  "Shuler Jerry N",
+  "Isella Calzolari",
+  "Calzolari Isella",
+  "Edmund Reeves",
+  "Suzuki Motor Corp",
+  "Stratos Sports, Inc.",
+  "Shimano Inc.",
+  "Ekins; David L.",
+  "Shimano Inc.",
+  "K2 Bike, Inc.",
+  "Denk Engineering GmbH, 79102 Freiburg",
+  "Kuo Yung-Pin",
+  "Sram, Llc",
+  "Honda Motor Co Ltd",
+  "Katsuto Ikeda",
+  "Shuler Jerry N",
+  "Isella Calzolari",
+  "Edmund Reeves",
+  "Calzolari Isella",
+  "Suzuki Motor Corp",
+  "Stratos Sports, Inc.",
+  "Shimano Inc.",
+  "Ekins; David L.",
+  "Shimano Inc.",
+  "K2 Bike, Inc.",
+  "Denk Engineering GmbH, 79102 Freiburg",
+  "Kuo Yung-Pin",
+  "Sram, Llc",
+  "Wolf Tooth Components, LLC",
+  "Wolf Tooth Components, LLC",
+  "Fox Factory, Inc."
+ ],
+ "assignee_current": [
+  "SRAM LLC"
+ ],
+ "application": "US10/707,019",
+ "priority_date": "2003-11-14",
+ "filing_date": "2003-11-14",
+ "publication_date": "2013-07-23",
+ "grant_date": "2013-07-23",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2028-11-11",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "An apparatus comprising a body, an actuator assembly and an actuator control assembly. The body is attached to a handlebar of a handlebar-steered vehicle. The actuator assembly includes a lever arm in pivoting engagement with the body about a pivot axis spaced apart from an axis of a handlebar to which the body is attached. The lever arm is associated with a suspension adjust cable. The actuator control assembly includes a locking assembly and an adjustment assembly. The locking assembly is associated with each of the body and the actuator assembly. The locking assembly is capable of preventing pivoting of the actuator relative to the body in a first position corresponding to a first suspension setting. The adjustment assembly is associated with each of the body and the actuator assembly. The adjustment assembly is capable of preventing pivoting of the actuator relative to the body in a second position corresponding to a second suspension setting. Advantageously, the second suspension setting is adjustable through the adjustment assembly independently of the first suspension setting.",
+ "family": [
+  "CN100443360C",
+  "CN1774363A",
+  "DE602004008499D1",
+  "DE602004008499T2",
+  "EP1682404A1",
+  "EP1682404B1",
+  "TW200524776A",
+  "TWI243779B",
+  "US20050103149A1",
+  "US20130127145A1",
+  "US8490995B2",
+  "US8833200B2",
+  "WO2005049415A1"
+ ],
+ "cites": [
+  {
+   "pn": "US4679811A",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "EP0541891A1",
+   "title": "Setting shock absorber with manual drive for bicycles and motor-bicycles"
+  },
+  {
+   "pn": "US5275264A",
+   "title": "Setting shock absorber for cycles"
+  },
+  {
+   "pn": "US5320375A",
+   "title": "Interruptible shock absorber suspension for bicycles"
+  },
+  {
+   "pn": "JPH06179386A",
+   "title": "Damping force adjusting device for motorcycle suspension"
+  },
+  {
+   "pn": "WO1996009203A1",
+   "title": "Bicycle suspension system and shock absorber therefor"
+  },
+  {
+   "pn": "EP0814015A2",
+   "title": "Suspension element adjusting device for a bicycle"
+  },
+  {
+   "pn": "US5966993A",
+   "title": "Clutch cable adjusting mechanism"
+  },
+  {
+   "pn": "US6155132A",
+   "title": "Shifting unit for a bicycle"
+  },
+  {
+   "pn": "US6382370B1",
+   "title": "Shock absorber with an adjustable lock-out value and two-stage flow restriction"
+  },
+  {
+   "pn": "DE20210280U1",
+   "title": "Shock absorption system for bicycles"
+  },
+  {
+   "pn": "US6767024B1",
+   "title": "Front suspension system with lock device"
+  },
+  {
+   "pn": "US20130127145A1",
+   "title": "Suspension Adjustment Actuator Apparatus"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US10473143B2",
+   "title": "Control device"
+  },
+  {
+   "pn": "US11787491B2",
+   "title": "Control device"
+  },
+  {
+   "pn": "US12637167B2",
+   "title": "Lever actuator"
+  }
+ ],
+ "events": [
+  {
+   "date": "2003-11-14",
+   "type": "filed",
+   "title": "Application filed by SRAM LLC"
+  },
+  {
+   "date": "2003-11-14",
+   "type": "priority",
+   "title": "Priority to US10/707,019"
+  },
+  {
+   "date": "2004-02-24",
+   "type": "reassignment",
+   "title": "Assigned to SRAM CORPORATION"
+  },
+  {
+   "date": "2004-11-12",
+   "type": "priority",
+   "title": "Priority to CNB2004800101064A"
+  },
+  {
+   "date": "2004-11-12",
+   "type": "priority",
+   "title": "Priority to DE602004008499T"
+  },
+  {
+   "date": "2004-11-12",
+   "type": "priority",
+   "title": "Priority to EP04801013A"
+  },
+  {
+   "date": "2004-11-12",
+   "type": "priority",
+   "title": "Priority to TW093134699A"
+  },
+  {
+   "date": "2004-11-12",
+   "type": "priority",
+   "title": "Priority to PCT/US2004/037776"
+  },
+  {
+   "date": "2005-05-19",
+   "type": "publication",
+   "title": "Publication of US20050103149A1"
+  },
+  {
+   "date": "2007-11-14",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK N.A., AS AGENT"
+  },
+  {
+   "date": "2008-10-01",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2008-10-01",
+   "type": "reassignment",
+   "title": "Assigned to SRAM CORPORATION"
+  },
+  {
+   "date": "2008-10-03",
+   "type": "reassignment",
+   "title": "Assigned to GENERAL ELECTRIC CAPITAL CORPORATION, AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2011-06-30",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2011-09-02",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A. AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2011-09-02",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A., AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2012-11-06",
+   "type": "priority",
+   "title": "Priority to US13/670,178"
+  },
+  {
+   "date": "2013-04-19",
+   "type": "reassignment",
+   "title": "Assigned to COMPOSITECH, INC., SRAM, LLC"
+  },
+  {
+   "date": "2013-07-23",
+   "type": "publication",
+   "title": "Publication of US8490995B2"
+  },
+  {
+   "date": "2013-07-23",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  },
+  {
+   "date": "2028-11-11",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}
