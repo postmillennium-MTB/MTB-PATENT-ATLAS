@@ -1,0 +1,302 @@
+patent: US7975561
+source: https://patentimages.storage.googleapis.com/d3/41/cd/178943bcdc4ccd/US7975561B1.pdf
+pages: 17
+per-page extracted text length: {1: 3247, 2: 369, 3: 56, 4: 56, 5: 0, 6: 56, 7: 60, 8: 82, 9: 56, 10: 56, 11: 58, 12: 6390, 13: 7582, 14: 7478, 15: 7133, 16: 944, 17: 633}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+US007975561B1
+
+(12) Ulllted States Patent
+
+(10) Patent N0.:
+
+Ambrosina et al.
+(54)
+
+(45) Date of Patent:
+5,031,455 A *
+
+BICYCLE
+
+5,591,908 A *
+
+1/1997
+
+5,894,094 A *
+
+4/1999 Kuchler et a1.
+
+Inventors:
+
+7/1991 Cline ....................... .. 73/379.01
+
+6,199,021 Bl*
+
+3/2001
+
+Cote et a1. ............. .. 702/44
+
+6,356,848 131*
+
+3/2002
+
+Cote et a1‘ ‘ ‘ ‘ ‘ ‘ ‘ ‘ ‘ ‘ ‘
+
+HaraldQlllntlls-Bosl, $11db11ry,MA
+
+6,418,797 B1 *
+
+7/2002 Ambrosina et a1. ..... .. 73/862.29
+
+‘ ‘ ‘ " 702/44
+
+(US); Robert M. Shydo, Jr., Pelham,
+
+6,492,805 B1 * 12/2002 Wakabayashi et a1. ..... .. 324/173
+
+NH (Us);C1int])_K01da, Sioux Falls,
+
+6,684,713 B2 *
+
+-
+
+7,047,817
+
+2/2004 Nissila ~~~~~~~~~~~~~~~~~~~~~~ ~~ 73/775
+
+B2*
+
+5/2006
+
+Lanham
+
+... ... ...
+
+SD (Us)f Jeffery T‘ Iverson’ M2.‘d1S°n’
+
+7,062,980 B2*
+
+6/2006 Takamoto et a1.
+
+W1(Us),JoshuaG-LohrsMadlsonawl
+
+7,257,468 B1 *
+
+8/2007
+
+2005/0132820 A1
+
+Assignee: Saris Cycling Group, Inc., Madison, WI
+(Us)
+.
+
+. . . ..
+
+6/2005 Eilersen
+8/2005 Lanham
+
+2007/0182122 A1*
+
+55/2007 Smith ~~~~~~~~~~~~~~~~~~~~~~~~~ ~~ 230/256
+
+2008/0236293 Al* 10/2008 Meggiolan ..
+
+.
+
+.
+
+.
+
+2009/0119032
+
+73/794
+
+12/2008 Meggiolan
+
+Al*
+
+5/2009
+
+2009/0120208 A1>1<
+
+5/2009
+
+patent 1s extended or adjusted under 35
+U.S.C. 154 b b Oda .
+
+2009/0120210 A1*
+
+5/2009 Phillips et a1. ......... .. 73/862.338
+
+ys
+
+(21)
+
+Appl.No.: 12/396,210
+
+(22)
+
+Filed:
+
+(60)
+
+Provisional application No. 61/032,764, ?led on Feb.
+
+W0
+
+. . . . . . . . .
+
+. . . . . . . ..
+
+““““ “
+
+“ '73/862‘045
+
+702/44
+
+FOREIGN PATENT DOCUMENTS
+Wo 01/30643
+5/2001
+
+wo
+
+Mar. 2, 2009
+
+M
+
+.. 74/594.1
+
+Sub]ect'to any d1scla1mer, the term OflhlS
+
+( ) y
+
+.
+
+73/773
+
+73/862.31
+
+Costa et a1. ..................... .. 701/1
+
+2005/0178210 A1
+2008/0314193 Al*
+
+Not1ce:
+
+73/379.07
+
+.. 73/862.044
+
+_
+
+(Us)
+
+(*)
+
+Reid ............ ..
+
+Jesse Ambfoslnaa Tops?eld, MA(US),
+
+.
+
+(73)
+
+Jul. 12, 2011
+
+CHAIN RING POWER SENSOR FOR A
+
+.
+(75)
+
+US 7,975,561 B1
+
+WO 2008/058164
+
+5/2008
+
+* cited by examiner
+
+Related US. Application Data
+
+29’ 2008'
+
+(51)
+
+(52)
+(58)
+
+P '
+
+E
+
+'
+
+rlmary xammer
+
+i L'
+
+Isa
+
+M C
+
+t
+
+apu 0
+
+Assistant Examiner * Jonathan Dunlap
+
+(74) Attorney, Agent, or Firm * Boyle Fredrickson, SC.
+
+Int. Cl.
+G01L 3/02
+G01L 1/22
+
+(2006.01)
+(2006.01)
+
+U-S- Cl- ------- -- 73/862-338; 73/862-191; 73/862-321;
+73/862-08
+Field of Classi?cation Search ............. .. 73/379.07,
+
+(57)
+
+ABSTRACT
+
+A torque sensing arrangement has a set ofstrain sensors, such
+as strain gauges, mounted to an adapter that can be mounted
+to a chain ring of the crank set of a bicycle Wheel. The adapter
+
+73/862.041*862.045, 862.08, 862.191, 8626274862629, may have an annular body that can be used to retro?t the
+
+73/862.31, 862.321, 862.338; 272/73; 482/8,
+
+original crank set ofa bicycle to have torque sensing compo
+
+482/ 57, 63
+See application ?le for complete search history.
+
+nents Without having to replace the chain rings or the crank
+arm of the crank set. Together With angular Velocity measure
+ments, the measurements of the strain sensors may be used to
+
+(56)
+
+References Cited
+
+calculate the amount of Work or poWer exerted by the cyclist
+
+to propel the bicycle.
+U.S. PATENT DOCUMENTS
+4,259,880 A *
+
+4/1981
+
+5,027,303 A
+
+6/1991 Witte
+
+Ueno ......................... .. 74/5942
+
+25 Claims, 10 Drawing Sheets
+
+

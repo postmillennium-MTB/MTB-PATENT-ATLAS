@@ -1,0 +1,377 @@
+{
+ "number": "US7975561",
+ "title": "Chain ring power sensor for a bicycle",
+ "inventors": [
+  "Jesse Ambrosina",
+  "Harald Quintus-Bosz",
+  "Robert M. Shydo, Jr.",
+  "Clint D. Kolda",
+  "Jeffery T. Iverson",
+  "Joshua G. Lohr"
+ ],
+ "assignee_original": [
+  "Saris Cycling Group Inc",
+  "Sram. Llc",
+  "Cc Kinetics, Inc.",
+  "Fook Fah Yap",
+  "Saris Cycling Group, Inc.",
+  "パイオニア株式会社",
+  "Schaeffler Technologies AG & Co. KG",
+  "Slipstream Bicycles, Llc",
+  "Foundation Fitness, LLC",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Foundation Fitness, LLC",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc.",
+  "雅迪科技集団有限公司Ｙａｄｅａ Ｔｅｃｈｎｏｌｏｇｙ Ｇｒｏｕｐ Ｃｏ．，Ｌｔｄ．",
+  "Specialized Bicycle Components, Inc.",
+  "巨大机械工业股份有限公司",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Tsu-Te Chen",
+  "嘉兴哲轮科技有限公司",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Shimano Inc",
+  "Shimano Industrial Company, Limited",
+  "Witte Don C",
+  "Cline David J",
+  "Amtec Corporation",
+  "Bayerische-Motoren Werke Aktiengesellschaft",
+  "Cc Kinetics, Inc.",
+  "Idbike",
+  "Graber Products, Inc.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Polar Electro Oy",
+  "Eilersen Nils A.J.",
+  "Lanham Gregory T.",
+  "Shimano, Inc.",
+  "Smith Robert M",
+  "George Costa",
+  "Quarq Technology, Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "James Meyer",
+  "Grand Valley State University",
+  "Shimano Industrial Company, Limited",
+  "Witte Don C",
+  "Cline David J",
+  "Amtec Corporation",
+  "Bayerische-Motoren Werke Aktiengesellschaft",
+  "Cc Kinetics, Inc.",
+  "Polar Electro Oy",
+  "Graber Products, Inc.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Idbike",
+  "Polar Electro Oy",
+  "Eilersen Nils A.J.",
+  "Shimano, Inc.",
+  "Lanham Gregory T.",
+  "Forza, Inc.",
+  "Smith Robert M",
+  "George Costa",
+  "Quarq Technology, Inc.",
+  "James Isaac Meyer",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "James Meyer",
+  "Grand Valley State University",
+  "Sram, Llc",
+  "Sram. Llc",
+  "Alan Cote",
+  "Cc Kinetics, Inc.",
+  "Foundation Fitness, LLC",
+  "Foundation Fitness, LLC",
+  "Saris Cycling Group, Inc.",
+  "Shimano Inc.",
+  "Foundation Fitness, LLC",
+  "パイオニア株式会社",
+  "Fook Fah Yap",
+  "Fook Fah Yap",
+  "Slipstream Bicycles, Llc",
+  "Sram, Llc",
+  "Schaeffler Technologies AG & Co. KG",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "株式会社岛野",
+  "株式会社岛野",
+  "日商島野股份有限公司",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "什拉姆有限责任公司",
+  "Sram, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "雅迪科技集団有限公司Ｙａｄｅａ Ｔｅｃｈｎｏｌｏｇｙ Ｇｒｏｕｐ Ｃｏ．，Ｌｔｄ．",
+  "Shimano Inc.",
+  "Sram, Llc.",
+  "什拉姆有限责任公司",
+  "Tsu-Te Chen",
+  "巨大机械工业股份有限公司",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Shimano Inc",
+  "嘉兴哲轮科技有限公司"
+ ],
+ "assignee_current": [
+  "SRAM LLC"
+ ],
+ "application": "US12/396,210",
+ "priority_date": "2008-02-29",
+ "filing_date": "2009-03-02",
+ "publication_date": "2011-07-12",
+ "grant_date": "2011-07-12",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2029-03-02",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A torque sensing arrangement has a set of strain sensors, such as strain gauges, mounted to an adapter that can be mounted to a chain ring of the crank set of a bicycle wheel. The adapter may have an annular body that can be used to retrofit the original crank set of a bicycle to have torque sensing components without having to replace the chain rings or the crank arm of the crank set. Together with angular velocity measurements, the measurements of the strain sensors may be used to calculate the amount of work or power exerted by the cyclist to propel the bicycle.",
+ "family": [
+  "US7975561B1"
+ ],
+ "cites": [
+  {
+   "pn": "US4259880A",
+   "title": "Multi-stage gear crank for a bicycle"
+  },
+  {
+   "pn": "US5027303A",
+   "title": "Measuring apparatus for pedal-crank assembly"
+  },
+  {
+   "pn": "US5031455A",
+   "title": "Bicycle power meter"
+  },
+  {
+   "pn": "US5591908A",
+   "title": "Torque monitor for training bicyclists"
+  },
+  {
+   "pn": "US5894094A",
+   "title": "Wheel force measuring hub assembly"
+  },
+  {
+   "pn": "US6199021B1",
+   "title": "Method and apparatus for measuring power output of one powering a chain driven vehicle"
+  },
+  {
+   "pn": "WO2001030643A1",
+   "title": "Method and device for measuring the effort made by a cyclist"
+  },
+  {
+   "pn": "US6418797B1",
+   "title": "Apparatus and method for sensing power in a bicycle"
+  },
+  {
+   "pn": "US6492805B1",
+   "title": "Wheel speed detecting device for a vehicle"
+  },
+  {
+   "pn": "US6684713B2",
+   "title": "Measuring force transmitted by force transmission equipment"
+  },
+  {
+   "pn": "US20050132820A1",
+   "title": "Sealed load cell"
+  },
+  {
+   "pn": "US20050178210A1",
+   "title": "Load measurement apparatus and methods utilizing torque sensitive link for pedal powered devices"
+  },
+  {
+   "pn": "US7062980B2",
+   "title": "Bicycle shift control device with decreased stress during shifting"
+  },
+  {
+   "pn": "US20070182122A1",
+   "title": "Drive mechanisms for human-powered machines"
+  },
+  {
+   "pn": "US7257468B1",
+   "title": "Apparatus and method for measuring dynamic parameters for a driven wheel"
+  },
+  {
+   "pn": "WO2008058164A2",
+   "title": "Crankset based bicycle power measurement"
+  },
+  {
+   "pn": "US20080236293A1",
+   "title": "Instrument-equipped bicycle component and detection unit for equipping such a component"
+  },
+  {
+   "pn": "US20080314193A1",
+   "title": "Crank arm assembly and related crank arm and element for transmitting torque from the crank arm to a bicycle chain"
+  },
+  {
+   "pn": "US20090119032A1",
+   "title": "Crankset based bicycle power measurement"
+  },
+  {
+   "pn": "US20090120210A1",
+   "title": "Bicycle torque measuring system"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20120017701A1",
+   "title": "Crankset based bicycle power measurement"
+  },
+  {
+   "pn": "US20120261895A1",
+   "title": "Apparatus and Method for Extracting Vibration Data From a Moving Drive Chain"
+  },
+  {
+   "pn": "US20130291656A1",
+   "title": "System For A Pedaling Torque Measurement Device"
+  },
+  {
+   "pn": "US8607647B1",
+   "title": "Bicycle power sensing system"
+  },
+  {
+   "pn": "JPWO2013140582A1",
+   "title": "Detection apparatus and method"
+  },
+  {
+   "pn": "DE102015201815B3",
+   "title": "Sprocket set and associated drive train"
+  },
+  {
+   "pn": "US9315071B2",
+   "title": "Bicycle wheel system"
+  },
+  {
+   "pn": "US9417144B2",
+   "title": "Apparatus, system and method for power measurement"
+  },
+  {
+   "pn": "CN106184579A",
+   "title": "bicycle crank assembly"
+  },
+  {
+   "pn": "US9771128B2",
+   "title": "Bicycle crank assembly"
+  },
+  {
+   "pn": "US20170292881A1",
+   "title": "Bicycle power meter"
+  },
+  {
+   "pn": "US9921118B2",
+   "title": "Apparatus, system and method for power measurement at a crank axle and crank arm"
+  },
+  {
+   "pn": "US10000253B1",
+   "title": "Bicycle crank assembly"
+  },
+  {
+   "pn": "US10279864B2",
+   "title": "Bicycle power meter"
+  },
+  {
+   "pn": "US10343745B2",
+   "title": "Bicycle crank arm and chainring carrier assembly"
+  },
+  {
+   "pn": "EP3514048A1",
+   "title": "Bicycle power meter"
+  },
+  {
+   "pn": "JP2019535590A",
+   "title": "Torque sensing device and electric assist bicycle using the torque sensing device"
+  },
+  {
+   "pn": "US10675913B2",
+   "title": "Bicycle wheel hub with power meter"
+  },
+  {
+   "pn": "CN112389576A",
+   "title": "Bicycle capable of measuring power and claw disc"
+  },
+  {
+   "pn": "US20210300504A1",
+   "title": "Front chainring assembly"
+  },
+  {
+   "pn": "US20210301913A1",
+   "title": "Front chainring assembly"
+  },
+  {
+   "pn": "US11448662B2",
+   "title": "Sensing device and sensing system for human-powered devices using the same"
+  },
+  {
+   "pn": "CN119348753A",
+   "title": "Mid-mounted motor for bicycle and bicycle"
+  },
+  {
+   "pn": "US12296910B2",
+   "title": "Front chainring assembly"
+  },
+  {
+   "pn": "US12496504B2",
+   "title": "Bicycle trainer torque measurement device"
+  },
+  {
+   "pn": "US12807261B2",
+   "title": "Sensor unit of human-powered vehicle, rotary device, and torque sensing method"
+  }
+ ],
+ "events": [
+  {
+   "date": "2009-03-02",
+   "type": "filed",
+   "title": "Application filed by Saris Cycling Group Inc"
+  },
+  {
+   "date": "2009-03-02",
+   "type": "priority",
+   "title": "Priority to US12/396,210"
+  },
+  {
+   "date": "2009-03-25",
+   "type": "reassignment",
+   "title": "Assigned to SARIS CYCLING GROUP, INC."
+  },
+  {
+   "date": "2011-07-12",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2011-07-12",
+   "type": "publication",
+   "title": "Publication of US7975561B1"
+  },
+  {
+   "date": "2019-04-26",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2029-03-02",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}
