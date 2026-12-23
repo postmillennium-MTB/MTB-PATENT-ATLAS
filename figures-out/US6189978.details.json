@@ -1,0 +1,470 @@
+{
+ "number": "US6189978",
+ "title": "Spoke for cycle wheel, cycle wheel, and manufacturing method",
+ "inventors": [
+  "Jean-Pierre Lacombe",
+  "Jean-Pierre Mercat"
+ ],
+ "assignee_original": [
+  "Mavic SAS",
+  "Raphael Schlanger",
+  "Possis Medical, Inc.",
+  "Mavic S.A.",
+  "Clark Lee K",
+  "Rolf Dietrich",
+  "Jager Gerrit",
+  "Tseng Ping Tien",
+  "Rolf Dietrich",
+  "Chao-Ying Chen",
+  "Moreno Fioravanti",
+  "Campagnolo Spa",
+  "Campagnolo S.R.L.",
+  "Honda Motor Co., Ltd.",
+  "Campagnolo, S.R.L.",
+  "Rinard Damon",
+  "Campagnolo S.R.I.",
+  "Salomon S.A.",
+  "Alpina Raggi S.P.A.",
+  "Salomon S.A.",
+  "Fabio Alberio",
+  "Dt Swiss Inc.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Rick Tsai",
+  "Salomon S.A.",
+  "Salomon S.A.",
+  "Berens Martin C",
+  "Addink Brad J",
+  "Salomon S.A.S.",
+  "坎培诺洛有限公司",
+  "Teixeira Iv Charles R",
+  "Dt Swiss Inc.",
+  "Giulio Bernardelle",
+  "Spinergy Inc.",
+  "Slipstream Bicycles, Llc",
+  "Raphael Schlanger",
+  "Dt Swiss Inc.",
+  "Spinergy Inc.",
+  "Dt Swiss Inc.",
+  "本田技研工業株式会社",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Rolf Dietrich",
+  "Spinergy Inc.",
+  "Sha-Dar Accessories Co., Ltd.",
+  "Mavic Sa",
+  "Mavic Sa",
+  "Mavic Sa",
+  "Mavic Sa",
+  "Mavic Sa",
+  "Campagnolo Srl",
+  "Campagnolo Srl",
+  "Campagnolo Srl",
+  "Salomon Sa",
+  "Salomon Sa",
+  "Salomon Sa",
+  "Campagnolo Srl",
+  "Campagnolo Srl",
+  "Campagnolo Srl",
+  "Mavic Sas",
+  "天津市捷奥科技有限公司",
+  "杨孟龙",
+  "K. wittig und E. herzog in Zell i. Wiesenthal, Baden",
+  "John Henry Roberts",
+  "Edward Paget Headly",
+  "Emil Olund",
+  "Hayes Weidner",
+  "Thomas E Murray",
+  "Rudge Whitworth Ltd",
+  "Ernst Busch",
+  "Pettersson Carl Erik",
+  "Michelin & Cie",
+  "Moritz Friebel",
+  "Behnke; James W.",
+  "Innovative Bicycle Components Company",
+  "K. wittig und E. herzog in Zell i. Wiesenthal, Baden",
+  "John Henry Roberts",
+  "Emil Olund",
+  "Edward Paget Headly",
+  "Hayes Weidner",
+  "Thomas E Murray",
+  "Rudge Whitworth Ltd",
+  "Ernst Busch",
+  "Pettersson Carl Erik",
+  "Michelin & Cie",
+  "Moritz Friebel",
+  "Behnke; James W.",
+  "Innovative Bicycle Components Company",
+  "Mavic S.A.",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Jager Gerrit",
+  "Possis Medical, Inc.",
+  "Rolf Dietrich",
+  "Rolf Dietrich",
+  "Moreno Fioravanti",
+  "Clark Lee K",
+  "坎培诺洛有限公司",
+  "Tseng Ping Tien",
+  "Tseng Ping Tien",
+  "Chao-Ying Chen",
+  "Salomon S.A.",
+  "Campagnolo Spa",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo, S.R.L.",
+  "Alpina Raggi S.P.A.",
+  "Alpina Raggi S.P.A.",
+  "Rinard Damon",
+  "Honda Motor Co., Ltd.",
+  "Honda Motor Co., Ltd.",
+  "Campagnolo, S.R.L.",
+  "Campagnolo, S.R.L.",
+  "Campagnolo Spa",
+  "Fabio Alberio",
+  "Salomon S.A.",
+  "Campagnolo S.R.I.",
+  "Salomon S.A.",
+  "Salomon S.A.S.",
+  "Salomon S.A.S.",
+  "Salomon S.A.S.",
+  "Dt Swiss Inc.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Rick Tsai",
+  "Salomon S.A.",
+  "Dt Swiss Inc.",
+  "Berens Martin C",
+  "Trek Bicycle Corporation",
+  "Addink Brad J",
+  "In-Motion S.R.L.",
+  "Giulio Bernardelle",
+  "Teixeira Iv Charles R",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Spinergy Inc.",
+  "Slipstream Bicycles, Llc",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Dt Swiss Inc.",
+  "Dt Swiss Inc.",
+  "Dt Swiss Inc.",
+  "Dt Swiss Inc.",
+  "Spinergy Inc.",
+  "Honda Motor Co., Ltd.",
+  "本田技研工業株式会社",
+  "Sha-Dar Accessories Co., Ltd.",
+  "Rolf Dietrich",
+  "Rolf Dietrich"
+ ],
+ "assignee_current": [
+  "Salomon SAS"
+ ],
+ "application": "US09/132,903",
+ "priority_date": "1997-08-13",
+ "filing_date": "1998-08-12",
+ "publication_date": "2001-02-20",
+ "grant_date": "2001-02-20",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2018-08-12",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A metal spoke for a cycle wheel having a tapered body and two ends respectively for the fastening to a hub and a rim. The tapered portion of the spoke is smooth and exempt from threading over its entire length; the spoke has at each of its ends an enlarged head; and a recessed fastening screw is mounted in free rotation between the two enlarged heads. The spoke is made from a light alloy shaped in the annealed state, then heat treated by tempering. The invention also relates to a wheel having a rim, a hub and spokes.",
+ "family": [
+  "DE69813412D1",
+  "DE69813412T2",
+  "EP0896886A1",
+  "EP0896886B1",
+  "FR2767285A1",
+  "FR2767285B1",
+  "US6189978B1"
+ ],
+ "cites": [
+  {
+   "pn": "DE37321C",
+   "title": "Spoke attachment to wheels"
+  },
+  {
+   "pn": "US476433A",
+   "title": "Wheel for cycles"
+  },
+  {
+   "pn": "GB189704388A",
+   "title": "Improvements in \"Butt-ended\" Wire Spokes for Cycle and other similar Wheels."
+  },
+  {
+   "pn": "GB189825596A",
+   "title": "Improvements in the Means of connecting Tension Spokes with the Wheel Hubs or Road Vehicles."
+  },
+  {
+   "pn": "US648426A",
+   "title": "Wheel."
+  },
+  {
+   "pn": "US1135869A",
+   "title": "Spring-wheel."
+  },
+  {
+   "pn": "US1286065A",
+   "title": "Device for attaching the ends of wire wheel-spokes to metal rims."
+  },
+  {
+   "pn": "AT120925B",
+   "title": "Wire spoke wheel."
+  },
+  {
+   "pn": "DE648429C",
+   "title": "Device for wheels with metal spokes"
+  },
+  {
+   "pn": "FR2324471A1",
+   "title": "Hub for bicycle wheel - has elongated passages to locate and hold spokes to minimise breakage (SW 18.4.77)"
+  },
+  {
+   "pn": "FR2526374A1",
+   "title": "Wheel for an all-terrain motorcycle - carries flange on inner rim surface containing holes into which spokes locate"
+  },
+  {
+   "pn": "DE4306592A1",
+   "title": "Wire spokes for bicycle spoked road wheels comprising a rim, spokes and a hub which are connected to one another under pretension"
+  },
+  {
+   "pn": "US5494337A",
+   "title": "Bicycle wheel with a straight through spoke and hub combination"
+  },
+  {
+   "pn": "US5626401A",
+   "title": "Spoked wheel hub"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20010054840A1",
+   "title": "Vehicle wheel including spoke attachment"
+  },
+  {
+   "pn": "US6355027B1",
+   "title": "Flexible microcatheter"
+  },
+  {
+   "pn": "US6378953B2",
+   "title": "Bicycle rim for a tension spoke bicycle wheel"
+  },
+  {
+   "pn": "USD472197S1",
+   "title": "Spoke nipple"
+  },
+  {
+   "pn": "US20030062763A1",
+   "title": "Spoke for a tensioned spoked wheel assembly"
+  },
+  {
+   "pn": "US6557946B1",
+   "title": "Spoke nipple, especially for bicycles and the like"
+  },
+  {
+   "pn": "US20040124694A1",
+   "title": "Wheel having spoke solidly coupling device"
+  },
+  {
+   "pn": "US20040174066A1",
+   "title": "Spoke for a tensioned spoked wheel assembly"
+  },
+  {
+   "pn": "US20040227394A1",
+   "title": "Spoke with tubular coupling end portions"
+  },
+  {
+   "pn": "US20050012384A1",
+   "title": "Bicycle wheel particularly for racing and mountain bicycle"
+  },
+  {
+   "pn": "JP2005212774A",
+   "title": "Spoke for bicycle wheel, bicycle wheel equipped with the spoke, and manufacturing method of the spoke"
+  },
+  {
+   "pn": "US20050173971A1",
+   "title": "Spoke for a bicycle wheel, wheel and method for manufacturing such a spoke, and a sealing element for such a spoke"
+  },
+  {
+   "pn": "US20050269867A1",
+   "title": "Tubeless-tire wheel"
+  },
+  {
+   "pn": "US20060043783A1",
+   "title": "Spoked bicycle wheel, components thereof and relative manufacturing methods"
+  },
+  {
+   "pn": "US20060145530A1",
+   "title": "Flangeless and straight spoked bicycle wheel set"
+  },
+  {
+   "pn": "US20060261666A1",
+   "title": "Spoke for a bicycle wheel and bicycle wheel comprising such a spoke"
+  },
+  {
+   "pn": "US20070063574A1",
+   "title": "Wheel with tension spokes and a method of manufacturing such wheel"
+  },
+  {
+   "pn": "USD545751S1",
+   "title": "Spoke for bicycle wheels"
+  },
+  {
+   "pn": "US7252344B2",
+   "title": "Multi-piece composite hub assembly for a bicycle"
+  },
+  {
+   "pn": "US20080036287A1",
+   "title": "Spoke And Nipple Assembly For A Spoked Wheel, And A Spoked Wheel Including A Plurality Of Said Assemblies"
+  },
+  {
+   "pn": "US20080054710A1",
+   "title": "Spoke nipple"
+  },
+  {
+   "pn": "USD565492S1",
+   "title": "Steel wire of a bicycle"
+  },
+  {
+   "pn": "US20080284237A1",
+   "title": "Bicycle wheel rim assembly with flat spokes"
+  },
+  {
+   "pn": "US20080309152A1",
+   "title": "Wheel including a rim, a hub, and a device for coupling the rim to the hub"
+  },
+  {
+   "pn": "US7481497B2",
+   "title": "Hub of a tension spoke cycle wheel, and spoke cycle wheel equipped with such a hub"
+  },
+  {
+   "pn": "US20090058177A1",
+   "title": "Hubcap Device"
+  },
+  {
+   "pn": "US20090058179A1",
+   "title": "Bicycle Wheel With Over-Sized Spokes"
+  },
+  {
+   "pn": "US20090184565A1",
+   "title": "Spoked wheel"
+  },
+  {
+   "pn": "CN1533856B",
+   "title": "Spoked wheel manufacturing method and spoked wheel product and tod parts used for said product"
+  },
+  {
+   "pn": "US20100264722A1",
+   "title": "Bicycle rim with mechanical spoke attachment"
+  },
+  {
+   "pn": "USD626054S1",
+   "title": "Spoke"
+  },
+  {
+   "pn": "US20120019051A1",
+   "title": "Spoked wheel for tubeless tires"
+  },
+  {
+   "pn": "USD709021S1",
+   "title": "Spoke"
+  },
+  {
+   "pn": "US9315071B2",
+   "title": "Bicycle wheel system"
+  },
+  {
+   "pn": "US20160114620A1",
+   "title": "Vehicle wheel hub assembly"
+  },
+  {
+   "pn": "US20160257164A1",
+   "title": "Wheel and spoke, in particular for a bicycle"
+  },
+  {
+   "pn": "USD798791S1",
+   "title": "Spoke"
+  },
+  {
+   "pn": "US20170282638A1",
+   "title": "Wheel and spoke, in particular for a bicycle"
+  },
+  {
+   "pn": "JP2017178215A",
+   "title": "Tubeless spoke wheel structure"
+  },
+  {
+   "pn": "US10059146B2",
+   "title": "Wheel with high strength flexible spokes"
+  },
+  {
+   "pn": "US10696093B2",
+   "title": "Method of manufacturing a lightweight wheel with high strength flexible spokes"
+  },
+  {
+   "pn": "US10723171B2",
+   "title": "Wheel with flexible wide-body spokes"
+  },
+  {
+   "pn": "US11904630B1",
+   "title": "Bicycle hub and spoke arrangement"
+  },
+  {
+   "pn": "US12017476B2",
+   "title": "Wheel with flexible wide-body spokes"
+  },
+  {
+   "pn": "US12643341B2",
+   "title": "Spoke reinforcing method and reinforced structure of spokes"
+  }
+ ],
+ "events": [
+  {
+   "date": "1998-08-12",
+   "type": "filed",
+   "title": "Application filed by Mavic SAS"
+  },
+  {
+   "date": "1998-11-12",
+   "type": "reassignment",
+   "title": "Assigned to MAVIC S.A."
+  },
+  {
+   "date": "2001-02-20",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2001-02-20",
+   "type": "publication",
+   "title": "Publication of US6189978B1"
+  },
+  {
+   "date": "2004-10-13",
+   "type": "reassignment",
+   "title": "Assigned to SALOMON S.A."
+  },
+  {
+   "date": "2018-08-12",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}
