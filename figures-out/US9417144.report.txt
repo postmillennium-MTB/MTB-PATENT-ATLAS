@@ -1,0 +1,148 @@
+patent: US9417144
+source: https://patentimages.storage.googleapis.com/bb/6c/90/b8c19d5878f191/US9417144.pdf
+pages: 25
+per-page extracted text length: {1: 2619, 2: 1063, 3: 66, 4: 62, 5: 58, 6: 58, 7: 58, 8: 58, 9: 73, 10: 58, 11: 202, 12: 59, 13: 66, 14: 70, 15: 102, 16: 64, 17: 28, 18: 347, 19: 7159, 20: 6789, 21: 7834, 22: 7540, 23: 7957, 24: 7110, 25: 3919}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+USOO941.714.4B2
+
+(12) United States Patent
+
+(10) Patent No.:
+(45) Date of Patent:
+
+Lull et al.
+(54) APPARATUS, SYSTEMAND METHOD FOR
+
+(56)
+
+POWER MEASUREMENT
+
+US 9,417,144 B2
+Aug. 16, 2016
+
+References Cited
+U.S. PATENT DOCUMENTS
+
+(75) Inventors: Andrew P. Lull, Boulder, CO (US); Eric
+Golesh, Arvada, CO (US)
+
+5,027.303 A *
+
+6/1991 Witte ..................... A61B 5.222
+
+5,591,908 A
+5,767.404 A
+6,356,848 B1
+
+1, 1997 Reid
+6/1998 Kaiser et al.
+3/2002 Cote et al.
+
+482/8
+
+(73) Assignee: Foundation Fitness, LLC, Portland, OR
+(US)
+
+6,418,797 B1 *
+
+7/2002 Ambrosina et al. ....... T3,862.29
+
+*) Not
+Ot1Ce:
+
+6,684.713 B2
+7,408.447 B2
+
+2/2004 Nissila
+8, 2008 Watson
+
+Subject to any disclai
+d1Sclaimer, h
+the term of this
+
+patent is extended or adjusted under 35
+U.S.C. 154(b) by 545 days.
+
+(Continued)
+FOREIGN PATENT DOCUMENTS
+
+(21) Appl. No.: 13/356,487
+(22) Filed:
+
+DE
+DE
+EP
+
+Jan. 23, 2012
+
+(65)
+
+OTHER PUBLICATIONS
+
+Prior Publication Data
+
+US 2012/0214646A1
+
+Aug. 23, 2012
+
+Related U.S. Application Data
+(60) Provisional application No. 61/435.207, filed on Jan.
+21, 2011.
+
+(51) Int. Cl.
+GOIL I/04
+B62M 3/00
+A63B 2L/005
+A63B 7L/00
+GOIL 3/24
+A63B 24/00
+
+(2006.01)
+(2006.01)
+(2006.01)
+(2006.01)
+(2006.01)
+(2006.01)
+
+(52) U.S. Cl.
+CPC ............. G0IL 3/242 (2013.01); A63B 24/0087
+
+(2013.01); A63B2220/54 (2013.01); A63B
+2220/833 (2013.01); A63B2225/50 (2013.01)
+(58) Field of Classification Search
+USPC ............ 482/5: 702/44; 73/362.621; 74/594.1
+
+See application file for complete search history.
+
+9415162 U1 * 11, 1994 ............... A61B 5,22
+10007841 A1 * 9, 2001 ............. A61B 5,224
+O38.6005 B1
+1, 1989
+
+Author: James Huang, Title: “Eurobike 2010: Look and Polar launch
+Kep Power pedal'. Date posted: Sep. 9, 2010 according to
+Waybackmachine, Publisher URL:http://www.bikeradar.com/news/
+article/eurobike-2010-look-and-polar-launch-keo-power-pedal
+27618/, pp. 3.*
+
+Primary Examiner — Oren Ginsberg
+Assistant Examiner — Shila Jalalzadeh Abyan
+(74) Attorney, Agent, or Firm — Polsinelli, PC
+(57)
+
+ABSTRACT
+
+A power measurement device, which may be mounted to an
+inside area of a crank arm, includes processing circuitry
+within a housing. The processing circuitry is coupled with
+strain gauges mounted on the crank arm, and produces a
+power value that is wireless transmitted to a separate display
+that may receive and display power measurements. The hous
+ing may include a mounted portion and a cantilever portion
+where the mounted portion houses the processing circuitry
+and the cantilever portion houses batteries Supply energy for
+the processing circuitry and other features.
+24 Claims, 16 Drawing Sheets
+
+

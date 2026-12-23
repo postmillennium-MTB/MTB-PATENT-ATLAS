@@ -1,0 +1,415 @@
+{
+ "number": "US9417144",
+ "title": "Apparatus, system and method for power measurement",
+ "inventors": [
+  "Andrew P. Lull",
+  "Eric Golesh"
+ ],
+ "assignee_original": [
+  "Foundation Fitness LLC",
+  "4Iiii Innovations Inc.",
+  "Bion Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Shimano, Inc.",
+  "Giant Manufacturing Co., Ltd.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Momes Llp",
+  "Foundation Fitness, LLC",
+  "Foundation Fitness, LLC",
+  "パイオニア株式会社",
+  "Breakaway Innovations Pty Ltd",
+  "Shimano Inc.",
+  "Garmin Switzerland Gmbh",
+  "Roberts-Baxter Gregory John",
+  "Shimano Inc.",
+  "Saris Cycling Group, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "株式会社シマノ",
+  "广州市迅茄软件科技有限公司",
+  "Sram, Llc",
+  "Sram, Llc",
+  "巨大機械工業股份有限公司",
+  "Philip William FINK",
+  "パイオニア株式会社",
+  "Shimano Inc.",
+  "Technogym S.P.A.",
+  "向一股份有限公司",
+  "Nautilus, Inc.",
+  "Shimano Inc.",
+  "Nautilus, Inc.",
+  "株式会社シマノ",
+  "Shimano Inc.",
+  "Witte Don C",
+  "Petzke, Wolfgang, Dipl.-Ing., 80634 München",
+  "SCHOBERER, Ulrich",
+  "Amtec Corporation",
+  "Robert Bosch Gmbh",
+  "Wolfgang Petzke",
+  "Polar Electro Oy",
+  "Graber Products, Inc.",
+  "Polar Electro Oy",
+  "Eilersen Nils A.J.",
+  "A&D Company, Limited",
+  "Lassanske Todd W",
+  "Gruben Kreg G",
+  "Saris Cycling Group, Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "James Meyer",
+  "James Isaac Meyer",
+  "Saris Cycling Group, Inc.",
+  "George David O'neill",
+  "Robert Masterton Smith",
+  "Rotor Components Technologies, S.L.",
+  "Saris Cycling Group, Inc.",
+  "Polar Electro Oy",
+  "Grand Valley State University",
+  "Mark Fisher",
+  "Silicon Valley Micro E Corporation",
+  "Polar Electro Oy",
+  "Keiji Taiga",
+  "Saris Cycling Group, Inc.",
+  "Keiper Trainingsysteme Gmbh & Co, 6760 Rockenhausen",
+  "Aerobitronics, Inc.",
+  "The Regents Of The University Of California",
+  "Tvipr, Llc",
+  "Dodman Christopher Philip",
+  "Rainer Oberheim",
+  "Brunswick Corporation",
+  "Schaeffler Kg",
+  "Breakaway Innovations Pty Ltd",
+  "Club Kong Co Ltd",
+  "SCHOBERER, Ulrich",
+  "Witte Don C",
+  "Robert Bosch Gmbh",
+  "Amtec Corporation",
+  "Petzke, Wolfgang, Dipl.-Ing., 80634 München",
+  "Polar Electro Oy",
+  "Graber Products, Inc.",
+  "Wolfgang Petzke",
+  "Polar Electro Oy",
+  "Eilersen Nils A.J.",
+  "Lassanske Todd W",
+  "Saris Cycling Group, Inc.",
+  "A&D Company, Limited",
+  "Rotor Components Technologies, S.L.",
+  "Saris Cycling Group, Inc.",
+  "Gruben Kreg G",
+  "Robert Masterton Smith",
+  "James Isaac Meyer",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Mark Fisher",
+  "James Meyer",
+  "Sram, Llc",
+  "Grand Valley State University",
+  "Saris Cycling Group, Inc.",
+  "Polar Electro Oy",
+  "George David O'neill",
+  "Garmin Switzerland Gmbh",
+  "Saris Cycling Group, Inc.",
+  "Saris Cycling Group, Inc.",
+  "Silicon Valley Micro E Corporation",
+  "Polar Electro Oy",
+  "Keiji Taiga",
+  "Shimano, Inc.",
+  "4Iiii Innovations Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Giant Manufacturing Co., Ltd.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Bion Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc."
+ ],
+ "assignee_current": [
+  "Giant Manufacturing Co Ltd",
+  "Foundation Fitness LLC"
+ ],
+ "application": "US13/356,487",
+ "priority_date": "2011-01-21",
+ "filing_date": "2012-01-23",
+ "publication_date": "2016-08-16",
+ "grant_date": "2016-08-16",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2033-07-21",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A power measurement device, which may be mounted to an inside area of a crank arm, includes processing circuitry within a housing. The processing circuitry is coupled with strain gauges mounted on the crank arm, and produces a power value that is wireless transmitted to a separate display that may receive and display power measurements. The housing may include a mounted portion and a cantilever portion where the mounted portion houses the processing circuitry and the cantilever portion houses batteries supply energy for the processing circuitry and other features.",
+ "family": [
+  "US10076681B2",
+  "US11162854B2",
+  "US11885702B2",
+  "US20120214646A1",
+  "US20170065848A1",
+  "US20190118035A1",
+  "US20220136916A1",
+  "US9417144B2"
+ ],
+ "cites": [
+  {
+   "pn": "US5027303A",
+   "title": "Measuring apparatus for pedal-crank assembly"
+  },
+  {
+   "pn": "DE9415162U1",
+   "title": "Electronic device for determining pedaling force"
+  },
+  {
+   "pn": "EP0386005B1",
+   "title": "Powermeter for a crank drive"
+  },
+  {
+   "pn": "US5591908A",
+   "title": "Torque monitor for training bicyclists"
+  },
+  {
+   "pn": "US5767404A",
+   "title": "Rotation rate sensor with a flexible printed circuit board"
+  },
+  {
+   "pn": "DE10007841A1",
+   "title": "Force and power measuring device for pedal crank of bicycle, includes resistance strain gauge that determines the resultant force by measuring the shear deformation of the crank pin"
+  },
+  {
+   "pn": "US6356848B1",
+   "title": "Method and apparatus for measuring power output and for measuring tension and vibrational frequency of a elongate flexible member"
+  },
+  {
+   "pn": "US6418797B1",
+   "title": "Apparatus and method for sensing power in a bicycle"
+  },
+  {
+   "pn": "US6684713B2",
+   "title": "Measuring force transmitted by force transmission equipment"
+  },
+  {
+   "pn": "US20050132820A1",
+   "title": "Sealed load cell"
+  },
+  {
+   "pn": "US20060037409A1",
+   "title": "Rotary type component force measuring device"
+  },
+  {
+   "pn": "US20060079382A1",
+   "title": "Exercise device with power input measuring capability and user applied resistance mechanism"
+  },
+  {
+   "pn": "US20070137307A1",
+   "title": "Electromechanical force-magnitude, force-angle sensor"
+  },
+  {
+   "pn": "US7408447B2",
+   "title": "Wireless, passive wheel-speed and cadence detection system"
+  },
+  {
+   "pn": "US20080236293A1",
+   "title": "Instrument-equipped bicycle component and detection unit for equipping such a component"
+  },
+  {
+   "pn": "US20080314193A1",
+   "title": "Crank arm assembly and related crank arm and element for transmitting torque from the crank arm to a bicycle chain"
+  },
+  {
+   "pn": "US20090119032A1",
+   "title": "Crankset based bicycle power measurement"
+  },
+  {
+   "pn": "US20090120208A1",
+   "title": "Crankset based bicycle power measurement"
+  },
+  {
+   "pn": "US7585258B2",
+   "title": "Power sensing eddy current resistance unit for an exercise device"
+  },
+  {
+   "pn": "US20100024590A1",
+   "title": "System and device for measuring and analyzing forces applied by a cyclist on a pedal of a bicycle"
+  },
+  {
+   "pn": "US20100093494A1",
+   "title": "Method and apparatus for measuring and monitoring torque exerted during pedalling of a bicycle or the like equipment"
+  },
+  {
+   "pn": "US7749117B2",
+   "title": "Ovoid chainrings for optimising conventional pedaling"
+  },
+  {
+   "pn": "US7775128B2",
+   "title": "Cassette-based power meter"
+  },
+  {
+   "pn": "US7792648B2",
+   "title": "System for determining pedalling effort of bicycle"
+  },
+  {
+   "pn": "US7806006B2",
+   "title": "Bicycle torque measuring system"
+  },
+  {
+   "pn": "US20100263468A1",
+   "title": "Crank arm with strain amplifier"
+  },
+  {
+   "pn": "US20110040500A1",
+   "title": "Bicycle power meter with frame mounted sensor"
+  },
+  {
+   "pn": "US20110041626A1",
+   "title": "Pedalling Measurement"
+  },
+  {
+   "pn": "US20110058360A1",
+   "title": "Portable and waterproof illumination device"
+  },
+  {
+   "pn": "US7975561B1",
+   "title": "Chain ring power sensor for a bicycle"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US10060738B2",
+   "title": "Adhesively coupled power-meter for measurement of force, torque, and power and associated methods"
+  },
+  {
+   "pn": "IT201800005292A1",
+   "title": "STRESS / DEFORMATION DETECTOR FOR A COMPONENT OF A BICYCLE TRANSMISSION"
+  },
+  {
+   "pn": "EP3628377A1",
+   "title": "Direct force measurement device for crank"
+  },
+  {
+   "pn": "US10675913B2",
+   "title": "Bicycle wheel hub with power meter"
+  },
+  {
+   "pn": "USRE48626E1",
+   "title": "Bicycle input force processing apparatus"
+  },
+  {
+   "pn": "US11135474B2",
+   "title": "Crank apparatus, bicycle and stationary exercise bicycle"
+  },
+  {
+   "pn": "US20210331760A1",
+   "title": "Component for human-powered vehicle"
+  },
+  {
+   "pn": "US20220111926A1",
+   "title": "Bicycle component provided with a temperature-compensated stress/strain sensor"
+  },
+  {
+   "pn": "US11597469B2",
+   "title": "Bicycle crankarm provided with electric/electronic system"
+  },
+  {
+   "pn": "US11787494B2",
+   "title": "Component for human-powered vehicle"
+  }
+ ],
+ "events": [
+  {
+   "date": "2012-01-23",
+   "type": "priority",
+   "title": "Priority to US13/356,487"
+  },
+  {
+   "date": "2012-01-23",
+   "type": "filed",
+   "title": "Application filed by Foundation Fitness LLC"
+  },
+  {
+   "date": "2012-01-24",
+   "type": "reassignment",
+   "title": "Assigned to Foundation Fitness, LLC"
+  },
+  {
+   "date": "2012-08-23",
+   "type": "publication",
+   "title": "Publication of US20120214646A1"
+  },
+  {
+   "date": "2013-08-27",
+   "type": "priority",
+   "title": "Priority to US14/011,297"
+  },
+  {
+   "date": "2016-08-09",
+   "type": "priority",
+   "title": "Priority to US15/232,631"
+  },
+  {
+   "date": "2016-08-16",
+   "type": "publication",
+   "title": "Publication of US9417144B2"
+  },
+  {
+   "date": "2016-08-16",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2018-03-19",
+   "type": "priority",
+   "title": "Priority to US15/925,520"
+  },
+  {
+   "date": "2018-09-17",
+   "type": "priority",
+   "title": "Priority to US16/133,256"
+  },
+  {
+   "date": "2018-12-04",
+   "type": "priority",
+   "title": "Priority to US16/209,710"
+  },
+  {
+   "date": "2020-02-24",
+   "type": "priority",
+   "title": "Priority to US16/799,702"
+  },
+  {
+   "date": "2021-10-05",
+   "type": "priority",
+   "title": "Priority to US17/494,304"
+  },
+  {
+   "date": "2025-03-20",
+   "type": "reassignment",
+   "title": "Assigned to SPIA CYCLING INC."
+  },
+  {
+   "date": "2025-03-20",
+   "type": "reassignment",
+   "title": "Assigned to GIANT MANUFACTURING CO., LTD."
+  },
+  {
+   "date": "2025-08-19",
+   "type": "reassignment",
+   "title": "Assigned to GIANT MANUFACTURING CO., LTD."
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2033-07-21",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}
