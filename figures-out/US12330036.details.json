@@ -1,0 +1,662 @@
+{
+ "number": "US12330036",
+ "title": "System and method for controlling a bicycle trainer",
+ "inventors": [
+  "Harold M. Hawkins, III",
+  "Michael A. Lyle",
+  "Bradley J. Collins"
+ ],
+ "assignee_original": [
+  "Wahoo Fitness LLC",
+  "Woodway Usa, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Wahoo Fitness Llc",
+  "Brunswick Corporation",
+  "Michael FREIBERG",
+  "艾肯运动与健康公司",
+  "Weltha LLC",
+  "Benny S. Leyba",
+  "Michelin & Cie",
+  "Todd Barnhill",
+  "Apple Inc.",
+  "岱宇國際股份有限公司",
+  "爱康保健健身有限公司",
+  "Icon Health & Fitness, Inc.",
+  "Studio A.I.P. S.R.L.",
+  "爱康保健健身有限公司",
+  "Icon Health & Fitness, Inc.",
+  "Ford Global Technologies, Llc",
+  "Chiu-Hsiang Lo",
+  "Mu-Chuan Wu",
+  "株式会社シマノ",
+  "Mu-Chuan Wu",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Polar Electro Oy",
+  "Icon Health & Fitness, Inc.",
+  "Chi Hua Fitness Co., Ltd.",
+  "苹果公司",
+  "Icon Health & Fitness, Inc.",
+  "Woodway Usa, Inc.",
+  "Giant Mfg Co Ltd",
+  "Tacx Roerend En Onroerend Goed B V",
+  "Mad Dogg Athletics, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Apple Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Technogym Spa",
+  "Technogym Spa",
+  "Woodway Usa, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "泰諾健股份有限公司",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "美商愛康運動與健康公司",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "美商愛康運動與健康公司",
+  "美商愛康運動與健康公司",
+  "Falco Emotors Inc",
+  "浙江工业大学义乌科学技术研究院有限公司",
+  "巨大機械工業股份有限公司",
+  "Icon Health & Fitness, Inc.",
+  "Saris Cycling Group, Inc.",
+  "Technogym S.P.A.",
+  "上海悦野健康科技有限公司",
+  "Apple Inc.",
+  "美商愛康運動與健康公司",
+  "浙江恒耀实业有限公司",
+  "Icon Health & Fitness, Inc.",
+  "Flint Rehabilitation Devices, LLC",
+  "Apple Inc.",
+  "Tacx Roerend En Onroerend Goed B V",
+  "Hud Studios Inc.",
+  "Kurt Manufacturing Company, Inc.",
+  "Under Armour, Inc.",
+  "Sram, Llc",
+  "Technogym S.P.A.",
+  "Technogym S.P.A.",
+  "Technogym S.P.A.",
+  "Technogym S.P.A.",
+  "Woodway Usa, Inc.",
+  "Paradox Holdings, Llc",
+  "乐歌人体工学科技股份有限公司",
+  "光旴科技股份有限公司",
+  "Technogym S.p.A.",
+  "Wug Robot LLP",
+  "广州市章和智能科技有限责任公司",
+  "Apple Inc",
+  "王正丹",
+  "Jet Black Products Pty Ltd",
+  "眾成工業股份有限公司",
+  "Brooke Dunefsky",
+  "武汉清易云康医疗设备有限公司",
+  "苹果公司",
+  "张凤",
+  "深圳动趣科技有限公司",
+  "John Tyler Tatum",
+  "凌学锋",
+  "志合訊息股份有限公司",
+  "자이안트 메뉴팩쳐링 캄파니 리미티드",
+  "Saris Equipment, Llc",
+  "Apple Inc.",
+  "厦门脉合信息科技有限公司",
+  "青岛迈金智能科技股份有限公司",
+  "Apple Inc.",
+  "Sram, Llc",
+  "什拉姆有限责任公司",
+  "Wahoo Fitness L.L.C.",
+  "Apple Inc.",
+  "Apple Inc.",
+  "Zwift, Inc.",
+  "力山工業股份有限公司",
+  "万虎健身有限责任公司",
+  "Technogym Spa",
+  "Technogym Spa",
+  "力山工業股份有限公司",
+  "Shimano Inc.",
+  "深圳高性能医疗器械国家研究院有限公司",
+  "Tsuyama Mfg. Co., Ltd.",
+  "Atari Games Corporation",
+  "William G. Scholder",
+  "Icon Health & Fitness, Inc.",
+  "Tectrix Fitness Equipment",
+  "Icon Health & Fitness, Inc.",
+  "Cycle-Ops Products, Inc.",
+  "Tectrix Fitness Equipment, Inc.",
+  "Shea; Michael J.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness Inc",
+  "Icon Ip, Inc.",
+  "International Business Machines Corporation",
+  "Hickman Paul L",
+  "Cybergym, Inc.",
+  "Icon Ip, Inc.",
+  "Icon Ip, Inc.",
+  "Icon Ip, Inc.",
+  "Icon Ip, Inc.",
+  "Waters Rolland M",
+  "Watson Edward M",
+  "Icon Ip, Inc.",
+  "Keiser Dennis L",
+  "Icon Ip, Inc.",
+  "Icon Ip, Inc.",
+  "Icon Ip, Inc.",
+  "Icon Ip, Inc.",
+  "Nautilus, Inc.",
+  "Scott Watterson",
+  "Scott B. Radow",
+  "Nike, Inc.",
+  "Mr. Scott B. Radow",
+  "Icon Ip, Inc.",
+  "Icon Ip, Inc.",
+  "Schelzig Nil",
+  "David Paulus",
+  "Icon Health & Fitness, Inc.",
+  "Shane Schieffer",
+  "John Paul Foley",
+  "Fitbit, Inc.",
+  "Wahoo Fitness Llc",
+  "Polar Electro Oy",
+  "Shimano Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "ICON Health& Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Mad Dogg Athletics, Inc.",
+  "Scott B. Radow",
+  "Pro-Climb, LLC",
+  "Muoverti Limited",
+  "Wahoo Fitness, LLC",
+  "Ben E Boren",
+  "John William Carr",
+  "Brown Lawrence G",
+  "Isotechnologies, Inc.",
+  "Rts Trainer Corporation",
+  "Proform Fitness Products, Inc.",
+  "The Scott Fetzer Company",
+  "Minoura Co., Ltd.",
+  "Stant Inc.",
+  "Boyd Control Systems, Inc.",
+  "Harnden; Eric F.",
+  "Unisen, Inc.",
+  "Southco, Inc.",
+  "David Schmidt",
+  "Proteus Sports Inc",
+  "Lee; Ying-Che",
+  "Jac Products, Inc.",
+  "Wei; Mike",
+  "Bell Sports, Inc.",
+  "Jiann Bang Liou",
+  "Cal M. Phillips",
+  "Lung-Huei Lee",
+  "Saris Cycling Group, Inc.",
+  "コナミスポーツライフ株式会社",
+  "Saris Cycling Group, Inc.",
+  "Tsung-Hsiung Wu",
+  "Unisen, Inc.",
+  "Nike, Inc.",
+  "Lewis Dale Peterson",
+  "Yun-Ting Chiu",
+  "Expresso Fitness Corporation",
+  "Cosmed Engineering S R L",
+  "Brunswick Corporation",
+  "霍礼达",
+  "John Fisher",
+  "Lily Lin",
+  "Turner James R",
+  "Saris Cycling Group, Inc.",
+  "Houng Cheng Enterprise Co., Ltd.,",
+  "Momes Llp",
+  "Lemond Fitness, Inc.",
+  "Chief Technology Co Ltd",
+  "Bingham Jr Robert James",
+  "lai shu-qiong Liao",
+  "Liao Lai Shu-Chiung",
+  "Max Tsai",
+  "Saris Cycling Group, Inc.",
+  "Apple Inc.",
+  "Caccia Alexander",
+  "巨大機械工業股份有限公司",
+  "Tsuyama Mfg. Co., Ltd.",
+  "Icon Health & Fitness, Inc.",
+  "Atari Games Corporation",
+  "William G. Scholder",
+  "Icon Health & Fitness, Inc.",
+  "Tectrix Fitness Equipment, Inc.",
+  "Tectrix Fitness Equipment",
+  "Icon Ip, Inc.",
+  "Icon Ip, Inc.",
+  "Paul L. Hickman",
+  "Icon Ip, Inc.",
+  "Icon Ip, Inc.",
+  "Hickman Paul L",
+  "Cycle-Ops Products, Inc.",
+  "Graber Products, Inc.",
+  "Shea; Michael J.",
+  "Icon Ip, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Ip, Inc.",
+  "Icon Ip, Inc.",
+  "Icon Ip, Inc.",
+  "Icon Ip, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Ip, Inc.",
+  "Icon Ip, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Ip, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Ip, Inc.",
+  "Icon Ip, Inc.",
+  "Icon Ip, Inc.",
+  "Icon Ip, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Ip, Inc.",
+  "Icon Health & Fitness Inc",
+  "International Business Machines Corporation",
+  "Cybergym, Inc.",
+  "Icon Ip, Inc.",
+  "Icon Ip, Inc.",
+  "Waters Rolland M",
+  "Icon Ip, Inc.",
+  "Mad Dogg Athletics, Inc.",
+  "Watson Edward M",
+  "Mr. Scott B. Radow",
+  "Scott B. Radow",
+  "Keiser Dennis L",
+  "Scott Watterson",
+  "Nautilus, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Ip, Inc.",
+  "Pro-Climb, LLC",
+  "Nike, Inc.",
+  "Schelzig Nil",
+  "Fitbit, Inc.",
+  "David Paulus",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Shane Schieffer",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "ICON Health& Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Peloton Interactive, Inc.",
+  "John Paul Foley",
+  "John Paul Foley",
+  "Peloton Interactive, Inc.",
+  "John Paul Foley",
+  "Wahoo Fitness, LLC",
+  "Wahoo Fitness, LLC",
+  "Wahoo Fitness Llc",
+  "Polar Electro Oy",
+  "Shimano Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Muoverti Limited",
+  "Scott B. Radow"
+ ],
+ "assignee_current": [
+  "Wahoo Fitness LLC"
+ ],
+ "application": "US17/403,785",
+ "priority_date": "2012-08-27",
+ "filing_date": "2021-08-16",
+ "publication_date": "2025-06-17",
+ "grant_date": "2025-06-17",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2035-01-01",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A system and method for controlling an exercise device are provided herein. The system includes a memory having computer-executable instructions and at least one processor to execute the computer-executable instructions to wirelessly connect the exercise device, receive a training mode, receive at least one variable for determining a power set point, determine the power set point responsive to the training mode and the at least one variable and control a magnetic brake assembly in the exercise device responsive to the power set point.",
+ "family": [
+  "EP2703051A2",
+  "EP2703051A3",
+  "EP2703051B1",
+  "EP3369465A1",
+  "EP3369465B1",
+  "TW201427747A",
+  "TWI527608B",
+  "US10046222B2",
+  "US10933290B2",
+  "US11090542B2",
+  "US11559732B2",
+  "US12029955B2",
+  "US12330036B2",
+  "US20140171266A1",
+  "US20140171272A1",
+  "US20180296896A1",
+  "US20190054360A1",
+  "US20210146216A1",
+  "US20220203196A1",
+  "US20230347226A1",
+  "US9999818B2"
+ ],
+ "cites": [
+  {
+   "pn": "US4898379A",
+   "title": "Cycle trainer having a load applying device"
+  },
+  {
+   "pn": "US5240417A",
+   "title": "System and method for bicycle riding simulation"
+  },
+  {
+   "pn": "US5256115A",
+   "title": "Electronic flywheel and clutch for exercise apparatus"
+  },
+  {
+   "pn": "US5512025A",
+   "title": "User-programmable computerized console for exercise machines"
+  },
+  {
+   "pn": "US5643146A",
+   "title": "Stationary exercise device having load-controlling braking system"
+  },
+  {
+   "pn": "US5645509A",
+   "title": "Remote exercise control system"
+  },
+  {
+   "pn": "WO1998000204A1",
+   "title": "Electronic exercise system"
+  },
+  {
+   "pn": "US5785630A",
+   "title": "Interactive exercise apparatus"
+  },
+  {
+   "pn": "US6050924A",
+   "title": "Exercise system"
+  },
+  {
+   "pn": "US6312363B1",
+   "title": "Systems and methods for providing an improved exercise device with motivational programming"
+  },
+  {
+   "pn": "US6447424B1",
+   "title": "System and method for selective adjustment of exercise apparatus"
+  },
+  {
+   "pn": "US6458060B1",
+   "title": "Systems and methods for interaction with exercise device"
+  },
+  {
+   "pn": "US6702719B1",
+   "title": "Exercise machine"
+  },
+  {
+   "pn": "US6749537B1",
+   "title": "Method and apparatus for remote interactive exercise and health equipment"
+  },
+  {
+   "pn": "US6921351B1",
+   "title": "Method and apparatus for remote interactive exercise and health equipment"
+  },
+  {
+   "pn": "US6997852B2",
+   "title": "Methods and systems for controlling an exercise apparatus using a portable remote device"
+  },
+  {
+   "pn": "US7060008B2",
+   "title": "Methods for providing an improved exercise device with access to motivational programming over telephone communication connection lines"
+  },
+  {
+   "pn": "US7060006B1",
+   "title": "Computer systems and methods for interaction with exercise device"
+  },
+  {
+   "pn": "US7097588B2",
+   "title": "Progresive heart rate monitor display"
+  },
+  {
+   "pn": "US20060229163A1",
+   "title": "User interactive exercise system"
+  },
+  {
+   "pn": "US20060234840A1",
+   "title": "Closed loop control of resistance in a resistance-type exercise system"
+  },
+  {
+   "pn": "US7166062B1",
+   "title": "System for interaction with exercise device"
+  },
+  {
+   "pn": "US20080096725A1",
+   "title": "Performance monitoring & display system for exercise bike"
+  },
+  {
+   "pn": "US7537546B2",
+   "title": "Systems and methods for controlling the operation of one or more exercise devices and providing motivational programming"
+  },
+  {
+   "pn": "US7556590B2",
+   "title": "Systems and methods for enabling two-way communication between one or more exercise devices and computer devices and for enabling users of the one or more exercise devices to competitively exercise"
+  },
+  {
+   "pn": "US7628730B1",
+   "title": "Methods and systems for controlling an exercise apparatus using a USB compatible portable remote device"
+  },
+  {
+   "pn": "US7628737B2",
+   "title": "Repetition sensor in exercise equipment"
+  },
+  {
+   "pn": "US20100234185A1",
+   "title": "Exercise bike"
+  },
+  {
+   "pn": "US7862475B2",
+   "title": "Exercise device with proximity sensor"
+  },
+  {
+   "pn": "US7862476B2",
+   "title": "Exercise device"
+  },
+  {
+   "pn": "US20110098928A1",
+   "title": "Monitoring and Tracking Athletic Activity"
+  },
+  {
+   "pn": "US20110118086A1",
+   "title": "Exercise device"
+  },
+  {
+   "pn": "US7985164B2",
+   "title": "Methods and systems for controlling an exercise apparatus using a portable data storage device"
+  },
+  {
+   "pn": "US8029415B2",
+   "title": "Systems, methods, and devices for simulating real world terrain on an exercise device"
+  },
+  {
+   "pn": "US20120004074A1",
+   "title": "Method And Apparatus For Controlling The Load Parameters Of Training Device"
+  },
+  {
+   "pn": "US20120190502A1",
+   "title": "Adaptive exercise profile apparatus and method of use thereof"
+  },
+  {
+   "pn": "US8251874B2",
+   "title": "Exercise systems for simulating real world terrain"
+  },
+  {
+   "pn": "US20130210579A1",
+   "title": "Method and apparatus for visual simulation of exercise"
+  },
+  {
+   "pn": "US20140038781A1",
+   "title": "Exercise system and method"
+  },
+  {
+   "pn": "US8744804B2",
+   "title": "Methods, systems and devices for automatic linking of activity tracking devices to user devices"
+  },
+  {
+   "pn": "US20140171272A1",
+   "title": "Bicycle trainer"
+  },
+  {
+   "pn": "US8862215B2",
+   "title": "Reconfigurable sensor devices monitoring physical exercise"
+  },
+  {
+   "pn": "US20150051718A1",
+   "title": "Bicycle fitting system"
+  },
+  {
+   "pn": "US8986165B2",
+   "title": "User identification and safety key for exercise device"
+  },
+  {
+   "pn": "US9119983B2",
+   "title": "Heart rate based training system"
+  },
+  {
+   "pn": "US9142139B2",
+   "title": "Stimulating learning through exercise"
+  },
+  {
+   "pn": "US9254416B2",
+   "title": "Touchscreen exercise device controller"
+  },
+  {
+   "pn": "US9278249B2",
+   "title": "Exercise cycle with vibration capabilities"
+  },
+  {
+   "pn": "US9339691B2",
+   "title": "System and method for controlling an exercise device"
+  },
+  {
+   "pn": "US9403051B2",
+   "title": "Exercise machine"
+  },
+  {
+   "pn": "US9460632B2",
+   "title": "System and method for rewarding physical activity"
+  },
+  {
+   "pn": "US9468794B2",
+   "title": "System and method for simulating environmental conditions on an exercise bicycle"
+  },
+  {
+   "pn": "US9579544B2",
+   "title": "Exercise machine with multiple control modules"
+  },
+  {
+   "pn": "US9586090B2",
+   "title": "System and method for simulating real world exercise sessions"
+  },
+  {
+   "pn": "US9623281B2",
+   "title": "Exercise device with braking system"
+  },
+  {
+   "pn": "US9636567B2",
+   "title": "Exercise system with display programming"
+  },
+  {
+   "pn": "US9694240B2",
+   "title": "Programmed exercise bicycle with computer aided guidance"
+  },
+  {
+   "pn": "US20180008856A1",
+   "title": "Force adjustment mechanism for stationary exercise equipment"
+  },
+  {
+   "pn": "US9868022B2",
+   "title": "Systems and methods for a hill training apparatus for a bicycle trainer"
+  },
+  {
+   "pn": "US20180085615A1",
+   "title": "Improvements In Or Relating To Exercise Equipment"
+  },
+  {
+   "pn": "US10576348B1",
+   "title": "System and method for controlling a bicycle trainer"
+  }
+ ],
+ "cited_by": [],
+ "events": [
+  {
+   "date": "",
+   "type": "litigation",
+   "title": "US case filed in International Trade Commission"
+  },
+  {
+   "date": "",
+   "type": "litigation",
+   "title": "US case filed in International Trade Commission"
+  },
+  {
+   "date": "2021-08-16",
+   "type": "filed",
+   "title": "Application filed by Wahoo Fitness LLC"
+  },
+  {
+   "date": "2021-08-16",
+   "type": "priority",
+   "title": "Priority to US17/403,785"
+  },
+  {
+   "date": "2022-06-30",
+   "type": "publication",
+   "title": "Publication of US20220203196A1"
+  },
+  {
+   "date": "2025-03-03",
+   "type": "reassignment",
+   "title": "Assigned to WAHOO FITNESS LLC"
+  },
+  {
+   "date": "2025-06-17",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2025-06-17",
+   "type": "publication",
+   "title": "Publication of US12330036B2"
+  },
+  {
+   "date": "2026-06-09",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A."
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2035-01-01",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}
