@@ -1,0 +1,291 @@
+{
+ "number": "US6206144",
+ "title": "Bicycle brake system",
+ "inventors": [
+  "Fabrizio Di Bella"
+ ],
+ "assignee_original": [
+  "Rivolta SpA",
+  "Tzu-Chieh Chou",
+  "Avid Llc",
+  "Shimano Inc.",
+  "Jun-Ru Chen",
+  "Shimano, Inc.",
+  "Avid Llc",
+  "Avid, L.L.C.",
+  "Shimano, Inc.",
+  "Chin-Chiao Chen",
+  "S.C. Wheel, Llc",
+  "Eric Goss",
+  "National Science Council",
+  "Mark Williams Enterprises, Inc.",
+  "Campbell Darren J.",
+  "Lynn Allan Miles",
+  "Hayes Disc Brake, Llc",
+  "吴思德",
+  "CAMPAGNOLO S.r.l.",
+  "Freni Brembo S.P.A.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Cloud Fitness Co., Ltd.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Textron Innovations, Inc.",
+  "Sram De Gmbh",
+  "Frank T. Miyake",
+  "吴思德",
+  "吴思德",
+  "Tektro Technology Corporation",
+  "黃奕誠",
+  "Giovanni Quarta",
+  "徐州顺达钢轮制造有限公司",
+  "Shimano Industrial Company, Limited",
+  "Fichtel & Sachs A.G.",
+  "Philip Wood",
+  "Shimano Inc.",
+  "Rockshox, Inc.",
+  "Hayes Brake, Inc.",
+  "Goshen Industries Inc.",
+  "Bendix Corp",
+  "Bridgestone Cycle Ind Co",
+  "Girling Ltd",
+  "Shimano Industrial Company, Limited",
+  "Fichtel & Sachs A.G.",
+  "Philip Wood",
+  "Shimano Inc.",
+  "Rockshox, Inc.",
+  "Hayes Brake, Inc.",
+  "Goshen Industries Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Tzu-Chieh Chou",
+  "Avid Llc",
+  "Avid Llc",
+  "Avid, L.L.C.",
+  "Avid, L.L.C.",
+  "Avid Llc",
+  "Jun-Ru Chen",
+  "S.C. Wheel, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc., Sakai City",
+  "Chin-Chiao Chen",
+  "Mark Williams Enterprises, Inc.",
+  "Mark Williams Enterprises, Inc.",
+  "First Principles Performance Products Ltd.",
+  "Eric Goss",
+  "Hayes Disc Brakes, Llc",
+  "Campbell Darren J.",
+  "National Science Council",
+  "Lynn Allan Miles",
+  "Miles Lynn A.",
+  "株式会社岛野",
+  "Hayes Disc Brake, Llc",
+  "Hayes Bicycle Group, Inc.",
+  "Freni Brembo S.P.A.",
+  "Freni Brembo S.P.A.",
+  "吴思德",
+  "CAMPAGNOLO S.r.l.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Cloud Fitness Co., Ltd.",
+  "Shimano Inc.",
+  "Textron Innovations, Inc.",
+  "Campagnolo S.R.L.",
+  "坎培诺洛有限公司",
+  "Campagnolo S.R.L.",
+  "坎培诺洛有限公司"
+ ],
+ "assignee_current": [
+  "Rivolta SpA"
+ ],
+ "application": "US09/173,175",
+ "priority_date": "1998-05-05",
+ "filing_date": "1998-10-15",
+ "publication_date": "2001-03-27",
+ "grant_date": "2001-03-27",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2018-10-15",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle brake system includes a disc mounted floatingly on a hub and a brake unit mounted floatingly on a fork. A mechanically actuated cam mechanism causes actuation of a first lining which presses against the disc compressing it, due to the above floating assembly, against a second line which remains fixed, thus causing the braking action.",
+ "family": [
+  "CN1234355A",
+  "EP0955233A2",
+  "EP0955233A3",
+  "IT1305623B1",
+  "ITMI980970A1",
+  "JPH11315866A",
+  "US6206144B1"
+ ],
+ "cites": [
+  {
+   "pn": "US3989124A",
+   "title": "Disc brake for a bicycle"
+  },
+  {
+   "pn": "US4029179A",
+   "title": "Disk brake with axially floating casing"
+  },
+  {
+   "pn": "US4109762A",
+   "title": "Brake device for a bicycle and the like"
+  },
+  {
+   "pn": "US5421435A",
+   "title": "Brake apparatus for a bicycle"
+  },
+  {
+   "pn": "US5632362A",
+   "title": "Bicycle disc brake"
+  },
+  {
+   "pn": "US5950772A",
+   "title": "Bicycle brake system having a flexible disk"
+  },
+  {
+   "pn": "US5960914A",
+   "title": "Mechanical disc brake"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6336526B1",
+   "title": "Bicycle disk brake"
+  },
+  {
+   "pn": "US6340074B1",
+   "title": "Pad wear compensator for a disc brake caliper"
+  },
+  {
+   "pn": "US6371252B1",
+   "title": "Bicycle disc brake hub"
+  },
+  {
+   "pn": "US6382365B1",
+   "title": "Single-actuation, synchronous dual closure structure disc brake device"
+  },
+  {
+   "pn": "US6394236B1",
+   "title": "Cable disc brake"
+  },
+  {
+   "pn": "US6491137B2",
+   "title": "Caliper brake lever arm return spring force adjusting apparatus and method"
+  },
+  {
+   "pn": "US6520297B1",
+   "title": "Cable feed for a mechanical ball bearing disc brake"
+  },
+  {
+   "pn": "US6557671B1",
+   "title": "Cable disc brake"
+  },
+  {
+   "pn": "US6561537B1",
+   "title": "Stroller with a resistance providing unit"
+  },
+  {
+   "pn": "US6575271B2",
+   "title": "Brake mechanism for resilient wheel"
+  },
+  {
+   "pn": "US20030151300A1",
+   "title": "Hub adapter for a bicycle disc brake"
+  },
+  {
+   "pn": "US6736243B1",
+   "title": "Mechanical type disc brake for bicycle"
+  },
+  {
+   "pn": "US20040195059A1",
+   "title": "Disc brake rotor mounting system"
+  },
+  {
+   "pn": "US20040200674A1",
+   "title": "Quick-mount disc brake rotor"
+  },
+  {
+   "pn": "US6880683B1",
+   "title": "Brake disc having air circulating fan blades"
+  },
+  {
+   "pn": "US20060054422A1",
+   "title": "Bicycle disc brake having non-continuous spline surface for quick connection to or release from a wheel hub"
+  },
+  {
+   "pn": "CN100387861C",
+   "title": "lever booster brake"
+  },
+  {
+   "pn": "EP1932753A2",
+   "title": "Hub group for bicycle wheel with disc brake"
+  },
+  {
+   "pn": "US20080296108A1",
+   "title": "Brake Disc"
+  },
+  {
+   "pn": "CN100453399C",
+   "title": "Bicycle disk brake rotor assembly"
+  },
+  {
+   "pn": "US20150034430A1",
+   "title": "Bicycle disc brake rotor assembly and bicycle disc brake rotor"
+  },
+  {
+   "pn": "US20150240892A1",
+   "title": "Disc brake device of an inversion table"
+  },
+  {
+   "pn": "US9309938B2",
+   "title": "Bicycle brake caliper assembly"
+  },
+  {
+   "pn": "US20180320745A1",
+   "title": "Bicycle brake disc assembly"
+  },
+  {
+   "pn": "US10266270B2",
+   "title": "Locking system for articulating aircraft seat"
+  }
+ ],
+ "events": [
+  {
+   "date": "1998-10-15",
+   "type": "filed",
+   "title": "Application filed by Rivolta SpA"
+  },
+  {
+   "date": "1998-10-15",
+   "type": "reassignment",
+   "title": "Assigned to RIVOLTA S.P.A."
+  },
+  {
+   "date": "2001-03-27",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2001-03-27",
+   "type": "publication",
+   "title": "Publication of US6206144B1"
+  },
+  {
+   "date": "2018-10-15",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}
