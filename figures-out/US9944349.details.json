@@ -1,0 +1,1666 @@
+{
+ "number": "US9944349",
+ "title": "Wheel spoking systems and methods of manufacturing and installing wheel spokes",
+ "inventors": [
+  "Assaf Biderman",
+  "Carlo Ratti",
+  "Christine Louise Outram"
+ ],
+ "assignee_original": [
+  "Massachusetts Institute of Technology",
+  "Diego Jaime Villamizar",
+  "Diego Jaime Villamizar",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Beckhoff Automation Gmbh",
+  "Superpedestrian, Inc.",
+  "Berd L.L.C.",
+  "Cycling Sports Group, Inc.",
+  "Massachusetts Institute Of Technology",
+  "엘지이노텍 주식회사",
+  "北京美亚视景创恒科技有限公司",
+  "Schaeffler Technologies AG & Co. KG",
+  "Nicholas Charles Dooner",
+  "Safety Trim Worldwide Holdings, Ltd.",
+  "无锡尚格工业设计有限公司",
+  "Acme Product Development, Ltd.",
+  "久鼎金属实业股份有限公司",
+  "li-he Yao",
+  "Siva Cycle Llc",
+  "Atlas Copco Blm Srl",
+  "C R D Ct Ricerche Ducati Trent O S R L",
+  "Methode Electronics Malta Ltd.",
+  "Raymond Louis Chastang, JR.",
+  "パナソニック株式会社",
+  "株式会社シマノ",
+  "주식회사 만도",
+  "有限会社御器所技研",
+  "장석호",
+  "GM Global Technology Operations LLC",
+  "松下知识产权经营株式会社",
+  "艾克雷德尔有限责任公司",
+  "Superpedestrian, Inc.",
+  "Jcdecaux Sa",
+  "Canyon Bicycles Gmbh",
+  "Jcdecaux Sa",
+  "刘芳",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "株式会社岛野",
+  "太陽誘電株式会社",
+  "財團法人工業技術研究院",
+  "Clark Anthony CAMERON",
+  "Yvolve Sports Ltd.",
+  "Donghyun PARK",
+  "Shimano Inc.",
+  "鴻海精密工業股份有限公司",
+  "Gerhard Kirschey",
+  "小米科技有限责任公司",
+  "苏州速蝶科技有限公司",
+  "Sheng-You Peng",
+  "Altidea Kft.",
+  "Bergische Universität Wuppertal",
+  "Ind Tech Res Inst",
+  "Karia Dilip Lokchand",
+  "Foster Assets Corporation",
+  "(주)머케인",
+  "天津金米特科技股份有限公司",
+  "Qualcomm Incorporated",
+  "苏州八方电机科技有限公司",
+  "주식회사 에이치엔이",
+  "福特全球技术公司",
+  "Zehus S P A",
+  "福特全球技术公司",
+  "Shimano Inc.",
+  "张选琪",
+  "ヤマハ発動機株式会社",
+  "Robert Bosch Gmbh",
+  "Robert Bosch Gmbh",
+  "Robert Bosch Gmbh",
+  "Robert Bosch Gmbh",
+  "Noa Technologies, Inc.",
+  "Robert Bosch Gmbh",
+  "Юрий Михайлович Ильин",
+  "江苏创斯达科技有限公司",
+  "应刚",
+  "Wen-Sung Lee",
+  "Warn Automotive, Llc",
+  "Shimano Inc.",
+  "Matthew E. Anger",
+  "纳恩博（北京）科技有限公司",
+  "Consolidated Metco, Inc.",
+  "Super Wheel System Ltd",
+  "株式会社シマノ",
+  "成都皆为科技有限公司",
+  "睿能创意公司",
+  "睿能创意公司",
+  "Howard Reginald Bertram",
+  "GM Global Technology Operations LLC",
+  "松下知识产权经营株式会社",
+  "万莫夫私人有限责任公司",
+  "株式会社シマノ",
+  "Aktiebolaget Skf",
+  "Hedley Ben",
+  "Audi Ag",
+  "Consolidated Metco, Inc.",
+  "普利司通美国轮胎运营有限责任公司",
+  "普利司通美国轮胎运营有限责任公司",
+  "普利司通美国轮胎运营有限责任公司",
+  "株式会社日立製作所",
+  "Gogoro Inc.",
+  "英屬開曼群島商睿能創意公司",
+  "Jannick Jacques SIMERAY",
+  "Anthony Macaluso",
+  "Anthony Macaluso",
+  "Anthony Macaluso",
+  "Anthony Macaluso",
+  "Anthony Macaluso",
+  "巩宝钢",
+  "Christopher Oscroft",
+  "Dräger Safety AG & Co. KGaA",
+  "株式会社日立製作所",
+  "Consolidated Metco, Inc.",
+  "Giant Manufacturing Co., Ltd.",
+  "Fazua Gmbh",
+  "秀育企業股份有限公司",
+  "Univ Int Rabat",
+  "永康市小郎科技有限公司",
+  "南京懂玫驱动技术有限公司",
+  "Anthony Macaluso",
+  "Anthony Macaluso",
+  "苏州诺雅电动车有限公司",
+  "주식회사 모빌에이트",
+  "深圳市大鱼智行科技有限公司",
+  "남해인",
+  "Sram, Llc",
+  "Anthony Macaluso",
+  "Anthony Macaluso",
+  "Anthony Macaluso",
+  "William Henry Schofield",
+  "Int Harvester Co",
+  "Adams Peter Paul",
+  "Krenz Wheel Mfg",
+  "Warren Goodwin",
+  "Minier Gerard",
+  "Avco Corp",
+  "Bendix Corporation",
+  "Kabushiki Kaisha Hayashi Racing",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Initial Plastics Limited",
+  "Thaddeus Novak",
+  "B.M.X. Products, Inc.",
+  "Wang Qizhen",
+  "Chrysler Corporation",
+  "Scherdel Sigmund Tech Federn",
+  "Gannon Henry M",
+  "Terukazu Hattori",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Suzuki Motor Corp",
+  "Matsushita Electric Industrial Co., Ltd.",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Merida Industry Co., Ltd.",
+  "Sanyo Electric Co., Ltd.",
+  "Currie Technologies Incorporated",
+  "Chen Hui Lai",
+  "Mckay Scot A",
+  "Cipriano Rizzetto",
+  "Sanyo Electric Co Ltd",
+  "Sony Corporation",
+  "Suga; Toshihisa",
+  "Schless; Ely",
+  "オステオバイオロジックス，インコーポレイテッド",
+  "Matsushita Electric Industrial Co., Ltd.",
+  "Paul D. Forsythe",
+  "Robert S. Carney, Jr.",
+  "Matsushita Electric Ind Co Ltd",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "I-Ho Li",
+  "Michael Kutter",
+  "Opti-Bike Llc",
+  "Sony Corporation",
+  "Johannes Buchner",
+  "Rabbit Tool U.S.A., Inc.",
+  "Toyoda Mach Works Ltd",
+  "Campagnolo Srl",
+  "Japan Science & Technology Corp",
+  "Sanyo Electric Co Ltd",
+  "Isca S.P.A",
+  "Ford Global Technologies, Inc.",
+  "Kaoru Hatanaka",
+  "Honda Motor Co Ltd",
+  "Yamaha Motor Co Ltd",
+  "Davies F. Bryan",
+  "Currie Technologies Inc.",
+  "Raphael Schlanger",
+  "Grove James E",
+  "Campagnolo Srl",
+  "Dennis R. Simons",
+  "Thermo King Corporation",
+  "Matsushita Electric Ind Co Ltd",
+  "Nokia Corporation",
+  "Maslov Boris A.",
+  "Star Jwo",
+  "Wang Everett X.",
+  "Jean-Yves Dube",
+  "Shimano, Inc.",
+  "Wavecrest Laboratories, Llc",
+  "Pacific Coast Wheel Factory, Inc.",
+  "Lawayne Matthies",
+  "Radtke Jeffrey L.",
+  "Katsaros Stephen B.",
+  "Wavecrest Laboratories, Llc",
+  "Marcus Hays",
+  "White Russell W.",
+  "Wesby Philip B",
+  "Sunstar Giken Kabushiki Kaisha",
+  "Darrell Voss",
+  "Maria Adamczyk",
+  "刘建平",
+  "Stephen Basil Katsaros",
+  "Sensicore, Inc.",
+  "苏州工业园区同盛车业有限公司",
+  "Kelly Terence F",
+  "Lau Shing L",
+  "C.R.F. Società Consortile per Azioni",
+  "Akidenki Kabushikigaisya",
+  "尹小东",
+  "Moffett Robert L",
+  "Yamaha Motor Co Ltd",
+  "Junichi Yoshimori",
+  "International Business Machines Corporation",
+  "William L. Clontz",
+  "Jean-Yves Dube",
+  "Sunstar Giken Kabushiki Kaisha",
+  "Katsaros Stephen B",
+  "Sunstar Giken Kabushiki Kaisha",
+  "Sanyo Electric Co., Ltd.",
+  "Campagnolo S.R.L.",
+  "Lara Barre",
+  "Shimano Inc.",
+  "Hed Cycling Products, Inc.",
+  "Dynamic Controls",
+  "Raymond Givonetti",
+  "Petrov Andrew A",
+  "Radow Scott B",
+  "Campagnolo Spa",
+  "Garmin Ltd.",
+  "Equos Research Co Ltd",
+  "Turner James R",
+  "Yamaha Motor Co Ltd",
+  "Campagnolo S.R.L.",
+  "Cannondale Bicycle Corporation",
+  "Hed Cycling Products, Inc.",
+  "Bagdasarian Ken L",
+  "Timothy Lubecki",
+  "Norman Ralph S",
+  "The Gyrobike, Inc.",
+  "Kane Dutt",
+  "Radtke Jeffrey L",
+  "Inertia Wrx",
+  "Rakesh Kumar Dhawan",
+  "Snap-On Equipment Srl A Unico Socio",
+  "Apple Inc.",
+  "Peter Kielland",
+  "Efraeyim Hogesta",
+  "Sanyo Electric Co., Ltd.",
+  "David Boubion",
+  "Herbst James M",
+  "Measom Ronald J",
+  "Hess Brian K",
+  "Gatekeeper Systems, Inc.",
+  "Ise Corporation",
+  "Massachusetts Institute Of Technology",
+  "Murray Ruben",
+  "Honda Motor Co., Ltd.",
+  "Wu-Hui Chen",
+  "Pg Drives Technology Ltd.",
+  "Christini Technologies, Inc.",
+  "Kunshan Peak-Cart Golf Equipment Co., Ltd.",
+  "Radtke Jeffrey L",
+  "Max Power Motors, Llc",
+  "Performance Machine, Llc",
+  "Zlobinsky Rachel",
+  "Automotive Research & Testing Center",
+  "Paccar Inc",
+  "Johann Joseph Kerschgens Long",
+  "Gear Chain Industrial B.V.",
+  "Phoniro Ab",
+  "Pioneer Corporation",
+  "Shimano Inc.",
+  "Trek Bicycle Corp.",
+  "Kevin Pirolo",
+  "Unikey Technologies, Inc",
+  "GM Global Technology Operations LLC",
+  "Specialized Bicycle Components, Inc.",
+  "Honda Motor Co., Ltd.",
+  "Samsung Electronics Co., Ltd.",
+  "Marc Simeray",
+  "Shimano Inc.",
+  "가부시끼 가이샤 구보다",
+  "Dotan DRUCKMAN",
+  "Abalta Technologies, Inc.",
+  "Navteq B.V.",
+  "Li-Ho Yao",
+  "Maxon Motor Ag",
+  "WI-MM Corporation",
+  "Fairly Bike Manufacturing Co., Ltd.",
+  "Verizon Patent And Licensing Inc.",
+  "Kurt Forgét",
+  "Harman International Industries, Incorporated",
+  "C.R.D. Centro Ricerche Ducati Trento S.R.L.",
+  "Superpedestrian, Inc.",
+  "Guenter Lang",
+  "Ford Global Technologies, Llc",
+  "Pendix Gmbh",
+  "Raphael Schlanger",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Raphael Schlanger",
+  "Daido Kogyo Co., Ltd.",
+  "Superpedestrian, Inc.",
+  "Mega Composite Technology Co., Ltd.",
+  "Zehus S.R.L.",
+  "Slipstream Bicycles, Llc",
+  "Enve Composites, Llc",
+  "Superpedestrian, Inc.",
+  "Mdpw",
+  "Shimano Inc.",
+  "Honoda Motor Co., Ltd.",
+  "Superpedestrian, Inc.",
+  "Corima",
+  "Shang-Feng Lin",
+  "Hsiao-Wen Huang",
+  "In-Motion S.R.L.",
+  "Jan Magnusson",
+  "Shimano, Inc.",
+  "Dt Swiss Inc.",
+  "Trek Bicycle Corporation",
+  "Gm Global Technology Oerations Llc",
+  "Raphael Schlanger",
+  "Spinergy Inc.",
+  "Superpedestrian, Inc.",
+  "Scoot Networks, Inc.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Raphael Schlanger",
+  "Henry F Condon",
+  "Duilio Durigon",
+  "Dainippon Ink & Chem Inc",
+  "Koyo Seiko Co., Ltd.",
+  "本田技研工業株式会社",
+  "William D. Denison",
+  "三菱電機株式会社",
+  "株式会社シマノ",
+  "Sanyo Electric Co Ltd",
+  "Hitachi, Ltd.",
+  "Arrowswift, Inc.",
+  "Gerhard Walter",
+  "Shimano, Inc.",
+  "李书贤",
+  "Nikkoo:Kk",
+  "Christopher Cornelius",
+  "Michelin Recherche Et Technique S.A.",
+  "Anadish Kumar Pal",
+  "株式会社明電舎",
+  "Orville J. Birkestrand",
+  "シロウマサイエンス株式会社",
+  "David Douglas Briick",
+  "株式会社シマノ",
+  "Giant Mfg Co",
+  "Mcleese Eddie S.",
+  "Tdk Corp",
+  "Roger Humbel",
+  "Midamerica Electronics Corporation",
+  "Nikko Co., Ltd.",
+  "Dominick Crea",
+  "Saris Cycling Group Inc",
+  "Fiat Ricerche",
+  "Shimano Inc.",
+  "西南大学",
+  "Seiko Epson Corporation",
+  "Jung-Chih Dai",
+  "Raymond Yee",
+  "Janice Carrington",
+  "Expresso Fitness Corp.",
+  "Sunman Engineering, Inc.",
+  "Alton Reich",
+  "Fox Factory, Inc.",
+  "Nexxtdrive Ltd",
+  "Stephen Edward Britt",
+  "William Henry Schofield",
+  "Int Harvester Co",
+  "Adams Peter Paul",
+  "Krenz Wheel Mfg",
+  "Warren Goodwin",
+  "Jawa Np",
+  "Minier Gerard",
+  "Avco Corp",
+  "Bendix Corporation",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Kabushiki Kaisha Hayashi Racing",
+  "Initial Plastics Limited",
+  "Thaddeus Novak",
+  "B.M.X. Products, Inc.",
+  "Wang Qizhen",
+  "Chrysler Corporation",
+  "Scherdel Sigmund Tech Federn",
+  "Gannon Henry M",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Terukazu Hattori",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Sanyo Electric Co., Ltd.",
+  "Suzuki Motor Corp",
+  "Matsushita Electric Industrial Co., Ltd.",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Sony Corporation",
+  "Sony Corporation",
+  "Sony Corporation",
+  "Merida Industry Co., Ltd.",
+  "オステオバイオロジックス，インコーポレイテッド",
+  "Suga; Toshihisa",
+  "Currie Technologies Inc.",
+  "Currie Technologies Incorporated",
+  "Michael Kutter",
+  "Matsushita Electric Industrial Co., Ltd.",
+  "Mckay Scot A",
+  "Schless; Ely",
+  "Chen Hui Lai",
+  "Rabbit Tool U.S.A., Inc.",
+  "Sanyo Electric Co Ltd",
+  "Cipriano Rizzetto",
+  "Sony Corporation",
+  "Raphael Schlanger",
+  "Opti-Bike Llc",
+  "Robert S. Carney, Jr.",
+  "Jean-Yves Dube",
+  "I-Ho Li",
+  "Johannes Buchner",
+  "Paul D. Forsythe",
+  "Ford Global Technologies, Inc.",
+  "Matsushita Electric Ind Co Ltd",
+  "International Business Machines Corporation",
+  "Isca S.P.A",
+  "Christini Technologies, Inc.",
+  "Toyoda Mach Works Ltd",
+  "Campagnolo Srl",
+  "Japan Science & Technology Corp",
+  "Sanyo Electric Co Ltd",
+  "Dennis R. Simons",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Honda Motor Co Ltd",
+  "Kaoru Hatanaka",
+  "Yamaha Motor Co Ltd",
+  "Davies F. Bryan",
+  "Campagnolo Srl",
+  "Marcus Hays",
+  "Wavecrest Laboratories, Llc",
+  "Sunstar Giken Kabushiki Kaisha",
+  "Grove James E",
+  "Sunstar Giken Kabushiki Kaisha",
+  "Thermo King Corporation",
+  "Katsaros Stephen B.",
+  "Katsaros Stephen B",
+  "ビー． カトサロス、ステファン",
+  "Wavecrest Laboratories, Llc",
+  "Matsushita Electric Ind Co Ltd",
+  "Wesby Philip B",
+  "Akidenki Kabushikigaisya",
+  "Nokia Corporation",
+  "Sunstar Giken Kabushiki Kaisha",
+  "Maslov Boris A.",
+  "Star Jwo",
+  "Shimano, Inc.",
+  "Wang Everett X.",
+  "Radtke Jeffrey L.",
+  "Radtke Jeffrey L",
+  "Wavecrest Laboratories Llc",
+  "Campagnolo S.R.L.",
+  "Lawayne Matthies",
+  "Raphael Schlanger",
+  "Pacific Coast Wheel Factory, Inc.",
+  "White Russell W.",
+  "Honda Motor Co., Ltd.",
+  "Sanyo Electric Co., Ltd.",
+  "Dynamic Controls",
+  "Herbst James M",
+  "Katsaros Stephen B",
+  "Systemes D'energie Et Propulsion Eps Inc.",
+  "Jean-Yves Dube",
+  "Darrell Voss",
+  "Stephen Basil Katsaros",
+  "Katsaros Stephen B",
+  "Maria Adamczyk",
+  "Shimano Inc.",
+  "刘建平",
+  "Navteq B.V.",
+  "Radtke Jeffrey L",
+  "Sensicore, Inc.",
+  "The Gyrobike, Inc.",
+  "David Boubion",
+  "Marc Simeray",
+  "Kelly Terence F",
+  "Gear Chain Industrial B.V.",
+  "C.R.F.阿西安尼顾问公司",
+  "C.R.F. Società Consortile per Azioni",
+  "Lau Shing L",
+  "Crf Societa A Consortile Per Azioni",
+  "Raymond Givonetti",
+  "Moffett Robert L",
+  "Yamaha Motor Co Ltd",
+  "William L. Clontz",
+  "Junichi Yoshimori",
+  "Hed Cycling Products, Inc.",
+  "Hed Cycling Products, Inc.",
+  "Peter Kielland",
+  "苏州工业园区同盛车业有限公司",
+  "Campagnolo S.R.L.",
+  "尹小东",
+  "Lara Barre",
+  "Johann Joseph Kerschgens Long",
+  "Bagdasarian Ken L",
+  "Campagnolo Spa",
+  "Petrov Andrew A",
+  "Radow Scott B",
+  "Garmin Ltd.",
+  "Inertia Wrx",
+  "Max Power Motors, Llc",
+  "Equos Research Co Ltd",
+  "Hess Brian K",
+  "Efraeyim Hogesta",
+  "In-Motion S.R.L.",
+  "Yamaha Motor Co Ltd",
+  "Turner James R",
+  "Norman Ralph S",
+  "Cannondale Bicycle Corporation",
+  "Measom Ronald J",
+  "Gatekeeper Systems, Inc.",
+  "Kane Dutt",
+  "Enve Composites, Llc",
+  "Timothy Lubecki",
+  "Rakesh Kumar Dhawan",
+  "Snap-On Equipment Srl A Unico Socio",
+  "Apple Inc.",
+  "Kunshan Peak-Cart Golf Equipment Co., Ltd.",
+  "Shimano Inc.",
+  "Sanyo Electric Co., Ltd.",
+  "Zlobinsky Rachel",
+  "Phoniro Ab",
+  "Corima",
+  "Ise Corporation",
+  "Pioneer Corporation",
+  "マサチューセッツ インスティテュート オブ テクノロジー",
+  "Massachusetts Institute Of Technology",
+  "Massachusetts Institute Of Technology",
+  "Massachusetts Institute of Technology",
+  "Massachusetts Institute Of Technology",
+  "Massachusetts Institute Of Technology",
+  "Massachusetts Institute Of Technology",
+  "Massachusetts Institute Of Technology",
+  "Massachusetts Institute Of Technology",
+  "Murray Ruben",
+  "Wu-Hui Chen",
+  "Pg Drives Technology Ltd.",
+  "Shimano Inc.",
+  "Radtke Jeffrey L",
+  "Guenter Lang",
+  "Automotive Research & Testing Center",
+  "Paccar Inc",
+  "C.R.D. Centro Ricerche Ducati Trento S.R.L.",
+  "Unikey Technologies, Inc",
+  "Dt Swiss Inc.",
+  "Fairly Bike Manufacturing Co., Ltd.",
+  "Daido Kogyo Co., Ltd.",
+  "Trek Bicycle Corp.",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Performance Machine, Llc",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "GM Global Technology Operations LLC",
+  "Specialized Bicycle Components, Inc.",
+  "가부시끼 가이샤 구보다",
+  "Honda Motor Co., Ltd.",
+  "Samsung Electronics Co., Ltd.",
+  "Mdpw",
+  "Spinergy Inc.",
+  "Kevin Pirolo",
+  "Campagnolo S.R.L.",
+  "Scoot Networks, Inc.",
+  "Dotan DRUCKMAN",
+  "Abalta Technologies, Inc.",
+  "Shimano Inc.",
+  "Li-Ho Yao",
+  "Trek Bicycle Corporation",
+  "Slipstream Bicycles, Llc",
+  "Maxon Motor Ag",
+  "Verizon Patent And Licensing Inc.",
+  "Harman International Industries, Incorporated",
+  "Jan Magnusson",
+  "WI-MM Corporation",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Kurt Forgét",
+  "Shimano Inc.",
+  "Mega Composite Technology Co., Ltd.",
+  "Pendix Gmbh",
+  "Zehus S.R.L.",
+  "Ford Global Technologies, Llc",
+  "Honoda Motor Co., Ltd.",
+  "Raphael Schlanger",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Shimano Inc.",
+  "Shang-Feng Lin",
+  "Hsiao-Wen Huang",
+  "Gm Global Technology Oerations Llc",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Superpedestrian, Inc.",
+  "Beckhoff Automation Gmbh",
+  "Diego Jaime Villamizar",
+  "Diego Jaime Villamizar",
+  "Berd L.L.C.",
+  "Cycling Sports Group, Inc.",
+  "Cycling Sports Group, Inc."
+ ],
+ "assignee_current": [
+  "Massachusetts Institute of Technology"
+ ],
+ "application": "US14/663,717",
+ "priority_date": "2009-12-04",
+ "filing_date": "2015-03-20",
+ "publication_date": "2018-04-17",
+ "grant_date": "2018-04-17",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2030-12-03",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "Embodiments of wheel spoking systems and methods of manufacturing and installing. An electrically motorized wheel can include a wheel rim, a wheel hub, and a plurality of wheel spokes connecting the wheel rim to the wheel hub wherein first and second ends of each of the plurality of wheel spokes are connected to the wheel rim and a curved portion of each of the plurality of wheel spokes interface with curved spoke pockets of the wheel hub.",
+ "family": [
+  "BR112012013491A2",
+  "CA2782715A1",
+  "CA2782715C",
+  "CA2999654A1",
+  "CA2999654C",
+  "CA2999705A1",
+  "CN102781768A",
+  "CN102781768B",
+  "CN105000125A",
+  "CN110077167A",
+  "CN110077167B",
+  "EP2507123A2",
+  "EP2507123A4",
+  "HK1216520A1",
+  "JP2013512825A",
+  "JP2016155549A",
+  "JP2018027778A",
+  "JP5922583B2",
+  "JP6546875B2",
+  "US20110133542A1",
+  "US20150210350A1",
+  "US20160304158A1",
+  "US20160307376A1",
+  "US20160355233A1",
+  "US20200277021A1",
+  "US9027681B2",
+  "US9944349B2",
+  "USD801249S1",
+  "USD813777S1",
+  "USD813779S1",
+  "WO2011069136A2",
+  "WO2011069136A3"
+ ],
+ "cites": [
+  {
+   "pn": "FR350663A",
+   "title": "Vehicle wheel"
+  },
+  {
+   "pn": "US1748405A",
+   "title": "Traction wheel"
+  },
+  {
+   "pn": "FR684741A",
+   "title": "Cart wheel"
+  },
+  {
+   "pn": "US1816351A",
+   "title": "Vehicle wheel"
+  },
+  {
+   "pn": "FR962372A",
+   "title": ""
+  },
+  {
+   "pn": "FR1034028A",
+   "title": "Spoke wheel improvements"
+  },
+  {
+   "pn": "US3199922A",
+   "title": "Hub and spoke construction for wire wheels"
+  },
+  {
+   "pn": "US3432158A",
+   "title": "Variable torque arm"
+  },
+  {
+   "pn": "JPS4883540A",
+   "title": ""
+  },
+  {
+   "pn": "FR2264676A1",
+   "title": "Motor driven bicycle wheel - has electric motor in wheel with battery powered epicyclic gearing"
+  },
+  {
+   "pn": "US3921741A",
+   "title": "Bicycle with electric motor assist"
+  },
+  {
+   "pn": "USD248747S",
+   "title": "Combined bicycle brake and wheel assembly"
+  },
+  {
+   "pn": "USD269081S",
+   "title": "Vehicle wheel"
+  },
+  {
+   "pn": "USD269506S",
+   "title": "Wheel for motorcycle"
+  },
+  {
+   "pn": "USD269603S",
+   "title": "Wheel cover"
+  },
+  {
+   "pn": "US4516647A",
+   "title": "Solar powered vehicle"
+  },
+  {
+   "pn": "USD281062S",
+   "title": "Wheel"
+  },
+  {
+   "pn": "US4721177A",
+   "title": "Device for direct driving of wheels"
+  },
+  {
+   "pn": "JPH01168385U",
+   "title": ""
+  },
+  {
+   "pn": "USD312998S",
+   "title": "Front face of a vehicle wheel cover"
+  },
+  {
+   "pn": "DE4036340A1",
+   "title": "Spoked wheel for motor vehicle - has single spoke wires forming pairs of spokes with loops in middle forming attachments to hub"
+  },
+  {
+   "pn": "US5316101A",
+   "title": "Electric and pedal driven bicycle with solar charging"
+  },
+  {
+   "pn": "JPH07172372A",
+   "title": "Bicycle wheel with solar cell drive"
+  },
+  {
+   "pn": "EP0696537A2",
+   "title": "Electric motor operated bicycle"
+  },
+  {
+   "pn": "JPH08290794A",
+   "title": "Auxiliary power assist type bicycle auxiliary power assist device"
+  },
+  {
+   "pn": "EP0776818A1",
+   "title": "Electrically assisted bicycle"
+  },
+  {
+   "pn": "US5818189A",
+   "title": "Electric power-assisted wheelchair"
+  },
+  {
+   "pn": "US5829546A",
+   "title": "Electrical drive for a bicycle"
+  },
+  {
+   "pn": "US5857537A",
+   "title": "Motorized bicycle"
+  },
+  {
+   "pn": "US5937964A",
+   "title": "Unitary power module for electric bicycles, bicycle combinations and vehicles"
+  },
+  {
+   "pn": "GB2336575A",
+   "title": "Auxiliary electrical drive for a bicycle"
+  },
+  {
+   "pn": "USD416830S",
+   "title": "Pair of rear frame swing pivot arm covers for a motorcycle"
+  },
+  {
+   "pn": "EP0968911A1",
+   "title": "Electric motor unit in assembly kit form applicable to a bicycle"
+  },
+  {
+   "pn": "JP2000006878A",
+   "title": "Electric bicycle regenerative current control method"
+  },
+  {
+   "pn": "EP0976649A2",
+   "title": "Moving apparatus with drive force assist mechanism and movement control method"
+  },
+  {
+   "pn": "US6024186A",
+   "title": "Auxiliary power supply apparatus for bicycles"
+  },
+  {
+   "pn": "US6039137A",
+   "title": "Multi-terrain electric motor driven cycle"
+  },
+  {
+   "pn": "JP2000517051A",
+   "title": "Grasping material tester"
+  },
+  {
+   "pn": "US6225788B1",
+   "title": "Battery power source device"
+  },
+  {
+   "pn": "US6238008B1",
+   "title": "Wheel and tension spoke system"
+  },
+  {
+   "pn": "US6260649B1",
+   "title": "Energy conserving electric vehicle"
+  },
+  {
+   "pn": "JP2001213382A",
+   "title": "Bicycle with auxiliary power"
+  },
+  {
+   "pn": "US6276479B1",
+   "title": "Drive arrangement for electric power assisted bicycle"
+  },
+  {
+   "pn": "US6278216B1",
+   "title": "Vehicle motor"
+  },
+  {
+   "pn": "US6286616B1",
+   "title": "Hybrid drive mechanism for a vehicle driven by muscle power, with an auxiliary electric motor"
+  },
+  {
+   "pn": "US6296072B1",
+   "title": "Electric bicycle and methods"
+  },
+  {
+   "pn": "US6320336B1",
+   "title": "Bicycle with power assisting function"
+  },
+  {
+   "pn": "US6347682B1",
+   "title": "Electric drive unit for a bicycle"
+  },
+  {
+   "pn": "US6355996B1",
+   "title": "Modular motorized electric wheel hub assembly for bicycles and the like"
+  },
+  {
+   "pn": "JP2002082003A",
+   "title": "Torque detector"
+  },
+  {
+   "pn": "USD458202S1",
+   "title": "Spoked wheel for bicycles"
+  },
+  {
+   "pn": "JP2002186116A",
+   "title": "Wireless LAN system in a car for electric vehicles"
+  },
+  {
+   "pn": "JP2002220079A",
+   "title": "Vehicle with auxiliary power"
+  },
+  {
+   "pn": "USD462042S1",
+   "title": "Rim for bicycle wheel"
+  },
+  {
+   "pn": "US6439671B1",
+   "title": "Extruded aluminum vehicle wheel"
+  },
+  {
+   "pn": "US20020120382A1",
+   "title": "Control unit for motor-assisted bicycle"
+  },
+  {
+   "pn": "JP2002255080A",
+   "title": "Electric assisted bicycle control device"
+  },
+  {
+   "pn": "JP2002331987A",
+   "title": "Hub with power unit for electric assist bicycle"
+  },
+  {
+   "pn": "US20020177945A1",
+   "title": "Automatic vehicle routing and recommendation system"
+  },
+  {
+   "pn": "US6516911B1",
+   "title": "Unitary power module for electric bicycles, bicycle combinations and vehicles"
+  },
+  {
+   "pn": "US6520595B1",
+   "title": "Vehicle wheel"
+  },
+  {
+   "pn": "USD471491S1",
+   "title": "Pair of motorcycle fender struts"
+  },
+  {
+   "pn": "USD472507S1",
+   "title": "Spoked wheel for bicycles"
+  },
+  {
+   "pn": "US6571899B2",
+   "title": "Spoke mounted drive hub for a cycle and system for propulsion therefore"
+  },
+  {
+   "pn": "US20030163225A1",
+   "title": "Method and apparatus for controlling a transport temperature control unit having selectively programmable temperature ranges"
+  },
+  {
+   "pn": "JP2003335289A",
+   "title": "Bicycle with auxiliary power unit"
+  },
+  {
+   "pn": "US20040002634A1",
+   "title": "System and method for interacting with a user's virtual physiological model via a mobile terminal"
+  },
+  {
+   "pn": "US20040021437A1",
+   "title": "Adaptive electric motors and generators providing improved performance and efficiency"
+  },
+  {
+   "pn": "US20040039522A1",
+   "title": "Cycling route recording system for a bicycle"
+  },
+  {
+   "pn": "US20040098185A1",
+   "title": "Computerized automated dynamic control system for single-track vehicles"
+  },
+  {
+   "pn": "US20040104637A1",
+   "title": "High performance brushless motor and drive for an electrical vehicle motorization"
+  },
+  {
+   "pn": "US20040117072A1",
+   "title": "Bicycle user information apparatus"
+  },
+  {
+   "pn": "US6802385B2",
+   "title": "Electrically powered vehicles having motor and power supply contained within wheels"
+  },
+  {
+   "pn": "USD498722S1",
+   "title": "Wheel"
+  },
+  {
+   "pn": "USD502431S1",
+   "title": "Motorcycle-to-trike conversion kit adapter"
+  },
+  {
+   "pn": "US20050067207A1",
+   "title": "Self-propelled wheel for bicycles and similar vehicles"
+  },
+  {
+   "pn": "US20050167171A1",
+   "title": "Hub motor formed in a wheel and a method associated therewith"
+  },
+  {
+   "pn": "US6927524B2",
+   "title": "Rotary electric motor having separate control modules for respective stator electromagnets"
+  },
+  {
+   "pn": "US20050189157A1",
+   "title": "Electric bicycles and retrofit kits"
+  },
+  {
+   "pn": "US20050195094A1",
+   "title": "System and method for utilizing a bicycle computer to monitor athletic performance"
+  },
+  {
+   "pn": "US20050222933A1",
+   "title": "System and method for monitoring and control of wireless modules linked to assets"
+  },
+  {
+   "pn": "US20050246152A1",
+   "title": "Motor assisted bicycle providing server system"
+  },
+  {
+   "pn": "US20060064223A1",
+   "title": "Vehicle systems and method"
+  },
+  {
+   "pn": "US20060136124A1",
+   "title": "Methods, systems, and computer program products for implementing a locator service"
+  },
+  {
+   "pn": "CN1836969A",
+   "title": "Vehicular hub drive device"
+  },
+  {
+   "pn": "US7156196B2",
+   "title": "Hub motor formed in a wheel"
+  },
+  {
+   "pn": "US20070050157A1",
+   "title": "Systems and methods for fluid quality sensing, data sharing and data visualization"
+  },
+  {
+   "pn": "CN1944176A",
+   "title": "Electric bicycle torque sensor device"
+  },
+  {
+   "pn": "US20070159355A1",
+   "title": "Combined personalized traffic and weather report and alert system and method"
+  },
+  {
+   "pn": "US20070188037A1",
+   "title": "An add-on kit comprising a ring of magnets installed onto a bicycle/car wheel; electromagnets installed onto a bike fork or car suspension which then provide assisted rotation."
+  },
+  {
+   "pn": "EP1820727A1",
+   "title": "Vehicle wheel"
+  },
+  {
+   "pn": "US7275844B2",
+   "title": "Generator powered bicycle headlamp and electrical circuit"
+  },
+  {
+   "pn": "CN200979473Y",
+   "title": "An electric bicycle with a force-aiding sensor"
+  },
+  {
+   "pn": "US20070268117A1",
+   "title": "Anti-thief owner notification alarm system for a two-wheeled vehicle, and method of same"
+  },
+  {
+   "pn": "JP2008019843A",
+   "title": "Engine setting system and server device used therefor"
+  },
+  {
+   "pn": "JP2008044588A",
+   "title": "Generator and drive motor enabling hybrid function for two-wheel vehicle"
+  },
+  {
+   "pn": "US7343306B1",
+   "title": "Location-based vehicle risk assessment system"
+  },
+  {
+   "pn": "USD564419S1",
+   "title": "Forward foot board relocation brackets"
+  },
+  {
+   "pn": "US20080071436A1",
+   "title": "Energy Management System for Motor-Assisted User-Propelled Vehicles"
+  },
+  {
+   "pn": "US7357209B2",
+   "title": "Electrically assisted bicycle which enables aerobic exercise"
+  },
+  {
+   "pn": "US20080093913A1",
+   "title": "Hub Motor Formed in a Wheel and Associated Methods"
+  },
+  {
+   "pn": "US7370720B2",
+   "title": "Electromotive power assisted bicycle"
+  },
+  {
+   "pn": "US7375450B2",
+   "title": "Hub unit for use in electrically movable wheels and vehicle comprising the hub unit"
+  },
+  {
+   "pn": "US20080129105A1",
+   "title": "Bicycle wheel, spoke and hub for such a wheel and method for assembling the wheel"
+  },
+  {
+   "pn": "US20080153672A1",
+   "title": "Training Coordinator Device And Method"
+  },
+  {
+   "pn": "US7446444B2",
+   "title": "Generator hub adapter"
+  },
+  {
+   "pn": "USD579844S1",
+   "title": "Bicycle hub body"
+  },
+  {
+   "pn": "US20080278302A1",
+   "title": "Electric Vehicle, A Display Device For An Electric Vehicle And A Method Of Displaying Information"
+  },
+  {
+   "pn": "US7458443B2",
+   "title": "Pedal actuated bicycle brake system"
+  },
+  {
+   "pn": "US20080319666A1",
+   "title": "System and method for geo-positioning of a mobile equipment"
+  },
+  {
+   "pn": "US20090011907A1",
+   "title": "Stationary Exercise Equipment"
+  },
+  {
+   "pn": "JP2009006991A",
+   "title": "Instrument-equipped bicycle component and detection unit for equipping such component"
+  },
+  {
+   "pn": "US20090063049A1",
+   "title": "Bicycle computer having position-determining functionality"
+  },
+  {
+   "pn": "JP2009090938A",
+   "title": "vehicle"
+  },
+  {
+   "pn": "US20090181826A1",
+   "title": "Electric bicycle with personal digital assistant"
+  },
+  {
+   "pn": "JP2009159792A",
+   "title": "Vehicle drive device and saddle riding type vehicle equipped with the same"
+  },
+  {
+   "pn": "USD596547S1",
+   "title": "Wheel of a bicycle"
+  },
+  {
+   "pn": "US20090192673A1",
+   "title": "Bicycle user interface system and method of operation thereof"
+  },
+  {
+   "pn": "US7673946B1",
+   "title": "Hub apparatus for bicycle wheel and method"
+  },
+  {
+   "pn": "US7681958B1",
+   "title": "Multi-piece wheel"
+  },
+  {
+   "pn": "US20100078987A1",
+   "title": "Tensegrity wheel"
+  },
+  {
+   "pn": "USD613206S1",
+   "title": "Adapter for a motorcycle steering stabilizer"
+  },
+  {
+   "pn": "US20100090440A1",
+   "title": "System and method for providing gyroscopic stabilization to a wheeled vehicle"
+  },
+  {
+   "pn": "US20100089108A1",
+   "title": "Lock apparatus and method of use"
+  },
+  {
+   "pn": "US7721835B2",
+   "title": "Self-propelled wheel for bicycles and similar vehicles"
+  },
+  {
+   "pn": "US20100160013A1",
+   "title": "Vehicle tracking system, method and game"
+  },
+  {
+   "pn": "US20100171603A1",
+   "title": "Keyless security lock for light electric vehicles"
+  },
+  {
+   "pn": "US20100180676A1",
+   "title": "Wheel diagnosis system"
+  },
+  {
+   "pn": "US20100198453A1",
+   "title": "Systems and Methods for Integrating a Portable Electronic Device with a Bicycle"
+  },
+  {
+   "pn": "US20100206652A1",
+   "title": "Dual-posture electric assist bicycle"
+  },
+  {
+   "pn": "US20100242554A1",
+   "title": "Locking method, system and kit for a motorcycle"
+  },
+  {
+   "pn": "USD625333S1",
+   "title": "Hub motor for electric bicycle"
+  },
+  {
+   "pn": "US20100272262A1",
+   "title": "Systems and methods for broadcast communication and interface with assets and datasets"
+  },
+  {
+   "pn": "US20100332299A1",
+   "title": "Method of operating a navigation system using images"
+  },
+  {
+   "pn": "US20110003150A1",
+   "title": "Uncured Composite Rope Including a Plurality of Different Fiber Materials"
+  },
+  {
+   "pn": "US20110012729A1",
+   "title": "Portable alarm device"
+  },
+  {
+   "pn": "US20110036671A1",
+   "title": "Brake mechanism for a non-motorized wheeled vehicle"
+  },
+  {
+   "pn": "US20110130905A1",
+   "title": "Remote Vehicle Monitoring and Diagnostic System and Method"
+  },
+  {
+   "pn": "US20110133542A1",
+   "title": "Hybrid sensor-enabled electric wheel and associated systems, multi-hub wheel spoking systems, and methods of manufacturing and installing wheel spokes"
+  },
+  {
+   "pn": "US20110144841A1",
+   "title": "Electronic bike integrated supplemental motor system"
+  },
+  {
+   "pn": "US20110160989A1",
+   "title": "Route Calculation Method For A Vehicle Navigation System"
+  },
+  {
+   "pn": "US20110193403A1",
+   "title": "Bicycle Spoke and Hub Assembly"
+  },
+  {
+   "pn": "US20110232977A1",
+   "title": "Controller and control method for a motorised vehicle"
+  },
+  {
+   "pn": "US8056693B2",
+   "title": "Two-wheel drive two-wheeled vehicle"
+  },
+  {
+   "pn": "US8096378B2",
+   "title": "Golf bag vehicle"
+  },
+  {
+   "pn": "US20120037442A1",
+   "title": "Self-propelled wheel for bicycles and similar vehicles"
+  },
+  {
+   "pn": "US8131413B2",
+   "title": "Electric motor and conversion system for manually powered vehicles"
+  },
+  {
+   "pn": "USD657726S1",
+   "title": "Spoked wheel for a motorcycle"
+  },
+  {
+   "pn": "US20120129655A1",
+   "title": "System and method for supervised home care rehabilitation of stroke survivors"
+  },
+  {
+   "pn": "US20120159978A1",
+   "title": "Air conditioning system for a vehicle"
+  },
+  {
+   "pn": "US20120173075A1",
+   "title": "Systems and methods for improving the efficiency of a vehicle"
+  },
+  {
+   "pn": "US8220578B2",
+   "title": "Construction kit and method for converting a bicycle, and bicycle"
+  },
+  {
+   "pn": "US8245804B2",
+   "title": "Electrical bicycle hub"
+  },
+  {
+   "pn": "US20120213362A1",
+   "title": "Distribution Of Lock Access Data For Electromechanical Locks In An Access Control System"
+  },
+  {
+   "pn": "US20120239290A1",
+   "title": "Information processing apparatus, information processing system, information processing method and bicycle map"
+  },
+  {
+   "pn": "US8405263B2",
+   "title": "Bicycle generator hub"
+  },
+  {
+   "pn": "US8449157B2",
+   "title": "Lighted bicycle wheel hub assembly"
+  },
+  {
+   "pn": "USD685686S1",
+   "title": "Coil mount for customizing motorcycles"
+  },
+  {
+   "pn": "US20130176107A1",
+   "title": "Wireless access control system and related methods"
+  },
+  {
+   "pn": "US20130231810A1",
+   "title": "Integrated anti-theft device for an electric bicycle"
+  },
+  {
+   "pn": "US20130241175A1",
+   "title": "Torque element for a motor-driven bicycle"
+  },
+  {
+   "pn": "US20130261862A1",
+   "title": "Vehicle and method for controlling vehicle"
+  },
+  {
+   "pn": "US20130264861A1",
+   "title": "Wheel assembly of in-wheel system"
+  },
+  {
+   "pn": "US8616313B2",
+   "title": "Motorized transport vehicle for a pedestrian"
+  },
+  {
+   "pn": "US8657047B2",
+   "title": "Bicycle hub with integrated motor"
+  },
+  {
+   "pn": "KR20140031401A",
+   "title": "Hybrid working vehicle"
+  },
+  {
+   "pn": "US20140143860A1",
+   "title": "Two tier verification system and method"
+  },
+  {
+   "pn": "US20140162219A1",
+   "title": "Recording, Monitoring, and Analyzing Driver Behavior"
+  },
+  {
+   "pn": "US8781736B2",
+   "title": "Data-driven traffic views with continuous real-time rendering of traffic flow map"
+  },
+  {
+   "pn": "US20140209400A1",
+   "title": "Electromechanical Control System of Electric Bicycle Integrating Smart Mobile Device and Cloud Services"
+  },
+  {
+   "pn": "USD721315S1",
+   "title": "Bicycle hub"
+  },
+  {
+   "pn": "US8949022B1",
+   "title": "Cloud based activity monitor for human powered vehicle"
+  },
+  {
+   "pn": "US8960354B2",
+   "title": "Combination structure of bicycle frame and motor hub"
+  },
+  {
+   "pn": "US20150109940A1",
+   "title": "Dynamic load balancing based on network performance"
+  },
+  {
+   "pn": "USD729128S1",
+   "title": "Motorcycle side stand bracket"
+  },
+  {
+   "pn": "US20150160019A1",
+   "title": "Controlling in-vehicle computing system based on contextual data"
+  },
+  {
+   "pn": "US9108495B2",
+   "title": "Wheel for pedal-assisted bikes"
+  },
+  {
+   "pn": "WO2015154046A1",
+   "title": "Systems, methods, and devices for the operation of electrically motorized vehicles"
+  },
+  {
+   "pn": "US9162557B2",
+   "title": "Drive unit for a vehicle wheel"
+  },
+  {
+   "pn": "US20160031525A1",
+   "title": "Electric bicycle"
+  },
+  {
+   "pn": "USD750999S1",
+   "title": "Electric bicycle drive"
+  },
+  {
+   "pn": "US9283804B2",
+   "title": "Vehicle wheel spoke connection"
+  },
+  {
+   "pn": "US20160075226A1",
+   "title": "Method and assembly for battery maintenance"
+  },
+  {
+   "pn": "US20160075175A1",
+   "title": "Devices and methods for connecting a spoke to a hub"
+  },
+  {
+   "pn": "US20160075177A1",
+   "title": "User interface for a motorized wheel"
+  },
+  {
+   "pn": "US9290043B2",
+   "title": "Vehicle wheel spoke connection"
+  },
+  {
+   "pn": "US9290042B2",
+   "title": "Spoke wheel"
+  },
+  {
+   "pn": "US20160082772A1",
+   "title": "Devices and methods of thermal management for a motorized wheel"
+  },
+  {
+   "pn": "US9302532B2",
+   "title": "Spoked wheel for a bicycle"
+  },
+  {
+   "pn": "USD753040S1",
+   "title": "Bicycle hub"
+  },
+  {
+   "pn": "US9315071B2",
+   "title": "Bicycle wheel system"
+  },
+  {
+   "pn": "US9346319B2",
+   "title": "Advanced composite rim having molded in spoke holes"
+  },
+  {
+   "pn": "WO2016086057A1",
+   "title": "Devices and methods of a motorized wheel"
+  },
+  {
+   "pn": "US9393832B2",
+   "title": "Wheel of the spoked bicycle wheel type, and hub with which said wheel can be fitted"
+  },
+  {
+   "pn": "US9421818B2",
+   "title": "Bicycle hub and bicycle wheel"
+  },
+  {
+   "pn": "USD764365S1",
+   "title": "Wheel for motorcycle"
+  },
+  {
+   "pn": "US20160243927A1",
+   "title": "Torque arm assembly for a motorized wheel"
+  },
+  {
+   "pn": "US9428006B2",
+   "title": "Composite wheel, in particular for a cycle, and method for manufacturing such a wheel"
+  },
+  {
+   "pn": "USD766801S1",
+   "title": "Bicycle hub"
+  },
+  {
+   "pn": "USD768044S1",
+   "title": "Bicycle hub"
+  },
+  {
+   "pn": "US9522570B2",
+   "title": "Spoked wheel for tubeless tires"
+  },
+  {
+   "pn": "USD775572S1",
+   "title": "Bicycle wheel"
+  },
+  {
+   "pn": "US9561685B2",
+   "title": "Force-distributing apparatus for a bicycle wheel spoke"
+  },
+  {
+   "pn": "US9604495B2",
+   "title": "Hub for a bicycle"
+  },
+  {
+   "pn": "US9604499B2",
+   "title": "Compression molded hub shell"
+  },
+  {
+   "pn": "US20170126680A1",
+   "title": "Enabling and inhibiting synchronization of privacy settings"
+  },
+  {
+   "pn": "US9662931B2",
+   "title": "Vehicle wheel hub assembly"
+  },
+  {
+   "pn": "US9682596B2",
+   "title": "Wheel with high strength flexible spokes"
+  },
+  {
+   "pn": "USD791023S1",
+   "title": "Torque arm"
+  },
+  {
+   "pn": "US20170197584A1",
+   "title": "Systems and methods for regulating vehicle access"
+  },
+  {
+   "pn": "US9724959B2",
+   "title": "Bicycle wheel and relative manufacturing process"
+  },
+  {
+   "pn": "US9731550B2",
+   "title": "Bicycle hub assembly"
+  },
+  {
+   "pn": "US9815322B2",
+   "title": "Bicycle hub and bicycle wheel assembly"
+  },
+  {
+   "pn": "US9815321B2",
+   "title": "Vehicle wheel spoke connection"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "USD844525S1",
+   "title": "Hub"
+  },
+  {
+   "pn": "USD844526S1",
+   "title": "Hub"
+  },
+  {
+   "pn": "US10259311B2",
+   "title": "Systems and methods for diagnostics and response of an electrically motorized vehicle"
+  },
+  {
+   "pn": "US10308065B2",
+   "title": "Devices and methods for connecting a spoke to a hub"
+  },
+  {
+   "pn": "US10734912B2",
+   "title": "Stator device for a linear motor, linear drive system, and method for operating a stator device"
+  },
+  {
+   "pn": "US10896474B2",
+   "title": "Security for an electrically motorized vehicle"
+  },
+  {
+   "pn": "US11951768B2",
+   "title": "Hub for retaining spokes with loops"
+  },
+  {
+   "pn": "US12145692B2",
+   "title": "Bicycle power system"
+  }
+ ],
+ "events": [
+  {
+   "date": "2015-03-20",
+   "type": "filed",
+   "title": "Application filed by Massachusetts Institute of Technology"
+  },
+  {
+   "date": "2015-03-20",
+   "type": "priority",
+   "title": "Priority to US14/663,717"
+  },
+  {
+   "date": "2015-05-04",
+   "type": "reassignment",
+   "title": "Assigned to MASSACHUSETTS INSTITUTE OF TECHNOLOGY"
+  },
+  {
+   "date": "2015-07-30",
+   "type": "publication",
+   "title": "Publication of US20150210350A1"
+  },
+  {
+   "date": "2016-06-27",
+   "type": "priority",
+   "title": "Priority to US15/194,395"
+  },
+  {
+   "date": "2016-06-27",
+   "type": "priority",
+   "title": "Priority to US15/194,397"
+  },
+  {
+   "date": "2016-06-27",
+   "type": "priority",
+   "title": "Priority to US15/194,402"
+  },
+  {
+   "date": "2018-04-17",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2018-04-17",
+   "type": "publication",
+   "title": "Publication of US9944349B2"
+  },
+  {
+   "date": "2020-05-20",
+   "type": "priority",
+   "title": "Priority to US16/878,995"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2030-12-03",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}
