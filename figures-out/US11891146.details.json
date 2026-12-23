@@ -1,0 +1,240 @@
+{
+ "number": "US11891146",
+ "title": "Bicycle suspension components and electronic monitoring devices",
+ "inventors": [
+  "Mark Santurbane",
+  "Brian Jordan",
+  "Kevin Wesling"
+ ],
+ "assignee_original": [
+  "SRAM LLC",
+  "Motion Instruments Inc.",
+  "Zf Friedrichshafen Ag",
+  "Zf Friedrichshafen Ag",
+  "荣轮科技欧洲有限责任公司",
+  "Zf Friedrichshafen Ag",
+  "Melody Hsieh",
+  "Smart Commute B.V.",
+  "Specialized Bicycle Components, Inc.",
+  "Shenzhen Kixin Electronics Co., Ltd",
+  "Zf Friedrichshafen Ag",
+  "Jon Yuk Chun Chan",
+  "Jon Yuk Chun Chan",
+  "Jrs Racing",
+  "Jrs Racing",
+  "Swift; Daniel P.",
+  "Shimano Inc.",
+  "台湾司普工业股份有限公司",
+  "Hui-Hsiung Chen",
+  "Shimano Kk",
+  "Stabilus Gmbh",
+  "Fox Factory, Inc.",
+  "Mario Galasso",
+  "Mario Galasso",
+  "Kayaba Industry Co., Ltd.",
+  "Showa Corporation",
+  "Firestone Industrial Products Company, Llc",
+  "Shimano Inc.",
+  "Befra Electronic, S.R.O",
+  "Fox Factory, Inc.",
+  "Hutchinson",
+  "Ｋｙｂ株式会社",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Saint-Gobain Performance Plastics Pampus Gmbh",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Swift; Daniel P.",
+  "Shimano Inc.",
+  "Hui-Hsiung Chen",
+  "台湾司普工业股份有限公司",
+  "Shimano Kk",
+  "Shimano Kk",
+  "Mario Galasso",
+  "Mario Galasso",
+  "Stabilus Gmbh",
+  "Fox Factory, Inc.",
+  "Kayaba Industry Co., Ltd.",
+  "Showa Corporation",
+  "Befra Electronic, S.R.O",
+  "Firestone Industrial Products Company, Llc",
+  "Hutchinson",
+  "Shimano Inc.",
+  "Ｋｙｂ株式会社",
+  "KYB Corporation",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Saint-Gobain Performance Plastics Pampus Gmbh",
+  "Sram, Llc",
+  "美商速聯有限責任公司",
+  "Fox Factory, Inc."
+ ],
+ "assignee_current": [
+  "SRAM LLC"
+ ],
+ "application": "US16/717,657",
+ "priority_date": "2019-12-17",
+ "filing_date": "2019-12-17",
+ "publication_date": "2024-02-06",
+ "grant_date": "2024-02-06",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2041-08-26",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "Example bicycle suspension components and electronic monitoring devices are described herein. An example electronic monitoring device includes a housing defining a chamber. The housing is to be coupled to a suspension component. The electronic monitoring device includes a circuit board disposed in the chamber and a sensor electrically coupled to the circuit board. The sensor is to measure a characteristic of the suspension component. The electronic monitoring device also includes a battery holder coupled to the circuit board.",
+ "family": [
+  "DE102020133547A1",
+  "TW202128483A",
+  "TWI792114B",
+  "US11891146B2",
+  "US20210179222A1"
+ ],
+ "cites": [
+  {
+   "pn": "US5825665A",
+   "title": "Bicycle inclinometer"
+  },
+  {
+   "pn": "US6600411B2",
+   "title": "Bicycle electrical connector cord"
+  },
+  {
+   "pn": "CN200992279Y",
+   "title": "The front fork device can be equipped with a photoelectric warning device or a storage space"
+  },
+  {
+   "pn": "US20080164674A1",
+   "title": "Front fork with photoelectric module"
+  },
+  {
+   "pn": "TW200942443A",
+   "title": "Bicycle suspension having stroke and damper adjustment"
+  },
+  {
+   "pn": "US20110005387A1",
+   "title": "Piston-Cylinder Unit"
+  },
+  {
+   "pn": "EP2357098A2",
+   "title": "Method and apparatus for suspension adjustment"
+  },
+  {
+   "pn": "US20110202236A1",
+   "title": "Methods and apparatus for suspension adjustment"
+  },
+  {
+   "pn": "US20120136537A1",
+   "title": "Methods and Apparatus for Suspension Adjustment"
+  },
+  {
+   "pn": "US20130134688A1",
+   "title": "Damper"
+  },
+  {
+   "pn": "US20130320647A1",
+   "title": "Front fork"
+  },
+  {
+   "pn": "US20140095015A1",
+   "title": "Indicator of estimated spring life as well as gas spring assembly, system and method"
+  },
+  {
+   "pn": "US8825322B1",
+   "title": "Bicycle component controlling apparatus"
+  },
+  {
+   "pn": "US20150197308A1",
+   "title": "Electronically Controlled Suspension System, Method for Controlling a Suspension System and Computer Program"
+  },
+  {
+   "pn": "EP2939857A2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US20150369328A1",
+   "title": "Instrumented Damper And Performance Monitoring System Comprising Such A Damper"
+  },
+  {
+   "pn": "CN106103260A",
+   "title": "Front fork"
+  },
+  {
+   "pn": "US20180304952A1",
+   "title": "Bicycle suspension component and analysis device"
+  },
+  {
+   "pn": "US20190016409A1",
+   "title": "Bicycle control device and bicycle suspension system including bicycle control device"
+  },
+  {
+   "pn": "US20190092116A1",
+   "title": "Suspension assembly and method of making and using the same"
+  },
+  {
+   "pn": "US20190092421A1",
+   "title": "Controllable cycle suspension"
+  },
+  {
+   "pn": "US20210061405A1",
+   "title": "Smart device application with customizable tunes for active valve control"
+  }
+ ],
+ "cited_by": [],
+ "events": [
+  {
+   "date": "2019-12-17",
+   "type": "filed",
+   "title": "Application filed by SRAM LLC"
+  },
+  {
+   "date": "2019-12-17",
+   "type": "priority",
+   "title": "Priority to US16/717,657"
+  },
+  {
+   "date": "2020-12-09",
+   "type": "priority",
+   "title": "Priority to TW109143483A"
+  },
+  {
+   "date": "2020-12-15",
+   "type": "priority",
+   "title": "Priority to DE102020133547.4A"
+  },
+  {
+   "date": "2021-02-02",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2021-06-17",
+   "type": "publication",
+   "title": "Publication of US20210179222A1"
+  },
+  {
+   "date": "2024-02-06",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2024-02-06",
+   "type": "publication",
+   "title": "Publication of US11891146B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2041-08-26",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}
