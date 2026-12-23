@@ -1,0 +1,171 @@
+patent: US10046222
+source: https://patentimages.storage.googleapis.com/aa/f7/88/d870a45f7afcc2/US10046222.pdf
+pages: 56
+per-page extracted text length: {1: 2245, 2: 3986, 3: 130, 4: 465, 5: 351, 6: 315, 7: 152, 8: 314, 9: 112, 10: 213, 11: 132, 12: 154, 13: 111, 14: 116, 15: 213, 16: 169, 17: 171, 18: 120, 19: 190, 20: 129, 21: 121, 22: 97, 23: 773, 24: 595, 25: 305, 26: 871, 27: 1155, 28: 638, 29: 508, 30: 567, 31: 1432, 32: 1664, 33: 1526, 34: 581, 35: 265, 36: 423, 37: 7183, 38: 6619, 39: 7846, 40: 7926, 41: 7810, 42: 7637, 43: 7796, 44: 7621, 45: 7773, 46: 3229, 47: 2206, 48: 3746, 49: 7436, 50: 7423, 51: 7432, 52: 7193, 53: 7668, 54: 7663, 55: 6527, 56: 205}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+COMMUNAUTUR |MORIT ROTI TOMOTION
+US010046222B2
+
+(12) United States Patent
+
+(10) Patent No.: US 10 ,046 ,222 B2
+
+(45) Date of Patent:
+
+Hawkins , III et al.
+
+(54) SYSTEM AND METHOD FOR
+
+(58 ) Field of Classification Search
+CPC ... .... ...... A63B 21 /0052; A63B 21/225 ; A63B
+22 / 0605; A63B 69/ 16 ; A63B 2069/ 164 ;
+
+CONTROLLING A BICYCLE TRAINER
+(71 ) Applicant: Wahoo Fitness, LLC , Atlanta, GA
+
+(Continued )
+References Cited
+( 56 )
+U . S . PATENT DOCUMENTS
+3 ,259 ,385 A
+7/ 1966 Boren
+3 ,481,331 A 12/ 1969 Carr
+(Continued )
+
+(US)
+
+(72) Inventors : Harold
+M . Hawkins, III, Atlanta , GA
+(US ); Michael A . Lyle , Gainsville , GA
+
+(US); Bradley Jaymes Collins , Atlanta ,
+
+GA (US)
+
+(73 ) Assignee : Wahoo Fitness, LLC , Atlanta ,GA
+(US)
+
+FOREIGN PATENT DOCUMENTS
+
+Subject to any disclaimer, the term of this
+patent is extended or adjusted under 35
+U .S .C . 154 (b ) by 280 days .
+( 21) Appl. No .: 14 /135 ,205
+( * ) Notice :
+
+(22) Filed :
+
+1331023 A2
+
+4
+
+/ 2008
+7 /2003
+
+(Continued )
+
+OTHER PUBLICATIONS
+Non -Final Office Action regarding U .S . Appl. No . 13/975 ,720,
+dated Mar. 17 , 2015 .
+
+Prior Publication Data
+
+(Continued )
+
+US 2014/0171266 A1 Jun . 19 , 2014
+Related U . S. Application Data
+(63) Continuation - in -part of application No. 13/975,720 ,
+
+Primary Examiner — Gregory Winter
+
+(74 ) Attorney, Agent, or Firm — Polsinelli PC
+ABSTRACT
+(57 )
+The system includes memory having computer -executable
+
+filed on Aug . 26 , 2013 .
+( Continued )
+
+instructions and at least one processor to execute the com
+
+(51) A63B
+Int. CI21. /005
+
+puter -executable instructions to wireless connect the exer
+
+( 2006 .01)
+( 2006 .01)
+
+A63B 69/ 16
+
+(52 ) U .S . CI.
+
+20152379
+
+CN
+EP
+
+Dec. 19, 2013
+
+(65 )
+
+Aug. 14 , 2018
+
+cise device , receive a training mode , receive at least one
+
+variable for determining a power set point, determine the
+power set point responsive to the training mode and the at
+
+( Continued )
+
+least one variable and control a magnetic brake assembly in
+
+CPC .......... A63B 69/ 16 ( 2013 .01); A63B 21/ 0052
+
+the exercise device responsive to the power set point.
+
+( 2013 .01); A63B 21/00069 (2013 .01);
+
+19 Claims, 34 Drawing Sheets
+
+(Continued )
+
+- 10
+
+X
+
+10
+
+.
+.
+
+.
+-
+
+-
+
+-
+
+-
+
+-
+
+.
+.
+
+-
+
+28 Go
+
+.
+.
+.
+
+-- - - - -
+
+IA
+
+-
+
+

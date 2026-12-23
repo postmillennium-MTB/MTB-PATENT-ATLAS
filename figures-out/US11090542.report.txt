@@ -1,0 +1,164 @@
+patent: US11090542
+source: https://patentimages.storage.googleapis.com/ae/d2/31/5389065b7be981/US11090542.pdf
+pages: 56
+per-page extracted text length: {1: 2849, 2: 433, 3: 130, 4: 157, 5: 151, 6: 132, 7: 110, 8: 145, 9: 98, 10: 125, 11: 123, 12: 121, 13: 140, 14: 151, 15: 120, 16: 163, 17: 124, 18: 135, 19: 119, 20: 109, 21: 133, 22: 94, 23: 88, 24: 462, 25: 278, 26: 668, 27: 118, 28: 596, 29: 484, 30: 504, 31: 204, 32: 182, 33: 181, 34: 166, 35: 229, 36: 172, 37: 7241, 38: 6479, 39: 7577, 40: 7821, 41: 7773, 42: 7654, 43: 7758, 44: 7579, 45: 7699, 46: 3270, 47: 2213, 48: 3319, 49: 7642, 50: 7464, 51: 7327, 52: 6923, 53: 7567, 54: 7660, 55: 6554, 56: 3747}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+US011090542B2
+
+( 12) United States Patent
+
+( 10 ) Patent No.: US 11,090,542 B2
+(45 ) Date of Patent :
+Aug. 17, 2021
+
+Hawkins , III et al .
+
+(52 ) U.S. CI .
+
+(54) SYSTEM AND METHOD FOR
+
+CPC
+
+CONTROLLING A BICYCLE TRAINER
+
+( 71 ) Applicant: Wahoo Fitness , LLC , Atlanta , GA
+
+(US )
+(72) Inventors: Harold M. Hawkins, III , Atlanta , GA
+
+(US ) ; Michael A. Lyle , Gainsville , FL
+
+(US ) ; Bradley Jaymes Collins , Atlanta ,
+
+GA (US )
+
+( 73 ) Assignee : Wahoo Fitness LLC , Atlanta , GA (US )
+( * ) Notice : Subject to any disclaimer, the term of this
+patent is extended or adjusted under 35
+U.S.C. 154 (b ) by 0 days.
+
+A63B 69/16
+
+A63B 21/22
+A63B 21/00
+A63B 71/06
+A63B 21/005
+
+References Cited
+
+U.S. PATENT DOCUMENTS
+
+4,941,651 A * 7/1990 Phillips
+
+A63B 69/16
+
+5,848,953 A * 12/1998 Wei
+
+A63B 21/0051
+
+434/61
+
+482/63
+
+Related U.S. Application Data
+( 63 ) Continuation of application No. 14/ 135,205 , filed on
+Dec. 19 , 2013 , now Pat. No. 10,046,222 , which is a
+continuation of application No. 13 / 975,720 , filed on
+Aug. 26 , 2013 , now Pat. No. 9,999,818 .
+( 60 ) Provisional application No. 61 / 728,155 , filed on Nov.
+19 , 2012 , provisional application No. 61 / 693,685 ,
+filed on Aug. 27 , 2012 .
+( 51 ) Int . Cl .
+
+CPC
+A63B 69/ 16-2069 / 168 ; A63B 23/0476 ;
+A63B 22/ 06–2022 /0658
+See application file for complete search history.
+
+( 56 )
+
+( 21 ) Appl. No .: 16 /102,546
+Aug. 13, 2018
+( 22 ) Filed :
+Prior Publication Data
+( 65 )
+US 2019/0054360 A1 Feb. 21 , 2019
+
+A63B 69/16 ( 2013.01 ) ; A63B 21/0052
+
+( 2013.01 ) ; A63B 21/00069 ( 2013.01 ) ; A63B
+21/225 (2013.01 ) ; A63B 22/0605 ( 2013.01 ) ;
+A63B 24/0087 ( 2013.01 ) ; A63B 71/0622
+(2013.01 ) ; A63B 2024/009 (2013.01 ) ; A63B
+2024/0093 (2013.01 ) ; A63B 2069/165
+( 2013.01 ) ; A63B 2071/0638 (2013.01 ) ; A63B
+2210/50 ( 2013.01 ) ; A63B 2220/34 ( 2013.01 ) ;
+A63B 2220/54 (2013.01 ) ; A63B 22257093
+( 2013.01 ) ; A63B 2225/50 (2013.01 ) ; A63B
+2230/062 ( 2013.01 ) ; G08C 2201/93 (2013.01 )
+( 58 ) Field of Classification Search
+
+( 2006.01 )
+( 2006.01 )
+( 2006.01 )
+( 2006.01 )
+
+( Continued )
+
+Primary Examiner Jennifer Robertson
+(74 ) Attorney, Agent, or Firm — Polsinelli PC ; Gregory P.
+Durbin
+
+ABSTRACT
+
+( 57 )
+
+A system and method for controlling an exercise device are
+provided herein . The system includes a memory having
+computer -executable instructions and at least one processor
+to execute the computer - executable instructions to wire
+lessly connect the exercise device, receive a training mode,
+receive at least one variable for determining a power set
+point, determine the power set point responsive to the
+training mode and the at least one variable and control a
+magnetic brake assembly in the exercise device responsive
+
+to the power set point.
+16 Claims , 34 Drawing Sheets
+
+( 2006.01 )
+
+(Continued )
+
+10
+76
+
+-16
+58
+
+10
+
+46
+48
+
+50
+
+20
+
+12
+
+52
+
+28
+
+f
+
+1A
+
+18
+
+14
+3
+
+

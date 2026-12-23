@@ -1,0 +1,149 @@
+patent: US10458788
+source: https://patentimages.storage.googleapis.com/49/61/c7/11f795a2f7b55e/US10458788.pdf
+pages: 15
+per-page extracted text length: {1: 2672, 2: 1450, 3: 164, 4: 256, 5: 108, 6: 393, 7: 105, 8: 6529, 9: 7630, 10: 7574, 11: 7592, 12: 7341, 13: 6473, 14: 7133, 15: 2461}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+US010458788B2
+
+( 12 ) United States Patent
+
+(10 ) Patent No.: US 10,458,788 B2
+(45 ) Date of Patent:
+* Oct. 29 , 2019
+
+Fyfe et al.
+
+(54 ) ADHESIVELY COUPLED POWER -METER
+FOR MEASUREMENT OF FORCE , TORQUE ,
+
+(56 )
+
+References Cited
+U.S. PATENT DOCUMENTS
+
+AND POWER AND ASSOCIATED METHODS
+
+5,909,781 A
+8,316,709 B2
+
+( 71) Applicant: 4iiii Innovations Inc., Cochrane (CA )
+( 72 ) Inventors: Kipling Fyfe, Cochrane (CA ); Keith
+Wakeham , Calgary (CA )
+
+(Continued )
+FOREIGN PATENT DOCUMENTS
+
+(73 ) Assignee: 4iiii Innovations Inc., Cochrane (CA )
+Subject to any disclaimer, the term of this
+patent is extended or adjusted under 35
+U.S.C. 154 (b ) by 0 days .
+This patent is subject to a terminal dis
+
+( * ) Notice :
+
+claimer.
+
+DE
+JP
+
+OTHER PUBLICATIONS
+
+Extended European Search Report for EP 15835668.3 dated Feb.
+
+(Continued )
+Primary Examiner — Max H Noori
+(74 ) Attorney, Agent, or Firm - Lathrop Gage LLP
+
+Prior Publication Data
+US 2018/0364038 A1 Dec. 20 , 2018
+
+Related U.S. Application Data
+(63) Continuation of application No. 15 /506,746 , filed as
+application No. PCT/ IB2015/002099 on Aug. 26 ,
+2015, now Pat. No. 10,060,738 .
+(Continued )
+GOIL 5/00
+
+GOIB 21/32
+
+(52 ) U.S. Cl.
+CPC
+
+2/1994
+3/2014
+
+26 , 2018 , 8 pp .
+
+Aug. 27, 2018
+
+( 51 ) Int. Cl.
+
+4227586 A1
+5483299 B2
+
+(Continued )
+
+( 21 ) Appl. No .: 16 / 114,063
+(22) Filed :
+(65)
+
+6/1999 Yonekawa et al.
+
+11/2012 Grab
+
+(2006.01 )
+(2006.01)
+(Continued )
+
+(57)
+
+ABSTRACT
+
+An adhesively coupled power-meter measures one or more
+of force , torque, power , and velocity of a mechanical arm .
+The power meter includes a plate with a first surface
+prepared for adhesively coupling to the mechanical arm . At
+least one strain gauge is physically coupled with a second
+surface , opposite the first, of the plate and with an orienta
+tion corresponding to an orientation of the adhesively
+coupled power meter such thatmechanical forces are trans
+ferred from mechanical arm to the at least one strain gauge
+when the plate is adhesively coupled to the mechanical arm .
+
+GOIB 21/32 (2013.01 ) ; A61B 5/221
+
+(2013.01); A61B 5/6895 (2013.01); B62M
+3/00 (2013.01) ;
+(Continued )
+(58 ) Field of Classification Search
+CPC
+GO1B 21/32 , A61B 5/221; A61B 5/6895 ;
+A61B 2560/0247 ; A61B 2562/0219 ;
+
+The power meter also includes electronics for receiving a
+
+signal from the at least one strain gauge and for determining
+
+one or more of force , torque, power and velocity from the
+signal, and a wireless transmitter for transmitting one or
+more of force , torque, power and velocity to a receiving
+device .
+
+21 Claims, 5 Drawing Sheets
+
+( Continued )
+
+Powermeter Pod
+wand
+
+3M
+Electronics
+
+---
+
+Strain Gauge(s)
+Inertial Sensors
+102
+
+
