@@ -1,0 +1,138 @@
+{
+ "number": "US7516969",
+ "title": "Travel adjustable front suspension fork",
+ "inventors": [
+  "Hui-Hsiung Chen"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Ward Michael C",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Joseph Franklin",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Schwindt Jeffrey R",
+  "AirFX, LLC",
+  "Specialized Bicycle Components, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shift Up Engineering",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Rockshox, Inc.",
+  "Rockshox, Inc.",
+  "Answer Products, Inc.",
+  "Eko Sport, Inc.",
+  "Sram Corporation",
+  "Showa Corporation",
+  "Spinner Industry Co., Ltd.",
+  "Rockshox, Inc.",
+  "Rockshox, Inc.",
+  "Eko Sport, Inc.",
+  "Answer Products, Inc.",
+  "Sram Corporation",
+  "Showa Corporation",
+  "Spinner Industry Co., Ltd.",
+  "Ward Michael C"
+ ],
+ "assignee_current": [
+  "CHU KUO-YI"
+ ],
+ "application": "US11/257,026",
+ "priority_date": "2005-10-25",
+ "filing_date": "2005-10-25",
+ "publication_date": "2009-04-14",
+ "grant_date": "2009-04-14",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2027-02-07",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A front suspension fork includes an adjustable device connected to at least one inner tube of the legs of the front fork and the adjustable device includes a rotatable cap which is fixed to a threaded rod which is moved up and down by rotating the cap. A pneumatic cylinder is connected to the lower end of the threaded rod and a connection part is connected to the lower end of the pneumatic cylinder and the connection part can be moved in the inner tube. The travel of the inner tube can be adjusted by adjusting the position of the threaded rod relative to the pneumatic cylinder.",
+ "family": [
+  "US20070090624A1",
+  "US7516969B2"
+ ],
+ "cites": [
+  {
+   "pn": "US6095541A",
+   "title": "Adjustable gas spring suspension system"
+  },
+  {
+   "pn": "US6217049B1",
+   "title": "Bicycle suspension system with spring preload adjuster and hydraulic lockout device"
+  },
+  {
+   "pn": "US6343807B1",
+   "title": "Multi-travel suspension fork for cycles"
+  },
+  {
+   "pn": "US6631915B2",
+   "title": "Bicycle fork travel limiter"
+  },
+  {
+   "pn": "US7195234B2",
+   "title": "Adjustable gas spring suspension system"
+  },
+  {
+   "pn": "US7296812B2",
+   "title": "Front fork of a motor cycle"
+  },
+  {
+   "pn": "US7325661B2",
+   "title": "Hydraulic front fork with lockout function"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20070087876A1",
+   "title": "Multi-stage spring for track tensioning system"
+  }
+ ],
+ "events": [
+  {
+   "date": "2005-10-25",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2005-10-25",
+   "type": "priority",
+   "title": "Priority to US11/257,026"
+  },
+  {
+   "date": "2007-04-26",
+   "type": "publication",
+   "title": "Publication of US20070090624A1"
+  },
+  {
+   "date": "2009-04-14",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2009-04-14",
+   "type": "publication",
+   "title": "Publication of US7516969B2"
+  },
+  {
+   "date": "2012-10-15",
+   "type": "reassignment",
+   "title": "Assigned to CHU, KUO-YI"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  },
+  {
+   "date": "2027-02-07",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

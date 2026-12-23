@@ -1,0 +1,644 @@
+{
+ "number": "US5950772",
+ "title": "Bicycle brake system having a flexible disk",
+ "inventors": [
+  "James A. Buckley",
+  "George H. Hinkens",
+  "Korey Johnson"
+ ],
+ "assignee_original": [
+  "Hayes Brake Inc",
+  "Gustav Magenwirth Gmbh & Co.",
+  "Huang; Bill",
+  "Bill Huang",
+  "Rivolta S.P.A.",
+  "Textron Inc.",
+  "Hayes Brake, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Giant Manufacturing Co., Ltd.",
+  "Robert J. Seymour",
+  "Shimano Inc.",
+  "Chin-Chiao Chen",
+  "Avid, L.L.C.",
+  "Sanyo Kogyo Co., Ltd.",
+  "Petar Jakovljevic",
+  "Labrash Richard",
+  "Shimano Inc.",
+  "Textron Inc.",
+  "Textron Inc.",
+  "Sram Corporation",
+  "Cnh America Llc",
+  "Metso Paper, Inc.",
+  "Heng Tong Machinery Co., Ltd.",
+  "Gustav Magenwirth Gmbh & Co. Kg",
+  "三阳工业株式会社",
+  "Jones Christopher S",
+  "Sram Corporation",
+  "Chester Wen",
+  "Texas Instruments Incorporated",
+  "I-De Chen",
+  "Soeren Oemann Lind",
+  "HB Performace Systems, Inc.",
+  "Chun-Chin Wang",
+  "Chun-Chin Wang",
+  "Shimano Inc.",
+  "Gustav Magenwirth Gmbh & Co",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Wayne Lumpkin",
+  "Shimano Inc.",
+  "Safran Electrical & Power",
+  "Shimano Inc.",
+  "RAICAM DRIVELINE S.r.l.",
+  "Brembo S.P.A.",
+  "National Instruments Corporation",
+  "Gustav Magenwirth Gmbh & Co. Kg",
+  "Avid Llc",
+  "Tony Leng",
+  "Chang Hui Lin",
+  "Shimano Inc.",
+  "Sram, Llc.",
+  "Avid, Llc",
+  "Sram Corporation",
+  "Formula Srl",
+  "Chun Te Wen",
+  "Yamaha Motor Co Ltd",
+  "Hayes Bicycle Group, Inc.",
+  "Hayes Disc Brakes, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Hayes Disc Brake, Llc",
+  "HB Performance Systems, Inc.",
+  "Gustav Magenwirth Gmbh & Co. Kg",
+  "Jui-Pin Chen",
+  "Gustav Magenwirth Gmbh & Co. Kg",
+  "Gustav Magenwirth Gmbh & Co. Kg",
+  "Hayes Bicycle Group, Inc.",
+  "Hayes Bicycle Group, Inc",
+  "Hayes Bicycle Group, Inc.",
+  "Hayes Bicycle Group, Inc.",
+  "Hayes Bicycle Group, Inc.",
+  "Hayes Bicycle Group, Inc.",
+  "Hayes Bicycle Group, Inc.",
+  "Formula Srl",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Lee Chi Entpr Co Ltd",
+  "Douglas Chiang",
+  "Shimano Inc.",
+  "株式会社ミクニ",
+  "Freni Brembo S.p.A.",
+  "Wang Chi F",
+  "Elite Sewing Machine Mfg Co Ltd",
+  "Ashima Ltd",
+  "Shimano Kk",
+  "Shimano Kk",
+  "Gustav Magenwirth Gmbh & Co. Kg",
+  "Gustav Magenwirth Gmbh & Co. Kg",
+  "Heng Tong Machinery Co Ltd",
+  "Heng Tong Machinery Co Ltd",
+  "Hb Performance Systems, Inc.",
+  "Hb Performance Systems, Inc.",
+  "6Tm",
+  "Shimano, Inc.",
+  "Sram, Llc",
+  "亨通机械股份有限公司",
+  "亨通机械股份有限公司",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "Gustav Magenwirth Gmbh & Co. Kg",
+  "Shimano Inc.",
+  "Gustav Magenwirth GmbH & Co. KG",
+  "巨大機械工業股份有限公司",
+  "亨通机械股份有限公司",
+  "Campagnolo Srl",
+  "Campagnolo S.R.L.",
+  "Gustav Magenwirth Gmbh & Co. Kg",
+  "Shimano Inc.",
+  "宏佳腾动力科技股份有限公司",
+  "Raicam Driveline Srl",
+  "Hayes Bicycle Group Inc.",
+  "彥豪金屬工業股份有限公司",
+  "Trickstuff Gmbh",
+  "Trickstuff Gmbh",
+  "Frank C Reilly",
+  "Malcolm L Masteller",
+  "Gen Motors Corp",
+  "Teves Kg Alfred",
+  "Carborundum Co",
+  "Gen Motors France",
+  "The B. F. Goodrich Company",
+  "Volkswagenwerk Ag",
+  "Watanabe Eng",
+  "General Electric Cgr S.A.",
+  "Automotive Products Plc",
+  "Lucas Industries Limited Company",
+  "Kelsey-Hayes Company",
+  "Robert Reisinger",
+  "Fichtel & Sachs Ag",
+  "Hayes Industrial Brake, Inc.",
+  "Hayes Industrial Brake, Inc.",
+  "Rockshox, Inc.",
+  "Gustav Magenwirth GmbH & Co, 72574 Bad Urach",
+  "Edward Albert Rockwell in Chicago,III.,V.St.A.",
+  "Lebour Arnaud",
+  "Yoshikawa Seisakusho:Kk",
+  "Honda Motor Co Ltd",
+  "Automotive Prod Plc",
+  "本田技研工業株式会社",
+  "Allied Corporation",
+  "Chrysler Motors Corporation",
+  "Terry, Sr.; Maurice C.",
+  "Frank C Reilly",
+  "Malcolm L Masteller",
+  "Gen Motors Corp",
+  "Teves Kg Alfred",
+  "Carborundum Co",
+  "Gen Motors France",
+  "The B. F. Goodrich Company",
+  "Volkswagenwerk Ag",
+  "Watanabe Eng",
+  "General Electric Cgr S.A.",
+  "Lucas Industries Limited Company",
+  "Automotive Products Plc",
+  "Kelsey-Hayes Company",
+  "Robert Reisinger",
+  "Fichtel & Sachs Ag",
+  "Hayes Industrial Brake, Inc.",
+  "Hayes Industrial Brake, Inc.",
+  "Rockshox, Inc.",
+  "Gustav Magenwirth GmbH & Co, 72574 Bad Urach",
+  "Hayes Brake, Inc.",
+  "Gustav Magenwirth Gmbh & Co.",
+  "Rivolta S.P.A.",
+  "Textron Inc.",
+  "Textron Inc.",
+  "Huang; Bill",
+  "Bill Huang",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Robert J. Seymour",
+  "Labrash Richard",
+  "Sanyo Kogyo Co., Ltd.",
+  "Sanyo Kogyo Co., Ltd.",
+  "Giant Manufacturing Co., Ltd.",
+  "Petar Jakovljevic",
+  "三阳工业株式会社",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Chin-Chiao Chen",
+  "Sram Llc",
+  "Sram Corporation",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram Corporation",
+  "Avid, L.L.C.",
+  "Sram, Llc",
+  "Sram Llc",
+  "Sram Corporation",
+  "Sram Corporation",
+  "Textron Inc.",
+  "Sram Corporation",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Cnh America Llc",
+  "Metso Paper, Inc.",
+  "Heng Tong Machinery Co., Ltd.",
+  "Gustav Magenwirth Gmbh & Co. Kg",
+  "Jones Christopher S",
+  "Chester Wen",
+  "Texas Instruments Incorporated",
+  "Giant Manufacturing Co., Ltd.",
+  "I-De Chen",
+  "西门子公司",
+  "Soeren Oemann Lind",
+  "西门子公司",
+  "Siemens Aktiengesellschaft",
+  "Siemens Aktiengesellschaft",
+  "Gustav Magenwirth Gmbh & Co",
+  "Chun-Chin Wang",
+  "Heng Tong Machinery Co., Ltd.",
+  "Chun-Chin Wang",
+  "Heng Kuo Co., Ltd.",
+  "HB Performace Systems, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "美商速聯有限責任公司",
+  "Sram, Llc",
+  "Sram, Llc",
+  "什拉姆有限责任公司",
+  "Sram, Llc",
+  "Sram, Llc",
+  "什拉姆有限责任公司",
+  "Tien Hsin Industries Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Wayne Lumpkin",
+  "Wayne Lumpkin",
+  "Safran Electrical & Power",
+  "Brembo S.P.A.",
+  "RAICAM DRIVELINE S.r.l.",
+  "Shimano Inc."
+ ],
+ "assignee_current": [
+  "HAYES BRAKES Inc",
+  "Hayes Brake Inc"
+ ],
+ "application": "US08/920,495",
+ "priority_date": "1997-08-29",
+ "filing_date": "1997-08-29",
+ "publication_date": "1999-09-14",
+ "grant_date": "1999-09-14",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2017-08-29",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle brake system includes a flexible brake disk, a fixed mount single acting caliper, fixed and moveable brake pads and a brake actuator. The caliper is mounted on the bicycle frame in a position to straddle the brake disk. The fixed brake pad is mounted on one side of the caliper, and the moveable brake pad is mounted on the other side of the caliper. The brake actuator is on the moveable brake pad side of the brake disk and is aligned with the flexible brake disk. Upon actuation of the brake actuator, the flexible brake disk is flexed into engagement with the fixed brake pad.",
+ "family": [
+  "AU9032598A",
+  "DE69827145D1",
+  "DE69827145T2",
+  "EP1007404A2",
+  "EP1007404B1",
+  "EP1447314A2",
+  "EP1447314A3",
+  "US5950772A",
+  "US6003639A",
+  "WO1999010225A2",
+  "WO1999010225A3"
+ ],
+ "cites": [
+  {
+   "pn": "US1717520A",
+   "title": "Compressor"
+  },
+  {
+   "pn": "US2310976A",
+   "title": "Hydraulic brake"
+  },
+  {
+   "pn": "US3216198A",
+   "title": "Fluid reservoir for a master cylinder assembly"
+  },
+  {
+   "pn": "US3435924A",
+   "title": "Disk-brake system with floating brake disk"
+  },
+  {
+   "pn": "US3621945A",
+   "title": "Disc brakes"
+  },
+  {
+   "pn": "GB1366446A",
+   "title": "Disc brake assembly"
+  },
+  {
+   "pn": "US4093043A",
+   "title": "Caliper type disc brake"
+  },
+  {
+   "pn": "GB2017236A",
+   "title": "Disc Brake of the Floating Calliper Type"
+  },
+  {
+   "pn": "GB2056601A",
+   "title": "Disc brake"
+  },
+  {
+   "pn": "EP0241373A1",
+   "title": "Current supply device for an X-ray tube filament"
+  },
+  {
+   "pn": "WO1989007540A1",
+   "title": "Hydraulic cylinder assembly"
+  },
+  {
+   "pn": "US4913267A",
+   "title": "Vehicle disc brakes of the liquid cooled type"
+  },
+  {
+   "pn": "US5038895A",
+   "title": "Automatic adjusting mechanism for a disc brake assembly having a mechanically actuated parking brake"
+  },
+  {
+   "pn": "US5193833A",
+   "title": "Bicycle front suspension, steering & braking system"
+  },
+  {
+   "pn": "US5358078A",
+   "title": "Hydraulically-operable disk brake for bicycles or similar vehicles"
+  },
+  {
+   "pn": "US5390771A",
+   "title": "Hydraulic caliper brake assembly for a bicycle"
+  },
+  {
+   "pn": "US5529150A",
+   "title": "Parking brake"
+  },
+  {
+   "pn": "US5632362A",
+   "title": "Bicycle disc brake"
+  },
+  {
+   "pn": "DE29707918U1",
+   "title": "Actuator for the hydraulic brake of two-wheeled vehicles or the like."
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6119818A",
+   "title": "Disk brake"
+  },
+  {
+   "pn": "US6148964A",
+   "title": "Front disk brake for a bicycle"
+  },
+  {
+   "pn": "US6199669B1",
+   "title": "Brake caliper for a bicycle disk brake"
+  },
+  {
+   "pn": "US6206144B1",
+   "title": "Bicycle brake system"
+  },
+  {
+   "pn": "US6223865B1",
+   "title": "Golf car having disk brakes and single point latching brake"
+  },
+  {
+   "pn": "US6318514B1",
+   "title": "Disc brake system with spring clip pad holders"
+  },
+  {
+   "pn": "US6334514B1",
+   "title": "Bicycle disc brake"
+  },
+  {
+   "pn": "US6349800B1",
+   "title": "Bicycle disc brake assembly"
+  },
+  {
+   "pn": "US6352314B1",
+   "title": "Bicycle hub for disc brake"
+  },
+  {
+   "pn": "EP1112919A3",
+   "title": "Bicycle brake disk with arms connecting an inner annular portion to an outer annular portion and tangent to an effective circle"
+  },
+  {
+   "pn": "US6435318B1",
+   "title": "Two-stage bicycle disk brake assembly with an anti-lock device"
+  },
+  {
+   "pn": "US6467589B2",
+   "title": "Disk-braking device"
+  },
+  {
+   "pn": "EP1270392A3",
+   "title": "Bicycle disc brake hub"
+  },
+  {
+   "pn": "US6561537B1",
+   "title": "Stroller with a resistance providing unit"
+  },
+  {
+   "pn": "US20030121739A1",
+   "title": "Master cylinder lever for a hydraulic disc brake having favorable handle pivot geometry"
+  },
+  {
+   "pn": "US6598715B2",
+   "title": "Clamp device"
+  },
+  {
+   "pn": "US6615955B2",
+   "title": "Hydraulic brakes for bicycle"
+  },
+  {
+   "pn": "US20030188931A1",
+   "title": "Brake mechanism for resilient wheel"
+  },
+  {
+   "pn": "US20040135425A1",
+   "title": "Bicycle hub"
+  },
+  {
+   "pn": "US6802232B2",
+   "title": "Brake and accelerator pedals for golf and utility vehicles made of molded plastic"
+  },
+  {
+   "pn": "US6840352B2",
+   "title": "Suspended pedal system for golf cars"
+  },
+  {
+   "pn": "US6932197B2",
+   "title": "Gimbaled pad support"
+  },
+  {
+   "pn": "US7021722B2",
+   "title": "System for and method of braking a vehicle"
+  },
+  {
+   "pn": "US20070090145A1",
+   "title": "Vacuum Belt Conveyor of a Web Forming Machine for Transferring a Threading Tail"
+  },
+  {
+   "pn": "US20070107995A1",
+   "title": "Brake drawing system"
+  },
+  {
+   "pn": "US20080053758A1",
+   "title": "Brake system with hydraulic brake equipment"
+  },
+  {
+   "pn": "CN100374751C",
+   "title": "Clamping device"
+  },
+  {
+   "pn": "US20080155982A1",
+   "title": "Hydraulic Brake Master Cylinder"
+  },
+  {
+   "pn": "US20080257658A1",
+   "title": "Method and Apparatus for Adjusting a Lever Actuated Hydraulic Disc Brake Master Cylinder"
+  },
+  {
+   "pn": "US20080296104A1",
+   "title": "Brake clamping assembly"
+  },
+  {
+   "pn": "US20090059626A1",
+   "title": "Switching power supply device and control device thereof"
+  },
+  {
+   "pn": "US20090140507A1",
+   "title": "Bicycle with front and rear disk brakes operable approximately simultaneously"
+  },
+  {
+   "pn": "US20110123338A1",
+   "title": "Brake System with Expansion Absorbing Means, Generator and Wind Turbine"
+  },
+  {
+   "pn": "USD651145S1",
+   "title": "Carrier for a disk brake rotor"
+  },
+  {
+   "pn": "US20120145497A1",
+   "title": "Hydraulic brake controller"
+  },
+  {
+   "pn": "US20120152673A1",
+   "title": "Brake master cylinder"
+  },
+  {
+   "pn": "US20130048444A1",
+   "title": "Bicycle disc brake caliper"
+  },
+  {
+   "pn": "US20130162011A1",
+   "title": "Master Mounting and Hydraulic Disk Brake"
+  },
+  {
+   "pn": "US20160264213A1",
+   "title": "Bicycle Control Device"
+  },
+  {
+   "pn": "US20170240244A1",
+   "title": "Bicycle hydraulic operating device"
+  },
+  {
+   "pn": "US20170334507A1",
+   "title": "Bicycle operating device"
+  },
+  {
+   "pn": "US10006512B2",
+   "title": "Brake lining of disc brake device"
+  },
+  {
+   "pn": "WO2018125575A1",
+   "title": "Hydraulic bicycle disc brake having twin discrete fluid circuits to opposing cylinders of a caliper"
+  },
+  {
+   "pn": "US10232905B2",
+   "title": "Bicycle hydraulic operating device"
+  },
+  {
+   "pn": "GB2588787A",
+   "title": "Static brake assembly"
+  },
+  {
+   "pn": "US12037076B1",
+   "title": "Hydraulic reservoir and operating device of human-powered vehicle"
+  },
+  {
+   "pn": "US20240426360A1",
+   "title": "Brake pad with a plastic backing plate"
+  },
+  {
+   "pn": "US12692918B2",
+   "title": "Braking band of a disc brake disc"
+  }
+ ],
+ "events": [
+  {
+   "date": "1997-08-29",
+   "type": "reassignment",
+   "title": "Assigned to HAYES BRAKE, INC."
+  },
+  {
+   "date": "1997-08-29",
+   "type": "priority",
+   "title": "Priority to US08/920,495"
+  },
+  {
+   "date": "1997-08-29",
+   "type": "filed",
+   "title": "Application filed by Hayes Brake Inc"
+  },
+  {
+   "date": "1998-03-16",
+   "type": "reassignment",
+   "title": "Assigned to HAYES BRAKE, INC."
+  },
+  {
+   "date": "1998-07-27",
+   "type": "reassignment",
+   "title": "Assigned to HAYES BRAKES, INC."
+  },
+  {
+   "date": "1998-08-24",
+   "type": "priority",
+   "title": "Priority to DE69827145T"
+  },
+  {
+   "date": "1998-08-24",
+   "type": "priority",
+   "title": "Priority to EP04012242A"
+  },
+  {
+   "date": "1998-08-24",
+   "type": "priority",
+   "title": "Priority to PCT/US1998/017487"
+  },
+  {
+   "date": "1998-08-24",
+   "type": "priority",
+   "title": "Priority to EP98942221A"
+  },
+  {
+   "date": "1998-08-24",
+   "type": "priority",
+   "title": "Priority to AU90325/98A"
+  },
+  {
+   "date": "1999-01-15",
+   "type": "priority",
+   "title": "Priority to US09/232,400"
+  },
+  {
+   "date": "1999-09-14",
+   "type": "publication",
+   "title": "Publication of US5950772A"
+  },
+  {
+   "date": "1999-09-14",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1999-12-21",
+   "type": "priority",
+   "title": "Priority to US09/469,041"
+  },
+  {
+   "date": "2017-08-29",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}

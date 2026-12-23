@@ -1,0 +1,265 @@
+{
+ "number": "US9290232",
+ "title": "Variable rate assembly for a brake system for bicycle",
+ "inventors": [
+  "Braden T. Snead"
+ ],
+ "assignee_original": [
+  "SRAM LLC",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Hayes Bicycle Group Inc.",
+  "Sram, Llc",
+  "Hayes Bicycle Group Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Gustav Magenwirth Gmbh & Co. Kg",
+  "Andrew James Perry",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Trickstuff Gmbh",
+  "大陸商蘭溪市捷克運動器材製造有限公司",
+  "RAICAM DRIVELINE S.r.l.",
+  "Gen Motors Corp",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Mitsuharu Kaneda",
+  "Autra-Bike Co., Inc.",
+  "Automotive Products Plc",
+  "Nissin Kogyo Kabushiki Kaisha",
+  "Nissin Kogyo Kk",
+  "Avid, L.L.C.",
+  "Nissin Kogyo Co., Ltd.",
+  "Hayes Bicycle Group, Inc.",
+  "Owen Hutchison",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Freni Brembo S.P.A.",
+  "Shimano Inc.",
+  "Gustav Magenwirth Gmbh & Co. Kg",
+  "Shimano Inc.",
+  "陈瑞斌",
+  "Sram, Llc",
+  "Gen Motors Corp",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Automotive Products Plc",
+  "Mitsuharu Kaneda",
+  "Autra-Bike Co., Inc.",
+  "Nissin Kogyo Kabushiki Kaisha",
+  "Nissin Kogyo Kk",
+  "Avid, L.L.C.",
+  "Nissin Kogyo Co., Ltd.",
+  "Hayes Bicycle Group, Inc.",
+  "Owen Hutchison",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Freni Brembo S.P.A.",
+  "Shimano Inc.",
+  "Gustav Magenwirth Gmbh & Co. Kg",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Hayes Bicycle Group Inc.",
+  "Hayes Bicycle Group Inc.",
+  "Hayes Bicycle Group Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc"
+ ],
+ "assignee_current": [
+  "SRAM LLC"
+ ],
+ "application": "US14/223,846",
+ "priority_date": "2014-03-24",
+ "filing_date": "2014-03-24",
+ "publication_date": "2016-03-22",
+ "grant_date": "2016-03-22",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2034-03-24",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A brake assembly for a hydraulic brake system of a handlebar-steered vehicle, the brake assembly including a housing mountable to a handlebar of the vehicle and having a chamber formed therein. The brake assembly is provided with a variable rate linkage. A piston assembly is received and axially guided within the chamber and is provided with a piston adjustment mechanism that does not affect the function of the variable rate linkage.",
+ "family": [
+  "CN104943804A",
+  "CN104943804B",
+  "DE102015003658A1",
+  "EP2923936A1",
+  "EP2923936B1",
+  "TW201540597A",
+  "TWI582005B",
+  "US20150266540A1",
+  "US9290232B2"
+ ],
+ "cites": [
+  {
+   "pn": "US2346758A",
+   "title": "Brake"
+  },
+  {
+   "pn": "US4560049A",
+   "title": "Operation device for clutch master cylinder with means to adjust the play stroke of the clutch lever"
+  },
+  {
+   "pn": "US4865164A",
+   "title": "Positive shut-off power assisted brakes"
+  },
+  {
+   "pn": "US4921081A",
+   "title": "Hydraulic brake apparatus for bicycles"
+  },
+  {
+   "pn": "USRE33578E",
+   "title": "Hydraulic master cylinder assembly"
+  },
+  {
+   "pn": "US5050381A",
+   "title": "Master cylinder with adjustable leverage"
+  },
+  {
+   "pn": "JPH10230886A",
+   "title": "Operation lever of hydraulic master cylinder for bar handle vehicle"
+  },
+  {
+   "pn": "US20030121736A1",
+   "title": "Master cylinder lever for a hydraulic disc brake having a backpack reservoir"
+  },
+  {
+   "pn": "EP1439116A2",
+   "title": "Hydraulic master cylinder apparatus for vehicle with bar handle"
+  },
+  {
+   "pn": "WO2005087574A1",
+   "title": "Lever assembly and master cylinder"
+  },
+  {
+   "pn": "WO2007128058A1",
+   "title": "Profiled cam for lever assistance"
+  },
+  {
+   "pn": "EP1864903A2",
+   "title": "Bicycle hydraulic brake actuation device"
+  },
+  {
+   "pn": "US20070284203A1",
+   "title": "Bicycle hydraulic brake actuation device"
+  },
+  {
+   "pn": "WO2008056379A1",
+   "title": "A lever device for operating a hydraulic actuator, particularly for motorcycles"
+  },
+  {
+   "pn": "US20120222416A1",
+   "title": "Hydraulic brake actuation device"
+  },
+  {
+   "pn": "WO2012143258A2",
+   "title": "Transmitter for a hydraulic actuating element"
+  },
+  {
+   "pn": "DE202014100854U1",
+   "title": "Bicycle actuator"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US9937978B2",
+   "title": "Bicycle hydraulic operating device"
+  },
+  {
+   "pn": "US10232905B2",
+   "title": "Bicycle hydraulic operating device"
+  },
+  {
+   "pn": "US10668907B2",
+   "title": "Bicycle hydraulic operating device"
+  },
+  {
+   "pn": "US11124263B2",
+   "title": "Brake system"
+  },
+  {
+   "pn": "US20230257062A1",
+   "title": "Control device for a bicycle"
+  },
+  {
+   "pn": "US12024260B2",
+   "title": "Brake assembly"
+  }
+ ],
+ "events": [
+  {
+   "date": "2014-03-24",
+   "type": "filed",
+   "title": "Application filed by SRAM LLC"
+  },
+  {
+   "date": "2014-03-24",
+   "type": "priority",
+   "title": "Priority to US14/223,846"
+  },
+  {
+   "date": "2014-05-28",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2015-03-20",
+   "type": "priority",
+   "title": "Priority to DE102015003658.0A"
+  },
+  {
+   "date": "2015-03-20",
+   "type": "priority",
+   "title": "Priority to EP15000829.0A"
+  },
+  {
+   "date": "2015-03-20",
+   "type": "priority",
+   "title": "Priority to TW104109002A"
+  },
+  {
+   "date": "2015-03-24",
+   "type": "priority",
+   "title": "Priority to CN201510131716.XA"
+  },
+  {
+   "date": "2015-09-24",
+   "type": "publication",
+   "title": "Publication of US20150266540A1"
+  },
+  {
+   "date": "2016-03-22",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2016-03-22",
+   "type": "publication",
+   "title": "Publication of US9290232B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2034-03-24",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}

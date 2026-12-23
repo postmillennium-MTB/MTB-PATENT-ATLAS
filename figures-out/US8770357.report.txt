@@ -1,0 +1,151 @@
+patent: US8770357
+source: https://patentimages.storage.googleapis.com/0a/a6/d7/8a1c2a668cb900/US8770357.pdf
+pages: 18
+per-page extracted text length: {1: 3027, 2: 218, 3: 73, 4: 257, 5: 307, 6: 210, 7: 56, 8: 64, 9: 87, 10: 142, 11: 7445, 12: 7238, 13: 6725, 14: 7537, 15: 7721, 16: 7735, 17: 7403, 18: 6189}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+US008770357 B2
+
+(12) United States Patent
+
+(10) Patent No.:
+
+Sims et al.
+(54) DAMPERS FOR MOUNTAIN BIKES
+(75) Inventors: Neil David Sims, Sheffield (GB); David
+Craig Batterbee, Sheffield (GB)
+(73) Assignee: University of Sheffield, Sheffield (GB)
+(*) Notice:
+
+Subject to any disclaimer, the term of this
+patent is extended or adjusted under 35
+U.S.C. 154(b) by 629 days.
+
+(21) Appl. No.:
+
+13/054,387
+
+(22) PCT Filed:
+
+Jul. 16, 2009
+
+(86). PCT No.:
+
+PCT/GB2O09/OSO863
+
+S371 (c)(1),
+(2), (4) Date:
+
+US 8,770,357 B2
+
+(45) Date of Patent:
+
+Jul. 8, 2014
+
+5.996,745 A
+12/1999 Jones, Jr. et al.
+5.999,868 A * 12/1999 Beno et al. ...................... 7O1/37
+6,311,110 B1 * 10/2001 Ivers et al. ...................... 7O1/37
+6,343,676 B1* 2/2002 Achmad .................... 188,299.1
+6,978,872 B2 12/2005 Turner
+7.340,334 B2 * 3/2008 Izawa et al. ..................... 7O1/37
+7.350,787 B2 * 4/2008 Voss ...............
+280,55
+7.942,248 B2* 5/2011 St. Clair et al.
+188,267.1
+2004/021538.0 A1* 10/2004 Song ............................... 7O1/37
+
+2006/0016649 A1*
+
+1/2006 Gordaninejadet al. ...... 188,267
+
+2006/0173592 A1
+2008/0093.820 A1
+
+8, 2006 Gade et al.
+4/2008 McAndrews
+
+FOREIGN PATENT DOCUMENTS
+EP
+FR
+
+1564040
+2674304
+
+8, 2005
+9, 1992
+
+(Continued)
+OTHER PUBLICATIONS
+
+Jan. 14, 2011
+
+International Preliminary Report on Patentability and Written Opin
+ion as prepared by The International Bureau of WIPO, for Interna
+tional Application No. PCT/GB2009/050863, dated Jan. 18, 2011, 7
+
+(87) PCT Pub. No.: WO2010/007433
+PCT Pub. Date: Jan. 21, 2010
+
+pageS.
+
+(65)
+
+Prior Publication Data
+
+US 2011 FO1277O6A1
+
+(30)
+
+Primary Examiner — Christopher Schwartz
+(74) Attorney, Agent, or Firm — Ryan O. White; Taft
+
+Jun. 2, 2011
+
+Foreign Application Priority Data
+
+Stettinius & Hollister, LLP
+
+Jul. 16, 2008 (GB) ................................... 0813005.6
+
+(51) Int. Cl.
+FI6F 9/53
+
+(2006.01)
+
+(52) U.S. Cl.
+USPC ..................................... 188/267.1; 188/267.2
+
+(58) Field of Classification Search
+USPC .............. 188/266, 267,267.1-267.2: 701/37;
+280/5.5
+
+See application file for complete search history.
+(56)
+
+References Cited
+U.S. PATENT DOCUMENTS
+
+4,953,089 A * 8, 1990 Wolfe ........................... TO2/142
+5,009.402 A * 4, 1991 Sato ......................... 267,140.14
+
+(57)
+
+ABSTRACT
+
+An apparatus of a damper (46) for a bicycle comprising a
+housing defining a chamber, and a piston, movable in the
+chamber along a first direction. The apparatus further com
+prises a controllable means to vary the resistance to move
+ment of the piston in the chamber, a sensor (62), and a con
+troller (58) including a timer. Said sensor measures at least
+one dynamic quantity and produces an output signal based
+thereon. Said output signal is received by the controller, and
+said controller controls said controllable means based on said
+
+dynamic quantity as a function of time to control the level of
+damping. The invention further provides means for manually
+adjusting the level of rebound damping.
+34 Claims, 8 Drawing Sheets
+
+

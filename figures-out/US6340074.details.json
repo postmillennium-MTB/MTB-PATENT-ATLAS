@@ -1,0 +1,342 @@
+{
+ "number": "US6340074",
+ "title": "Pad wear compensator for a disc brake caliper",
+ "inventors": [
+  "Wayne R. Lumpkin",
+  "Michael T. Mayberry"
+ ],
+ "assignee_original": [
+  "Avid LLC",
+  "Avid Llc",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Avid Llc",
+  "Tan-Cheng Huang",
+  "Shimano Inc.",
+  "Tan-Cheng Huang",
+  "Terry L. Ikerd, Jr.",
+  "Ah-Ping Lin",
+  "Hayes Bicycle Group, Inc",
+  "Hayes Bicycle Group, Inc.",
+  "Hayes Bicycle Group, Inc.",
+  "Hayes Bicycle Group, Inc.",
+  "Sram, Llc",
+  "Textron Innovations, Inc.",
+  "Shimano Inc.",
+  "德州恒力电机有限责任公司",
+  "Chester H Shively",
+  "Teves Kg Alfred",
+  "Carborundum Co",
+  "Tokico Ltd",
+  "Airheart Products, Inc.",
+  "Martin Thomas C",
+  "Sumitomo Electric Industries, Ltd.",
+  "Eaton Corporation",
+  "Hayes Industrial Brake, Inc.",
+  "Kelsey-Hayes Company",
+  "Fichtel & Sachs Ag",
+  "Prince; Robert J.",
+  "Avid Enterprises, Inc.",
+  "Rockshox, Inc.",
+  "Freni Bremo - S.P.A.",
+  "Goshen Industries Inc.",
+  "Volvo Wheel Loaders Ab",
+  "Rivolta S.P.A.",
+  "Avid, L.L.C.",
+  "Tony W. Salsman",
+  "Chester H Shively",
+  "Teves Kg Alfred",
+  "Martin Thomas C",
+  "Carborundum Co",
+  "Tokico Ltd",
+  "Airheart Products, Inc.",
+  "Sumitomo Electric Industries, Ltd.",
+  "Eaton Corporation",
+  "Hayes Industrial Brake, Inc.",
+  "Kelsey-Hayes Company",
+  "Prince; Robert J.",
+  "Fichtel & Sachs Ag",
+  "Freni Bremo - S.P.A.",
+  "Rockshox, Inc.",
+  "Avid Enterprises, Inc.",
+  "Volvo Wheel Loaders Ab",
+  "Rivolta S.P.A.",
+  "Goshen Industries Inc.",
+  "Avid, L.L.C.",
+  "Tony W. Salsman",
+  "Avid Llc",
+  "Avid Llc",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Tan-Cheng Huang",
+  "Tan-Cheng Huang",
+  "Terry L. Ikerd, Jr.",
+  "Ah-Ping Lin",
+  "Hayes Bicycle Group, Inc",
+  "Hayes Bicycle Group, Inc.",
+  "Hayes Bicycle Group, Inc.",
+  "Hayes Bicycle Group, Inc.",
+  "Textron Innovations, Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "德州恒力电机有限责任公司"
+ ],
+ "assignee_current": [
+  "SRAM LLC"
+ ],
+ "application": "US09/649,243",
+ "priority_date": "2000-04-06",
+ "filing_date": "2000-08-28",
+ "publication_date": "2002-01-22",
+ "grant_date": "2002-01-22",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2020-08-28",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A disc brake caliper includes a housing containing a pair of opposing brake pad assemblies configured to reside on opposite sides of a disc operatively associated therewith. At least one of the brake pad assemblies is advanced and retracted relative to the disc by a drive mechanism along an advancement axis to effect braking. A pad wear compensation apparatus is operatively associated with at least one of the brake pad assemblies to advance the brake pad assembly along the advancement axis as it wears. The pad wear compensation apparatus includes an adjustment knob attached to the housing for rotation about a rotation axis and fixed against axial movement. A rotary to linear linkage between the at least one brake pad assembly and the knob provides axial advancement of the brake pad assembly relative to the housing upon axial rotation of the knob in a select direction. A method for attaching a disc brake caliper requires a disc brake caliper having a pad wear compensation apparatus operatively associated with each of the brake pad assemblies. An attachment structure is provided between the caliper housing and the bicycle frame which allows for infinite variation of an angle of incid",
+ "family": [
+  "US6340074B1"
+ ],
+ "cites": [
+  {
+   "pn": "US2379796A",
+   "title": "Brake operating mechanism"
+  },
+  {
+   "pn": "US3435924A",
+   "title": "Disk-brake system with floating brake disk"
+  },
+  {
+   "pn": "US3621945A",
+   "title": "Disc brakes"
+  },
+  {
+   "pn": "US3920102A",
+   "title": "Disc brake actuating and adjusting mechanism"
+  },
+  {
+   "pn": "US3997033A",
+   "title": "Cam operated disc brake"
+  },
+  {
+   "pn": "US3998295A",
+   "title": "Brake structure and adjusting device therefor"
+  },
+  {
+   "pn": "US4061208A",
+   "title": "Pad-wear compensating device for disc brake"
+  },
+  {
+   "pn": "US4356897A",
+   "title": "Wear indicator for disc brakes"
+  },
+  {
+   "pn": "US5000294A",
+   "title": "Self-adjusting caliper"
+  },
+  {
+   "pn": "US5038895A",
+   "title": "Automatic adjusting mechanism for a disc brake assembly having a mechanically actuated parking brake"
+  },
+  {
+   "pn": "US5358078A",
+   "title": "Hydraulically-operable disk brake for bicycles or similar vehicles"
+  },
+  {
+   "pn": "US5535854A",
+   "title": "Brake lining wear indicator gauge"
+  },
+  {
+   "pn": "US5624334A",
+   "title": "Low-friction derailleur cable router"
+  },
+  {
+   "pn": "US5632362A",
+   "title": "Bicycle disc brake"
+  },
+  {
+   "pn": "US5678662A",
+   "title": "Disc brake"
+  },
+  {
+   "pn": "US5960914A",
+   "title": "Mechanical disc brake"
+  },
+  {
+   "pn": "US6076639A",
+   "title": "Mechanically adjustable wear indicator"
+  },
+  {
+   "pn": "US6206144B1",
+   "title": "Bicycle brake system"
+  },
+  {
+   "pn": "US6230849B1",
+   "title": "Structure for adjustably attaching a disc brake caliper to a bicycle frame"
+  },
+  {
+   "pn": "US6237723B1",
+   "title": "Quick check brake indicator"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6425464B2",
+   "title": "Friction pad assembly for a disc brake"
+  },
+  {
+   "pn": "US20030010585A1",
+   "title": "Braking member and method of manufacturing same"
+  },
+  {
+   "pn": "US6510926B1",
+   "title": "Disc brake caliper assembly"
+  },
+  {
+   "pn": "US6607057B2",
+   "title": "Fixed disc brake caliper with pad wear compensator"
+  },
+  {
+   "pn": "US6666304B1",
+   "title": "Lining adjustable device for disk brake system"
+  },
+  {
+   "pn": "US6684982B2",
+   "title": "Cable disc brake with manual wear adjustment mechanism"
+  },
+  {
+   "pn": "US6745874B1",
+   "title": "Anti-brake system for bicycles"
+  },
+  {
+   "pn": "US6931744B1",
+   "title": "Portable brake pad measuring tool"
+  },
+  {
+   "pn": "US7007776B1",
+   "title": "Bicycle disk brake device"
+  },
+  {
+   "pn": "USD573069S1",
+   "title": "Bicycle brake pad"
+  },
+  {
+   "pn": "USD574306S1",
+   "title": "Bicycle brake"
+  },
+  {
+   "pn": "USD575703S1",
+   "title": "Bicycle brake"
+  },
+  {
+   "pn": "USD576089S1",
+   "title": "Bicycle brake pad"
+  },
+  {
+   "pn": "US20170299005A1",
+   "title": "Brake rotor"
+  },
+  {
+   "pn": "US10266270B2",
+   "title": "Locking system for articulating aircraft seat"
+  },
+  {
+   "pn": "US10604208B2",
+   "title": "Bicycle suspension tube and bicycle suspension fork"
+  },
+  {
+   "pn": "CN120855738A",
+   "title": "A self-compensating brake mechanism based on direct drive motor"
+  }
+ ],
+ "events": [
+  {
+   "date": "2000-08-28",
+   "type": "priority",
+   "title": "Priority to US09/649,243"
+  },
+  {
+   "date": "2000-08-28",
+   "type": "reassignment",
+   "title": "Assigned to AVID, L.L.C."
+  },
+  {
+   "date": "2000-08-28",
+   "type": "filed",
+   "title": "Application filed by Avid LLC"
+  },
+  {
+   "date": "2002-01-22",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2002-01-22",
+   "type": "publication",
+   "title": "Publication of US6340074B1"
+  },
+  {
+   "date": "2004-04-05",
+   "type": "reassignment",
+   "title": "Assigned to SRAM CORPORATION"
+  },
+  {
+   "date": "2007-11-14",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK N.A., AS AGENT"
+  },
+  {
+   "date": "2008-10-01",
+   "type": "reassignment",
+   "title": "Assigned to SRAM CORPORATION"
+  },
+  {
+   "date": "2008-10-01",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2008-10-03",
+   "type": "reassignment",
+   "title": "Assigned to GENERAL ELECTRIC CAPITAL CORPORATION, AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2011-06-30",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2011-09-02",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A. AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2011-09-02",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A., AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2013-04-19",
+   "type": "reassignment",
+   "title": "Assigned to COMPOSITECH, INC., SRAM, LLC"
+  },
+  {
+   "date": "2020-08-28",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}
