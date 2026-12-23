@@ -1,0 +1,604 @@
+{
+ "number": "US10933290",
+ "title": "Bicycle trainer",
+ "inventors": [
+  "Harold M. Hawkins, III",
+  "Andrew P. Lull"
+ ],
+ "assignee_original": [
+  "Wahoo Fitness LLC",
+  "Brooke Dunefsky",
+  "Giant Manufacturing Co., Ltd.",
+  "Saris Equipment, Llc",
+  "GoSlo, LLC",
+  "Woodway Usa, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Wahoo Fitness Llc",
+  "Brunswick Corporation",
+  "Michael FREIBERG",
+  "艾肯运动与健康公司",
+  "Weltha LLC",
+  "Benny S. Leyba",
+  "Michelin & Cie",
+  "Todd Barnhill",
+  "Apple Inc.",
+  "岱宇國際股份有限公司",
+  "爱康保健健身有限公司",
+  "Icon Health & Fitness, Inc.",
+  "Studio A.I.P. S.R.L.",
+  "爱康保健健身有限公司",
+  "Icon Health & Fitness, Inc.",
+  "Ford Global Technologies, Llc",
+  "Chiu-Hsiang Lo",
+  "Mu-Chuan Wu",
+  "株式会社シマノ",
+  "Mu-Chuan Wu",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Polar Electro Oy",
+  "Icon Health & Fitness, Inc.",
+  "Chi Hua Fitness Co., Ltd.",
+  "苹果公司",
+  "Icon Health & Fitness, Inc.",
+  "Woodway Usa, Inc.",
+  "Giant Mfg Co Ltd",
+  "Tacx Roerend En Onroerend Goed B V",
+  "Mad Dogg Athletics, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Apple Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Technogym Spa",
+  "Technogym Spa",
+  "Woodway Usa, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "泰諾健股份有限公司",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "美商愛康運動與健康公司",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "美商愛康運動與健康公司",
+  "美商愛康運動與健康公司",
+  "Falco Emotors Inc",
+  "浙江工业大学义乌科学技术研究院有限公司",
+  "巨大機械工業股份有限公司",
+  "Icon Health & Fitness, Inc.",
+  "Saris Cycling Group, Inc.",
+  "Technogym S.P.A.",
+  "上海悦野健康科技有限公司",
+  "Apple Inc.",
+  "美商愛康運動與健康公司",
+  "浙江恒耀实业有限公司",
+  "Icon Health & Fitness, Inc.",
+  "Flint Rehabilitation Devices, LLC",
+  "Apple Inc.",
+  "Tacx Roerend En Onroerend Goed B V",
+  "Hud Studios Inc.",
+  "Kurt Manufacturing Company, Inc.",
+  "Under Armour, Inc.",
+  "Sram, Llc",
+  "Technogym S.P.A.",
+  "Technogym S.P.A.",
+  "Technogym S.P.A.",
+  "Technogym S.P.A.",
+  "Woodway Usa, Inc.",
+  "Paradox Holdings, Llc",
+  "乐歌人体工学科技股份有限公司",
+  "光旴科技股份有限公司",
+  "Technogym S.p.A.",
+  "Wug Robot LLP",
+  "广州市章和智能科技有限责任公司",
+  "Apple Inc",
+  "王正丹",
+  "Jet Black Products Pty Ltd",
+  "眾成工業股份有限公司",
+  "武汉清易云康医疗设备有限公司",
+  "苹果公司",
+  "张凤",
+  "深圳动趣科技有限公司",
+  "凌学锋",
+  "志合訊息股份有限公司",
+  "Apple Inc.",
+  "厦门脉合信息科技有限公司",
+  "青岛迈金智能科技股份有限公司",
+  "Apple Inc.",
+  "Sram, Llc",
+  "什拉姆有限责任公司",
+  "Wahoo Fitness L.L.C.",
+  "Apple Inc.",
+  "Apple Inc.",
+  "Zwift, Inc.",
+  "力山工業股份有限公司",
+  "万虎健身有限责任公司",
+  "Technogym Spa",
+  "Technogym Spa",
+  "力山工業股份有限公司",
+  "Shimano Inc.",
+  "深圳高性能医疗器械国家研究院有限公司",
+  "Ben E Boren",
+  "John William Carr",
+  "Isotechnologies, Inc.",
+  "Brown Lawrence G",
+  "Proform Fitness Products, Inc.",
+  "Stant Inc.",
+  "Boyd Control Systems, Inc.",
+  "Minoura Co., Ltd.",
+  "Harnden; Eric F.",
+  "Lee; Ying-Che",
+  "Wei; Mike",
+  "Bell Sports, Inc.",
+  "Jac Products, Inc.",
+  "Southco, Inc.",
+  "Jiann Bang Liou",
+  "Phillips Cal M.",
+  "Lung-Huei Lee",
+  "David Schmidt",
+  "Saris Cycling Group, Inc.",
+  "Konami Sports Life Corporation",
+  "Saris Cycling Group, Inc.",
+  "Watson Edward M",
+  "Lewis Peterson",
+  "Yun-Ting Chiu",
+  "Keiser Dennis L",
+  "Cosmed Engineering S.R.L",
+  "Brunswick Corporation",
+  "Saris Cycling Group, Inc.",
+  "Lily Lin",
+  "Houng Cheng Enterprise Co., Ltd.,",
+  "Nautilus, Inc.",
+  "Scott B. Radow",
+  "Lemond Fitness, Inc.",
+  "Schelzig Nil",
+  "Momes Gmbh",
+  "Liao Lai Shu-Chiung",
+  "Icon Health & Fitness, Inc.",
+  "Max Tsai",
+  "Saris Cycling Group, Inc.",
+  "Alexander Caccia",
+  "Giant Manufacturing Co., Ltd.",
+  "Rts Trainer Corporation",
+  "Icon Health & Fitness, Inc.",
+  "The Scott Fetzer Company",
+  "Atari Games Corporation",
+  "William G. Scholder",
+  "Icon Health & Fitness, Inc.",
+  "Tectrix Fitness Equipment, Inc.",
+  "Laguna Tectrix Inc",
+  "Unisen, Inc.",
+  "Hickman Paul L",
+  "Graber Products Inc",
+  "Proteus Sports Inc",
+  "Shea; Michael J.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness Inc",
+  "Icon Ip, Inc.",
+  "Icon Ip, Inc.",
+  "Icon Ip, Inc.",
+  "Icon Ip, Inc.",
+  "Icon Ip, Inc.",
+  "Icon Ip, Inc.",
+  "Icon Ip, Inc.",
+  "Icon Ip, Inc.",
+  "Icon Ip, Inc.",
+  "Icon Ip, Inc.",
+  "Icon Ip, Inc.",
+  "Icon Ip, Inc.",
+  "International Business Machines Corporation",
+  "Cybergym, Inc.",
+  "Icon Ip, Inc.",
+  "Tsung-Hsiung Wu",
+  "ハートレート・ゲームズ、インコーポレイテッド",
+  "Unisen, Inc.",
+  "Nike, Inc.",
+  "Mad Dogg Athletics, Inc.",
+  "Radow, Scott B.",
+  "Expresso Fitness Corporation",
+  "霍礼达",
+  "John Fisher",
+  "Turner James R",
+  "Icon Ip, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Emily L. Cooper",
+  "Nike International Ltd.",
+  "Fitbit, Inc.",
+  "David Paulus",
+  "Chief Technology Co Ltd",
+  "Icon Health & Fitness, Inc.",
+  "Bingham Jr Robert James",
+  "lai shu-qiong Liao",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Gusto Technologies, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "ICON Health& Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "John Paul Foley",
+  "Wahoo Fitness Llc",
+  "Wahoo Fitness, LLC",
+  "Apple Inc.",
+  "Polar Electro Oy",
+  "Shimano Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Muoverti Ltd",
+  "Scott B. Radow",
+  "Ben E Boren",
+  "John William Carr",
+  "Brown Lawrence G",
+  "Isotechnologies, Inc.",
+  "Proform Fitness Products, Inc.",
+  "Minoura Co., Ltd.",
+  "Stant Inc.",
+  "Boyd Control Systems, Inc.",
+  "Harnden; Eric F.",
+  "Southco, Inc.",
+  "David Schmidt",
+  "Lee; Ying-Che",
+  "Jac Products, Inc.",
+  "Wei; Mike",
+  "Bell Sports, Inc.",
+  "Jiann Bang Liou",
+  "Phillips Cal M.",
+  "Lung-Huei Lee",
+  "Saris Cycling Group, Inc.",
+  "Konami Sports Life Corporation",
+  "Saris Cycling Group, Inc.",
+  "Saris Cycling Group, Inc.",
+  "Watson Edward M",
+  "Lewis Peterson",
+  "Scott B. Radow",
+  "Yun-Ting Chiu",
+  "Keiser Dennis L",
+  "Cosmed Engineering S.R.L",
+  "Brunswick Corporation",
+  "Lily Lin",
+  "Saris Cycling Group, Inc.",
+  "Houng Cheng Enterprise Co., Ltd.,",
+  "Momes Gmbh",
+  "Nautilus, Inc.",
+  "Lemond Fitness, Inc.",
+  "Lemond Fitness, Inc.",
+  "Schelzig Nil",
+  "Liao Lai Shu-Chiung",
+  "Icon Health & Fitness, Inc.",
+  "Max Tsai",
+  "Saris Cycling Group, Inc.",
+  "Alexander Caccia",
+  "Giant Manufacturing Co., Ltd.",
+  "Brooke Dunefsky",
+  "GoSlo, LLC",
+  "Giant Manufacturing Co., Ltd.",
+  "Giant Manufacturing Co. Ltd.",
+  "Saris Equipment, Llc"
+ ],
+ "assignee_current": [
+  "Wahoo Fitness LLC"
+ ],
+ "application": "US16/011,237",
+ "priority_date": "2012-08-27",
+ "filing_date": "2018-06-18",
+ "publication_date": "2021-03-02",
+ "grant_date": "2021-03-02",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2033-08-26",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle trainer including folding legs and a vertically adjustable frame member supporting an axle and cassette where a rider mounts the rear frame, such as dropouts, of a conventional bicycle with the rear wheel removed. The trainer includes a flywheel with a magnetic brake assembly controlled through an open protocol and configured to receive wireless transmitted signals from an app running on a smart phone or other such applications. The flywheel assembly also includes a bracket coupling the magnetic brake with a frame. A strain gauge is mounted on the bracket to detect torque, which is used to calculate a rider's power while using the trainer.",
+ "family": [
+  "EP2703051A2",
+  "EP2703051A3",
+  "EP2703051B1",
+  "EP3369465A1",
+  "EP3369465B1",
+  "TW201427747A",
+  "TWI527608B",
+  "US10046222B2",
+  "US10933290B2",
+  "US11090542B2",
+  "US11559732B2",
+  "US12029955B2",
+  "US12330036B2",
+  "US20140171266A1",
+  "US20140171272A1",
+  "US20180296896A1",
+  "US20190054360A1",
+  "US20210146216A1",
+  "US20220203196A1",
+  "US20230347226A1",
+  "US9999818B2"
+ ],
+ "cites": [
+  {
+   "pn": "US3259385A",
+   "title": "Portable exercising device"
+  },
+  {
+   "pn": "US3481331A",
+   "title": "Traction system for treatment of lower limb deformities"
+  },
+  {
+   "pn": "US4452447A",
+   "title": "Ankle exerciser"
+  },
+  {
+   "pn": "US4789153A",
+   "title": "Exercise system"
+  },
+  {
+   "pn": "US5067710A",
+   "title": "Computerized exercise machine"
+  },
+  {
+   "pn": "US5110003A",
+   "title": "Torque-override cap"
+  },
+  {
+   "pn": "US5267925A",
+   "title": "Exercise dynamometer"
+  },
+  {
+   "pn": "US5468201A",
+   "title": "Loading apparatus for exercise device"
+  },
+  {
+   "pn": "US5480366A",
+   "title": "Stationary bicycle trainer"
+  },
+  {
+   "pn": "US5711404A",
+   "title": "Magnetic adjustable loading device with eddy current"
+  },
+  {
+   "pn": "US5848953A",
+   "title": "Wheel-type resistance device for a bicycle exerciser"
+  },
+  {
+   "pn": "US6042517A",
+   "title": "Bicycle trainer magnetic resistance device"
+  },
+  {
+   "pn": "US6070774A",
+   "title": "Vehicle article carrier"
+  },
+  {
+   "pn": "US6238155B1",
+   "title": "Torque screw fastener"
+  },
+  {
+   "pn": "US6273845B1",
+   "title": "Load applying device for exercisers"
+  },
+  {
+   "pn": "US20030027692A1",
+   "title": "Exercise stand and centrifugal resistance unit for a bicycle"
+  },
+  {
+   "pn": "US6695752B2",
+   "title": "Wheel-type resistance device for a bicycle exerciser"
+  },
+  {
+   "pn": "US20040077465A1",
+   "title": "Differential motion machine"
+  },
+  {
+   "pn": "US6964633B2",
+   "title": "Exercise device with an adjustable magnetic resistance arrangement"
+  },
+  {
+   "pn": "US20060009329A1",
+   "title": "Training equipment"
+  },
+  {
+   "pn": "US7011607B2",
+   "title": "Variable magnetic resistance unit for an exercise device"
+  },
+  {
+   "pn": "US20060234840A1",
+   "title": "Closed loop control of resistance in a resistance-type exercise system"
+  },
+  {
+   "pn": "US20060234839A1",
+   "title": "Cyclist training system"
+  },
+  {
+   "pn": "US20070203000A1",
+   "title": "Flywheel magnetic control resistance apparatus for indoor exercise facilities"
+  },
+  {
+   "pn": "US20080096725A1",
+   "title": "Performance monitoring & display system for exercise bike"
+  },
+  {
+   "pn": "US20080200308A1",
+   "title": "Portable kit, device and method for the execution of cardiopulmonary tests under strain, with the use of a normal bicycle"
+  },
+  {
+   "pn": "US20080242511A1",
+   "title": "User interface methods and apparatus for controlling exercise apparatus"
+  },
+  {
+   "pn": "US7727124B1",
+   "title": "Foldable and camming pivot mount for a resistance unit in a bicycle trainer"
+  },
+  {
+   "pn": "US7732961B2",
+   "title": "Combined generator with built-in eddy-current magnetic resistance"
+  },
+  {
+   "pn": "US20100179030A1",
+   "title": "Flywheel mounting assembly for an exercise bicycle"
+  },
+  {
+   "pn": "US20100234185A1",
+   "title": "Exercise bike"
+  },
+  {
+   "pn": "US7976434B2",
+   "title": "Exercise device"
+  },
+  {
+   "pn": "US20110287902A1",
+   "title": "Bike trainer"
+  },
+  {
+   "pn": "US20120004074A1",
+   "title": "Method And Apparatus For Controlling The Load Parameters Of Training Device"
+  },
+  {
+   "pn": "US20120166105A1",
+   "title": "Apparatus For Measuring And Determining The Force, The Torque And The Power On A Crank, In Particular The Pedal Crank Of A Bicycle"
+  },
+  {
+   "pn": "US20130053223A1",
+   "title": "Training apparatus for a bicycle"
+  },
+  {
+   "pn": "US20130059698A1",
+   "title": "System and Method for Simulating Environmental Conditions on an Exercise Bicycle"
+  },
+  {
+   "pn": "US20130237386A1",
+   "title": "Pedal exerciser"
+  },
+  {
+   "pn": "US9050494B2",
+   "title": "Controlled pressure resistance unit engagement system"
+  },
+  {
+   "pn": "US10166434B2",
+   "title": "Exercise bike"
+  },
+  {
+   "pn": "US10737164B2",
+   "title": "Bicycle trainer fastening device"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US11058912B1",
+   "title": "Adaptive device utilizing neuroplasticity for the rehabilitation of stroke victims"
+  },
+  {
+   "pn": "EP4234047A1",
+   "title": "Bicycle trainer with height adjusting member"
+  },
+  {
+   "pn": "USD1004716S1",
+   "title": "Direct drive bicycle trainer"
+  },
+  {
+   "pn": "US12814380B2",
+   "title": "System and method to resist motion of human powered vehicles"
+  }
+ ],
+ "events": [
+  {
+   "date": "",
+   "type": "litigation",
+   "title": "US case filed in Delaware District Court"
+  },
+  {
+   "date": "",
+   "type": "litigation",
+   "title": "US case filed in Delaware District Court"
+  },
+  {
+   "date": "",
+   "type": "litigation",
+   "title": "US case filed in International Trade Commission"
+  },
+  {
+   "date": "",
+   "type": "litigation",
+   "title": "US case filed in International Trade Commission"
+  },
+  {
+   "date": "2018-06-18",
+   "type": "reassignment",
+   "title": "Assigned to WAHOO FITNESS LLC"
+  },
+  {
+   "date": "2018-06-18",
+   "type": "priority",
+   "title": "Priority to US16/011,237"
+  },
+  {
+   "date": "2018-06-18",
+   "type": "filed",
+   "title": "Application filed by Wahoo Fitness LLC"
+  },
+  {
+   "date": "2018-06-18",
+   "type": "reassignment",
+   "title": "Assigned to WAHOO FITNESS LLC"
+  },
+  {
+   "date": "2018-09-24",
+   "type": "reassignment",
+   "title": "Assigned to WAHOO FITNESS LLC"
+  },
+  {
+   "date": "2018-10-18",
+   "type": "publication",
+   "title": "Publication of US20180296896A1"
+  },
+  {
+   "date": "2021-01-29",
+   "type": "priority",
+   "title": "Priority to US17/162,685"
+  },
+  {
+   "date": "2021-03-02",
+   "type": "publication",
+   "title": "Publication of US10933290B2"
+  },
+  {
+   "date": "2021-03-02",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2021-08-17",
+   "type": "reassignment",
+   "title": "Assigned to ROYAL BANK OF CANADA"
+  },
+  {
+   "date": "2023-01-10",
+   "type": "priority",
+   "title": "Priority to US18/095,092"
+  },
+  {
+   "date": "2023-05-25",
+   "type": "reassignment",
+   "title": "Assigned to SPEEDPLAY, LLC, WAHOO FITNESS INTERMEDIATE HOLDINGS I L.L.C., WAHOO FITNESS INTERMEDIATE HOLDINGS II L.L.C., WAHOO FITNESS ACQUISITION L.L.C., WAHOO FITNESS L.L.C., WAHOO FITNESS HOLDINGS LLC"
+  },
+  {
+   "date": "2026-06-09",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A."
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2033-08-26",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}

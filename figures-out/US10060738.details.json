@@ -1,0 +1,285 @@
+{
+ "number": "US10060738",
+ "title": "Adhesively coupled power-meter for measurement of force, torque, and power and associated methods",
+ "inventors": [
+  "Kipling Fyfe",
+  "Keith Wakeham"
+ ],
+ "assignee_original": [
+  "4iiii Innovations Inc",
+  "TWDT Precision Co., Ltd.",
+  "1323079 Alberta Ltd.",
+  "PalTorc, Inc.",
+  "Giant Manufacturing Co., Ltd.",
+  "4Iiii Innovations Inc.",
+  "Shimano Inc.",
+  "4Iiii Innovations Inc.",
+  "Foundation Fitness, LLC",
+  "4Iiii Innovations Inc.",
+  "Keith Emery Johnson",
+  "4Iiii Innovations Inc.",
+  "Sram, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Sram, Llc",
+  "Lsp Innovative Automotive Systems Gmbh",
+  "Polar Electro Oy",
+  "Wen-Sung Lee",
+  "雅迪科技集团有限公司",
+  "PalTorc, Inc.",
+  "Foundation Fitness, LLC",
+  "에이치엘만도 주식회사",
+  "Campagnolo S.R.L.",
+  "Catherine Angela Hoeffner",
+  "光旴科技股份有限公司",
+  "株式会社小野測器",
+  "Johnson Outdoors Inc.",
+  "Sram, Llc",
+  "Johnson Outdoors Inc.",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "Body Rocket Ltd",
+  "Robert Bosch Gesellschaft mit beschränkter Haftung",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Johnson Outdoors Inc.",
+  "兰州交通大学",
+  "Shimano Inc.",
+  "Werner Wolfrum",
+  "Kabushiki Kaisha Tec",
+  "Shimano Inc.",
+  "Quarq Technology, Inc.",
+  "Microstrain, Inc.",
+  "Taiwan Name Plate Co., Ltd",
+  "Johnson Li",
+  "丁杰雄",
+  "Samsung Electro-Mechanics Co., Ltd.",
+  "Foundation Fitness, LLC",
+  "Schaeffler Technologies AG & Co. KG",
+  "David John Longman",
+  "Paofit Holdings Pte. Ltd.",
+  "Shimano Inc.",
+  "Orthosensor Inc",
+  "4Iiii Innovations Inc.",
+  "Shimano Inc.",
+  "Wolter, Dietmar, Prof.Dr.",
+  "Club Kong Co Ltd",
+  "パイオニア株式会社",
+  "パイオニア株式会社",
+  "パイオニア株式会社",
+  "パイオニア株式会社",
+  "パイオニア株式会社",
+  "パイオニア株式会社",
+  "株式会社シマノ",
+  "Foundation Fitness, LLC",
+  "パイオニア株式会社",
+  "Su Tai Inc",
+  "Werner Wolfrum",
+  "Kabushiki Kaisha Tec",
+  "Shimano Inc.",
+  "Microstrain, Inc.",
+  "Quarq Technology, Inc.",
+  "Schaeffler Technologies AG & Co. KG",
+  "Taiwan Name Plate Co., Ltd",
+  "Johnson Li",
+  "David John Longman",
+  "Orthosensor Inc",
+  "Samsung Electro-Mechanics Co., Ltd.",
+  "Foundation Fitness, LLC",
+  "Foundation Fitness, LLC",
+  "丁杰雄",
+  "Paofit Holdings Pte. Ltd.",
+  "Shimano Inc.",
+  "4Iiii Innovations Inc.",
+  "Shimano Inc.",
+  "1323079 Alberta Ltd.",
+  "1323079 Alberta Ltd.",
+  "1323079 Alberta Ltd.",
+  "PalTorc, Inc.",
+  "Giant Manufacturing Co., Ltd.",
+  "TWDT Precision Co., Ltd.",
+  "4Iiii Innovations Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "4Iiii Innovations Inc."
+ ],
+ "assignee_current": [
+  "4iiii Innovations Inc"
+ ],
+ "application": "US15/506,746",
+ "priority_date": "2014-08-26",
+ "filing_date": "2015-08-26",
+ "publication_date": "2018-08-28",
+ "grant_date": "2018-08-28",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2035-08-26",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "An adhesively coupled power-meter measures one or more of force, torque, power, and velocity of a mechanical arm. The power meter includes a plate with a first surface prepared for adhesively coupling to the mechanical arm. At least one strain gauge is physically coupled with a second surface, opposite the first, of the plate and with an orientation corresponding to an orientation of the adhesively coupled power meter such that mechanical forces are transferred from mechanical arm to the at least one strain gauge when the plate is adhesively coupled to the mechanical arm. The power meter also includes electronics for receiving a signal from the at least one strain gauge and for determining one or more of force, torque, power and velocity from the signal, and a wireless transmitter for transmitting one or more of force, torque, power and velocity to a receiving device.",
+ "family": [
+  "AU2015308156A1",
+  "AU2015308156B2",
+  "CA2958403A1",
+  "CA2958403C",
+  "EP3186590A2",
+  "EP3186590A4",
+  "EP3186590B1",
+  "ES2746100T3",
+  "JP2017533442A",
+  "JP2019113560A",
+  "JP6483833B2",
+  "JP6585865B2",
+  "US10060738B2",
+  "US10458788B2",
+  "US20170248420A1",
+  "US20180364038A1",
+  "WO2016030768A2",
+  "WO2016030768A3"
+ ],
+ "cites": [
+  {
+   "pn": "DE4227586A1",
+   "title": "Ergometer, e.g. for training sports cyclists, - measures deformations of pedals, handlebars and seat stem independently in orthogonal directions"
+  },
+  {
+   "pn": "US5909781A",
+   "title": "Power-assisting device for a bicycle and a bicycle equipped with the same"
+  },
+  {
+   "pn": "US20050285461A1",
+   "title": "Bicycle electrical generator hub"
+  },
+  {
+   "pn": "WO2008058164A2",
+   "title": "Crankset based bicycle power measurement"
+  },
+  {
+   "pn": "US7461560B2",
+   "title": "Strain gauge with moisture barrier and self-testing circuit"
+  },
+  {
+   "pn": "US20090140867A1",
+   "title": "Pressure vessel apparatus with sensing identification function"
+  },
+  {
+   "pn": "US20110109206A1",
+   "title": "Bicycle power generator"
+  },
+  {
+   "pn": "CN202106991U",
+   "title": "Steel rail temperature stress monitoring device"
+  },
+  {
+   "pn": "US20120152020A1",
+   "title": "Inertial sensor"
+  },
+  {
+   "pn": "US20120214646A1",
+   "title": "Apparatus, system and method for power measurement"
+  },
+  {
+   "pn": "US8316709B2",
+   "title": "Method and device for measuring force, torque and output on an ergometer or bicycle"
+  },
+  {
+   "pn": "US20120330572A1",
+   "title": "Cyclic Cranked System Method and Related Devices"
+  },
+  {
+   "pn": "US20140221160A1",
+   "title": "Sensor Device and System for Fitness Equipment"
+  },
+  {
+   "pn": "US8825279B2",
+   "title": "Bicycle power sensing apparatus"
+  },
+  {
+   "pn": "US8979758B2",
+   "title": "Sensing module for orthopedic load sensing insert device"
+  },
+  {
+   "pn": "WO2016030768A2",
+   "title": "Adhesively coupled power-meter for measurement of force, torque, and power and associated methods"
+  },
+  {
+   "pn": "US20160072042A1",
+   "title": "Piezoelectric sensor for bicycle component"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US10286978B1",
+   "title": "Bicycle crank arm with strain gauge"
+  },
+  {
+   "pn": "US20190301969A1",
+   "title": "Method and apparatus for monitoring fluid dynamic drag"
+  },
+  {
+   "pn": "US10479445B2",
+   "title": "Smart crank control for E-bike"
+  },
+  {
+   "pn": "US11135474B2",
+   "title": "Crank apparatus, bicycle and stationary exercise bicycle"
+  },
+  {
+   "pn": "WO2024105452A1",
+   "title": "A method for switching between accelerometer and gyroscope to sense cadence on a bicycle"
+  },
+  {
+   "pn": "US20240174315A1",
+   "title": "Electrical device and rotational device for human-powered vehicle"
+  },
+  {
+   "pn": "US20260043695A1",
+   "title": "Strain-gauge auto-zero without using rotational angle"
+  }
+ ],
+ "events": [
+  {
+   "date": "2015-08-26",
+   "type": "filed",
+   "title": "Application filed by 4iiii Innovations Inc"
+  },
+  {
+   "date": "2015-08-26",
+   "type": "priority",
+   "title": "Priority to US15/506,746"
+  },
+  {
+   "date": "2017-08-26",
+   "type": "reassignment",
+   "title": "Assigned to 4IIII INNOVATIONS INC."
+  },
+  {
+   "date": "2017-08-31",
+   "type": "publication",
+   "title": "Publication of US20170248420A1"
+  },
+  {
+   "date": "2018-08-28",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2018-08-28",
+   "type": "publication",
+   "title": "Publication of US10060738B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2035-08-26",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}

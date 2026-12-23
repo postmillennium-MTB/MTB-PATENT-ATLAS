@@ -1,0 +1,208 @@
+{
+ "number": "US11673621",
+ "title": "Systems and methods of bicycle suspension",
+ "inventors": [
+  "Jeff LaForge",
+  "James Gray Morrison"
+ ],
+ "assignee_original": [
+  "Cane Creek Cycling Components Inc",
+  "Stabilus Gmbh",
+  "Stabilus Gmbh",
+  "Glory Wheel Enterprise Co., Ltd.",
+  "金盛元興業股份有限公司",
+  "Marzell Maier",
+  "Rose Bikes Gmbh",
+  "Rose Bikes Gmbh",
+  "Selle Royal Group S P A",
+  "億軒企業有限公司",
+  "Hickman Ind Inc",
+  "Holman, Michael, J.",
+  "Damon Carl Boswell",
+  "Mcfarland; Ryan J.",
+  "Hals-Lauritzen A/S",
+  "Liao; Chi-Chao",
+  "Team Vision",
+  "Chen; Hui-Hsiung",
+  "Cato Hals",
+  "Gilles Reguillon",
+  "Teruo Furukawa",
+  "Cirrus Cycles, Inc.",
+  "Koerner Ludger",
+  "Allsop, Inc.",
+  "Softride, Inc.",
+  "Holman Michael J",
+  "Yukio Isoda",
+  "Kevin L. Maret",
+  "Richard Hurst",
+  "김동한",
+  "Redshift Sports Llc",
+  "安大科技股份有限公司",
+  "Hickman Ind Inc",
+  "Damon Carl Boswell",
+  "Holman, Michael, J.",
+  "Mcfarland; Ryan J.",
+  "Hals-Lauritzen A/S",
+  "Team Vision",
+  "Liao; Chi-Chao",
+  "Chen; Hui-Hsiung",
+  "Cato Hals",
+  "Gilles Reguillon",
+  "Hurrycat S.A.",
+  "Teruo Furukawa",
+  "Cirrus Cycles, Inc.",
+  "Koerner Ludger",
+  "Stabilus Gmbh",
+  "Stabilus Gmbh"
+ ],
+ "assignee_current": [
+  "Cane Creek Cycling Components Inc"
+ ],
+ "application": "US16/831,072",
+ "priority_date": "2020-03-26",
+ "filing_date": "2020-03-26",
+ "publication_date": "2023-06-13",
+ "grant_date": "2023-06-13",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2041-10-23",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A parallelogram suspension in a bicycle, the parallelogram suspension comprising a first swing arm rotatably coupled to a seat post at a first end of the first swing arm; a second swing arm rotatably coupled to the seat post at a first end of the second swing arm; a linkage rotatably coupled between a second end of the first swing arm and a second end of the second swing arm; a deformable support disposed in a volume defined between the first swing arm, the second swing arm, and the linkage; and a release configured to selectively open the volume to release the deformable support.",
+ "family": [
+  "CN115485188A",
+  "EP4126643A1",
+  "EP4126643B1",
+  "US11673621B2",
+  "US20210300492A1",
+  "WO2021194627A1"
+ ],
+ "cites": [
+  {
+   "pn": "FR924001A",
+   "title": "Elastic suspension for bicycle saddles and other applications"
+  },
+  {
+   "pn": "US2949153A",
+   "title": "Seat structure"
+  },
+  {
+   "pn": "WO1994018055A1",
+   "title": "Bicycle saddle positioning and clearance system"
+  },
+  {
+   "pn": "NZ242931A",
+   "title": "Bicycle suspension device; two mounting blocks connected by two parallel linkages enclosing an elastomer"
+  },
+  {
+   "pn": "US5489139A",
+   "title": "Parallel link seatpost suspension"
+  },
+  {
+   "pn": "WO1996038335A1",
+   "title": "Spring-action seat suspension assembly for a two-wheeler"
+  },
+  {
+   "pn": "US5702093A",
+   "title": "Shock absorbing device for a bicycle seat"
+  },
+  {
+   "pn": "US5833255A",
+   "title": "Bicycle seat suspension"
+  },
+  {
+   "pn": "US5915675A",
+   "title": "Seat suspension device"
+  },
+  {
+   "pn": "WO1999062756A2",
+   "title": "Seat suspension assembly for a two-wheeler"
+  },
+  {
+   "pn": "FR2790438A1",
+   "title": "ADJUSTING DEVICE FOR A BICYCLE SADDLE"
+  },
+  {
+   "pn": "JP2007118914A",
+   "title": "Bicycle saddle elevating/lowering device"
+  },
+  {
+   "pn": "US20130056952A1",
+   "title": "Suspension Systems and Methods for Bicycles"
+  },
+  {
+   "pn": "WO2014016633A1",
+   "title": "Parallelogram-type bicycle saddle mounting suspension"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20250115321A1",
+   "title": "Device and method for changing the center of gravity of a bicycle according to the situation"
+  },
+  {
+   "pn": "US12829159B2",
+   "title": "Device and method for changing the center of gravity of a bicycle according to the situation"
+  }
+ ],
+ "events": [
+  {
+   "date": "2020-03-26",
+   "type": "filed",
+   "title": "Application filed by Cane Creek Cycling Components Inc"
+  },
+  {
+   "date": "2020-03-26",
+   "type": "priority",
+   "title": "Priority to US16/831,072"
+  },
+  {
+   "date": "2020-10-19",
+   "type": "reassignment",
+   "title": "Assigned to CANE CREEK CYCLING COMPONENTS, INC."
+  },
+  {
+   "date": "2021-01-28",
+   "type": "priority",
+   "title": "Priority to CN202180029403.7A"
+  },
+  {
+   "date": "2021-01-28",
+   "type": "priority",
+   "title": "Priority to EP21707105.9A"
+  },
+  {
+   "date": "2021-01-28",
+   "type": "priority",
+   "title": "Priority to PCT/US2021/015464"
+  },
+  {
+   "date": "2021-09-30",
+   "type": "publication",
+   "title": "Publication of US20210300492A1"
+  },
+  {
+   "date": "2023-06-13",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2023-06-13",
+   "type": "publication",
+   "title": "Publication of US11673621B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2041-10-23",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

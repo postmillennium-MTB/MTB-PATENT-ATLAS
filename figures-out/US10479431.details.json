@@ -1,0 +1,181 @@
+{
+ "number": "US10479431",
+ "title": "Adjustable height seat post",
+ "inventors": [
+  "Carl Winefordner",
+  "Frank Hermansen"
+ ],
+ "assignee_original": [
+  "Crank Brothers Inc",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Wolf Tooth Components, LLC",
+  "D3 Innovation Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Wolf Tooth Components, LLC",
+  "Shimano Inc.",
+  "Yep Components Sagl",
+  "Robert Bosch Gmbh",
+  "Univ Valladolid",
+  "杭州宣阳科技有限公司",
+  "久鼎金屬實業股份有限公司",
+  "台灣穗高工業股份有限公司",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "久鼎金屬實業股份有限公司",
+  "Sram, Llc",
+  "Wolf Tooth Components, LLC",
+  "Wolf Tooth Components, LLC",
+  "Jung Yu Hsu",
+  "Jung Yu Hsu",
+  "Fox Factory, Inc.",
+  "Frank Kuo",
+  "Fox Factory, Inc.",
+  "臧式先",
+  "元渝实业有限公司",
+  "张祺田",
+  "株式会社東海理化電機製作所",
+  "이명아",
+  "翰滨企业股份有限公司",
+  "邓明君",
+  "久鼎金属实业股份有限公司",
+  "郑汉水",
+  "Jung Yu Hsu",
+  "Jung Yu Hsu",
+  "Jung Yu Hsu",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Frank Kuo",
+  "Fox Factory, Inc.",
+  "D3 Innovation Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Wolf Tooth Components, LLC"
+ ],
+ "assignee_current": [
+  "Selle Royal Usa Inc"
+ ],
+ "application": "US15/543,429",
+ "priority_date": "2015-01-13",
+ "filing_date": "2016-01-13",
+ "publication_date": "2019-11-19",
+ "grant_date": "2019-11-19",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2036-06-16",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "An adjustable height seat post including supporting means connectable to a bicycle frame, a quill associated with said supporting means and having a head suitable to clamp rails of a bicycle saddle, hydraulic adjusting means, associated with said supporting means, for lifting or lowering said quill in a desired position selected by the user, said hydraulic adjusting means including a cylindrical chamber inside which a piston assembly is foreseen, and valve means, suitable to selectively open or close an hydraulic path through said piston assembly for selectively lock or unlock the position of said piston assembly relative to said cylindrical chamber, and the valve means comprise at least a valve body, associated with said piston assembly, which is selectively rotatable from an open position, in which the hydraulic path is open, to a closed position in which the hydraulic path is closed.",
+ "family": [
+  "CN107428386A",
+  "CN107428386B",
+  "EP3245121A1",
+  "EP3245121B1",
+  "TW201636257A",
+  "TWI664109B",
+  "US10479431B2",
+  "US20180001953A1",
+  "WO2016113673A1"
+ ],
+ "cites": [
+  {
+   "pn": "US20120104727A1",
+   "title": "Bicycle seat adjustable device"
+  },
+  {
+   "pn": "US8308124B2",
+   "title": "Control device for adjustable bicycle seat"
+  },
+  {
+   "pn": "EP2657113A2",
+   "title": "Seat post"
+  },
+  {
+   "pn": "US20140208933A1",
+   "title": "Bicycle Seat Post Structure"
+  },
+  {
+   "pn": "US9963181B2",
+   "title": "Infinite adjust seat post with pressure relief valve"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20230264771A1",
+   "title": "Seat post assembly with an adjustable stroke"
+  },
+  {
+   "pn": "US11745817B2",
+   "title": "Offset bushings and alignment features of a dropper seatpost assembly"
+  },
+  {
+   "pn": "US12269548B2",
+   "title": "Travel adjust system for dropper seatposts"
+  },
+  {
+   "pn": "US20260029058A1",
+   "title": "Spool valve"
+  },
+  {
+   "pn": "USD1138949S1",
+   "title": "Bicycle dropper post assembly"
+  },
+  {
+   "pn": "US12735133B2",
+   "title": "Travel adjust features for a dropper seatpost assembly"
+  }
+ ],
+ "events": [
+  {
+   "date": "2016-01-13",
+   "type": "filed",
+   "title": "Application filed by Crank Brothers Inc"
+  },
+  {
+   "date": "2018-01-04",
+   "type": "publication",
+   "title": "Publication of US20180001953A1"
+  },
+  {
+   "date": "2018-03-28",
+   "type": "reassignment",
+   "title": "Assigned to CRANK BROTHERS, INC."
+  },
+  {
+   "date": "2019-11-19",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2019-11-19",
+   "type": "publication",
+   "title": "Publication of US10479431B2"
+  },
+  {
+   "date": "2026-07-02",
+   "type": "reassignment",
+   "title": "Assigned to SELLE ROYAL USA, INC."
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2036-06-16",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

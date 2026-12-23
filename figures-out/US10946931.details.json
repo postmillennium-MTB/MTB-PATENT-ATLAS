@@ -1,0 +1,960 @@
+{
+ "number": "US10946931",
+ "title": "Bicycle rear sprocket assembly and bicycle drive train",
+ "inventors": [
+  "Hiroshi Fujita"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Advancing Technologies B.V.",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "日馳企業股份有限公司",
+  "Fred P Noffsinger",
+  "Us Navy",
+  "Daimler-Benz Aktiengesellschaft",
+  "Ingersoll-Rand Company",
+  "The Boeing Company",
+  "Reizu Eng:Kk",
+  "Agco Corporation",
+  "Liang; Tzong T.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Samsung Heavy Industry Co., Ltd.",
+  "Matsui Universal Joint Manufacturing Company",
+  "National Science Council Of Republic Of China",
+  "Toshiba Kikai Kabushiki Kaisha",
+  "Fichtel & Sachs Ag",
+  "Matsui Universal Joint Manufacturing Company",
+  "Shimano Inc",
+  "Mercedes-Benz Ag",
+  "King; Christopher D.",
+  "Herrera; Juan C.",
+  "Shimano Inc.",
+  "Juan C. Herrera",
+  "Kevin M. Hinman",
+  "Shimano Inc.",
+  "Shimano Inc",
+  "Takanori Kanehisa",
+  "Shimano Inc.",
+  "Raphael Schlanger",
+  "Shimano Inc.",
+  "Maciej Glowacki",
+  "United Technologies Corporation",
+  "Maclean-Fogg Company",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Institute Of High Performance Computing",
+  "Campagnolo, S.R.L.",
+  "株式会社岛野",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "American Mentality, Inc.",
+  "Ntn Corp",
+  "Hayes Bicycle Group, Inc.",
+  "Dana Automotive Systems Group, Llc",
+  "Joy Ind Co Ltd",
+  "American Axle & Manufacturing, Inc.",
+  "Hitachi Construction Machinery Co., Ltd.",
+  "Tohru Nakagawa",
+  "Raphael Schlanger",
+  "Mpt Plastica S.R.L.",
+  "Pi-Yun Chiang",
+  "Baker Hughes Incorporated",
+  "Mitsubishi Heavy Industries Ltd",
+  "Shimano Inc.",
+  "Lassanske Todd W",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Jtekt Corporation",
+  "Specialized Bicycle Components, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Mitsubishi Electric Corporation",
+  "Fairfield Manufacturing Company, Inc.",
+  "Van Robertus Cornelius Wilhelmus Hoek",
+  "Jochen Klieber",
+  "Sms Siemag Ag",
+  "Specialized Bicycle Components, Inc.",
+  "Sram Deutschland Gmbh",
+  "Snecma",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Vp Components Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "天心工业股份有限公司",
+  "Praxis Works LLC",
+  "Sram Deutschland Gmbh",
+  "Jtekt Corporation",
+  "Shimano Inc.",
+  "Bendix Commercial Vehicle Systems Llc",
+  "Thyssenkrupp Presta Ag",
+  "The Hive Global, Inc.",
+  "Shimano Inc.",
+  "Shimano (Singapore) Pte. Ltd.",
+  "Zhejiang CFMOTO Power Co., Ltd.",
+  "Zhejiang CFMOTO Power Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "三和シヤッター工業株式会社",
+  "Snap-On Tools Company",
+  "DT Swiss AG",
+  "Jiri Krampera",
+  "Xerox Corporation",
+  "南京工业大学",
+  "Borgwarner Inc.",
+  "Shimano Inc",
+  "Campagnolo Srl",
+  "Shimano Inc",
+  "CAMPAGNOLO S.r.l.",
+  "Aisin Seiki Co Ltd",
+  "株式会社ジャパンディスプレイウェスト",
+  "Shimano Inc.",
+  "Dt Swiss Ag",
+  "Tien Hsin Industries Co., Ltd.",
+  "台湾微转股份有限公司",
+  "株式会社リコー",
+  "Dti Advanced Tech B V",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Fred P Noffsinger",
+  "Us Navy",
+  "Daimler-Benz Aktiengesellschaft",
+  "Ingersoll-Rand Company",
+  "The Boeing Company",
+  "Maeda Industries, Ltd.",
+  "Agco Corporation",
+  "Reizu Eng:Kk",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Matsui Universal Joint Manufacturing Company",
+  "Samsung Heavy Industry Co., Ltd.",
+  "Matsui Universal Joint Manufacturing Company",
+  "Fichtel & Sachs Ag",
+  "Liang; Tzong T.",
+  "Toshiba Kikai Kabushiki Kaisha",
+  "Mercedes-Benz Ag",
+  "King; Christopher D.",
+  "National Science Council Of Republic Of China",
+  "Shimano, Inc.",
+  "Shimano Inc",
+  "Herrera; Juan C.",
+  "Juan C. Herrera",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc",
+  "Lim Puat Thiam",
+  "Shimano Inc.",
+  "Raphael Schlanger",
+  "Kevin M. Hinman",
+  "United Technologies Corporation",
+  "Shimano Inc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc",
+  "Takanori Kanehisa",
+  "Shimano Inc.",
+  "Shimano Inc",
+  "Maclean-Fogg Company",
+  "Maclean-Fogg Company",
+  "Maciej Glowacki",
+  "Institute Of High Performance Computing",
+  "Shimano Inc.",
+  "Shimano Inc",
+  "Shimano Inc.",
+  "Shimano Inc",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc",
+  "Hayes Bicycle Group, Inc.",
+  "Campagnolo, S.R.L.",
+  "Shimano, Inc.",
+  "株式会社岛野",
+  "Shimano Inc",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "American Mentality, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Ntn Corp",
+  "Tohru Nakagawa",
+  "Mpt Plastica S.R.L.",
+  "エムピーティー プラスティカ エス アール エル",
+  "Dana Automotive Systems Group, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "American Axle & Manufacturing, Inc.",
+  "Hitachi Construction Machinery Co., Ltd.",
+  "Mitsubishi Heavy Industries Ltd",
+  "Raphael Schlanger",
+  "Joy Ind Co Ltd",
+  "Pi-Yun Chiang",
+  "Baker Hughes Incorporated",
+  "Shimano Inc.",
+  "Lassanske Todd W",
+  "Shimano Inc.",
+  "Robertus Cornelius Wilhelmus Van Hoek",
+  "Van Robertus Cornelius Wilhelmus Hoek",
+  "Jtekt Corporation",
+  "Jochen Klieber",
+  "Shimano Inc.",
+  "Mitsubishi Electric Corporation",
+  "Sms Siemag Ag",
+  "Sram Deutschland Gmbh",
+  "Sram, Llc",
+  "Snecma",
+  "Fairfield Manufacturing Company, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano (Singapore) Pte. Ltd.",
+  "Jtekt Corporation",
+  "Shimano Kk",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Thyssenkrupp Presta Ag",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Vp Components Co., Ltd.",
+  "Shimano Inc.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Shimano Inc.",
+  "カンパニョーロ・ソシエタ・ア・レスポンサビリタ・リミタータＣａｍｐａｇｎｏｌｏ Ｓｏｃｉｅｔａ Ａ Ｒｅｓｐｏｎｓａｂｉｌｉｔａ Ｌｉｍｉｔａｔａ",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Praxis Works LLC",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Bendix Commercial Vehicle Systems Llc",
+  "The Hive Global, Inc.",
+  "Shimano Inc.",
+  "天心工业股份有限公司",
+  "Shimano Inc.",
+  "Zhejiang CFMOTO Power Co., Ltd.",
+  "Zhejiang CFMOTO Power Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Advancing Technologies B.V.",
+  "Advancing Technologies B.V.",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram, Llc",
+  "Sram, Llc"
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US15/851,781",
+ "priority_date": "2017-09-22",
+ "filing_date": "2017-12-22",
+ "publication_date": "2021-03-16",
+ "grant_date": "2021-03-16",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2038-11-20",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A bicycle rear sprocket assembly is configured to be mounted to a sprocket support body of a bicycle rear hub assembly. The bicycle rear sprocket assembly comprises a plurality of bicycle sprockets. The plurality of bicycle sprockets comprises a first sprocket and a second sprocket. The first sprocket includes a first opening having a first minimum diameter that is smaller than a minimum outer diameter of the sprocket support body of the bicycle rear hub assembly. The second sprocket includes a second opening and at least ten internal spline teeth. The second opening has a second minimum diameter that is equal to or larger than the minimum outer diameter of the sprocket support body of the bicycle rear hub assembly. The at least ten internal spline teeth are configured to engage with the sprocket support body of the bicycle rear hub assembly.",
+ "family": [
+  "US10946931B2",
+  "US11845513B2",
+  "US12286195B2",
+  "US20190092425A1",
+  "US20210094654A1",
+  "US20240067301A1"
+ ],
+ "cites": [
+  {
+   "pn": "US2382740A",
+   "title": "Sprocket wheel"
+  },
+  {
+   "pn": "US3732626A",
+   "title": "Spline wear measurement gage"
+  },
+  {
+   "pn": "US4175404A",
+   "title": "Spline shaft connection"
+  },
+  {
+   "pn": "US4261452A",
+   "title": "Overrunning clutch"
+  },
+  {
+   "pn": "JPS57153092U",
+   "title": ""
+  },
+  {
+   "pn": "US4473317A",
+   "title": "Anti-backlash mechanism for a spline connection"
+  },
+  {
+   "pn": "JPS63195991U",
+   "title": ""
+  },
+  {
+   "pn": "JPH0187993U",
+   "title": ""
+  },
+  {
+   "pn": "JPH0732803A",
+   "title": "Bicycle wheel"
+  },
+  {
+   "pn": "US5448944A",
+   "title": "Bearing assembly with splined inner race and hay balers including same"
+  },
+  {
+   "pn": "US5480357A",
+   "title": "Freewheel assembly for bicycle"
+  },
+  {
+   "pn": "US5503494A",
+   "title": "Spline-coupling structure"
+  },
+  {
+   "pn": "US5664655A",
+   "title": "Spline"
+  },
+  {
+   "pn": "US5697850A",
+   "title": "Driving shaft having splined male and female portions"
+  },
+  {
+   "pn": "US5704859A",
+   "title": "Type of the compact freewheel body for bicycles"
+  },
+  {
+   "pn": "US5716159A",
+   "title": "Spline and spline for rotary elements of multi spindle extruder"
+  },
+  {
+   "pn": "US5738603A",
+   "title": "Derailleur"
+  },
+  {
+   "pn": "US5771737A",
+   "title": "Method for producing a propeller shaft"
+  },
+  {
+   "pn": "JPH10181668A",
+   "title": "Bicycle sprocket cluster, bicycle multi-stage sprocket device, bicycle hub and sprocket device, bicycle chain and sprocket cluster"
+  },
+  {
+   "pn": "US5851152A",
+   "title": "Drive shaft with reinforced plastic tube and a joint-connecting body connected nonrotatably endwise"
+  },
+  {
+   "pn": "US5964332A",
+   "title": "Rear hub drive engagement mechanism"
+  },
+  {
+   "pn": "US6116700A",
+   "title": "Lockable automotive wheel with splined adapter"
+  },
+  {
+   "pn": "EP1043221A2",
+   "title": "Freewheel for a bicycle"
+  },
+  {
+   "pn": "US6322158B1",
+   "title": "Lockable automobile wheel assembly"
+  },
+  {
+   "pn": "US20010045140A1",
+   "title": "Transmission input shaft"
+  },
+  {
+   "pn": "US6340338B1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "JP2002104262A",
+   "title": "Bicycle hub assembly"
+  },
+  {
+   "pn": "US20020072446A1",
+   "title": "Bicycle hub with tight connection ratchet and detachable freewheel"
+  },
+  {
+   "pn": "US20020086753A1",
+   "title": "Chamfered sprocket assembly"
+  },
+  {
+   "pn": "US6428437B1",
+   "title": "Power transmission assembly"
+  },
+  {
+   "pn": "US6497314B2",
+   "title": "Bicycle hub with sliding engagement member and detachable freewheel"
+  },
+  {
+   "pn": "US20030040371A1",
+   "title": "Shaft spline having a straight side tooth profile"
+  },
+  {
+   "pn": "US6587741B1",
+   "title": "Method and system for designing a spline coupling"
+  },
+  {
+   "pn": "US6644452B2",
+   "title": "Wheel hub with clutch"
+  },
+  {
+   "pn": "US6659895B2",
+   "title": "Motion sensor for use with a bicycle sprocket assembly"
+  },
+  {
+   "pn": "US6669306B1",
+   "title": "Bicycle hub axle assembly"
+  },
+  {
+   "pn": "JP2004090914A",
+   "title": "Top sprocket for rear sprocket assembly, and rear sprocket assembly for bicycle"
+  },
+  {
+   "pn": "US20040142782A1",
+   "title": "Multiple level sprocket support for a bicycle"
+  },
+  {
+   "pn": "US20050139444A1",
+   "title": "Bicycle hub"
+  },
+  {
+   "pn": "US6958026B2",
+   "title": "Sprocket tooth profile"
+  },
+  {
+   "pn": "US20060014599A1",
+   "title": "Sprocket-carrying body for the rear wheel of a bicycle"
+  },
+  {
+   "pn": "CN1746071A",
+   "title": "A bicycle sprocket having a thickened spline"
+  },
+  {
+   "pn": "US7044876B2",
+   "title": "Bicycle sprocket having lateral protrusions for use in a multiple sprocket assembly"
+  },
+  {
+   "pn": "US20060128511A1",
+   "title": "Bicycle sprocket with a laterally projecting gear change tooth"
+  },
+  {
+   "pn": "US20080004143A1",
+   "title": "Bicycle sprocket assembly"
+  },
+  {
+   "pn": "US7360470B2",
+   "title": "Bicycle crank and associated methods"
+  },
+  {
+   "pn": "JP2008175277A",
+   "title": "Constant velocity universal joint"
+  },
+  {
+   "pn": "US7475758B2",
+   "title": "Bicycle disc brake having non-continuous spline surface for quick connection to or release from a wheel hub"
+  },
+  {
+   "pn": "US20090181779A1",
+   "title": "Tubular member having multiple sized splines"
+  },
+  {
+   "pn": "TWM362767U",
+   "title": "Structure of sleeve for wheel hub of bicycle"
+  },
+  {
+   "pn": "US20090215543A1",
+   "title": "Slip yoke with internal splines having permanent coating and related method"
+  },
+  {
+   "pn": "US20090252549A1",
+   "title": "Spline Connection Structure"
+  },
+  {
+   "pn": "US20090317177A1",
+   "title": "Constant velocity universal joint"
+  },
+  {
+   "pn": "US20100170762A1",
+   "title": "Torque coupling assembly"
+  },
+  {
+   "pn": "US20100239363A1",
+   "title": "Connecting flange for transmission elements of cycles and motorcycles"
+  },
+  {
+   "pn": "US20100260544A1",
+   "title": "Combination of Bicycle Rear Wheel Hub and Sprocket Set"
+  },
+  {
+   "pn": "US20100303537A1",
+   "title": "Spline Stress Distribution"
+  },
+  {
+   "pn": "US20110020078A1",
+   "title": "Helical broach for roughing"
+  },
+  {
+   "pn": "US20110092327A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20110120232A1",
+   "title": "Rear Hub Power Meter For A Bicycle"
+  },
+  {
+   "pn": "US20110130233A1",
+   "title": "Bicycle sprocket support assembly"
+  },
+  {
+   "pn": "US8057338B2",
+   "title": "Bicycle sprocket apparatus with reinforcement between sprockets"
+  },
+  {
+   "pn": "US20120028723A1",
+   "title": "Propeller shaft"
+  },
+  {
+   "pn": "US8197371B2",
+   "title": "Cogset assembly for a bicycle"
+  },
+  {
+   "pn": "US8226511B2",
+   "title": "Bicycle sprocket tooth with a shift assist radius greater than a reference tooth radius"
+  },
+  {
+   "pn": "US8375827B2",
+   "title": "Bicycle crank assembly"
+  },
+  {
+   "pn": "US20130049322A1",
+   "title": "Bicycle front wheel hub with torque tube"
+  },
+  {
+   "pn": "US20130192419A1",
+   "title": "Engine starting device"
+  },
+  {
+   "pn": "US20130324354A1",
+   "title": "Roadheader gearbox"
+  },
+  {
+   "pn": "EP2526011B1",
+   "title": "Sprocket mounting carrier for a bicycle"
+  },
+  {
+   "pn": "US8757341B2",
+   "title": "Hub with star ratchet"
+  },
+  {
+   "pn": "US20140193195A1",
+   "title": "Toothing for operation at a deflection angle and production method"
+  },
+  {
+   "pn": "US20140265539A1",
+   "title": "Bicycle with improved chain line"
+  },
+  {
+   "pn": "US20150024884A1",
+   "title": "Multiple-sprocket arrangement for a bicycle gearing"
+  },
+  {
+   "pn": "US20150125269A1",
+   "title": "Coupling of shafts using variable-profile splines"
+  },
+  {
+   "pn": "US20150202919A1",
+   "title": "Bicycle hub"
+  },
+  {
+   "pn": "US20150203173A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20150210353A1",
+   "title": "Rotatable annular bicycle component and bicycle rear sprocket"
+  },
+  {
+   "pn": "US20150314641A1",
+   "title": "Bicycle hub assembly"
+  },
+  {
+   "pn": "US20160059931A1",
+   "title": "Bicycle sprocket and bicycle sprocket assembly"
+  },
+  {
+   "pn": "US20160059930A1",
+   "title": "Bicycle sprocket and bicycle sprocket assembly"
+  },
+  {
+   "pn": "US20160083045A1",
+   "title": "Chain wheel assembly and chain wheel device using it"
+  },
+  {
+   "pn": "US20160096589A1",
+   "title": "Bicycle shifting control apparatus"
+  },
+  {
+   "pn": "DE202016100725U1",
+   "title": "Bicycle hub assembly"
+  },
+  {
+   "pn": "US20160121965A1",
+   "title": "Method for manufacturing bicycle cogset"
+  },
+  {
+   "pn": "US9334910B2",
+   "title": "Lock member for fixedly locking a disc brake rotor on a bicycle hub"
+  },
+  {
+   "pn": "US20160167737A1",
+   "title": "Multiple bicycle sprocket assembly"
+  },
+  {
+   "pn": "US20160176477A1",
+   "title": "Sprocket assembly for a bicycle"
+  },
+  {
+   "pn": "US20160200395A1",
+   "title": "Driver for mounting a multiple sprocket arrangement to a bicycle"
+  },
+  {
+   "pn": "US20160223033A1",
+   "title": "Bicycle hub assembly"
+  },
+  {
+   "pn": "CN205499241U",
+   "title": "Detachable chainring set"
+  },
+  {
+   "pn": "US20160272002A1",
+   "title": "Cassette and bicycle wheel assembly"
+  },
+  {
+   "pn": "US20160280326A1",
+   "title": "Rear wheel sprocket arrangement"
+  },
+  {
+   "pn": "US20160297465A1",
+   "title": "Steering spline telescoping shaft, and steering device"
+  },
+  {
+   "pn": "US20160347410A1",
+   "title": "Bicycle rear sprocket assembly"
+  },
+  {
+   "pn": "WO2017011189A1",
+   "title": "Compressor with crankshaft and insert"
+  },
+  {
+   "pn": "US20170036690A1",
+   "title": "Steering shaft for a motor vehicle"
+  },
+  {
+   "pn": "US20170057598A1",
+   "title": "Bicycle cassette with locking connection"
+  },
+  {
+   "pn": "US20170096029A1",
+   "title": "Bicycle hub assembly"
+  },
+  {
+   "pn": "US9669656B2",
+   "title": "Bicycle freewheel"
+  },
+  {
+   "pn": "US20170356502A1",
+   "title": "Drive Shaft"
+  },
+  {
+   "pn": "US20170355226A1",
+   "title": "Connecting Structure Mounting Wheel To Half Shaft"
+  },
+  {
+   "pn": "US9855794B1",
+   "title": "Bicycle hub assembly"
+  },
+  {
+   "pn": "US20180304965A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US10377174B2",
+   "title": "Bicycle hub assembly"
+  },
+  {
+   "pn": "US10752320B2",
+   "title": "Bicycle rear hub assembly"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20210354783A1",
+   "title": "Transmission system"
+  },
+  {
+   "pn": "US20220063762A1",
+   "title": "Multi-sprocket arrangement for a rear wheel assembly for a bicycle, and rear wheel assembly"
+  },
+  {
+   "pn": "US20220063761A1",
+   "title": "Multi-sprocket assembly and rear wheel assembly for a bicycle with a derailleur system"
+  },
+  {
+   "pn": "US20240067301A1",
+   "title": "Bicycle rear sprocket assembly"
+  },
+  {
+   "pn": "US12420889B1",
+   "title": "Sprocket assembly"
+  }
+ ],
+ "events": [
+  {
+   "date": "2017-12-22",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2017-12-22",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO INC."
+  },
+  {
+   "date": "2017-12-22",
+   "type": "priority",
+   "title": "Priority to US15/851,781"
+  },
+  {
+   "date": "2018-05-11",
+   "type": "priority",
+   "title": "Priority to TW111140394A"
+  },
+  {
+   "date": "2018-05-11",
+   "type": "priority",
+   "title": "Priority to TW112137136A"
+  },
+  {
+   "date": "2018-05-11",
+   "type": "priority",
+   "title": "Priority to CN201910915759.5A"
+  },
+  {
+   "date": "2018-05-11",
+   "type": "priority",
+   "title": "Priority to CN202110824666.9A"
+  },
+  {
+   "date": "2018-05-11",
+   "type": "priority",
+   "title": "Priority to CN202111683711.XA"
+  },
+  {
+   "date": "2018-05-11",
+   "type": "priority",
+   "title": "Priority to TW113146305A"
+  },
+  {
+   "date": "2018-05-11",
+   "type": "priority",
+   "title": "Priority to DE102018111277.7A"
+  },
+  {
+   "date": "2018-05-11",
+   "type": "priority",
+   "title": "Priority to DE102018111279.3A"
+  },
+  {
+   "date": "2018-05-11",
+   "type": "priority",
+   "title": "Priority to DE102018111280.7A"
+  },
+  {
+   "date": "2018-05-11",
+   "type": "priority",
+   "title": "Priority to DE102018111281.5A"
+  },
+  {
+   "date": "2018-05-11",
+   "type": "priority",
+   "title": "Priority to DE202018006055.0U"
+  },
+  {
+   "date": "2018-05-11",
+   "type": "priority",
+   "title": "Priority to TW107116090A"
+  },
+  {
+   "date": "2018-05-11",
+   "type": "priority",
+   "title": "Priority to TW107116092A"
+  },
+  {
+   "date": "2018-05-11",
+   "type": "priority",
+   "title": "Priority to TW107116162A"
+  },
+  {
+   "date": "2018-05-11",
+   "type": "priority",
+   "title": "Priority to TW108142953A"
+  },
+  {
+   "date": "2018-05-11",
+   "type": "priority",
+   "title": "Priority to TW109133515A"
+  },
+  {
+   "date": "2018-05-11",
+   "type": "priority",
+   "title": "Priority to TW110130827A"
+  },
+  {
+   "date": "2018-05-11",
+   "type": "priority",
+   "title": "Priority to CN201810466367.0A"
+  },
+  {
+   "date": "2018-05-11",
+   "type": "priority",
+   "title": "Priority to CN201810466606.2A"
+  },
+  {
+   "date": "2018-05-11",
+   "type": "priority",
+   "title": "Priority to TW112115826A"
+  },
+  {
+   "date": "2018-05-11",
+   "type": "priority",
+   "title": "Priority to DE102018010241.7A"
+  },
+  {
+   "date": "2018-05-11",
+   "type": "priority",
+   "title": "Priority to TW114102058A"
+  },
+  {
+   "date": "2018-05-11",
+   "type": "priority",
+   "title": "Priority to TW114142236A"
+  },
+  {
+   "date": "2018-05-30",
+   "type": "priority",
+   "title": "Priority to CN201810538495.1A"
+  },
+  {
+   "date": "2018-05-30",
+   "type": "priority",
+   "title": "Priority to CN202010553890.4A"
+  },
+  {
+   "date": "2018-05-30",
+   "type": "priority",
+   "title": "Priority to JP2018103421A"
+  },
+  {
+   "date": "2018-05-30",
+   "type": "priority",
+   "title": "Priority to JP2018103422A"
+  },
+  {
+   "date": "2018-11-09",
+   "type": "priority",
+   "title": "Priority to JP2018211267A"
+  },
+  {
+   "date": "2019-03-28",
+   "type": "publication",
+   "title": "Publication of US20190092425A1"
+  },
+  {
+   "date": "2020-06-10",
+   "type": "priority",
+   "title": "Priority to JP2020101170A"
+  },
+  {
+   "date": "2020-12-11",
+   "type": "priority",
+   "title": "Priority to US17/118,609"
+  },
+  {
+   "date": "2021-03-16",
+   "type": "publication",
+   "title": "Publication of US10946931B2"
+  },
+  {
+   "date": "2021-03-16",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2021-09-13",
+   "type": "priority",
+   "title": "Priority to JP2021148512A"
+  },
+  {
+   "date": "2023-11-08",
+   "type": "priority",
+   "title": "Priority to US18/505,047"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2038-11-20",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

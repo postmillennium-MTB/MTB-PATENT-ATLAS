@@ -1,0 +1,910 @@
+{
+ "number": "US11766085",
+ "title": "Omnidirectional energy management systems and methods",
+ "inventors": [
+  "Robert Weber",
+  "Robert Daniel Reisinger"
+ ],
+ "assignee_original": [
+  "6D HELMETS LLC",
+  "Nfm As",
+  "George Tfe Scp",
+  "Bell Sports, Inc.",
+  "6D Helmets, Llc",
+  "6D Helmets, Llc",
+  "Sharon Marello",
+  "Milwaukee Electric Tool Corporation",
+  "Hexr Ltd",
+  "Henry L Burns",
+  "John W Lohrenz",
+  "F. Denton Robert",
+  "Vogliano German",
+  "Edward P Thorne",
+  "Larcher Angelo C",
+  "Mine Safety Appliances Co",
+  "Tetsuo Nomiyama",
+  "The United States Of America As Represented By The Secretary Of The Navy",
+  "Griffiths William S",
+  "Larry Ronald G",
+  "Gentex Corporation",
+  "Gentex Corporation",
+  "Du Pont Canada Inc.",
+  "Gentex Corporation",
+  "Gentex Corporation",
+  "Gentex Corporation",
+  "Schultz Robert J",
+  "Figgie International Inc.",
+  "Bell Helmets Inc.",
+  "Figgie International Inc.",
+  "Poon Melvyn C",
+  "Figgie International, Inc.",
+  "Cantwell Jay S",
+  "Schuberth-Werk Gmbh & Co., Kg",
+  "Schuberth-Werk Gmbh. & Co., Kg",
+  "Michio Arai",
+  "Reed John W",
+  "Liu Huei Yu",
+  "Bell Helmets Inc.",
+  "Garneau; Louis",
+  "9001 6262 Quebec Inc.",
+  "Morgan; Don E.",
+  "Tecno-Fluidos, S.L.",
+  "Armacel Pty Limited",
+  "Sport Maska Inc.",
+  "Grand Slam Cards",
+  "Johns Hopkins University",
+  "Hubbard; Robert P.",
+  "Edizone, Lc",
+  "O'shea; Eamon D.",
+  "Rieter Automotive (International) Ag",
+  "Williams; Gilbert J.",
+  "The Procter & Gamble Company",
+  "Builmatel Co., Ltd.",
+  "本田技研工业株式会社",
+  "John R. Duguid",
+  "Mendoza Irma D.",
+  "Carl J. Abraham",
+  "Timothy Porth",
+  "Patrick Sheridan",
+  "Team Wendy, Llc",
+  "Lucky Bell Plastic Factory Ltd.",
+  "Neuroprevention Scandinavia Ab",
+  "Ione G. Puchalski",
+  "Madey Steven M.",
+  "Shoei, Co., Ltd.",
+  "Safety Dynamics, Llc",
+  "Crescendo As",
+  "Puchalski Ione G",
+  "Xenith Athletics, Inc.",
+  "Steve Copeland",
+  "Crescendo As",
+  "Puchalski Ione G",
+  "Morgan Don E",
+  "Mjd Innovations, Llc",
+  "Sport Helmets Inc.",
+  "Fox Racing, Inc.",
+  "Xenith, Inc.",
+  "Ferrara Vincent R",
+  "Prospective Concepts Ag",
+  "Mjd Innovations, Llc",
+  "Albert E Straus",
+  "Allen Scott E",
+  "Shoei Co., Ltd.",
+  "Xenith, Llc.",
+  "Michio Arai",
+  "Andreas Hassler",
+  "Morgan Donald E",
+  "Shoei Co., Ltd.",
+  "Shoei Co., Ltd.",
+  "Michio Arai",
+  "Xenith, Llc",
+  "Daniel Kim",
+  "Sport Helmets, Inc.",
+  "Crisco Joseph J",
+  "Sp1Ke Inc.",
+  "Ferrara Vincent R",
+  "Uwe Barth",
+  "K.U. Leuven Research & Development",
+  "Jones Jr James Donald",
+  "Mips Ab",
+  "Oliver Schimpf",
+  "Hawkins Gary F",
+  "Jason Edward Kirshon",
+  "Innovation Dynamics LLC",
+  "Leon Robert L",
+  "Brainguard Technologies, Inc.",
+  "Edizone, Llc",
+  "Xenith, Llc",
+  "Emerson Spalding Phipps",
+  "University Of Ottawa",
+  "Intellectual Property Holdings, Llc",
+  "William J. Jacob",
+  "9Lives Llc",
+  "Egg International B.V.",
+  "University Of Ottawa",
+  "Avery Audrey Kwan",
+  "Oliver Schimpf",
+  "Mark Frey",
+  "Myron Dave Mayerovitch",
+  "Emerson Spalding Phipps",
+  "6D Helmets, Llc",
+  "Elwood J. B. Simpson",
+  "Bell Sports, Inc.",
+  "Carl Kuntz",
+  "Bell Sports, Inc.",
+  "Bell Sports, Inc.",
+  "Toribio Robert Mestas",
+  "Ali M. Sadegh",
+  "Brainguard Technologies, Inc.",
+  "Bell Sports, Inc.",
+  "Safer Sports, LLC",
+  "6D Helmets, Llc",
+  "6D Helmets, Llc",
+  "Mips Ab",
+  "F. Denton Robert",
+  "Henry L Burns",
+  "John W Lohrenz",
+  "Vogliano German",
+  "Edward P Thorne",
+  "Larcher Angelo C",
+  "Mine Safety Appliances Co",
+  "Tetsuo Nomiyama",
+  "Griffiths William S",
+  "The United States Of America As Represented By The Secretary Of The Navy",
+  "Du Pont Canada Inc.",
+  "Gentex Corporation",
+  "Gentex Corporation",
+  "Larry Ronald G",
+  "Gentex Corporation",
+  "Gentex Corporation",
+  "Gentex Corporation",
+  "Figgie International Inc.",
+  "Figgie International Inc.",
+  "Schultz Robert J",
+  "Bell Helmets Inc.",
+  "Poon Melvyn C",
+  "Figgie International, Inc.",
+  "Cantwell Jay S",
+  "Schuberth-Werk Gmbh & Co., Kg",
+  "Schuberth-Werk Gmbh. & Co., Kg",
+  "Michio Arai",
+  "Reed John W",
+  "Bell Helmets Inc.",
+  "Liu Huei Yu",
+  "Armacel Pty Limited",
+  "Garneau; Louis",
+  "Morgan; Don E.",
+  "Edizone, Lc",
+  "9001 6262 Quebec Inc.",
+  "Rieter Automotive (International) Ag",
+  "Johns Hopkins University",
+  "Williams; Gilbert J.",
+  "Tecno-Fluidos, S.L.",
+  "Builmatel Co., Ltd.",
+  "The Procter & Gamble Company",
+  "Sport Maska Inc.",
+  "Hubbard; Robert P.",
+  "Grand Slam Cards",
+  "Mjd Innovations, Llc",
+  "O'shea; Eamon D.",
+  "Neuroprevention Scandinavia Ab",
+  "本田技研工业株式会社",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Kengo Nakayama",
+  "Irma D. Mendoza",
+  "Mendoza Irma D.",
+  "Team Wendy, Llc",
+  "John R. Duguid",
+  "Lucky Bell Plastic Factory Ltd.",
+  "Timothy Porth",
+  "Safety Dynamics, Llc",
+  "Patrick Sheridan",
+  "Carl J. Abraham",
+  "Shoei, Co., Ltd.",
+  "Puchalski Ione G",
+  "Puchalski Ione G",
+  "Ione G. Puchalski",
+  "Madey Steven M.",
+  "Albert E Straus",
+  "Crescendo As",
+  "Crescendo As",
+  "Crescendo As",
+  "克里申多股份有限公司",
+  "Fox Racing, Inc.",
+  "Prospective Concepts Ag",
+  "K.U. Leuven Research & Development",
+  "Xenith Athletics, Inc.",
+  "Steve Copeland",
+  "Mjd Innovations, Llc",
+  "Crisco Joseph J",
+  "Xenith, Llc.",
+  "Xenith, Llc",
+  "Hawkins Gary F",
+  "Michio Arai",
+  "Morgan Don E",
+  "Morgan Don E",
+  "Shoei Co., Ltd.",
+  "Shoei Co., Ltd.",
+  "Sport Helmets Inc.",
+  "Sport Helmets, Inc.",
+  "Xenith, Inc.",
+  "Ferrara Vincent R",
+  "Xenith, Llc",
+  "Ferrara Vincent R",
+  "Xenith, Llc",
+  "Ferrara Vincent R",
+  "Shoei Co., Ltd.",
+  "Allen Scott E",
+  "Andreas Hassler",
+  "Edizone, Llc",
+  "Michio Arai",
+  "Morgan Donald E",
+  "唐纳德·E·摩根",
+  "Daniel Kim",
+  "Xenith, Llc",
+  "Sp1Ke Inc.",
+  "Uwe Barth",
+  "9Lives Llc",
+  "Jones Jr James Donald",
+  "Mips Ab",
+  "Oliver Schimpf",
+  "O·申普夫",
+  "Oliver Schimpf",
+  "Egg International B.V.",
+  "Jason Edward Kirshon",
+  "6D Helmets, Llc",
+  "6D Helmets, Llc",
+  "6D Helmets, Llc",
+  "6D头盔有限责任公司",
+  "Innovation Dynamics LLC",
+  "6D Helmets, LLC",
+  "Innovation Dynamics LLC",
+  "6D Helmets, Llc",
+  "Leon Robert L",
+  "Brainguard Technologies, Inc.",
+  "Emerson Spalding Phipps",
+  "Emerson Spalding Phipps",
+  "Xenith, Llc",
+  "Oliver Schimpf",
+  "University Of Ottawa",
+  "渥太华大学",
+  "University Of Ottawa",
+  "University Of Ottawa",
+  "Intellectual Property Holdings, Llc",
+  "William J. Jacob",
+  "Elwood J. B. Simpson",
+  "Avery Audrey Kwan",
+  "Myron Dave Mayerovitch",
+  "Bell Sports, Inc.",
+  "Mark Frey",
+  "Bell Sports, Inc.",
+  "Carl Kuntz",
+  "Bell Sports, Inc.",
+  "Bell Sports, Inc.",
+  "Brainguard Technologies, Inc.",
+  "Toribio Robert Mestas",
+  "Safer Sports, LLC",
+  "Bell Sports, Inc.",
+  "Ali M. Sadegh",
+  "Mips Ab",
+  "Bell Sports, Inc.",
+  "Bell Sports, Inc.",
+  "Nfm As",
+  "Nfm As",
+  "George Tfe Scp"
+ ],
+ "assignee_current": [
+  "6d Helments LLC",
+  "6D HELMETS LLC"
+ ],
+ "application": "US17/086,290",
+ "priority_date": "2011-02-09",
+ "filing_date": "2020-10-30",
+ "publication_date": "2023-09-26",
+ "grant_date": "2023-09-26",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2032-09-30",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "Systems and methods of a safety helmet for protecting the human head against repetitive impacts, moderate impacts and severe impacts so as to significantly reduce the likelihood of both translational and rotational brain injury and concussions can be provided. The helmet can include an outer shell, an outer liner disposed within and coupled to the outer shell, and an inner liner disposed within and coupled in spaced opposition to the outer liner. A polymer liner can be coupled to the inner liner and can at least partly separate the outer liner and the inner liner. Pads and dampers can also couple the outer liner and inner liner and provide for and control omnidirectional movement of the liners relative to each other.",
+ "family": [
+  "US11766085B2",
+  "US20210045487A1"
+ ],
+ "cites": [
+  {
+   "pn": "US2434641A",
+   "title": "Resilient seat cushion"
+  },
+  {
+   "pn": "US3039108A",
+   "title": "Protective helmet"
+  },
+  {
+   "pn": "CA693175A",
+   "title": "Air conditioned helmet"
+  },
+  {
+   "pn": "US3413656A",
+   "title": "Protective helmets"
+  },
+  {
+   "pn": "US3529306A",
+   "title": "Equalizer device"
+  },
+  {
+   "pn": "US3872511A",
+   "title": "Protective headgear"
+  },
+  {
+   "pn": "US3877076A",
+   "title": "Safety hat energy absorbing liner"
+  },
+  {
+   "pn": "US4012794A",
+   "title": "Impact-absorbing helmet"
+  },
+  {
+   "pn": "US4024586A",
+   "title": "Headgear suspension system"
+  },
+  {
+   "pn": "US4064565A",
+   "title": "Helmet structure"
+  },
+  {
+   "pn": "US4213202A",
+   "title": "Shock distributing panel"
+  },
+  {
+   "pn": "US4239106A",
+   "title": "Individually fitted helmet and method of and apparatus for making the same"
+  },
+  {
+   "pn": "US4290149A",
+   "title": "Method of making an individually fitted helmet"
+  },
+  {
+   "pn": "US4307471A",
+   "title": "Protective helmet"
+  },
+  {
+   "pn": "US4345338A",
+   "title": "Custom-fitted helmet and method of making same"
+  },
+  {
+   "pn": "US4412358A",
+   "title": "Individually fitted helmet liner and method of making same"
+  },
+  {
+   "pn": "US4432099A",
+   "title": "Individually fitted helmet liner"
+  },
+  {
+   "pn": "US4472472A",
+   "title": "Protective device"
+  },
+  {
+   "pn": "US4534068A",
+   "title": "Shock attenuation system"
+  },
+  {
+   "pn": "US4555816A",
+   "title": "Ventilated helmet"
+  },
+  {
+   "pn": "US4558470A",
+   "title": "Shock attenuation system"
+  },
+  {
+   "pn": "US4586200A",
+   "title": "Protective crash helmet"
+  },
+  {
+   "pn": "US4627114A",
+   "title": "Shock attenuation structure"
+  },
+  {
+   "pn": "US4766614A",
+   "title": "Ventilated protective headgear"
+  },
+  {
+   "pn": "US4987609A",
+   "title": "Military safety helmet"
+  },
+  {
+   "pn": "US5068922A",
+   "title": "Military safety helmet"
+  },
+  {
+   "pn": "US5086520A",
+   "title": "Ventilating device for helmet"
+  },
+  {
+   "pn": "US5142700A",
+   "title": "Protective helmet containing an integral transceiver"
+  },
+  {
+   "pn": "US5204998A",
+   "title": "Safety helmet with bellows cushioning device"
+  },
+  {
+   "pn": "US5309576A",
+   "title": "Multiple density helmet body compositions to strengthen helmet"
+  },
+  {
+   "pn": "US5581819A",
+   "title": "Protective headgear and abutment plate thereof"
+  },
+  {
+   "pn": "US5619756A",
+   "title": "Cyclist helmet with multiple apertures rim"
+  },
+  {
+   "pn": "US5669079A",
+   "title": "Safety enhanced motorcycle helmet"
+  },
+  {
+   "pn": "US5815846A",
+   "title": "Resistant helmet assembly"
+  },
+  {
+   "pn": "US5833796A",
+   "title": "Method and apparatus for forming structural articles"
+  },
+  {
+   "pn": "US5950244A",
+   "title": "Protective device for impact management"
+  },
+  {
+   "pn": "US5956777A",
+   "title": "Helmet"
+  },
+  {
+   "pn": "US5978972A",
+   "title": "Helmet system including at least three accelerometers and mass memory and method for recording in real-time orthogonal acceleration data of a head"
+  },
+  {
+   "pn": "US6009566A",
+   "title": "Head and neck support for racing"
+  },
+  {
+   "pn": "US6026527A",
+   "title": "Gelatinous cushions with buckling columns"
+  },
+  {
+   "pn": "US6052835A",
+   "title": "Protective head gear"
+  },
+  {
+   "pn": "US6070905A",
+   "title": "Shock-absorbing inner lining"
+  },
+  {
+   "pn": "US6070271A",
+   "title": "Protective helmet"
+  },
+  {
+   "pn": "US6093468A",
+   "title": "Flexible lightweight protective pad with energy absorbing inserts"
+  },
+  {
+   "pn": "US6151718A",
+   "title": "Safety cap"
+  },
+  {
+   "pn": "CN1316207A",
+   "title": "Helmet"
+  },
+  {
+   "pn": "US6314586B1",
+   "title": "Supplemental protective pad for a sports helmet"
+  },
+  {
+   "pn": "US20020023291A1",
+   "title": "Safety helmet"
+  },
+  {
+   "pn": "US6378140B1",
+   "title": "Impact and energy absorbing product for helmets and protective gear"
+  },
+  {
+   "pn": "US6401260B1",
+   "title": "Wobbling headpiece"
+  },
+  {
+   "pn": "US6418564B1",
+   "title": "Two piece helmet with optional airbag"
+  },
+  {
+   "pn": "US6453476B1",
+   "title": "Protective helmet"
+  },
+  {
+   "pn": "US6536052B2",
+   "title": "Safety helmets with cellular textile composite structure as energy absorber"
+  },
+  {
+   "pn": "US6658671B1",
+   "title": "Protective helmet"
+  },
+  {
+   "pn": "US6751808B2",
+   "title": "Sports helmet having impact absorbing crumple or shear zone"
+  },
+  {
+   "pn": "US20040117896A1",
+   "title": "Load diversion method and apparatus for head protective devices"
+  },
+  {
+   "pn": "US6925657B2",
+   "title": "Head protecting body for safety helmet and safety helmet having head protecting body"
+  },
+  {
+   "pn": "US6931669B2",
+   "title": "Head restraint device with rigid member for use with a high-performance vehicle"
+  },
+  {
+   "pn": "US20050246824A1",
+   "title": "Helmet, helmet liner and method for manufacturing the same"
+  },
+  {
+   "pn": "US6996856B2",
+   "title": "Protective head covering having impact absorbing crumple zone"
+  },
+  {
+   "pn": "US20060059606A1",
+   "title": "Multilayer air-cushion shell with energy-absorbing layer for use in the construction of protective headgear"
+  },
+  {
+   "pn": "US20060070171A1",
+   "title": "Shock absorbing structure"
+  },
+  {
+   "pn": "USD521191S1",
+   "title": "Helmet liner"
+  },
+  {
+   "pn": "US7076811B2",
+   "title": "Protective head covering having impact absorbing crumple or shear zone"
+  },
+  {
+   "pn": "US20070000032A1",
+   "title": "Helmet padding"
+  },
+  {
+   "pn": "US7159249B2",
+   "title": "Self-balancing, load-distributing helmet structure"
+  },
+  {
+   "pn": "US20070083965A1",
+   "title": "Lateral displacement shock absorbing material"
+  },
+  {
+   "pn": "US7207071B2",
+   "title": "Ventilated helmet system"
+  },
+  {
+   "pn": "US20070190293A1",
+   "title": "Protective Structure and Method of Making Same"
+  },
+  {
+   "pn": "US20070190292A1",
+   "title": "Impact energy management method and system"
+  },
+  {
+   "pn": "US20070226881A1",
+   "title": "Flexible Protective Helmet"
+  },
+  {
+   "pn": "US7299505B2",
+   "title": "Helmet cushioning pad with variable, motion-reactive applied-load response, and associated methodology"
+  },
+  {
+   "pn": "US7328462B1",
+   "title": "Protective helmet"
+  },
+  {
+   "pn": "US20080045871A1",
+   "title": "Cranial remolding orthosis"
+  },
+  {
+   "pn": "US7376981B2",
+   "title": "Helmet"
+  },
+  {
+   "pn": "US20080256686A1",
+   "title": "Air Venting, Impact-Absorbing Compressible Members"
+  },
+  {
+   "pn": "US7574754B2",
+   "title": "Helmet"
+  },
+  {
+   "pn": "US20090320185A1",
+   "title": "Protective helmet"
+  },
+  {
+   "pn": "US20100000009A1",
+   "title": "Compressible Liner for Impact Protection"
+  },
+  {
+   "pn": "US7735158B2",
+   "title": "Helmet"
+  },
+  {
+   "pn": "US7735157B2",
+   "title": "Full-face-type helmet"
+  },
+  {
+   "pn": "US7748059B2",
+   "title": "Helmet"
+  },
+  {
+   "pn": "US20100186150A1",
+   "title": "Protective headgear compression member"
+  },
+  {
+   "pn": "US20100205722A1",
+   "title": "Resilient pad composite having floating reinforcing structure"
+  },
+  {
+   "pn": "US20100258988A1",
+   "title": "Embodiments of Lateral Displacement Shock Absorbing Technology and Applications Thereof"
+  },
+  {
+   "pn": "US7832023B2",
+   "title": "Protective headgear with improved shell construction"
+  },
+  {
+   "pn": "US20100295221A1",
+   "title": "Energy Absorption and Distribution Material"
+  },
+  {
+   "pn": "US20110047685A1",
+   "title": "Impact energy management method and system"
+  },
+  {
+   "pn": "US20110047678A1",
+   "title": "Protective helmet having a hard inner cap and a shock-absorbing inner fitment"
+  },
+  {
+   "pn": "US7930771B2",
+   "title": "Protective helmet"
+  },
+  {
+   "pn": "US20110203038A1",
+   "title": "Custom fit helmet and its method of making"
+  },
+  {
+   "pn": "WO2011139224A1",
+   "title": "Helmet with sliding facilitator arranged at energy absorbing layer"
+  },
+  {
+   "pn": "EP2428129A2",
+   "title": "Protective helmet; method for preventing or reducing head injury"
+  },
+  {
+   "pn": "US20120139172A1",
+   "title": "Force diversion apparatus and methods"
+  },
+  {
+   "pn": "US20120151664A1",
+   "title": "Liquid-gel impact reaction liner"
+  },
+  {
+   "pn": "US20120198604A1",
+   "title": "Helmet omnidirectional energy management systems"
+  },
+  {
+   "pn": "US20120297526A1",
+   "title": "Helmet System"
+  },
+  {
+   "pn": "US20130019385A1",
+   "title": "Energy and impact transformer layer"
+  },
+  {
+   "pn": "US8434748B1",
+   "title": "Cushions comprising gel springs"
+  },
+  {
+   "pn": "US20130125294A1",
+   "title": "Magnetic impact absorption in protective body gear"
+  },
+  {
+   "pn": "US20130185837A1",
+   "title": "Protective Helmet"
+  },
+  {
+   "pn": "US20130247284A1",
+   "title": "Head Protection for Reducing Angular Accelerations"
+  },
+  {
+   "pn": "US20130291289A1",
+   "title": "Helmet impact liner system"
+  },
+  {
+   "pn": "US20130298316A1",
+   "title": "Energy dissipating helmet utilizing stress-induced active material activation"
+  },
+  {
+   "pn": "US20130312167A1",
+   "title": "Energy attenuation module"
+  },
+  {
+   "pn": "US20130340146A1",
+   "title": "Impact core for insertion inside an outer shell of a helmet"
+  },
+  {
+   "pn": "US20140013491A1",
+   "title": "Head Protection for Reducing Linear Acceleration"
+  },
+  {
+   "pn": "US20140109299A1",
+   "title": "Shear reduction mechanism"
+  },
+  {
+   "pn": "US20150074875A1",
+   "title": "Protective helmet; method for reducing or preventing a head injury"
+  },
+  {
+   "pn": "US20150264991A1",
+   "title": "Concussive helmet"
+  },
+  {
+   "pn": "US20160021965A1",
+   "title": "Multi-layer safety helmet assembly"
+  },
+  {
+   "pn": "US9388873B1",
+   "title": "Torso protection system"
+  },
+  {
+   "pn": "US20160316847A1",
+   "title": "Omnidirectional energy management systems and methods"
+  },
+  {
+   "pn": "US9572390B1",
+   "title": "Football helmet having improved impact absorption"
+  },
+  {
+   "pn": "US20170164678A1",
+   "title": "Protective helmet with multiple energy management liners"
+  },
+  {
+   "pn": "US20170232327A1",
+   "title": "Impact absorption padding for contact sports helmets"
+  },
+  {
+   "pn": "US20170290388A1",
+   "title": "Protective helmet with multiple pseudo-spherical energy management liners"
+  },
+  {
+   "pn": "US10010126B1",
+   "title": "Protective helmet with integrated rotational limiter"
+  },
+  {
+   "pn": "US20180317589A1",
+   "title": "Helmet Apparatus"
+  },
+  {
+   "pn": "US20190029352A1",
+   "title": "Biomimetic and inflatable energy-absorbing helmet to reduce head injuries and concussions"
+  },
+  {
+   "pn": "US10212983B2",
+   "title": "Systems and methods for customized helmet layers"
+  },
+  {
+   "pn": "US10362829B2",
+   "title": "Multi-layer helmet and method for making the same"
+  },
+  {
+   "pn": "US10542788B2",
+   "title": "Football helmet having three energy absorbing layers"
+  },
+  {
+   "pn": "US20210045487A1",
+   "title": "Omnidirectional energy management systems and methods"
+  },
+  {
+   "pn": "US20220322780A1",
+   "title": "Omnidirectional energy management systems and methods"
+  },
+  {
+   "pn": "US20220354202A1",
+   "title": "Headgear"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20220378139A1",
+   "title": "Helmet"
+  },
+  {
+   "pn": "US20240032639A1",
+   "title": "Cellular energy-absorbing structure fastening device"
+  },
+  {
+   "pn": "US20250082059A1",
+   "title": "Protective helmet with multiple pseudo-spherical energy management liners"
+  }
+ ],
+ "events": [
+  {
+   "date": "2012-02-08",
+   "type": "external-priority",
+   "title": "Priority claimed from US13/368,866"
+  },
+  {
+   "date": "2016-06-17",
+   "type": "external-priority",
+   "title": "Priority claimed from US15/186,418"
+  },
+  {
+   "date": "2019-04-30",
+   "type": "external-priority",
+   "title": "Priority claimed from PCT/US2019/030072"
+  },
+  {
+   "date": "2020-10-30",
+   "type": "priority",
+   "title": "Priority to US17/086,290"
+  },
+  {
+   "date": "2020-10-30",
+   "type": "filed",
+   "title": "Application filed by 6D HELMETS LLC"
+  },
+  {
+   "date": "2021-01-27",
+   "type": "reassignment",
+   "title": "Assigned to 6D HELMENTS, LLC"
+  },
+  {
+   "date": "2021-02-18",
+   "type": "publication",
+   "title": "Publication of US20210045487A1"
+  },
+  {
+   "date": "2022-04-15",
+   "type": "priority",
+   "title": "Priority to US17/722,249"
+  },
+  {
+   "date": "2023-08-21",
+   "type": "reassignment",
+   "title": "Assigned to 6D HELMETS, LLC"
+  },
+  {
+   "date": "2023-09-26",
+   "type": "publication",
+   "title": "Publication of US11766085B2"
+  },
+  {
+   "date": "2023-09-26",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2025-05-27",
+   "type": "priority",
+   "title": "Priority to US19/219,995"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2032-09-30",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

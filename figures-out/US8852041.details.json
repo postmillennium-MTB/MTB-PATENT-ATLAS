@@ -1,0 +1,527 @@
+{
+ "number": "US8852041",
+ "title": "Bicycle derailleur with rotation resistance",
+ "inventors": [
+  "Sota Yamaguchi",
+  "Shingo Funai",
+  "Satoshi Shahana"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Shimano Inc.",
+  "Lee Chi Enterprises Co., Ltd.",
+  "Ad-Ii Engineering Inc.",
+  "彥豪金屬工業股份有限公司",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Lee Chi Enterprises Company Ltd.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Campagnolo S.R.L.",
+  "Sram, Llc",
+  "Rotor Componentes Tecnologicos, S.L.",
+  "Tektro Technology Corporation",
+  "Shimano Inc.",
+  "The Cycle Group",
+  "S-Ride Bicycle Components (Foshan) Co., Ltd.",
+  "Shimano (Singapore) Pte. Ltd.",
+  "The Cycle Group",
+  "Sram, Llc",
+  "Brandon Rodgers",
+  "Sram Deutschland Gmbh",
+  "Ad-Ii Engineering Inc.",
+  "The Cycle Group",
+  "The Cycle Group",
+  "Sram Deutschland Gmbh",
+  "Tien Hsin Industries Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Brian Jordan",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano, Inc",
+  "島野股份有限公司",
+  "島野股份有限公司",
+  "太平洋自行車股份有限公司",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Yeti Design, LLC",
+  "广东顺德顺泰自行车配件有限公司",
+  "Campagnolo Srl",
+  "台湾微转股份有限公司",
+  "Campagnolo Srl",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "日馳企業股份有限公司",
+  "Shimano Inc.",
+  "Tektro Technology Corporation",
+  "台湾微转股份有限公司",
+  "Campagnolo Srl",
+  "广东顺德顺泰智能运动器材有限公司",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "株式会社シマノ",
+  "Ad-Ii Engineering Inc.",
+  "銘穗精密工業有限公司 彰化縣鹿港鎮溝墘巷53-63號 (中華民國)",
+  "Francis George Eckford",
+  "George C Martin",
+  "Andre Charavel",
+  "Trost Ernst",
+  "Shimano Industrial Company Limited",
+  "Dyneer Corporation",
+  "The Perfection Manufacturing Company",
+  "Bridgestone Cycle Co. Ltd.",
+  "Ryobi Ltd.",
+  "Shimano Industrial Company Limited",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Guthrie; Ryan G.",
+  "Shimano, Inc.",
+  "Sunrace Roots Enterprise Co., Ltd.",
+  "Ina Walzlager Schaeffler Ohg",
+  "Ntn Corporation",
+  "Shimano Inc.",
+  "Salomon S.A.",
+  "Schaeffler Kg",
+  "Schaeffler Kg",
+  "Maverick American Llc",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "日驰企业股份有限公司",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Dura Operating Llc",
+  "Shimano Inc.",
+  "Campagnolo Srl",
+  "Douglas Chiang",
+  "Microsoft Corporation",
+  "George C Martin",
+  "Francis George Eckford",
+  "Andre Charavel",
+  "Trost Ernst",
+  "Shimano Industrial Company Limited",
+  "Shimano Industrial Company Limited",
+  "Bridgestone Cycle Co. Ltd.",
+  "Dyneer Corporation",
+  "The Perfection Manufacturing Company",
+  "Ryobi Ltd.",
+  "Shimano Industrial Company Limited",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Guthrie; Ryan G.",
+  "Shimano, Inc.",
+  "Ina Walzlager Schaeffler Ohg",
+  "Ntn Corporation",
+  "Sunrace Roots Enterprise Co., Ltd.",
+  "Shimano Inc.",
+  "Salomon S.A.",
+  "Schaeffler Kg",
+  "Schaeffler Kg",
+  "Maverick American Llc",
+  "Maverick American Llc",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Lee Chi Enterprises Co., Ltd.",
+  "Lee Chi Enterprises Company Ltd.",
+  "Campagnolo S.R.L.",
+  "Ad-Ii Engineering Inc.",
+  "Shimano Inc.",
+  "S-Ride Bicycle Components (Foshan) Co., Ltd.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "彥豪金屬工業股份有限公司",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "The Cycle Group",
+  "The Cycle Group",
+  "The Cycle Group",
+  "Rotor Componentes Tecnologicos, S.L.",
+  "Rotor Componentes Tecnologicos, S.L.",
+  "Tektro Technology Corporation",
+  "Shimano (Singapore) Pte. Ltd.",
+  "Brandon Rodgers",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "The Cycle Group",
+  "The Cycle Group",
+  "Ad-Ii Engineering Inc.",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Tien Hsin Industries Co., Ltd."
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US13/218,731",
+ "priority_date": "2010-09-30",
+ "filing_date": "2011-08-26",
+ "publication_date": "2014-10-07",
+ "grant_date": "2014-10-07",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2031-11-22",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A bicycle derailleur comprises a base member, a movable member movably coupled to the base member, and a chain guide coupled to the movable member for rotation around a rotational axis. A resistance applying element applies resistance to rotational movement of the chain guide, and a resistance control element moves between at least different first and second positions. The resistance control element is operatively coupled to the resistance applying element so that the resistance applying element applies different first and second resistances to rotational movement of the chain guide when the resistance control element is disposed in the respective first and second positions.",
+ "family": [
+  "CN102442403A",
+  "CN102442403B",
+  "CN103640662A",
+  "CN103640662B",
+  "CN103693156A",
+  "CN103693156B",
+  "DE102011114699A1",
+  "DE102011114699B4",
+  "DE102011123019B3",
+  "DE202011110080U1",
+  "DE202011110081U1",
+  "TW201228878A",
+  "TW201512032A",
+  "TW201630782A",
+  "TWI513628B",
+  "TWI580610B",
+  "TWI614182B",
+  "TWM454376U",
+  "TWM460047U",
+  "US20120083372A1",
+  "US8852041B2"
+ ],
+ "cites": [
+  {
+   "pn": "GB264964A",
+   "title": "A new or improved shock absorber"
+  },
+  {
+   "pn": "US1748237A",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "GB376086A",
+   "title": "Improvements in double acting shock absorbers"
+  },
+  {
+   "pn": "CH284668A",
+   "title": "Changing device for a chain transmission on a bicycle."
+  },
+  {
+   "pn": "EP0031215A2",
+   "title": "Cycle derailleur"
+  },
+  {
+   "pn": "US4392840A",
+   "title": "Belt tensioner"
+  },
+  {
+   "pn": "US4402503A",
+   "title": "Exercise bicycle"
+  },
+  {
+   "pn": "US4443208A",
+   "title": "Speed-change gear mounted outside a bicycle"
+  },
+  {
+   "pn": "US4552546A",
+   "title": "Device for controlling the tension of a transmission chain in an externally mounted speed changer for a bicycle"
+  },
+  {
+   "pn": "US4692131A",
+   "title": "Rear derailleur for a bicycle"
+  },
+  {
+   "pn": "US5662197A",
+   "title": "Bicycle roller clutch"
+  },
+  {
+   "pn": "EP0845408A2",
+   "title": "Rear derailleur with shock absorber"
+  },
+  {
+   "pn": "EP0850829A2",
+   "title": "Rear derailleur for a bicycle"
+  },
+  {
+   "pn": "US6135904A",
+   "title": "Bicycle derailleur chain damper"
+  },
+  {
+   "pn": "US6443032B1",
+   "title": "Assisting apparatus for shifting a bicycle transmission"
+  },
+  {
+   "pn": "US20030083162A1",
+   "title": "Rear derailleur of a bicycle"
+  },
+  {
+   "pn": "US6561334B2",
+   "title": "Clamping roller overrunning clutch"
+  },
+  {
+   "pn": "US6695118B2",
+   "title": "Reverse input blocking clutch and clutch device using the same"
+  },
+  {
+   "pn": "EP1415902A2",
+   "title": "Rear derailleur with a shock absorber"
+  },
+  {
+   "pn": "US20060058134A1",
+   "title": "Gearshift control apparatus for a bicycle and a bicycle equipped with such apparatus"
+  },
+  {
+   "pn": "DE102005057299A1",
+   "title": "Cup roller clutch"
+  },
+  {
+   "pn": "DE102007006517A1",
+   "title": "Roller freewheel has outer ring that is formed as non-cutting transformed plate, cylindrical outer surface and inner surface with clamping ramps"
+  },
+  {
+   "pn": "US20070219029A1",
+   "title": "Fluid dampening chain tensioning device"
+  },
+  {
+   "pn": "US20090054183A1",
+   "title": "Bicycle rear derailleur with a motion resisting structure"
+  },
+  {
+   "pn": "EP2128014A1",
+   "title": "Bicycle derailleur with motion resisting apparatus"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20140371013A1",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US10086904B2",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US10124857B2",
+   "title": "Clutch unit of bicycle derailleur"
+  },
+  {
+   "pn": "TWI641531B",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US20180346058A1",
+   "title": "Damper for a bicycle component"
+  },
+  {
+   "pn": "US20180370598A1",
+   "title": "Damper for a bicycle component"
+  },
+  {
+   "pn": "US10189542B2",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US10351208B2",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US10435111B2",
+   "title": "Fluid damper for a bicycle component"
+  },
+  {
+   "pn": "US10442498B2",
+   "title": "Actuator device for a bicycle gearshift and respective bicycle gearshift"
+  },
+  {
+   "pn": "US10759494B2",
+   "title": "Bicycle rear derailleur with a damper assembly"
+  },
+  {
+   "pn": "US20210070396A1",
+   "title": "Bicycle rear derailleur device"
+  },
+  {
+   "pn": "US11001339B2",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US20210155316A1",
+   "title": "Derailleur for human-powered vehicle"
+  },
+  {
+   "pn": "US11098787B2",
+   "title": "Rear derailleur dampening assembly"
+  },
+  {
+   "pn": "US11148754B2",
+   "title": "Rear derailleur having rotation resistance function application and resistance application method"
+  },
+  {
+   "pn": "US11167819B2",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US20210362805A1",
+   "title": "Rear derailleur dampening assembly"
+  },
+  {
+   "pn": "US11199240B2",
+   "title": "Fluid damper for a bicycle component"
+  },
+  {
+   "pn": "US11560199B2",
+   "title": "Gearshifting system comprising a linear actuator"
+  },
+  {
+   "pn": "US11577804B2",
+   "title": "Damper assembly for bicycle gearshift mechanism"
+  },
+  {
+   "pn": "US11814138B1",
+   "title": "Rear derailleur"
+  },
+  {
+   "pn": "USD1009722S1",
+   "title": "One-piece chain cage for a rear derailleur"
+  },
+  {
+   "pn": "US11884364B2",
+   "title": "Rear derailleur with one-piece chain cage"
+  },
+  {
+   "pn": "US20250033740A1",
+   "title": "Derailleur for a bicycle"
+  },
+  {
+   "pn": "US12617493B1",
+   "title": "Rear derailleur with damping function"
+  }
+ ],
+ "events": [
+  {
+   "date": "2010-09-30",
+   "type": "external-priority",
+   "title": "Priority claimed from US12/895,705"
+  },
+  {
+   "date": "2011-08-26",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2011-08-26",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO, INC."
+  },
+  {
+   "date": "2011-08-26",
+   "type": "priority",
+   "title": "Priority to US13/218,731"
+  },
+  {
+   "date": "2011-09-28",
+   "type": "priority",
+   "title": "Priority to TW102200348U"
+  },
+  {
+   "date": "2011-09-28",
+   "type": "priority",
+   "title": "Priority to CN201110294204.7A"
+  },
+  {
+   "date": "2011-09-28",
+   "type": "priority",
+   "title": "Priority to TW100135002A"
+  },
+  {
+   "date": "2011-09-28",
+   "type": "priority",
+   "title": "Priority to TW103145799A"
+  },
+  {
+   "date": "2011-09-28",
+   "type": "priority",
+   "title": "Priority to TW105114708A"
+  },
+  {
+   "date": "2011-09-28",
+   "type": "priority",
+   "title": "Priority to TW102200347U"
+  },
+  {
+   "date": "2011-09-28",
+   "type": "priority",
+   "title": "Priority to CN201310718589.4A"
+  },
+  {
+   "date": "2011-09-28",
+   "type": "priority",
+   "title": "Priority to CN201310719142.9A"
+  },
+  {
+   "date": "2011-09-30",
+   "type": "priority",
+   "title": "Priority to DE102011123019.3A"
+  },
+  {
+   "date": "2011-09-30",
+   "type": "priority",
+   "title": "Priority to DE202011110080U"
+  },
+  {
+   "date": "2011-09-30",
+   "type": "priority",
+   "title": "Priority to DE202011110081U"
+  },
+  {
+   "date": "2011-09-30",
+   "type": "priority",
+   "title": "Priority to DE102011114699.0A"
+  },
+  {
+   "date": "2012-04-05",
+   "type": "publication",
+   "title": "Publication of US20120083372A1"
+  },
+  {
+   "date": "2014-10-07",
+   "type": "publication",
+   "title": "Publication of US8852041B2"
+  },
+  {
+   "date": "2014-10-07",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2031-11-22",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}
