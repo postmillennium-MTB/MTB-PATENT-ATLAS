@@ -1,0 +1,200 @@
+patent: US6418797
+source: https://patentimages.storage.googleapis.com/98/8c/22/97c749427e88a3/US6418797.pdf
+pages: 23
+per-page extracted text length: {1: 3310, 2: 80, 3: 79, 4: 89, 5: 93, 6: 58, 7: 58, 8: 58, 9: 58, 10: 58, 11: 73, 12: 59, 13: 42, 14: 7313, 15: 7505, 16: 6811, 17: 7625, 18: 7529, 19: 7398, 20: 6935, 21: 6234, 22: 5546, 23: 616}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+USOO6418797B1
+
+(12) United States Patent
+
+(10) Patent No.:
+
+Ambrosina et al.
+(54) APPARATUS AND METHOD FOR SENSING
+POWER IN A BICYCLE
+(75)
+
+Inventors: Jesse Ambrosina, Somerville; Gerhard
+
+Assignee:
+
+(*) Notice:
+
+10/1990 Mercat ....................... 280/259
+5/1991 Mercat .................... 73/862.19
+5/1991 Mercat .
+... 73/862.19
+9: y
+
+IIle
+
+- - - - - - - - - - - - - - - - - - - - - - - - - 3:54,
+
+..........................
+
+5,065,633. A
+
+11/1991 Mercat .................... 73/862.34
+
+5,167,159 A
+
+12/1992 Lucking ................ 73/862.451
+
+Graber Products, Inc., Madison, WI
+
+5,202.627 A
+
+4/1993
+
+(US)
+
+5,256,115 A * 10/1993 Scholder et al. ............... 482/6
+
+(21) Appl. No.: 09/102,940
+
+Jun. 23, 1998
+
+5,257,540 A
+
+Sale
+
+g - - - - - - - - - - - - - - - - - - - - - - - 324/166
+
+11/1993 Bower et al. ............ 73/379,07
+
+5,591,908 A
+1/1997 Reid ....................... 73/379,07
+FOREIGN PATENT DOCUMENTS
+
+DE
+
+315O149 A1
+
+6/1983
+
+GB
+
+2 109 568 A
+
+11/1972
+
+GB
+
+2 286 055 A
+
+1/1995
+
+* cited by examiner
+
+Related U.S. Application Data
+
+(60) prisional application No. 60/076,746, filed on Mar. 4,
+
+(51) Int. Cl. .................................................. G01L3/02
+
+(52) U.S. Cl. .................................................... 73/862.29
+(58) Field of Search ........................... 73/862.31, 118.1,
+73/862.08, 862.191, 862.29, 379,07
+(56)
+
+4,966,380 A
+E. A
+
+Subject to any disclaimer, the term of this
+patent is extended or adjusted under 35
+U.S.C. 154(b) by 0 days.
+
+(22) Filed:
+
+Jul. 16, 2002
+
+5,016,478 A
+5,018,392 A
+2Y- - -a-
+
+Pawelka, Lexington, both of MA (US)
+(73)
+
+US 6,418,797 B1
+
+(45) Date of Patent:
+
+References Cited
+U.S. PATENT DOCUMENTS
+
+Primary Examiner Max Noori
+
+(74) Attorney, Agent, or Firm-Boyle, Fredrickson,
+Newholm, Stein & Gratz, S.C.
+
+(57)
+ABSTRACT
+A measuring apparatus and method for measuring power in
+a bicycle are described. The hub of the driven wheel of the
+bicycle includes one or more components Such as an inner
+hub member, an outer hub member or a linking member
+which couple the rotational torque through the wheel tO
+
+rotate the wheel. A Sensor Such as one or more Strain gauges
+
+3,599,482 A * 8/1971 Rundell ................. 73/862.326
+3,927,559 A * 12/1975 Costa et al. ............. 73/862.08
+4,020,918 A : 5/1977 Houskamp et al. ......... 180/168
+
+is mounted on one of the components that couple torque
+through the wheel Such that Strain in the torque coupling
+component is detected. The detected Strain is used to deter
+
+4,062,421 A
+
+12/1977 Weber ........................ 180/205
+
+mine applied torque which is used to determine power
+
+4,297.877 A
+
+11/1981 Stahl ........................... 73/146
+
+4,141,248 A
+
+4,423,630 A
+
+4,436,433 A
+
+4,625,551 A
+
+2/1979 Bargenda ..................... 73/379
+
+1/1984 Morrison ..................... 73/379
+
+3/1984 Barnes ....................... 366/1s2
+
+12/1986 Carnielli ...................... 73/379
+
+4,811,612 A
+
+3/1989 Mercat ......
+
+4,875,379 A
+
+10/1989 Rohs et al. .............. 73/862.34
+
+applied to the
+driven wheel
+of thetedbicycle.
+Because the
+li
+ti
+in the hub in th
+th
+orque coupling component is mounted in ne nup in ne pa
+along which torque is coupled through the wheel, the sensor
+rotates with the wheel as it detects the applied torque.
+t
+
+... 73/862.34
+
+56 Claims, 12 Drawing Sheets
+
+

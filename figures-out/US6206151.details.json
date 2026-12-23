@@ -1,0 +1,328 @@
+{
+ "number": "US6206151",
+ "title": "Ventilated pad for a bicycle disc brake",
+ "inventors": [
+  "Yasushi Nakamura"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Shimano, Inc.",
+  "O'rourke Thomas W",
+  "Luc Themelin",
+  "Roy Eastham",
+  "Magnivista, Inc.",
+  "Akebono Corporation",
+  "Shimano Inc.",
+  "Chien Jung Tseng",
+  "Chien Jung Tseng",
+  "Wen Yuan-Hung",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "光阳工业股份有限公司",
+  "Campagnolo S.r.l.",
+  "Tektro Technology Corporation",
+  "Marcin Golec",
+  "Westinghouse Air Brake Technologies Corporation",
+  "Westinghouse Air Brake Technologies Corporation",
+  "Beringer Aero",
+  "Transportation Ip Holdings, Llc",
+  "Marcin Golec",
+  "Берингер Аэро",
+  "Brembo S.P.A.",
+  "Safe Effect Pty Ltd",
+  "重庆隆鑫机车有限公司",
+  "温芫鋐",
+  "溫芫鋐",
+  "溫芫鋐",
+  "Sram, Llc",
+  "山东国晶新材料有限公司",
+  "株式会社シマノ",
+  "Wabtec Hauts-De-France",
+  "Hl Mando Corporation",
+  "比亚迪股份有限公司",
+  "Morgan Crossley & Co Ltd",
+  "Stablor Ets",
+  "Mathauser William R",
+  "Yamaha Motor Co Ltd",
+  "Tokico Ltd.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Pelfrey Rick D",
+  "Exedy Corp",
+  "Chen; Jack",
+  "W Mathauser",
+  "Lewis Nathanial H",
+  "Akebono Brake Ind Co Ltd",
+  "Hartmann, Gerhard, 3500 Kassel",
+  "曙ブレーキ工業株式会社",
+  "勝也 森田",
+  "Morgan Crossley & Co Ltd",
+  "Stablor Ets",
+  "Mathauser William R",
+  "Tokico Ltd.",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Yamaha Motor Co Ltd",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Pelfrey Rick D",
+  "Exedy Corp",
+  "Chen; Jack",
+  "Luc Themelin",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "O'rourke Thomas W",
+  "Ingalls Engineering Company, Inc.",
+  "Ingalls Eng Co Inc",
+  "Roy Eastham",
+  "Honeywell International Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Magnivista, Inc.",
+  "Hard Brakes, Inc.",
+  "Akebono Corporation",
+  "Akebono Brake Corporation",
+  "Chien Jung Tseng",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Toyota Jidosha Kabushiki Kaisha",
+  "Yuan-Hung WEN",
+  "Wen Yuan-Hung",
+  "Chien Jung Tseng",
+  "光阳工业股份有限公司",
+  "Campagnolo S.r.l.",
+  "Tektro Technology Corporation",
+  "Tektro Technology Corporation",
+  "Marcin Golec",
+  "Brembo S.P.A.",
+  "Westinghouse Air Brake Technologies Corporation",
+  "Transportation Ip Holdings, Llc",
+  "Westinghouse Air Brake Technologies Corporation",
+  "Transportation Ip Holdings, Llc",
+  "Westinghouse Air Brake Technologies Corporation",
+  "Beringer Aero",
+  "Beringer Aero",
+  "Берингер Аэро",
+  "Marcin Golec"
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US09/293,647",
+ "priority_date": "1999-04-17",
+ "filing_date": "1999-04-17",
+ "publication_date": "2001-03-27",
+ "grant_date": "2001-03-27",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2019-04-17",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A brake pad for a bicycle includes a backing plate having a front surface, a rear surface, and a friction pad disposed on the front surface of the backing plate. The rear surface of the backing plate includes a groove to facilitate heat dissipation caused by friction between the friction pad and the brake disc.",
+ "family": [
+  "CN1270906A",
+  "CN1318259C",
+  "DE60006887D1",
+  "DE60006887T2",
+  "EP1046575A2",
+  "EP1046575A3",
+  "EP1046575B1",
+  "JP2000310262A",
+  "JP3479026B2",
+  "TW464621B",
+  "US6206151B1"
+ ],
+ "cites": [
+  {
+   "pn": "GB360548A",
+   "title": "Improvements in or relating to friction linings and surfaces"
+  },
+  {
+   "pn": "FR1242605A",
+   "title": "Improvements to brake linings"
+  },
+  {
+   "pn": "US4036333A",
+   "title": "Bicycle brake shoe with heat dissipating means"
+  },
+  {
+   "pn": "JPS60157522A",
+   "title": "Disc brake for vehicle"
+  },
+  {
+   "pn": "US4537292A",
+   "title": "Friction pad assembly for a disc brake"
+  },
+  {
+   "pn": "US4703839A",
+   "title": "Brake device for motor vehicles"
+  },
+  {
+   "pn": "US4732241A",
+   "title": "Disc brake apparatus"
+  },
+  {
+   "pn": "US5259483A",
+   "title": "Low profile disk brake caliper"
+  },
+  {
+   "pn": "JPH11218163A",
+   "title": "Brake pad"
+  },
+  {
+   "pn": "US6068090A",
+   "title": "Braking device for a bicycle"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20050269167A1",
+   "title": "Bicycle disk brake pad with welded and adhesively bonded layers"
+  },
+  {
+   "pn": "US20060011425A1",
+   "title": "Braking surface cooling assembly and brake performance enhancing methods"
+  },
+  {
+   "pn": "US20070034462A1",
+   "title": "Ventilated brake pads"
+  },
+  {
+   "pn": "US20080156600A1",
+   "title": "Backing plate and method of making"
+  },
+  {
+   "pn": "US20120152610A1",
+   "title": "Ventilated Heat Shield"
+  },
+  {
+   "pn": "US20130146409A1",
+   "title": "Heat transfer preventer"
+  },
+  {
+   "pn": "US8550220B2",
+   "title": "Bicycle brake pad"
+  },
+  {
+   "pn": "US20140060984A1",
+   "title": "Integrally-Formed Heat-Dissipating Brake Pad Structure"
+  },
+  {
+   "pn": "US20150211590A1",
+   "title": "Brake Pad Heat-Dissipating Structure"
+  },
+  {
+   "pn": "EP2905500A3",
+   "title": "Heat-dissipation structure of brake pad"
+  },
+  {
+   "pn": "US20160131208A1",
+   "title": "Disk brake device and pair of brake pads"
+  },
+  {
+   "pn": "CN105587804A",
+   "title": "Motorcycle disc brake structure"
+  },
+  {
+   "pn": "EP3415411A2",
+   "title": "Pad for a bicycle disc brake and bicycle disc brake assembly comprising such a pad"
+  },
+  {
+   "pn": "US20210009231A1",
+   "title": "Bicycle caliper, bicycle caliper control method, and bicycle caliper control system"
+  },
+  {
+   "pn": "EP3967585A1",
+   "title": "Brake pad for a bicycle or a motorbike disc brake assembly"
+  },
+  {
+   "pn": "US20220299076A1",
+   "title": "Brake systems having back plates with thermal management features"
+  },
+  {
+   "pn": "USD988214S1",
+   "title": "Brake shoe with thermal management features"
+  },
+  {
+   "pn": "WO2023144456A1",
+   "title": "Brake pad with optimised cooling"
+  },
+  {
+   "pn": "US20230279915A1",
+   "title": "Brake systems having back plates with thermal management features"
+  },
+  {
+   "pn": "EP4306820A1",
+   "title": "Brake pad for a bicycle or a motorbike disc brake assembly"
+  },
+  {
+   "pn": "RU2859151C2",
+   "title": "Brake pad with optimised cooling"
+  },
+  {
+   "pn": "US12692918B2",
+   "title": "Braking band of a disc brake disc"
+  }
+ ],
+ "events": [
+  {
+   "date": "1999-04-17",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "1999-04-17",
+   "type": "priority",
+   "title": "Priority to US09/293,647"
+  },
+  {
+   "date": "1999-06-11",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO, INC."
+  },
+  {
+   "date": "2000-03-16",
+   "type": "priority",
+   "title": "Priority to TW089104845A"
+  },
+  {
+   "date": "2000-04-14",
+   "type": "priority",
+   "title": "Priority to CNB001068091A"
+  },
+  {
+   "date": "2000-04-14",
+   "type": "priority",
+   "title": "Priority to DE60006887T"
+  },
+  {
+   "date": "2000-04-14",
+   "type": "priority",
+   "title": "Priority to EP00108273A"
+  },
+  {
+   "date": "2000-04-14",
+   "type": "priority",
+   "title": "Priority to JP2000113610A"
+  },
+  {
+   "date": "2001-03-27",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2001-03-27",
+   "type": "publication",
+   "title": "Publication of US6206151B1"
+  },
+  {
+   "date": "2019-04-17",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

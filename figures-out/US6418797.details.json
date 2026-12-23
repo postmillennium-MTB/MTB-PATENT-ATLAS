@@ -1,0 +1,986 @@
+{
+ "number": "US6418797",
+ "title": "Apparatus and method for sensing power in a bicycle",
+ "inventors": [
+  "Jesse Ambrosina",
+  "Gerhard Pawelka"
+ ],
+ "assignee_original": [
+  "Graber Products Inc",
+  "Eduard Wille GmbH &amp; Co, 42349 Wuppertal",
+  "Siemens Vdo Automotive Corporation",
+  "Jui Chen",
+  "Lanham Gregory T.",
+  "Kolda Clint D",
+  "Saris Cycling Group Inc",
+  "Watson Edward M",
+  "Wyatt Roland J",
+  "Blau David A",
+  "Watson Edward M",
+  "Saris Cycling Group, Inc.",
+  "George Costa",
+  "Mts Systems Corporation",
+  "Campagnolo S.R.L.",
+  "James Meyer",
+  "Idbike",
+  "Grand Valley State University",
+  "James Isaac Meyer",
+  "Saris Cycling Group, Inc.",
+  "George David O'neill",
+  "Roessingh Jordan R",
+  "Scott B. Radow",
+  "Silicon Valley Micro E Corporation",
+  "Lassanske Todd W",
+  "Saris Cycling Group, Inc.",
+  "J. D. Components Co., Ltd.",
+  "Smart Patent Limited",
+  "Matra Manufacturing & Services",
+  "Yun-Lung Hsiao",
+  "Mavic S.A.S.",
+  "Foundation Fitness, LLC",
+  "Watteam Ltd",
+  "合肥美亚光电技术股份有限公司",
+  "Grassi Michael J",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Massachusetts Institute Of Technology",
+  "Watteam Ltd.",
+  "Saris Cycling Group, Inc.",
+  "Belon Engineering, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Christmann H Aaron",
+  "Shimano Inc.",
+  "H. Aaron Christmann",
+  "H. Aaron Christmann",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Silicon Valley Micro E Corp",
+  "Fitbit, Inc.",
+  "Shimano Inc.",
+  "Mando Corporation",
+  "Wuxi Aimeike Power Machinery Company Limited",
+  "Shimano Inc.",
+  "Fitbit, Inc.",
+  "Tau Orthopedics, Llc",
+  "Shimano Inc.",
+  "Mavic S.A.S.",
+  "Kurt Manufacturing Company, Inc.",
+  "Brunswick Corporation",
+  "株式会社スカイワークス",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Specialized Bicycle Components Inc",
+  "深圳市奥酷曼智能技术有限公司",
+  "MedHab, LLC",
+  "Tau Orthopedics, Llc",
+  "Tau Orthopedics, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Crew Innovations, Llc",
+  "Mavic S.A.S.",
+  "Fitbit, Inc.",
+  "Fasteners For Retail, Inc.",
+  "Nidec Copal Electronics Corporation",
+  "Scott B. Radow",
+  "Shimano Inc.",
+  "Mavic Sas",
+  "Kclamber Electric Technology Corp",
+  "Sram, Llc",
+  "TQ-Systems GmbH",
+  "Eaton Intelligent Power Limited",
+  "Fitbit, Inc.",
+  "Tq系统公司",
+  "テークー－ジステームス ゲーエムベーハー",
+  "Shih-Hao Lai",
+  "Fasteners For Retail, Inc.",
+  "Fasteners For Retail, Inc.",
+  "Shimano Inc.",
+  "Fasteners For Retail, Inc.",
+  "Fasteners For Retail, Inc.",
+  "Fasteners For Retail, Inc.",
+  "Sram, Llc",
+  "日商島野股份有限公司",
+  "Shimano Inc.",
+  "Fasteners For Retail, Inc.",
+  "Gen-Probe Incorporated",
+  "Idbike",
+  "Jean-Yves Dube",
+  "Idbike",
+  "Stephen Davidson",
+  "Volkswagen Aktiengesellschaft",
+  "パナソニック株式会社",
+  "li-he Yao",
+  "Slipstream Bicycles, Llc",
+  "Schaeffler Technologies AG & Co. KG",
+  "日本電産コパル電子株式会社",
+  "Commissariat Energie Atomique",
+  "Texaco Inc",
+  "Motorola Inc",
+  "Lear Siegler, Inc.",
+  "Weber Milton N",
+  "Keiper Trainingsysteme Gmbh & Co.",
+  "Volkswagenwerk Ag",
+  "Exxon Research Engineering Co",
+  "Sachs Systemtechnik Gmbh, 8720 Schweinfurt",
+  "Morrison Thomas R",
+  "Wilkinson Rubber Linatex Limited",
+  "Teodoro Carnielli",
+  "Ste Look",
+  "Ulrich Rohs",
+  "STE Look rue de la Pigue",
+  "Ste Look",
+  "Ste Look",
+  "Witte Don C",
+  "Cline David J",
+  "Look, S.A.",
+  "Lucking William M",
+  "Sale Darryl L",
+  "William G. Scholder",
+  "Bower Grant L",
+  "British Autogard",
+  "Amtec Corporation",
+  "Texaco Inc",
+  "Motorola Inc",
+  "Lear Siegler, Inc.",
+  "Weber Milton N",
+  "Keiper Trainingsysteme Gmbh & Co.",
+  "Volkswagenwerk Ag",
+  "Wilkinson Rubber Linatex Limited",
+  "Morrison Thomas R",
+  "Exxon Research Engineering Co",
+  "Sachs Systemtechnik Gmbh, 8720 Schweinfurt",
+  "Teodoro Carnielli",
+  "Ste Look",
+  "Ulrich Rohs",
+  "STE Look rue de la Pigue",
+  "Ste Look",
+  "Ste Look",
+  "Look, S.A.",
+  "Witte Don C",
+  "Cline David J",
+  "Lucking William M",
+  "William G. Scholder",
+  "Sale Darryl L",
+  "Bower Grant L",
+  "Amtec Corporation",
+  "British Autogard",
+  "Matra Manufacturing & Services",
+  "Siegfried Herbold",
+  "Eduard Wille Gmbh & Co Kg",
+  "Eduard Wille GmbH &amp; Co, 42349 Wuppertal",
+  "Siemens Vdo Automotive Corporation",
+  "Siemens Vdo Automotive Corporation",
+  "Jui Chen",
+  "Transceiving System Technology Corp.",
+  "Lanham Gregory T.",
+  "Forza, Inc.",
+  "Kolda Clint D",
+  "Saris Cycling Group Inc",
+  "Lassanske Todd W",
+  "Idbike",
+  "Idbike C.V.",
+  "爱德拜克私人有限公司",
+  "George Costa",
+  "Watson Edward M",
+  "Saris Cycling Group, Inc.",
+  "Saris Cycling Group Inc",
+  "Saris Cycling Group, Inc.",
+  "Wyatt Roland J",
+  "Blau David A",
+  "Scott B. Radow",
+  "Saris Cycling Group Inc",
+  "Watson Edward M",
+  "Saris Cycling Group, Inc.",
+  "Saris Cycling Group, Inc.",
+  "Mts Systems Corporation",
+  "Mts Systems Corporation",
+  "Sram, Llc",
+  "James Isaac Meyer",
+  "Sram, Llc",
+  "Campagnolo, S.R.L.",
+  "坎培诺洛有限公司",
+  "Campagnolo S.R.L.",
+  "Scott B. Radow",
+  "James Meyer",
+  "Sram, Llc",
+  "Grand Valley State University",
+  "Grand Valley State University",
+  "Saris Cycling Group, Inc.",
+  "George David O'neill",
+  "Garmin Switzerland Gmbh",
+  "Saris Cycling Group, Inc.",
+  "Saris Cycling Group, Inc., Madison",
+  "Roessingh Jordan R",
+  "Saris Cycling Group, Inc.",
+  "Saris Cycling Group, Inc.",
+  "Laser Spoke Limited",
+  "Smart Patent Limited",
+  "Belon Engineering, Inc.",
+  "Silicon Valley Micro E Corporation",
+  "Silicon Valley Micro E Corporation",
+  "Saris Cycling Group, Inc.",
+  "Lassanske Todd W",
+  "Saris Cycling Group, Inc.",
+  "Silicon Valley Micro E Corp",
+  "Fitbit, Inc.",
+  "Yun-Lung Hsiao",
+  "Yun-Lung Hsiao",
+  "J. D. Components Co., Ltd.",
+  "Foundation Fitness, LLC",
+  "Foundation Fitness, LLC",
+  "Foundation Fitness, LLC",
+  "玛维克简易股份公司",
+  "Mavic S.A.S.",
+  "Mavic S.A.S.",
+  "Mavic Sas",
+  "Mavic S.A.S.",
+  "Watteam Ltd",
+  "Watteam Ltd",
+  "MedHab, LLC",
+  "Saris Cycling Group, Inc.",
+  "Shimano, Inc.",
+  "Michael J. Grassi",
+  "Michael J. Grassi",
+  "Grassi Michael J",
+  "株式会社岛野",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Kk",
+  "Shimano Kk",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Massachusetts Institute Of Technology",
+  "Massachusetts Institute Of Technology",
+  "合肥美亚光电技术股份有限公司",
+  "Fitbit, Inc.",
+  "Fitbit, Inc.",
+  "Fitbit, Inc.",
+  "Fitbit, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "島野股份有限公司",
+  "Shimano Inc.",
+  "Brunswick Corporation",
+  "Brunswick Corporation",
+  "Brunswick Corporation",
+  "Brunswick Corporation",
+  "Mavic S.A.S.",
+  "Christmann H Aaron",
+  "H. Aaron Christmann",
+  "H. Aaron Christmann",
+  "Kurt Manufacturing Company, Inc.",
+  "Kurt Manufacturing Company, Inc.",
+  "Watteam Ltd.",
+  "Sram, Llc",
+  "Fitbit, Inc.",
+  "Fitbit, Inc.",
+  "Wuxi Aimeike Power Machinery Company Limited",
+  "Wuxi Aimeike Power Machinery Company Limited",
+  "Mando Corporation",
+  "Tau Orthopedics, Llc",
+  "Crew Innovations, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "摩特動力工業股▲ふん▼有限公司Ｍｏｔｉｖｅ Ｐｏｗｅｒ Ｉｎｄｕｓｔｒｙ Ｃｏ．，Ｌｔｄ．",
+  "株式会社スカイワークス",
+  "Tau Orthopedics, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components Inc",
+  "Specialized Bicycle Components Inc",
+  "Fitbit, Inc.",
+  "Fitbit, Inc.",
+  "Tau Orthopedics, Llc",
+  "深圳市奥酷曼智能技术有限公司",
+  "深圳市奥酷曼智能技术有限公司",
+  "Fasteners For Retail, Inc.",
+  "Fasteners For Retail, Inc.",
+  "Fasteners For Retail, Inc.",
+  "Fasteners For Retail, Inc.",
+  "Nidec Copal Electronics Corporation",
+  "Nidec Copal Electronics Corporation",
+  "Scott B. Radow",
+  "Fasteners For Retail, Inc.",
+  "Fasteners For Retail, Inc.",
+  "Mavic Group",
+  "Mavic Group",
+  "Mavic Sas",
+  "Mavic Sas",
+  "马威克集团公司",
+  "Mavic S.A.S.",
+  "Mavic S.A.S.",
+  "马威克集团公司",
+  "Mavic Group",
+  "Kclamber Electric Technology Corp",
+  "Kclamber Electric Technology Corp",
+  "Fasteners For Retail, Inc.",
+  "Fasteners For Retail, Inc.",
+  "Fasteners For Retail, Inc.",
+  "Fasteners For Retail, Inc.",
+  "Fasteners For Retail, Inc.",
+  "Fasteners For Retail, Inc.",
+  "Fasteners For Retail, Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Tq-Systems Gmbh",
+  "テークー－ジステームス ゲーエムベーハー",
+  "Tq系统公司",
+  "Shimano Inc.",
+  "日商島野股份有限公司",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "TQ-Systems GmbH",
+  "TQ-Systems GmbH",
+  "TQ-Systems GmbH",
+  "Fasteners For Retail, Inc.",
+  "Fasteners For Retail, Inc.",
+  "Eaton Intelligent Power Limited",
+  "Eaton Intelligent Power Limited",
+  "Sram, Llc",
+  "Shih-Hao Lai"
+ ],
+ "assignee_current": [
+  "TUNE Corp",
+  "Graber Products Inc"
+ ],
+ "application": "US09/102,940",
+ "priority_date": "1998-03-04",
+ "filing_date": "1998-06-23",
+ "publication_date": "2002-07-16",
+ "grant_date": "2002-07-16",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2018-06-23",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A measuring apparatus and method for measuring power in a bicycle are described. The hub of the driven wheel of the bicycle includes one or more components such as an inner hub member, an outer hub member or a linking member which couple the rotational torque through the wheel to rotate the wheel. A sensor such as one or more strain gauges is mounted on one of the components that couple torque through the wheel such that strain in the torque coupling component is detected. The detected strain is used to determine applied torque which is used to determine power applied to the driven wheel of the bicycle. Because the torque coupling component is mounted in the hub in the path along which torque is coupled through the wheel, the sensor rotates with the wheel as it detects the applied torque.",
+ "family": [
+  "ATE310235T1",
+  "AU2892799A",
+  "DE69928397D1",
+  "DE69928397T2",
+  "EP1082592A1",
+  "EP1082592B1",
+  "US6418797B1",
+  "WO1999045350A1"
+ ],
+ "cites": [
+  {
+   "pn": "US3599482A",
+   "title": "Heavy duty dynamic torque measuring device"
+  },
+  {
+   "pn": "US3927559A",
+   "title": "Torque measuring means for miniature watch motors or the like"
+  },
+  {
+   "pn": "US4020918A",
+   "title": "Manually operable automatically controlled vehicle with power steering"
+  },
+  {
+   "pn": "US4062421A",
+   "title": "Bicycle drive system"
+  },
+  {
+   "pn": "US4141248A",
+   "title": "Ergometers"
+  },
+  {
+   "pn": "US4297877A",
+   "title": "Force measuring hub"
+  },
+  {
+   "pn": "GB2109568A",
+   "title": "Measuring torque on a vehicle wheel"
+  },
+  {
+   "pn": "DE3150149A1",
+   "title": "Vehicle propelled by muscle power"
+  },
+  {
+   "pn": "US4423630A",
+   "title": "Cyclic power monitor"
+  },
+  {
+   "pn": "US4436433A",
+   "title": "Blending of fluid materials"
+  },
+  {
+   "pn": "US4625551A",
+   "title": "Device for detecting the developed power in home pedalling apparatus for bicycles"
+  },
+  {
+   "pn": "US4811612A",
+   "title": "Method and device for measuring the torque transmitted by the driving wheel of a cycle and a cycle equipped with said device"
+  },
+  {
+   "pn": "US4875379A",
+   "title": "Apparatus for measuring the torque of an operating shaft"
+  },
+  {
+   "pn": "US4966380A",
+   "title": "Driving wheel for a bicycle or the like, including a sensor for measuring the transmitted torque, and a bicycle equipped with such a wheel"
+  },
+  {
+   "pn": "US5016478A",
+   "title": "Method for measuring the torque transmitted to the driving wheel of a cycle or like vehicle and a device for carrying out said method"
+  },
+  {
+   "pn": "US5018392A",
+   "title": "Method and system for zero-resetting of a torque-measuring device, especially on a cycle or like vehicle"
+  },
+  {
+   "pn": "US5027303A",
+   "title": "Measuring apparatus for pedal-crank assembly"
+  },
+  {
+   "pn": "US5031455A",
+   "title": "Bicycle power meter"
+  },
+  {
+   "pn": "US5065633A",
+   "title": "Apparatus for the measurement of drive torques"
+  },
+  {
+   "pn": "US5167159A",
+   "title": "Tension transducer"
+  },
+  {
+   "pn": "US5202627A",
+   "title": "Pedaling monitor for displaying instantaneous pedal velocity and position"
+  },
+  {
+   "pn": "US5256115A",
+   "title": "Electronic flywheel and clutch for exercise apparatus"
+  },
+  {
+   "pn": "US5257540A",
+   "title": "Portable apparatus for measuring force and power supplied to a pedal-driven cycle"
+  },
+  {
+   "pn": "GB2286055A",
+   "title": "Torque indicating device"
+  },
+  {
+   "pn": "US5591908A",
+   "title": "Torque monitor for training bicyclists"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "DE20210645U1",
+   "title": "Test device with integrated signal processing"
+  },
+  {
+   "pn": "US20040045374A1",
+   "title": "Coupler for torque sensor"
+  },
+  {
+   "pn": "US20040200294A1",
+   "title": "Pedal force sensing apparatus for an electric bicycle"
+  },
+  {
+   "pn": "US20050178210A1",
+   "title": "Load measurement apparatus and methods utilizing torque sensitive link for pedal powered devices"
+  },
+  {
+   "pn": "US20050275561A1",
+   "title": "Enclosed operating characteristic sensor for a bicycle component including an emitter for emitting an operating characteristic signal"
+  },
+  {
+   "pn": "WO2006015284A3",
+   "title": "Exercise device with power input measuring capability and user applied resistance mechanism"
+  },
+  {
+   "pn": "US20060234840A1",
+   "title": "Closed loop control of resistance in a resistance-type exercise system"
+  },
+  {
+   "pn": "US20060248965A1",
+   "title": "Systems and methods of power output measurement"
+  },
+  {
+   "pn": "US20070149364A1",
+   "title": "Exercise device"
+  },
+  {
+   "pn": "US20070170688A1",
+   "title": "Real-Time Bicycle-Mounted Pedal Stroke Power Analysis System"
+  },
+  {
+   "pn": "EP1814051A2",
+   "title": "Remote biometric/positional feedback system"
+  },
+  {
+   "pn": "US7257468B1",
+   "title": "Apparatus and method for measuring dynamic parameters for a driven wheel"
+  },
+  {
+   "pn": "US20080034894A1",
+   "title": "Transducer for a rotating body"
+  },
+  {
+   "pn": "US20080236293A1",
+   "title": "Instrument-equipped bicycle component and detection unit for equipping such a component"
+  },
+  {
+   "pn": "US20090119032A1",
+   "title": "Crankset based bicycle power measurement"
+  },
+  {
+   "pn": "US20090120211A1",
+   "title": "Method and Device for Measuring the Chain Force in a Bicycle"
+  },
+  {
+   "pn": "US20090120210A1",
+   "title": "Bicycle torque measuring system"
+  },
+  {
+   "pn": "US20090120208A1",
+   "title": "Crankset based bicycle power measurement"
+  },
+  {
+   "pn": "WO2007115073A3",
+   "title": "Power meter for deriving elevational changes of a bicycle ride"
+  },
+  {
+   "pn": "US20100024590A1",
+   "title": "System and device for measuring and analyzing forces applied by a cyclist on a pedal of a bicycle"
+  },
+  {
+   "pn": "US20100050785A1",
+   "title": "Cassette-Based Power Meter"
+  },
+  {
+   "pn": "US7833135B2",
+   "title": "Stationary exercise equipment"
+  },
+  {
+   "pn": "US20110040500A1",
+   "title": "Bicycle power meter with frame mounted sensor"
+  },
+  {
+   "pn": "US20110120232A1",
+   "title": "Rear Hub Power Meter For A Bicycle"
+  },
+  {
+   "pn": "US7975561B1",
+   "title": "Chain ring power sensor for a bicycle"
+  },
+  {
+   "pn": "US8091674B1",
+   "title": "Torque detecting system for bottom bracket axle of power-assisted bicycle and two-phase signal transmitting method using the same"
+  },
+  {
+   "pn": "US20120022800A1",
+   "title": "Method and Apparatus for Measuring Torque Transmitted by Driven Wheel of a Cycle or the Like Vehicle"
+  },
+  {
+   "pn": "USRE43232E1",
+   "title": "Electrically powered vehicles or bicycles having motor and power supply contained within wheels"
+  },
+  {
+   "pn": "US20120152033A1",
+   "title": "Chain force measuring device for mounting on a bicycle"
+  },
+  {
+   "pn": "EP2487099A1",
+   "title": "Torque-measuring hub, system for measuring power and cycle wheel provided with such a hub or such a system"
+  },
+  {
+   "pn": "US20120214646A1",
+   "title": "Apparatus, system and method for power measurement"
+  },
+  {
+   "pn": "WO2012111007A1",
+   "title": "A device, method and system for add on attachment of applied force strain sensor onto exercise equipment"
+  },
+  {
+   "pn": "CN102661961A",
+   "title": "Tire supporting device and tire clamping detection device using same"
+  },
+  {
+   "pn": "WO2013012870A1",
+   "title": "Torque sensor"
+  },
+  {
+   "pn": "US20130054088A1",
+   "title": "Bicycle-use measuring apparatus and control method"
+  },
+  {
+   "pn": "DE102012016899A1",
+   "title": "Fahrradhecknabe"
+  },
+  {
+   "pn": "DE102012016900A1",
+   "title": "Fahrradhecknabe"
+  },
+  {
+   "pn": "DE102012016903A1",
+   "title": "Fahrradhecknabe"
+  },
+  {
+   "pn": "CN102963485A",
+   "title": "Hub for rear wheel of bicycle"
+  },
+  {
+   "pn": "US20130157804A1",
+   "title": "Methods and apparatus for flexure-based torque sensor in a bicycle"
+  },
+  {
+   "pn": "DE202013103644U1",
+   "title": "An apparatus and system for attachment mounting a strain gauge for an applied force on an exercise device"
+  },
+  {
+   "pn": "US8607647B1",
+   "title": "Bicycle power sensing system"
+  },
+  {
+   "pn": "US20140039745A1",
+   "title": "Smart Electrical Wheel for Electrical Bikes"
+  },
+  {
+   "pn": "US8650972B2",
+   "title": "Sensor apparatus for a bicycle hub"
+  },
+  {
+   "pn": "US8651993B1",
+   "title": "Bicycle drive unit"
+  },
+  {
+   "pn": "US8825279B2",
+   "title": "Bicycle power sensing apparatus"
+  },
+  {
+   "pn": "WO2014145277A1",
+   "title": "Rotatable torque-measuring apparatus and method"
+  },
+  {
+   "pn": "US8972086B2",
+   "title": "Bicycle drive apparatus"
+  },
+  {
+   "pn": "US8984962B2",
+   "title": "Rotatable torque-measuring apparatus and method"
+  },
+  {
+   "pn": "US8984963B2",
+   "title": "Rotatable torque-measuring apparatus and method"
+  },
+  {
+   "pn": "US9017201B2",
+   "title": "Bicycle drive unit"
+  },
+  {
+   "pn": "US9090123B2",
+   "title": "Bicycle rear hub"
+  },
+  {
+   "pn": "US9090300B2",
+   "title": "Bicycle-use measuring apparatus and control method"
+  },
+  {
+   "pn": "TWI494773B",
+   "title": "Bicycle power meter device with frame mounted sensor"
+  },
+  {
+   "pn": "US20150314166A1",
+   "title": "Use of gyroscopes in personal fitness tracking devices and bicycling activities"
+  },
+  {
+   "pn": "US9221517B2",
+   "title": "Bicycle rear hub"
+  },
+  {
+   "pn": "US9221516B1",
+   "title": "Hub motor structure"
+  },
+  {
+   "pn": "US20160107720A1",
+   "title": "Mid-motor drive system for an electric bicycle"
+  },
+  {
+   "pn": "US9322725B2",
+   "title": "Pedaling force measurement device"
+  },
+  {
+   "pn": "US9410979B2",
+   "title": "Hybrid angular motion sensors"
+  },
+  {
+   "pn": "TWI549854B",
+   "title": "Bicycle rear wheel quick release structure"
+  },
+  {
+   "pn": "WO2016154287A1",
+   "title": "Toning garment with modular resistance unit docking platforms"
+  },
+  {
+   "pn": "US20160311500A1",
+   "title": "Bicycle control system"
+  },
+  {
+   "pn": "US9599526B2",
+   "title": "Torque-measuring hub, power-measuring system, cycle wheel equipped with such a hub or system, and measuring method using such a hub"
+  },
+  {
+   "pn": "US9610474B1",
+   "title": "Bicycle trainer with roller speed sensor"
+  },
+  {
+   "pn": "US20170128763A1",
+   "title": "Methods and apparatus to power an exercise machine"
+  },
+  {
+   "pn": "JP2017129364A",
+   "title": "Torque sensor, torque sensor unit, and penetrometer"
+  },
+  {
+   "pn": "US9784628B1",
+   "title": "Bicycle power meter"
+  },
+  {
+   "pn": "US20170292881A1",
+   "title": "Bicycle power meter"
+  },
+  {
+   "pn": "GB2551648A",
+   "title": "Bicycle wheel hub with power meter"
+  },
+  {
+   "pn": "CN108036889A",
+   "title": "End contact torque sensor and Moped Scooter"
+  },
+  {
+   "pn": "US10004946B2",
+   "title": "System and method for monitoring power applied to a bicycle"
+  },
+  {
+   "pn": "US10124205B2",
+   "title": "Toning garment with modular resistance unit docking platforms"
+  },
+  {
+   "pn": "WO2018209144A1",
+   "title": "Wearable resistance device with power monitoring"
+  },
+  {
+   "pn": "US10279864B2",
+   "title": "Bicycle power meter"
+  },
+  {
+   "pn": "US10343745B2",
+   "title": "Bicycle crank arm and chainring carrier assembly"
+  },
+  {
+   "pn": "US10610725B2",
+   "title": "Apparatus and method for increased realism of training on exercise machines"
+  },
+  {
+   "pn": "WO2020212658A1",
+   "title": "Force measurement sensor"
+  },
+  {
+   "pn": "US10918907B2",
+   "title": "Automatic detection and quantification of swimming"
+  },
+  {
+   "pn": "US20210093100A1",
+   "title": "Anti-theft hook with integrated loss prevention functionality"
+  },
+  {
+   "pn": "US20210325264A1",
+   "title": "Elastic body and force sensor using the same"
+  },
+  {
+   "pn": "US11364419B2",
+   "title": "Exercise equipment with music synchronization"
+  },
+  {
+   "pn": "DE102021213192A1",
+   "title": "BICYCLE PART AND METHOD OF MAKING A BICYCLE PART"
+  },
+  {
+   "pn": "US20220219779A1",
+   "title": "Force measurement sensor for a crankset"
+  },
+  {
+   "pn": "US20220299388A1",
+   "title": "Dynamic torque sensing device of thread-on freewheel structure"
+  },
+  {
+   "pn": "US11511826B2",
+   "title": "Bicycle axle assembly including a power meter"
+  },
+  {
+   "pn": "EP4124556A1",
+   "title": "Motor unit and electrically-assisted bicycle"
+  },
+  {
+   "pn": "WO2023083495A1",
+   "title": "Cable gland with torque sensor"
+  },
+  {
+   "pn": "US11676717B2",
+   "title": "Portable monitoring devices and methods of operating same"
+  },
+  {
+   "pn": "CN116783112A",
+   "title": "External force measurement system, measurement method and electric assist bicycle"
+  },
+  {
+   "pn": "JP2024504269A",
+   "title": "External force measurement system, measurement method, and electrically assisted bicycle"
+  },
+  {
+   "pn": "US20240210259A1",
+   "title": "Torque sensing device for electric assisted bicycle"
+  },
+  {
+   "pn": "US12137819B2",
+   "title": "Anti-theft pusher with incremental distance detection"
+  },
+  {
+   "pn": "US12144438B2",
+   "title": "Anti-theft retail merchandise pusher with remote alarm feature"
+  },
+  {
+   "pn": "US12246791B2",
+   "title": "Bicycle part and method of forming bicycle part"
+  },
+  {
+   "pn": "US12307865B2",
+   "title": "Anti-theft device with remote alarm feature"
+  },
+  {
+   "pn": "US12437262B2",
+   "title": "Anti-sweeping hook with integrated inventory monitoring and/or loss prevention functionality"
+  },
+  {
+   "pn": "US12433428B2",
+   "title": "Anti-sweeping hook with integrated inventory monitoring and/or loss prevention functionality"
+  },
+  {
+   "pn": "US12496504B2",
+   "title": "Bicycle trainer torque measurement device"
+  },
+  {
+   "pn": "TWI918787B",
+   "title": "Hub assembly for human-powered vehicle and electrical component used in the hub assembly"
+  },
+  {
+   "pn": "US12617485B2",
+   "title": "Hub assembly for human-powered vehicle"
+  },
+  {
+   "pn": "US12778318B2",
+   "title": "Anti-theft pusher with incremental distance detection"
+  }
+ ],
+ "events": [
+  {
+   "date": "1998-06-23",
+   "type": "filed",
+   "title": "Application filed by Graber Products Inc"
+  },
+  {
+   "date": "1998-06-23",
+   "type": "priority",
+   "title": "Priority to US09/102,940"
+  },
+  {
+   "date": "1999-02-03",
+   "type": "reassignment",
+   "title": "Assigned to IMPERIAL BANK"
+  },
+  {
+   "date": "1999-03-03",
+   "type": "priority",
+   "title": "Priority to EP99909803A"
+  },
+  {
+   "date": "1999-03-03",
+   "type": "priority",
+   "title": "Priority to AU28927/99A"
+  },
+  {
+   "date": "1999-03-03",
+   "type": "priority",
+   "title": "Priority to DE69928397T"
+  },
+  {
+   "date": "1999-03-03",
+   "type": "priority",
+   "title": "Priority to AT99909803T"
+  },
+  {
+   "date": "1999-03-03",
+   "type": "priority",
+   "title": "Priority to PCT/US1999/004724"
+  },
+  {
+   "date": "1999-03-08",
+   "type": "reassignment",
+   "title": "Assigned to TUNE CORPORATION"
+  },
+  {
+   "date": "1999-03-22",
+   "type": "reassignment",
+   "title": "Assigned to KHUDARI, OMAR H."
+  },
+  {
+   "date": "2001-06-14",
+   "type": "reassignment",
+   "title": "Assigned to GRABER PRODUCTS, IN."
+  },
+  {
+   "date": "2002-07-16",
+   "type": "publication",
+   "title": "Publication of US6418797B1"
+  },
+  {
+   "date": "2002-07-16",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2018-06-23",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

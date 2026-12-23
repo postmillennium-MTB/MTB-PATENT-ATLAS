@@ -1,0 +1,854 @@
+{
+ "number": "US8011242",
+ "title": "System and device for measuring and analyzing forces applied by a cyclist on a pedal of a bicycle",
+ "inventors": [
+  "George David O'neill",
+  "Clark Farrell Foy",
+  "Timothy S. Clark",
+  "Patrice Gagnon"
+ ],
+ "assignee_original": [
+  "Garmin Switzerland GmbH",
+  "Silicon Valley Micro E Corporation",
+  "Polar Electro Oy",
+  "Look Cycle International",
+  "Momes Gmbh",
+  "Polar Electro Oy",
+  "Doutaz Jerome",
+  "Grassi Michael J",
+  "Club Kong Co., Ltd.",
+  "Polar Electro Oy",
+  "Shimano, Inc.",
+  "Watteam Ltd",
+  "Specialized Bicycle Components, Inc.",
+  "Wellgo Pedal's Corp.",
+  "MedHab, LLC",
+  "Garmin Switzerland Gmbh",
+  "島野股份有限公司",
+  "Wahoo Fitness Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Favero Electronics S.r.l.",
+  "Saris Cycling Group, Inc.",
+  "Foundation Fitness, LLC",
+  "Wellgo Pedal's Corp.",
+  "New Balance Athletics, Inc.",
+  "Motive Power Industry Co., Ltd.",
+  "Shimano Inc.",
+  "Giant Manufacturing Co., Ltd.",
+  "Ford Global Technologies, Llc",
+  "Foundation Fitness, LLC",
+  "Bion Inc.",
+  "Saris Cycling Group, Inc.",
+  "Pioneer Corporation",
+  "Garmin Switzerland Gmbh",
+  "Cheevc Ltd",
+  "Vision Service Plan",
+  "Vision Service Plan",
+  "Icon Health & Fitness, Inc.",
+  "New Balance Athletics, Inc.",
+  "Sense Corp",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Bion Inc.",
+  "Vision Service Plan",
+  "Icon Health & Fitness, Inc.",
+  "Vision Service Plan",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Yu-Yu Chen",
+  "Ifit Inc.",
+  "Beijing Zitiao Network Technology Co., Ltd.",
+  "Bryan L. Striemer",
+  "Saxonar GmbH Projektmanagement, Geräteentwicklung, Hard- und Software",
+  "Wolfgang Petzke",
+  "Breakaway Innovations Pty Ltd",
+  "Alan Francis Cote",
+  "パイオニア株式会社",
+  "Shimano Inc.",
+  "Rotor Componentes Technologicos S.L.",
+  "Bf1 Systems Ltd",
+  "Daniel Shapiro",
+  "Icon Health & Fitness, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "安徽埃力智能科技有限公司",
+  "Storck Bicycle Gmbh",
+  "Airbus Operations GmbH",
+  "爱康保健健身有限公司",
+  "Shimano Inc.",
+  "爱康保健健身有限公司",
+  "Icon Health & Fitness, Inc.",
+  "Garmin Switzerland Gmbh",
+  "Shimano Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Shimano Inc.",
+  "Vision Service Plan",
+  "Icon Health & Fitness, Inc.",
+  "Shimano Inc.",
+  "株式会社ブリヂストン",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "福特全球技术公司",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "美商愛康運動與健康公司",
+  "Wu Pin Sheng",
+  "美商愛康運動與健康公司",
+  "Josef Kevin Lucero Degodoi",
+  "Shimano Inc.",
+  "美商愛康運動與健康公司",
+  "光旴科技股份有限公司",
+  "PalTorc, Inc.",
+  "PalTorc, Inc.",
+  "纳恩博（北京）科技有限公司",
+  "京瓷株式会社",
+  "Marcin GOLEC",
+  "Centre National De La Recherche Scientifique",
+  "Zhor Tech",
+  "Wattbike Ip Ltd",
+  "國立臺灣師範大學",
+  "Mechoptix, Inc.",
+  "京瓷株式会社",
+  "Favero Electronics S R L",
+  "Favero Electronics S R L",
+  "Sram, Llc",
+  "Safran Electrical & Power",
+  "Favero Electronics S R L",
+  "Favero Electronics S R L",
+  "法韦罗电子有限责任公司",
+  "Body Rocket Ltd",
+  "Shimano Inc.",
+  "Favero Electronics S R L",
+  "中国标准化研究院",
+  "Ksr Ip控股有限责任公司",
+  "Porsche Ebike Performance Gmbh",
+  "ミネベアミツミ株式会社",
+  "杨新向",
+  "Look Cycle International",
+  "Charles A Perkins",
+  "Keiper Trainingsysteme Gmbh & Co.",
+  "Ferodo Sa",
+  "Morrison Thomas R",
+  "The Regents Of The University Of California",
+  "Phillips Robert V",
+  "Egon Gelhard",
+  "Ulrich Schoberer",
+  "Ste Look",
+  "STE Look rue de la Pigue",
+  "Forschungsinstitut F. Koerperkultur U. Sport,Dd",
+  "Witte Don C",
+  "Cline David J",
+  "Quent Augspurger",
+  "Forschungsinstitut Fuer Koerperkultur Und Sport,De",
+  "Look, S.A.",
+  "Sale Darryl L",
+  "Bower Grant L",
+  "Petzke, Wolfgang, Dipl.-Ing., 80634 München",
+  "Petzke, Wolfgang, Dipl.-Ing., 80634 München",
+  "Petzke, Wolfgang, Dipl.-Ing., 80634 München",
+  "Gilbert; Raymond D.",
+  "Amtec Corporation",
+  "Mavic Sa",
+  "Jang; Ik-Byong",
+  "Petzke, Wolfgang, Dipl.-Ing., 80634 München",
+  "Morrison; Thomas R.",
+  "Dieter Wiesheu",
+  "Ewert; Bruce",
+  "Industrial Technology Research Institute",
+  "Physical Electronics Laboratory",
+  "Delorme Publishing Company",
+  "Ngk Insulators, Ltd.",
+  "Graber Products, Inc.",
+  "Phatrat Technologies, Inc.",
+  "Phatrat Technologies, Inc.",
+  "Aws Technology Aps",
+  "Hitoshi Matsumoto",
+  "Busch & Müller KG",
+  "Peter Vohryzka",
+  "Moser, Dieter",
+  "Markus Lutz",
+  "Wyatt Roland J",
+  "Matsushita Electric Industrial Co., Ltd.",
+  "Phatrat Technology, Inc.",
+  "Jean-Marc Ferme",
+  "Cycling & Health Tech Industry R & D Center",
+  "Gruben Kreg G",
+  "Watson Edward M",
+  "Albert Mayer",
+  "Zhiyu Pan",
+  "Aipermon Gmbh & Co. Kg",
+  "Apple Inc.",
+  "Scott B. Radow",
+  "Charles A Perkins",
+  "Keiper Trainingsysteme Gmbh & Co.",
+  "Ferodo Sa",
+  "Ferodo Sa",
+  "Morrison Thomas R",
+  "The Regents Of The University Of California",
+  "Egon Gelhard",
+  "Phillips Robert V",
+  "Ste Look",
+  "Ulrich Schoberer",
+  "Quent Augspurger",
+  "STE Look rue de la Pigue",
+  "Look, S.A.",
+  "Forschungsinstitut F. Koerperkultur U. Sport,Dd",
+  "Witte Don C",
+  "Cline David J",
+  "Forschungsinstitut Fuer Koerperkultur Und Sport,De",
+  "Sale Darryl L",
+  "Bower Grant L",
+  "Amtec Corporation",
+  "Delorme Publishing Company",
+  "Petzke, Wolfgang, Dipl.-Ing., 80634 München",
+  "Wolfgang Petzke",
+  "Phatrat Technology, Inc.",
+  "Vock Curtis A",
+  "Phatrat Technology, Inc.",
+  "Phatrat Technologies, Inc.",
+  "Gilbert; Raymond D.",
+  "Petzke, Wolfgang, Dipl.-Ing., 80634 München",
+  "Ewert; Bruce",
+  "Jang; Ik-Byong",
+  "Petzke, Wolfgang, Dipl.-Ing., 80634 München",
+  "Mavic Sa",
+  "Phatrat Technology, Inc.",
+  "Phatrat Technologies, Inc.",
+  "Morrison; Thomas R.",
+  "Physical Electronics Laboratory",
+  "Graber Products, Inc.",
+  "Ngk Insulators, Ltd.",
+  "Petzke, Wolfgang, Dipl.-Ing., 80634 München",
+  "Industrial Technology Research Institute",
+  "Dieter Wiesheu",
+  "Peter Vohryzka",
+  "Aws Technology Aps",
+  "Hitoshi Matsumoto",
+  "Busch & Müller KG",
+  "Matsushita Electric Industrial Co., Ltd.",
+  "Markus Lutz",
+  "Wyatt Roland J",
+  "Cycling & Health Tech Industry R & D Center",
+  "Moser, Dieter",
+  "Jean-Marc Ferme",
+  "Gruben Kreg G",
+  "Watson Edward M",
+  "Albert Mayer",
+  "Zhiyu Pan",
+  "Aipermon Gmbh & Co. Kg",
+  "Scott B. Radow",
+  "Apple Inc.",
+  "Momes Gmbh",
+  "Momes Gmbh",
+  "Silicon Valley Micro E Corporation",
+  "Silicon Valley Micro E Corporation",
+  "Polar Electro Oy",
+  "Polar Electro Oy",
+  "Look Cycle International",
+  "Look Cycle International",
+  "Doutaz Jerome",
+  "Movea",
+  "Club Kong Co., Ltd.",
+  "Club Kong Co., Ltd.",
+  "Foundation Fitness, LLC",
+  "New Balance Athletics, Inc.",
+  "New Balance Athletics, Inc.",
+  "Polar Electric Oy",
+  "Polar Electro Oy",
+  "Polar Electro Oy",
+  "Polar Electro Oy",
+  "Watteam Ltd",
+  "Watteam Ltd",
+  "MedHab, LLC",
+  "MedHab, LLC",
+  "島野股份有限公司",
+  "Grassi Michael J",
+  "Michael J. Grassi",
+  "Foundation Fitness, LLC",
+  "Polar Electro Oy",
+  "Polar Electro Oy",
+  "Shimano, Inc.",
+  "Toshio Tetsuka",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Wellgo Pedal's Corp.",
+  "Icon Health & Fitness, Inc.",
+  "Garmin Switzerland Gmbh",
+  "Saris Cycling Group, Inc.",
+  "Wahoo Fitness Llc",
+  "Wahoo Fitness Llc",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Garmin Switzerland Gmbh",
+  "Cheevc Ltd",
+  "Cheevc Ltd",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Beijing Zitiao Network Technology Co., Ltd.",
+  "Vision Service Plan",
+  "Vision Service Plan",
+  "Vision Service Plan",
+  "Vision Service Plan",
+  "Vision Service Plan",
+  "Vision Service Plan",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Pioneer Corporation",
+  "Saris Cycling Group, Inc.",
+  "Favero Electronics S.r.l.",
+  "Vision Service Plan",
+  "Vision Service Plan",
+  "Motive Power Industry Co., Ltd.",
+  "Icon Health & Fitness, Inc.",
+  "Wellgo Pedal's Corp.",
+  "Icon Health & Fitness, Inc.",
+  "Giant Manufacturing Co., Ltd.",
+  "Giant Manufacturing Co., Ltd.",
+  "Ford Global Technologies, Llc",
+  "Icon Health & Fitness, Inc.",
+  "Bion Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Sense Corporation",
+  "Sense Corp",
+  "Icon Health & Fitness, Inc.",
+  "Ifit Inc.",
+  "Vision Service Plan",
+  "Bion Inc.",
+  "Ifit Inc.",
+  "Yu-Yu Chen",
+  "Yu-Yu Chen",
+  "Bryan L. Striemer",
+  "Saxonar GmbH Projektmanagement, Geräteentwicklung, Hard- und Software"
+ ],
+ "assignee_current": [
+  "Garmin Switzerland GmbH"
+ ],
+ "application": "US12/511,863",
+ "priority_date": "2008-07-29",
+ "filing_date": "2009-07-29",
+ "publication_date": "2011-09-06",
+ "grant_date": "2011-09-06",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2030-01-26",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "According to some embodiments, a sensor device for determining forces exerted by a cyclist on a pedal of a bicycle is provided. The sensor device includes a plurality of sensors coupled to a substrate, and wiring coupled to the sensors and the substrate, wherein the sensors, the substrate, and the wiring are housed inside a pedal spindle coupled to the pedal. The sensor device may also be used in a system for improving a pedaling technique of a cyclist.",
+ "family": [
+  "EP2304403A1",
+  "EP2304403B1",
+  "US20100024590A1",
+  "US8011242B2",
+  "WO2010014242A1"
+ ],
+ "cites": [
+  {
+   "pn": "US667920A",
+   "title": "Bicycle-dynamometer."
+  },
+  {
+   "pn": "US4141248A",
+   "title": "Ergometers"
+  },
+  {
+   "pn": "DE2948774A1",
+   "title": "FORCE MEASURING DEVICE FOR MACHINE WITH EXTENSION, IN PARTICULAR TO MONITOR THE TILTING THEREOF"
+  },
+  {
+   "pn": "US4423630A",
+   "title": "Cyclic power monitor"
+  },
+  {
+   "pn": "US4463433A",
+   "title": "Pedalling efficiency indicator"
+  },
+  {
+   "pn": "US4512567A",
+   "title": "Exercise bicycle apparatus particularly adapted for controlling video games"
+  },
+  {
+   "pn": "US4541500A",
+   "title": "Bicycle, in particular with an electromotor"
+  },
+  {
+   "pn": "DE3722728C1",
+   "title": "Work meter for a crank drive"
+  },
+  {
+   "pn": "US4811612A",
+   "title": "Method and device for measuring the torque transmitted by the driving wheel of a cycle and a cycle equipped with said device"
+  },
+  {
+   "pn": "US4966380A",
+   "title": "Driving wheel for a bicycle or the like, including a sensor for measuring the transmitted torque, and a bicycle equipped with such a wheel"
+  },
+  {
+   "pn": "DD285552A5",
+   "title": "DEVICE FOR LEARNING AN EFFECTIVE TRACKING TECHNOLOGY IN CYCLING"
+  },
+  {
+   "pn": "US5027303A",
+   "title": "Measuring apparatus for pedal-crank assembly"
+  },
+  {
+   "pn": "US5031455A",
+   "title": "Bicycle power meter"
+  },
+  {
+   "pn": "US5050865A",
+   "title": "Cycle training device"
+  },
+  {
+   "pn": "DD294673A5",
+   "title": "PEDAL FOR MEASURING THE TRETKRAFT EXERCISES DURING THE CYCLIC TRACK MOVEMENT IN CYCLING"
+  },
+  {
+   "pn": "US5065633A",
+   "title": "Apparatus for the measurement of drive torques"
+  },
+  {
+   "pn": "US5202627A",
+   "title": "Pedaling monitor for displaying instantaneous pedal velocity and position"
+  },
+  {
+   "pn": "US5257540A",
+   "title": "Portable apparatus for measuring force and power supplied to a pedal-driven cycle"
+  },
+  {
+   "pn": "DE9415162U1",
+   "title": "Electronic device for determining pedaling force"
+  },
+  {
+   "pn": "DE29507357U1",
+   "title": "Device for recording and displaying the pedal force curve on a bicycle"
+  },
+  {
+   "pn": "DE29611344U1",
+   "title": "Measuring device for detecting the forces acting on a bicycle pedal"
+  },
+  {
+   "pn": "US5571056A",
+   "title": "Derailleur cable collet"
+  },
+  {
+   "pn": "US5591908A",
+   "title": "Torque monitor for training bicyclists"
+  },
+  {
+   "pn": "JPH10165556A",
+   "title": "A parameter display and recording system that represents the physical condition of the cyclist, mainly for bicycle training"
+  },
+  {
+   "pn": "US5785336A",
+   "title": "Bicycle with arm powered and speed enhancing apparatus"
+  },
+  {
+   "pn": "DE29810641U1",
+   "title": "Measuring device for detecting the force acting on a crank in a certain direction, in particular the tangential force component for determining the power"
+  },
+  {
+   "pn": "US5992553A",
+   "title": "Pedal power sensor and human powered vehicle drive augmentation responsive to cyclic pedal power input"
+  },
+  {
+   "pn": "DE19911138A1",
+   "title": "Personal computer based measurement and analysis of fixed bicycle training data captured using sensors arranged around a bike fitted on a home training device so that measurements can be analyzed and stored on the PC"
+  },
+  {
+   "pn": "US6142913A",
+   "title": "Dynamic real time exercise video apparatus and method"
+  },
+  {
+   "pn": "US6196347B1",
+   "title": "Power transmission and pedal force sensing system for an electric bicycle"
+  },
+  {
+   "pn": "US6288533B1",
+   "title": "Method and apparatus for detecting rotor position by use of magnetic field sensor pairs"
+  },
+  {
+   "pn": "US6321158B1",
+   "title": "Integrated routing/mapping information"
+  },
+  {
+   "pn": "US6360606B2",
+   "title": "Piezoelectric sensor device and a method for detecting change in electric constants using the device"
+  },
+  {
+   "pn": "US6418797B1",
+   "title": "Apparatus and method for sensing power in a bicycle"
+  },
+  {
+   "pn": "US6498994B2",
+   "title": "Systems and methods for determining energy experienced by a user and associated with activity"
+  },
+  {
+   "pn": "US6539336B1",
+   "title": "Sport monitoring system for determining airtime, speed, power absorbed and other factors such as drop distance"
+  },
+  {
+   "pn": "WO2003045508A2",
+   "title": "An apparatus for training on a bicycle connected to the apparatus"
+  },
+  {
+   "pn": "WO2004113157A1",
+   "title": "Pedaling correction device for bicycle"
+  },
+  {
+   "pn": "DE10341890A1",
+   "title": "Bicycle computer has additional LED indicators for indicating whether a selected target training threshold is being exceeded or undershot"
+  },
+  {
+   "pn": "US20050107221A1",
+   "title": "Ergometer"
+  },
+  {
+   "pn": "DE202005010822U1",
+   "title": "Bicycle gear, has continuously variable hub friction roller gear and electrical actuator, and hub dynamo charging rechargeable battery during drive operation, and control unit changing gear ratio based on pedal force by utilizing actuator"
+  },
+  {
+   "pn": "US20060246631A1",
+   "title": "Anti-stiction technique for electromechanical systems and electromechanical device employing same"
+  },
+  {
+   "pn": "US20060248965A1",
+   "title": "Systems and methods of power output measurement"
+  },
+  {
+   "pn": "US7134327B2",
+   "title": "Pedaling force sensor and pedaling force detection device using the sensor"
+  },
+  {
+   "pn": "US7162392B2",
+   "title": "Sport performance systems for measuring athletic performance, and associated methods"
+  },
+  {
+   "pn": "WO2007048431A2",
+   "title": "Force sensor for bicycle, training aid"
+  },
+  {
+   "pn": "US7226395B2",
+   "title": "Virtual reality bicycle-training simulation platform"
+  },
+  {
+   "pn": "US20070137307A1",
+   "title": "Electromechanical force-magnitude, force-angle sensor"
+  },
+  {
+   "pn": "US20070170688A1",
+   "title": "Real-Time Bicycle-Mounted Pedal Stroke Power Analysis System"
+  },
+  {
+   "pn": "DE102006020695A1",
+   "title": "Ergometer e.g. bicycle ergometer, for training purpose in e.g. sports area, has sensor provided for measuring forces produced by foot pedals on components of intermediate drive to detect drive power of operating person"
+  },
+  {
+   "pn": "US20080053228A1",
+   "title": "Tri-axis accelerometer having a single proof mass and fully differential output signals"
+  },
+  {
+   "pn": "DE202006019191U1",
+   "title": "System for measuring the force and movement of a bicycle pedal"
+  },
+  {
+   "pn": "US20100198453A1",
+   "title": "Systems and Methods for Integrating a Portable Electronic Device with a Bicycle"
+  },
+  {
+   "pn": "US7833135B2",
+   "title": "Stationary exercise equipment"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20110040500A1",
+   "title": "Bicycle power meter with frame mounted sensor"
+  },
+  {
+   "pn": "US20110041626A1",
+   "title": "Pedalling Measurement"
+  },
+  {
+   "pn": "US20110067503A1",
+   "title": "On-board device for a bicycle for measuring forces and bicycle equipped with such a measuring device"
+  },
+  {
+   "pn": "US20120166105A1",
+   "title": "Apparatus For Measuring And Determining The Force, The Torque And The Power On A Crank, In Particular The Pedal Crank Of A Bicycle"
+  },
+  {
+   "pn": "US20120210784A1",
+   "title": "Apparatus for Pedalling Measurement Arrangement"
+  },
+  {
+   "pn": "US20120310442A1",
+   "title": "System and method for assisting the driver of a biomechanically driven vehicle including at least one wheel"
+  },
+  {
+   "pn": "US20130024137A1",
+   "title": "Torque sensor"
+  },
+  {
+   "pn": "US20130019700A1",
+   "title": "Pedaling motion measuring device and pedaling motion sensor device"
+  },
+  {
+   "pn": "US20130197744A1",
+   "title": "Pedalling Data Transfer"
+  },
+  {
+   "pn": "US20130233091A1",
+   "title": "Bicycle input force processing apparatus"
+  },
+  {
+   "pn": "US20130333489A1",
+   "title": "Device, method and system for add on attachment of applied force strain sensor onto exercise equipment"
+  },
+  {
+   "pn": "US20140000361A1",
+   "title": "Sensor apparatus for determining forces applied to a pedal of a bicycle"
+  },
+  {
+   "pn": "US8844404B2",
+   "title": "Pedal with a sensing device"
+  },
+  {
+   "pn": "US20150025816A1",
+   "title": "System and method for monitoring power applied to a bicycle"
+  },
+  {
+   "pn": "US8961191B2",
+   "title": "Electrical connector for pedal spindle"
+  },
+  {
+   "pn": "TWI478844B",
+   "title": "Bicycle force sensing device"
+  },
+  {
+   "pn": "US20150099945A1",
+   "title": "Activity monitoring computing device and system"
+  },
+  {
+   "pn": "DE102015011014A1",
+   "title": "pedal"
+  },
+  {
+   "pn": "DE102015010999A1",
+   "title": "pedal"
+  },
+  {
+   "pn": "DE202016000321U1",
+   "title": "Electronic device for determining the force exerted by a cyclist on a pedal of a bicycle"
+  },
+  {
+   "pn": "US9341526B2",
+   "title": "System for speed-based power calculation"
+  },
+  {
+   "pn": "US9417144B2",
+   "title": "Apparatus, system and method for power measurement"
+  },
+  {
+   "pn": "US9593993B1",
+   "title": "Vehicle-mounted detecting device for a bicycle"
+  },
+  {
+   "pn": "US9642415B2",
+   "title": "Systems and methods for monitoring athletic performance"
+  },
+  {
+   "pn": "AU2016202475B2",
+   "title": "Bicycle pedal structure capable of triggering auxiliary power"
+  },
+  {
+   "pn": "US9773966B2",
+   "title": "Piezoelectric sensor for bicycle component"
+  },
+  {
+   "pn": "US20170296896A1",
+   "title": "Measuring device and measuring method for pedal plane angle of bicycle"
+  },
+  {
+   "pn": "WO2018004665A1",
+   "title": "Systems, methods, and devices for rider detection using strain gauge"
+  },
+  {
+   "pn": "US9921118B2",
+   "title": "Apparatus, system and method for power measurement at a crank axle and crank arm"
+  },
+  {
+   "pn": "EP3299067A1",
+   "title": "Pedal exercise signal detection device"
+  },
+  {
+   "pn": "US9964456B2",
+   "title": "System for estimating total power input by a bicyclist using a single sided power meter system"
+  },
+  {
+   "pn": "US20180280761A1",
+   "title": "Riding posture outputting device"
+  },
+  {
+   "pn": "US10180368B2",
+   "title": "Method and apparatus for determining whether a cyclist is sitting or standing"
+  },
+  {
+   "pn": "US20190017889A1",
+   "title": "Power vector sensor device and bicycle having the same"
+  },
+  {
+   "pn": "US10188323B2",
+   "title": "Systems, apparatus, and methods for using eyewear, or other wearable item, to confirm the identity of an individual"
+  },
+  {
+   "pn": "US10215568B2",
+   "title": "Systems and methods for tracking motion, performance, and other data for an individual such as a winter sports athlete"
+  },
+  {
+   "pn": "US10279212B2",
+   "title": "Strength training apparatus with flywheel and related methods"
+  },
+  {
+   "pn": "US10363453B2",
+   "title": "Systems and methods for monitoring athletic and physiological performance"
+  },
+  {
+   "pn": "IT201800002996A1",
+   "title": "SYSTEM FOR EVALUATING A CYCLIST'S PERFORMANCE ACCORDING TO HIS POSITION ON THE SADDLE"
+  },
+  {
+   "pn": "US10433612B2",
+   "title": "Pressure sensor to quantify work"
+  },
+  {
+   "pn": "US10471299B2",
+   "title": "Systems and methods for cooling internal exercise equipment components"
+  },
+  {
+   "pn": "US10500473B2",
+   "title": "Console positioning"
+  },
+  {
+   "pn": "US10561894B2",
+   "title": "Treadmill with removable supports"
+  },
+  {
+   "pn": "EP3628377A1",
+   "title": "Direct force measurement device for crank"
+  },
+  {
+   "pn": "US10617342B2",
+   "title": "Systems, apparatus, and methods for using a wearable device to monitor operator alertness"
+  },
+  {
+   "pn": "US10661114B2",
+   "title": "Body weight lift mechanism on treadmill"
+  },
+  {
+   "pn": "US10722128B2",
+   "title": "Heart rate detection system and method"
+  },
+  {
+   "pn": "US10729965B2",
+   "title": "Audible belt guide in a treadmill"
+  },
+  {
+   "pn": "US10786706B2",
+   "title": "Cycling shoe power sensors"
+  },
+  {
+   "pn": "US10918905B2",
+   "title": "Systems and methods for reducing runaway resistance on an exercise device"
+  },
+  {
+   "pn": "US10953305B2",
+   "title": "Strength exercise mechanisms"
+  },
+  {
+   "pn": "US20230134323A1",
+   "title": "Signal detection device for bicycle pedal"
+  },
+  {
+   "pn": "US11794070B2",
+   "title": "Systems and methods for cooling an exercise device"
+  },
+  {
+   "pn": "US11918375B2",
+   "title": "Wearable environmental pollution monitor computer apparatus, systems, and related methods"
+  },
+  {
+   "pn": "US12102872B1",
+   "title": "Apparatus and method for monitoring and improving athletic performance"
+  },
+  {
+   "pn": "DE202025104521U1",
+   "title": "Pedal-based bicycle power meter"
+  }
+ ],
+ "events": [
+  {
+   "date": "2009-07-29",
+   "type": "filed",
+   "title": "Application filed by Garmin Switzerland GmbH"
+  },
+  {
+   "date": "2009-07-29",
+   "type": "priority",
+   "title": "Priority to US12/511,863"
+  },
+  {
+   "date": "2009-11-09",
+   "type": "reassignment",
+   "title": "Assigned to METRIGEAR, INC."
+  },
+  {
+   "date": "2010-02-04",
+   "type": "publication",
+   "title": "Publication of US20100024590A1"
+  },
+  {
+   "date": "2010-11-02",
+   "type": "reassignment",
+   "title": "Assigned to GARMIN SWITZERLAND GMBH"
+  },
+  {
+   "date": "2011-09-06",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2011-09-06",
+   "type": "publication",
+   "title": "Publication of US8011242B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2030-01-26",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}
