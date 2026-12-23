@@ -1,0 +1,169 @@
+patent: US10274129B2
+source: https://patentimages.storage.googleapis.com/51/c8/35/08a9a31eb67d71/US10274129.pdf
+pages: 43
+per-page extracted text length: {1: 2915, 2: 4765, 3: 330, 4: 550, 5: 251, 6: 231, 7: 270, 8: 140, 9: 414, 10: 208, 11: 214, 12: 312, 13: 293, 14: 233, 15: 231, 16: 263, 17: 169, 18: 393, 19: 6321, 20: 7789, 21: 7641, 22: 7802, 23: 7564, 24: 7764, 25: 7829, 26: 7825, 27: 7719, 28: 7688, 29: 7980, 30: 7743, 31: 7941, 32: 7777, 33: 7784, 34: 7711, 35: 7678, 36: 7830, 37: 7877, 38: 7905, 39: 7710, 40: 7721, 41: 6672, 42: 6589, 43: 3739}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+US010274129B2
+
+(12) United States Patent
+
+( 10) Patent No.: US 10 ,274 , 129 B2
+
+(45) Date of Patent:
+
+Saika et al.
+
+(54) CAMERA SYSTEM USING STABILIZING
+
+(58 ) CPC
+Field of Classification Search............. F16M 13 /02
+
+GIMBAL
+
+See application file for complete search history .
+References Cited
+(56)
+
+(71) Applicant: GoPro , Inc., San Mateo , CA (US)
+( 72 ) Inventors : Noriaki Saika , Foster City, CA (US);
+Ryan Harrison, Walpole, NH (US );
+
+U . S . PATENT DOCUMENTS
+2 , 362,773 A 11/ 1944 Robinson
+4 ,752,791 A
+6 / 1988 Allred
+
+Joshua Todd Druker , Redwood City,
+CA (US ); Himay Rashmikant Shukla ,
+
+(Continued )
+
+San Mateo , CA (US ); Nenad Uzunovic ,
+San Mateo , CA (US) ; Edward Gordon
+
+FOREIGN PATENT DOCUMENTS
+
+Russell , Pacifica , CA (US )
+
+201477355
+201535852 U
+
+CN
+
+(73) Assignee: GoPro , Inc., San Mateo , CA (US)
+( * ) Notice :
+
+Apr. 30 , 2019
+
+CN
+
+5/ 2010
+7 /2010
+
+(Continued )
+OTHER PUBLICATIONS
+
+Subject to any disclaimer, the term of this
+patent is extended or adjusted under 35
+U .S .C . 154 (b ) by 0 days.
+
+Youtube, Video for ' Feiyu - Tech G3 Ultra — 3 Axis Gimbal
+Review & Testing,' Jun. 12 , 2014 , 1 Page , can be retrieved from the
+
+(21) Appl.No.: 15 /841,555
+
+internet at < URL :https: //www .youtube . com /watch ? v =
+WDWRUkjSPZU > .
+
+(22 ) Filed :
+
+Dec. 14 , 2017
+
+(65 )
+
+Prior Publication Data
+
+(Continued )
+
+Primary Examiner — James M Pontius
+
+US 2018/0106422 A1 Apr. 19, 2018
+
+(74 ) Attorney, Agent, or Firm - Young Basile Hanlon &
+MacFarlane , P .C .
+
+Related U .S . Application Data
+(63 ) Continuation of application No. 15 /307, 331, filed as
+
+ABSTRACT
+(57)
+Disclosed is an electronic gimbal with camera and mounting
+
+( Continued )
+
+ment unit which can sense the orientation of the camera and
+three electronic motors which can manipulate the orientation
+of the camera . The gimbal can be removably coupled to a
+
+application No. PCT /US2016 /028518 on Apr. 20 ,
+2016 , now Pat. No . 9 ,874 , 308 .
+
+configuration . The gimbal can include an inertial measure
+
+variety of mount platforms, such as an aerial vehicle, a
+handheld grip , or a rotating platform . Moreover, a camera
+
+(51) Int. Cl.
+
+F16M 13 /02
+
+H04N 5 /232
+
+(2006 . 01)
+(2006 .01)
+( Continued )
+
+can be removably coupled to the gimbal and can be held in
+a removable camera frame. Also disclosed is a system for
+allowing the platform , to which the gimbal is mounted , to
+
+(52) CPC
+U .S . CI............ F16M 13 /02 ( 2013 .01); B64C 39 /024
+
+control settings of the camera or to trigger actions on the
+camera , such as taking a picture , or initiating the recording
+of a video . The gimbal can also provide a connection
+
+( 2013 .01 ); B64D 47/08 (2013.01); F16M
+
+between the camera and the mount platform , such that the
+(Continued )
+
+11/041 (2013 .01) ;
+
+(Continued )
+
+1020
+
+Detect Position of
+Tracked Object
+1001
+
+Calculate target
+
+angular velocity
+change : Awt
+1021
+
+Awl1022
+2 Taut ?
+AdjustWRP
+
+Adjust WG
+
+1023
+
+1024
+
+

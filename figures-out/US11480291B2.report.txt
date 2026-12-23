@@ -1,0 +1,190 @@
+patent: US11480291B2
+source: https://patentimages.storage.googleapis.com/dd/8c/2a/f21e0757d1faa5/US11480291.pdf
+pages: 43
+per-page extracted text length: {1: 2968, 2: 4497, 3: 2021, 4: 336, 5: 136, 6: 145, 7: 165, 8: 263, 9: 94, 10: 134, 11: 187, 12: 208, 13: 120, 14: 301, 15: 233, 16: 236, 17: 252, 18: 158, 19: 385, 20: 6358, 21: 7730, 22: 7596, 23: 7721, 24: 7566, 25: 7739, 26: 7736, 27: 7746, 28: 7672, 29: 7583, 30: 7747, 31: 7825, 32: 7841, 33: 7774, 34: 7726, 35: 7775, 36: 7544, 37: 7827, 38: 7709, 39: 7815, 40: 7666, 41: 7591, 42: 6477, 43: 3402}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+US011480291B2
+
+( 12 ) Saika
+United
+States Patent
+et al .
+
+( 10 ) Patent No.: US 11,480,291 B2
+(45 ) Date of Patent :
+* Oct . 25 , 2022
+( 58 ) Field of Classification Search
+
+( 54 ) CAMERA SYSTEM USING STABILIZING
+
+CPC
+
+GIMBAL
+
+( 71 ) Applicant: GoPro , Inc. , San Mateo , CA (US )
+( 72 ) Inventors: Noriaki Saika , Foster City, CA (US );
+Ryan Harrison , Walpole, NH (US );
+Joshua Todd Druker , Redwood City,
+CA (US ); Himay Rashmikant Shukla ,
+San Mateo , CÀ (US ); Nenad Uzunovic ,
+San Mateo , CA (US ); Edward Gordon
+
+( 56 )
+
+References Cited
+
+U.S. PATENT DOCUMENTS
+2,362,773 A
+4,752,791 A
+
+FOREIGN PATENT DOCUMENTS
+
+( 73 ) Assignee : GoPro , Inc. , San Mateo , CA (US )
+
+CN
+CN
+
+Subject to any disclaimer, the term of this
+patent is extended or adjusted under 35
+U.S.C. 154 ( b ) by 0 days.
+This patent is subject to a terminal dis
+
+3D Robotics, Inc. , ‘ IRIS Operational Manual ,' Oct. 16 , 2013 , 35
+Pages , [ online] [Retrieved on Apr. 29 , 2016 ] Retrieved from the
+
+Internet <URL :https: //3dr.com/wp-content/uploads/2013/10/operation
+
+manual-compressed.pdf>.
+
+Jan. 4 , 2021
+
+(65 )
+
+Prior Publication Data
+
+Primary Examiner
+
+May 20, 2021
+
+MacFarlane, P.C.
+
+US 2021/0148508 A1
+
+( 57 )
+
+ABSTRACT
+
+Disclosed is an electronic gimbal with camera and mounting
+
+Apr. 3 , 2019 , now Pat. No. 10,914,419 , which is a
+( Continued )
+( 51 ) Int . Ci .
+F16M 13/02
+( 2006.01 )
+
+configuration . The gimbal can include an inertial measure
+ment unit which can sense the orientation of the camera and
+three electronic motors which can manipulate the orientation
+
+of the camera . The gimbal can be removably coupled to a
+variety of mount platforms, such as an aerial vehicle, a
+handheld grip , or a rotating platform . Moreover, a camera
+can be removably coupled to the gimbal and can be held in
+a removable camera frame. Also disclosed is a system for
+allowing the platform , to which the gimbal is mounted , to
+
+(2006.01 )
+
+( Continued )
+???
+
+(Continued )
+James M Pontius
+
+(74 ) Attorney, Agent, or Firm — Young Basile Hanlon &
+
+Related U.S. Application Data
+( 63 ) Continuation of application No. 16/ 373,958 , filed on
+
+H04N 5/232
+
+5/2010
+7/2010
+
+OTHER PUBLICATIONS
+
+( 21 ) Appl. No .: 17/140,826
+
+(52) U.S. CI .
+
+201477355
+201535852 U
+
+(Continued )
+
+claimer .
+
+(22) Filed :
+
+11/1944 Robinson
+6/1988 Allred
+
+( Continued )
+
+Russell , Pacifica , CA (US ) ; Gary Fong ,
+Cupertino, CA (US)
+
+( * ) Notice :
+
+F16M 13/02 ; F16M 11/041 ; F16M 11/121 ;
+F16M 11/18 ; F16M 13/04 ; B64C 39/024 ;
+(Continued )
+
+F16M 13/02 ( 2013.01 ) ; B64C 39/024
+( 2013.01 ) ; B64D 47/08 ( 2013.01 ) ; F16M
+11/041 ( 2013.01 ) ;
+
+control settings of the camera or to trigger actions on the
+camera , such as taking a picture, or initiating the recording
+
+(Continued)
+
+(Continued )
+Detect Position of
+
+Tracked Object
+1001
+
+Calculate target
+
+angular velocity: W
+1002
+1000
+
+W : Tw ?
+
+N
+
+1003
+
+N
+
+WRp = 0?
+
+1004
+
+Adjust Wrp toward Wt
+
+Adjust wg toward Wt
+
+1005
+
+1006
+
+& Decelerate WRP
+
+Adjust wg toward wt
+1007
+
+

@@ -1,0 +1,156 @@
+patent: US9874308B2
+source: https://patentimages.storage.googleapis.com/56/3a/0b/8474bf02a6d901/US9874308.pdf
+pages: 42
+per-page extracted text length: {1: 2900, 2: 1872, 3: 340, 4: 1874, 5: 124, 6: 148, 7: 268, 8: 213, 9: 119, 10: 189, 11: 207, 12: 146, 13: 305, 14: 231, 15: 233, 16: 246, 17: 140, 18: 390, 19: 6491, 20: 7555, 21: 7634, 22: 7796, 23: 7662, 24: 7843, 25: 7809, 26: 7738, 27: 7749, 28: 7724, 29: 7972, 30: 7828, 31: 7951, 32: 7771, 33: 7830, 34: 7716, 35: 7666, 36: 7861, 37: 7922, 38: 7892, 39: 7575, 40: 7700, 41: 6536, 42: 358}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+|HAI LALA MO AT ALLE MAMANA MATA
+US009874308B2
+
+(12) United States Patent
+
+( 10) Patent No.:
+
+(54) CAMERA SYSTEM USING STABILIZING
+
+(52 ) CPC
+U .S. CI
+.
+........... F16M 13 /02 (2013 . 01) ; B64C 39/024
+
+(45) Date of Patent:
+
+Saika et al.
+
+GIMBAL
+(71) Applicant: GoPro , Inc ., San Mateo , CA (US)
+( 72 ) Inventors : Noriaki Saika , Foster City, CA (US);
+Ryan Harrison , Walpole, NH (US );
+Joshua Todd Druker, Redwood City ,
+CA (US ); Himay Rashmikant Shukla ,
+San Mateo , CA (US ) ; Nenad Uzunovic,
+San Mateo , CA (US ) ; Edward Gordon
+Russell , Pacifica , CA (US ); Gary Fong,
+Cupertino , CA (US )
+( 73 ) Assignee : GoPro , Inc., San Mateo , CA (US)
+( * ) Notice : Subject to any disclaimer, the term of this
+patent is extended or adjusted under 35
+U . S .C . 154 (b ) by 0 days .
+
+(21) Appl. No.:
+( 22 ) PCT Filed :
+
+(86 ) PCT No.:
+
+(56 )
+
+References Cited
+
+U .S . PATENT DOCUMENTS
+2, 362,773 A
+4 ,752 ,791 A
+
+11/ 1944 Robinson
+6 / 1988 Allred
+
+(Continued )
+
+OTHER PUBLICATIONS
+Youtube, Video for “ Feiyu - Tech G3 Ultra — 3 Axis Gimbal Re
+
+15/307,331
+Apr. 20, 2016
+PCT/US2016 /028518
+
+view & Testing,” Jun . 12 , 2014 , 5 Pages, can be retrieved from the
+at
+internet
+< URL :https://www .youtube .com /
+
+watch ? v = WDWRUkjSPZU > .
+
+( Continued )
+Primary Examiner - James Pontius
+
+8 371 (c )( 1),
+
+(74 ) Attorney, Agent, or Firm — Fenwick & West LLP
+
+Oct. 27 , 2016
+(87 ) PCT Pub . No.: WO2016 /190994
+PCT Pub . Date : Dec . 1 , 2016
+Prior Publication Data
+(65 )
+US 2017 /0227162 A1 Aug . 10 , 2017
+
+ABSTRACT
+Disclosed is an electronic gimbal with camera and mounting
+(57)
+
+configuration . The gimbal can include an inertial measure
+
+ment unit which can sense the orientation of the camera and
+three electronic motors which can manipulate the orientation
+
+of the camera . The gimbal can be removably coupled to a
+
+variety of mount platforms, such as an aerial vehicle , a
+
+Related U .S . Application Data
+
+handheld grip , or a rotating platform . Moreover, a camera
+
+(60 ) Provisional application No. 62/302 , 170 , filed on Mar.
+2 , 2016 , provisional application No. 62 /249,879, filed
+( Continued )
+GO3B 17 /56
+
+Jan. 23 , 2018
+
+(2013 .01); B64D 47/08 (2013 .01) ; F16M
+11/041 ( 2013.01);
+(Continued )
+( 58 ) Field of Classification Search
+??? .. .. ...... .
+........ F16M 13 /02
+See application file for complete search history .
+
+( 2 ) Date:
+
+(51) Int. Cl.
+F16M 13 /02
+
+US 9,874 ,308 B2
+
+can be removably coupled to the gimbal and can be held in
+allowing the platform , to which the gimbal is mounted , to
+control settings of the camera or to trigger actions on the
+camera , such as taking a picture, or initiating the recording
+of a video . The gimbal can also provide a connection
+
+a removable camera frame. Also disclosed is a system for
+
+( 2006 . 01)
+
+between the camera and the mount platform , such that the
+
+( 2006 .01)
+(Continued )
+
+(Continued )
+
+310
+100
+
+302
+
+Go to
+320
+
+303
+
+350
+
+301
+
+

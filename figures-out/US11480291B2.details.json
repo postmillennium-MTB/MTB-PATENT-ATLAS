@@ -1,0 +1,718 @@
+{
+ "number": "US11480291B2",
+ "title": "Camera system using stabilizing gimbal",
+ "inventors": [
+  "Noriaki Saika",
+  "Ryan Harrison",
+  "Joshua Todd Druker",
+  "Himay Rashmikant Shukla",
+  "Nenad Uzunovic",
+  "Edward Gordon Russell",
+  "Gary Fong"
+ ],
+ "assignee_original": [
+  "GoPro Inc",
+  "Gopro, Inc.",
+  "Gopro, Inc.",
+  "Spatial Cam Llc",
+  "Peter Lablans",
+  "Disney Enterprises, Inc.",
+  "深圳市大疆创新科技有限公司",
+  "深圳市大疆灵眸科技有限公司",
+  "Sony Corporation",
+  "深圳市大疆灵眸科技有限公司",
+  "深圳市大疆灵眸科技有限公司",
+  "Disney Enterprises, Inc.",
+  "Prenav Inc.",
+  "한국항공우주연구원",
+  "Teal Drones, Inc.",
+  "深圳市大疆灵眸科技有限公司",
+  "深圳市大疆灵眸科技有限公司",
+  "深圳市道通智能航空技术有限公司",
+  "삼성전자주식회사",
+  "深圳市道通智能航空技术有限公司",
+  "Gopro, Inc.",
+  "Loop Labs, Inc.",
+  "삼성전자주식회사",
+  "GoPro, Inc.",
+  "Global Tel*Link Corporation",
+  "Portero Holdings, Llc",
+  "Gopro, Inc.",
+  "零度智控（北京）智能科技有限公司",
+  "Gopro, Inc.",
+  "深圳市大疆创新科技有限公司",
+  "株式会社東海理化電機製作所",
+  "オリンパス株式会社",
+  "Jason Tze Wah Lam",
+  "Guilin Feiyu Technology Corporation Ltd.",
+  "天津远度科技有限公司",
+  "天津远度科技有限公司",
+  "深圳市大疆灵眸科技有限公司",
+  "Sz Dji Osmo Technology Co., Ltd.",
+  "深圳市大疆灵眸科技有限公司",
+  "深圳市大疆创新科技有限公司",
+  "深圳市大疆创新科技有限公司",
+  "深圳市大疆灵眸科技有限公司",
+  "深圳市大疆灵眸科技有限公司",
+  "深圳市大疆创新科技有限公司",
+  "Skyyfish Llc",
+  "Gopro, Inc.",
+  "斯纳普公司",
+  "深圳市大疆灵眸科技有限公司",
+  "Skydio, Inc.",
+  "Disney Enterprises, Inc.",
+  "GM Global Technology Operations LLC",
+  "Chengyun Wei",
+  "深圳市大疆创新科技有限公司",
+  "Scott Zhihao Chen",
+  "Qualcomm Incorporated",
+  "Denso International America, Inc.",
+  "Aquabotix Technology Corporation",
+  "深圳市大疆创新科技有限公司",
+  "PreNav, Inc.",
+  "Cartoni S P A",
+  "Ambarella International Lp",
+  "Gopro, Inc.",
+  "桂林飞宇创新科技有限公司",
+  "Grau Paniello Sergi",
+  "Vestel Elektronik Sanayi ve Ticaret A.S.",
+  "Global Tel*Link Corporation",
+  "Global Tel*Link Corporation",
+  "Global Tel*Link Corporation",
+  "Flowmotion Technologies As",
+  "深圳市大疆创新科技有限公司",
+  "深圳市道通智能航空技术有限公司",
+  "Goodrich Actuation Systems Limited",
+  "Disney Enterprises, Inc.",
+  "Fat Shark Technology SEZC",
+  "Fat Shark Technology SEZC",
+  "Fat Shark Technology SEZC",
+  "深圳市凌亚达电子有限公司",
+  "深圳市大疆创新科技有限公司",
+  "삼성전자주식회사",
+  "Internatonal Business Machines Corporation",
+  "魏承赟",
+  "Canon Kabushiki Kaisha",
+  "Precision Drone Services Intellectual Property, Llc",
+  "深圳市大疆灵眸科技有限公司",
+  "삼성전자주식회사",
+  "Gopro, Inc.",
+  "桂林飞宇创新科技有限公司",
+  "深圳市大疆创新科技有限公司",
+  "上海小蚁科技有限公司",
+  "キヤノン株式会社",
+  "北京小米移动软件有限公司",
+  "Gopro, Inc.",
+  "巴科股份有限公司",
+  "Autel Robotics Co., Ltd.",
+  "Gopro, Inc.",
+  "深圳市大疆创新科技有限公司",
+  "深圳市大疆创新科技有限公司",
+  "深圳市大疆创新科技有限公司",
+  "삼성전자주식회사",
+  "桂林智神信息技术股份有限公司",
+  "桂林智神信息技术有限公司",
+  "深圳市大疆创新科技有限公司",
+  "Gopro, Inc.",
+  "Perspective Components, Inc.",
+  "桂林智神信息技术股份有限公司",
+  "Snap Inc.",
+  "PreNav, Inc.",
+  "Francis Kenny",
+  "深圳市大疆创新科技有限公司",
+  "General Atomics Aeronautical Systems, Inc.",
+  "深圳市大疆创新科技有限公司",
+  "Tti (Macao Commercial Offshore) Limited",
+  "仁寶電腦工業股份有限公司",
+  "深圳市大疆创新科技有限公司",
+  "Kevin Albert Thomas",
+  "Kevin Albert Thomas",
+  "Foresight Ai Inc.",
+  "杭州他若定位科技有限公司",
+  "SZ DJI Technology Co., Ltd.",
+  "SZ DJI Technology Co., Ltd.",
+  "深圳市大疆创新科技有限公司",
+  "Honeywell International Inc.",
+  "Gopro, Inc.",
+  "深圳市大疆创新科技有限公司",
+  "Gopro, Inc.",
+  "上海峰飞航空科技有限公司",
+  "深圳市大疆创新科技有限公司",
+  "深圳市大疆创新科技有限公司",
+  "深圳市大疆创新科技有限公司",
+  "Акционерное общество \"Вологодский оптико-механический завод\" (АО \"ВОМЗ\")",
+  "桂林飞宇科技股份有限公司",
+  "灵动科技（北京）有限公司",
+  "深圳市大疆创新科技有限公司",
+  "中电科（德阳广汉）特种飞机系统工程有限公司",
+  "深圳市大疆创新科技有限公司",
+  "주식회사 파인데이",
+  "灵动科技（北京）有限公司",
+  "Mo Sys Engineering Ltd",
+  "长安大学",
+  "Honeywell International Inc.",
+  "上海梁源科技发展有限公司",
+  "睿魔智能科技（深圳）有限公司",
+  "Rosemount Aerospace Inc.",
+  "维沃移动通信（杭州）有限公司",
+  "深圳市大疆创新科技有限公司",
+  "灵动科技（北京）有限公司",
+  "Qualcomm Incorporated",
+  "深圳市大疆创新科技有限公司",
+  "华为技术有限公司",
+  "Enterprise Electronic Llc",
+  "Hewlett-Packard Development Company, L.P.",
+  "深圳市大疆创新科技有限公司",
+  "睿魔智能科技（深圳）有限公司",
+  "深圳市大疆创新科技有限公司",
+  "深圳市大疆创新科技有限公司",
+  "深圳市大疆创新科技有限公司",
+  "深圳市大疆创新科技有限公司",
+  "深圳市浩瀚卓越科技有限公司",
+  "주식회사 비지트",
+  "Mehul Gandhi",
+  "深圳市道通智能航空技术股份有限公司",
+  "Tektronix, Inc.",
+  "Accenture Global Solutions Limited",
+  "深圳市大疆创新科技有限公司",
+  "北京翔云颐康科技发展有限公司",
+  "武汉市海沁医疗科技有限公司",
+  "Flow-Tronic S.A.",
+  "湖北麦格森斯科技有限公司",
+  "Leica Geosystems AG",
+  "康耐视公司",
+  "엘지전자 주식회사",
+  "Xyzed",
+  "深圳市大疆创新科技有限公司",
+  "Precision Drone Services Intellectual Property, Llc",
+  "Global Mixed-Mode Technology Inc.",
+  "Advanced Image Robotics",
+  "삼성전자주식회사",
+  "Annex Products Pty Ltd",
+  "嘉兴市创美电器有限公司",
+  "深圳市道通智能航空技术股份有限公司",
+  "深圳市大疆创新科技有限公司",
+  "深圳市大疆创新科技有限公司",
+  "Exquisite Gaming Ltd",
+  "Lockheed Martin Corporation",
+  "三赢科技（深圳）有限公司",
+  "General Atomics Aeronautical Systems, Inc.",
+  "Eye Contact Llc",
+  "苏州臻迪智能科技有限公司",
+  "Stanley Works Israel",
+  "Dotterel Technologies Limited",
+  "深圳市大疆创新科技有限公司",
+  "深圳市大疆创新科技有限公司",
+  "深圳市大疆创新科技有限公司",
+  "全崴科技有限公司",
+  "Sony Group Corporation",
+  "Saudi Arabian Oil Company",
+  "维沃移动通信有限公司",
+  "深圳市大疆创新科技有限公司",
+  "Сергій Олександрович Тартишніков",
+  "深圳市大疆创新科技有限公司",
+  "深圳市广通测绘有限公司",
+  "浙江大华技术股份有限公司",
+  "Apple Inc.",
+  "The Goodyear Tire & Rubber Company",
+  "(주)이오시스템",
+  "Ninjawerk Gmbh",
+  "杭州键嘉医疗科技股份有限公司",
+  "トヨタ自動車株式会社",
+  "Murata Manufacturing Co., Ltd.",
+  "Skydio, Inc.",
+  "Skydio Inc.",
+  "Atmata LLC",
+  "(주)아세아항측",
+  "キヤノン株式会社",
+  "Clean Connect AI Inc.",
+  "知行汽车科技(苏州)股份有限公司",
+  "索尼半导体解决方案公司",
+  "华能澜沧江新能源有限公司",
+  "Kevin Thomas",
+  "深圳榕亨实业集团有限公司",
+  "马栏山音视频实验室",
+  "Dorothy H Robinson",
+  "Allred Charles N",
+  "AEROSPATIALE Société Nationale Industrielle",
+  "Ian Carwardine",
+  "Fuji Photo Optical Co., Ltd.",
+  "Mathieu Mercadal",
+  "Lowe Jerry D.",
+  "Chapman/Leonard Studio Equipment",
+  "Arnold Itzkowitz",
+  "Larry Shawn Madsen",
+  "Honeywell International, Inc.",
+  "Frank Tyner",
+  "Donald Orval Shaw",
+  "Southern Vision Systems, Inc.",
+  "Camera Motion Research, Llc",
+  "苏晖阳",
+  "无锡汉和航空技术有限公司",
+  "Insitu, Inc.",
+  "北京航空航天大学",
+  "Thales",
+  "Jon Fisher",
+  "Draganfly Innovations Inc.",
+  "Christopher Wawro",
+  "Hiroaki Nakamura",
+  "Rosemount Aerospace Inc.",
+  "深圳市大疆创新科技有限公司",
+  "杨建军",
+  "SZ DJI Technology Co., Ltd",
+  "桂林飞宇电子科技有限公司",
+  "Azure Sky Group, LLC.",
+  "SZ DJI Technology Co., Ltd.",
+  "SZ DJI Technology Co., Ltd.",
+  "George Bye",
+  "Disney Enterprises, Inc.",
+  "Accenture Global Services Limited",
+  "高途乐公司",
+  "高途乐公司",
+  "SZ DJI Technology Co., Ltd",
+  "Endochoice, Inc.",
+  "Gopro, Inc.",
+  "POV Camera Mounts, Inc.",
+  "SZ DJI Technology Co., Ltd.",
+  "Reflex Robotics, Inc.",
+  "DelTron Intelligence Technology Limited",
+  "SZ DJI Technology Co., Ltd.",
+  "ZEROTECH (Shenzhen) Intelligence Robot Co., Ltd.",
+  "Gopro, Inc.",
+  "SZ DJI Technology Co., Ltd.",
+  "Gopro, Inc.",
+  "SZ DJI Technology Co., Ltd.",
+  "Steven D. Wagner",
+  "CLARKE William McALLISTER",
+  "ZEROTECH (Chongqing) Intelligence Technology Co., Ltd.",
+  "Sz Dji Osmo Technology Co., Ltd.",
+  "SZ DJI Technology Co., Ltd.",
+  "The United States Of America As Represented By The Secretary Of The Navy",
+  "Gopro, Inc.",
+  "National Taiwan University",
+  "Gopro, Inc.",
+  "SZ DJI Technology Co., Ltd.",
+  "Arashi Vision Inc.",
+  "Vantage Robotics, Llc",
+  "深圳市大疆灵眸科技有限公司",
+  "Dorothy H Robinson",
+  "Allred Charles N",
+  "AEROSPATIALE Société Nationale Industrielle",
+  "Ian Carwardine",
+  "Fuji Photo Optical Co., Ltd.",
+  "Mathieu Mercadal",
+  "Insitu, Inc.",
+  "Lowe Jerry D.",
+  "Chapman/Leonard Studio Equipment",
+  "Arnold Itzkowitz",
+  "Thales",
+  "Larry Shawn Madsen",
+  "Honeywell International, Inc.",
+  "Donald Orval Shaw",
+  "Frank Tyner",
+  "Southern Vision Systems, Inc.",
+  "Camera Motion Research, Llc",
+  "Draganfly Innovations Inc.",
+  "苏晖阳",
+  "无锡汉和航空技术有限公司",
+  "Christopher Wawro",
+  "Jon Fisher",
+  "北京航空航天大学",
+  "Steven D. Wagner",
+  "Hiroaki Nakamura",
+  "George Bye",
+  "Rosemount Aerospace Inc.",
+  "高途乐公司",
+  "SZ DJI Technology Co., Ltd",
+  "Azure Sky Group, LLC.",
+  "POV Camera Mounts, Inc.",
+  "SZ DJI Technology Co., Ltd.",
+  "Disney Enterprises, Inc.",
+  "Accenture Global Services Limited",
+  "Sz Dji Osmo Technology Co., Ltd.",
+  "Sz Dji Osmo Technology Co., Ltd.",
+  "SZ DJI Technology Co., Ltd.",
+  "杨建军",
+  "ZEROTECH (Shenzhen) Intelligence Robot Co., Ltd.",
+  "Sz Dji Osmo Technology Co., Ltd.",
+  "SZ DJI Technology Co., Ltd.",
+  "SZ DJI Technology Co., Ltd.",
+  "深圳市大疆创新科技有限公司",
+  "Endochoice, Inc.",
+  "SZ DJI Technology Co., Ltd.",
+  "SZ DJI Technology Co., Ltd.",
+  "Gopro, Inc.",
+  "SZ DJI Technology Co., Ltd.",
+  "SZ DJI Technology Co., Ltd",
+  "高途乐公司",
+  "桂林飞宇电子科技有限公司",
+  "SZ DJI Technology Co., Ltd.",
+  "Reflex Robotics, Inc.",
+  "Gopro, Inc.",
+  "Gopro, Inc.",
+  "Gopro, Inc.",
+  "Gopro, Inc.",
+  "DelTron Intelligence Technology Limited",
+  "CLARKE William McALLISTER",
+  "ZEROTECH (Chongqing) Intelligence Technology Co., Ltd.",
+  "The United States Of America As Represented By The Secretary Of The Navy",
+  "Gopro, Inc.",
+  "National Taiwan University",
+  "SZ DJI Technology Co., Ltd.",
+  "Gopro, Inc.",
+  "Gopro, Inc.",
+  "Gopro, Inc.",
+  "Gopro, Inc.",
+  "Gopro, Inc."
+ ],
+ "assignee_current": [
+  "GoPro Inc"
+ ],
+ "application": "US17/140,826",
+ "priority_date": "2015-05-27",
+ "filing_date": "2021-01-04",
+ "publication_date": "2022-10-25",
+ "grant_date": "2022-10-25",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2036-04-20",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "Disclosed is an electronic gimbal with camera and mounting configuration. The gimbal can include an inertial measurement unit which can sense the orientation of the camera and three electronic motors which can manipulate the orientation of the camera. The gimbal can be removably coupled to a variety of mount platforms, such as an aerial vehicle, a handheld grip, or a rotating platform. Moreover, a camera can be removably coupled to the gimbal and can be held in a removable camera frame. Also disclosed is a system for allowing the platform, to which the gimbal is mounted, to control settings of the camera or to trigger actions on the camera, such as taking a picture, or initiating the recording of a video. The gimbal can also provide a connection between the camera and the mount platform, such that the mount platform receives images and video content from the camera.",
+ "family": [
+  "CN106662793A",
+  "CN106662793B",
+  "CN110254734A",
+  "EP3298458A1",
+  "EP3298458A4",
+  "EP3298458B1",
+  "EP3650932A2",
+  "EP3650932A3",
+  "EP3650932B1",
+  "EP4198626A1",
+  "US10274129B2",
+  "US10914419B2",
+  "US11480291B2",
+  "US12203592B2",
+  "US20160352992A1",
+  "US20170227162A1",
+  "US20180106422A1",
+  "US20190226636A1",
+  "US20210148508A1",
+  "US20230041357A1",
+  "US9874308B2",
+  "WO2016190994A1"
+ ],
+ "cites": [
+  {
+   "pn": "US2362773A",
+   "title": "Aerial camera mount"
+  },
+  {
+   "pn": "US4752791A",
+   "title": "Camera mount"
+  },
+  {
+   "pn": "EP0588684A1",
+   "title": "Suspension device to connect equipment to a vehicle structure"
+  },
+  {
+   "pn": "EP0771729A1",
+   "title": "Aerial camera platform and signal transmission and reception system"
+  },
+  {
+   "pn": "US6384976B1",
+   "title": "Image stabilizing apparatus"
+  },
+  {
+   "pn": "US20040173726A1",
+   "title": "Method and apparatus for stabilizing payloads, including airborne cameras"
+  },
+  {
+   "pn": "US20050029398A1",
+   "title": "Flying craft camera and sensor mechanized lift platform"
+  },
+  {
+   "pn": "US20050185089A1",
+   "title": "Three-axis remote camera head"
+  },
+  {
+   "pn": "US20060239678A1",
+   "title": "Stable platform for image capturing"
+  },
+  {
+   "pn": "US20070152116A1",
+   "title": "Ball head"
+  },
+  {
+   "pn": "EP1912015A2",
+   "title": "Methods and systems for attaching and detaching a payload device to and from, respectively, a gimbal system without requiring use of a mechanical tool"
+  },
+  {
+   "pn": "US20090003822A1",
+   "title": "Hand-held photographic support system"
+  },
+  {
+   "pn": "US20090008499A1",
+   "title": "Modular flying vehicle"
+  },
+  {
+   "pn": "US20090190916A1",
+   "title": "Portable Handheld Video Imaging Camera"
+  },
+  {
+   "pn": "US20090257741A1",
+   "title": "Stabilizer Device for Optical Equipment"
+  },
+  {
+   "pn": "CN201477355U",
+   "title": "Flying cam"
+  },
+  {
+   "pn": "CN201535852U",
+   "title": "Aerial photography camera support"
+  },
+  {
+   "pn": "US7876359B2",
+   "title": "Cooperative nesting of mechanical and electronic stabilization for an airborne camera system"
+  },
+  {
+   "pn": "CN102278989A",
+   "title": "Multifunctional aerial remote sensing triaxial inertially stabilized platform system"
+  },
+  {
+   "pn": "US8265808B2",
+   "title": "Autonomous and automatic landing system for drones"
+  },
+  {
+   "pn": "US20120233000A1",
+   "title": "Systems and methods for analytic data gathering from image providers at an event or geographic location"
+  },
+  {
+   "pn": "US8292215B2",
+   "title": "Helicopter with folding rotor arms"
+  },
+  {
+   "pn": "US8434950B1",
+   "title": "Aerial photography mount"
+  },
+  {
+   "pn": "US20130250126A1",
+   "title": "Tracking apparatus"
+  },
+  {
+   "pn": "US8654427B1",
+   "title": "Ruggedized two-axis optical beam steering device"
+  },
+  {
+   "pn": "CN103926940A",
+   "title": "Control device, pan-tilt applied thereto, and method for controlling the pan-tilt"
+  },
+  {
+   "pn": "CN203757300U",
+   "title": "An installation structure of an electronic governor in a cloud platform"
+  },
+  {
+   "pn": "US20140263823A1",
+   "title": "Transformable aerial vehicle"
+  },
+  {
+   "pn": "CN104360690A",
+   "title": "Handheld triaxial head"
+  },
+  {
+   "pn": "US8989922B2",
+   "title": "Modular drone and methods for use"
+  },
+  {
+   "pn": "US20150097950A1",
+   "title": "Apparatus and methods for stabilization and vibration reduction"
+  },
+  {
+   "pn": "US9030149B1",
+   "title": "Systems and methods for payload stabilization"
+  },
+  {
+   "pn": "US20150207964A1",
+   "title": "Small UAS With High Definition Video"
+  },
+  {
+   "pn": "US20150219981A1",
+   "title": "Motorized monopod jib for cameras"
+  },
+  {
+   "pn": "EP2908203A1",
+   "title": "Unmanned vehicle (uv) movement and data control system"
+  },
+  {
+   "pn": "CN104871082A",
+   "title": "camera mount shock absorber"
+  },
+  {
+   "pn": "CN303348632S",
+   "title": "camera"
+  },
+  {
+   "pn": "US9164506B1",
+   "title": "Systems and methods for target tracking"
+  },
+  {
+   "pn": "US20150313445A1",
+   "title": "System and Method of Scanning a Body Cavity Using a Multiple Viewing Elements Endoscope"
+  },
+  {
+   "pn": "US20160029105A1",
+   "title": "Generating video summaries for a video using video summary templates"
+  },
+  {
+   "pn": "US9264599B2",
+   "title": "Hand-held device for mounting and wirelessly triggering a camera"
+  },
+  {
+   "pn": "US9280038B1",
+   "title": "Interchangeable mounting platform"
+  },
+  {
+   "pn": "US20160171330A1",
+   "title": "Vision based real-time object tracking system for robotic gimbal control"
+  },
+  {
+   "pn": "US20160381271A1",
+   "title": "Handheld camera stabilizer with integration of smart device"
+  },
+  {
+   "pn": "US20170002976A1",
+   "title": "Method and system for controlling a gimbal"
+  },
+  {
+   "pn": "US20170002975A1",
+   "title": "Motor mounting structure in pan-tilt device"
+  },
+  {
+   "pn": "US20170036771A1",
+   "title": "Aerial Capture Platform"
+  },
+  {
+   "pn": "US20170108168A1",
+   "title": "Connecting device and a gimbal apparatus"
+  },
+  {
+   "pn": "US20170108861A1",
+   "title": "Return Path Configuration For Remote Controlled Aerial Vehicle"
+  },
+  {
+   "pn": "US20170138534A1",
+   "title": "Method, device, and apparatus for gimbal parameter adjustment"
+  },
+  {
+   "pn": "US20170159875A1",
+   "title": "Actively stabilized payload support apparatus and methods"
+  },
+  {
+   "pn": "US20170185954A1",
+   "title": "Mobile aerial rfid scanner"
+  },
+  {
+   "pn": "US20170192342A1",
+   "title": "Camera apparatus"
+  },
+  {
+   "pn": "US9749544B2",
+   "title": "Gimbal driving device and gimbal assembly using the same"
+  },
+  {
+   "pn": "US20170262009A1",
+   "title": "Shifter lever structure and remote controller using the same"
+  },
+  {
+   "pn": "US20170363391A1",
+   "title": "Precision engagement system"
+  },
+  {
+   "pn": "US20180112980A1",
+   "title": "Adaptive Compass Calibration Based on Local Field Conditions"
+  },
+  {
+   "pn": "US20180205932A1",
+   "title": "Stereoscopic video see-through augmented reality device with vergence control and gaze stabilization, head-mounted display and method for near-field augmented reality application"
+  },
+  {
+   "pn": "US10274129B2",
+   "title": "Camera system using stabilizing gimbal"
+  },
+  {
+   "pn": "US20220163874A1",
+   "title": "Gimbal control method, gimbal, and computer-readable storage medium"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US12041355B2",
+   "title": "Modular image capture systems"
+  },
+  {
+   "pn": "US12203592B2",
+   "title": "Camera system using stabilizing gimbal"
+  }
+ ],
+ "events": [
+  {
+   "date": "2021-01-04",
+   "type": "filed",
+   "title": "Application filed by GoPro Inc"
+  },
+  {
+   "date": "2021-01-04",
+   "type": "priority",
+   "title": "Priority to US17/140,826"
+  },
+  {
+   "date": "2021-05-20",
+   "type": "publication",
+   "title": "Publication of US20210148508A1"
+  },
+  {
+   "date": "2022-02-22",
+   "type": "reassignment",
+   "title": "Assigned to GOPRO, INC."
+  },
+  {
+   "date": "2022-10-24",
+   "type": "priority",
+   "title": "Priority to US17/971,893"
+  },
+  {
+   "date": "2022-10-25",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2022-10-25",
+   "type": "publication",
+   "title": "Publication of US11480291B2"
+  },
+  {
+   "date": "2025-08-04",
+   "type": "reassignment",
+   "title": "Assigned to WELLS FARGO BANK, NATIONAL ASSOCIATION, AS AGENT"
+  },
+  {
+   "date": "2025-08-04",
+   "type": "reassignment",
+   "title": "Assigned to FARALLON CAPITAL MANAGEMENT, L.L.C., AS AGENT"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2036-04-20",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}
