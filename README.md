@@ -6,7 +6,7 @@
 
 🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
 
-- **What it is:** An interactive timeline of mountain bike intellectual property: 1063 entries (patents, applications and a few inventions confirmed never patented) spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
+- **What it is:** An interactive timeline of mountain bike intellectual property: 1091 entries (patents, applications and a few inventions confirmed never patented) spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
 - **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are probably still in force.
 - **Languages:** English and French, switchable in the header.
 
@@ -57,19 +57,19 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 
 | | |
 |---|---|
-| **Total entries** | 1063 |
+| **Total entries** | 1091 |
 | **Year range** | 1869 – 2026 |
-| **Active patents** | 418 |
-| **Expired patents** | 576 |
+| **Active patents** | 435 |
+| **Expired patents** | 587 |
 | **Pending applications** | 40 |
 | **Confirmed no patent** | 12 |
 | **Status unknown** | 17 |
-| **Litigated entries** | 32 |
+| **Litigated entries** | 34 |
 | **Patent Fights (named rivalries)** | 9 |
-| **Brands** | 281 |
+| **Brands** | 289 |
 | **Named inventors** | 80 |
 | **Non-US jurisdictions** | 14 (AU, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 1007 |
+| **Verified entries** | 1035 |
 | **Medium confidence** | 22 |
 | **Draft / in progress** | 34 |
 
@@ -249,6 +249,8 @@ The page works as a standalone link or an `[IFRAME]` embed. Pinkbike's embed syn
 **Deep links inside an iframe:** the visible browser address bar always reflects wherever this document is actually loaded from — the standalone `github.io` URL, or the iframe's own address when embedded — never the parent page that embeds it. That's a consequence of how the hash-routing is written (this document can only rewrite its own `location` via `history.replaceState`, not a cross-origin parent's), and it's the right behavior for that mechanism specifically: it's the only URL that resolves correctly on its own without any cooperation from whatever page is embedding it. If the browser blocks URL rewriting inside a sandboxed iframe (some embed contexts do), the tool degrades gracefully: filtering and browsing still work, only the "address bar reflects current view" behavior is skipped.
 
 **Share, copy-link, and cite-this-entry links are a separate mechanism** from the address-bar behavior above, and deliberately don't follow it: every "📋 Copy link," per-card share button, and "cite this entry" link is built against a fixed `SHARE_BASE_URL` constant (`https://postmillenniumrenaissance.com/atlas/`) rather than this document's own address, so what a reader actually copies or shares is always the on-brand postmillenniumrenaissance.com URL — never the raw `github.io` implementation detail — regardless of whether the page happens to be running standalone or embedded when they click it. This works because pmr-website's own `/atlas/index.html` already reads its own `location.hash` on load and appends it straight onto this tool's iframe `src`, so a link like `https://postmillenniumrenaissance.com/atlas/#p=maestro-suspension` opens that page, which loads the atlas into its iframe with that same hash, which this tool's own existing deep-link logic then reads exactly as it would from a bare `github.io` link. That forwarding only runs once, on that page's own initial load, so it resolves a fresh share link correctly but does not live-sync the parent page's own address bar while someone browses around inside an already-open embed — the address-bar paragraph above still applies to that case.
+
+**"Show all" links (added 2026-12-23):** an open card's facts strip ends with a small *Show all* cell naming the card's brand tags (`who[]`, up to three, each only when another card shares it) and its category, e.g. *Show all: GT · Rear Suspension*. A click opens the Category tab with just that chip on, the same list as tapping the chip by hand, and pushes a history entry so Back returns to the card. Each link's `href` is the shareable `SHARE_BASE_URL#tab=brand&brand=GT` (or `#tab=cat&cat=susp`, `#tab=inv&inv=…`) form, so open-in-new-tab and copy-link work too. Brands come from the registered `who[]` tags, never from the free-text assignee, so a subsidiary or old company name groups wherever the card's tags put it. The hidden `tool` and `bikepacking` tags are not offered. Code: `showAllHTML()` / `openShowAll()` in `index.html`.
 
 **These links carry the current language, too.** All three deep-link builders (`citeUrl`, the per-card share button, and `syncHash()`, which the general Share menu and the browser's own address bar both read from) append `&lang=fr` whenever `state.lang` isn't the English default — the same form `langFromHash()` reads, so a link copied while reading in French opens in French. English is still the unmarked default (a plain `#p=slug` link, still the overwhelmingly common case, doesn't grow a redundant `&lang=en`).
 
