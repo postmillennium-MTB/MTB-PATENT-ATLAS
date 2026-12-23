@@ -1,0 +1,523 @@
+{
+ "number": "US7628259",
+ "title": "Fluid flow regulation of a vehicle shock absorber/damper",
+ "inventors": [
+  "Bret M. Norgaard",
+  "Douglas J. Cimins"
+ ],
+ "assignee_original": [
+  "ThyssenKrupp Bilstein of America Inc",
+  "Ohlins Racing Ab",
+  "Andrew Laird",
+  "John Marking",
+  "北京工业大学",
+  "Fox Factory, Inc.",
+  "镇江铁科橡塑制品有限公司",
+  "Y.S.S. (Thailand) Co., Ltd.",
+  "Oshkosh Corporation",
+  "通用汽车环球科技运作有限责任公司",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Y.S.S. (Thailand) Co., Ltd.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Oshkosh Corporation",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Reyco Granning, Llc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Elka Suspension Inc.",
+  "Fox Factory, Inc.",
+  "Birkgrove Pty Ltd.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Car Sound Exhaust System, Inc.",
+  "Car Sound Exhaust System, Inc.",
+  "Ford Global Technologies, Llc",
+  "Fox Factory, Inc.",
+  "Daimler Ag",
+  "Ｋｙｂ株式会社",
+  "唐山保靓汽车配件有限公司",
+  "阿尔特汽车技术股份有限公司",
+  "斯塔比卢斯有限责任公司",
+  "Fox Factory, Inc.",
+  "Jingjing Xu",
+  "Fundamental Motorsports, Llc",
+  "Fox Factory, Inc.",
+  "Tokico Ltd.",
+  "Costa Vince F",
+  "Kayaba Kogyo Kabushiki Kaisha",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Donerre Amortisseur",
+  "Akira Tanaka",
+  "Delphi Technologies, Inc.",
+  "Antonio Casellas",
+  "öHLINS RACING AB",
+  "Fox Factory, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Walker Evans",
+  "Tokico Ltd.",
+  "Costa Vince F",
+  "Kayaba Kogyo Kabushiki Kaisha",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Donerre Amortisseur",
+  "Antonio Casellas",
+  "öHLINS RACING AB",
+  "Specialized Bicycle Components, Inc.",
+  "Delphi Technologies, Inc.",
+  "Akira Tanaka",
+  "Fox Factory, Inc.",
+  "Walker Evans",
+  "Fox Factory, Inc.",
+  "Ohlins Racing Ab",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "John Marking",
+  "Fox Factory, Inc.",
+  "Y.S.S. (Thailand) Co., Ltd.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Andrew Laird",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "北京工业大学",
+  "北京工业大学",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Oshkosh Defense, Llc",
+  "Oshkosh Corporation",
+  "Oshkosh Defense, Llc",
+  "Oshkosh Defense, Llc",
+  "Oshkosh Corporation",
+  "Oshkosh Defense, Llc",
+  "Oshkosh Defense, Llc",
+  "Oshkosh Defense, Llc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "镇江铁科橡塑制品有限公司",
+  "通用汽车环球科技运作有限责任公司",
+  "GM Global Technology Operations LLC",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Y.S.S. (Thailand) Co., Ltd.",
+  "Oshkosh Corporation",
+  "Oshkosh Corporation",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Oshkosh Corporation",
+  "Oshkosh Corporation",
+  "Oshkosh Corporation",
+  "Oshkosh Corporation",
+  "Elka Suspension Inc.",
+  "Horstman Systems Inc.",
+  "Reyco Granning, Llc",
+  "Birkgrove Pty Ltd.",
+  "Car Sound Exhaust System, Inc.",
+  "Car Sound Exhaust System, Inc.",
+  "Car Sound Exhaust System, Inc.",
+  "Ford Global Technologies, Llc"
+ ],
+ "assignee_current": [
+  "ThyssenKrupp Bilstein of America Inc"
+ ],
+ "application": "US10/983,998",
+ "priority_date": "2004-11-08",
+ "filing_date": "2004-11-08",
+ "publication_date": "2009-12-08",
+ "grant_date": "2009-12-08",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2025-07-17",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "Shock absorber components, such as a radial bypass damper, an anti-cavitation valve (ACV) and an incremental flow metering valve IFMV. The damper is of a continuous, unitary construction with a main hole and auxiliary holes interconnected by passageways. The ACV has openings that angle obliquely relative to entry surfaces of valving shims and extend at an incline continuously through the valving shims. The metering valve linearly regulates flow, substantially independent of piston displacement.",
+ "family": [
+  "US20070051573A1",
+  "US7628259B2"
+ ],
+ "cites": [
+  {
+   "pn": "US4645043A",
+   "title": "Hydraulic damper of adjustable damping force type"
+  },
+  {
+   "pn": "US4936424A",
+   "title": "Hydraulic shock absorber with pressure sensitive external valving"
+  },
+  {
+   "pn": "US5413195A",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US5810128A",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US6213263B1",
+   "title": "Oil damper system"
+  },
+  {
+   "pn": "US20010009214A1",
+   "title": "Hydraulic damper for suspension systems"
+  },
+  {
+   "pn": "US6422361B2",
+   "title": "Damper, piston assembly and method for making"
+  },
+  {
+   "pn": "US20020117366A1",
+   "title": "Piston with support webs for a piston-cylinder arrangement, in particular a shock absorber piston"
+  },
+  {
+   "pn": "US6446771B1",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US6604751B2",
+   "title": "Inertia valve shock absorber"
+  },
+  {
+   "pn": "US6722678B2",
+   "title": "Bicycle damping enhancement system"
+  },
+  {
+   "pn": "US6880684B1",
+   "title": "Flow regulator for a gas shock absorber"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20090314592A1",
+   "title": "Damper device and manufacture of such a damper device"
+  },
+  {
+   "pn": "US20110083930A1",
+   "title": "Self-regulating suspension"
+  },
+  {
+   "pn": "US20110315494A1",
+   "title": "Bypass for a suspension damper"
+  },
+  {
+   "pn": "CN102518731A",
+   "title": "Gap self-adapting viscous damper with high energy consumption"
+  },
+  {
+   "pn": "US8297417B2",
+   "title": "Front bicycle suspension assembly with inertia valve"
+  },
+  {
+   "pn": "CN103075457A",
+   "title": "Leak-proof hydraulic auxiliary shock absorber"
+  },
+  {
+   "pn": "US20130234379A1",
+   "title": "Advanced triple piston damper"
+  },
+  {
+   "pn": "US8801017B2",
+   "title": "Position dependent damper for a vehicle suspension system"
+  },
+  {
+   "pn": "CN104249766A",
+   "title": "Drainable section stabilizer sleeve"
+  },
+  {
+   "pn": "US9033122B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US9038791B2",
+   "title": "Compression isolator for a suspension damper"
+  },
+  {
+   "pn": "US20160075204A1",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US9353818B2",
+   "title": "Remotely operated bypass for a suspension damper"
+  },
+  {
+   "pn": "US9452654B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "USD811281S1",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US10036443B2",
+   "title": "Methods and apparatus for suspension adjustment"
+  },
+  {
+   "pn": "US10047817B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US10060499B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US10072724B2",
+   "title": "Methods and apparatus for suspension lock out and signal generation"
+  },
+  {
+   "pn": "US10086670B2",
+   "title": "Methods and apparatus for suspension set up"
+  },
+  {
+   "pn": "US10221055B2",
+   "title": "Leveling system for lift device"
+  },
+  {
+   "pn": "US10330171B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US10406883B2",
+   "title": "Methods and apparatus for controlling a fluid damper"
+  },
+  {
+   "pn": "US10443671B2",
+   "title": "Remotely operated bypass for a suspension damper"
+  },
+  {
+   "pn": "US10556477B2",
+   "title": "Suspension damper with by-pass valves"
+  },
+  {
+   "pn": "US10591015B2",
+   "title": "Methods and apparatus for suspension adjustment"
+  },
+  {
+   "pn": "US10598246B2",
+   "title": "Strut assembly with combined gas spring and damper"
+  },
+  {
+   "pn": "US10677309B2",
+   "title": "Methods and apparatus for position sensitive suspension damping"
+  },
+  {
+   "pn": "US10697514B2",
+   "title": "Remotely operated bypass for a suspension damper"
+  },
+  {
+   "pn": "US10718397B2",
+   "title": "Cooler for a suspension damper"
+  },
+  {
+   "pn": "US10737546B2",
+   "title": "Electronic compression and rebound control"
+  },
+  {
+   "pn": "US10821795B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US11009096B2",
+   "title": "Position-relative damper assist system"
+  },
+  {
+   "pn": "US11021204B2",
+   "title": "Seat post"
+  },
+  {
+   "pn": "US11125298B2",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US11279199B2",
+   "title": "Suspension damper with by-pass valves"
+  },
+  {
+   "pn": "US11299233B2",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "US11306798B2",
+   "title": "Position sensitive suspension damping with an active valve"
+  },
+  {
+   "pn": "US11413924B2",
+   "title": "Methods and apparatus for selective spring pre-load adjustment"
+  },
+  {
+   "pn": "US11866110B2",
+   "title": "Lever assembly for positive lock adjustable seat post"
+  },
+  {
+   "pn": "US12122205B2",
+   "title": "Active valve for an internal bypass"
+  },
+  {
+   "pn": "US12491961B2",
+   "title": "Seat post"
+  },
+  {
+   "pn": "US12611906B1",
+   "title": "External bypass apparatus for vehicle shock absorbers"
+  },
+  {
+   "pn": "US12611907B1",
+   "title": "Vehicle lift spacer apparatus"
+  },
+  {
+   "pn": "US20260326492A1",
+   "title": "Shock absorber exoskeleton"
+  }
+ ],
+ "events": [
+  {
+   "date": "2004-11-08",
+   "type": "filed",
+   "title": "Application filed by ThyssenKrupp Bilstein of America Inc"
+  },
+  {
+   "date": "2004-11-08",
+   "type": "priority",
+   "title": "Priority to US10/983,998"
+  },
+  {
+   "date": "2005-01-19",
+   "type": "reassignment",
+   "title": "Assigned to THYSSENKRUPP BILSTEIN OF AMERICA, INC."
+  },
+  {
+   "date": "2007-03-08",
+   "type": "publication",
+   "title": "Publication of US20070051573A1"
+  },
+  {
+   "date": "2009-12-08",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2009-12-08",
+   "type": "publication",
+   "title": "Publication of US7628259B2"
+  },
+  {
+   "date": "2025-07-17",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

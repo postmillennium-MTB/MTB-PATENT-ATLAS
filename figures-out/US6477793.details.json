@@ -1,0 +1,831 @@
+{
+ "number": "US6477793",
+ "title": "Cycling shoe",
+ "inventors": [
+  "Andrew L. Pruitt",
+  "Carl Bird",
+  "Luke Fryer"
+ ],
+ "assignee_original": [
+  "Specialized Bicycle Components Inc",
+  "Shimano Inc.",
+  "Mark Kerns",
+  "Mark Kerns",
+  "Dashamerica, Inc.",
+  "Tager Steven E",
+  "Louis Garneau",
+  "Columbia Insurance Company",
+  "Tsuyoshi Nishiwaki",
+  "Louis Garneau",
+  "Dashamerica, Inc.",
+  "Lyden Robert M",
+  "Dashamerica, Inc. D/B/A Pearl Izumi Usa, Inc.",
+  "Marie Smirman",
+  "Dashamerica, Inc.",
+  "Hogg Stephen J",
+  "Homeway Technology Co., Ltd.",
+  "Dashamerica, Inc.",
+  "Salomon S.A.S",
+  "Boa Technology, Inc.",
+  "Neal Henderson",
+  "Boa Technology, Inc.",
+  "Boa Technology, Inc.",
+  "Veronica Tomor",
+  "Boa Technology, Inc.",
+  "Marie Smirman",
+  "Dashamerica, Inc. D/B/A Pearl Izumi Usa, Inc.",
+  "Boa Technology, Inc.",
+  "Luck Cycling Shoes, S.L.",
+  "Nike, Inc.",
+  "Boa Technology, Inc.",
+  "Dash American, Inc.",
+  "Dashamerica, Inc.",
+  "Dashamerica, Inc.",
+  "Dash America, Inc.",
+  "Dashamerica, Inc.",
+  "Dashamerica, Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology, Inc.",
+  "Boa Technology, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology, Inc.",
+  "Boa Technology, Inc.",
+  "Boa Technology, Inc.",
+  "Boa Technology, Inc.",
+  "Colt Carter Nichols",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology, Inc.",
+  "Boa Technology, Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "3M Innovative Properties Company",
+  "Christopher Martin",
+  "Louis Garneau Sports Inc",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Ossur Hf",
+  "Dashamerica, Inc. D/B/A Pearl Izumi Usa, Inc.",
+  "Northwave S R L",
+  "Boa Technology Inc.",
+  "Trek Bicycle Corporation",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Dashamerica, Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "The Regents Of The University Of Colorado, A Body Corporate",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Shulman Maurice Harold",
+  "Reuben U Darby",
+  "Brs, Inc.",
+  "Camuset",
+  "Faiella Joseph V",
+  "New Balance Athletic Shoe, Inc.",
+  "Talarico Ii Louis C",
+  "Talarico Ii Louis C",
+  "Salomon S.A.",
+  "Manoel Bouchet",
+  "Salomon Sa",
+  "Nike, Inc",
+  "Lamson Donald W",
+  "Eastman Kodak Company",
+  "Shimano, Inc.",
+  "Mikel Lin",
+  "Shulman Maurice Harold",
+  "Reuben U Darby",
+  "Brs, Inc.",
+  "Camuset",
+  "Faiella Joseph V",
+  "New Balance Athletic Shoe, Inc.",
+  "Talarico Ii Louis C",
+  "Talarico Ii Louis C",
+  "Salomon S.A.",
+  "Manoel Bouchet",
+  "Salomon Sa",
+  "Nike, Inc",
+  "Lamson Donald W",
+  "Eastman Kodak Company",
+  "Shimano, Inc.",
+  "Mikel Lin",
+  "Boa Technology, Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Robert Michael Lyden",
+  "Lyden Robert M",
+  "Lyden Robert M",
+  "Louis Garneau",
+  "Louis Garneau Sports Inc.",
+  "Louis Garneau",
+  "Louis Garneau Sports Inc.",
+  "Shimano Inc.",
+  "Tsuyoshi Nishiwaki",
+  "Tsuyoshi Nishiwaki",
+  "Asics Corporation",
+  "Asics Corporation",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Anne Wiper",
+  "Dashamerica, Inc.",
+  "Mark Kerns",
+  "Mark Kerns",
+  "Dashamerica, Inc.",
+  "Dashamerica, Inc.",
+  "Dashamerica, Inc. D/B/A Pearl Izumi Usa, Inc.",
+  "Dashamerica, Inc.",
+  "Tager Steven E",
+  "Tager Steven E",
+  "Boa Technology, Inc.",
+  "Boa Technology Inc.",
+  "Columbia Insurance Company",
+  "Columbia Insurance Company",
+  "Boa Technology, Inc.",
+  "Boa Technology, Inc.",
+  "Boa Technology, Inc.",
+  "Boa Technology, Inc.",
+  "Boa Technology, Inc.",
+  "Louis Garneau",
+  "Boa Technology, Inc.",
+  "Boa Technology, Inc.",
+  "Boa Technology, Inc.",
+  "Boa Technology, Inc.",
+  "Marie Smirman",
+  "Marie Smirman",
+  "Marie Smirman",
+  "Marie Smirman",
+  "Marie Smirman",
+  "Dashamerica, Inc.",
+  "Dashamerica, Inc.",
+  "Dashamerica, Inc.",
+  "Dashamerica, Inc.",
+  "Hogg Stephen J",
+  "Pedal Pushers Cycles Pty Ltd",
+  "Homeway Technology Co., Ltd.",
+  "Boa Technology Inc.",
+  "Boa Technology, Inc.",
+  "Boa Technology Inc.",
+  "Veronica Tomor",
+  "Boa Technology, Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology, Inc.",
+  "Boa Technology Inc.",
+  "Salomon S.A.S",
+  "Dashamerica, Inc.",
+  "Dashamerica, Inc. D/B/A Pearl Izumi Usa, Inc.",
+  "Dashamerica, Inc. D/B/A Pearl Izumi Usa, Inc.",
+  "Dashamerica, Inc.",
+  "Dashamerica, Inc.",
+  "Boa Technology, Inc.",
+  "3M Innovative Properties Company",
+  "Colt Carter Nichols",
+  "Marie Smirman",
+  "Dashamerica, Inc.",
+  "Neal Henderson",
+  "Boa Technology, Inc.",
+  "Boa Technology Inc",
+  "Boa Technology Inc.",
+  "Boa Technology, Inc.",
+  "Boa Technology, Inc.",
+  "Luck Cycling Shoes, S.L.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Nike, Inc.",
+  "Nike, Inc.",
+  "Dash America, Inc.",
+  "Dashamerica, Inc.",
+  "Dash American, Inc.",
+  "Dashamerica, Inc.",
+  "Dashamerica, Inc.",
+  "Dashamerica, Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology, Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology, Inc.",
+  "Boa Technology, Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology, Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology, Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology, Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology, Inc.",
+  "Christopher Martin",
+  "Christopher Martin",
+  "Ossur Hr",
+  "Ossur Hf",
+  "Ossur Hf",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology, Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Louis Garneau Sports Inc",
+  "Louis Garneau Sports Inc",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Trek Bicycle Corporation",
+  "Northwave S.R.L.",
+  "Northwave S R L",
+  "Boa Technology Inc.",
+  "Boa Technology Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "The Regents Of The University Of Colorado",
+  "The Regents Of The University Of Colorado, A Body Corporate",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc."
+ ],
+ "assignee_current": [
+  "General Electric Co"
+ ],
+ "application": "US09/552,450",
+ "priority_date": "2000-04-17",
+ "filing_date": "2000-04-18",
+ "publication_date": "2002-11-12",
+ "grant_date": "2002-11-12",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2020-04-18",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "Methods and apparatus for promoting an ergonomically proper leg and foot posture while cycling are disclosed. A cycling shoe has a rigid outsole with a heel portion, a forefoot portion forward of the heel portion, a toe portion forward of the forefoot portion, an upper surface and a lower surface. The lower surface has a pedal contact area underlying the forefoot portion. The pedal contact area defines a base plane, and the upper surface of the outsole is sloped laterally with respect to the base plane along substantially the entire width of the forefoot portion, at a predetermined varus-compensation angle.",
+ "family": [
+  "US6477793B1"
+ ],
+ "cites": [
+  {
+   "pn": "US2052115A",
+   "title": "Outer sole for boots and shoes"
+  },
+  {
+   "pn": "US2616190A",
+   "title": "Walking angle corrective footwear"
+  },
+  {
+   "pn": "US4255877A",
+   "title": "Athletic shoe having external heel counter"
+  },
+  {
+   "pn": "FR2464660A1",
+   "title": "LEATHER PEDAL DEVICE FOR CYCLING SHOE"
+  },
+  {
+   "pn": "US4266553A",
+   "title": "Footgear embodying podiatric sole"
+  },
+  {
+   "pn": "US4287675A",
+   "title": "Counter for athletic shoe"
+  },
+  {
+   "pn": "US4578882A",
+   "title": "Forefoot compensated footwear"
+  },
+  {
+   "pn": "US4620376A",
+   "title": "Forefoot valgus compensated footwear"
+  },
+  {
+   "pn": "US4754561A",
+   "title": "Golf shoe"
+  },
+  {
+   "pn": "FR2620412A1",
+   "title": "PEDAL ASSEMBLY FOR BICYCLE"
+  },
+  {
+   "pn": "FR2620909A1",
+   "title": "SKI SHOE SOLE"
+  },
+  {
+   "pn": "US4907355A",
+   "title": "Cycling shoe with adjustable cleat system"
+  },
+  {
+   "pn": "US5086576A",
+   "title": "Bicycle shoe"
+  },
+  {
+   "pn": "WO1992016374A1",
+   "title": "Focus fiber mount"
+  },
+  {
+   "pn": "US5822889A",
+   "title": "Bicycles shoes"
+  },
+  {
+   "pn": "US6189242B1",
+   "title": "Shoe for bicycle"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20040148809A1",
+   "title": "Bicycle shoe sole"
+  },
+  {
+   "pn": "US20050022427A1",
+   "title": "Shoe tightening system"
+  },
+  {
+   "pn": "US20050284000A1",
+   "title": "Engineered fabric with tightening channels"
+  },
+  {
+   "pn": "US20060010716A1",
+   "title": "Composite outsole"
+  },
+  {
+   "pn": "US20060053664A1",
+   "title": "Orthopedic foot devices"
+  },
+  {
+   "pn": "US20060059724A1",
+   "title": "Bicycle shoe with ventilating sole"
+  },
+  {
+   "pn": "US20060143942A1",
+   "title": "Shoe with improved ventilation"
+  },
+  {
+   "pn": "US20060162190A1",
+   "title": "Sports shoes having upper part with improved fitting property"
+  },
+  {
+   "pn": "US20090293318A1",
+   "title": "Heat moldable sport shoes"
+  },
+  {
+   "pn": "USD611237S1",
+   "title": "Cycling shoe insole"
+  },
+  {
+   "pn": "US7752775B2",
+   "title": "Footwear with removable lasting board and cleats"
+  },
+  {
+   "pn": "US20100192421A1",
+   "title": "Composite sole"
+  },
+  {
+   "pn": "US20100263231A1",
+   "title": "Forefoot wedge insert for footwear"
+  },
+  {
+   "pn": "USD630419S1",
+   "title": "Base plate for adjustable strap"
+  },
+  {
+   "pn": "US20110023244A1",
+   "title": "Functional Fitting Of Cyclists In Clipless Pedal Systems"
+  },
+  {
+   "pn": "US20110061266A1",
+   "title": "Article of footwear that is waterproof, wear-resistant, and lightweight"
+  },
+  {
+   "pn": "USD636983S1",
+   "title": "Cycling shoe"
+  },
+  {
+   "pn": "US20110302810A1",
+   "title": "Footwear having improved walking comfort"
+  },
+  {
+   "pn": "US8277401B2",
+   "title": "Closure system for braces, protective wear and similar articles"
+  },
+  {
+   "pn": "US20120307060A1",
+   "title": "Bicycle Racing Apparatus"
+  },
+  {
+   "pn": "US8381362B2",
+   "title": "Reel based closure system"
+  },
+  {
+   "pn": "US8424168B2",
+   "title": "Closure system"
+  },
+  {
+   "pn": "US8429836B1",
+   "title": "Collapsible athletic shoe"
+  },
+  {
+   "pn": "US8468657B2",
+   "title": "Reel based lacing system"
+  },
+  {
+   "pn": "US8479405B2",
+   "title": "Measurement system for varus/valgus angles in feet"
+  },
+  {
+   "pn": "US20130205621A1",
+   "title": "Bicycling shoe and bicycling shoe components"
+  },
+  {
+   "pn": "US8516662B2",
+   "title": "Reel based lacing system"
+  },
+  {
+   "pn": "ES2428214A1",
+   "title": "Sole for cycling shoes"
+  },
+  {
+   "pn": "US20140007461A1",
+   "title": "Footwear with reflective outsole"
+  },
+  {
+   "pn": "US8713820B2",
+   "title": "Guides for lacing systems"
+  },
+  {
+   "pn": "USD709275S1",
+   "title": "Shoe sole"
+  },
+  {
+   "pn": "USD710079S1",
+   "title": "Shoe sole"
+  },
+  {
+   "pn": "USD711083S1",
+   "title": "Shoe sole"
+  },
+  {
+   "pn": "USD712122S1",
+   "title": "Shoe sole"
+  },
+  {
+   "pn": "USD713135S1",
+   "title": "Shoe sole"
+  },
+  {
+   "pn": "USD715522S1",
+   "title": "Shoe sole"
+  },
+  {
+   "pn": "US9101181B2",
+   "title": "Reel-based lacing system"
+  },
+  {
+   "pn": "US9149089B2",
+   "title": "Lace guide"
+  },
+  {
+   "pn": "US9179729B2",
+   "title": "Tightening systems"
+  },
+  {
+   "pn": "US9237778B2",
+   "title": "Cycling shoe"
+  },
+  {
+   "pn": "US9248040B2",
+   "title": "Motorized tensioning system for medical braces and devices"
+  },
+  {
+   "pn": "USD751281S1",
+   "title": "Footwear tightening reels"
+  },
+  {
+   "pn": "US9339082B2",
+   "title": "Reel based closure system"
+  },
+  {
+   "pn": "USD758061S1",
+   "title": "Lace tightening device"
+  },
+  {
+   "pn": "US9375053B2",
+   "title": "Tightening mechanisms and applications including the same"
+  },
+  {
+   "pn": "US9414640B2",
+   "title": "Cycling shoe"
+  },
+  {
+   "pn": "US9439477B2",
+   "title": "Lace fixation assembly and system"
+  },
+  {
+   "pn": "USD767269S1",
+   "title": "Footwear tightening reel"
+  },
+  {
+   "pn": "US9516923B2",
+   "title": "Coupling members for closure devices and systems"
+  },
+  {
+   "pn": "US9532626B2",
+   "title": "Methods and devices for retrofitting footwear to include a reel based closure system"
+  },
+  {
+   "pn": "USD776421S1",
+   "title": "In-footwear lace tightening reel"
+  },
+  {
+   "pn": "US9610185B2",
+   "title": "Systems, methods, and devices for automatic closure of medical devices"
+  },
+  {
+   "pn": "US9629417B2",
+   "title": "Tension limiting mechanisms for closure devices and methods therefor"
+  },
+  {
+   "pn": "US9681705B2",
+   "title": "Failure compensating lace tension devices and methods"
+  },
+  {
+   "pn": "US9700101B2",
+   "title": "Guides and components for closure systems and methods therefor"
+  },
+  {
+   "pn": "US9706814B2",
+   "title": "Closure devices including incremental release mechanisms and methods therefor"
+  },
+  {
+   "pn": "US9737115B2",
+   "title": "Devices and methods for adjusting the fit of footwear"
+  },
+  {
+   "pn": "US9770070B2",
+   "title": "Integrated closure device components and methods"
+  },
+  {
+   "pn": "US9872790B2",
+   "title": "Methods and devices for providing automatic closure of prosthetics and orthotics"
+  },
+  {
+   "pn": "US9918865B2",
+   "title": "Braces using lacing systems"
+  },
+  {
+   "pn": "US20180146741A1",
+   "title": "Improved bicycle shoe to pedal cleat shim and mounting"
+  },
+  {
+   "pn": "US20180160764A1",
+   "title": "Cycling shoe with lateral metatarsal expansion zone"
+  },
+  {
+   "pn": "US10070695B2",
+   "title": "Tightening mechanisms and applications including the same"
+  },
+  {
+   "pn": "US10076160B2",
+   "title": "Integrated closure device components and methods"
+  },
+  {
+   "pn": "USD835976S1",
+   "title": "Coupling member"
+  },
+  {
+   "pn": "USD835898S1",
+   "title": "Footwear lace tightening reel stabilizer"
+  },
+  {
+   "pn": "US10182935B2",
+   "title": "Support for articles and methods for using the same"
+  },
+  {
+   "pn": "US20190069627A1",
+   "title": "Dual rigidity shoe sole"
+  },
+  {
+   "pn": "IT201700100645A1",
+   "title": "SOLE FOR CYCLING SHOES"
+  },
+  {
+   "pn": "US10251451B2",
+   "title": "Closure devices including incremental release mechanisms and methods therefor"
+  },
+  {
+   "pn": "US10405601B2",
+   "title": "Cycling shoe"
+  },
+  {
+   "pn": "US10492568B2",
+   "title": "Devices and methods for tensioning apparel and other items"
+  },
+  {
+   "pn": "US10499709B2",
+   "title": "Tension member guides of a lacing system"
+  },
+  {
+   "pn": "US10543630B2",
+   "title": "Reel based closure system employing a friction based tension mechanism"
+  },
+  {
+   "pn": "US10575591B2",
+   "title": "Devices, methods, and systems for remote control of a motorized closure system"
+  },
+  {
+   "pn": "US10660399B2",
+   "title": "Flexible shoe sole"
+  },
+  {
+   "pn": "US10702409B2",
+   "title": "Closure devices for medical devices and methods"
+  },
+  {
+   "pn": "US10772384B2",
+   "title": "System and methods for minimizing dynamic lace movement"
+  },
+  {
+   "pn": "US10791798B2",
+   "title": "Lacing configurations for footwear"
+  },
+  {
+   "pn": "US10842230B2",
+   "title": "Reel based closure system"
+  },
+  {
+   "pn": "US11291266B2",
+   "title": "Cycling shoe"
+  },
+  {
+   "pn": "US11357279B2",
+   "title": "Closure components for a helmet layer and methods for installing same"
+  },
+  {
+   "pn": "US11492228B2",
+   "title": "Reel based closure system"
+  },
+  {
+   "pn": "USD974005S1",
+   "title": "Shoe"
+  },
+  {
+   "pn": "USD975405S1",
+   "title": "Shoe"
+  },
+  {
+   "pn": "USD975969S1",
+   "title": "Shoe"
+  },
+  {
+   "pn": "USD975970S1",
+   "title": "Shoe"
+  },
+  {
+   "pn": "USD980609S1",
+   "title": "Bicycle shoe"
+  },
+  {
+   "pn": "US20230320457A1",
+   "title": "Dual purpose running and cycling shoe"
+  },
+  {
+   "pn": "USD1030260S1",
+   "title": "Shoe"
+  },
+  {
+   "pn": "USD1050685S1",
+   "title": "Shoe"
+  },
+  {
+   "pn": "USD1052853S1",
+   "title": "Shoe"
+  },
+  {
+   "pn": "US12256803B2",
+   "title": "Reel based closure devices for tightening a ski boot"
+  },
+  {
+   "pn": "US12396520B2",
+   "title": "Configurations for footwear employing reel based closure systems"
+  },
+  {
+   "pn": "USD1111324S1",
+   "title": "Shoe"
+  },
+  {
+   "pn": "USD1115230S1",
+   "title": "Shoe"
+  }
+ ],
+ "events": [
+  {
+   "date": "2000-04-18",
+   "type": "filed",
+   "title": "Application filed by Specialized Bicycle Components Inc"
+  },
+  {
+   "date": "2000-04-18",
+   "type": "priority",
+   "title": "Priority to US09/552,450"
+  },
+  {
+   "date": "2000-07-31",
+   "type": "reassignment",
+   "title": "Assigned to SPECIALIZED BICYCLE COMPONENTS, INC."
+  },
+  {
+   "date": "2000-09-28",
+   "type": "reassignment",
+   "title": "Assigned to BANK OF AMERICA, N.A., AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2001-04-04",
+   "type": "priority",
+   "title": "Priority to PCT/US2001/010934"
+  },
+  {
+   "date": "2001-07-12",
+   "type": "reassignment",
+   "title": "Assigned to SPECIALIZED BICYCLE COMPONENTS, INC."
+  },
+  {
+   "date": "2001-07-12",
+   "type": "reassignment",
+   "title": "Assigned to GENERAL ELECTRIC CAPITAL CORPORATION, AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2002-11-12",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2002-11-12",
+   "type": "publication",
+   "title": "Publication of US6477793B1"
+  },
+  {
+   "date": "2020-04-18",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}
