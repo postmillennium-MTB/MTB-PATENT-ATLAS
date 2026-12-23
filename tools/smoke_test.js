@@ -275,6 +275,42 @@ const MIN_EXPECTED_CARDS = 1; // any of these terms returning 0 is itself suspic
     console.error('::error::A plain click on an outside [[link:]] did not open its page (easyLOOP card, Europe guide link).');
   }
 
+  /* "Show all" links in a card's facts strip (showAllHTML in index.html): the
+     GT flex-joint card offers GT and Rear Suspension; a click opens that one
+     chip's filtered list, Back reopens the card, and the cell stays inside the
+     card at phone width. */
+  {
+    errors.length = 0;
+    const ref = '5797613';
+    await page.evaluate(r => jumpToCard(r), ref);
+    await page.waitForTimeout(500);
+    const links = await page.locator(`#p-${ref} .meta-all a.sa-link`).evaluateAll(as => as.map(a => `${a.dataset.saSet}:${a.dataset.saKey}`));
+    const want = await page.evaluate(() => ({ gt: D.filter(d => d.who.includes('GT')).length, susp: D.filter(d => d.cat === 'susp').length }));
+    await page.locator(`#p-${ref} a.sa-link[data-sa-set="brand"]`).first().click();
+    await page.waitForTimeout(600);
+    const brandView = await page.evaluate(() => ({ tab: activeTab, on: [...state.brand], hash: location.hash,
+      shown: shownRefs.length, allGT: shownRefs.every(r => (cardByRef(r).who || []).includes('GT')) }));
+    await page.goBack();
+    await page.waitForTimeout(800);
+    const backOpen = await page.locator(`#p-${ref}.open`).count();
+    await page.locator(`#p-${ref} a.sa-link[data-sa-set="cat"]`).first().click();
+    await page.waitForTimeout(600);
+    const catView = await page.evaluate(() => ({ tab: activeTab, on: [...state.cat], shown: shownRefs.length }));
+    await page.setViewportSize({ width: 375, height: 812 });
+    await page.goBack();
+    await page.waitForTimeout(800);
+    const fit = await page.evaluate(r => { const c = document.querySelector(`#p-${r}`), m = c && c.querySelector('.meta-all');
+      if (!m) return null; const cb = c.getBoundingClientRect(), mb = m.getBoundingClientRect(); return { inside: mb.right <= cb.right + 1, h: Math.round(mb.height) }; }, ref);
+    await page.setViewportSize({ width: 1280, height: 720 }); // Playwright's default page size, which the checks below were written against
+    console.log(`show-all links on ${ref}: ${JSON.stringify(links)}, brand view ${JSON.stringify(brandView)} (want ${want.gt}), back reopened ${backOpen}, category view ${JSON.stringify(catView)} (want ${want.susp}), phone fit ${JSON.stringify(fit)}, errors: ${JSON.stringify(errors)}`);
+    if (!links.includes('brand:GT') || !links.includes('cat:susp') || brandView.tab !== 'brand' || brandView.on.join() !== 'GT'
+        || !brandView.hash.includes('brand=GT') || brandView.shown !== want.gt || !brandView.allGT || !backOpen
+        || catView.tab !== 'cat' || catView.on.join() !== 'susp' || catView.shown !== want.susp || !fit || !fit.inside || errors.length) {
+      failed = true;
+      console.error('::error::A card\'s "Show all" link did not open the right filtered list, Back did not reopen the card, or the links overflow the card at phone width.');
+    }
+  }
+
   /* Old slug deep links must still open their card (REF_ALIASES in index.html). */
   for (const [oldRef, newRef] of [['priority-stillpoint-suspension-system', '20250256807'], ['hayes-hydraulic-disc-brake', '5390771'], ['isospeed-decoupler', '10086899']]) {
     errors.length = 0;
