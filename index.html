@@ -870,6 +870,12 @@ main{max-width:880px;margin:0 auto;padding:var(--sp-4) var(--sp-4) var(--sp-8);
 .meta{display:flex;flex-wrap:wrap;gap:var(--sp-2) var(--sp-3);margin:0 0 var(--sp-3);padding:var(--sp-2);background:var(--chip-bg);border:1px solid var(--card-border);border-radius:8px;font-family:var(--font-mono);font-size:var(--fs-2xs)}
 .meta .st-dot{margin-right:4px;vertical-align:middle}
 .meta div b{display:block;font-size:var(--fs-2xs);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);font-weight:600}
+/* "Show all" cell in the facts strip (Jon, 2026-12-23): small text links that
+   open the list filtered to this card's brand(s) or category. Kept to one
+   strip cell, at the strip's own type size, so it adds no row of its own on a
+   wide screen (Jon asked that they not take up room). */
+.meta .meta-all a{color:var(--primary);font-weight:600;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
+.meta .meta-all .sa-sep{color:var(--ink-soft);margin:0 4px}
 .countdown{color:var(--st-active);font-weight:600}
 .gp{display:inline-block;margin-top:var(--sp-2);font-size:var(--fs-sm);font-weight:600}
 .gp-secondary{display:block;font-size:var(--fs-sm);font-weight:500;margin-top:var(--sp-1);opacity:.85}
@@ -4546,6 +4552,7 @@ const T = {
     cmapHeroKicker:"Patent Constellation", cmapHeroTitle:"Who built on whom",
     cmapHeroSub:(n,m)=>`${n} cards joined by ${m} citations. Every dot is a patent; every line is one patent pointing back at another.`,
     cmapHeroAria:"Open the Patent Constellation",
+    showAllLbl:"Show all", showAllWhoAria:(n,name)=>`Show all ${n} cards for ${name}`, showAllCatAria:(n,name)=>`Show all ${n} cards in ${name}`,
     cmapSeeIt:"See it in the constellation", cmapSeeItAria:"Open the Patent Constellation, centred on this patent",
     cmapTitle:"Patent Constellation",
     cmapIntro:"Every dot is a card in the atlas. A line joins two cards when a patent on one cites a patent on the other, as listed on Google Patents. Bigger dots are cited by more cards. Drag to turn the map in 3D.",
@@ -4765,6 +4772,7 @@ const T = {
     cmapHeroKicker:"Constellation de brevets", cmapHeroTitle:"Qui s'est appuyé sur qui",
     cmapHeroSub:(n,m)=>`${n} fiches reliées par ${m} citations. Chaque point est un brevet ; chaque trait est un brevet qui en cite un autre.`,
     cmapHeroAria:"Ouvrir la Constellation de brevets",
+    showAllLbl:"Tout voir", showAllWhoAria:(n,name)=>`Voir les ${n} fiches ${name}`, showAllCatAria:(n,name)=>`Voir les ${n} fiches de la catégorie ${name}`,
     cmapSeeIt:"Voir dans la constellation", cmapSeeItAria:"Ouvrir la Constellation de brevets, centrée sur ce brevet",
     cmapTitle:"Constellation de brevets",
     cmapIntro:"Chaque point est une fiche de l'atlas. Un trait relie deux fiches lorsqu'un brevet de l'une cite un brevet de l'autre, d'après Google Patents. Plus un point est gros, plus il est cité par d'autres fiches. Glissez pour faire tourner la carte en 3D.",
@@ -6039,6 +6047,58 @@ function stdNotesHTML(d){
   if(jur!=="US"&&jur!=="EU"&&d.pt!=="trademark") lines.push(t("stdTerritorial"));
   return lines.length?`<div class="std-notes">${lines.map(l=>`<p>${l}</p>`).join("")}</div>`:"";
 }
+/* ======== "SHOW ALL" LINKS (Jon, 2026-12-23) ========
+   A card's facts strip names its brand tags (who[]) and its category as small
+   links: "Show all: GT · Rear Suspension". Each opens the Category tab with
+   only that chip on, the same view as tapping the chip by hand, and its href
+   is the shareable #tab=brand&brand=GT form for open-in-new-tab or copy-link.
+   Brands come from who[], the registered tags the brand chips filter on, not
+   from the free-text assignee (d.a), so a subsidiary or old company name
+   groups wherever the card's tags put it. Hidden tags (tool, bikepacking)
+   are not offered: they stay behind the scenes. A tag on this card alone is
+   skipped, since its link would show the same single card. */
+const SHOW_ALL_MAX_WHO = 3;   // most brand/inventor links one card shows; the rest of a long who[] list is left off
+let SHOW_ALL_COUNTS=null;      // {who:{tag:n}, cat:{key:n}}, counted once on first use
+function showAllCounts(){
+  if(!SHOW_ALL_COUNTS){
+    const who={}, cat={};
+    D.forEach(d=>{ (d.who||[]).forEach(w=>{ who[w]=(who[w]||0)+1; }); cat[d.cat]=(cat[d.cat]||0)+1; });
+    SHOW_ALL_COUNTS={who,cat};
+  }
+  return SHOW_ALL_COUNTS;
+}
+/* Which filter set a who[] tag belongs to, and the name a reader sees for it. */
+function showAllWho(w){
+  if(BRANDS.includes(w)) return {set:"brand",key:w,label:w};
+  const inv=INVENTORS.find(x=>x.key===w);
+  return inv ? {set:"inv",key:w,label:inv.label} : null;
+}
+function showAllLink(set,key,label,aria){
+  const href=SHARE_BASE_URL+withLang(`#tab=${set}&${set}=${encodeURIComponent(key)}`);
+  return `<a class="sa-link" href="${escAttr(href)}" data-sa-set="${set}" data-sa-key="${escAttr(key)}" aria-label="${escAttr(aria)}">${escAttr(label)}</a>`;
+}
+function showAllHTML(d){
+  if(isNB(d)) return "";
+  const n=showAllCounts();
+  const links=(d.who||[]).map(showAllWho).filter(x=>x && (n.who[x.key]||0)>1).slice(0,SHOW_ALL_MAX_WHO)
+    .map(x=>showAllLink(x.set,x.key,x.label,t("showAllWhoAria",n.who[x.key],x.label)));
+  if(CATS[d.cat] && (n.cat[d.cat]||0)>1) links.push(showAllLink("cat",d.cat,catLabel(d.cat),t("showAllCatAria",n.cat[d.cat],catLabel(d.cat))));
+  return links.length ? `<div class="meta-all"><b>${t("showAllLbl")}</b>${links.join('<span class="sa-sep" aria-hidden="true">·</span>')}</div>` : "";
+}
+/* Opens the filtered view for a "Show all" link. A history entry is pushed
+   first, so the browser's Back button returns to the card that was open
+   (popstate's applyHash() re-applies the old view and reopens #p=). */
+function openShowAll(set,key){
+  if(!FILTER_KEYS.includes(set)) return;
+  try{ history.pushState({atlasShowAll:true},"",location.href); }catch(e){ /* sandboxed iframe: the view still changes, Back just won't undo it */ }
+  clearFilterState();
+  searchQ=''; const si=document.getElementById("searchInput"); if(si) si.value='';
+  activeTab=set; state[set].add(key); openRef=null;
+  syncChipsToState(); renderTabs(); render(); syncHash();
+  const f=document.getElementById("filters");
+  if(f && f.scrollIntoView) f.scrollIntoView({block:"start"});
+}
+
 function cardHTML(d,eraKey,part){
   /* An EU Registered Community Design always carries num:null by design (see
      CLAUDE.md's RCD exception — numLink()/patentUrl() are Google-Patents-only
@@ -6250,6 +6310,7 @@ function cardHTML(d,eraKey,part){
         <div><b>${t("statusLbl")}</b>${stDotHTML(d)}${statusWord(d.st)}</div>`}
         <div><b>${t("expiryLbl")}</b>${cd}</div>
         <div><b>${t("jurisdictionLbl")}</b>${jur}</div>
+        ${showAllHTML(d)}
       </div>
       ${d.clever?`<p class="clever"><b>${t("cleverLbl")}</b> ${tx(d.clever)}</p>`:""}
       <p>${cardLinks(tx(d.s))}</p>
@@ -9784,6 +9845,16 @@ document.addEventListener("click",e=>{
   if(!a) return;
   e.preventDefault();
   jumpToCard(a.dataset.xref);
+});
+
+/* "Show all" links in a card's facts strip (see showAllHTML). A plain click
+   changes the view in place; a modified click (new tab, new window) is left
+   to the browser, which follows the shareable href. */
+document.addEventListener("click",e=>{
+  const a=e.target.closest&&e.target.closest("a.sa-link[data-sa-set]");
+  if(!a || e.button!==0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  e.preventDefault(); e.stopPropagation();
+  openShowAll(a.dataset.saSet,a.dataset.saKey);
 });
 
 initFromHash();
