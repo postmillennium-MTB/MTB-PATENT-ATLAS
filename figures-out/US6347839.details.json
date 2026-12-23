@@ -1,0 +1,676 @@
+{
+ "number": "US6347839",
+ "title": "Composite rim",
+ "inventors": [
+  "Paul Lew",
+  "Richard A. Steinke"
+ ],
+ "assignee_original": [
+  "Polymeric Corp",
+  "James Colegrove",
+  "Jason Schiers",
+  "Sean Timoney",
+  "Campagnolo, Srl.",
+  "Campagnolo Srl",
+  "Campagnolo, S.R.L.",
+  "Trek Bicycle Corp",
+  "Xentis Composite Produktions- & Handels Ges.M.B.H & Co. Kg.",
+  "Trek Bicycle Corp",
+  "Campagnolo S.R.L.",
+  "Adrian Christian A.",
+  "Campagnolo S.R.I.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "James Colegrove",
+  "Shimano Inc.",
+  "CAMPAGNOLO S.r.l.",
+  "Campagnolo, S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Trek Bicycle Corporation",
+  "Campagnolo S.R.L.",
+  "DT Swiss AG",
+  "Campagnolo S.R.L.",
+  "Kunshan Vuelta Wheel Co., Ltd.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Rodman William L",
+  "Campagnolo S.R.L.",
+  "Marc Edwin Funnell",
+  "Jason Schiers",
+  "Chieh-Sheng Cheng",
+  "Advanced International Multitech Co., Ltd.",
+  "Bombardier Inc.",
+  "Joshua Poertner",
+  "Mavic S.A.S.",
+  "莹信工业股份有限公司",
+  "Po-Chien Lin",
+  "Enve Composites, Llc",
+  "Mubea Carbo Tech Gmbh",
+  "嘉宝费博莱特克有限公司",
+  "Bayerische Motoren Werke Aktiengesellschaft",
+  "Tecnoquark Tooling, S.L.",
+  "帝斯曼知识产权资产管理有限公司",
+  "Sram, Llc.",
+  "Carbon Revolution Limited",
+  "CSS Composites LLC",
+  "Campagnolo S.R.L.",
+  "Hyundai Motor Company",
+  "Campagnolo S.R.L.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Carbon Revolution Limited",
+  "深圳市喜德盛碳纤科技有限公司",
+  "武汉大学",
+  "Dt Swiss Inc.",
+  "Xentis Composite Produktions &",
+  "王景山",
+  "Zf Friedrichshafen Ag",
+  "莹信工业股份有限公司",
+  "莹信工业股份有限公司",
+  "Carbofibretec Gmbh",
+  "Carbovation Gmbh",
+  "Rohr, Inc.",
+  "Dt Swiss Ag",
+  "Campagnolo Srl",
+  "Campagnolo Srl",
+  "明安國際企業股份有限公司",
+  "주식회사 씨티티",
+  "Dt Swiss Ag",
+  "Hercules Incorporated",
+  "Motor Wheel Corporation",
+  "Motor Wheel Corporation",
+  "Motor Wheel Corporation",
+  "Ford Motor Company",
+  "Motor Wheel Corporation",
+  "Ford Motor Company",
+  "The Budd Company",
+  "Motor Wheel Corporation",
+  "Enders; Mark L.",
+  "Lipeles; Jay L.",
+  "Compagnie Generale Des Etablissements Michelin - Michelin & Cie",
+  "Richard H Prewitt",
+  "Steven Douglas Gageby",
+  "Motor Wheel Corporation",
+  "Schothorst Bv",
+  "G. P. Plastics, Inc.",
+  "Daido Kogyo Co Ltd",
+  "Motor Wheel Corporation",
+  "Hamilton-Sattui",
+  "Martin Pierre",
+  "Martin Pierre Abel",
+  "Whatley; Bradford L.",
+  "Bird",
+  "Orin S. Johnson",
+  "Mavic Sa",
+  "Campagnolo Srl",
+  "Campagnolo S.R.L.",
+  "Hercules Incorporated",
+  "Motor Wheel Corporation",
+  "Motor Wheel Corporation",
+  "Motor Wheel Corporation",
+  "Motor Wheel Corporation",
+  "Ford Motor Company",
+  "Ford Motor Company",
+  "The Budd Company",
+  "Motor Wheel Corporation",
+  "Lipeles; Jay L.",
+  "Enders; Mark L.",
+  "Compagnie Generale Des Etablissements Michelin - Michelin & Cie",
+  "Campagnolo, S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo, Srl.",
+  "Campagnolo Srl",
+  "Campagnolo, S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo, S.R.L.",
+  "Campagnolo, S.R.L.",
+  "Adrian Christian A.",
+  "High-Flyer Investment 5 (Proprietary) Limited",
+  "Sean Timoney",
+  "James Colegrove",
+  "James Colegrove",
+  "Jason Schiers",
+  "Campagnolo, S.p.l.",
+  "Campagnolo S.R.L.",
+  "Trek Bicycle Corp",
+  "Trek Bicycle Corp",
+  "Xentis Composite Produktions- & Handels Ges.M.B.H & Co. Kg.",
+  "Xentis Composite Produktions- & Handels Ges.M.B.H. & Co. Kg.",
+  "Campagnolo S.R.I.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Trek Bicycle Corporation",
+  "James Colegrove",
+  "James Colegrove",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Campagnolo S.R.L.",
+  "Trek Bicycle Corporation",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Airbus Operations Limited",
+  "Marc Edwin Funnell",
+  "CAMPAGNOLO S.r.l.",
+  "Campagnolo S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "DT Swiss AG",
+  "DT Swiss AG",
+  "Dt Swiss, Inc.",
+  "Andreas Reuteler",
+  "Dt Swiss Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo, S.R.L.",
+  "Kunshan Vuelta Wheel Co., Ltd.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Rodman William L",
+  "Rodman William L",
+  "William L Rodman",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Enve Composites, Llc",
+  "Jason Schiers",
+  "Enve Composites, Llc",
+  "Edge Composites, LLC",
+  "Edge Composites, LLC",
+  "Carbotec Industrial Co., Ltd.",
+  "Chieh-Sheng Cheng",
+  "Advanced International Multitech Co., Ltd.",
+  "里尔喷射机公司",
+  "Bombardier Inc.",
+  "里尔喷射机公司",
+  "Learjet Inc.",
+  "Sram, Llc",
+  "Joshua Poertner",
+  "Mavic S.A.S.",
+  "Mavic S.A.S.",
+  "Mavic S.A.S.",
+  "莹信工业股份有限公司",
+  "莹信工业股份有限公司",
+  "Po-Chien Lin",
+  "Po-Chien Lin",
+  "Enve Composites, Llc",
+  "Enve Composites, Llc",
+  "Mubea Carbo Tech Gmbh",
+  "慕贝尔碳纤维技术有限公司",
+  "Mumbea Carbo Tech Gmbh",
+  "慕贝尔碳纤维技术有限公司",
+  "嘉宝费博莱特克有限公司",
+  "Bayerische Motoren Werke Aktiengesellschaft",
+  "Bayerische Motoren Werke Aktiengesellschaft",
+  "帝斯曼知识产权资产管理有限公司",
+  "Tecnoquark Tooling, S.L.",
+  "Carbon Revolution Limited",
+  "Carbon Revolution Limited",
+  "Carbon Revolution Limited",
+  "Campagnolo S.R.L.",
+  "Sram, Llc.",
+  "美商速聯有限責任公司",
+  "美商速聯有限責任公司",
+  "Sram, Llc",
+  "什拉姆有限责任公司",
+  "什拉姆有限责任公司",
+  "Hyundai Motor Company",
+  "Hyundai Motor Company",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Css复合材料有限责任公司",
+  "CSS Composites LLC",
+  "CSS Composites LLC",
+  "Css复合材料有限责任公司",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Dt Swiss Inc.",
+  "深圳市喜德盛碳纤科技有限公司",
+  "武汉大学"
+ ],
+ "assignee_current": [
+  "MacLean Investment Partners LLC",
+  "Reynolds Cycling LLC"
+ ],
+ "application": "US09/668,867",
+ "priority_date": "2000-09-25",
+ "filing_date": "2000-09-25",
+ "publication_date": "2002-02-19",
+ "grant_date": "2002-02-19",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2020-09-25",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A composite bicycle tire rim constructed from layers or plys of a fiber reinforcement, preferably fiber glass, to provide a rim that has a weight that is comparable to an aluminum rim and as is strong as a steel rim. The composite rim is continuous, is formed as a hooked bead type rim to have inwardly pointing side wall hook ends that are for fitting into grooves formed in a tire side walls, mounting the tire thereto. The rim is formed on a circular mandrel by laying up groups of plys thereon, with four (4) plys of fiber glass laid up for each group. In which laying up, a first ply of the four plys is fitted onto the mandrel to where its fiber angle is parallel to the mold mandrel circumference, with a following ply laid thereon at a selected positive angle to a vertical axis, and a next ply is laid thereon at a negative angle to the vertical axis, and with a final ply of each group laid thereon to have its fibers perpendicular to a tangent to the mold circumference. Which fiber placement, for each group, creates a balanced laminate, without residual stress, that is not subject to dimensional deformity. The mandrel with the groups of fiber glass plys thereon, is placed in a mold ca",
+ "family": [
+  "ATE461057T1",
+  "AU2001230837A1",
+  "DE60044040D1",
+  "EP1328409A1",
+  "EP1328409A4",
+  "EP1328409B1",
+  "ES2340463T3",
+  "JP2004509800A",
+  "JP3884380B2",
+  "US20120006470A1",
+  "US6347839B1",
+  "US8652380B2",
+  "WO2002026510A1"
+ ],
+ "cites": [
+  {
+   "pn": "US4030754A",
+   "title": "Composite lightweight wheel rim"
+  },
+  {
+   "pn": "US4294639A",
+   "title": "Fiber-reinforced composite wheel construction"
+  },
+  {
+   "pn": "US4294490A",
+   "title": "Fiber-reinforced composite wheel construction"
+  },
+  {
+   "pn": "US4376749A",
+   "title": "Fiber-reinforced composite wheel construction"
+  },
+  {
+   "pn": "US4532097A",
+   "title": "Method of forming fiber reinforced synthetic material wheel"
+  },
+  {
+   "pn": "US4583933A",
+   "title": "Mold for forming a fiber reinforced composite wheel construction"
+  },
+  {
+   "pn": "US4721342A",
+   "title": "Fiber reinforced synthetic material wheel"
+  },
+  {
+   "pn": "US4749235A",
+   "title": "Composite wheel construction"
+  },
+  {
+   "pn": "US5022712A",
+   "title": "Fiber-reinforced resin vehicle wheel mounting"
+  },
+  {
+   "pn": "US5540485A",
+   "title": "Composite bicycle wheel"
+  },
+  {
+   "pn": "US5549360A",
+   "title": "Minimum weight wheel rim"
+  },
+  {
+   "pn": "US5985072A",
+   "title": "Method and device for the manufacture of a rim preform"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20040021366A1",
+   "title": "Optimum compaction low void composite bicycle wheel rim"
+  },
+  {
+   "pn": "US20040066085A1",
+   "title": "One-piece composite rim"
+  },
+  {
+   "pn": "US20040069385A1",
+   "title": "Wheel"
+  },
+  {
+   "pn": "US20040094258A1",
+   "title": "Bicycle wheel hub"
+  },
+  {
+   "pn": "US6761847B2",
+   "title": "Method for producing a bicycle wheel rim"
+  },
+  {
+   "pn": "US20040227393A1",
+   "title": "Method for producing a bicycle wheel rim, apparatus for implementing the method and bicycle wheel rim obtained thereby"
+  },
+  {
+   "pn": "WO2004074010A3",
+   "title": "Light weight and high performance braking composite bicycle wheel rim"
+  },
+  {
+   "pn": "WO2004103732A1",
+   "title": "Rim for bicycles and similar"
+  },
+  {
+   "pn": "WO2004074081A3",
+   "title": "Light weight and high performance braking composite clincher or tubular tire bicycle wheel rim"
+  },
+  {
+   "pn": "US20050062337A1",
+   "title": "Composite bicycle rim and method for producing it"
+  },
+  {
+   "pn": "US20050121970A1",
+   "title": "Motor vehicle wheel frame"
+  },
+  {
+   "pn": "US20070063577A1",
+   "title": "Lightened rim for a bicycle wheel and method for manufacturing such a rim"
+  },
+  {
+   "pn": "US20070102995A1",
+   "title": "Bicycle rim"
+  },
+  {
+   "pn": "US20070158996A1",
+   "title": "Method for use in manufacturing a bicycle spoked wheel, an accessory for a bicycle, a kit of parts intended for use with the accessory, and a magnetic insert that is destined to be removably attached to a spoke attachment element"
+  },
+  {
+   "pn": "US20070194619A1",
+   "title": "Optimal thermal properties in light weight and high performance braking composite clincher or tubular tire bicycle wheel rim"
+  },
+  {
+   "pn": "US20070205653A1",
+   "title": "Bicycle rim"
+  },
+  {
+   "pn": "EP1894745A1",
+   "title": "Rim for a bicycle spoked wheel, process suitable for manufacturing it, and relative spoked wheel"
+  },
+  {
+   "pn": "US20080054715A1",
+   "title": "Bicycle wheel hub"
+  },
+  {
+   "pn": "US7350877B1",
+   "title": "Bicycle rim"
+  },
+  {
+   "pn": "US7377595B1",
+   "title": "Bicycle rim"
+  },
+  {
+   "pn": "USD573077S1",
+   "title": "Bicycle disc wheel"
+  },
+  {
+   "pn": "US20080202866A1",
+   "title": "Bicycle brake"
+  },
+  {
+   "pn": "EP1985466A1",
+   "title": "Wheel rim and method for manufacturing a wheel rim"
+  },
+  {
+   "pn": "US20080296961A1",
+   "title": "Rim for a bicycle wheel made from composite material with a wear indicator and wheel comprising such a rim"
+  },
+  {
+   "pn": "WO2009015597A1",
+   "title": "Motor bicycle rim and method of making the same"
+  },
+  {
+   "pn": "US20090071764A1",
+   "title": "Brake pad for a bicycle"
+  },
+  {
+   "pn": "US20090134695A1",
+   "title": "Rim for a bicycle wheel and bicycle wheel comprising such a rim"
+  },
+  {
+   "pn": "US20090134693A1",
+   "title": "Rim for a bicycle wheel and bicycle wheel comprising such a rim"
+  },
+  {
+   "pn": "WO2009073890A1",
+   "title": "Alignment system and methods for composite assemblies"
+  },
+  {
+   "pn": "US20090250994A1",
+   "title": "Rim made from composite material for a tubeless bicycle wheel and tubeless bicycle wheel comprising such a rim"
+  },
+  {
+   "pn": "US20100000667A1",
+   "title": "Moulding tool and method of manufacturing a part"
+  },
+  {
+   "pn": "US20100090518A1",
+   "title": "Advanced Composite Rim Having Molded in a Spoke Holes and a Method for Producing the Rim"
+  },
+  {
+   "pn": "US20100301664A1",
+   "title": "Bicycle rim and method for making the same"
+  },
+  {
+   "pn": "US20100308499A1",
+   "title": "Method for forming a composite laminate"
+  },
+  {
+   "pn": "WO2011095834A1",
+   "title": "System and method for fabricating a composite material assembly"
+  },
+  {
+   "pn": "US20110273001A1",
+   "title": "Composite Rim for a Bicycle Wheel"
+  },
+  {
+   "pn": "EP2407319A1",
+   "title": "Rim or rim portion made of a composite material"
+  },
+  {
+   "pn": "CN103921617A",
+   "title": "Manufacturing method for bicycle rim"
+  },
+  {
+   "pn": "US20150210111A1",
+   "title": "Carbon fiber rim and method of manufacturing the same"
+  },
+  {
+   "pn": "US20160159141A1",
+   "title": "Impact resistant rim"
+  },
+  {
+   "pn": "WO2016128289A1",
+   "title": "Method to produce a fiber reinforced annular body and a device for producing a fiber reinforced annular"
+  },
+  {
+   "pn": "CN106393728A",
+   "title": "Method for the manufacturing of a rim, rim, running wheel and bicycle"
+  },
+  {
+   "pn": "US20170334149A1",
+   "title": "Method for Producing Fiber-Reinforced Plastic Components"
+  },
+  {
+   "pn": "ES2645752A1",
+   "title": "METHOD AND SYSTEM FOR MANUFACTURING A BODY OF REVOLUTION WITH FIBERGLASS AND CARBON FIBER, AND RESULTING BODY OF REVOLUTION"
+  },
+  {
+   "pn": "CN110023096A",
+   "title": "Wheel"
+  },
+  {
+   "pn": "EP3566882A1",
+   "title": "Bicycle rim and wheel"
+  },
+  {
+   "pn": "US20200406671A1",
+   "title": "Shaped preform for face portion of a composite wheel"
+  },
+  {
+   "pn": "US11142020B2",
+   "title": "Reinforced thermoplastic components and method of manufacture thereof"
+  },
+  {
+   "pn": "US20210331518A1",
+   "title": "Bicycle rim made of composite material with wings having reinforced structure"
+  },
+  {
+   "pn": "US11383550B2",
+   "title": "Composite rim of vehicle wheel and method of manufacturing the same"
+  },
+  {
+   "pn": "US11541574B2",
+   "title": "Bicycle wheel rim"
+  },
+  {
+   "pn": "US11584155B2",
+   "title": "Composite bicycle rim"
+  },
+  {
+   "pn": "US11628682B2",
+   "title": "Composite bicycle rim"
+  },
+  {
+   "pn": "US11724538B2",
+   "title": "Rim fibre architecture of a composite wheel"
+  },
+  {
+   "pn": "CN118617790A",
+   "title": "Carbon fiber wheel rim molding method and carbon fiber wheel rim mold"
+  },
+  {
+   "pn": "CN119974584A",
+   "title": "Spiral fiber laying structure, super spiral composite material and design method"
+  },
+  {
+   "pn": "US12545049B2",
+   "title": "Method of manufacturing a rim, rim, and tool device"
+  }
+ ],
+ "events": [
+  {
+   "date": "",
+   "type": "litigation",
+   "title": "US case filed in Illinois Northern District Court"
+  },
+  {
+   "date": "",
+   "type": "litigation",
+   "title": "US case filed in Utah District Court"
+  },
+  {
+   "date": "2000-09-25",
+   "type": "filed",
+   "title": "Application filed by Polymeric Corp"
+  },
+  {
+   "date": "2000-09-25",
+   "type": "priority",
+   "title": "Priority to US09/668,867"
+  },
+  {
+   "date": "2000-11-20",
+   "type": "priority",
+   "title": "Priority to EP00991039A"
+  },
+  {
+   "date": "2000-11-20",
+   "type": "priority",
+   "title": "Priority to DE60044040T"
+  },
+  {
+   "date": "2000-11-20",
+   "type": "priority",
+   "title": "Priority to AU2001230837A"
+  },
+  {
+   "date": "2000-11-20",
+   "type": "priority",
+   "title": "Priority to ES00991039T"
+  },
+  {
+   "date": "2000-11-20",
+   "type": "priority",
+   "title": "Priority to JP2002530317A"
+  },
+  {
+   "date": "2000-11-20",
+   "type": "priority",
+   "title": "Priority to PCT/US2000/042246"
+  },
+  {
+   "date": "2000-11-20",
+   "type": "priority",
+   "title": "Priority to AT00991039T"
+  },
+  {
+   "date": "2001-04-26",
+   "type": "reassignment",
+   "title": "Assigned to POLYMERIC CORPORATION THE"
+  },
+  {
+   "date": "2002-02-19",
+   "type": "publication",
+   "title": "Publication of US6347839B1"
+  },
+  {
+   "date": "2002-02-19",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2006-09-15",
+   "type": "reassignment",
+   "title": "Assigned to BM HOLDINGS I, L.L.C."
+  },
+  {
+   "date": "2006-09-15",
+   "type": "reassignment",
+   "title": "Assigned to MACLEAN INVESTMENT PARTNERS, L.L.C."
+  },
+  {
+   "date": "2006-09-15",
+   "type": "reassignment",
+   "title": "Assigned to MACLEAN INVESTMENT COMPANY, L.L.C."
+  },
+  {
+   "date": "2006-09-22",
+   "type": "reassignment",
+   "title": "Assigned to MACLEAN INVESTMENT COMPANY, L.L.C."
+  },
+  {
+   "date": "2006-10-16",
+   "type": "reassignment",
+   "title": "Assigned to MACLEAN INVESTMENT COMPANY, L.L.C."
+  },
+  {
+   "date": "2010-12-28",
+   "type": "reassignment",
+   "title": "Assigned to REYNOLDS CYCLING LLC"
+  },
+  {
+   "date": "2011-08-25",
+   "type": "reassignment",
+   "title": "Assigned to REYNOLDS CYCLING LLC"
+  },
+  {
+   "date": "2011-09-21",
+   "type": "priority",
+   "title": "Priority to US13/238,973"
+  },
+  {
+   "date": "2020-09-25",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}
