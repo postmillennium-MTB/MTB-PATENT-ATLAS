@@ -1,0 +1,280 @@
+{
+ "number": "US12179877",
+ "title": "Bicycle suspension system with automatic venting",
+ "inventors": [
+  "Charles Dunlap, III",
+  "Brent Packer",
+  "Kevin Wesling"
+ ],
+ "assignee_original": [
+  "SRAM LLC",
+  "Euphree, Inc.",
+  "Fox Factory, Inc.",
+  "Eko Sport, Inc.",
+  "天心工業股份有限公司",
+  "Fox Factory, Inc.",
+  "奇瑞汽车股份有限公司",
+  "Öhlins Racing AB",
+  "Dunlop Rubber Co",
+  "Dunlop Rubber Co",
+  "Arces S.R.L.",
+  "ファナック株式会社",
+  "Knapp Thomas D",
+  "Answer Products, Inc.",
+  "Howard Hoose",
+  "Akira Kojima",
+  "John Bruckbauer",
+  "Yamaha Motor Co Ltd",
+  "Tien-Tsai Huang",
+  "株式会社岛野",
+  "Fox Factory, Inc.",
+  "Freudenberg-Nok General Partnership",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "刘玉赞",
+  "美商速聯有限責任公司",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Dunlop Rubber Co",
+  "Dunlop Rubber Co",
+  "Arces S.R.L.",
+  "ファナック株式会社",
+  "Knapp Thomas D",
+  "Howard Hoose",
+  "Answer Products, Inc.",
+  "Freudenberg-Nok General Partnership",
+  "Akira Kojima",
+  "John Bruckbauer",
+  "Fox Factory, Inc.",
+  "Yamaha Motor Co Ltd",
+  "Tien-Tsai Huang",
+  "株式会社岛野",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "美商速聯有限責任公司",
+  "Sram, Llc",
+  "刘玉赞",
+  "Euphree, Inc."
+ ],
+ "assignee_current": [
+  "SRAM LLC"
+ ],
+ "application": "US17/355,635",
+ "priority_date": "2021-06-23",
+ "filing_date": "2021-06-23",
+ "publication_date": "2024-12-31",
+ "grant_date": "2024-12-31",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2042-09-09",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A bicycle suspension system with automatic venting and/or pressurizing of a sealed chamber that minimizes the pressure differential between the sealed chamber and the ambient environment. Methods for making and using the bicycle suspension system are also provided.",
+ "family": [
+  "CN115503862A",
+  "CN115503862B",
+  "DE102022114892A1",
+  "TW202300386A",
+  "TW202537888A",
+  "TWI870670B",
+  "US12179877B2",
+  "US20220411007A1",
+  "US20250042501A1"
+ ],
+ "cites": [
+  {
+   "pn": "US2683044A",
+   "title": "Shock-absorbing device"
+  },
+  {
+   "pn": "US2708112A",
+   "title": "Shock absorbers"
+  },
+  {
+   "pn": "JPS52156051U",
+   "title": ""
+  },
+  {
+   "pn": "JPS5415193U",
+   "title": ""
+  },
+  {
+   "pn": "US4145067A",
+   "title": "Suspension system for a motor vehicle"
+  },
+  {
+   "pn": "JPS5916291B2",
+   "title": "Spindle control method"
+  },
+  {
+   "pn": "US5044648A",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "EP0979772A2",
+   "title": "Mountain bike front suspension fork with disk brake means"
+  },
+  {
+   "pn": "US6371263B1",
+   "title": "Vehicle and vehicle suspension"
+  },
+  {
+   "pn": "JP2004345366A",
+   "title": "Suspension device"
+  },
+  {
+   "pn": "US7231939B1",
+   "title": "Bleed valve system for motorcycle suspensions"
+  },
+  {
+   "pn": "JP2008025679A",
+   "title": "vehicle"
+  },
+  {
+   "pn": "US20080115838A1",
+   "title": "Inflation valve"
+  },
+  {
+   "pn": "CN101638126A",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US7699146B1",
+   "title": "Suspension damper having inertia valve and user adjustable pressure-relief"
+  },
+  {
+   "pn": "US20110163507A1",
+   "title": "Shaft Seal with Lubrication Device"
+  },
+  {
+   "pn": "US20130319805A1",
+   "title": "Method and apparatus for an adjustable damper"
+  },
+  {
+   "pn": "DE102018003262A1",
+   "title": "Bicycle suspension component and analysis device"
+  },
+  {
+   "pn": "US20190176557A1",
+   "title": "Active valve for an internal bypass"
+  },
+  {
+   "pn": "DE102019220577A1",
+   "title": "SUSPENSION SYSTEM FOR A BICYCLE"
+  },
+  {
+   "pn": "CN111878539A",
+   "title": "Automatic shock absorption coefficient adjusting mechanism of bicycle shock absorber"
+  },
+  {
+   "pn": "TW202112600A",
+   "title": "Seat post assembly"
+  },
+  {
+   "pn": "US11472252B2",
+   "title": "Electronic compression and rebound control"
+  },
+  {
+   "pn": "US11499601B2",
+   "title": "Remotely operated bypass for a suspension damper"
+  },
+  {
+   "pn": "US11519477B2",
+   "title": "Compression isolator for a suspension damper"
+  },
+  {
+   "pn": "US11708878B2",
+   "title": "Remotely operated bypass for a suspension damper"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20250002113A1",
+   "title": "Suspension fork and stem"
+  }
+ ],
+ "events": [
+  {
+   "date": "2021-06-23",
+   "type": "filed",
+   "title": "Application filed by SRAM LLC"
+  },
+  {
+   "date": "2021-06-23",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2021-06-23",
+   "type": "priority",
+   "title": "Priority to US17/355,635"
+  },
+  {
+   "date": "2022-05-30",
+   "type": "priority",
+   "title": "Priority to TW111120075A"
+  },
+  {
+   "date": "2022-05-30",
+   "type": "priority",
+   "title": "Priority to TW113149364A"
+  },
+  {
+   "date": "2022-06-14",
+   "type": "priority",
+   "title": "Priority to DE102022114892.0A"
+  },
+  {
+   "date": "2022-06-21",
+   "type": "priority",
+   "title": "Priority to CN202210702285.8A"
+  },
+  {
+   "date": "2022-12-29",
+   "type": "publication",
+   "title": "Publication of US20220411007A1"
+  },
+  {
+   "date": "2024-10-22",
+   "type": "priority",
+   "title": "Priority to US18/922,709"
+  },
+  {
+   "date": "2024-12-31",
+   "type": "publication",
+   "title": "Publication of US12179877B2"
+  },
+  {
+   "date": "2024-12-31",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2042-09-09",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}
