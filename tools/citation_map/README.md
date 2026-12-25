@@ -18,8 +18,9 @@ python3 fetch.py       # downloads each patent's Google Patents page into raw/ (
 python3 parse.py       # reads the "Patent citations" and "Cited by" tables -> pages.json
 python3 graph.py       # card-to-card links + outside patents -> graph.json (prints the rankings)
 python3 build_data.py  # -> data.json, the block the page embeds
+python3 build_ratio.py # -> ratio.json, each card's cites / cited-by counts (the Ratio page)
 python3 build.py       # fills src.html -> ../../citations/index.html
-python3 update_atlas_tab.py  # rewrites the one CITE_MAP line in ../../index.html (the Citations tab)
+python3 update_atlas_tab.py  # rewrites the CITE_MAP and CITE_RATIO lines in ../../index.html (the Constellation tab)
 ```
 
 Notes

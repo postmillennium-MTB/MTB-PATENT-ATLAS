@@ -65,6 +65,7 @@ jobs:
           python3 graph.py > graph.log
           tail -5 graph.log
           python3 build_data.py
+          python3 build_ratio.py
           python3 update_atlas_tab.py
           if [ -f .unchanged ]; then echo "CHANGED=no" >> "$GITHUB_ENV"; else python3 build.py; echo "CHANGED=yes" >> "$GITHUB_ENV"; fi
 

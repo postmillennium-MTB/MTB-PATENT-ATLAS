@@ -862,6 +862,53 @@ const MIN_EXPECTED_CARDS = 1; // any of these terms returning 0 is itself suspic
     await ctx.close();
   }
 
+  /* Ratio page (#tab=cite&page=ratio, renderRatio()): every CITE_RATIO ref names
+     a live card, the chart draws one dot per plotted card, tapping a dot shows
+     its counts and "Open the card" lands on that card, the Constellation
+     button returns to the map, and neither language leaves the page wider
+     than the phone. */
+  {
+    const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
+    const p = await ctx.newPage();
+    const errs = [];
+    p.on('pageerror', e => errs.push(e.message));
+    await p.goto(filePath + '#tab=cite&page=ratio');
+    await p.waitForSelector('#rtStage svg circle', { timeout: 15000 });
+    const a = await p.evaluate(() => {
+      const refs = new Set(D.map(cardRef));
+      return {
+        rows: CITE_RATIO.rows.length,
+        dead: CITE_RATIO.rows.filter(r => !refs.has(REF_ALIASES[r[0]] || r[0])).map(r => r[0]),
+        shown: RT.kept.length, dots: document.querySelectorAll('#rtStage .rt-dots circle').length,
+        tables: document.querySelectorAll('.cm-tables tbody tr').length,
+        overflow: document.documentElement.scrollWidth - innerWidth
+      };
+    });
+    const pos = await p.evaluate(() => { const c = document.querySelector('#rtStage .rt-dots circle'); c.scrollIntoView({ block: 'center' }); const r = c.getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2]; });
+    await p.mouse.click(pos[0], pos[1]);
+    await p.waitForTimeout(300);
+    const want = await p.evaluate(() => { const b = document.querySelector('#rtPanel [data-rt-open]'); return b ? b.dataset.rtOpen : null; });
+    await p.setViewportSize({ width: 390, height: 844 });
+    const fr = await p.evaluate(() => { state.lang = 'fr'; renderCite(); return { overflow: document.documentElement.scrollWidth - innerWidth, title: document.querySelector('.cm-pages [aria-pressed=true]').textContent }; });
+    await p.evaluate(() => { state.lang = 'en'; renderCite(); });
+    await p.click('[data-cm-page="map"]');
+    await p.waitForTimeout(500);
+    const back = await p.evaluate(() => ({ canvas: !!document.getElementById('cmCanvas'), page: CITE.page }));
+    await p.evaluate(() => citeSetPage('ratio'));
+    await p.waitForSelector('#rtStage svg circle');
+    await p.evaluate(() => document.querySelector('#rtPanel')?.scrollIntoView());
+    await p.click('[data-rt-i]');
+    await p.click('[data-rt-open]');
+    await p.waitForTimeout(900);
+    const b = await p.evaluate(() => ({ tab: activeTab, open: [...document.querySelectorAll('.card.open')].map(c => c.id) }));
+    console.log(`ratio page: ${a.rows} rows, dead refs ${JSON.stringify(a.dead)}, ${a.dots}/${a.shown} dots drawn, ${a.tables} table rows, overflow ${a.overflow}px en / ${fr.overflow}px fr; dot panel offers ${want}; map button -> canvas ${back.canvas}; table row opens tab ${b.tab}, ${b.open.length} card open`);
+    if (!a.rows || a.dead.length || a.dots !== a.shown || !a.dots || !a.tables || a.overflow > 0 || fr.overflow > 0 || !want || !back.canvas || back.page !== 'map' || b.tab !== 'all' || b.open.length !== 1 || errs.length) {
+      failed = true;
+      console.error('::error::The Ratio page is wrong (no rows, a dead ref, a missing dot, a wide page, a dot that offers no card, or a button that failed).');
+    }
+    await ctx.close();
+  }
+
   /* Category tab group: Status/Story/Inventors/Brands are sub-tabs under
      Category (TAB_GROUP_KEYS). The sub-row shows only inside the group, the
      Category tab lights for any member, it reopens the last sub-tab used, and
