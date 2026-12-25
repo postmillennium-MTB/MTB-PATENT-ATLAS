@@ -1,0 +1,8 @@
+{
+  "readme": "Audit fixes, checked against Google Patents and the patents' own front pages. Status: Ergon US 8,113,087 now expired (adjusted term ended 2026-12-22); Structure Cycleworks US 9,988,123 expired (maintenance-fee lapse, effective 2026-06-05); Fox wireless dropper now granted as US 12,491,961 (active to 2029). Expiry: Trimble US 4,982,975 to 2006 (terminal disclaimer printed on the patent); Chris King US 12,337,923 to 2043 (filing + 20 + term adjustment); Fox fork portfolio to 2031 (newest member US 8,672,106); Yeti US 7,722,072 to 2028; GoPro US 12,167,211 granted 2024, to 2043; Williams US 5,409,248 stays 2012 (a continuation counts from its parent's 1991 filing, so the card's 2013 was wrong). Consistency: withdrawn or abandoned applications (Fludicon, Crank Brothers, BMX freecoaster, two SQlab) now expired; j DE removed from Porsche US 12,491,966 and Nicolai US 12,612,947; pt design added to Schwinn D204,121, Park Tool D1,036,319 and Mongoose D236,609; Berd headline US 10,150,332; Sotto headline US 9,580,143 (the grant, not the abandoned publication); Wolf Tooth/ENVE US 11,999,191 dates added and sole inventor corrected; RMU text notes the US application is abandoned; Trek ABP text notes the original patent is listed expired; Scott TwinLoc status unknown, expiry cleared (no number to check). Not changed: Foxfolk Dirtskirt (no patent number found), Canfield's two cards, Trvstper's shared number. Tier v unless noted; GoPro card stays l.",
+  "whats_new": {
+    "go": "12491961",
+    "en": "Updated: Fox's wireless dropper is now a granted patent, US 12,491,961 (granted December 2025)",
+    "fr": "Mise à jour : la tige télescopique sans fil de Fox est maintenant un brevet délivré, l'US 12 491 961 (décembre 2025)"
+  }
+}
