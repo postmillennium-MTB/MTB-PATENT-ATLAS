@@ -4321,7 +4321,7 @@ function dayHash(str){
 /* Editorial pins: a local date (YYYY-MM-DD) -> card ref. A pinned day shows that
    card; every other day keeps the hash rotation. Entries here can be left in
    place after their day passes. */
-const POTD_PINS = { "2026-12-06": "9580133" };
+const POTD_PINS = { "2026-12-06": "9580133", "2026-12-25": "9821879" };
 function patentOfTheDay(key=localDateKey()){
   const pinRef=POTD_PINS[key];
   if(pinRef){ const pinned=D.find(d=>cardRef(d)===pinRef && firstImg(d)); if(pinned) return pinned; }
