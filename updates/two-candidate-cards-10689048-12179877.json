@@ -1,0 +1,8 @@
+{
+  "readme": "Two cards from the candidate list that had never been processed or set aside: Specialized suspended crank and saddle US 10,689,048 (filed 2018, granted 2020, 147 days of patent term adjustment, expires 2038) and SRAM suspension with automatic venting US 12,179,877 (filed 2021, granted 2024, 443 days of adjustment, expires 2042). Both tier v. Gap: US 12,179,877 is an image scan with no text layer, so its front page and description were read from the PDF page images, and its adjustment days come from that front page.",
+  "whats_new": {
+    "go": "10689048",
+    "en": "Two new cards: Specialized's suspended crank and saddle, and SRAM's fork that vents its own sealed chamber",
+    "fr": "Deux nouvelles fiches : le pédalier et la selle suspendus de Specialized, et la fourche SRAM qui purge elle-même sa chambre étanche"
+  }
+}
