@@ -1,0 +1,8 @@
+{
+  "readme": "Three cards for patents that had been set aside for faint drawings: SRAM dropper post with a bypass that moves gas toward its valve US 10,668,968 (filed 2018, granted 2020, 70 days of adjustment, expires 2038, continuation US 11,845,505), Specialized eccentric shock insert US 10,850,799 (filed 2018, granted 2020, 337 days, expires 2039, continuation US 11,420,707) and SRAM pressure-sensing dropper post US 11,649,002 (filed 2019, granted 2023, 656 days, expires 2041, continuation US 12,312,034). All tier v. The drawing sheets were re-rendered from the native 300 dpi scans of the patent PDFs: header band cropped, lines thickened and contrast stretched; nothing was redrawn. Gap: US 11,649,002 is an image scan with no text layer, so its front page, description and claims were read from the PDF page images; the family members' own term adjustments are not stated.",
+  "whats_new": {
+    "go": "10668968",
+    "en": "Three new cards with freshly re-rendered drawings: two SRAM dropper posts and a Specialized shock insert that changes frame geometry",
+    "fr": "Trois nouvelles fiches aux dessins refaits : deux tiges télescopiques SRAM et un insert d'amortisseur Specialized qui modifie la géométrie du cadre"
+  }
+}
