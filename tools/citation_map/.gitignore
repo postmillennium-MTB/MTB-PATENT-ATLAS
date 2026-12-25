@@ -6,3 +6,4 @@ fetchlog.json
 raw/
 __pycache__/
 .unchanged
+ratio.json
