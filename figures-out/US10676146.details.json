@@ -1,0 +1,635 @@
+{
+ "number": "US10676146",
+ "title": "Bicycle and electrical seatpost assembly",
+ "inventors": [
+  "Nobukatsu Hara",
+  "Toyoto SHIRAI"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "William Lurie",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "D3 Innovation Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Robert Bosch Gmbh",
+  "Shimano Inc.",
+  "D3 Innovation Inc.",
+  "Shimano Inc.",
+  "天心工業股份有限公司",
+  "Shimano Inc.",
+  "天心工業股份有限公司",
+  "Shimano Inc.",
+  "D3 Innovation Inc.",
+  "Gemini Composites S L",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Services Catalys Inc.",
+  "Jacky HOU",
+  "Brian J Stuhlmuller",
+  "Marshall Ernest H",
+  "E.B.T., Inc.",
+  "Massaro Bruce A",
+  "Pikoulas; George W.",
+  "Fyfe; Scott A.",
+  "Becker; William R.",
+  "Spector; Donald",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Carne; Steven Andrew",
+  "Boudewijn Rip",
+  "Paul Steven Schranz",
+  "Specialized Bicycle Components, Inc.",
+  "Shimano Kk",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Andrew Laird",
+  "Shimano Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Lee Chang-Yong",
+  "Jung Yu Hsu",
+  "Craig Calfee",
+  "Matthias Pasternak",
+  "Trek Bicycle Corp.",
+  "Shimano Inc.",
+  "Agco Corporation",
+  "Shimano Kk",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Carl Winefordner",
+  "Robert Bosch Gmbh",
+  "Nine Point Eight Inc.",
+  "Frank Kuo",
+  "Giant Manufacturing Co., Ltd.",
+  "Shimano Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Shimano Inc.",
+  "J.D Components Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Giuseppe Simonazzi",
+  "Taiwan Hodaka Industrial Co., Ltd.",
+  "Shimano Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Humanchine Company",
+  "Shimano Inc.",
+  "Shang-Hua Lai",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Nine Point Eight Inc.",
+  "Giant Manufacturing Co., Ltd.",
+  "Shimano Inc.",
+  "Crank Brothers, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Robert Bosch Gmbh",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Lupaan Gmbh",
+  "Shimano Inc.",
+  "Lupaan Gmbh",
+  "George Frederick Larkin",
+  "Amac Ltd",
+  "Hung Shiuan Technology Co Ltd",
+  "Jian-Ming Huang",
+  "Shimano Kk",
+  "J D Components Co Ltd",
+  "Brian J Stuhlmuller",
+  "Marshall Ernest H",
+  "E.B.T., Inc.",
+  "Massaro Bruce A",
+  "Pikoulas; George W.",
+  "Fyfe; Scott A.",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Becker; William R.",
+  "Spector; Donald",
+  "Carne; Steven Andrew",
+  "Boudewijn Rip",
+  "Paul Steven Schranz",
+  "Specialized Bicycle Components, Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Kk",
+  "Shimano Inc., Sakai",
+  "Lee Chang-Yong",
+  "Shimano Inc.",
+  "Shimano Kk",
+  "Shimano Inc.",
+  "Andrew Laird",
+  "Jung Yu Hsu",
+  "Carl Winefordner",
+  "Specialized Bicycle Components, Inc.",
+  "Shimano Inc.",
+  "Shimano Kk",
+  "Shimano Inc.",
+  "Craig Calfee",
+  "Shimano Inc.",
+  "Matthias Pasternak",
+  "Trek Bicycle Corp.",
+  "Shimano Inc.",
+  "Agco Corporation",
+  "Fox Factory, Inc.",
+  "Robert Bosch Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Kk",
+  "Nine Point Eight Inc.",
+  "Frank Kuo",
+  "Giant Manufacturing Co., Ltd.",
+  "Shimano Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Shimano Inc.",
+  "J.D Components Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Giuseppe Simonazzi",
+  "Taiwan Hodaka Industrial Co., Ltd.",
+  "Nine Point Eight Inc.",
+  "Shimano Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Crank Brothers, Inc.",
+  "Shimano Inc.",
+  "Robert Bosch Gmbh",
+  "Shimano Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Lupaan Gmbh",
+  "Lupaan Gmbh",
+  "Humanchine Company",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shang-Hua Lai",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Giant Manufacturing Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "William Lurie"
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US16/432,851",
+ "priority_date": "2015-10-01",
+ "filing_date": "2019-06-05",
+ "publication_date": "2020-06-09",
+ "grant_date": "2020-06-09",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2035-10-01",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "An electrical seatpost assembly comprises a first cylinder, a second cylinder, a positioning structure, an electrical actuator, and a power supply. The second cylinder is telescopically received in the first cylinder. The positioning structure is to adjustably position the second cylinder relative to the first cylinder in a telescopic direction. The electrical actuator is to actuate the positioning structure in accordance with an electrical signal. The power supply is to supply electrical power to the electrical actuator. The power supply and the electrical actuator at least partly overlap with each other when viewed from a direction perpendicular to the telescopic direction.",
+ "family": [
+  "DE102016010857A1",
+  "DE102016015885B4",
+  "TW201713539A",
+  "TW202028043A",
+  "TWI681894B",
+  "TWI756591B",
+  "US10676146B2",
+  "US10759483B2",
+  "US20170096184A1",
+  "US20190283826A1"
+ ],
+ "cites": [
+  {
+   "pn": "US3919891A",
+   "title": "Electrical gear changer for chain driven vehicle"
+  },
+  {
+   "pn": "US4955247A",
+   "title": "Transmission"
+  },
+  {
+   "pn": "US5059158A",
+   "title": "Electronic transmission control system for a bicycle"
+  },
+  {
+   "pn": "US5324058A",
+   "title": "Bicycle seat shock absorbing apparatus"
+  },
+  {
+   "pn": "US5551315A",
+   "title": "Automatic gear changing system"
+  },
+  {
+   "pn": "US5655982A",
+   "title": "Hydraulic shifting system for rider propelled vehicle"
+  },
+  {
+   "pn": "US5829733A",
+   "title": "Adjustable height shock absorbing bicycle seat mounting assembly"
+  },
+  {
+   "pn": "US5842714A",
+   "title": "Bicycle power pack"
+  },
+  {
+   "pn": "US6016882A",
+   "title": "Battery carrier for electric assisted vehicle"
+  },
+  {
+   "pn": "US6158881A",
+   "title": "Seat post"
+  },
+  {
+   "pn": "US20050029033A1",
+   "title": "Cycle with auxiliary propulsion"
+  },
+  {
+   "pn": "US20080303320A1",
+   "title": "Adjustable seat support"
+  },
+  {
+   "pn": "US20090324327A1",
+   "title": "Vertically adjustable bicycle assembly"
+  },
+  {
+   "pn": "TWM378163U",
+   "title": "Electronic control apparatus for a height adjustable seat post assembly of a bicycle"
+  },
+  {
+   "pn": "US20110049945A1",
+   "title": "Motorized bicycle seatpost assembly"
+  },
+  {
+   "pn": "US20110057485A1",
+   "title": "Bicycle seatpost assembly"
+  },
+  {
+   "pn": "US20110204201A1",
+   "title": "Height adjustable seatpost assembly"
+  },
+  {
+   "pn": "US20110257848A1",
+   "title": "Bicycle seat height adjustment method"
+  },
+  {
+   "pn": "US20120006949A1",
+   "title": "Positive lock adjustable seat post"
+  },
+  {
+   "pn": "US8246065B1",
+   "title": "Height adjustable seatpost assembly"
+  },
+  {
+   "pn": "US20120228906A1",
+   "title": "Adjustable assembly for a bicycle"
+  },
+  {
+   "pn": "US20120247894A1",
+   "title": "Fluid control structure"
+  },
+  {
+   "pn": "US20120253600A1",
+   "title": "Bicycle component control apparatus"
+  },
+  {
+   "pn": "DE202012103613U1",
+   "title": "Height-adjustable device for a bicycle component"
+  },
+  {
+   "pn": "US20120274043A1",
+   "title": "Apparatus for adjusting the height of a saddle for a bicycle"
+  },
+  {
+   "pn": "US8308124B2",
+   "title": "Control device for adjustable bicycle seat"
+  },
+  {
+   "pn": "US20120313407A1",
+   "title": "Seat Post Receptacle for Power and Circuitry Elements"
+  },
+  {
+   "pn": "DE102011107880A1",
+   "title": "Installation device for installing global positioning system chip in seat post of bicycle to detect position and movements of bicycle, has seat post whose lower end forms antenna, and locating module activated by movement sensor"
+  },
+  {
+   "pn": "US20130119634A1",
+   "title": "Automatic drop seatpost"
+  },
+  {
+   "pn": "US20130138302A1",
+   "title": "Bicycle seat position indicator"
+  },
+  {
+   "pn": "US20130154236A1",
+   "title": "Drawbar Pin Retention Device"
+  },
+  {
+   "pn": "TWM458366U",
+   "title": "Drive means and seat cushion pillar drive mechanism"
+  },
+  {
+   "pn": "US20130221713A1",
+   "title": "Seat post"
+  },
+  {
+   "pn": "EP2657113A2",
+   "title": "Seat post"
+  },
+  {
+   "pn": "US20130307299A1",
+   "title": "Adjustable seat post assembly for bicycles and the like"
+  },
+  {
+   "pn": "US20140027988A1",
+   "title": "Method and device for controlling the damping of a vehicle that is able to be propelled by the driver"
+  },
+  {
+   "pn": "US20140174286A1",
+   "title": "Telescopic position adjustment mechanism"
+  },
+  {
+   "pn": "US20140208933A1",
+   "title": "Bicycle Seat Post Structure"
+  },
+  {
+   "pn": "US20140305253A1",
+   "title": "Adjusting structure for seatpost of bicycle"
+  },
+  {
+   "pn": "US20150009019A1",
+   "title": "Bicycle control system"
+  },
+  {
+   "pn": "US20150034779A1",
+   "title": "Saddle adjustment system"
+  },
+  {
+   "pn": "US20150073656A1",
+   "title": "Bicycle component control apparatus"
+  },
+  {
+   "pn": "EP2865586A1",
+   "title": "Adjustable seat tube assembly for bicycle"
+  },
+  {
+   "pn": "US20150225030A1",
+   "title": "Bicycle seatpost assembly"
+  },
+  {
+   "pn": "US20150232142A1",
+   "title": "Bicycle seatpost assembly"
+  },
+  {
+   "pn": "US20150232148A1",
+   "title": "Bicycle operating device"
+  },
+  {
+   "pn": "US20150239517A1",
+   "title": "Bicycle seatpost assembly"
+  },
+  {
+   "pn": "WO2015140702A1",
+   "title": "Telematic device for bicycles or similar vehicles"
+  },
+  {
+   "pn": "US20150284043A1",
+   "title": "Control Mechanism of the Adjustable Seat Post for a Bicycle"
+  },
+  {
+   "pn": "US20160121952A1",
+   "title": "Bicycle seatpost assembly"
+  },
+  {
+   "pn": "US20160176463A1",
+   "title": "Saddle adjustment system"
+  },
+  {
+   "pn": "US20160236739A1",
+   "title": "Bicycle seatpost assembly with cable connecting device"
+  },
+  {
+   "pn": "US20160280299A1",
+   "title": "Controlling Bicycle Component According to Seat Position"
+  },
+  {
+   "pn": "US20160304146A1",
+   "title": "Adjustable saddle post system"
+  },
+  {
+   "pn": "US20160311500A1",
+   "title": "Bicycle control system"
+  },
+  {
+   "pn": "US20160355225A1",
+   "title": "Bicycle seatpost assembly"
+  },
+  {
+   "pn": "US20160362153A1",
+   "title": "Bicycle seatpost assembly"
+  },
+  {
+   "pn": "US9540063B1",
+   "title": "Bicycle actuation structure and bicycle seatpost assembly"
+  },
+  {
+   "pn": "US20170036723A1",
+   "title": "Holding device for positional control of a shaft"
+  },
+  {
+   "pn": "US20170096184A1",
+   "title": "Bicycle and electrical seatpost assembly"
+  },
+  {
+   "pn": "US20170096186A1",
+   "title": "Height adjustment device for bicycle saddle"
+  },
+  {
+   "pn": "US20170096185A1",
+   "title": "Electrical seatpost assembly"
+  },
+  {
+   "pn": "US20170158281A1",
+   "title": "Bicycle operating device and bicycle seatpost apparatus"
+  },
+  {
+   "pn": "US9688331B1",
+   "title": "Bicycle adjustable seat post assembly"
+  },
+  {
+   "pn": "US20170203814A1",
+   "title": "Electrical bicycle operating system, electrical derailleur, and electrical seatpost assembly"
+  },
+  {
+   "pn": "US20170225734A1",
+   "title": "Bicycle seatpost assembly"
+  },
+  {
+   "pn": "US20170274949A1",
+   "title": "Systems and methods for supporting telescoping elements"
+  },
+  {
+   "pn": "US20170282986A1",
+   "title": "Electrically controllable seat post"
+  },
+  {
+   "pn": "US20170341692A1",
+   "title": "Bicycle seatpost assembly"
+  },
+  {
+   "pn": "US20180001953A1",
+   "title": "Adjustable height seat post"
+  },
+  {
+   "pn": "US20180037294A1",
+   "title": "Bicycle control device and bicycle electric assist unit including bicycle control device"
+  },
+  {
+   "pn": "US20180079462A1",
+   "title": "Bicycle Telescopic Apparatus"
+  },
+  {
+   "pn": "US20180105222A1",
+   "title": "Method for Controlling a Drive for Displacing the Height of a Saddle of a Two-Wheeled Vehicle, Depending on a Situation, and a Device Provided for Same"
+  },
+  {
+   "pn": "US20180148127A1",
+   "title": "Electronic device and method for controlling electronic device"
+  },
+  {
+   "pn": "US20180186419A1",
+   "title": "Adjustable seatpost"
+  },
+  {
+   "pn": "US20180194418A1",
+   "title": "Bicycle seat post with adjustable height"
+  },
+  {
+   "pn": "US20180244331A1",
+   "title": "Telescopic seat post for bicycle frames"
+  },
+  {
+   "pn": "US20180244330A1",
+   "title": "Bicycle telescopic apparatus"
+  },
+  {
+   "pn": "US20180273123A1",
+   "title": "Positioning device having a telescoping element and a supporting element for seat posts"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20230264771A1",
+   "title": "Seat post assembly with an adjustable stroke"
+  },
+  {
+   "pn": "US12269547B2",
+   "title": "Seat post assembly with automatic power connector"
+  },
+  {
+   "pn": "US12291297B2",
+   "title": "Height adjustable seat posts for bicycles"
+  },
+  {
+   "pn": "US12703448B2",
+   "title": "Height adjustable seat posts for bicycles"
+  },
+  {
+   "pn": "US12746436B1",
+   "title": "Exercise equipment with personalized and automated adjustment of ergonomic features"
+  },
+  {
+   "pn": "US12815274B2",
+   "title": "Height adjustable seat posts for bicycles"
+  }
+ ],
+ "events": [
+  {
+   "date": "2019-06-05",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2019-06-05",
+   "type": "priority",
+   "title": "Priority to US16/432,851"
+  },
+  {
+   "date": "2019-09-19",
+   "type": "publication",
+   "title": "Publication of US20190283826A1"
+  },
+  {
+   "date": "2020-06-09",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2020-06-09",
+   "type": "publication",
+   "title": "Publication of US10676146B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2035-10-01",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}
