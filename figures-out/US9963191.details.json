@@ -1,0 +1,337 @@
+{
+ "number": "US9963191",
+ "title": "Bicycle damper",
+ "inventors": [
+  "Michael McAndrews"
+ ],
+ "assignee_original": [
+  "Specialized Bicycle Components Inc",
+  "Fox Factory, Inc.",
+  "Vince Costa",
+  "Mcandrews Michael",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Mcandrews Michael",
+  "Fox Factory, Inc.",
+  "Trek Bicycle Corp.",
+  "Christopher Hudec",
+  "Hayes Bicycle Group, Inc.",
+  "Vilo Niumeitolu",
+  "Gebhard Charles WAGER",
+  "Eko Sport, Inc.",
+  "James S Lang",
+  "Ford Motor Co",
+  "Leland F Blatt",
+  "Curnutt Charles R",
+  "Blatt Leland F",
+  "Maremont Corporation",
+  "Nhk Spring Co., Ltd.",
+  "Herman Hemscheidt Maschinenfabrik Gmbh & Co.",
+  "Ricor, Inc.",
+  "Richardson Technologies, Ltd.",
+  "Ford Motor Company",
+  "Koni, B.V.",
+  "Ricor Racing & Development, L.P.",
+  "Ricor Racing & Development, L.P.",
+  "Ricor Racing And Development, L.P.",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Ricor Racing & Development, L.P.",
+  "Pro-Formance Shocks, Inc.",
+  "Rockshox, Inc.",
+  "Fox Factory, Inc.",
+  "Koni B.V.",
+  "Specialized Bicycle Components, Inc.",
+  "Edelbrock",
+  "öHLINS RACING AB",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Robert C.",
+  "Robert Fox",
+  "Fox Factory, Inc.",
+  "Mcandrews Michael",
+  "Fox Factory, Inc.",
+  "Mcandrews Michael",
+  "Mcandrews Michael",
+  "Mcandrews Michael",
+  "Mcandrews Michael",
+  "Fox Factory, Inc.",
+  "Bilstein August Gmbh Co Kg",
+  "James S Lang",
+  "Ford Motor Co",
+  "Leland F Blatt",
+  "Curnutt Charles R",
+  "Blatt Leland F",
+  "Maremont Corporation",
+  "Nhk Spring Co., Ltd.",
+  "Herman Hemscheidt Maschinenfabrik Gmbh & Co.",
+  "Koni, B.V.",
+  "Richardson Technologies, Ltd.",
+  "Ricor, Inc.",
+  "Ricor Racing & Development, L.P.",
+  "Ricor Racing & Development, L.P.",
+  "Ricor Racing & Development, Lp",
+  "Ford Motor Company",
+  "Ricor Racing & Development, L.P.",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Pro-Formance Shocks, Inc.",
+  "Ricor Racing & Development, L.P.",
+  "Ricor Racing And Development, L.P.",
+  "Koni B.V.",
+  "Rockshox, Inc.",
+  "Fox Factory, Inc.",
+  "öHLINS RACING AB",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Edelbrock",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Robert C.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Robert Fox",
+  "Mcandrews Michael",
+  "Specialized Bicycle Components, Inc.",
+  "Fox Factory, Inc.",
+  "Mcandrews Michael",
+  "Mcandrews Michael",
+  "Mcandrews Michael",
+  "Mcandrews Michael",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Vince Costa",
+  "Vince Costa"
+ ],
+ "assignee_current": [
+  "Specialized Bicycle Components Holding Co Inc"
+ ],
+ "application": "US15/353,543",
+ "priority_date": "2006-08-07",
+ "filing_date": "2016-11-16",
+ "publication_date": "2018-05-08",
+ "grant_date": "2018-05-08",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2026-08-07",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A damper for a bicycle, having a primary unit including a damper tube, a piston rod that supports a main piston, a reservoir tube that is outside of the compression chamber of the primary tube, and an inertial valve within the reservoir tube. The damper also includes a flow path connecting the reservoir fluid chamber and the compression chamber of the primary tube. The damper also may have a damping valve in the reservoir tube. When the inertia valve is open, the damping valve opens before flow through the inertia valve is maximized. The main piston and the damper tube at least partially define a compression chamber and a rebound chamber. The main piston is movable within the damper chamber of the primary unit. The reservoir tube includes a reservoir fluid chamber. The inertial valve is responsive to terrain-induced forces and not responsive to rider-induced forces when the shock absorber is assembled to the bicycle.",
+ "family": [
+  "US20090000886A1",
+  "US20150240904A1",
+  "US20170057592A1",
+  "US20180251187A1",
+  "US9500254B2",
+  "US9963191B2"
+ ],
+ "cites": [
+  {
+   "pn": "FR557584A",
+   "title": "Improvements made to the means for braking, one relative to the other, two oscillating bodies elastically linked to one another, in particular to those used in combination with the suspension of cars"
+  },
+  {
+   "pn": "US1492328A",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US3127958A",
+   "title": "Shock absorber with improved relief valve structure"
+  },
+  {
+   "pn": "US3892298A",
+   "title": "Variable orifice shock absorber"
+  },
+  {
+   "pn": "US4126302A",
+   "title": "Horizontal inertia-responsive shock absorber"
+  },
+  {
+   "pn": "US4214737A",
+   "title": "Adjustable shock absorber including metering pin and reservoir structure"
+  },
+  {
+   "pn": "US4492290A",
+   "title": "Acceleration sensitive compression head"
+  },
+  {
+   "pn": "US4880213A",
+   "title": "Gas spring apparatus"
+  },
+  {
+   "pn": "US4899853A",
+   "title": "Hydraulic shock-absorber and vibration damper with an inner tube"
+  },
+  {
+   "pn": "WO1993001426A1",
+   "title": "Self-contained automatic terrain condition adjusting shock absorber"
+  },
+  {
+   "pn": "US5332068A",
+   "title": "Self contained automatic terrain condition adjusting shock absorber"
+  },
+  {
+   "pn": "US5368141A",
+   "title": "Displacement sensitive valve mechanism"
+  },
+  {
+   "pn": "US5467852A",
+   "title": "Twin-pipe shock absorber"
+  },
+  {
+   "pn": "US5598903A",
+   "title": "Acceleration sensitive flow sensitive mcpherson strut"
+  },
+  {
+   "pn": "WO1998014718A1",
+   "title": "ACCELERATION SENSITIVE FLOW SENSITIVE McPHERSON STRUT"
+  },
+  {
+   "pn": "WO1998034044A2",
+   "title": "Acceleration sensitive shock absorber"
+  },
+  {
+   "pn": "US5810128A",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US5823305A",
+   "title": "Flow sensitive, acceleration sensitive shock absorber"
+  },
+  {
+   "pn": "US5833036A",
+   "title": "Rebound adjustable shock absorber"
+  },
+  {
+   "pn": "US6105987A",
+   "title": "Valve mechanism for damping system"
+  },
+  {
+   "pn": "US6135434A",
+   "title": "Shock absorber with positive and negative gas spring chambers"
+  },
+  {
+   "pn": "US6244397B1",
+   "title": "Double-acting shock absorber with volume compensation for the stroke of the rod"
+  },
+  {
+   "pn": "US6267400B1",
+   "title": "Bicycle damping enhancement system"
+  },
+  {
+   "pn": "US6334516B1",
+   "title": "Acceleration sensitive twin tube shock absorber"
+  },
+  {
+   "pn": "US6446771B1",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US6581948B2",
+   "title": "Inertia valve shock absorber"
+  },
+  {
+   "pn": "US6604751B2",
+   "title": "Inertia valve shock absorber"
+  },
+  {
+   "pn": "US20030213662A1",
+   "title": "Inertia valve shock absorber"
+  },
+  {
+   "pn": "WO2004079222A2",
+   "title": "Inertia valve shock absorber"
+  },
+  {
+   "pn": "US7128192B2",
+   "title": "Inertia valve shock absorber"
+  },
+  {
+   "pn": "US20070080515A1",
+   "title": "Position sensitive shock absorber"
+  },
+  {
+   "pn": "US20070228691A1",
+   "title": "Front Bicycle Suspension Assembly With Inertia Valve"
+  },
+  {
+   "pn": "US20080023935A1",
+   "title": "Bicycle suspension damping system"
+  },
+  {
+   "pn": "US20090000886A1",
+   "title": "Bicycle damper"
+  },
+  {
+   "pn": "US20090000887A1",
+   "title": "Bicycle damper"
+  },
+  {
+   "pn": "US20090000888A1",
+   "title": "Bicycle damper"
+  },
+  {
+   "pn": "US7699146B1",
+   "title": "Suspension damper having inertia valve and user adjustable pressure-relief"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US10359092B2",
+   "title": "Suspension damper having inertia valve and user adjustable pressure-relief"
+  },
+  {
+   "pn": "US20230116049A1",
+   "title": "Motorcycle suspension"
+  }
+ ],
+ "events": [
+  {
+   "date": "2006-08-07",
+   "type": "external-priority",
+   "title": "Priority claimed from US11/500,036"
+  },
+  {
+   "date": "2016-11-16",
+   "type": "filed",
+   "title": "Application filed by Specialized Bicycle Components Inc"
+  },
+  {
+   "date": "2016-11-16",
+   "type": "priority",
+   "title": "Priority to US15/353,543"
+  },
+  {
+   "date": "2017-03-02",
+   "type": "publication",
+   "title": "Publication of US20170057592A1"
+  },
+  {
+   "date": "2018-05-04",
+   "type": "priority",
+   "title": "Priority to US15/971,953"
+  },
+  {
+   "date": "2018-05-08",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2018-05-08",
+   "type": "publication",
+   "title": "Publication of US9963191B2"
+  },
+  {
+   "date": "2026-08-07",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}
