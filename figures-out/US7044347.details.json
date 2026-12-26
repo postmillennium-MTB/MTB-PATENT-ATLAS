@@ -1,0 +1,613 @@
+{
+ "number": "US7044347",
+ "title": "Interlock arrangement for an extendible and retractable stabilizer for use in a bicycle carrier",
+ "inventors": [
+  "Fabio Pedrini"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Fabio Pedrini",
+  "David Tsai",
+  "John Witczak",
+  "Lim Stephen T",
+  "Gerry Dennis",
+  "Adams Richard H",
+  "Larson Roger C",
+  "Kun-Chieh Wang",
+  "Yakima Products, Inc.",
+  "Shen Jack C T",
+  "Jason Matthew Dreger",
+  "Yao-Huang Liu",
+  "David D. Sargent",
+  "Jason Shih Chieh Shen",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Fabio Pedrini",
+  "Hubco Automotive Limited",
+  "Hyundai Motor Company",
+  "Fabio Pedrini",
+  "Yakima Products, Inc.",
+  "Green Touch Industries, Inc.",
+  "Horizon Global Americas Inc.",
+  "Erben Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Thule Sweden Ab",
+  "Green Touch Industries, Inc.",
+  "Kuat Innovations, LLC",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Curt Manufacturing, Llc",
+  "Shanghai Cartec Industrial & Trading Co., Ltd.",
+  "Xiamen Easepal Enterprises Ltd.",
+  "Kuat Innovations Llc",
+  "LCI Italy s.r.l.",
+  "Thule Sweden Ab",
+  "ATERA GmbH",
+  "Philo Pitt Greene",
+  "Homer W Widener",
+  "Gustav C Monckmeier",
+  "August A Roth",
+  "William E Van Dyke",
+  "Melwyn Daugherty",
+  "R Kjensmo",
+  "Robert Saffold",
+  "Thomas Wade Summers",
+  "Silas Penn",
+  "Richard J Berchman Jr",
+  "Eugene Wilmoth",
+  "Graber Joseph V",
+  "Trim-Gard Company Ltd.",
+  "Carlson Gerald I",
+  "Doyle Richard H",
+  "Graber Joseph V",
+  "Yakima, Inc.",
+  "Graber Products, Inc.",
+  "Hutyra Freddie F",
+  "P & J Enterprises, Inc.",
+  "Graber Products, Inc.",
+  "Yakima Products, Inc.",
+  "Cox Gary L",
+  "Ching Bryant Y",
+  "Mercedes-Benz Ag",
+  "Peterson; Douglas C.",
+  "Taft; William O.",
+  "Sport Carriers, Inc.",
+  "Sportworks Northwest, Inc.",
+  "Settelmayer; Joseph J.",
+  "Colan; Peter V.",
+  "Phillips; Cal M.",
+  "Yakima Products",
+  "Spencer Products, Inc.",
+  "Yakima Products",
+  "Sportworks Northwest, Inc.",
+  "Mehls; William L.",
+  "Heininger & Moore Holdings Llc",
+  "Industi Ab Thule",
+  "Sportworks Northwest, Inc.",
+  "Industri Ab Thule",
+  "Fabio Pedrini",
+  "Philo Pitt Greene",
+  "Homer W Widener",
+  "Gustav C Monckmeier",
+  "August A Roth",
+  "William E Van Dyke",
+  "Melwyn Daugherty",
+  "R Kjensmo",
+  "Robert Saffold",
+  "Robert Saffold",
+  "Thomas Wade Summers",
+  "Richard J Berchman Jr",
+  "Silas Penn",
+  "Eugene Wilmoth",
+  "Graber Joseph V",
+  "Trim-Gard Company Ltd.",
+  "Doyle Richard H",
+  "Carlson Gerald I",
+  "Graber Joseph V",
+  "Yakima, Inc.",
+  "Graber Products, Inc.",
+  "Hutyra Freddie F",
+  "P & J Enterprises, Inc.",
+  "Yakima Products, Inc.",
+  "Graber Products, Inc.",
+  "Cox Gary L",
+  "Ching Bryant Y",
+  "Mercedes-Benz Ag",
+  "Sportworks Northwest, Inc.",
+  "Peterson; Douglas C.",
+  "Phillips; Cal M.",
+  "Taft; William O.",
+  "Settelmayer; Joseph J.",
+  "Yakima Products",
+  "Sport Carriers, Inc.",
+  "Colan; Peter V.",
+  "Mehls; William L.",
+  "Yakima Products",
+  "Sportworks Northwest, Inc.",
+  "Spencer Products, Inc.",
+  "Industi Ab Thule",
+  "Heininger & Moore Holdings Llc",
+  "Industri Ab Thule",
+  "Sportworks Northwest, Inc.",
+  "Fabio Pedrini",
+  "Fabio Pedrini",
+  "Fabio Pedrini",
+  "David Tsai",
+  "David Tsai",
+  "Larson Roger C",
+  "John Witczak",
+  "Lim Stephen T",
+  "Hubco Automotive Limited",
+  "Gerry Dennis",
+  "Delaware Capital Formation, Inc.",
+  "Adams Richard H",
+  "Yakima Innovation Development Corporation",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Kun-Chieh Wang",
+  "Shen Jack C T",
+  "Cequent Performance Products, Inc.",
+  "Jason Matthew Dreger",
+  "Fabio Pedrini",
+  "Yao-Huang Liu",
+  "Yao-Huang Liu",
+  "David D. Sargent",
+  "David D. Sargent",
+  "Yakima Products, Inc.",
+  "Fabio Pedrini",
+  "Jason Shih Chieh Shen",
+  "Jason Shih Chieh Shen",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Hyundai Motor Company",
+  "Hyundai Motor Company",
+  "Yakima Products, Inc.",
+  "Yakima Products, Inc.",
+  "Horizon Global Americas Inc.",
+  "Kuat Innovations Llc",
+  "Kuat Innovations Llc",
+  "Kuat Innovations, LLC",
+  "Kuat Innovations Llc",
+  "Green Touch Industries, Inc.",
+  "Green Touch Industries, Inc.",
+  "Erben Inc.",
+  "Erben Inc.",
+  "Curt Manufacturing, Llc",
+  "Green Touch Industries, Inc.",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Shanghai Cartec Industrial & Trading Co., Ltd.",
+  "Xiamen Easepal Enterprises Ltd.",
+  "LCI Italy s.r.l.",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "Thule Sweden Ab",
+  "ATERA GmbH"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US10/383,013",
+ "priority_date": "2003-03-06",
+ "filing_date": "2003-03-06",
+ "publication_date": "2006-05-16",
+ "grant_date": "2006-05-16",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2023-03-28",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A bicycle carrier includes a wheel support arrangement and a stabilizer engageable with a bicycle wheel, for maintaining the bicycle upright. The stabilizer includes an inner section and an extendible and retractable outer section. The inner section is pivotable throughout a range of positions, including an operating position. A releasable engagement arrangement selectively maintains the outer section in a predetermined position relative to the inner section. The inner section includes an interlock, which prevents engagement of the releasable engagement arrangement other than when the stabilizer is in the operative position, to ensure that the stabilizer is engaged with the bicycle in a desired position relative to the bicycle. The interlock provides a sensory indication when the stabilizer is in the operative position, and includes a manual actuator disengaging the releasable engagement arrangement to move the stabilizer away from the operative position.",
+ "family": [
+  "US7044347B1"
+ ],
+ "cites": [
+  {
+   "pn": "US488395A",
+   "title": "Cycle-stand"
+  },
+  {
+   "pn": "US529827A",
+   "title": "Bicycle-stand"
+  },
+  {
+   "pn": "US556789A",
+   "title": "Cycle"
+  },
+  {
+   "pn": "US576351A",
+   "title": "Bicycle-stand"
+  },
+  {
+   "pn": "US586681A",
+   "title": "douglas"
+  },
+  {
+   "pn": "US607024A",
+   "title": "Bicycle-holder"
+  },
+  {
+   "pn": "US615264A",
+   "title": "Bicycle-carrier"
+  },
+  {
+   "pn": "US623807A",
+   "title": "Bicycle-support"
+  },
+  {
+   "pn": "US1179823A",
+   "title": "Combined baggage and tire holder."
+  },
+  {
+   "pn": "US1912958A",
+   "title": "Luggage carrier"
+  },
+  {
+   "pn": "US1977734A",
+   "title": "Luggage and trunk carrier"
+  },
+  {
+   "pn": "US2179163A",
+   "title": "Pickup fender"
+  },
+  {
+   "pn": "US3251520A",
+   "title": "Rollout carrier"
+  },
+  {
+   "pn": "US3529737A",
+   "title": "Motorcycle carrier for vehicles"
+  },
+  {
+   "pn": "US3744689A",
+   "title": "Carriers,utilizing wheel supports,hold downs and loaders for two wheel vehicles carried on cars,trucks,and other vehicles"
+  },
+  {
+   "pn": "US3972456A",
+   "title": "Rack for bicycles"
+  },
+  {
+   "pn": "US3993229A",
+   "title": "Pivotable bumper for carrying motorcycles"
+  },
+  {
+   "pn": "US4125214A",
+   "title": "Bumper guard-luggage carrier"
+  },
+  {
+   "pn": "US4171077A",
+   "title": "Bicycle carriers for buses and the like"
+  },
+  {
+   "pn": "US4213729A",
+   "title": "Vehicle attached carrier pivotable about plural axes"
+  },
+  {
+   "pn": "US4345705A",
+   "title": "Automobile attached carrier"
+  },
+  {
+   "pn": "US4360135A",
+   "title": "Luggage carrier"
+  },
+  {
+   "pn": "US4403716A",
+   "title": "Automobile support rack"
+  },
+  {
+   "pn": "US4437597A",
+   "title": "Mounting apparatus for a dirt bike"
+  },
+  {
+   "pn": "US4452384A",
+   "title": "Foldable bicycle support device"
+  },
+  {
+   "pn": "US4524893A",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US4702401A",
+   "title": "Bicycle support device"
+  },
+  {
+   "pn": "US4815638A",
+   "title": "Moped carrier"
+  },
+  {
+   "pn": "US4823997A",
+   "title": "Cycle carrier"
+  },
+  {
+   "pn": "US4875608A",
+   "title": "Vehicle mounted foldable bicycle carrier"
+  },
+  {
+   "pn": "US4877169A",
+   "title": "Self-tightening vehicle roof rack"
+  },
+  {
+   "pn": "US5029740A",
+   "title": "Luggage rack for vehicles"
+  },
+  {
+   "pn": "US5169042A",
+   "title": "Bicycle carrying rack"
+  },
+  {
+   "pn": "US5445300A",
+   "title": "Load carrier for vehicles"
+  },
+  {
+   "pn": "US5497927A",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US5579973A",
+   "title": "Carrier for lightweight two wheel vehicles, with capability for also towing a trailer"
+  },
+  {
+   "pn": "US5624063A",
+   "title": "Ride-ready bicycle carrier"
+  },
+  {
+   "pn": "US5692659A",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US5730343A",
+   "title": "Tower assembly for mounting a crossbar to a vehicle roof rack"
+  },
+  {
+   "pn": "US5794828A",
+   "title": "Racking system for transporting a bicycle"
+  },
+  {
+   "pn": "US5833074A",
+   "title": "Fast-loading, protective bicycle rack"
+  },
+  {
+   "pn": "US5845828A",
+   "title": "Tower assembly for mounting a crossbar to a vehicle roof rack"
+  },
+  {
+   "pn": "US5988403A",
+   "title": "Bicycle display rack"
+  },
+  {
+   "pn": "US6010048A",
+   "title": "Roof rack with quick release tower assembly"
+  },
+  {
+   "pn": "US6053336A",
+   "title": "Wheel retention device with externally rotatable multi-faceted retention ring"
+  },
+  {
+   "pn": "US6089430A",
+   "title": "Bicycle mount apparatus for vehicles"
+  },
+  {
+   "pn": "US6164508A",
+   "title": "Vehicle rack systems and methods"
+  },
+  {
+   "pn": "US6296162B1",
+   "title": "Cycle carrier"
+  },
+  {
+   "pn": "US6439397B1",
+   "title": "Retention arm for gear racks"
+  },
+  {
+   "pn": "US6460743B2",
+   "title": "Method and apparatus for providing a roof-mounted upright bicycle carrier"
+  },
+  {
+   "pn": "US6761297B1",
+   "title": "Ride ready vehicle-mounted bicycle carrier"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20040238582A1",
+   "title": "Pivoting support arrangement for maintaining a bicycle wheel in an upright position"
+  },
+  {
+   "pn": "US20050061842A1",
+   "title": "Vehicle-carried rack for bicycles"
+  },
+  {
+   "pn": "US20070007316A1",
+   "title": "Bicycle carrier"
+  },
+  {
+   "pn": "US20080142559A1",
+   "title": "External bicycle rack integrated within a vehicle"
+  },
+  {
+   "pn": "US20090266857A1",
+   "title": "Real estate sign carrier"
+  },
+  {
+   "pn": "US20100084045A1",
+   "title": "Sterile liquid transfer port"
+  },
+  {
+   "pn": "US7694830B1",
+   "title": "Bicycle storage and retrieval assembly"
+  },
+  {
+   "pn": "US20100320247A1",
+   "title": "Bike Carrier"
+  },
+  {
+   "pn": "US20110139842A1",
+   "title": "Vehicle rack for carrying a wheel"
+  },
+  {
+   "pn": "US20110290836A1",
+   "title": "Roof rack"
+  },
+  {
+   "pn": "US20120000952A1",
+   "title": "Bike rack"
+  },
+  {
+   "pn": "US20130062487A1",
+   "title": "Bike Carrying Device"
+  },
+  {
+   "pn": "US20130220949A1",
+   "title": "Locking equipment rack"
+  },
+  {
+   "pn": "US9073492B1",
+   "title": "Adjustable bicycle carrier"
+  },
+  {
+   "pn": "US9187047B2",
+   "title": "Retention dock"
+  },
+  {
+   "pn": "US9381866B2",
+   "title": "Crossbar clamp devices"
+  },
+  {
+   "pn": "US9393912B2",
+   "title": "Bicycle-carrier device for motor vehicles"
+  },
+  {
+   "pn": "US9409527B2",
+   "title": "Extendable roof rack"
+  },
+  {
+   "pn": "US20170072866A1",
+   "title": "Bicycle carrier apparatus for vehicle"
+  },
+  {
+   "pn": "US9649986B2",
+   "title": "Wheel clamping bicycle carrier"
+  },
+  {
+   "pn": "US10040403B2",
+   "title": "Crossbar clamp actuator"
+  },
+  {
+   "pn": "US10202786B1",
+   "title": "Equipment rack"
+  },
+  {
+   "pn": "USD852114S1",
+   "title": "Bike rack"
+  },
+  {
+   "pn": "US20190366939A1",
+   "title": "Bike Rack"
+  },
+  {
+   "pn": "US10543771B2",
+   "title": "Vehicle rooftop rack assembly"
+  },
+  {
+   "pn": "US10576903B2",
+   "title": "Upright bike carrier"
+  },
+  {
+   "pn": "USD877685S1",
+   "title": "Carrier"
+  },
+  {
+   "pn": "US10669084B1",
+   "title": "Equipment locking box"
+  },
+  {
+   "pn": "US10668866B2",
+   "title": "Hitch-mounted bicycle carrier"
+  },
+  {
+   "pn": "US10688940B2",
+   "title": "Load carrier with tilting hub"
+  },
+  {
+   "pn": "US10688939B2",
+   "title": "Gripping arm for a bicycle carrier with a ratcheting mechanism"
+  },
+  {
+   "pn": "US11072294B2",
+   "title": "Bed rail bicycle mount"
+  },
+  {
+   "pn": "USD946490S1",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "USD947752S1",
+   "title": "Hitch platform bike rack"
+  },
+  {
+   "pn": "US11427045B2",
+   "title": "Receiver hitch clamp device"
+  },
+  {
+   "pn": "USD1015990S1",
+   "title": "Bike carrier"
+  },
+  {
+   "pn": "US20240157886A1",
+   "title": "Load carrier apparatuses and systems"
+  },
+  {
+   "pn": "EP4850985A1",
+   "title": "Wheel holder for a wheel of a two-wheeled vehicle, and support system having a support profile and having such a wheel holder"
+  }
+ ],
+ "events": [
+  {
+   "date": "2003-03-06",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2003-03-06",
+   "type": "priority",
+   "title": "Priority to US10/383,013"
+  },
+  {
+   "date": "2006-05-16",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2006-05-16",
+   "type": "publication",
+   "title": "Publication of US7044347B1"
+  },
+  {
+   "date": "2023-03-28",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

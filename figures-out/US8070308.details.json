@@ -1,0 +1,234 @@
+{
+ "number": "US8070308",
+ "title": "Helmet mounted bicycle lights",
+ "inventors": [
+  "Roxanne Lo",
+  "Christopher McCaslin",
+  "Doug Foss",
+  "Damon Campbell",
+  "Daniel T. Emerson"
+ ],
+ "assignee_original": [
+  "Light and Motion Ind",
+  "Oscar Fuentes",
+  "Darryl William Munns",
+  "Jacob Gelb",
+  "Michael Mackool",
+  "Rc Anderson",
+  "Niterider Technical Lighting & Video Systems, Inc.",
+  "The United States Of America As Represented By The Secretary Of The Navy",
+  "Light & Motion Industries",
+  "Tecmen Electronics Co., Ltd.",
+  "Milwaukee Electric Tool Corporation",
+  "Milwaukee Electric Tool Corporation",
+  "Milwaukee Electric Tool Corporation",
+  "XYZ Reality Limited",
+  "Shea, Sr.; Raymond E.",
+  "Johnson; Lyndon F.",
+  "James F. Taylor",
+  "Marpac Corporation",
+  "Witkoff Robert Steven",
+  "Sinegal Peter L.",
+  "Paul David Sherring",
+  "John Blake Practice Management Pty. Ltd.",
+  "Eveready Battery Company, Inc.",
+  "Tri-Specs, Inc.",
+  "Shea, Sr.; Raymond E.",
+  "Johnson; Lyndon F.",
+  "James F. Taylor",
+  "Marpac Corporation",
+  "Witkoff Robert Steven",
+  "Paul David Sherring",
+  "Sinegal Peter L.",
+  "John Blake Practice Management Pty. Ltd.",
+  "Eveready Battery Company, Inc.",
+  "Tri-Specs, Inc.",
+  "Oscar Fuentes",
+  "Oscar Fuentes",
+  "Darryl William Munns",
+  "Darryl William Munns",
+  "Michael Mackool",
+  "Niterider Technical Lighting & Video Systems, Inc.",
+  "Jacob Gelb",
+  "Rc Anderson",
+  "The United States Of America As Represented By The Secretary Of The Navy",
+  "Light & Motion Industries",
+  "Tecmen Electronics Co., Ltd.",
+  "Milwaukee Electric Tool Corporation",
+  "Milwaukee Electric Tool Corporation",
+  "Milwaukee Electric Tool Corporation",
+  "Milwaukee Electric Tool Corporation",
+  "Milwaukee Electric Tool Corporation",
+  "Milwaukee Electric Tool Corporation",
+  "Milwaukee Electric Tool Corporation",
+  "XYZ Reality Limited"
+ ],
+ "assignee_current": [
+  "Seescan Inc"
+ ],
+ "application": "US12/799,082",
+ "priority_date": "2010-04-16",
+ "filing_date": "2010-04-16",
+ "publication_date": "2011-12-06",
+ "grant_date": "2011-12-06",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2030-04-16",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle light system has front and rear (white and red) lights with mounting brackets to secure on a bicycle helmet. A rechargeable battery is contained in the rear light casing, with an electrical cord extending between the front and rear light casings. The front light casing has controls for both front and rear lights, which can include different power levels and preferably a flash mode for the front light. 360° visibility preferably is provided via the front light, which projects colored light, such as amber, toward the sides. In a preferred embodiment the battery is rechargeable using a micro USB connection, a serial bus configuration widely used for cell phones, so that the battery will ordinarily be rechargeable via a cell phone recharging cable or a connection to a computer. Helmet mountings for the front and rear light casings have a quick-release feature enabling the lights to be easily and quickly removed from the helmet, such as for recharging.",
+ "family": [
+  "US8070308B1"
+ ],
+ "cites": [
+  {
+   "pn": "US5588736A",
+   "title": "Self-lighted safety helmet"
+  },
+  {
+   "pn": "US5688039A",
+   "title": "Pivoting projection beam safety helmet"
+  },
+  {
+   "pn": "US6283620B1",
+   "title": "Light for an individual engaged in a sport activity"
+  },
+  {
+   "pn": "US6497493B1",
+   "title": "Illuminated safety helmet"
+  },
+  {
+   "pn": "US20040010832A1",
+   "title": "Sun visor for safety helmet"
+  },
+  {
+   "pn": "US20050180128A1",
+   "title": "Bi-lite cap featuring the groove light"
+  },
+  {
+   "pn": "US7264368B2",
+   "title": "Helmet mounted electroluminescent position indicator"
+  },
+  {
+   "pn": "US20080310145A1",
+   "title": "Personal Lighting Apparatus"
+  },
+  {
+   "pn": "US20090161348A1",
+   "title": "Lighting Device Having Forward Directed Heat Sink Assembly"
+  },
+  {
+   "pn": "US20100045928A1",
+   "title": "Fashion eyewear frame that houses circuitry to effect wireless audio communication while providing extraneous background noise cancellation capability"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20110316421A1",
+   "title": "Safety device for motorized vehicles & methods of use thereof"
+  },
+  {
+   "pn": "US20150272252A1",
+   "title": "Safety light helmet"
+  },
+  {
+   "pn": "US20150327615A1",
+   "title": "Helm light"
+  },
+  {
+   "pn": "US9271343B2",
+   "title": "Head lamp"
+  },
+  {
+   "pn": "WO2016171744A1",
+   "title": "Helmet light bar and safety light system including same"
+  },
+  {
+   "pn": "US9572388B2",
+   "title": "Helmet mount"
+  },
+  {
+   "pn": "US9826793B2",
+   "title": "Mask coupling apparatus"
+  },
+  {
+   "pn": "US10113735B2",
+   "title": "Modular LED lighting device with different interchangeable LED heads"
+  },
+  {
+   "pn": "USD900399S1",
+   "title": "Protective helmet"
+  },
+  {
+   "pn": "US10859245B2",
+   "title": "High visibility headlamp"
+  },
+  {
+   "pn": "USD959036S1",
+   "title": "Headlamp"
+  },
+  {
+   "pn": "USD1072303S1",
+   "title": "Headlamp"
+  },
+  {
+   "pn": "US20260283291A1",
+   "title": "A hard hat with an integrated electronic subsystem"
+  }
+ ],
+ "events": [
+  {
+   "date": "2010-04-16",
+   "type": "filed",
+   "title": "Application filed by Light and Motion Ind"
+  },
+  {
+   "date": "2010-04-16",
+   "type": "priority",
+   "title": "Priority to US12/799,082"
+  },
+  {
+   "date": "2010-07-01",
+   "type": "reassignment",
+   "title": "Assigned to Light & Motion Industries"
+  },
+  {
+   "date": "2011-12-06",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2011-12-06",
+   "type": "priority",
+   "title": "Priority to US13/374,003"
+  },
+  {
+   "date": "2011-12-06",
+   "type": "publication",
+   "title": "Publication of US8070308B1"
+  },
+  {
+   "date": "2014-05-23",
+   "type": "priority",
+   "title": "Priority to US14/286,775"
+  },
+  {
+   "date": "2025-01-29",
+   "type": "reassignment",
+   "title": "Assigned to SeeScan, Inc."
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  },
+  {
+   "date": "2030-04-16",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}

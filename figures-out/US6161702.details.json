@@ -1,0 +1,596 @@
+{
+ "number": "US6161702",
+ "title": "Lifting system for bicycle storage and methods using the same",
+ "inventors": [
+  "Dale R. Campbell"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Design & Deliver, Incorporated",
+  "Paul E. Evans",
+  "Harken, Inc.",
+  "Mark Hanlon",
+  "Michael Hernandez",
+  "Krengel Kenneth W",
+  "Gianfranco Pricoli",
+  "Edward J. Ruff Development, Inc.",
+  "Hall David D",
+  "Ernst Blume",
+  "Gear Up Technologies Corporation",
+  "Pinpoint Products, Llc",
+  "Carter Mark C",
+  "Andrew Mountain",
+  "Taylor James E",
+  "Illinois Tool Works Inc.",
+  "Wang Dennis H",
+  "Inspire Industries, Llc",
+  "Saris Cycling Group, Inc.",
+  "Matthew Paul Kokolis",
+  "Edward Dovner",
+  "Binsfeld Arthur J",
+  "Blane A. Krause",
+  "Richard L. Sears",
+  "Roy Fenlator Miller",
+  "Blane Alan Krause",
+  "Thomas Frederick Hund",
+  "Robert Israeli",
+  "Edward Dovner",
+  "Samuel V. Frisby",
+  "Illinois Tool Works Inc.",
+  "Newage Products, Inc.",
+  "Newage Products, Inc.",
+  "Jean-Pierre Lair",
+  "Travis Jordan",
+  "Robert Israeli",
+  "Robert Israeli",
+  "Vidir Solutions Inc.",
+  "Newage Products Inc.",
+  "Schellenberg Alfred Gmbh",
+  "Alfred Schellenberg GmbH",
+  "Joseph Oshman",
+  "Saris Cycling Group, Inc.",
+  "Alfred Schellenberg Gmbh",
+  "Schellenberg Alfred Gmbh",
+  "Alain Therrien",
+  "Hall Labs Llc",
+  "Оксана Александровна Мельникова",
+  "Henri Cifka",
+  "Henry G Dreyer",
+  "Innocent Pasinetti",
+  "Jacob A Knapp",
+  "Jerome Irwin Colen",
+  "Lester L Kell",
+  "Moran Lawrence",
+  "Charles H Schimpff",
+  "Langert Matthew Joseph",
+  "Miller E",
+  "P Wright",
+  "Richard D Cummins",
+  "Myron C Moore",
+  "Edward Kropelnitski",
+  "Central Specialties Inc",
+  "Metro-Dynamics, Inc.",
+  "Folsom Jeffrey A",
+  "Stewart Iii John W",
+  "Elmore Alexander",
+  "Graber Products, Inc.",
+  "Robert Ritzenthaler",
+  "Carl Sferra",
+  "Garbiso Michael J",
+  "Helgren R Hayes",
+  "Peterson; Conrad",
+  "Frederick; Eddy R.",
+  "Breedlove; William F.",
+  "Rhc/Spacemaster Corporation",
+  "Garbiso; Michael J.",
+  "Henri Cifka",
+  "Henry G Dreyer",
+  "Innocent Pasinetti",
+  "Lester L Kell",
+  "Jerome Irwin Colen",
+  "Jacob A Knapp",
+  "Moran Lawrence",
+  "Charles H Schimpff",
+  "Langert Matthew Joseph",
+  "Miller E",
+  "P Wright",
+  "Myron C Moore",
+  "Richard D Cummins",
+  "Central Specialties Inc",
+  "Edward Kropelnitski",
+  "Metro-Dynamics, Inc.",
+  "Folsom Jeffrey A",
+  "Stewart Iii John W",
+  "Elmore Alexander",
+  "Helgren R Hayes",
+  "Graber Products, Inc.",
+  "Robert Ritzenthaler",
+  "Garbiso Michael J",
+  "Carl Sferra",
+  "Peterson; Conrad",
+  "Garbiso; Michael J.",
+  "Frederick; Eddy R.",
+  "Rhc/Spacemaster Corporation",
+  "Breedlove; William F.",
+  "Ernst Blume",
+  "Ernst Blume",
+  "Paul E. Evans",
+  "Binsfeld Arthur J",
+  "Design And Deliver, Incorporated",
+  "Design & Deliver, Incorporated",
+  "Mark Hanlon",
+  "Mark Hanlon",
+  "Gear Up Technologies Corporation",
+  "Michael Hernandez",
+  "Edward J. Ruff Development, Inc.",
+  "Edward J. Ruff Development, Inc.",
+  "Harken, Inc.",
+  "Lob Charles J",
+  "Harken, Inc.",
+  "Harken, Inc.",
+  "The Design Society, Inc.",
+  "The Design Society, Inc.",
+  "Krengel Kenneth W",
+  "The Design Society, Inc.",
+  "Gianfranco Pricoli",
+  "Hall David D",
+  "Pinpoint Products, Llc",
+  "Pinpoint Products, Llc",
+  "Inspire Industries, Llc",
+  "Inspire Industries, Llc",
+  "Boda James C",
+  "Saris Cycling Group, Inc.",
+  "Carter Mark C",
+  "Carter Mark C",
+  "Taylor James E",
+  "Taylor James E",
+  "Andrew Mountain",
+  "Wang Dennis H",
+  "Wang Dennis H",
+  "Illinois Tool Works Inc.",
+  "Illinois Tool Works Inc.",
+  "Matthew Paul Kokolis",
+  "Edward Dovner",
+  "Edward Dovner",
+  "Blane A. Krause",
+  "Richard L. Sears",
+  "Richard L. Sears",
+  "Roy Fenlator Miller",
+  "Roy Fenlator Miller",
+  "Thomas Frederick Hund",
+  "Blane Alan Krause",
+  "Travis Jordan",
+  "Travis Jordan",
+  "Illinois Tool Works Inc.",
+  "Robert Israeli",
+  "Robert Israeli",
+  "Robert Israeli",
+  "Newage Products, Inc.",
+  "Samuel V. Frisby",
+  "Newage Products, Inc.",
+  "Jean-Pierre Lair",
+  "Vidir Solutions Inc.",
+  "Newage Products Inc.",
+  "Hall Labs Llc",
+  "Schellenberg Alfred Gmbh",
+  "Alfred Schellenberg GmbH",
+  "Alfred Schellenberg GmbH",
+  "Saris Cycling Group, Inc.",
+  "Joseph Oshman",
+  "Joseph Oshman",
+  "Schellenberg Alfred Gmbh",
+  "Alfred Schellenberg GmbH",
+  "Alfred Schellenberg Gmbh",
+  "Alain Therrien",
+  "Оксана Александровна Мельникова"
+ ],
+ "assignee_current": [
+  "BIKE SLINGGER Inc"
+ ],
+ "application": "US09/249,455",
+ "priority_date": "1999-02-12",
+ "filing_date": "1999-02-12",
+ "publication_date": "2000-12-19",
+ "grant_date": "2000-12-19",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2019-02-12",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle-lifting system and method for storing a bicycle above the ground in an enclosure such as a storage house, or a garage comprises a reel and a pair of straps mechanically attached to the reel. A bicycle may be lifted and stored above the floor in the enclosure when the pair of straps are wound around the reel. The system may be operated either mechanically with a crank or electrically with a motor.",
+ "family": [
+  "US6161702A"
+ ],
+ "cites": [
+  {
+   "pn": "US28961A",
+   "title": "Clothes-frame"
+  },
+  {
+   "pn": "US108818A",
+   "title": "Improvement in clothes-driers"
+  },
+  {
+   "pn": "US402130A",
+   "title": "George p"
+  },
+  {
+   "pn": "US526825A",
+   "title": "Electric-lamp hanger"
+  },
+  {
+   "pn": "US557567A",
+   "title": "Bicycle-support"
+  },
+  {
+   "pn": "US561185A",
+   "title": "Electric-lamp hanger"
+  },
+  {
+   "pn": "US581803A",
+   "title": "Charles g"
+  },
+  {
+   "pn": "US596176A",
+   "title": "Coat-hanger"
+  },
+  {
+   "pn": "US621819A",
+   "title": "ivatt"
+  },
+  {
+   "pn": "US624231A",
+   "title": "Bicycle-rack"
+  },
+  {
+   "pn": "US633806A",
+   "title": "Bicycle-stand."
+  },
+  {
+   "pn": "US990346A",
+   "title": "Display-stand."
+  },
+  {
+   "pn": "US997518A",
+   "title": "Display-rack."
+  },
+  {
+   "pn": "US1230414A",
+   "title": "Take-up device for lamp-cords."
+  },
+  {
+   "pn": "US1232501A",
+   "title": "Bicycle-rack."
+  },
+  {
+   "pn": "US1272273A",
+   "title": "Swing."
+  },
+  {
+   "pn": "US1633344A",
+   "title": "Adjustable droplight-cord holder"
+  },
+  {
+   "pn": "US2435755A",
+   "title": "Displaying and dispensing apparatus"
+  },
+  {
+   "pn": "US2934302A",
+   "title": "Rope hitching device for scaffolding apparatus"
+  },
+  {
+   "pn": "US3770133A",
+   "title": "Bicycle storage device"
+  },
+  {
+   "pn": "US3782559A",
+   "title": "Ceiling cycle rack"
+  },
+  {
+   "pn": "US3872972A",
+   "title": "Bicycle storage device"
+  },
+  {
+   "pn": "US3883002A",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US3907113A",
+   "title": "Multiple bicycle support system"
+  },
+  {
+   "pn": "US3924751A",
+   "title": "Bike rack hoist"
+  },
+  {
+   "pn": "US4167833A",
+   "title": "Overhead garage door opener"
+  },
+  {
+   "pn": "US4343404A",
+   "title": "Portable bicycle repair rack"
+  },
+  {
+   "pn": "US4749089A",
+   "title": "Bicycle rack"
+  },
+  {
+   "pn": "US5067621A",
+   "title": "Multi-level suspended garment holder"
+  },
+  {
+   "pn": "US5092504A",
+   "title": "Bicycle rack for pick-up truck"
+  },
+  {
+   "pn": "US5183162A",
+   "title": "Mobile mount system"
+  },
+  {
+   "pn": "US5199843A",
+   "title": "Overhead storage system"
+  },
+  {
+   "pn": "US5263687A",
+   "title": "Automobile hardtop storage apparatus"
+  },
+  {
+   "pn": "US5354035A",
+   "title": "Object rotating, lifting and storage system"
+  },
+  {
+   "pn": "US5474189A",
+   "title": "Bicycle lift and storage system"
+  },
+  {
+   "pn": "US5794793A",
+   "title": "Bicycle storage rack"
+  },
+  {
+   "pn": "US5820455A",
+   "title": "Portable animal hoist"
+  },
+  {
+   "pn": "US5845788A",
+   "title": "Bicycle storage and display system"
+  },
+  {
+   "pn": "US5897104A",
+   "title": "Overhead hoist and sling apparatus for removing, storing and replacing a removable automobile hardtop"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6634610B1",
+   "title": "Retractable self-leveling ceiling sign hanger"
+  },
+  {
+   "pn": "US6676233B1",
+   "title": "Storage lift"
+  },
+  {
+   "pn": "EP1627806A3",
+   "title": "Arrangement for lifting and lowering objects"
+  },
+  {
+   "pn": "US20060065807A1",
+   "title": "Ceiling mounted lift"
+  },
+  {
+   "pn": "US20060086565A1",
+   "title": "Raisable work bench"
+  },
+  {
+   "pn": "US20060120846A1",
+   "title": "Storage apparatus"
+  },
+  {
+   "pn": "WO2006129335A3",
+   "title": "Supporting device for supporting bicycles and similar"
+  },
+  {
+   "pn": "US7168371B1",
+   "title": "Self aligning table storage system"
+  },
+  {
+   "pn": "US20070029267A1",
+   "title": "Bicycle support rack"
+  },
+  {
+   "pn": "US20070107322A1",
+   "title": "Bilevel bicycle storage system"
+  },
+  {
+   "pn": "US7225933B1",
+   "title": "Mounted storage device"
+  },
+  {
+   "pn": "US20070241576A1",
+   "title": "Method and Apparatus for Elevated Storage of Articles"
+  },
+  {
+   "pn": "US20080245755A1",
+   "title": "Modular garage storage"
+  },
+  {
+   "pn": "US7631854B1",
+   "title": "Horizontal bicycle storage hoist"
+  },
+  {
+   "pn": "US20100051888A1",
+   "title": "Self-Contained Self-Elevating Platform Lift"
+  },
+  {
+   "pn": "US20100237026A1",
+   "title": "Bicycle Storage System"
+  },
+  {
+   "pn": "US20100237213A1",
+   "title": "Hanger Means"
+  },
+  {
+   "pn": "US20100283021A1",
+   "title": "Ratcheted lift mechanism"
+  },
+  {
+   "pn": "US7946432B1",
+   "title": "Dual level bicycle parking system"
+  },
+  {
+   "pn": "US20110127477A1",
+   "title": "Hoist systems"
+  },
+  {
+   "pn": "WO2012018842A1",
+   "title": "A bicycle rack assembly and methods of use thereof"
+  },
+  {
+   "pn": "US8328029B1",
+   "title": "Storage rack"
+  },
+  {
+   "pn": "US8468745B2",
+   "title": "Garage door opener lift and storage mechanism"
+  },
+  {
+   "pn": "US20130269163A1",
+   "title": "Lifting system and method"
+  },
+  {
+   "pn": "GB2507028A",
+   "title": "Motorcycle hoist"
+  },
+  {
+   "pn": "US20140191101A1",
+   "title": "Recumbent trike lift and storage mechanism"
+  },
+  {
+   "pn": "US8893899B1",
+   "title": "Bicycle storage and display system"
+  },
+  {
+   "pn": "US20150028172A1",
+   "title": "Suspension device"
+  },
+  {
+   "pn": "US9004295B2",
+   "title": "Equipment rack assembly and methods of use thereof"
+  },
+  {
+   "pn": "US20150335150A1",
+   "title": "Mobile Permitting Laterally and Vertically Adjustable Displays"
+  },
+  {
+   "pn": "US9586794B2",
+   "title": "Winch having adjustable initial mechanical advantage"
+  },
+  {
+   "pn": "USD781063S1",
+   "title": "Overhead rack"
+  },
+  {
+   "pn": "US9629455B2",
+   "title": "Storage apparatus"
+  },
+  {
+   "pn": "US9759374B1",
+   "title": "Gravity descending—motorized ascending load carrying platform"
+  },
+  {
+   "pn": "US9790065B2",
+   "title": "Solar array lifter and method"
+  },
+  {
+   "pn": "US9869425B2",
+   "title": "Suspension device"
+  },
+  {
+   "pn": "US10104958B2",
+   "title": "Suspension device"
+  },
+  {
+   "pn": "US10220898B1",
+   "title": "Apparatus for storing objects above a floor surface"
+  },
+  {
+   "pn": "US10897992B2",
+   "title": "Storage apparatus"
+  },
+  {
+   "pn": "LU101502B1",
+   "title": "Storage device, in particular for sports equipment"
+  },
+  {
+   "pn": "EP3828062A1",
+   "title": "Anti-theft storage device, in particular for sports equipment"
+  },
+  {
+   "pn": "US11142133B1",
+   "title": "Bike racks including adjustable hooks"
+  },
+  {
+   "pn": "US11299225B1",
+   "title": "Dual level bicycle rack"
+  },
+  {
+   "pn": "DE202021103301U1",
+   "title": "bike holder"
+  },
+  {
+   "pn": "LU500204B1",
+   "title": "bike holder"
+  },
+  {
+   "pn": "US20230046555A1",
+   "title": "Clothes line handling device"
+  },
+  {
+   "pn": "US11654989B2",
+   "title": "Load leveling hanger"
+  },
+  {
+   "pn": "RU242018U1",
+   "title": "A DEVICE FOR PLACING LARGE OBJECTS ABOVE THE CEILING"
+  }
+ ],
+ "events": [
+  {
+   "date": "1999-02-12",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "1999-02-12",
+   "type": "priority",
+   "title": "Priority to US09/249,455"
+  },
+  {
+   "date": "2000-12-19",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2000-12-19",
+   "type": "publication",
+   "title": "Publication of US6161702A"
+  },
+  {
+   "date": "2006-07-18",
+   "type": "reassignment",
+   "title": "Assigned to BIKE SLINGGER, INC."
+  },
+  {
+   "date": "2019-02-12",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}
