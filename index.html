@@ -9906,7 +9906,11 @@ function renderBars(list){
   /* On narrow screens there isn't room for a label under every bar, so we show
      decade markers only. Recomputed each render; a resize listener re-renders. */
   const narrow = (typeof window!=="undefined" && window.innerWidth) ? window.innerWidth<NARROW_BREAKPOINT_PX : false;
-  const minW=stepYr===1?"3px":stepYr===2?"5px":"8px";
+  /* On phones the bars may get as thin as needed: a fixed minimum ran the last years off the screen. */
+  const minW=narrow?"1px":stepYr===1?"3px":stepYr===2?"5px":"8px";
+  bars.style.gap=narrow&&stepYr===1?"1px":"";
+  /* The full history is three times as long, so its phone labels mark every other decade. */
+  const narrowEvery=eras.length&&eras[0].from<1960?20:10;
   const max=Math.max(...eras.map(e=>D.filter(d=>d.y>=e.from&&d.y<=e.to).length),1);
   /* Empty brackets are skipped rather than drawn, which would otherwise place
      the 1880s-90s cluster flush against 1974 as if they were adjacent. Where a
@@ -9938,9 +9942,9 @@ function renderBars(list){
        emphasis, which gives the axis a readable rhythm at any step. */
     const decade = e.from%10===0;
     let show;
-    if(stepYr===5)      show = narrow ? e.from%10===0 : true;
-    else if(stepYr===2) show = narrow ? e.from%10===0 : (e.from%10===0||e.from%10===4||e.from%10===6);
-    else                show = narrow ? e.from%10===0 : e.from%5===0;
+    if(stepYr===5)      show = narrow ? e.from%narrowEvery===0 : true;
+    else if(stepYr===2) show = narrow ? e.from%narrowEvery===0 : (e.from%10===0||e.from%10===4||e.from%10===6);
+    else                show = narrow ? e.from%narrowEvery===0 : e.from%5===0;
     const blabel = show ? (decade?String(e.from):`'${String(e.from).slice(2)}`) : "";
     b.innerHTML=`<span class="bcount">${cur}</span>`+
       (blabel?`<span class="blabel${decade?" bl-decade":""}">${blabel}</span>`:"");
@@ -10036,7 +10040,7 @@ function initFromHash(){
   const p=new URLSearchParams(location.hash.slice(1));
   HASH_SETS.forEach(k=>{
     const v=p.get(k);
-    if(v) v.split(",").forEach(x=>{ if(x) state[k].add(decodeURIComponent(x)); });
+    if(v) v.split(",").forEach(x=>{ if(x) state[k].add(x); });
   });
   const hashTheme=p.get("theme");
   if(hashTheme && landingThemes().some(x=>x.key===hashTheme)) listTheme=hashTheme;
