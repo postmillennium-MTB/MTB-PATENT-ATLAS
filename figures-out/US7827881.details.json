@@ -1,0 +1,191 @@
+{
+ "number": "US7827881",
+ "title": "Bicycle pedal",
+ "inventors": [
+  "Frank Hermansen",
+  "Carl Winefordner"
+ ],
+ "assignee_original": [
+  "Crank Brothers Inc",
+  "Chang Hui Lin",
+  "Specialized Bicycle Components, Inc.",
+  "謝金龍",
+  "Vp Components Co., Ltd.",
+  "Bear Corporation",
+  "The Hive Global",
+  "Chung-I Chen",
+  "Chung-I Chen",
+  "Charles Cole",
+  "Stone Age Equipment Inc.",
+  "The Hive Global, Inc",
+  "Luc Yves POLSPOEL",
+  "The Hive Global, Inc",
+  "James Wilson",
+  "Shano Group, LLC",
+  "网络全球公司",
+  "劲锋铁马股份有限公司",
+  "Tianjin Xufeng Sports Equipment Manufacture Co., Ltd.",
+  "Yinhua Lou",
+  "Auto-State Industrial Co., Ltd.",
+  "James Wilson",
+  "The Hive Global, Inc.",
+  "Cyclingdeal Usa, Inc.",
+  "The Hive Global Inc.",
+  "Ning Bo Qi Ying Sports Equipment Co., Ltd.",
+  "The Hive Global, Inc.",
+  "Sport Import GmbH",
+  "劲锋铁马股份有限公司",
+  "Cycleverse Inc.",
+  "Morse Milton",
+  "Union Sils Van De Loo & Co",
+  "Michael Straker",
+  "Automobiles Peugeot",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Derek Barnet Shuman",
+  "David Weagle",
+  "Geze Sport",
+  "Bryne Richard M",
+  "Jeffery M. Harrington",
+  "Shimano Inc.",
+  "Richard Tamian",
+  "Morse Milton",
+  "Union Sils Van De Loo & Co",
+  "Michael Straker",
+  "Automobiles Peugeot",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Derek Barnet Shuman",
+  "David Weagle",
+  "Specialized Bicycle Components, Inc.",
+  "Chang Hui Lin",
+  "謝金龍"
+ ],
+ "assignee_current": [
+  "Crank Brothers Inc"
+ ],
+ "application": "US11/138,134",
+ "priority_date": "2005-05-26",
+ "filing_date": "2005-05-26",
+ "publication_date": "2010-11-09",
+ "grant_date": "2010-11-09",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2028-11-23",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A pedal with a body has two opposing plates on different sides of the pedal that can be easily removed or displaced by sliding to access the inner surfaces of the pedal and the backside of traction pins. In this way, traction pins can be replaced even after the pins have been worn out or broken.",
+ "family": [
+  "US20060266154A1",
+  "US7827881B2",
+  "WO2006127175A2",
+  "WO2006127175A3"
+ ],
+ "cites": [
+  {
+   "pn": "US579479A",
+   "title": "E morris petehs co"
+  },
+  {
+   "pn": "US3320826A",
+   "title": "Bicycle pedal having sealed lubrication means"
+  },
+  {
+   "pn": "US3811339A",
+   "title": "Pedal for bicycles and similar vehicles"
+  },
+  {
+   "pn": "US4345487A",
+   "title": "Protective pad for mounting on a bicycle pedal"
+  },
+  {
+   "pn": "EP0327449A1",
+   "title": "Pedal support"
+  },
+  {
+   "pn": "US6128973A",
+   "title": "Bicycle pedal system having variable tread surfaces"
+  },
+  {
+   "pn": "US6453771B1",
+   "title": "Bicycle pedal"
+  },
+  {
+   "pn": "US6857337B2",
+   "title": "Convertible clipless binding/unbound bicycle pedal"
+  },
+  {
+   "pn": "US20090095122A1",
+   "title": "Removable pedal platform"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "USD687743S1",
+   "title": "Foot pedal for bicycle"
+  },
+  {
+   "pn": "US8714052B2",
+   "title": "Bicycle pedal"
+  },
+  {
+   "pn": "TWI817514B",
+   "title": "bicycle pedal"
+  }
+ ],
+ "events": [
+  {
+   "date": "2005-05-26",
+   "type": "filed",
+   "title": "Application filed by Crank Brothers Inc"
+  },
+  {
+   "date": "2005-05-26",
+   "type": "priority",
+   "title": "Priority to US11/138,134"
+  },
+  {
+   "date": "2006-04-14",
+   "type": "priority",
+   "title": "Priority to PCT/US2006/014204"
+  },
+  {
+   "date": "2006-09-09",
+   "type": "reassignment",
+   "title": "Assigned to CALIFORNIA CRANK BROTHERS, INC."
+  },
+  {
+   "date": "2006-11-30",
+   "type": "publication",
+   "title": "Publication of US20060266154A1"
+  },
+  {
+   "date": "2009-09-25",
+   "type": "reassignment",
+   "title": "Assigned to CRANK BROTHERS, INC."
+  },
+  {
+   "date": "2010-11-09",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2010-11-09",
+   "type": "publication",
+   "title": "Publication of US7827881B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2028-11-23",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

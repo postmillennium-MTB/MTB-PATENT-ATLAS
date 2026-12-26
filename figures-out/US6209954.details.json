@@ -1,0 +1,526 @@
+{
+ "number": "US6209954",
+ "title": "Bicycle saddle",
+ "inventors": [
+  "James H. Bombardier"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Tsai-Yun Yu",
+  "Richard Hobson",
+  "Cohen Joshua Dov",
+  "Easydoing Oy",
+  "Hans Scholz",
+  "Mendez Raymond F",
+  "Paul Ljubich",
+  "Mikael Jansch",
+  "Geyer James B",
+  "Geyer James B",
+  "Shane Chen",
+  "Shih-Yuan Tseng",
+  "Nan Kai University Of Technology",
+  "Philippe Pasquier",
+  "Ford Global Technologies, Llc",
+  "S R Schwary",
+  "Jared S. Goff",
+  "陆兴彦",
+  "Jon A. Petty",
+  "AB Inventions, LLC",
+  "Jon A. Petty",
+  "Jon A. Petty",
+  "Xsensor Technology Corporation",
+  "Jon A. Petty",
+  "Xsensor Technology Corporation",
+  "Jon A. Petty",
+  "Jon A. Petty",
+  "Arnold, Franc, 56068 Koblenz",
+  "Heiter, Uwe, 78056 Villingen-Schwenningen",
+  "Hubeika Aliaksandr Fiodorovich",
+  "安丽蓉",
+  "布克哈德·施米茨",
+  "Johann Burkhard Schmitz",
+  "shi-yuan Zeng",
+  "shi-yuan Zeng",
+  "郑州大学第一附属医院",
+  "Thure Fredrik Hammaren",
+  "Schwinn Frank Wagner",
+  "Klaus Lamkemeyer",
+  "Troxel Mfg Co",
+  "Mertens & Co Kg",
+  "Troxel Manufacturing Co",
+  "Troxel Mfg Co",
+  "Robert H Mesinger",
+  "Mertens & Co Kommanditgesellsc",
+  "The Jacobs Corporation",
+  "Hamilton Mould Tool & Die Limited",
+  "J. B. Two Corporation",
+  "Flager Calvin D",
+  "Pomeranz Mark L",
+  "Nathaniel Calvert",
+  "Kashima Saddle Manufacturing Co., Ltd.",
+  "Golden Robert C",
+  "Terranova Joseph M",
+  "Gary Teckenbrock",
+  "J. B. Two Corporation",
+  "Harvey Henry R",
+  "Ballard Thomas B",
+  "Martec Development, Inc.",
+  "Georgena Terry",
+  "Mele Peter C",
+  "Jane K. Kingsbery",
+  "Kurke Martin I",
+  "Ochoa Adam A",
+  "Hobson Richard S",
+  "Kalloy Industrial Co., Ltd.",
+  "Bontrager Keith D",
+  "Sanderson; Mark B.",
+  "Flat Back Technologies, Inc.",
+  "Selle Tech Industrial Co., Ltd.",
+  "Saarinen; Sulevi",
+  "Andersen; Scott",
+  "Howard; Charles R.",
+  "Kuipers; Raymond J.",
+  "Jerome Mel",
+  "Peters; Richard James",
+  "Harrison; Craig R.",
+  "Bergmeister; Josef",
+  "Fox; Harry M.",
+  "Thure Fredrik Hammaren",
+  "Schwinn Frank Wagner",
+  "Klaus Lamkemeyer",
+  "Mertens & Co Kg",
+  "Troxel Mfg Co",
+  "Troxel Manufacturing Co",
+  "Troxel Mfg Co",
+  "Mertens & Co Kommanditgesellsc",
+  "Robert H Mesinger",
+  "The Jacobs Corporation",
+  "Hamilton Mould Tool & Die Limited",
+  "J. B. Two Corporation",
+  "Flager Calvin D",
+  "Nathaniel Calvert",
+  "Pomeranz Mark L",
+  "Golden Robert C",
+  "Kashima Saddle Manufacturing Co., Ltd.",
+  "J. B. Two Corporation",
+  "Terranova Joseph M",
+  "Gary Teckenbrock",
+  "Harvey Henry R",
+  "Ballard Thomas B",
+  "Martec Development, Inc.",
+  "Georgena Terry",
+  "Jane K. Kingsbery",
+  "Hobson Richard S",
+  "Mele Peter C",
+  "Bontrager Keith D",
+  "Kurke Martin I",
+  "Ochoa Adam A",
+  "Flat Back Technologies, Inc.",
+  "Sanderson; Mark B.",
+  "Kalloy Industrial Co., Ltd.",
+  "Andersen; Scott",
+  "Saarinen; Sulevi",
+  "Selle Tech Industrial Co., Ltd.",
+  "Peters; Richard James",
+  "Bergmeister; Josef",
+  "Howard; Charles R.",
+  "Fox; Harry M.",
+  "Kuipers; Raymond J.",
+  "Jerome Mel",
+  "Harrison; Craig R.",
+  "Easydoing Oy",
+  "Easydoing Oy",
+  "Cohen Joshua Dov",
+  "Joshua Dov Cohen",
+  "Tsai-Yun Yu",
+  "Richard Hobson",
+  "Hans Scholz",
+  "Mikael Jansch",
+  "Mendez Raymond F",
+  "Paul Ljubich",
+  "Paul Ljubich",
+  "Geyer James B",
+  "Geyer James B",
+  "Geyer James B",
+  "Geyer James B",
+  "Shane Chen",
+  "Shane Chen",
+  "Shih-Yuan Tseng",
+  "Shih-Yuan Tseng",
+  "Philippe Pasquier",
+  "Philippe Pasquier",
+  "Nan Kai University Of Technology",
+  "Nan Kai University Of Technology",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "S R Schwary",
+  "Jon A. Petty",
+  "Jon A. Petty",
+  "Jon A. Petty",
+  "Jon A. Petty",
+  "Jon A. Petty",
+  "Jared S. Goff",
+  "陆兴彦",
+  "AB Inventions, LLC",
+  "Xsensor Technology Corporation",
+  "Xsensor Technology Corporation",
+  "Xsensor Technology Corporation",
+  "Xsensor Technology Corporation",
+  "Jon A. Petty",
+  "Jon A Petty",
+  "Jon A. Petty"
+ ],
+ "assignee_current": [
+  "PETTY CASH Inc"
+ ],
+ "application": "US09/393,135",
+ "priority_date": "1999-06-21",
+ "filing_date": "1999-09-10",
+ "publication_date": "2001-04-03",
+ "grant_date": "2001-04-03",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2019-09-10",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "The bicycle saddle of the present invention is designed to adequately support the ischial tuberosities, ischiopubic rami, and nearby regions of bicycle riders without the center of the standard saddle or the front horn. The bicycle saddle allows the rider to personalize the position of two independently adjustable riding portions, each riding portion comprising a plurality of surfaces or contours. Each riding portion is pivotally connected at the front end to either outer or inner pivot positions or slots on a saddle frame having innermost and outermost mounting positions. The outer or inner pivot positions or the outermost or innermost slot positions on the saddle frame generally represent positions for male and female riders, respectively. Each riding portion is angularly adjustable in the horizontal plane at the back end to conform to variations in male and female ischiopubic rami. Thus, the rider's pelvic bones ride atop the riding portions while the soft tissue of the groin area is untouched between each riding portion thereby avoiding pressure on soft tissue, arteries, veins, and nerves. The contours and plurality of surfaces of each riding portion is designed to allow easy p",
+ "family": [
+  "AU5757000A",
+  "US6209954B1",
+  "WO2000078595A1"
+ ],
+ "cites": [
+  {
+   "pn": "US872124A",
+   "title": "Bicycle and motor-bicycle saddle."
+  },
+  {
+   "pn": "US2476226A",
+   "title": "Saddle mounting"
+  },
+  {
+   "pn": "US3604748A",
+   "title": "Bicycle saddle"
+  },
+  {
+   "pn": "US3698763A",
+   "title": "Bicycle saddle"
+  },
+  {
+   "pn": "US3708201A",
+   "title": "Bicycle saddle"
+  },
+  {
+   "pn": "US3756653A",
+   "title": "Cycle saddle and method of forming same"
+  },
+  {
+   "pn": "US3815953A",
+   "title": "Bicycle saddle"
+  },
+  {
+   "pn": "US3884525A",
+   "title": "Bicycle seat structure"
+  },
+  {
+   "pn": "US3905643A",
+   "title": "Saddle"
+  },
+  {
+   "pn": "US4098537A",
+   "title": "Bicycle saddle"
+  },
+  {
+   "pn": "US4182508A",
+   "title": "Bicycle seat supporting means"
+  },
+  {
+   "pn": "US4387925A",
+   "title": "Bicycle seat"
+  },
+  {
+   "pn": "US4429915A",
+   "title": "Bicycle seat"
+  },
+  {
+   "pn": "US4471538A",
+   "title": "Shock absorbing devices using rheopexic fluid"
+  },
+  {
+   "pn": "US4504089A",
+   "title": "Liquid-cushioned bicycle seat"
+  },
+  {
+   "pn": "US4568121A",
+   "title": "Angle-adjustable saddle"
+  },
+  {
+   "pn": "US4572575A",
+   "title": "Bicycle type seat"
+  },
+  {
+   "pn": "US4773705A",
+   "title": "Bicycle seat"
+  },
+  {
+   "pn": "US4807856A",
+   "title": "Adjustable bicycle seat post"
+  },
+  {
+   "pn": "US4877286A",
+   "title": "Adjustable width bicycle seat"
+  },
+  {
+   "pn": "US4978167A",
+   "title": "Bicycle saddle with body support"
+  },
+  {
+   "pn": "US5074618A",
+   "title": "Bicycle seat"
+  },
+  {
+   "pn": "US5123698A",
+   "title": "Bicycle seat with adjustable support platforms"
+  },
+  {
+   "pn": "US5165752A",
+   "title": "Bicycle saddle for women"
+  },
+  {
+   "pn": "US5222781A",
+   "title": "Automatically adjustable bicycle seat apparatus"
+  },
+  {
+   "pn": "US5226624A",
+   "title": "Adjustable support for bicycle seats"
+  },
+  {
+   "pn": "US5244301A",
+   "title": "Bicycle seat mount"
+  },
+  {
+   "pn": "US5344170A",
+   "title": "Bicycle seat assembly"
+  },
+  {
+   "pn": "US5352016A",
+   "title": "Adjustable bicycle seat"
+  },
+  {
+   "pn": "US5362127A",
+   "title": "Bicycle saddle"
+  },
+  {
+   "pn": "US5362126A",
+   "title": "Bicycle saddle"
+  },
+  {
+   "pn": "US5441327A",
+   "title": "Adjustable bicycle seat"
+  },
+  {
+   "pn": "US5513895A",
+   "title": "Adjustable bicycle seat assembly with a sliding seat mount"
+  },
+  {
+   "pn": "US5558396A",
+   "title": "Bicycle saddle assembly with a bicycle saddle capable of absorbing shock in a plurality of directions."
+  },
+  {
+   "pn": "US5571273A",
+   "title": "Manually tiltable seat"
+  },
+  {
+   "pn": "US5597202A",
+   "title": "Slung fabric bicycle seat"
+  },
+  {
+   "pn": "US5636896A",
+   "title": "Pneumatic bicycle saddle"
+  },
+  {
+   "pn": "US5676420A",
+   "title": "Bicycle saddle with variable support means"
+  },
+  {
+   "pn": "USD384828S",
+   "title": "Bicycle saddle"
+  },
+  {
+   "pn": "US5709430A",
+   "title": "Bicycle seat"
+  },
+  {
+   "pn": "US5720518A",
+   "title": "Universal bike and exercycle seat cushion accessory"
+  },
+  {
+   "pn": "US5725274A",
+   "title": "Bicycle seat"
+  },
+  {
+   "pn": "US5823618A",
+   "title": "Anatomically compensating size varying and adjustable shock absorbing split bicycle seat"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6575529B1",
+   "title": "Seat assembly of bicycle"
+  },
+  {
+   "pn": "US6761400B2",
+   "title": "Bicycle seat"
+  },
+  {
+   "pn": "US20050017552A1",
+   "title": "Load deformable bicycle seat"
+  },
+  {
+   "pn": "US20050173951A1",
+   "title": "Chair for the elimination of problems of sedentary origin"
+  },
+  {
+   "pn": "EP1454823A3",
+   "title": "Saddle"
+  },
+  {
+   "pn": "US7121622B1",
+   "title": "Suspension bicycle seat"
+  },
+  {
+   "pn": "US20060255631A1",
+   "title": "Bicycle seat"
+  },
+  {
+   "pn": "US20070182224A1",
+   "title": "Bicycle seat"
+  },
+  {
+   "pn": "US20090102252A1",
+   "title": "Cycle seat with adjustable sides"
+  },
+  {
+   "pn": "US20100187873A1",
+   "title": "Cycle seat with adjustable sides"
+  },
+  {
+   "pn": "US20110175319A1",
+   "title": "Recumbant Style Powered Unicycle"
+  },
+  {
+   "pn": "US20130257116A1",
+   "title": "Flying wing-shaped seat structure"
+  },
+  {
+   "pn": "US20150321718A1",
+   "title": "Bicycle saddle structure"
+  },
+  {
+   "pn": "US20160200382A1",
+   "title": "Ergonomic seat for a cycle"
+  },
+  {
+   "pn": "US20160257369A1",
+   "title": "Removable powerpack and seat for a bicycle"
+  },
+  {
+   "pn": "US9573643B1",
+   "title": "Bicycle seat assembly"
+  },
+  {
+   "pn": "US9821867B2",
+   "title": "Bicycle seat"
+  },
+  {
+   "pn": "CN108394499A",
+   "title": "A kind of design method and bike saddle of bike saddle"
+  },
+  {
+   "pn": "US10118658B2",
+   "title": "Adjustable saddle"
+  },
+  {
+   "pn": "US10486760B1",
+   "title": "Seat with downwardly-slanted bump-less nose"
+  },
+  {
+   "pn": "US10750872B2",
+   "title": "Adjustable saddle"
+  },
+  {
+   "pn": "US20200385077A1",
+   "title": "Adjustable saddle"
+  },
+  {
+   "pn": "US11052958B2",
+   "title": "Bicycle seats"
+  },
+  {
+   "pn": "US20220289325A1",
+   "title": "Adjustable saddle"
+  },
+  {
+   "pn": "US11760431B2",
+   "title": "Bicycle seat for improved comfort, performance, and safety"
+  },
+  {
+   "pn": "USD1009493S1",
+   "title": "Bicycle saddle"
+  },
+  {
+   "pn": "US20240383553A1",
+   "title": "Adjustable saddle"
+  }
+ ],
+ "events": [
+  {
+   "date": "1999-09-10",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "1999-09-10",
+   "type": "priority",
+   "title": "Priority to US09/393,135"
+  },
+  {
+   "date": "2000-06-21",
+   "type": "priority",
+   "title": "Priority to AU57570/00A"
+  },
+  {
+   "date": "2000-06-21",
+   "type": "priority",
+   "title": "Priority to PCT/US2000/017137"
+  },
+  {
+   "date": "2001-04-03",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2001-04-03",
+   "type": "publication",
+   "title": "Publication of US6209954B1"
+  },
+  {
+   "date": "2013-12-10",
+   "type": "reassignment",
+   "title": "Assigned to PETTY CASH, INC."
+  },
+  {
+   "date": "2019-09-10",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

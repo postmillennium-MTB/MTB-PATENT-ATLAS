@@ -1,0 +1,164 @@
+{
+ "number": "US6454055",
+ "title": "Braking device with shoe-orienting compliant member",
+ "inventors": [
+  "Todd Coons",
+  "Elijah Garner",
+  "Larry L. Howell"
+ ],
+ "assignee_original": [
+  "Brigham Young University",
+  "Romain Siegel",
+  "Gautier Gerard",
+  "Shimano Inc.",
+  "Giant Mfg Co",
+  "Jin Chen Chuang",
+  "Fattahi Aziz",
+  "David Delon Williams",
+  "Campagnolo S.R.L.",
+  "Decathlon Sa",
+  "成都郑源生化科技有限公司",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Banyas; Michael",
+  "Shimano Inc.",
+  "Yann-Haur Industry Co., Ltd.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Banyas; Michael",
+  "Shimano Inc.",
+  "Yann-Haur Industry Co., Ltd.",
+  "Gautier Gerard",
+  "Romain Siegel",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Giant Mfg Co",
+  "David Delon Williams",
+  "Jin Chen Chuang",
+  "Fattahi Aziz",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L."
+ ],
+ "assignee_current": [
+  "Brigham Young University"
+ ],
+ "application": "US09/763,818",
+ "priority_date": "1998-08-31",
+ "filing_date": "1999-08-18",
+ "publication_date": "2002-09-24",
+ "grant_date": "2002-09-24",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2019-08-18",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle cantilever brake for being applied to a wheel rim of a bicycle. Specifically, there is a seat ( 7 ) fixedly mounted to the bicycle. There is a brake arm ( 2 ), rotatably mounted at a first end to the seat. There is also a brake shoe assembly, rotatably mounted to a mid-section of the brake arm. Uniquely, there is a flexible member ( 5 ), non-rotatably coupled to the seat and the brake shoe assembly, whereby the flexible member maintains an aligning axis ( 90 ) of the brake shoe assembly in a parallel orientation during successive stages of actuation.",
+ "family": [
+  "AU5577399A",
+  "CN1323269A",
+  "US6454055B1",
+  "WO2000012377A1",
+  "WO2000012377B1"
+ ],
+ "cites": [
+  {
+   "pn": "US5636716A",
+   "title": "Bicycle brake device"
+  },
+  {
+   "pn": "US5655630A",
+   "title": "Bicycle brake device"
+  },
+  {
+   "pn": "US5775466A",
+   "title": "Bicycle braking system"
+  },
+  {
+   "pn": "US5913387A",
+   "title": "Brake device"
+  },
+  {
+   "pn": "US6109397A",
+   "title": "Structure of a brake arm assembly for caliper brakes"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "FR2859452A1",
+   "title": "Brake caliper for e.g. all-terrain bike, has brake shoe carried by brake shoe supports connected to lever by deformable link, where supports are connected to deformable parallelogram assembly by built-in connections"
+  },
+  {
+   "pn": "US6957793B2",
+   "title": "Contact support for a cycle safety device"
+  },
+  {
+   "pn": "US20070023237A1",
+   "title": "Bicycle rim brake assembly"
+  },
+  {
+   "pn": "NL2002918C2",
+   "title": "BRAKE ASSEMBLY AND A BRAKE SHOE THEREOF FOR A BICYCLE."
+  },
+  {
+   "pn": "US20130035212A1",
+   "title": "Stationary exercise device"
+  },
+  {
+   "pn": "WO2014153367A1",
+   "title": "Bicycle brake device and assembly"
+  },
+  {
+   "pn": "US8973937B2",
+   "title": "Shock absorber with compliant members"
+  },
+  {
+   "pn": "US20170001680A1",
+   "title": "Bicycle brake"
+  }
+ ],
+ "events": [
+  {
+   "date": "1999-08-18",
+   "type": "filed",
+   "title": "Application filed by Brigham Young University"
+  },
+  {
+   "date": "1999-08-18",
+   "type": "priority",
+   "title": "Priority to US09/763,818"
+  },
+  {
+   "date": "2001-06-01",
+   "type": "reassignment",
+   "title": "Assigned to BRIGHAM YOUNG UNIVERSITY"
+  },
+  {
+   "date": "2002-09-24",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2002-09-24",
+   "type": "publication",
+   "title": "Publication of US6454055B1"
+  },
+  {
+   "date": "2009-07-31",
+   "type": "reassignment",
+   "title": "Assigned to NATIONAL SCIENCE FOUNDATION"
+  },
+  {
+   "date": "2019-08-18",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}

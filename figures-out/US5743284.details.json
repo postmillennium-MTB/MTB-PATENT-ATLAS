@@ -1,0 +1,296 @@
+{
+ "number": "US5743284",
+ "title": "Cantilever brake with pad attitude control",
+ "inventors": [
+  "Wayne R. Lumpkin"
+ ],
+ "assignee_original": [
+  "Avid Enterprises Inc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Bear Corporation",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Avid, L.L.C.",
+  "Avid, Llc",
+  "Sram Corporation",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Tektro Technology Corporation",
+  "Chamberlain Jason L",
+  "Montanari Sandro",
+  "Montanari Sandro",
+  "Giant Manufacturing Co., Ltd.",
+  "Ashima Ltd.",
+  "Jin Chen Chuang",
+  "周维毅",
+  "广州炫速贸易有限公司",
+  "Albert Legrand",
+  "William Henry Whitmill",
+  "Albert Daley Finlay",
+  "Rondier Georges",
+  "Look S.A.",
+  "Shimano Inc.",
+  "Albert Legrand",
+  "William Henry Whitmill",
+  "Albert Daley Finlay",
+  "Rondier Georges",
+  "Look S.A.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Bear Corporation",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Шимано Инк.",
+  "Sram Corporation",
+  "Avid, L.L.C.",
+  "Avid Llc",
+  "Avid, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Tektro Technology Corporation",
+  "Chamberlain Jason L",
+  "Specialized Bicycle Components, Inc.",
+  "Montanari Sandro",
+  "Montanari Sandro",
+  "Montanari Sandro",
+  "Giant Manufacturing Co., Ltd.",
+  "Ashima Ltd.",
+  "Ashima Ltd.",
+  "Wayne-Ian Moore",
+  "Ashima Ltd.",
+  "Jin Chen Chuang",
+  "周维毅",
+  "广州炫速贸易有限公司"
+ ],
+ "assignee_current": [
+  "SRAM LLC"
+ ],
+ "application": "US08/716,505",
+ "priority_date": "1996-09-18",
+ "filing_date": "1996-09-18",
+ "publication_date": "1998-04-28",
+ "grant_date": "1998-04-28",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2016-09-18",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A cycle has a frame with wheel supports extending on opposite sides of a wheel rim operatively associated with the cycle frame. The cycle frame includes a pair of brake attachment studs on each wheel support for mounting a brake in operative association with the wheel rim. The brake with pad attitude control consists of first and second brake arms, each having a proximal and a distal end. Each brake arm is pivotally mounted about its proximal end to one of the brake attachment studs of a pair of brake attachment studs. A cable extends between the distal ends of the first and second brake arms which, upon application of force to the cable, pivots the distal ends of the first and second brake arms toward one another. A brake pad mounting bracket is pivotally attached to each brake arm. The brake pad mounting bracket includes a structure for maintaining a brake pad with a brake pad assembly in a select position relative to the brake pad mounting bracket. First and second arch members each have a proximal and a distal end. The proximal end of each arch member is fixedly attached to one of the brake pad mounting brackets. The distal ends of the arch members are pivotally attached. The f",
+ "family": [
+  "US5743284A"
+ ],
+ "cites": [
+  {
+   "pn": "FR525705A",
+   "title": "Cycle brake"
+  },
+  {
+   "pn": "FR531805A",
+   "title": "Side-applied rim brake for cycles"
+  },
+  {
+   "pn": "GB412373A",
+   "title": "Clips or like fastening devices, for brake mechanism of cycles, motorcycles or the like"
+  },
+  {
+   "pn": "GB592000A",
+   "title": "Improved brake for cycles and motor cycles"
+  },
+  {
+   "pn": "CH255861A",
+   "title": "Rim brake for bicycle."
+  },
+  {
+   "pn": "FR60629E",
+   "title": "Rim brake for cycles or the like, of the so-called \"cleat\" type, with lateral control"
+  },
+  {
+   "pn": "EP0490196A1",
+   "title": "Actuating mechanism, in particular for brakes, especially bicycle brakes"
+  },
+  {
+   "pn": "US5293965A",
+   "title": "Bicycle brake"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US5894913A",
+   "title": "Bicycle brake assembly"
+  },
+  {
+   "pn": "US5924525A",
+   "title": "Bicycle brake assembly"
+  },
+  {
+   "pn": "US6079522A",
+   "title": "Bicycle brake adapter"
+  },
+  {
+   "pn": "USD427124S",
+   "title": "Bicycle brake unit"
+  },
+  {
+   "pn": "EP0891922A3",
+   "title": "Brake device"
+  },
+  {
+   "pn": "US6186529B1",
+   "title": "Bicycle brake mounting structure"
+  },
+  {
+   "pn": "US6230849B1",
+   "title": "Structure for adjustably attaching a disc brake caliper to a bicycle frame"
+  },
+  {
+   "pn": "US6244396B1",
+   "title": "Brake block for a bicycle having replaceable brake pad segments"
+  },
+  {
+   "pn": "US6264008B1",
+   "title": "Parallel-push brake mechanism for bicycles"
+  },
+  {
+   "pn": "EP0967145A3",
+   "title": "Bicycle brake with link-adjusted brake shoes"
+  },
+  {
+   "pn": "EP1134153A3",
+   "title": "Bicycle brake device"
+  },
+  {
+   "pn": "US6877588B1",
+   "title": "Bike cantilever brake arm"
+  },
+  {
+   "pn": "US20070001424A1",
+   "title": "Shock absorber mounting assembly for a bicycle"
+  },
+  {
+   "pn": "US20070137948A1",
+   "title": "Bicycle brake mechanism"
+  },
+  {
+   "pn": "US20070251768A1",
+   "title": "Hydraulic bicycle brake mechanism"
+  },
+  {
+   "pn": "US7419034B1",
+   "title": "V-type brake"
+  },
+  {
+   "pn": "US20110147137A1",
+   "title": "Hydraulic Brake Device"
+  },
+  {
+   "pn": "US20130035212A1",
+   "title": "Stationary exercise device"
+  },
+  {
+   "pn": "WO2017166570A1",
+   "title": "Brake clamp structure for vehicle"
+  },
+  {
+   "pn": "CN112141258A",
+   "title": "A multi-axle brake structure for bicycles"
+  }
+ ],
+ "events": [
+  {
+   "date": "1996-09-18",
+   "type": "priority",
+   "title": "Priority to US08/716,505"
+  },
+  {
+   "date": "1996-09-18",
+   "type": "filed",
+   "title": "Application filed by Avid Enterprises Inc"
+  },
+  {
+   "date": "1996-12-20",
+   "type": "reassignment",
+   "title": "Assigned to AVID ENTERPRISES, INC."
+  },
+  {
+   "date": "1998-04-28",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1998-04-28",
+   "type": "publication",
+   "title": "Publication of US5743284A"
+  },
+  {
+   "date": "1999-05-03",
+   "type": "reassignment",
+   "title": "Assigned to AVID LLC"
+  },
+  {
+   "date": "2004-04-05",
+   "type": "reassignment",
+   "title": "Assigned to SRAM CORPORATION"
+  },
+  {
+   "date": "2007-11-14",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK N.A., AS AGENT"
+  },
+  {
+   "date": "2008-10-01",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2008-10-01",
+   "type": "reassignment",
+   "title": "Assigned to SRAM CORPORATION"
+  },
+  {
+   "date": "2008-10-03",
+   "type": "reassignment",
+   "title": "Assigned to GENERAL ELECTRIC CAPITAL CORPORATION, AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2011-06-30",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2011-09-02",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A. AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2011-09-02",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A., AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2013-04-19",
+   "type": "reassignment",
+   "title": "Assigned to COMPOSITECH, INC., SRAM, LLC"
+  },
+  {
+   "date": "2016-09-18",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

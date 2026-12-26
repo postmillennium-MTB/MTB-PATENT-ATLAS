@@ -1,0 +1,206 @@
+{
+ "number": "US6264008",
+ "title": "Parallel-push brake mechanism for bicycles",
+ "inventors": [
+  "Brian T. Jordan",
+  "Michael P. Johnson",
+  "Ryan A. Calilung",
+  "John D. Cheever",
+  "Sanjeev K. Mankotia",
+  "Kevin F. Wesling"
+ ],
+ "assignee_original": [
+  "SRAM LLC",
+  "Avid Llc",
+  "S.C. Wheel, Llc",
+  "Bernardus Johannes Maria Olde Heuvel",
+  "Mcintyre John",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Avid Enterprises, Inc.",
+  "Banyas; Michael",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Kuo; Yung-Pin",
+  "Shimano Inc.",
+  "Yann-Haur Industry Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Avid Enterprises, Inc.",
+  "Shimano, Inc.",
+  "Banyas; Michael",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Yann-Haur Industry Co., Ltd.",
+  "Kuo; Yung-Pin",
+  "Bernardus Johannes Maria Olde Heuvel",
+  "Avid Llc",
+  "S.C. Wheel, Llc",
+  "Mcintyre John",
+  "Mcintyre John"
+ ],
+ "assignee_current": [
+  "SRAM LLC"
+ ],
+ "application": "US09/289,302",
+ "priority_date": "1999-04-09",
+ "filing_date": "1999-04-09",
+ "publication_date": "2001-07-24",
+ "grant_date": "2001-07-24",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2019-04-09",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A parallel-push brake assembly for bicycles that provides substantially translational motion of the brake pad using a mechanism that is relatively free of tolerance build-up or slop.",
+ "family": [
+  "US6264008B1"
+ ],
+ "cites": [
+  {
+   "pn": "US5501301A",
+   "title": "Bicycle brake arm having a brake shoe clearance adjusting mechanism"
+  },
+  {
+   "pn": "US5636716A",
+   "title": "Bicycle brake device"
+  },
+  {
+   "pn": "US5655630A",
+   "title": "Bicycle brake device"
+  },
+  {
+   "pn": "US5743284A",
+   "title": "Cantilever brake with pad attitude control"
+  },
+  {
+   "pn": "US5775466A",
+   "title": "Bicycle braking system"
+  },
+  {
+   "pn": "US5913388A",
+   "title": "Bicycle brake device"
+  },
+  {
+   "pn": "US5913387A",
+   "title": "Brake device"
+  },
+  {
+   "pn": "US5960913A",
+   "title": "Device for adjusting the brake pad relative to the wheel rim of a bicycle"
+  },
+  {
+   "pn": "US6089356A",
+   "title": "Bicycle brake device"
+  },
+  {
+   "pn": "US6109397A",
+   "title": "Structure of a brake arm assembly for caliper brakes"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6491137B2",
+   "title": "Caliper brake lever arm return spring force adjusting apparatus and method"
+  },
+  {
+   "pn": "US6575271B2",
+   "title": "Brake mechanism for resilient wheel"
+  },
+  {
+   "pn": "US6588550B1",
+   "title": "Self-centring brake device"
+  },
+  {
+   "pn": "US6899202B1",
+   "title": "Brake assembly for a bicycle"
+  }
+ ],
+ "events": [
+  {
+   "date": "1999-04-09",
+   "type": "priority",
+   "title": "Priority to US09/289,302"
+  },
+  {
+   "date": "1999-04-09",
+   "type": "filed",
+   "title": "Application filed by SRAM LLC"
+  },
+  {
+   "date": "1999-05-18",
+   "type": "reassignment",
+   "title": "Assigned to SRAM CORPORATION"
+  },
+  {
+   "date": "2001-07-24",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2001-07-24",
+   "type": "publication",
+   "title": "Publication of US6264008B1"
+  },
+  {
+   "date": "2007-11-13",
+   "type": "reassignment",
+   "title": "Assigned to SRAM CORPORATION"
+  },
+  {
+   "date": "2007-11-14",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK N.A., AS AGENT"
+  },
+  {
+   "date": "2008-10-01",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2008-10-01",
+   "type": "reassignment",
+   "title": "Assigned to SRAM CORPORATION"
+  },
+  {
+   "date": "2008-10-03",
+   "type": "reassignment",
+   "title": "Assigned to GENERAL ELECTRIC CAPITAL CORPORATION, AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2011-06-30",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2011-09-02",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A. AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2011-09-02",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A., AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2013-04-19",
+   "type": "reassignment",
+   "title": "Assigned to COMPOSITECH, INC., SRAM, LLC"
+  },
+  {
+   "date": "2019-04-09",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}
