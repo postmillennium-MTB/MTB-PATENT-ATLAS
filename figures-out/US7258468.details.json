@@ -1,0 +1,207 @@
+{
+ "number": "US7258468",
+ "title": "Assembling structure for replaceable assembling lamp to image output device",
+ "inventors": [
+  "Chih-Kang Peng",
+  "Wen-Chung Ho",
+  "Li-Kuan Wong",
+  "Chang-Chien Li"
+ ],
+ "assignee_original": [
+  "BenQ Corp",
+  "Matsushita Electric Industrial Co., Ltd.",
+  "Matsushita Electric Industrial Co., Ltd.",
+  "Seiko Epson Corporation",
+  "Seiko Epson Corporation",
+  "Martin Professional A/S",
+  "Dong Joong Kim",
+  "Sanyo Electric Co., Ltd.",
+  "Seiko Epson Corporation",
+  "Seiko Epson Corporation",
+  "Nec Display Solutions, Ltd.",
+  "Sanyo Electric Co., Ltd.",
+  "Sanyo Electric Co., Ltd.",
+  "Panasonic Corporation",
+  "Sagemcom Documents Sas",
+  "Sagemcom Documents Sas",
+  "Lg Electronics Inc.",
+  "Hewlett-Packard Development Company, L.P.",
+  "Randy Schmidt",
+  "中强光电股份有限公司",
+  "Bem Wireless Llc",
+  "京都電機器株式会社",
+  "Progressive Dynamics, Inc.",
+  "Nikon Corporation",
+  "In Focus Systems, Inc.",
+  "Infocus Corporation",
+  "Rollei-Werke Franke & Heidecke, 3300 Braunschweig",
+  "Ed. Liesegang",
+  "Progressive Dynamics, Inc.",
+  "Nikon Corporation",
+  "In Focus Systems, Inc.",
+  "Infocus Corporation",
+  "Matsushita Electric Industrial Co., Ltd.",
+  "Matsushita Electric Industrial Co., Ltd.",
+  "Dong Joong Kim",
+  "Lg Electronics Inc.",
+  "Martin Professional A/S",
+  "Seiko Epson Corporation",
+  "Seiko Epson Corporation",
+  "Sanyo Electric Co., Ltd.",
+  "Sanyo Electric Co., Ltd.",
+  "Sanyo Electric Co., Ltd.",
+  "Seiko Epson Corporation",
+  "Nec Display Solutions, Ltd.",
+  "Seiko Epson Corporation",
+  "Sanyo Electric Co., Ltd.",
+  "Panasonic Corporation",
+  "Panasonic Corporation",
+  "Sagemcom Documents Sas",
+  "Sagemcom Documents Sas",
+  "Lg Electronics Inc."
+ ],
+ "assignee_current": [
+  "BenQ Corp"
+ ],
+ "application": "US10/974,349",
+ "priority_date": "2002-02-08",
+ "filing_date": "2004-10-27",
+ "publication_date": "2007-08-21",
+ "grant_date": "2007-08-21",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2023-03-11",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "The present invention provides an assembling structure for replaceably assembling a lamp to an image output device. The image output device includes a housing and a lens. The housing includes a first surface having an opening. The lens is positioned on the first surface. The structure of the present invention includes a body being movably disposed within the housing via the opening and a cover corresponding to the opening. The cover is positioned at a first position for covering the opening, and, as the cover is moved to a second position, the opening is exposed allowing the body to move into or move out of the housing through the opening.",
+ "family": [
+  "TW500968B",
+  "US20030151922A1",
+  "US20050099816A1",
+  "US7258468B2"
+ ],
+ "cites": [
+  {
+   "pn": "US5243500A",
+   "title": "Fiber optic arc lamp system"
+  },
+  {
+   "pn": "US5829855A",
+   "title": "Projection-type display apparatus"
+  },
+  {
+   "pn": "US5855488A",
+   "title": "Protection lamp safety interconnect apparatus and method"
+  },
+  {
+   "pn": "US7152440B1",
+   "title": "Apparatus to secure an access door on a housing"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "USD565630S1",
+   "title": "LCD video projector"
+  },
+  {
+   "pn": "USD565629S1",
+   "title": "LCD video projector"
+  },
+  {
+   "pn": "USD588619S1",
+   "title": "Projector"
+  },
+  {
+   "pn": "USD588620S1",
+   "title": "Projector"
+  },
+  {
+   "pn": "USD590087S1",
+   "title": "Lighting fixture"
+  },
+  {
+   "pn": "US20110037908A1",
+   "title": "Thin type projector"
+  },
+  {
+   "pn": "US20110075117A1",
+   "title": "Projection display device"
+  },
+  {
+   "pn": "USD640303S1",
+   "title": "Projector"
+  },
+  {
+   "pn": "USD640302S1",
+   "title": "Projector"
+  },
+  {
+   "pn": "USD647555S1",
+   "title": "Projector"
+  },
+  {
+   "pn": "US20110261272A1",
+   "title": "Video projector"
+  },
+  {
+   "pn": "US20120099087A1",
+   "title": "Projection display device"
+  },
+  {
+   "pn": "US20130021807A1",
+   "title": "Lamp Unit"
+  },
+  {
+   "pn": "USD700645S1",
+   "title": "Projector"
+  },
+  {
+   "pn": "USD700925S1",
+   "title": "Projector"
+  },
+  {
+   "pn": "USD984515S1",
+   "title": "Beam projector"
+  }
+ ],
+ "events": [
+  {
+   "date": "2004-10-27",
+   "type": "filed",
+   "title": "Application filed by BenQ Corp"
+  },
+  {
+   "date": "2004-10-27",
+   "type": "priority",
+   "title": "Priority to US10/974,349"
+  },
+  {
+   "date": "2005-05-12",
+   "type": "publication",
+   "title": "Publication of US20050099816A1"
+  },
+  {
+   "date": "2007-08-21",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2007-08-21",
+   "type": "publication",
+   "title": "Publication of US7258468B2"
+  },
+  {
+   "date": "2023-03-11",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}

@@ -1,0 +1,287 @@
+{
+ "number": "US8584529",
+ "title": "Crank arm with strain amplifier",
+ "inventors": [
+  "Mark Fisher",
+  "Leslie James Wills"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Momes Gmbh",
+  "Bf1Systems Limited",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Wellgo Pedal's Corp.",
+  "Sram, Llc",
+  "Giant Manufacturing Co., Ltd.",
+  "Cheevc Ltd",
+  "Sram, Llc",
+  "Sram, Llc",
+  "TWDT Precision Co., Ltd.",
+  "Specialized Bicycle Components, Inc.",
+  "Tq-Systems Gmbh",
+  "Medica Medizintechnik Gmbh",
+  "Sram, Llc",
+  "Brian T Myers",
+  "Polar Electro Oy",
+  "Studio Aip S R L",
+  "Look Cycle Int",
+  "Breakaway Innovations Pty Ltd",
+  "Club Kong Co Ltd",
+  "Fitbit, Inc.",
+  "パイオニア株式会社",
+  "パイオニア株式会社",
+  "Foundation Fitness, LLC",
+  "Foundation Fitness, LLC",
+  "Michael J. Grassi",
+  "Vp Components Co., Ltd.",
+  "パイオニア株式会社",
+  "パイオニア株式会社",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Fitbit, Inc.",
+  "Foundation Fitness, LLC",
+  "International Business Machines Corporation",
+  "Bf1 Systems Ltd",
+  "Commissariat Energie Atomique",
+  "Breakaway Innovations Pty Ltd",
+  "Ge-Hitachi Nuclear Energy Americas Llc",
+  "Shimano Inc.",
+  "パイオニア株式会社",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Roberts-Baxter Gregory John",
+  "Shimano Inc.",
+  "Fitbit, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "パイオニア株式会社",
+  "株式会社シマノ",
+  "Commissariat A L'energie Atomique Et Aux Energies Alternatives",
+  "Sram, Llc",
+  "パイオニア株式会社",
+  "Fitbit, Inc.",
+  "Shimano Inc.",
+  "株式会社シマノ",
+  "Campagnolo S.R.L.",
+  "本田技研工业株式会社",
+  "本田技研工业株式会社",
+  "光旴科技股份有限公司",
+  "Mavic Sas",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Stoepler Speedworks B V",
+  "C3 Chaix Et Associes Consultants En Technologies",
+  "The Regents Of The University Of California",
+  "Witte Don C",
+  "Sang Yeon Jo",
+  "Gtm Gassmann Theiss Messtechnik Gmbh",
+  "Quarq Technology, Inc.",
+  "Keiper Trainingsysteme Gmbh & Co, 6760 Rockenhausen",
+  "Ulrich Schoberer",
+  "Dresser-Rand Company",
+  "Scientific Exercise Prescription, Inc.",
+  "Werner Wolfrum",
+  "Wolfgang Petzke",
+  "Petzke, Wolfgang, Dipl.-Ing., 80634 München",
+  "Cc Kinetics, Inc.",
+  "Wolfgang Petzke",
+  "Rainer Oberheim",
+  "Wolfgang Petzke",
+  "李书贤",
+  "George Costa",
+  "The Regents Of The University Of California",
+  "Witte Don C",
+  "Sang Yeon Jo",
+  "Gtm Gassmann Theiss Messtechnik Gmbh",
+  "Quarq Technology, Inc.",
+  "Sram, Llc",
+  "Momes Gmbh",
+  "Momes Gmbh",
+  "Bf1Systems Limited",
+  "Bf1Systems Limited",
+  "Shimano, Inc.",
+  "Toshio Tetsuka",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Cheevc Ltd",
+  "Cheevc Ltd",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Wellgo Pedal's Corp.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Giant Manufacturing Co., Ltd.",
+  "Giant Manufacturing Co., Ltd.",
+  "Specialized Bicycle Components, Inc.",
+  "TWDT Precision Co., Ltd.",
+  "Medica Medizintechnik Gmbh",
+  "Tq-Systems Gmbh",
+  "Sram, Llc"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US12/667,859",
+ "priority_date": "2007-07-06",
+ "filing_date": "2008-06-30",
+ "publication_date": "2013-11-19",
+ "grant_date": "2013-11-19",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2030-01-12",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A crank arm ( 200 ) includes a mechanical ring amplifier ( 232 ), having a cavity and a connecting bridge ( 140 ), to amplify the radial strain exerted on the crank arm by a rider. Strain sensors ( 234, 235 ) are positioned to detect the amplified radial strain. The crank arm ( 200 ) may include further strain sensors ( 228, 229 ) adapted to detect tangential strain on the crank arm, allowing both the tangential and radial forces exerted by a bicycle rider to be measured. The crank arm ( 200 ) may also comprise means for adjusting the position of a pedal axle relative to the crank arm, via the loosening, rotation and retightening of a carrier disc held by the crank arm, where the carrier disc has an eccentrically mounted aperture for holding the pedal axle.",
+ "family": [
+  "AU2008274881A1",
+  "AU2008274881B2",
+  "EP2165171A1",
+  "EP2165171A4",
+  "US20100263468A1",
+  "US8584529B2",
+  "WO2009006673A1"
+ ],
+ "cites": [
+  {
+   "pn": "US4463433A",
+   "title": "Pedalling efficiency indicator"
+  },
+  {
+   "pn": "US5027303A",
+   "title": "Measuring apparatus for pedal-crank assembly"
+  },
+  {
+   "pn": "WO1997002174A1",
+   "title": "Crank-rods of a bicycle"
+  },
+  {
+   "pn": "EP1362552A1",
+   "title": "Method and device for evaluating the forces on a bicycle crank"
+  },
+  {
+   "pn": "WO2008058164A2",
+   "title": "Crankset based bicycle power measurement"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20120166105A1",
+   "title": "Apparatus For Measuring And Determining The Force, The Torque And The Power On A Crank, In Particular The Pedal Crank Of A Bicycle"
+  },
+  {
+   "pn": "US20130104650A1",
+   "title": "Cycle cranks, cycles, methods of measuring a cycle crank angular position"
+  },
+  {
+   "pn": "US20130233091A1",
+   "title": "Bicycle input force processing apparatus"
+  },
+  {
+   "pn": "US20160052584A1",
+   "title": "Bicycle pedal"
+  },
+  {
+   "pn": "US9322725B2",
+   "title": "Pedaling force measurement device"
+  },
+  {
+   "pn": "US9593993B1",
+   "title": "Vehicle-mounted detecting device for a bicycle"
+  },
+  {
+   "pn": "US9784628B1",
+   "title": "Bicycle power meter"
+  },
+  {
+   "pn": "US20170296896A1",
+   "title": "Measuring device and measuring method for pedal plane angle of bicycle"
+  },
+  {
+   "pn": "US20190017889A1",
+   "title": "Power vector sensor device and bicycle having the same"
+  },
+  {
+   "pn": "US10184849B2",
+   "title": "Bicycle power meter"
+  },
+  {
+   "pn": "US10279864B2",
+   "title": "Bicycle power meter"
+  },
+  {
+   "pn": "US10286978B1",
+   "title": "Bicycle crank arm with strain gauge"
+  },
+  {
+   "pn": "US10675913B2",
+   "title": "Bicycle wheel hub with power meter"
+  },
+  {
+   "pn": "US20240175768A1",
+   "title": "External force measurement system, measurement method and electrically assisted bicycle"
+  },
+  {
+   "pn": "US12161909B2",
+   "title": "Exercising apparatus with a limb support, and method for determining the force acting on a limb support of an exercising apparatus"
+  },
+  {
+   "pn": "US12496504B2",
+   "title": "Bicycle trainer torque measurement device"
+  }
+ ],
+ "events": [
+  {
+   "date": "2007-07-06",
+   "type": "external-priority",
+   "title": "Priority claimed from AU2007903670A"
+  },
+  {
+   "date": "2008-06-30",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2010-05-12",
+   "type": "reassignment",
+   "title": "Assigned to FISHER, MARK"
+  },
+  {
+   "date": "2010-10-21",
+   "type": "publication",
+   "title": "Publication of US20100263468A1"
+  },
+  {
+   "date": "2013-11-19",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2013-11-19",
+   "type": "publication",
+   "title": "Publication of US8584529B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  },
+  {
+   "date": "2030-01-12",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

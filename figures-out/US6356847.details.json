@@ -1,0 +1,197 @@
+{
+ "number": "US6356847",
+ "title": "Method and device for determining the torque exerted on a rotating body which can be rotationally driven around a rotational axis",
+ "inventors": [
+  "Siegfried Gerlitzki"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Schlumberger Technology Corporation",
+  "Franco Cimatti",
+  "Grassi Michael J",
+  "ティアックス エルエルシーＴｉａｘ Ｌｌｃ",
+  "Tau Orthopedics, Llc",
+  "Tau Orthopedics, Llc",
+  "Tau Orthopedics, Llc",
+  "Nautilus, Inc.",
+  "Neura Robotics GmbH",
+  "Sram, Llc",
+  "Schaeffler Kg",
+  "Schaeffler Technologies Gmbh & Co. Kg",
+  "Momes Llp",
+  "Schaeffler Technologies Gmbh & Co. Kg",
+  "Schaeffler Technologies Gmbh & Co. Kg",
+  "Optical Torque Systems Gmbh",
+  "Schaeffler Technologies AG & Co. KG",
+  "Schaeffler Technologies AG & Co. KG",
+  "Continental Teves Ag & Co. Ohg",
+  "S M E S P A",
+  "Massachusetts Inst Technology",
+  "Torquemeters Limited",
+  "Nippon Soken, Inc.",
+  "Nippon Soken, Inc.",
+  "Eaton Corporation",
+  "Bosch Gmbh Robert",
+  "Kutzke Harald",
+  "Massachusetts Inst Technology",
+  "Torquemeters Limited",
+  "Nippon Soken, Inc.",
+  "Nippon Soken, Inc.",
+  "Eaton Corporation",
+  "Bosch Gmbh Robert",
+  "Kutzke Harald",
+  "Schlumberger Technology Corporation",
+  "Schlumberger Technology Corporation",
+  "Franco Cimatti",
+  "Grassi Michael J",
+  "Michael J. Grassi",
+  "Michael J. Grassi",
+  "ティアックス エルエルシーＴｉａｘ Ｌｌｃ",
+  "Tau Orthopedics, Llc",
+  "Tau Orthopedics, Llc",
+  "Nautilus, Inc.",
+  "Nautilus, Inc.",
+  "Tau Orthopedics, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Neura Robotics GmbH",
+  "纽拉机器人有限责任公司",
+  "纽拉机器人有限责任公司",
+  "Neura Robotics GmbH"
+ ],
+ "assignee_current": [
+  "Optical Torque Systems GmbH"
+ ],
+ "application": "US09/355,251",
+ "priority_date": "1997-11-27",
+ "filing_date": "1998-11-26",
+ "publication_date": "2002-03-12",
+ "grant_date": "2002-03-12",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2018-11-26",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "The invention relates to a method and a device for determining the torque exerted on a body of revolution 2 capable of being driven rotatably about an axis of rotation 1. The device possesses a first and a second measurement generator 3 and 4 which are arranged on the body of revolution 2 at an axial distance from one another and which consist of rings 7 and 8 radially surrounding the body of revolution 2 and composed of fields having an alternately different signal behavior. At the same time, the number of fields of the two rings 7 and 8 is identical. The first measurement generator 3 is assigned a first measurement transducer 9 and the second measurement generator 4 is assigned a second measurement transducer 10, the measurement transducers both supplying output signals, from which first and second square-wave signals 11 and 12 are formed, the torque being determined from the distances between edges of the first and second square-wave signals over one complete revolution of the body of revolution 2.",
+ "family": [
+  "ATE219241T1",
+  "DE59804413D1",
+  "EP0954746A1",
+  "EP0954746B1",
+  "ES2177121T3",
+  "US6356847B1",
+  "WO1999028717A1"
+ ],
+ "cites": [
+  {
+   "pn": "US3871215A",
+   "title": "Opto-electronic apparatus to generate a pulse-modulated signal indicative of the mechanical state of a system"
+  },
+  {
+   "pn": "US4020685A",
+   "title": "Phasemeters"
+  },
+  {
+   "pn": "US4513628A",
+   "title": "Torque detector"
+  },
+  {
+   "pn": "US4517648A",
+   "title": "Torque variation detecting method and apparatus for internal combustion engine"
+  },
+  {
+   "pn": "US4532599A",
+   "title": "Quality control method"
+  },
+  {
+   "pn": "DE4038413A1",
+   "title": "Arrangement for measuring torque exerted on shaft by motor - using transducer wheels on actual shaft requiring no additional shaft"
+  },
+  {
+   "pn": "DE19614744A1",
+   "title": "Opto-electronic measurement process for muscle power supply to bicycles"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20080083564A1",
+   "title": "Apparatus and method to control the rotation of a downhole drill bit"
+  },
+  {
+   "pn": "ITBO20100521A1",
+   "title": "TORQUE SENSOR AND MEASUREMENT METHOD FOR MEASURING THE DRIVE TORQUE IN A TRANSMISSION OF A VEHICLE WITH AT LEAST PARTIALLY HUMAN PROPULSION"
+  },
+  {
+   "pn": "WO2013012870A1",
+   "title": "Torque sensor"
+  },
+  {
+   "pn": "JP2016512333A",
+   "title": "Torque sensor"
+  },
+  {
+   "pn": "WO2016154287A1",
+   "title": "Toning garment with modular resistance unit docking platforms"
+  },
+  {
+   "pn": "US10124205B2",
+   "title": "Toning garment with modular resistance unit docking platforms"
+  },
+  {
+   "pn": "WO2018209144A1",
+   "title": "Wearable resistance device with power monitoring"
+  },
+  {
+   "pn": "US10226657B2",
+   "title": "Stationary exercise machine with a power measurement apparatus"
+  },
+  {
+   "pn": "WO2021115805A1",
+   "title": "Device for determining the torque and/or rotational angle between a first shaft and a second shaft"
+  },
+  {
+   "pn": "US11511826B2",
+   "title": "Bicycle axle assembly including a power meter"
+  }
+ ],
+ "events": [
+  {
+   "date": "1998-11-26",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2002-03-12",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2002-03-12",
+   "type": "publication",
+   "title": "Publication of US6356847B1"
+  },
+  {
+   "date": "2010-10-19",
+   "type": "reassignment",
+   "title": "Assigned to BARIGO BAROMETERFABRIK GMBH"
+  },
+  {
+   "date": "2016-12-06",
+   "type": "reassignment",
+   "title": "Assigned to OPTICAL TORQUE SYSTEMS GMBH"
+  },
+  {
+   "date": "2018-11-26",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

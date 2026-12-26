@@ -1,0 +1,133 @@
+patent: US6356847
+source: https://patentimages.storage.googleapis.com/80/71/9f/24ee5caff0ea16/US6356847.pdf
+pages: 11
+per-page extracted text length: {1: 2752, 2: 210, 3: 57, 4: 101, 5: 455, 6: 408, 7: 458, 8: 6314, 9: 6800, 10: 6591, 11: 6398}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+USOO6356847B1
+
+(12) United States Patent
+
+(10) Patent No.:
+US 6,356,847 B1
+(45) Date of Patent:
+Mar. 12, 2002
+
+Gerlitzki
+
+4,020,685 A * 5/1977 Van Millingen et al. .. 73/136 A
+
+(54) METHOD AND DEVICE FOR
+
+DETERMINING THE TOROUE EXERTED
+
+ON A ROTATING BODY WHICH CAN BE
+ROTATIONALLY DRIVEN AROUND A
+ROTATIONALAXIS
+
+4.513,628 A
+
+4/1985 Kohama et al. ....... 73/862.328
+
+4,517,648 A
+4,532,599 A
+
+5/1985 Ina et al. ............... 364/431.01
+7/1985 Smith ......................... 364/552
+
+FOREIGN PATENT DOCUMENTS
+
+(76) Inventor: Siegfried Gerlitzki, Neue
+
+Schmiedgasse 24, Nierstein, D-55283
+
+(DE)
+Subject to any disclaimer, the term of this
+
+(*) Notice:
+
+patent is extended or adjusted under 35
+
+U.S.C. 154(b) by 0 days.
+(21) Appl. No.:
+09/355,251
+(22) PCT Filed:
+Nov. 26, 1998
+(86) PCT No.:
+PCT/EP98/07620
+S371 Date:
+
+Jul. 23, 1999
+
+S 102(e) Date: Jul. 23, 1999
+(87) PCT Pub. No.: WO99/28717
+PCT Pub. Date:Jun. 10, 1999
+(30)
+Foreign Application Priority Data
+Nov. 27, 1997
+Nov. 25, 1998
+
+(DE) ......................................... 19752 SOO
+(DE) ......................................... 19854 268
+
+(51) Int. Cl................................................... G01L1100
+(52) U.S. Cl. ................. 702/41; 73/862.28; 73/862.321;
+73/862.326; 73/862.195; 324/76.82; 702/33
+
+(58) Field of Search .................. 702/33, 41; 73/862.28,
+73/862.321, 862.326, 862.195; 324/76.82
+(56)
+
+References Cited
+U.S. PATENT DOCUMENTS
+
+3,871,215 A
+
+3/1975 Pratt, Jr. et al. ......... 73/862.28
+
+DE
+DE
+
+4.038413
+1961.4744
+
+6/1992
+10/1997
+
+* cited by examiner
+Primary Examiner Arthur T. Grimley
+ASSistant Examiner John Le
+
+(74) Attorney, Agent, or Firm Martin A. Farber
+(57)
+
+ABSTRACT
+
+The invention relates to a method and a device for deter
+
+mining the torque exerted on a body of revolution 2 capable
+of being driven rotatably about an axis of rotation 1. The
+device possesses a first and a Second measurement generator
+3 and 4 which are arranged on the body of revolution 2 at an
+axial distance from one another and which consist of rings
+7 and 8 radially surrounding the body of revolution 2 and
+composed of fields having an alternately different Signal
+behavior. At the same time, the number of fields of the two
+
+rings 7 and 8 is identical. The first measurement generator 3
+is assigned a first measurement transducer 9 and the second
+measurement generator 4 is assigned a Second measurement
+transducer 10, the measurement transducers both Supplying
+output Signals, from which first and Second Square-wave
+Signals 11 and 12 are formed, the torque being determined
+from the distances between edges of the first and Second
+Square-wave signals over one complete revolution of the
+body of revolution 2.
+16 Claims, 6 Drawing Sheets
+
+MCRO
+CONTROLLER
+
+NDCATOR
+
+

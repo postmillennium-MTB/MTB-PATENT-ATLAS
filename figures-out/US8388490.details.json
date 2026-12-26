@@ -1,0 +1,136 @@
+{
+ "number": "US8388490",
+ "title": "Fixed gear internal gear hub",
+ "inventors": [
+  "Hsin Yang Su",
+  "Hung Chia Chen"
+ ],
+ "assignee_original": [
+  "SunRace Sturmey Archer Inc",
+  "Min Soo HA",
+  "Gearwheel Ab",
+  "Ca Tech Systems As",
+  "Sun Race Sturmey Archer Inc",
+  "The Board Of Trustees Of The University Of Illinois",
+  "國立雲林科技大學",
+  "广东洛梵狄智能科技有限公司",
+  "日馳企業股份有限公司",
+  "青岛海尔洗衣机有限公司",
+  "傳誠技研有限公司",
+  "Raleigh Cycle Company Ltd",
+  "Sturmey-Archer Limited",
+  "Fichtel & Sachs Ag",
+  "Sturmey-Archer Limited",
+  "Sram De Gmbh",
+  "Shimano Inc.",
+  "Raleigh Cycle Company Ltd",
+  "Fichtel & Sachs Ag",
+  "Sturmey-Archer Limited",
+  "Sturmey-Archer Limited",
+  "Sturmey-Archer Limited",
+  "Sram De Gmbh",
+  "Shimano Inc.",
+  "Gearwheel Ab",
+  "Min Soo HA",
+  "Tae Hong Ha"
+ ],
+ "assignee_current": [
+  "SunRace Sturmey Archer Inc"
+ ],
+ "application": "US12/647,005",
+ "priority_date": "2008-12-24",
+ "filing_date": "2009-12-24",
+ "publication_date": "2013-03-05",
+ "grant_date": "2013-03-05",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2031-05-25",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A fixed internal gear hub comprising a fixed axle, an input member and an output member each rotatably mounted about the axle, an epicyclic gear system comprising at least one sun gear, rotatably mounted about the axle, planet pinions disposed in a planet cage and a gear ring. The gear ring is connected non-rotatably to the input member. The planet cage is connected non-rotatably to the output member. A clutch enables the input member to be selectively non-rotatably connected to the planet cage and a selector key enables the sun gear to be selectively locked rotationally to the axle. The hub provides two fixed gear ratios and further fixed gear ratios may be provided by adding an additional sun gear or gears.",
+ "family": [
+  "GB0922538D0",
+  "GB2466574A",
+  "GB2466574B",
+  "TW201024577A",
+  "TWI359917B",
+  "US20100160109A1",
+  "US8388490B2"
+ ],
+ "cites": [
+  {
+   "pn": "GB417272A",
+   "title": "Improvements relating to variable speed hubs for cycle wheels"
+  },
+  {
+   "pn": "WO1994020358A2",
+   "title": "Epicyclic change speed gear hubs"
+  },
+  {
+   "pn": "US5399128A",
+   "title": "Multi-speed drive hub with a separate mounting ring for the planetary gearset for bicycles"
+  },
+  {
+   "pn": "US5769750A",
+   "title": "Epicyclic change gear system"
+  },
+  {
+   "pn": "DE19927700A1",
+   "title": "Multispeed gear hub for bicycles has transmssion with several sun wheels each with a key actuated by switch rod movement, to lock sun wheel"
+  },
+  {
+   "pn": "US7967718B2",
+   "title": "Bicycle hub transmission"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20180297666A1",
+   "title": "Bicycle with automatic transmission"
+  },
+  {
+   "pn": "US10179076B2",
+   "title": "Gear-shift arrangement for a wheelchair wheel"
+  }
+ ],
+ "events": [
+  {
+   "date": "2009-12-24",
+   "type": "filed",
+   "title": "Application filed by SunRace Sturmey Archer Inc"
+  },
+  {
+   "date": "2010-03-12",
+   "type": "reassignment",
+   "title": "Assigned to SUN RACE STURMEY ARCHER, INC."
+  },
+  {
+   "date": "2010-06-24",
+   "type": "publication",
+   "title": "Publication of US20100160109A1"
+  },
+  {
+   "date": "2013-03-05",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2013-03-05",
+   "type": "publication",
+   "title": "Publication of US8388490B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  },
+  {
+   "date": "2031-05-25",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

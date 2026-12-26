@@ -1,0 +1,142 @@
+patent: US8584529
+source: https://patentimages.storage.googleapis.com/31/a4/29/c2a02f036e0302/US8584529.pdf
+pages: 17
+per-page extracted text length: {1: 2691, 2: 67, 3: 31, 4: 57, 5: 28, 6: 57, 7: 61, 8: 68, 9: 70, 10: 65, 11: 6965, 12: 7166, 13: 7708, 14: 7868, 15: 7688, 16: 6834, 17: 3010}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+US008584529B2
+
+(12) United States Patent
+Fisher et al.
+(54) CRANKARM WITH STRAIN AMPLIFIER
+
+(10) Patent No.:
+(45) Date of Patent:
+(56)
+
+(21) Appl. No.:
+
+12/667,859
+
+(22) PCT Filed:
+
+Jun. 30, 2008
+
+(86). PCT No.:
+
+PCT/AU2008/OOO957
+
+S371 (c)(1),
+(2), (4) Date:
+
+May 12, 2010
+
+PCT Pub. Date: Jan. 15, 2009
+Prior Publication Data
+US 2010/0263468 A1
+Oct. 21, 2010
+
+(30)
+
+Foreign Application Priority Data
+Jul. 6, 2007
+
+(AU) ................................ 2007903670
+
+(51) Int. Cl.
+G0IB 7/16
+GOIL I/00
+
+7/1984 Hull et al. ....................... TO2/41
+6/1991 Witte .............................. TO2/44
+
+8,065.926 B2 * 1 1/2011 Meyer ...................... T3,862.338
+FOREIGN PATENT DOCUMENTS
+EP
+EP
+WO
+WO
+WO
+
+1362.552 A1
+1362552 A1
+WO97/02174
+WO97/02174 A1
+WO 2008/058164 A2
+
+11, 2003
+11, 2003
+1, 1997
+1, 1997
+5, 2008
+
+OTHER PUBLICATIONS
+
+(87) PCT Pub. No.: WO2009/006673
+(65)
+
+References Cited
+
+4,463,433 A *
+5,027.303 A *
+
+(73) Assignee: Mark Fisher, New South Wales (AU)
+Subject to any disclaimer, the term of this
+patent is extended or adjusted under 35
+U.S.C. 154(b) by 561 days.
+
+Nov. 19, 2013
+
+U.S. PATENT DOCUMENTS
+
+(75) Inventors: Mark Fisher, Lismore (AU); Leslie
+James Wills, Londonderry (AU)
+
+(*) Notice:
+
+US 8,584,529 B2
+
+(2006.01)
+(2006.01)
+
+(52) U.S. Cl.
+USPC .................................. 73/782; 73/760, 73/781
+
+(58) Field of Classification Search
+USPC ........... 73/379,760, 763, 769, 773,781, 782;
+
+702/41, 42, 43
+
+See application file for complete search history.
+
+Authors: Kevin M. Lynch and Michael A. Peshkin, Title: “Linear and
+Rotational Sensors'. Date on Web: May 28, 2005, URL: http://lims.
+mech.northwestern.edu/~lynch/papers/mechatronicsHB/
+mechatronicsHB.pdf, Publisher: Northwest University, pp. 1-15.*
+
+* cited by examiner
+Primary Examiner — Lisa Caputo
+Assistant Examiner — Roger Hernandez-Prewitt
+(74) Attorney, Agent, or Firm — Christie, Parker & Hale,
+LLP
+
+(57)
+
+ABSTRACT
+
+A crankarm (200) includes a mechanical ring amplifier (232),
+having a cavity and a connecting bridge (140), to amplify the
+radial strain exerted on the crank armby a rider. Strain sensors
+(234,235) are positioned to detect the amplified radial strain.
+The crank arm (200) may include further strain sensors (228,
+229) adapted to detect tangential strain on the crank arm,
+allowing both the tangential and radial forces exerted by a
+bicycle rider to be measured. The crank arm (200) may also
+comprise means for adjusting the position of a pedal axle
+relative to the crank arm, via the loosening, rotation and
+retightening of a carrier disc held by the crank arm, where the
+carrier disc has an eccentrically mounted aperture for holding
+the pedal axle.
+31 Claims, 9 Drawing Sheets
+
+

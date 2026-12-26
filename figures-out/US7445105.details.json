@@ -1,0 +1,204 @@
+{
+ "number": "US7445105",
+ "title": "Free coaster bicycle hub",
+ "inventors": [
+  "George French"
+ ],
+ "assignee_original": [
+  "Bear Corp",
+  "Bear Corporation",
+  "Bear Corporation",
+  "William Shook",
+  "George French",
+  "Stanley Ackerman",
+  "최인섭",
+  "Aleksandr Sherman",
+  "Joy Industrial Co., Ltd.",
+  "祁成",
+  "昆山亨利金属科技有限公司",
+  "德安百世实业股份有限公司",
+  "Christopher Oscroft",
+  "R M Keating Motor Company",
+  "Gardner Tool And Stamping Comp",
+  "Little Inc A",
+  "Stratienko Andrew",
+  "B. D. Yim",
+  "Michael John Jory",
+  "Borgwarner, Inc.",
+  "Bear Corporation",
+  "Bear Corporation",
+  "R M Keating Motor Company",
+  "Gardner Tool And Stamping Comp",
+  "Little Inc A",
+  "Stratienko Andrew",
+  "B. D. Yim",
+  "Michael John Jory",
+  "Borgwarner, Inc.",
+  "Bear Corporation",
+  "Bear Corporation",
+  "Bear Corporation",
+  "Bear Corporation",
+  "Bear Corporation",
+  "Bear Corporation",
+  "Bear Corporation",
+  "Stanley Ackerman",
+  "Stanley Ackerman",
+  "William Shook",
+  "William Shook",
+  "William Shook",
+  "George French"
+ ],
+ "assignee_current": [
+  "Bear Corp"
+ ],
+ "application": "US11/337,019",
+ "priority_date": "2006-01-20",
+ "filing_date": "2006-01-20",
+ "publication_date": "2008-11-04",
+ "grant_date": "2008-11-04",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2026-12-11",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A free coaster bicycle wheel driving apparatus having a clutch that employs radially acting components. A drive sleeve has an inner cylindrical wall surface mounted coaxially about a wheel mounting shaft and an outer cylindrical wall surface that is eccentric relative to the drive sleeve inner wall surface. The outer surface of the drive sleeve cooperates with a power transmission sleeve that has an inner cylindrical wall surface that is eccentric relative to its cylindrical outer wall surface. The power transmission sleeve is interposed between the drive sleeve and a wheel hub. When the eccentric lobe on the drive sleeve is in opposition to the eccentric lobe on the surrounding power transmission sleeve, the sprocket is disengaged from the wheel hub. Forward rotation of the sprocket jams the lobe of the drive sleeve against the power transmission sleeve, forcing its cam lobe outwardly into frictional engagement with the wheel hub.",
+ "family": [
+  "US20070170033A1",
+  "US20080264752A1",
+  "US7445105B2",
+  "US7559416B2"
+ ],
+ "cites": [
+  {
+   "pn": "US524652A",
+   "title": "Bicycle"
+  },
+  {
+   "pn": "US619721A",
+   "title": "La fayette conwell"
+  },
+  {
+   "pn": "US691147A",
+   "title": "Back-pedaling brake."
+  },
+  {
+   "pn": "US1551423A",
+   "title": "Clutch"
+  },
+  {
+   "pn": "US2125763A",
+   "title": "Coasting and driving hub"
+  },
+  {
+   "pn": "US3107764A",
+   "title": "One-way clutch"
+  },
+  {
+   "pn": "US3368834A",
+   "title": "Mechanical rotary self-interlocking device"
+  },
+  {
+   "pn": "US4574649A",
+   "title": "Propulsion and speed change mechanism for lever propelled bicycles"
+  },
+  {
+   "pn": "GB2372545A",
+   "title": "Bicycle freecoaster hub"
+  },
+  {
+   "pn": "US6588559B2",
+   "title": "Two-way clutch biasing assembly"
+  },
+  {
+   "pn": "US20070240960A1",
+   "title": "Free coaster bicycle hub"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20070240960A1",
+   "title": "Free coaster bicycle hub"
+  },
+  {
+   "pn": "US20080264752A1",
+   "title": "Free coaster bicycle hub"
+  },
+  {
+   "pn": "US20100224458A1",
+   "title": "Bicycle coasting mechanism"
+  },
+  {
+   "pn": "US20100252389A1",
+   "title": "High Efficiency Bicycle Hub"
+  },
+  {
+   "pn": "US20120048046A1",
+   "title": "Self-locking gear"
+  }
+ ],
+ "events": [
+  {
+   "date": "2006-01-20",
+   "type": "filed",
+   "title": "Application filed by Bear Corp"
+  },
+  {
+   "date": "2006-01-20",
+   "type": "priority",
+   "title": "Priority to US11/337,019"
+  },
+  {
+   "date": "2006-01-20",
+   "type": "reassignment",
+   "title": "Assigned to BEAR CORPORATION"
+  },
+  {
+   "date": "2006-01-20",
+   "type": "reassignment",
+   "title": "Assigned to BEAR CORPORATION"
+  },
+  {
+   "date": "2007-06-18",
+   "type": "priority",
+   "title": "Priority to US11/820,452"
+  },
+  {
+   "date": "2007-07-26",
+   "type": "publication",
+   "title": "Publication of US20070170033A1"
+  },
+  {
+   "date": "2008-06-30",
+   "type": "priority",
+   "title": "Priority to US12/215,878"
+  },
+  {
+   "date": "2008-11-04",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2008-11-04",
+   "type": "publication",
+   "title": "Publication of US7445105B2"
+  },
+  {
+   "date": "2012-09-10",
+   "type": "reassignment",
+   "title": "Assigned to BEAR CORPORATION"
+  },
+  {
+   "date": "2026-12-11",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}
