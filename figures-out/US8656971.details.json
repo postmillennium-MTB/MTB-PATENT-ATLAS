@@ -1,0 +1,734 @@
+{
+ "number": "US8656971",
+ "title": "Wheel and multi chamber tire assembly",
+ "inventors": [
+  "Eladio A. Vargas"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Lindsay Corporation",
+  "成都优阳机电产品设计有限公司",
+  "Kimel Webber",
+  "Charles Miller",
+  "Thomas J Cooper",
+  "Carl W Maxon",
+  "Charles Miller",
+  "Harry C Fairchild",
+  "Charles L Rempes",
+  "Harry Raflovich",
+  "Jak Tire Corp",
+  "Peter T Lehr",
+  "Cornelius L Vanderley",
+  "Marshall Charles Lancaster",
+  "J A Bocinny",
+  "Leupold Mathias",
+  "Dunlop Rubber Co",
+  "Stillson F Lawrence",
+  "Donald W Mason",
+  "Michelin & Cie",
+  "Knapp David Harold",
+  "Lawrence C Mills",
+  "Herbert R Simonds",
+  "Arthur E Perkins",
+  "Edward F Mayne",
+  "Rinhghoffer Tatra S A Ets",
+  "Joseph J Hruska",
+  "Pirelli",
+  "Firestone Tire & Rubber Co",
+  "William H Degnen",
+  "Charles C Creamer",
+  "Howard Benson B",
+  "Edward E Wallace",
+  "Khalil Seyed",
+  "Khalil Seyed",
+  "Andrew Van Hulzen",
+  "Rosiers John B Des",
+  "Rosiers John B Des",
+  "Firestone Tire & Rubber Co",
+  "Khalil Seyed",
+  "Firestone Tire & Rubber Co",
+  "Firestone Tire & Rubber Co",
+  "Firestone Tire & Rubber Co",
+  "Cuesta Francisco Gonzalez",
+  "Goodyear Tire & Rubber",
+  "Goodrich Co B F",
+  "Frank A Howard",
+  "Tubbs Irl",
+  "Frank A Howard",
+  "Goodyear Tire & Rubber",
+  "Joseph L Riley",
+  "Firestone Tire & Rubber Co",
+  "Goodyear Tire & Rubber",
+  "Robert R Rasmussen",
+  "Firestone Tire & Rubber Co",
+  "Goodyear Tire & Rubber",
+  "Morris M Danhi",
+  "Michelin & Cie",
+  "Mcards Manufacturers Agencies",
+  "Howard Irma Amelia",
+  "Goodyear Tire & Rubber",
+  "Johnson Tilden William",
+  "Firestone Tire & Rubber Co",
+  "Goodyear Tire & Rubber",
+  "Goodyear Tire & Rubber",
+  "Goodyear Tire & Rubber",
+  "Gen Etablissements Michelin Ra",
+  "Goodrich Co B F",
+  "Goodrich Co B F",
+  "Goodrich Co B F",
+  "Donald R Bartley",
+  "Johnny E Blair",
+  "Elie P Aghnides",
+  "Goodyear Tire & Rubber",
+  "Howell K Brewer",
+  "Kronberg, Hans Joachim, 3452 Boden werder",
+  "Exxon Research Engineering Co",
+  "M Calullerovich",
+  "Firestone Tire & Rubber Co",
+  "V Betancourt",
+  "Kenrick & Sons Ltd",
+  "Bridgestone Tire Co Ltd",
+  "Gen Tire & Rubber Co",
+  "Goodyear Tire & Rubber",
+  "Bridgestone Tire Company, Ltd.",
+  "Continental Gummi-Werke Aktiengesellschaft",
+  "Dow Corning Corporation",
+  "Klaus Englert",
+  "Wolfgang E Geyer",
+  "The Goodyear Tire & Rubber Company",
+  "Compagnie Generale Des Etablissements Michelin, Raison Sociale Michelin & Cie",
+  "The General Tire & Rubber Company",
+  "Uniroyal, Inc.",
+  "Uniroyal Inc",
+  "General Motors Corporation",
+  "Lambe Donald M",
+  "Vorwerk & Sohn Gmbh & Co. Kg.",
+  "Uniroyal, Inc.",
+  "The Goodyear Tire & Rubber Company",
+  "The Goodyear Tire & Rubber Company",
+  "The Goodyear Tire & Rubber Company",
+  "Lambe Donald M",
+  "Holroyd Associates Ltd",
+  "The Goodyear Tire & Rubber Company",
+  "Francesco Monteleone",
+  "Blair Johnny E",
+  "Blair; Johnny E.",
+  "Polsinelli; Vincenzo V.",
+  "Eng K. Kenneth",
+  "Bridgestone Corp",
+  "Eldad Rubin",
+  "Charles Miller",
+  "Thomas J Cooper",
+  "Charles Miller",
+  "Carl W Maxon",
+  "Harry C Fairchild",
+  "Charles L Rempes",
+  "Harry Raflovich",
+  "Jak Tire Corp",
+  "Cornelius L Vanderley",
+  "Marshall Charles Lancaster",
+  "Peter T Lehr",
+  "J A Bocinny",
+  "Leupold Mathias",
+  "Dunlop Rubber Co",
+  "Lawrence C Mills",
+  "Stillson F Lawrence",
+  "Michelin & Cie",
+  "Pirelli",
+  "Donald W Mason",
+  "Edward F Mayne",
+  "Knapp David Harold",
+  "Joseph J Hruska",
+  "Arthur E Perkins",
+  "Rinhghoffer Tatra S A Ets",
+  "Herbert R Simonds",
+  "Firestone Tire & Rubber Co",
+  "William H Degnen",
+  "Charles C Creamer",
+  "Howard Benson B",
+  "Edward E Wallace",
+  "Andrew Van Hulzen",
+  "Khalil Seyed",
+  "Khalil Seyed",
+  "Rosiers John B Des",
+  "Rosiers John B Des",
+  "Firestone Tire & Rubber Co",
+  "Khalil Seyed",
+  "Firestone Tire & Rubber Co",
+  "Cuesta Francisco Gonzalez",
+  "Firestone Tire & Rubber Co",
+  "Firestone Tire & Rubber Co",
+  "Goodyear Tire & Rubber",
+  "Frank A Howard",
+  "Frank A Howard",
+  "Goodyear Tire & Rubber",
+  "Goodyear Tire & Rubber",
+  "Tubbs Irl",
+  "Firestone Tire & Rubber Co",
+  "Goodrich Co B F",
+  "Joseph L Riley",
+  "Firestone Tire & Rubber Co",
+  "Goodyear Tire & Rubber",
+  "Robert R Rasmussen",
+  "Goodyear Tire & Rubber",
+  "Morris M Danhi",
+  "Michelin & Cie",
+  "Mcards Manufacturers Agencies",
+  "Firestone Tire & Rubber Co",
+  "Howard Irma Amelia",
+  "Goodyear Tire & Rubber",
+  "Johnson Tilden William",
+  "Gen Etablissements Michelin Ra",
+  "Goodyear Tire & Rubber",
+  "Goodyear Tire & Rubber",
+  "Johnny E Blair",
+  "Goodrich Co B F",
+  "Goodrich Co B F",
+  "Elie P Aghnides",
+  "Donald R Bartley",
+  "Goodyear Tire & Rubber",
+  "Goodrich Co B F",
+  "Howell K Brewer",
+  "Kronberg, Hans Joachim, 3452 Boden werder",
+  "Firestone Tire & Rubber Co",
+  "Exxon Research Engineering Co",
+  "M Calullerovich",
+  "Gen Tire & Rubber Co",
+  "Kenrick & Sons Ltd",
+  "V Betancourt",
+  "Bridgestone Tire Co Ltd",
+  "Bridgestone Tire Company, Ltd.",
+  "Dow Corning Corporation",
+  "Continental Gummi-Werke Aktiengesellschaft",
+  "Compagnie Generale Des Etablissements Michelin, Raison Sociale Michelin & Cie",
+  "Goodyear Tire & Rubber",
+  "Klaus Englert",
+  "Wolfgang E Geyer",
+  "The Goodyear Tire & Rubber Company",
+  "The General Tire & Rubber Company",
+  "Uniroyal, Inc.",
+  "Lambe Donald M",
+  "Lambe Donald M",
+  "Uniroyal Inc",
+  "Uniroyal, Inc.",
+  "General Motors Corporation",
+  "Vorwerk & Sohn Gmbh & Co. Kg.",
+  "The Goodyear Tire & Rubber Company",
+  "The Goodyear Tire & Rubber Company",
+  "The Goodyear Tire & Rubber Company",
+  "Holroyd Associates Ltd",
+  "The Goodyear Tire & Rubber Company",
+  "Francesco Monteleone",
+  "Blair Johnny E",
+  "Blair; Johnny E.",
+  "Polsinelli; Vincenzo V.",
+  "Eng K. Kenneth",
+  "Eldad Rubin",
+  "Bridgestone Corp"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US13/196,476",
+ "priority_date": "2011-08-02",
+ "filing_date": "2011-08-02",
+ "publication_date": "2014-02-25",
+ "grant_date": "2014-02-25",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2032-07-11",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A tire assembly includes a tire having an annular tread between and connected to outer edges of opposed first and second sidewalls. The first and second sidewalls terminate at radially inner edges defining first and second bead sections, respectively. The tire also has a first interior wall having one edge coupled to the tread and an opposite free edge. The first interior wall is positioned between and generally parallel to and spaced from the first and second sidewalls. A first annular spacer is positionable adjacent the first bead section between the first sidewall and the first interior wall on one side of the first interior wall. A second annular spacer is positionable on the opposite side of the first interior wall. The first and second annular spacers are configured to generally maintain a spacing of the first and second sidewalls and the first interior wall relative to one another.",
+ "family": [
+  "US20130033095A1",
+  "US8656971B2"
+ ],
+ "cites": [
+  {
+   "pn": "US543862A",
+   "title": "Christian hamilton gray"
+  },
+  {
+   "pn": "US743309A",
+   "title": "Resilient core and tire."
+  },
+  {
+   "pn": "US745040A",
+   "title": "Pneumatic tire."
+  },
+  {
+   "pn": "US750633A",
+   "title": "Multiple-tube pneumatic tire"
+  },
+  {
+   "pn": "US782155A",
+   "title": "Pneumatic tire."
+  },
+  {
+   "pn": "US783793A",
+   "title": "Tire."
+  },
+  {
+   "pn": "US837458A",
+   "title": "Pneumatic tire."
+  },
+  {
+   "pn": "US893655A",
+   "title": "Cushion-tire."
+  },
+  {
+   "pn": "US1271222A",
+   "title": "Wheel-rim."
+  },
+  {
+   "pn": "US1335711A",
+   "title": "Dual sectional pneumatic tire"
+  },
+  {
+   "pn": "US1404532A",
+   "title": "Pneumatic tire"
+  },
+  {
+   "pn": "US1435566A",
+   "title": "Pneumatic tire"
+  },
+  {
+   "pn": "US1488998A",
+   "title": "Pneumatic tire"
+  },
+  {
+   "pn": "US1679444A",
+   "title": "Multiple-tube tire"
+  },
+  {
+   "pn": "US1783091A",
+   "title": "Resilient tire"
+  },
+  {
+   "pn": "GB347690A",
+   "title": "Improvements in or relating to vehicle tyres"
+  },
+  {
+   "pn": "US1976235A",
+   "title": "Tire construction"
+  },
+  {
+   "pn": "US2027282A",
+   "title": "Tire and rim"
+  },
+  {
+   "pn": "US2045341A",
+   "title": "Safety device for tires"
+  },
+  {
+   "pn": "US2045860A",
+   "title": "Pneumatic tire and mounting therefor"
+  },
+  {
+   "pn": "US2052416A",
+   "title": "Pneumatic tire"
+  },
+  {
+   "pn": "US2064694A",
+   "title": "Pneumatic tire"
+  },
+  {
+   "pn": "US2078015A",
+   "title": "Pneumatic tire"
+  },
+  {
+   "pn": "US2091006A",
+   "title": "Pneumatic tire"
+  },
+  {
+   "pn": "FR820459A",
+   "title": "Elastic tire for vehicles"
+  },
+  {
+   "pn": "US2105860A",
+   "title": "Tire"
+  },
+  {
+   "pn": "US2127075A",
+   "title": "Composite pneumatic tire"
+  },
+  {
+   "pn": "US2237245A",
+   "title": "Inner tube"
+  },
+  {
+   "pn": "US2244941A",
+   "title": "Inner tube"
+  },
+  {
+   "pn": "US2272548A",
+   "title": "Pneumatic tube valve"
+  },
+  {
+   "pn": "US2375127A",
+   "title": "Tire"
+  },
+  {
+   "pn": "US2415616A",
+   "title": "Tire and mounting therefor"
+  },
+  {
+   "pn": "US2525752A",
+   "title": "Tire"
+  },
+  {
+   "pn": "US2524808A",
+   "title": "Pneumatic tire"
+  },
+  {
+   "pn": "US2560609A",
+   "title": "Tire tube"
+  },
+  {
+   "pn": "US2641295A",
+   "title": "Multichamber pneumatic tire"
+  },
+  {
+   "pn": "US2664935A",
+   "title": "Large volume multichamber tire"
+  },
+  {
+   "pn": "US2665731A",
+   "title": "Tubeless tire"
+  },
+  {
+   "pn": "US2680463A",
+   "title": "Tubeless tire"
+  },
+  {
+   "pn": "US2713372A",
+   "title": "Tubeless tire and safety diaphragm combination"
+  },
+  {
+   "pn": "US2731061A",
+   "title": "Valve"
+  },
+  {
+   "pn": "US2874744A",
+   "title": "Tubeless tires"
+  },
+  {
+   "pn": "US2884983A",
+   "title": "Safety pneumatic tire wheel"
+  },
+  {
+   "pn": "US2900005A",
+   "title": "Safety tire construction"
+  },
+  {
+   "pn": "US2917096A",
+   "title": "Tire safety wall"
+  },
+  {
+   "pn": "US2934127A",
+   "title": "Dual-valved safety pneumatic tire"
+  },
+  {
+   "pn": "US2964084A",
+   "title": "Multiple chamber pneumatic tire and inflating means therefor"
+  },
+  {
+   "pn": "US2969824A",
+   "title": "Safety pneumatic tire"
+  },
+  {
+   "pn": "US2987093A",
+   "title": "Multiple chambered tire"
+  },
+  {
+   "pn": "US2990869A",
+   "title": "Pneumatic tires"
+  },
+  {
+   "pn": "US3018813A",
+   "title": "Diaphragm for tubeless tires"
+  },
+  {
+   "pn": "US3025902A",
+   "title": "Safety tubeless tire construction"
+  },
+  {
+   "pn": "US3059957A",
+   "title": "Trailer tire"
+  },
+  {
+   "pn": "US3060990A",
+   "title": "Inflation valve arrangements for pneumatic tires"
+  },
+  {
+   "pn": "US3085615A",
+   "title": "Flat tire warning device"
+  },
+  {
+   "pn": "US3161219A",
+   "title": "Multi-compartment vehicle tire"
+  },
+  {
+   "pn": "US3191654A",
+   "title": "Safety tire and valve therefor"
+  },
+  {
+   "pn": "US3195601A",
+   "title": "Safety tire covers for vehicle wheels"
+  },
+  {
+   "pn": "US3208497A",
+   "title": "Tire for vehicle"
+  },
+  {
+   "pn": "US3219092A",
+   "title": "Safety tire"
+  },
+  {
+   "pn": "US3225811A",
+   "title": "Tire with run-flat warning device"
+  },
+  {
+   "pn": "US3250310A",
+   "title": "Auxiliary wheel buffer inside a tire"
+  },
+  {
+   "pn": "US3318325A",
+   "title": "Dual chambered tire valve"
+  },
+  {
+   "pn": "US3361153A",
+   "title": "Tire valve for dual-chambered tires providing for simultaneous but unequal inflationand deflation of said chambers"
+  },
+  {
+   "pn": "US3421535A",
+   "title": "Valve mechanism"
+  },
+  {
+   "pn": "US3422836A",
+   "title": "Valve for dual chambered tires"
+  },
+  {
+   "pn": "US3426821A",
+   "title": "Safety devices for tire covers"
+  },
+  {
+   "pn": "US3476168A",
+   "title": "Dual chambered tire valve"
+  },
+  {
+   "pn": "US3480064A",
+   "title": "Dual chamber tire and inflating means"
+  },
+  {
+   "pn": "US3487870A",
+   "title": "Tire"
+  },
+  {
+   "pn": "US3496983A",
+   "title": "Pneumatic tire assembly"
+  },
+  {
+   "pn": "US3508596A",
+   "title": "Safety inflatable tire mount for vehicle wheels"
+  },
+  {
+   "pn": "US3509928A",
+   "title": "Tubeless tire with supplemental support"
+  },
+  {
+   "pn": "US3542110A",
+   "title": "Valve means for multi-chamber pneumatic tire"
+  },
+  {
+   "pn": "US3574317A",
+   "title": "Punctureproof pneumatic tire"
+  },
+  {
+   "pn": "DE2008699A1",
+   "title": "Safety tires"
+  },
+  {
+   "pn": "US3724521A",
+   "title": "Anti-flat device"
+  },
+  {
+   "pn": "US3791432A",
+   "title": "Wheel and tire therefor"
+  },
+  {
+   "pn": "US3814158A",
+   "title": "Run flat device for tires"
+  },
+  {
+   "pn": "US3844325A",
+   "title": "Dual pneumatic tire casings"
+  },
+  {
+   "pn": "US3854516A",
+   "title": "Vehicle wheels"
+  },
+  {
+   "pn": "US3885614A",
+   "title": "Safety tire"
+  },
+  {
+   "pn": "US3901750A",
+   "title": "Method of building dual chambered tires"
+  },
+  {
+   "pn": "US3915774A",
+   "title": "Method of building a non-deflatable tire"
+  },
+  {
+   "pn": "US3935892A",
+   "title": "Pneumatic tired wheel"
+  },
+  {
+   "pn": "US3945419A",
+   "title": "Arrangement for securing the beads of a pneumatic tire in the rim therefor"
+  },
+  {
+   "pn": "US3949796A",
+   "title": "Safety tire"
+  },
+  {
+   "pn": "DE2430638A1",
+   "title": "Safety pneumatic tyre is divided by internal partition - into two chambers one adjacent to tread the other to rim"
+  },
+  {
+   "pn": "DE2517895A1",
+   "title": "Multi-chamber pneumatic tyres - esp. high speed safety tyres with anti-aquaplaning tread profiles"
+  },
+  {
+   "pn": "US3996985A",
+   "title": "Inflatable well filler for pneumatic tire and wheel assembly"
+  },
+  {
+   "pn": "US4003419A",
+   "title": "Tire filled with lubricant coated cellular particles"
+  },
+  {
+   "pn": "US4008743A",
+   "title": "Pneumatic tire with puncture resistance internal safety structure"
+  },
+  {
+   "pn": "US4153095A",
+   "title": "Pneumatic tire having a pneumatic safety insert with beads"
+  },
+  {
+   "pn": "DE2902836A1",
+   "title": "VEHICLE AIR TIRES"
+  },
+  {
+   "pn": "US4183388A",
+   "title": "Run-flat tire having internal support means"
+  },
+  {
+   "pn": "US4293017A",
+   "title": "Dual-chamber pneumatic tire"
+  },
+  {
+   "pn": "US4295509A",
+   "title": "Emergency track ring for pneumatic vehicle tires"
+  },
+  {
+   "pn": "US4334565A",
+   "title": "Tire insert"
+  },
+  {
+   "pn": "US4418734A",
+   "title": "Safety support system"
+  },
+  {
+   "pn": "US4751951A",
+   "title": "Safety support system for a tubeless tire"
+  },
+  {
+   "pn": "US4995438A",
+   "title": "Multi-chambered pneumatic tire and wheel assembly having an inner tire and an outer tire"
+  },
+  {
+   "pn": "US5109905A",
+   "title": "Dual chamber pneumatic tire with the chambers separated by a collapsible partition wall"
+  },
+  {
+   "pn": "GB2252943A",
+   "title": "Pneumatic tyre and wheel assembly."
+  },
+  {
+   "pn": "US5176764A",
+   "title": "Tire assembly with inner and outer tires having cooperating vent components"
+  },
+  {
+   "pn": "DE4200735A1",
+   "title": "Tubeless pneumatic type with improved safety - has two separate air chambers side by side formed by central load carrying dividing wall, one of which can carry load alone if other is punctured"
+  },
+  {
+   "pn": "US5301729A",
+   "title": "Dual chamber safety tire"
+  },
+  {
+   "pn": "US5538061A",
+   "title": "Dual chamber safety tire"
+  },
+  {
+   "pn": "US5568830A",
+   "title": "Pneumatic tire and rim"
+  },
+  {
+   "pn": "US20030131918A1",
+   "title": "Multi-chamber safety tire"
+  },
+  {
+   "pn": "JP2007223477A",
+   "title": "Tube for tire"
+  },
+  {
+   "pn": "US7882873B2",
+   "title": "Run-flat tire"
+  }
+ ],
+ "cited_by": [],
+ "events": [
+  {
+   "date": "2011-08-02",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2011-08-02",
+   "type": "priority",
+   "title": "Priority to US13/196,476"
+  },
+  {
+   "date": "2013-02-07",
+   "type": "publication",
+   "title": "Publication of US20130033095A1"
+  },
+  {
+   "date": "2014-02-25",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2014-02-25",
+   "type": "publication",
+   "title": "Publication of US8656971B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  },
+  {
+   "date": "2032-07-11",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "number": "US6322153",
+ "title": "Self-suspending wheel",
+ "inventors": [
+  "Morten Andre Lund"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Elmer Lee",
+  "Elmer Lee",
+  "Magoto Daniel Carl",
+  "Morten A Lund",
+  "Geoffrey Boyer Marketing Int'l Ltd.",
+  "Gse Technologies, Llc",
+  "Ujet Vehicles S.À.R.L.",
+  "Fca Italy S.P.A.",
+  "Weidensee Ag",
+  "Berges Louis",
+  "Salomon S.A.",
+  "Henschen; Curtiss W.",
+  "All American Aviation & Mfg. Inc.",
+  "Weidensee Ag",
+  "Berges Louis",
+  "Salomon S.A.",
+  "Henschen; Curtiss W.",
+  "All American Aviation & Mfg. Inc.",
+  "Elmer Lee",
+  "Elmer Lee",
+  "Elmer C. Lee",
+  "Magoto Daniel Carl",
+  "Crown Equipment Corporation",
+  "Lund Morten A",
+  "Morten A Lund",
+  "Lund Morten A",
+  "Geoffrey Boyer Marketing Int'l Ltd.",
+  "Gse Technologies, Llc",
+  "Gse Technologies, Llc",
+  "Ujet Vehicles S.À.R.L.",
+  "Fca Italy S.P.A."
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US09/607,199",
+ "priority_date": "1999-07-01",
+ "filing_date": "2000-06-30",
+ "publication_date": "2001-11-27",
+ "grant_date": "2001-11-27",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2019-07-01",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "An outer wheel, tire and rim, is mounted onto an inner wheel or hub and is adapted for low friction rotation on the hub. An arm is pivotally attached to the inner wheel and carries a receiver for the axle upon which the wheel is mounted so that the axle is positionable over an arc of rotation about the pivot point of the arm. The arm is biased by an elastomeric body so that as the arm moves over its arc of rotation, the elastomeric body is compressed. As the wheel rotates under load, road shocks are transferred to the biasing device which acts as a shock absorber.",
+ "family": [
+  "AU5904000A",
+  "US6322153B1"
+ ],
+ "cites": [
+  {
+   "pn": "US1185098A",
+   "title": "Vehicle-wheel."
+  },
+  {
+   "pn": "FR2676397A1",
+   "title": "Wheel with built-in suspension absorbing the energy of deformation"
+  },
+  {
+   "pn": "US5393078A",
+   "title": "Skate with in-line wheels"
+  },
+  {
+   "pn": "US5411287A",
+   "title": "Multiple stage torsion axle"
+  },
+  {
+   "pn": "US5573309A",
+   "title": "In-line roller skate wheel assembly"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6543791B1",
+   "title": "Axle shock absorber"
+  },
+  {
+   "pn": "US20030230866A1",
+   "title": "Compact shock absorption, vibration, isolation, and suspension device"
+  },
+  {
+   "pn": "US20040181901A1",
+   "title": "Adjustable eccentric axle caster assembly for pallet truck"
+  },
+  {
+   "pn": "WO2005110777A3",
+   "title": "Wheel shock absorbing apparatus"
+  },
+  {
+   "pn": "WO2006128291A1",
+   "title": "Adaptive energy absorbing suspension for a wheel"
+  },
+  {
+   "pn": "US20110296976A1",
+   "title": "Mine roller neutralization system"
+  },
+  {
+   "pn": "US20180118298A1",
+   "title": "Motor-driven vehicle, in particular two-wheeled vehicle"
+  },
+  {
+   "pn": "US11407266B2",
+   "title": "Motor-vehicle wheel support unit having a reconfigurable modular structure"
+  }
+ ],
+ "events": [
+  {
+   "date": "2000-06-30",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2000-06-30",
+   "type": "priority",
+   "title": "Priority to US09/607,199"
+  },
+  {
+   "date": "2000-06-30",
+   "type": "priority",
+   "title": "Priority to PCT/US2000/018090"
+  },
+  {
+   "date": "2001-04-30",
+   "type": "priority",
+   "title": "Priority to US09/846,598"
+  },
+  {
+   "date": "2001-11-27",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2001-11-27",
+   "type": "publication",
+   "title": "Publication of US6322153B1"
+  },
+  {
+   "date": "2019-07-01",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}

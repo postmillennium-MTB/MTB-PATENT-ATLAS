@@ -1,0 +1,384 @@
+{
+ "number": "US7159632",
+ "title": "Non-pneumatic bicycle tire",
+ "inventors": [
+  "Seiji Fukui"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Michelin Recherche Et Technique S.A.",
+  "화인케미칼 주식회사",
+  "Otrajet Inc.",
+  "Bridgestone Americas, Inc.",
+  "Gatekeeper Systems, Inc.",
+  "Otrajet Inc.",
+  "Bridgestone Americas Tire Operations, Llc",
+  "Camso Inc.",
+  "Camso Inc.",
+  "Camso Inc",
+  "Gatekeeper Systems, Inc.",
+  "Camso Inc.",
+  "史中河",
+  "Shimano Inc.",
+  "广州市耐动信息科技有限公司",
+  "주식회사 타누스",
+  "坦尼斯有限公司",
+  "中策橡胶集团有限公司",
+  "深圳市金特安科技有限公司",
+  "Campagnolo Srl",
+  "Campagnolo Srl",
+  "中策橡胶集团有限公司",
+  "南京航空航天大学",
+  "George J Quinsler",
+  "Calumet Tire Rubber Company",
+  "Frank A Seiberling",
+  "william e Andrew",
+  "Albert H Beimschla",
+  "Frank M Ashley",
+  "Lewis H Broome",
+  "william e Andrew",
+  "Charles W Bonstedt",
+  "Emile Baptiste Merigoux",
+  "Miller Reese Hutchison",
+  "Leroy S Pfouts",
+  "Max Mettler",
+  "Edward T Nowell",
+  "William Thomson Goude Ellis",
+  "Joseph S Williams",
+  "Melancthon W Reed",
+  "O & W Company",
+  "Joseph C Hitchner",
+  "Luise Kreissig",
+  "Eric E Hall",
+  "Goodrich Co B F",
+  "Bugden H",
+  "Wyman Ransome J",
+  "Carefree Bicycle Tire Company",
+  "Richard A. Steinke",
+  "George J Quinsler",
+  "Calumet Tire Rubber Company",
+  "Frank A Seiberling",
+  "william e Andrew",
+  "Frank M Ashley",
+  "Albert H Beimschla",
+  "Lewis H Broome",
+  "william e Andrew",
+  "Charles W Bonstedt",
+  "Emile Baptiste Merigoux",
+  "Miller Reese Hutchison",
+  "Joseph S Williams",
+  "Leroy S Pfouts",
+  "Max Mettler",
+  "Edward T Nowell",
+  "William Thomson Goude Ellis",
+  "Melancthon W Reed",
+  "O & W Company",
+  "Joseph C Hitchner",
+  "Luise Kreissig",
+  "Eric E Hall",
+  "Goodrich Co B F",
+  "Bugden H",
+  "Wyman Ransome J",
+  "Carefree Bicycle Tire Company",
+  "Richard A. Steinke",
+  "Michelin Recherche Et Technique S.A.",
+  "화인케미칼 주식회사",
+  "화인케미칼 주식회사",
+  "Gatekeeper Systems, Inc.",
+  "Gatekeeper Systems, Inc.",
+  "Camso Inc.",
+  "Camso Inc.",
+  "Bridgestone Americas Tire Operations, Llc",
+  "Bridgestone Americas Tire Operations, Inc.",
+  "Bridgestone Americas Tire Operations, Llc",
+  "Bridgestone Americas, Inc.",
+  "Otrajet Inc.",
+  "Otrajet Inc.",
+  "Otrajet Inc.",
+  "Camso Inc",
+  "Camso Inc.",
+  "Camso Inc.",
+  "Camso Inc.",
+  "Camso Inc.",
+  "Gatekeeper Systems, Inc."
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US10/982,874",
+ "priority_date": "2004-11-08",
+ "filing_date": "2004-11-08",
+ "publication_date": "2007-01-09",
+ "grant_date": "2007-01-09",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2025-01-13",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A non-pneumatic bicycle tire has a main tire body and at least one rim retaining member. The main tire body includes a rim engagement portion and a ground contact portion with a ground contact surface. The at least one rim retaining member is fixedly attached to the rim engagement portion. The at least one rim retaining member includes a pair of elastically deformable rim retaining portions extending laterally in opposite axial directions. Preferably, the main tire body has a plurality of the rim retaining members coupled thereto. In one embodiment, the rim retaining members are attached to the inner surface of the main tire body, while in another embodiment, the rim retaining members are embedded into the rim engagement portion of the main tire body.",
+ "family": [
+  "CN1772516A",
+  "EP1655150A1",
+  "JP2006143187A",
+  "TW200616814A",
+  "US20060096685A1",
+  "US7159632B2"
+ ],
+ "cites": [
+  {
+   "pn": "DE167508C",
+   "title": ""
+  },
+  {
+   "pn": "US345351A",
+   "title": "Bicycle-tire"
+  },
+  {
+   "pn": "US355359A",
+   "title": "Joseph a"
+  },
+  {
+   "pn": "US365091A",
+   "title": "Velocipede"
+  },
+  {
+   "pn": "US438383A",
+   "title": "Wheel"
+  },
+  {
+   "pn": "US628284A",
+   "title": "Rubber tire for carriage-wheels."
+  },
+  {
+   "pn": "US657832A",
+   "title": "Vehicle-tire."
+  },
+  {
+   "pn": "US700837A",
+   "title": "Solid-rubber vehicle-tire."
+  },
+  {
+   "pn": "US753401A",
+   "title": "A coepoeation of"
+  },
+  {
+   "pn": "US770791A",
+   "title": "Vehicle-tire."
+  },
+  {
+   "pn": "US789937A",
+   "title": "Rubber-tire fastening for wheels."
+  },
+  {
+   "pn": "US819036A",
+   "title": "Cushion-tire."
+  },
+  {
+   "pn": "US833437A",
+   "title": "Wheel-tire."
+  },
+  {
+   "pn": "US862785A",
+   "title": "Vehicle-tire."
+  },
+  {
+   "pn": "US918846A",
+   "title": "Tire."
+  },
+  {
+   "pn": "US936008A",
+   "title": "Means to connect tires to rims of wheels."
+  },
+  {
+   "pn": "US1038144A",
+   "title": "Rim and tire for vehicle-wheels."
+  },
+  {
+   "pn": "US1064766A",
+   "title": "Vehicle-tire."
+  },
+  {
+   "pn": "US1169984A",
+   "title": "Elastic wheel-tire."
+  },
+  {
+   "pn": "US1194177A",
+   "title": "Albebt h"
+  },
+  {
+   "pn": "US1207984A",
+   "title": "Combination farming-machine."
+  },
+  {
+   "pn": "GB116677A",
+   "title": "Improvements in Rubber Tyres for Vehicle Wheels."
+  },
+  {
+   "pn": "US1319865A",
+   "title": "Reinforcement for cushion-tires"
+  },
+  {
+   "pn": "US1322608A",
+   "title": "Resilient tibe"
+  },
+  {
+   "pn": "US1394658A",
+   "title": "Demountable wheel equipment"
+  },
+  {
+   "pn": "US1402963A",
+   "title": "Wheel tread"
+  },
+  {
+   "pn": "US1581087A",
+   "title": "Tire-securing device"
+  },
+  {
+   "pn": "US1670721A",
+   "title": "Resilient tire"
+  },
+  {
+   "pn": "GB276370A",
+   "title": "Elastic tyre for vehicle wheels"
+  },
+  {
+   "pn": "US2028601A",
+   "title": "Tire and rim construction"
+  },
+  {
+   "pn": "US2393161A",
+   "title": "Cushion tire"
+  },
+  {
+   "pn": "GB1459998A",
+   "title": "Vehicle wheels"
+  },
+  {
+   "pn": "US4127166A",
+   "title": "Non-pneumatic bicycle tire"
+  },
+  {
+   "pn": "US4273176A",
+   "title": "Non-pneumatic tire"
+  },
+  {
+   "pn": "US6431235B1",
+   "title": "Non-pneumatic tire and rim combination"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20080073017A1",
+   "title": "Run-flat system comprising a foam support ring mounted to a rim by securing strips"
+  },
+  {
+   "pn": "KR100943331B1",
+   "title": "Bicycles tire"
+  },
+  {
+   "pn": "US20150224825A1",
+   "title": "Connection structure between airless tire and rim and fastening members thereof"
+  },
+  {
+   "pn": "US9321312B2",
+   "title": "Airless tire construction having variable stiffness"
+  },
+  {
+   "pn": "US20170050466A1",
+   "title": "Wheels for non-motorized vehicles"
+  },
+  {
+   "pn": "US9827810B2",
+   "title": "Connection stabilizing mechanism between solid tire and bicycle rim"
+  },
+  {
+   "pn": "US9919568B2",
+   "title": "Tire with toroidal element"
+  },
+  {
+   "pn": "US10166732B2",
+   "title": "Annular ring and non-pneumatic tire"
+  },
+  {
+   "pn": "WO2020051715A1",
+   "title": "Non-pneumatic tire for camber-steered vehicle or other vehicle"
+  },
+  {
+   "pn": "US10953696B2",
+   "title": "Non-pneumatic tire and other annular devices"
+  },
+  {
+   "pn": "US11975568B2",
+   "title": "Self-adjusting caster assemblies"
+  },
+  {
+   "pn": "US11999419B2",
+   "title": "Track system for traction of a vehicle"
+  }
+ ],
+ "events": [
+  {
+   "date": "2004-11-08",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2004-11-08",
+   "type": "priority",
+   "title": "Priority to US10/982,874"
+  },
+  {
+   "date": "2004-11-08",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO INC."
+  },
+  {
+   "date": "2005-09-15",
+   "type": "priority",
+   "title": "Priority to TW094131873A"
+  },
+  {
+   "date": "2005-10-12",
+   "type": "priority",
+   "title": "Priority to CNA2005101127621A"
+  },
+  {
+   "date": "2005-11-07",
+   "type": "priority",
+   "title": "Priority to EP05292348A"
+  },
+  {
+   "date": "2005-11-08",
+   "type": "priority",
+   "title": "Priority to JP2005323461A"
+  },
+  {
+   "date": "2006-05-11",
+   "type": "publication",
+   "title": "Publication of US20060096685A1"
+  },
+  {
+   "date": "2007-01-09",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2007-01-09",
+   "type": "publication",
+   "title": "Publication of US7159632B2"
+  },
+  {
+   "date": "2025-01-13",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}

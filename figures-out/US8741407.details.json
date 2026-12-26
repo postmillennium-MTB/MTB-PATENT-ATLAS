@@ -1,0 +1,209 @@
+{
+ "number": "US8741407",
+ "title": "Tube system",
+ "inventors": [
+  "Andreas Bauer"
+ ],
+ "assignee_original": [
+  "Eclipse International AG",
+  "Bauer Engineering Ag",
+  "Basf Se",
+  "Creative Balloons Maschinenbau Gmbh & Co. Kg",
+  "莹信工业股份有限公司",
+  "Tubolito Gmbh",
+  "Basf Se",
+  "Ralf Bohle Gmbh",
+  "Christian Lembacher",
+  "Gaadi自行车内胎股份有限公司",
+  "Miller Rubber Co",
+  "A R Products Corp",
+  "Hubert Henry Burton",
+  "Karl Jukes",
+  "Continental Gummi Werke Ag",
+  "Helmut Hoppe",
+  "Metzeler Kautschuk",
+  "Natl Tire Kk",
+  "Matsushita Electric Industrial Company, Limited",
+  "Bayer Ag",
+  "Bayer Ag",
+  "Henry Chuks",
+  "Warmbier Werner",
+  "Dt Swiss Ag",
+  "Dt Swiss Ag",
+  "Dt Swiss Ag",
+  "Tseng-Ping Tien",
+  "Bauer Engineering Ag",
+  "Joseph Bane",
+  "Miller Rubber Co",
+  "A R Products Corp",
+  "Hubert Henry Burton",
+  "Karl Jukes",
+  "Continental Gummi Werke Ag",
+  "Helmut Hoppe",
+  "Matsushita Electric Industrial Company, Limited",
+  "Metzeler Kautschuk",
+  "Natl Tire Kk",
+  "Bayer Ag",
+  "Bayer Ag",
+  "Bayer Ag",
+  "Henry Chuks",
+  "Warmbier Werner",
+  "Dt Swiss Ag",
+  "Dt Swiss Ag",
+  "Dt Swiss Ag",
+  "Dt Swiss Inc.",
+  "Tseng-Ping Tien",
+  "Tseng Ping Tien",
+  "Bauer Engineering Ag"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US13/147,467",
+ "priority_date": "2009-02-03",
+ "filing_date": "2010-02-02",
+ "publication_date": "2014-06-03",
+ "grant_date": "2014-06-03",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2031-03-14",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "The present invention relates to a hose system, in particular for vehicle tires, having a hose ( 12 ) formed into a ring, comprising polyurethane and having an at least substantially constant wall thickness along the extent thereof, wherein the substantially constant value of the wall thickness is in the range between 0.1 mm and 0.4 mm.",
+ "family": [
+  "DE102009007163A1",
+  "EP2389296A1",
+  "EP2389296B1",
+  "EP2497653A1",
+  "EP2497653B1",
+  "EP2497654A1",
+  "EP2497654B1",
+  "US20120085472A1",
+  "US8741407B2",
+  "WO2010089080A1"
+ ],
+ "cites": [
+  {
+   "pn": "US593544A",
+   "title": "Pneumatic tire"
+  },
+  {
+   "pn": "GB103471A",
+   "title": "Inner Tubes fo Pneumatic Tires."
+  },
+  {
+   "pn": "US1836902A",
+   "title": "Puncture self-sealing inner tube"
+  },
+  {
+   "pn": "GB446281A",
+   "title": "Improvements in or relating to air inlet valves for use in connection with cycle tyres"
+  },
+  {
+   "pn": "DE739848C",
+   "title": "Two-end hose"
+  },
+  {
+   "pn": "DE807485C",
+   "title": "Pneumatic tire valve"
+  },
+  {
+   "pn": "DE886698C",
+   "title": "Air hose for vehicles"
+  },
+  {
+   "pn": "DE2832546A1",
+   "title": "Valved inner tube for pneumatic tyre - is not closed circular but sectioned with two overlapping sealed ends like sausage ring casing"
+  },
+  {
+   "pn": "JPS5544832A",
+   "title": "Method of joining bicycle tube"
+  },
+  {
+   "pn": "US4324280A",
+   "title": "Inner air-tube of tire for bicycle"
+  },
+  {
+   "pn": "EP0090222A1",
+   "title": "Folded part of an inner tube for pneumatic tyres"
+  },
+  {
+   "pn": "DE3210594A1",
+   "title": "TUBE FOR TIRES"
+  },
+  {
+   "pn": "GB2329162A",
+   "title": "Bicycle wheel inner tube system"
+  },
+  {
+   "pn": "DE10051735A1",
+   "title": "Vehicle tire, has an inner tube specifically shaped with bulges and depressions to influence the tire resonance"
+  },
+  {
+   "pn": "DE102004003873A1",
+   "title": "Bicycle wheel for tubeless tyres, comprises a wheel rim, a sealing device for openings in the rim, a liquid medium for sealing leaks, a valve for filling the tyre with air and another device for sealing the valve against the rim"
+  },
+  {
+   "pn": "CH695146A5",
+   "title": "Kit for sealing apertures in rim of tubeless tires comprises gas-tight, self-adhesive strip or stopper, liquid sealant and inflation valve with sealing lip"
+  },
+  {
+   "pn": "CH695378A5",
+   "title": "Fluid, useful for sealing wheels, comprises a rubber latex, water, antifreeze and an emulsifying agent"
+  },
+  {
+   "pn": "US20080295940A1",
+   "title": "Inner tube of a tire"
+  },
+  {
+   "pn": "WO2010089080A1",
+   "title": "Hose system"
+  }
+ ],
+ "cited_by": [],
+ "events": [
+  {
+   "date": "2010-02-02",
+   "type": "filed",
+   "title": "Application filed by Eclipse International AG"
+  },
+  {
+   "date": "2011-12-28",
+   "type": "reassignment",
+   "title": "Assigned to ECLIPSE INTERNATIONAL AG"
+  },
+  {
+   "date": "2012-04-12",
+   "type": "publication",
+   "title": "Publication of US20120085472A1"
+  },
+  {
+   "date": "2014-06-03",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2014-06-03",
+   "type": "publication",
+   "title": "Publication of US8741407B2"
+  },
+  {
+   "date": "2025-03-25",
+   "type": "reassignment",
+   "title": "Assigned to ANTON, STEFAN"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2031-03-14",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

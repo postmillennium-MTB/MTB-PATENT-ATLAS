@@ -1,0 +1,552 @@
+{
+ "number": "US7114785",
+ "title": "Aerodynamic surfaced bicycle wheel",
+ "inventors": [
+  "Andrew Ording",
+  "Joshua R. Poertner"
+ ],
+ "assignee_original": [
+  "Compositech Inc",
+  "Andrew Ording",
+  "William W Brannon Iii",
+  "Compositech, Inc.",
+  "Alexander J. Shelman-Cohen",
+  "Maclean-Fogg Company",
+  "Shimano Inc.",
+  "广州迪诺克碳纤维科技有限公司",
+  "The Yokohama Rubber Co., Ltd.",
+  "Nicholas Birdseye",
+  "Enve Composites, Llc",
+  "迪米特里奥斯·卡特萨尼斯",
+  "Sram, Llc.",
+  "Craig M. Miller",
+  "Enve Composites, Llc",
+  "ENVE Composities, LLC",
+  "Shimano Inc.",
+  "Tomer Hendel",
+  "Alexander J. Shelman-Cohen",
+  "Hed Cycling Products, Inc.",
+  "2592497 Ontario Inc.",
+  "Coefficient Cycling Llc",
+  "美商速聯有限責任公司",
+  "Sram, Llc",
+  "Trek Bicycle Corporation",
+  "Salomon Sa",
+  "Rp Beheer Nv",
+  "Leitl",
+  "Fabio Bortolotti",
+  "Quest Engines, LLC",
+  "Volvo Car Corporation",
+  "David Palmer",
+  "Drag2Zero Ltd",
+  "2592497 Ontario Inc.",
+  "Charles B Van Horn",
+  "Heart Metal Wheel And Gear Company",
+  "Harvey Rim & Wheel Company",
+  "Premier Motor Corp",
+  "Firestone Steel Products Co",
+  "Gen Tire & Rubber Co",
+  "Fred A Ravreby",
+  "Chain Bike Corp",
+  "Matsushita Electric Industrial Co Ltd",
+  "William Weir Jayne",
+  "Raudman Charles J",
+  "Drews Hilbert F P",
+  "Messerschmitt-Bölkow-Blohm GmbH, 8000 München",
+  "Hamelin Industries, Inc.",
+  "The Original Round Effects Company Limited",
+  "Werner Oleff",
+  "Huntzinger Mark H",
+  "Also Laboratori S.A.S. Di Dr. P. Sorbini & C.",
+  "Werner Oleff",
+  "Micromag S.P.A.",
+  "Tsygankov Anatoly S",
+  "E. I. Du Pont De Nemours And Company",
+  "Carlos Tsai",
+  "Hed Steven A",
+  "Sugino Cycle Industries, Ltd.",
+  "E. I. Du Pont De Nemours And Company",
+  "Raphael Schlanger",
+  "Yee Norman D",
+  "Klaus Kleinhoff",
+  "Arredondo Jr Rene N",
+  "Martin Pierre A",
+  "Martin Pierre Abel",
+  "Blood; Charles L.",
+  "Olson; P. Douglas",
+  "Wear And Tear, Inc.",
+  "Enders; Mark L.",
+  "Whiteford; Michael B.",
+  "F. W. Brokelmann Aluminiumwerk Gmbh & Co.",
+  "Minnesota Mining & Manufacturing Company",
+  "Compositech, Inc.",
+  "Paul A. Atwood",
+  "Molson William N",
+  "Rebo Research, Inc.",
+  "Blood Charles L",
+  "Charles B Van Horn",
+  "Heart Metal Wheel And Gear Company",
+  "Premier Motor Corp",
+  "Harvey Rim & Wheel Company",
+  "Firestone Steel Products Co",
+  "Gen Tire & Rubber Co",
+  "Fred A Ravreby",
+  "Matsushita Electric Industrial Co Ltd",
+  "Chain Bike Corp",
+  "William Weir Jayne",
+  "Raudman Charles J",
+  "Drews Hilbert F P",
+  "Messerschmitt-Bölkow-Blohm GmbH, 8000 München",
+  "Hamelin Industries, Inc.",
+  "Werner Oleff",
+  "Werner Oleff",
+  "Also Laboratori S.A.S. Di Dr. P. Sorbini & C.",
+  "Micromag S.P.A.",
+  "Huntzinger Mark H",
+  "The Original Round Effects Company Limited",
+  "Tsygankov Anatoly S",
+  "Arredondo Jr Rene N",
+  "Sugino Cycle Industries, Ltd.",
+  "E. I. Du Pont De Nemours And Company",
+  "E. I. Du Pont De Nemours And Company",
+  "Carlos Tsai",
+  "Hed Steven A",
+  "Raphael Schlanger",
+  "Yee Norman D",
+  "Martin Pierre A",
+  "Blood; Charles L.",
+  "Klaus Kleinhoff",
+  "F. W. Brokelmann Aluminiumwerk Gmbh & Co.",
+  "Martin Pierre Abel",
+  "Whiteford; Michael B.",
+  "Olson; P. Douglas",
+  "Wear And Tear, Inc.",
+  "Enders; Mark L.",
+  "Minnesota Mining & Manufacturing Company",
+  "Compositech, Inc.",
+  "Compositech, Inc",
+  "Andrew Ording",
+  "Compositech Inc",
+  "Brannon Iii William W",
+  "William W Brannon Iii",
+  "Compositech, Inc.",
+  "Alexander J. Shelman-Cohen",
+  "Alexander J. Shelman-Cohen",
+  "Alexander J. Shelman-Cohen",
+  "Alexander J. Shelman-Cohen",
+  "Tomer Hendel",
+  "Maclean-Fogg Company",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Enve Composites, Llc",
+  "Enve Composites, Llc",
+  "Enve Composites, Llc",
+  "Enve Composites, Llc",
+  "Enve Composites, Llc",
+  "迪米特里奥斯·卡特萨尼斯",
+  "迪米特里奥斯·卡特萨尼斯",
+  "Metron Ip Limited",
+  "Metron Ip Limited",
+  "广州迪诺克碳纤维科技有限公司",
+  "The Yokohama Rubber Co., Ltd.",
+  "The Yokohama Rubber Co., Ltd.",
+  "Nicholas Birdseye",
+  "尼古拉斯·伯宰",
+  "Nicholas Birdseye",
+  "速聯有限責任公司",
+  "什拉姆有限责任公司",
+  "Sram, Llc.",
+  "Sram, Llc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "什拉姆有限责任公司",
+  "Sram, Llc",
+  "Craig M. Miller",
+  "ENVE Composities, LLC",
+  "Sram, Llc",
+  "美商速聯有限責任公司",
+  "美商速聯有限責任公司",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Hed Cycling Products, Inc.",
+  "Hed Cycling Products, Inc.",
+  "Coefficient Cycling Llc",
+  "Sram, Llc",
+  "2592497 Ontario Inc.",
+  "2592497 Ontario Inc."
+ ],
+ "assignee_current": [
+  "Compositech Inc"
+ ],
+ "application": "US10/679,176",
+ "priority_date": "2002-10-04",
+ "filing_date": "2003-10-03",
+ "publication_date": "2006-10-03",
+ "grant_date": "2006-10-03",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2023-10-03",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle wheel includes a tire engaging portion located at the outward perimeter of the wheel, an inner portion located radially inward from the tire engaging portion A pair of air engaging side surfaces extend radially between the inner portion and the tire engaging portion forming the sides of the wheel. The air engaging side surfaces contain a plurality of surface features designed to create a turbulent boundary layer when the wheel travels through air to reduce aerodynamic drag on the wheel.",
+ "family": [
+  "ATE496781T1",
+  "AU2003275454A1",
+  "AU2003275454B2",
+  "CA2499893A1",
+  "CA2499893C",
+  "DE60335886D1",
+  "EP1545906A2",
+  "EP1545906A4",
+  "EP1545906B1",
+  "JP2006517161A",
+  "US20040135424A1",
+  "US7114785B2",
+  "WO2004033231A2",
+  "WO2004033231A3"
+ ],
+ "cites": [
+  {
+   "pn": "US697118A",
+   "title": "Felly for vehicle-wheels."
+  },
+  {
+   "pn": "US810860A",
+   "title": "Wheel-felly."
+  },
+  {
+   "pn": "US1420097A",
+   "title": "Disk wheel"
+  },
+  {
+   "pn": "US1447927A",
+   "title": "Vehicle wheel"
+  },
+  {
+   "pn": "US1968005A",
+   "title": "Wheel and brake"
+  },
+  {
+   "pn": "US1969088A",
+   "title": "Vehicle tire"
+  },
+  {
+   "pn": "US3452798A",
+   "title": "Wheel assembly and fabrication thereof"
+  },
+  {
+   "pn": "US3656531A",
+   "title": "Wheel for a vehicle"
+  },
+  {
+   "pn": "US3732951A",
+   "title": "Brake means for a bicycle"
+  },
+  {
+   "pn": "US3862779A",
+   "title": "Vehicle wheel"
+  },
+  {
+   "pn": "US4280736A",
+   "title": "Vehicle wheel"
+  },
+  {
+   "pn": "US4284302A",
+   "title": "Driven craft having surface means for increasing propulsion efficiencies"
+  },
+  {
+   "pn": "DE3016862A1",
+   "title": "Fibre-reinforced plastic tyre rim - having high stiffness and low wt. combined by bonding together two moulded rings"
+  },
+  {
+   "pn": "US4508392A",
+   "title": "Wheel hub including structure for attachment of accessories"
+  },
+  {
+   "pn": "US4620749A",
+   "title": "Decorative attachments for wheels"
+  },
+  {
+   "pn": "US4639046A",
+   "title": "Injection molded synthetic wheel"
+  },
+  {
+   "pn": "US4660893A",
+   "title": "Spoked wheel cover"
+  },
+  {
+   "pn": "US4732428A",
+   "title": "Streamlined wheel for bicycle"
+  },
+  {
+   "pn": "US4793659A",
+   "title": "Spoked wheel of synthetic material and method of making therefor"
+  },
+  {
+   "pn": "US4835857A",
+   "title": "Bicycle disk wheel and process for the construction thereof"
+  },
+  {
+   "pn": "US4844552A",
+   "title": "Bicycle wheel"
+  },
+  {
+   "pn": "US4919490A",
+   "title": "Vehicle wheel"
+  },
+  {
+   "pn": "US4995675A",
+   "title": "Bicycle wheel and the manufacturing method"
+  },
+  {
+   "pn": "US5061013A",
+   "title": "Bicycle rim and wheel"
+  },
+  {
+   "pn": "US5064250A",
+   "title": "Wheel for light vehicle and disc used therefor"
+  },
+  {
+   "pn": "US5080444A",
+   "title": "Vehicle wheel"
+  },
+  {
+   "pn": "US5104199A",
+   "title": "Vehicle wheel"
+  },
+  {
+   "pn": "US5171623A",
+   "title": "Drag reducing surface depressions"
+  },
+  {
+   "pn": "WO1993009963A1",
+   "title": "Spoked wheel, wheel rim and spoke nipple for spoked wheels, as well as process for producing spoked wheel rims"
+  },
+  {
+   "pn": "US5246275A",
+   "title": "Wheel for bicycles and method of producing"
+  },
+  {
+   "pn": "US5249846A",
+   "title": "Wheel rim made of composite materials for cycles and the like"
+  },
+  {
+   "pn": "FR2702707A1",
+   "title": "Wheel rim made of composite material for a cycle wheel and cycle wheel applying same"
+  },
+  {
+   "pn": "US5378524A",
+   "title": "Friction reducing surface and devices employing such surfaces"
+  },
+  {
+   "pn": "US5415463A",
+   "title": "Injection molded plastic bicycle wheel"
+  },
+  {
+   "pn": "US5490719A",
+   "title": "Racing wheel"
+  },
+  {
+   "pn": "US5540485A",
+   "title": "Composite bicycle wheel"
+  },
+  {
+   "pn": "US5564793A",
+   "title": "Wheel and method of forming same"
+  },
+  {
+   "pn": "US5603553A",
+   "title": "Bicycle wheel with disk cover"
+  },
+  {
+   "pn": "US5848769A",
+   "title": "Drag reduction article"
+  },
+  {
+   "pn": "US5975645A",
+   "title": "Carbon bodied bicycle rim"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20070228808A1",
+   "title": "Hub for wheel of human powered vehicle"
+  },
+  {
+   "pn": "WO2008025026A3",
+   "title": "Aerodynamic wheel covering"
+  },
+  {
+   "pn": "US20090058180A1",
+   "title": "Reinforced Composite Rim"
+  },
+  {
+   "pn": "US20100219296A1",
+   "title": "Reduced drag system for windmills, fans, propellers, airfoils, and hydrofoils"
+  },
+  {
+   "pn": "WO2010141350A1",
+   "title": "Wheel with composite rim"
+  },
+  {
+   "pn": "EP2374634A1",
+   "title": "Circular bicycle rim"
+  },
+  {
+   "pn": "CN102320217A",
+   "title": "Gluing type integral full-carbon fiber composite material wheel rim and manufacturing method thereof"
+  },
+  {
+   "pn": "US20130076108A1",
+   "title": "Tire/Wheel Assembly"
+  },
+  {
+   "pn": "WO2013056297A1",
+   "title": "Wheel rim"
+  },
+  {
+   "pn": "AU2011333536A1",
+   "title": "Optimum aerodynamic bicycle wheel"
+  },
+  {
+   "pn": "CN103442905A",
+   "title": "Improvements in bicycle wheels"
+  },
+  {
+   "pn": "EP2777944A1",
+   "title": "Vehicle rim with print graphics and methods of making"
+  },
+  {
+   "pn": "US20140371953A1",
+   "title": "Bicycle system utilizing wireless technology and method of using the same"
+  },
+  {
+   "pn": "US9302538B2",
+   "title": "Multi-surface rim for enhanced efficiency"
+  },
+  {
+   "pn": "US9770944B2",
+   "title": "Reflex rim for enhanced efficiency"
+  },
+  {
+   "pn": "US20180257428A1",
+   "title": "Bicycle rim, bicycle rim printing apparatus, and printing method of printing non-contact printed deposit on annular rim body"
+  },
+  {
+   "pn": "US10279622B2",
+   "title": "Composite wheel with reinforced core"
+  },
+  {
+   "pn": "US10352171B2",
+   "title": "Reduced drag system for windmills, fans, propellers, airfoils, and hydrofoils"
+  },
+  {
+   "pn": "US11040570B2",
+   "title": "Disc wheel with internal bracing"
+  },
+  {
+   "pn": "EP3882043A1",
+   "title": "Aerodynamic wheel"
+  },
+  {
+   "pn": "US11198323B2",
+   "title": "Cycling aero foil system"
+  },
+  {
+   "pn": "TWI758350B",
+   "title": "Surface feature transfer media and methods of use"
+  },
+  {
+   "pn": "US11660909B2",
+   "title": "Tire retaining feature for a bicycle rim"
+  }
+ ],
+ "events": [
+  {
+   "date": "2003-10-03",
+   "type": "filed",
+   "title": "Application filed by Compositech Inc"
+  },
+  {
+   "date": "2003-10-03",
+   "type": "priority",
+   "title": "Priority to US10/679,176"
+  },
+  {
+   "date": "2003-10-03",
+   "type": "reassignment",
+   "title": "Assigned to COMPOSITECH, INC., A CORPORATION OF INDIANA"
+  },
+  {
+   "date": "2004-07-15",
+   "type": "publication",
+   "title": "Publication of US20040135424A1"
+  },
+  {
+   "date": "2006-10-03",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2006-10-03",
+   "type": "publication",
+   "title": "Publication of US7114785B2"
+  },
+  {
+   "date": "2007-06-05",
+   "type": "priority",
+   "title": "Priority to US11/758,062"
+  },
+  {
+   "date": "2007-12-06",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK N.A., AS AGENT"
+  },
+  {
+   "date": "2008-10-01",
+   "type": "reassignment",
+   "title": "Assigned to COMPOSITECH, INC."
+  },
+  {
+   "date": "2008-10-06",
+   "type": "reassignment",
+   "title": "Assigned to GENERAL ELECTRIC CAPITAL CORPORATION, AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2011-06-30",
+   "type": "reassignment",
+   "title": "Assigned to COMPOSITECH, INC."
+  },
+  {
+   "date": "2011-09-02",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A. AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2011-09-02",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A., AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2013-04-19",
+   "type": "reassignment",
+   "title": "Assigned to COMPOSITECH, INC., SRAM, LLC"
+  },
+  {
+   "date": "2023-10-03",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

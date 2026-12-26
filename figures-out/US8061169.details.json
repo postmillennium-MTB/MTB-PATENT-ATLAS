@@ -1,0 +1,262 @@
+{
+ "number": "US8061169",
+ "title": "Locking system with hidden keyed access",
+ "inventors": [
+  "Linda Young"
+ ],
+ "assignee_original": [
+  "Pinhead Components Inc",
+  "Atomic 22 Limited",
+  "Ford Global Technologies, Llc",
+  "Adrian Bolosan",
+  "Schlage Lock Company Llc",
+  "Delta Cycle Corporation",
+  "Pinhead Components Inc.",
+  "施拉奇锁有限责任公司",
+  "国家电网公司",
+  "Pinhead Components Inc",
+  "浙江浦江梅花锁业集团有限公司",
+  "Mitchell A Hall",
+  "M Wiczer",
+  "Illinois Tool Works Inc.",
+  "Henry Hart",
+  "Tsao-Keng Huang",
+  "Glen Burlingame",
+  "Mccarroll Clark",
+  "Hydra-Shield Manufacturing, Inc.",
+  "Chang-Jie Industrial Co., Ltd.",
+  "Su Mao C",
+  "Jaw; Chin-Woei",
+  "Hsieh; Chen-Kuei",
+  "Ding-Chiang; Ma",
+  "Pinhead Components Inc.",
+  "Nicodemus Wayne F.",
+  "Stefano Ognissanti",
+  "Fu-An Lee",
+  "Meng-Fu Chen",
+  "& Son, Inc.",
+  "Kun-Yu Wu",
+  "Tsan-Lin Chang",
+  "Shih-Te Liu",
+  "Mitchell A Hall",
+  "M Wiczer",
+  "Illinois Tool Works Inc.",
+  "Henry Hart",
+  "Tsao-Keng Huang",
+  "Glen Burlingame",
+  "Mccarroll Clark",
+  "Hydra-Shield Manufacturing, Inc.",
+  "Chang-Jie Industrial Co., Ltd.",
+  "Su Mao C",
+  "Hsieh; Chen-Kuei",
+  "Jaw; Chin-Woei",
+  "Ding-Chiang; Ma",
+  "Pinhead Components Inc.",
+  "& Son, Inc.",
+  "Nicodemus Wayne F.",
+  "Stefano Ognissanti",
+  "Meng-Fu Chen",
+  "Fu-An Lee",
+  "Kun-Yu Wu",
+  "Shih-Te Liu",
+  "Tsan-Lin Chang",
+  "Atomic 22 Limited",
+  "Ford Global Technologies, Llc",
+  "Schlage Lock Company Llc",
+  "Schlage Lock Company Llc",
+  "Schlage Lock Company Llc",
+  "Schlage Lock Company Llc",
+  "Adrian Bolosan",
+  "Delta Cycle Corporation",
+  "Pinhead Components Inc."
+ ],
+ "assignee_current": [
+  "Pinhead Components Inc"
+ ],
+ "application": "US12/067,144",
+ "priority_date": "2005-09-15",
+ "filing_date": "2006-09-15",
+ "publication_date": "2011-11-22",
+ "grant_date": "2011-11-22",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2028-09-12",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "The present invention provides a locking system that is more secure and theft resistant than traditional key and cylinder systems. A hidden locking system is provided where access to the locking mechanism is hidden from view and cannot be rotated or engaged by screwdrivers, pens or other common tools. In another aspect the present a primary and all related secondary locking systems on an object such as a bicycle. In a further aspect the present invention provides lockup in applications where large and bulky key and cylinder systems are not possible or practical.",
+ "family": [
+  "AU2006291929A1",
+  "EP1943403A1",
+  "EP1943403A4",
+  "EP1943403B1",
+  "US20080223095A1",
+  "US8061169B2",
+  "WO2007030942A1"
+ ],
+ "cites": [
+  {
+   "pn": "US3343386A",
+   "title": "Anti-probe device for key locks"
+  },
+  {
+   "pn": "US3765199A",
+   "title": "Lock anti-pick device"
+  },
+  {
+   "pn": "US4125051A",
+   "title": "Tamperproof fastener"
+  },
+  {
+   "pn": "US4302137A",
+   "title": "Anti-tamper fastening means"
+  },
+  {
+   "pn": "EP0064087A1",
+   "title": "Cylinder lock resistant to picking"
+  },
+  {
+   "pn": "US4584855A",
+   "title": "Pick-proof locking system"
+  },
+  {
+   "pn": "US4686840A",
+   "title": "Lock guard"
+  },
+  {
+   "pn": "US5033501A",
+   "title": "Fire hydrant cap and actuating tool therefor"
+  },
+  {
+   "pn": "US5195340A",
+   "title": "Padlock device lockable by pushing"
+  },
+  {
+   "pn": "US5331830A",
+   "title": "Cylindrical lock"
+  },
+  {
+   "pn": "US5406812A",
+   "title": "Structure of bicycle lock"
+  },
+  {
+   "pn": "US5488845A",
+   "title": "Single insertion locking U-shaped padlock structure"
+  },
+  {
+   "pn": "US6055833A",
+   "title": "Plug lock"
+  },
+  {
+   "pn": "US6341927B2",
+   "title": "Tamper reistant fastener"
+  },
+  {
+   "pn": "US20030019259A1",
+   "title": "Retainer lock"
+  },
+  {
+   "pn": "WO2004076269A1",
+   "title": "Multipurpose support system for motorcycle equipment"
+  },
+  {
+   "pn": "US7007522B1",
+   "title": "Lock"
+  },
+  {
+   "pn": "US7013686B1",
+   "title": "Motorbike lock"
+  },
+  {
+   "pn": "US7043949B2",
+   "title": "Child proof key for barrel-housed gun lock"
+  },
+  {
+   "pn": "US20100024497A1",
+   "title": "Lock assembly with picking resistant shield"
+  },
+  {
+   "pn": "US20100326149A1",
+   "title": "Lock Device Having A Hidden Locking Unit"
+  },
+  {
+   "pn": "US7866194B2",
+   "title": "Unlocking device for concealing keyhole of lock"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US9004836B2",
+   "title": "Security fastener"
+  },
+  {
+   "pn": "US9593514B2",
+   "title": "Seamless exterior handle for a vehicle door"
+  },
+  {
+   "pn": "US9630670B2",
+   "title": "Bicycle safe system"
+  },
+  {
+   "pn": "US9670698B2",
+   "title": "Hoop lock with anti-rotation features"
+  },
+  {
+   "pn": "US10005320B2",
+   "title": "Bicycle skewer rod and lock assembly"
+  },
+  {
+   "pn": "US10053171B1",
+   "title": "Anti-theft device for bicycle lock"
+  }
+ ],
+ "events": [
+  {
+   "date": "2005-09-15",
+   "type": "external-priority",
+   "title": "Priority claimed from CA 2519843"
+  },
+  {
+   "date": "2006-08-25",
+   "type": "external-priority",
+   "title": "Priority claimed from CA 2557223"
+  },
+  {
+   "date": "2006-09-15",
+   "type": "filed",
+   "title": "Application filed by Pinhead Components Inc"
+  },
+  {
+   "date": "2008-03-31",
+   "type": "reassignment",
+   "title": "Assigned to PINHEAD COMPONENTS INC."
+  },
+  {
+   "date": "2008-09-18",
+   "type": "publication",
+   "title": "Publication of US20080223095A1"
+  },
+  {
+   "date": "2011-11-22",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2011-11-22",
+   "type": "publication",
+   "title": "Publication of US8061169B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  },
+  {
+   "date": "2028-09-12",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

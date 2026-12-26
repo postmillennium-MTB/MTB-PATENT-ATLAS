@@ -1,0 +1,216 @@
+{
+ "number": "US7896381",
+ "title": "Bicycle wheel assembly",
+ "inventors": [
+  "Brad J. Addink"
+ ],
+ "assignee_original": [
+  "Trek Bicycle Corp",
+  "Ford Global Technologies, Llc",
+  "Fox Factory, Inc.",
+  "Fairly Bike Mfg Co Ltd",
+  "Sram, Llc",
+  "Maeda Industries, Ltd.",
+  "Gaul Richard K",
+  "Sakae Ringyo Co., Ltd.",
+  "Shimano Inc.",
+  "Ashman; J. Leonard",
+  "Rockshox, Inc.",
+  "Shimano, Inc.",
+  "Rockshox, Inc.",
+  "Marzocchi, S.P.A.",
+  "Baldwin Kenneth William",
+  "Shimano Inc.",
+  "Sram Corporation",
+  "Campagnolo, S.R.L.",
+  "Karlheinz Nicolai",
+  "Honda Motor Co., Ltd.",
+  "David Montague",
+  "Shimano Inc.",
+  "Kun Teng Industry Co., Ltd.",
+  "Sony Corp",
+  "Hewlett-Packard Company",
+  "Advanced Lcd Technologies Development Center Co Ltd",
+  "Scrabeck Larry D",
+  "Maeda Industries, Ltd.",
+  "Gaul Richard K",
+  "Sakae Ringyo Co., Ltd.",
+  "Shimano Inc.",
+  "Ashman; J. Leonard",
+  "Ashman; J. Leonard",
+  "Shimano, Inc.",
+  "Rockshox, Inc.",
+  "Rockshox, Inc.",
+  "Marzocchi S.P.A.",
+  "Marzocchi, S.P.A.",
+  "Marzocchi, S.P.A.",
+  "Baldwin Kenneth William",
+  "Honda Motor Co., Ltd.",
+  "Shimano Inc.",
+  "Sram Corporation",
+  "Sram Corporation",
+  "Campagnolo, S.R.L.",
+  "Karlheinz Nicolai",
+  "David Montague",
+  "David Montague",
+  "Shimano Inc.",
+  "Kun Teng Industry Co., Ltd.",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc."
+ ],
+ "assignee_current": [
+  "Trek Bicycle Corp"
+ ],
+ "application": "US12/052,208",
+ "priority_date": "2008-03-20",
+ "filing_date": "2008-03-20",
+ "publication_date": "2011-03-01",
+ "grant_date": "2011-03-01",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2028-11-24",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A wheel assembly, which is particularly applicable to bicycles, includes a hub, a pair of laterally spaced bearings, and is constructed to cooperate with a frame of a bicycle. The bearings include an outer race that is directly engaged with the hub. An inner race of each bearing is constructed to directly receive a portion of the bicycle frame such that the wheel is supported by direct interaction of the bicycle frame and the bearing members. Optionally, a hollow axle may extend between adjacent bearings to further enhance the lateral stiffness of the wheel assembly.",
+ "family": [
+  "US20090236818A1",
+  "US7896381B2"
+ ],
+ "cites": [
+  {
+   "pn": "US4400038A",
+   "title": "Quick-release type hub for bicycles"
+  },
+  {
+   "pn": "US4964287A",
+   "title": "Quick-release bicycle axle assembly"
+  },
+  {
+   "pn": "US5096215A",
+   "title": "Fork end of a bicycle"
+  },
+  {
+   "pn": "US5531510A",
+   "title": "Hub mechanism for a bicycle"
+  },
+  {
+   "pn": "US5549315A",
+   "title": "Apparatus for mounting a cycle wheel"
+  },
+  {
+   "pn": "WO1998050268A1",
+   "title": "Apparatus and method for attaching a bicycle wheel to a bicycle"
+  },
+  {
+   "pn": "US5909931A",
+   "title": "Bicycle hub"
+  },
+  {
+   "pn": "US5984423A",
+   "title": "Wheel hub retaining device"
+  },
+  {
+   "pn": "US6296322B1",
+   "title": "Quick release dropout and wheel hub assembly"
+  },
+  {
+   "pn": "US20040036251A1",
+   "title": "Cycle wheel mounting, components thereof and cycle including wheel mounting"
+  },
+  {
+   "pn": "US20040189112A1",
+   "title": "Bicycle hub"
+  },
+  {
+   "pn": "US20050110335A1",
+   "title": "Axle assembly for mounting a wheel to a vehicle"
+  },
+  {
+   "pn": "US20050264097A1",
+   "title": "Releasably locking device for a bicycle component, in particular for a wheel, and clamping element for the same"
+  },
+  {
+   "pn": "US20060158022A1",
+   "title": "Rear wheel and rear wheel hub for bicycles"
+  },
+  {
+   "pn": "US7097259B2",
+   "title": "Wheel structure and wheel mounting method"
+  },
+  {
+   "pn": "US20070052286A1",
+   "title": "Quick release bicycle wheel"
+  },
+  {
+   "pn": "US20070252427A1",
+   "title": "Bicycle hub"
+  },
+  {
+   "pn": "US7484609B2",
+   "title": "Hub assembly for a bicycle"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20160016634A1",
+   "title": "Wheel coupling"
+  },
+  {
+   "pn": "US20230002003A1",
+   "title": "Adjustable axle retaining structure"
+  }
+ ],
+ "events": [
+  {
+   "date": "2008-03-20",
+   "type": "filed",
+   "title": "Application filed by Trek Bicycle Corp"
+  },
+  {
+   "date": "2008-03-20",
+   "type": "priority",
+   "title": "Priority to US12/052,208"
+  },
+  {
+   "date": "2008-03-20",
+   "type": "reassignment",
+   "title": "Assigned to TREK BICYCLE CORPORATION"
+  },
+  {
+   "date": "2009-04-15",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A., AS COLLATERAL AGENT FOR THE LENDERS AND FOR THE HOLDERS OF THE NOTES"
+  },
+  {
+   "date": "2009-09-24",
+   "type": "publication",
+   "title": "Publication of US20090236818A1"
+  },
+  {
+   "date": "2011-03-01",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2011-03-01",
+   "type": "publication",
+   "title": "Publication of US7896381B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2028-11-24",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}
