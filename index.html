@@ -1151,7 +1151,6 @@ html,body{overflow-x:hidden;max-width:100%}
   .meta{gap:var(--sp-2)}
   .gp,.gp-secondary{font-size:var(--fs-sm)}
   .bars{height:44px;gap:2px}
-  .bar{min-width:2px} /* let a long run of years shrink to fit instead of running off the screen */
   /* Keep labels at a readable size on phones rather than shrinking them;
      renderBars() thins out which bars get a label so they don't collide. */
   .bar .blabel{font-size:var(--fs-2xs);padding-top:3px}
@@ -9883,7 +9882,9 @@ function renderBars(list){
   /* On narrow screens there isn't room for a label under every bar, so we show
      decade markers only. Recomputed each render; a resize listener re-renders. */
   const narrow = (typeof window!=="undefined" && window.innerWidth) ? window.innerWidth<NARROW_BREAKPOINT_PX : false;
-  const minW=stepYr===1?"3px":stepYr===2?"5px":"8px";
+  /* On phones the bars may get as thin as needed: a fixed minimum ran the last years off the screen. */
+  const minW=narrow?"1px":stepYr===1?"3px":stepYr===2?"5px":"8px";
+  bars.style.gap=narrow&&stepYr===1?"1px":"";
   const max=Math.max(...eras.map(e=>D.filter(d=>d.y>=e.from&&d.y<=e.to).length),1);
   /* Empty brackets are skipped rather than drawn, which would otherwise place
      the 1880s-90s cluster flush against 1974 as if they were adjacent. Where a
