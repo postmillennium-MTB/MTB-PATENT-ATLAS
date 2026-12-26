@@ -1,0 +1,234 @@
+{
+ "number": "US5941514",
+ "title": "Truss element positioning clamp",
+ "inventors": [
+  "Terry E. Burcaw"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Mitek Holdings, Inc.",
+  "Ajax Technology Centre Pty Ltd.",
+  "Mitek Holdings",
+  "Sean Hubbard",
+  "Mitek Holdings, Inc.",
+  "Mitek Holdings, Inc.",
+  "Mitek Holdings, Inc.",
+  "David Parrish",
+  "Itw Australia Pty Ltd",
+  "Henry Wang",
+  "Nucor Corporation",
+  "Potter Christian J",
+  "France Telecom",
+  "Superior Industrial Services",
+  "Truss Industry Production Systems, Inc.",
+  "Edward G. Joseph",
+  "Henry Wang",
+  "Henry Wang",
+  "Nucor Corporation",
+  "Illinois Tool Works Inc.",
+  "Tronic Tooling Corp",
+  "Weaver Austin S",
+  "Mount Shamrock Pty Ltd.",
+  "Rogers; William H.",
+  "Tronic Tooling Corp",
+  "Weaver Austin S",
+  "Mount Shamrock Pty Ltd.",
+  "Rogers; William H.",
+  "Ajax Technology Centre Pty Ltd.",
+  "Mitek Holdings",
+  "Mitek Holdings, Inc.",
+  "Mitek Holdings, Inc.",
+  "David Parrish",
+  "A & P Ag Structures, Inc.",
+  "Itw Australia Pty Ltd",
+  "Sean Hubbard",
+  "Sean Hubbard",
+  "Columbia Insurance Company",
+  "Columbia Insurance Company",
+  "Truss Industry Production Systems, Inc.",
+  "Mitek Holdings, Inc.",
+  "Mitek Holdings, Inc.",
+  "Mitek Holdings, Inc.",
+  "Mitek Holdings, Inc.",
+  "Henry Wang",
+  "Micro Jig, Inc.",
+  "Nucor Corporation",
+  "Nucor Corporation",
+  "Nucor Corporation",
+  "Nucor Corporation",
+  "Potter Christian J",
+  "Christian Jason Potter",
+  "France Telecom",
+  "France Telecom",
+  "Edward G. Joseph",
+  "Edward G. Joseph",
+  "Joe's Eats, Llc",
+  "Joe's Eats, Llc",
+  "Superior Industrial Services",
+  "Superior Industrial Services",
+  "Superior Industrial Services",
+  "Illinois Tool Works Inc.",
+  "Henry Wang",
+  "Nucor Corporation",
+  "Nucor Corporation",
+  "Nucor Corporation",
+  "Henry Wang"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US09/018,037",
+ "priority_date": "1998-02-03",
+ "filing_date": "1998-02-03",
+ "publication_date": "1999-08-24",
+ "grant_date": "1999-08-24",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2018-02-03",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A truss element positioning clamp for use on a truss fabrication table to position a truss element in a preselected position comprising a clamp chassis slideably disposed over a clamping channel formed in the surface of the truss fabrication table including a truss stop operatively disposed on the upper surface of the clamp chassis to selectively engage and position the truss element of a truss having at least one guide member formed on the clamp chassis and disposed within the clamping channel to prevent rotation of the truss element positioning clamp relative to the clamping channel and a clamp stop movably coupled to the clamp chassis extending into the interior of the clamping channel and selectively movable between a first position and a second position such that when the clamp stop is in the first position the clamp stop is disengaged from the inner surface of the clamping channel whereby the truss element positioning clamp may be positioned longitudinally along the length of the clamping channel and when the clamp stop is in the second position the clamp stop engages the inner surface of the clamping channel preventing movement of the truss element positioning clamp to retai",
+ "family": [
+  "US5941514A"
+ ],
+ "cites": [
+  {
+   "pn": "US2850926A",
+   "title": "Vise"
+  },
+  {
+   "pn": "US5085414A",
+   "title": "Jig for forming trusses and the like"
+  },
+  {
+   "pn": "US5608970A",
+   "title": "Quick release truss clamp and method"
+  },
+  {
+   "pn": "US5816300A",
+   "title": "Woodworking jig"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "WO2000059695A1",
+   "title": "Truss jigging system"
+  },
+  {
+   "pn": "US6267365B1",
+   "title": "Truss jigging/pressing systems"
+  },
+  {
+   "pn": "US6702269B1",
+   "title": "Truss jigging system"
+  },
+  {
+   "pn": "US20040119219A1",
+   "title": "Truss assembly table with wedge set stop members"
+  },
+  {
+   "pn": "US20040206019A1",
+   "title": "Adjustable locator for assembly of trusses"
+  },
+  {
+   "pn": "US6834470B2",
+   "title": "Structural framework, method of forming the framework and webs therefor"
+  },
+  {
+   "pn": "US20050073079A1",
+   "title": "Portable locator for assembly of trusses"
+  },
+  {
+   "pn": "US20050072045A1",
+   "title": "Support structure for trellis system"
+  },
+  {
+   "pn": "AU785224B2",
+   "title": "Truss jigging/pressing systems"
+  },
+  {
+   "pn": "US20080083311A1",
+   "title": "Adjustable Guide Bar for Woodworking Table Slot"
+  },
+  {
+   "pn": "US20090289403A1",
+   "title": "Rigging table for assembling trusses and method of use thereof"
+  },
+  {
+   "pn": "US20110067541A1",
+   "title": "Apparatus for conveying a workpiece to make a straight-line cut"
+  },
+  {
+   "pn": "US20120187354A1",
+   "title": "Transmission cable installation device"
+  },
+  {
+   "pn": "US20130221591A1",
+   "title": "Fixture and method of welding locomotive sills"
+  },
+  {
+   "pn": "US8573574B1",
+   "title": "Automatic truss jig setting system"
+  },
+  {
+   "pn": "US20170284098A1",
+   "title": "Apparatus and methods for truss assembly"
+  },
+  {
+   "pn": "US11548108B1",
+   "title": "Zeroplay miter bar"
+  },
+  {
+   "pn": "US11565361B2",
+   "title": "Blade cleaner"
+  },
+  {
+   "pn": "US11920347B2",
+   "title": "Joist table systems and methods"
+  },
+  {
+   "pn": "AU2020267190B2",
+   "title": "Jigging systems for fabricating timber frames and applying attachments to members thereof"
+  }
+ ],
+ "events": [
+  {
+   "date": "1998-02-03",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "1998-02-03",
+   "type": "priority",
+   "title": "Priority to US09/018,037"
+  },
+  {
+   "date": "1999-05-08",
+   "type": "priority",
+   "title": "Priority to US09/307,411"
+  },
+  {
+   "date": "1999-08-24",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1999-08-24",
+   "type": "publication",
+   "title": "Publication of US5941514A"
+  },
+  {
+   "date": "2018-02-03",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}

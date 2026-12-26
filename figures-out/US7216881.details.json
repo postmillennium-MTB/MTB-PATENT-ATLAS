@@ -1,0 +1,184 @@
+{
+ "number": "US7216881",
+ "title": "Cable guide for a bicycle suspension fork",
+ "inventors": [
+  "Kevin Wesling"
+ ],
+ "assignee_original": [
+  "SRAM LLC",
+  "Cycling Sports Group, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Alan Cote",
+  "Denk Engineering Gmbh",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Chen; Tse-Min",
+  "Ah-Pin Lin",
+  "Kuo; Yung-Pin",
+  "Shimano Inc.",
+  "Kuo Yung-Pin",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Chen; Tse-Min",
+  "Kuo; Yung-Pin",
+  "Ah-Pin Lin",
+  "Shimano Inc.",
+  "Kuo Yung-Pin",
+  "Cycling Sports Group, Inc.",
+  "Cycling Sports Group, Inc.",
+  "Cycling Sports Group, Inc.",
+  "Cycling Sports Group, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Alan Cote",
+  "Alan Cote"
+ ],
+ "assignee_current": [
+  "SRAM LLC"
+ ],
+ "application": "US10/707,136",
+ "priority_date": "2003-11-21",
+ "filing_date": "2003-11-21",
+ "publication_date": "2007-05-15",
+ "grant_date": "2007-05-15",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2024-03-28",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A cable guide routing a control cable that extends between an actuator and a suspension system having a crown connecting two parallel tubular bodies to a steerer tube. The cable guide includes a housing formed on the crown and having a bore extending therethrough for receiving the control cable. The suspension system includes a spool located on an end of one of the tubular bodies for winding and unwinding the control cable. The housing is configured on the suspension system such that a portion of the control cable extending between the housing and the spool lies substantially in a plane of the spool. So configured, friction is minimized.",
+ "family": [
+  "US20050110238A1",
+  "US7216881B2"
+ ],
+ "cites": [
+  {
+   "pn": "US4766982A",
+   "title": "Apparatus for supporting and driving wheel angular deceleration sensor"
+  },
+  {
+   "pn": "US5435208A",
+   "title": "Balancing structure of brake cables hoisting seat of bicycle"
+  },
+  {
+   "pn": "US5484032A",
+   "title": "Hanger device to be used in a bicycle brake assembly"
+  },
+  {
+   "pn": "US5560260A",
+   "title": "Connector for engaging brake cables"
+  },
+  {
+   "pn": "US6609722B1",
+   "title": "Bicycle crown or crown cover with electrical connector support"
+  },
+  {
+   "pn": "US6767024B1",
+   "title": "Front suspension system with lock device"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20100230926A1",
+   "title": "Unitary crown fork assembly and method of fabrication"
+  },
+  {
+   "pn": "US20110062679A1",
+   "title": "Bicycle suspension having stroke and damper adjustment"
+  },
+  {
+   "pn": "US20110084464A1",
+   "title": "Adjustable bicycle suspension system"
+  },
+  {
+   "pn": "US20120153092A1",
+   "title": "Bicycle Brake Cable Hanger"
+  }
+ ],
+ "events": [
+  {
+   "date": "2003-11-21",
+   "type": "filed",
+   "title": "Application filed by SRAM LLC"
+  },
+  {
+   "date": "2003-11-21",
+   "type": "priority",
+   "title": "Priority to US10/707,136"
+  },
+  {
+   "date": "2003-11-21",
+   "type": "reassignment",
+   "title": "Assigned to SRAM CORPORATION"
+  },
+  {
+   "date": "2005-05-26",
+   "type": "publication",
+   "title": "Publication of US20050110238A1"
+  },
+  {
+   "date": "2007-05-15",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2007-05-15",
+   "type": "publication",
+   "title": "Publication of US7216881B2"
+  },
+  {
+   "date": "2007-11-14",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK N.A., AS AGENT"
+  },
+  {
+   "date": "2008-10-01",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2008-10-01",
+   "type": "reassignment",
+   "title": "Assigned to SRAM CORPORATION"
+  },
+  {
+   "date": "2008-10-03",
+   "type": "reassignment",
+   "title": "Assigned to GENERAL ELECTRIC CAPITAL CORPORATION, AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2011-06-30",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2011-09-02",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A. AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2011-09-02",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A., AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2013-04-19",
+   "type": "reassignment",
+   "title": "Assigned to COMPOSITECH, INC., SRAM, LLC"
+  },
+  {
+   "date": "2024-03-28",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "number": "US7607675",
+ "title": "Suspension fork for bicycle",
+ "inventors": [
+  "Yoshihisa Iwasaki"
+ ],
+ "assignee_original": [
+  "Sakae Engr Inc",
+  "Beck Jeremy M",
+  "Tokico Ltd.",
+  "株式会社丹下",
+  "Jeeng-Neng Fan",
+  "Akira Kojima",
+  "Tokico Ltd.",
+  "株式会社丹下",
+  "Jeeng-Neng Fan",
+  "Akira Kojima",
+  "Beck Jeremy M",
+  "Illinois Tool Works Inc."
+ ],
+ "assignee_current": [
+  "Sakae Engr Inc"
+ ],
+ "application": "US11/792,872",
+ "priority_date": "2005-03-07",
+ "filing_date": "2005-03-07",
+ "publication_date": "2009-10-27",
+ "grant_date": "2009-10-27",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2025-08-12",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A fixed member is non-rotatably attached to a suspension fork, and a rotatably installed movable member is attached to the fixed member so as to be operable in the up-down direction. An index mechanism enables the state of the movable member to be selected from either a state in which the movable member is movable in the up-down direction or a state in which the movable member is not movable in the up-down direction. The index mechanism is adapted so that, in the middle of the states, it cannot hold the relative positional relationship between the fixed member and the movable member. The suspension fork for a bicycle is inexpensive, easy to produce, and has a reliable lock function.",
+ "family": [
+  "CN101193791A",
+  "CN101193791B",
+  "DE112005003371T5",
+  "US20080001382A1",
+  "US7607675B2",
+  "WO2006095407A1"
+ ],
+ "cites": [
+  {
+   "pn": "JPS49111342A",
+   "title": ""
+  },
+  {
+   "pn": "US3979109A",
+   "title": "Locking device in gas spring"
+  },
+  {
+   "pn": "JP3022037U",
+   "title": "Bicycle suspension"
+  },
+  {
+   "pn": "US6260870B1",
+   "title": "Structure telescopic-type front fork cushion for bicycles"
+  },
+  {
+   "pn": "JP2004345366A",
+   "title": "Suspension device"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20070045978A1",
+   "title": "Decoupling stabilizer and system"
+  }
+ ],
+ "events": [
+  {
+   "date": "2005-03-07",
+   "type": "filed",
+   "title": "Application filed by Sakae Engr Inc"
+  },
+  {
+   "date": "2007-06-12",
+   "type": "reassignment",
+   "title": "Assigned to SAKAE ENGINEERING INC."
+  },
+  {
+   "date": "2008-01-03",
+   "type": "publication",
+   "title": "Publication of US20080001382A1"
+  },
+  {
+   "date": "2009-10-27",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2009-10-27",
+   "type": "publication",
+   "title": "Publication of US7607675B2"
+  },
+  {
+   "date": "2025-08-12",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}

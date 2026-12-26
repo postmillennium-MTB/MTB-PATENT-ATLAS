@@ -1,0 +1,550 @@
+{
+ "number": "US6217039",
+ "title": "Adjustable skate",
+ "inventors": [
+  "Robert A. Iverson",
+  "Henry T. Chen"
+ ],
+ "assignee_original": [
+  "Minson Enterprises Co Ltd",
+  "Yu Tze Gien",
+  "European Sports Enterprise Co., Ltd.",
+  "Chien-Min Sung",
+  "Benetton Group S.P.A.",
+  "Minson Enterprises Co., Ltd.",
+  "Far Great Plastics Ind Co Ltd",
+  "Ting-Hsing Chen",
+  "Wegener Andreas C.",
+  "Nordica S.P.A.",
+  "Mike Soo",
+  "Mike Soo",
+  "Minson Enterprises Co., Ltd.",
+  "Haugen Darrin John",
+  "Strapper Skates, Inc.",
+  "Chao Hsieh",
+  "Ting-Hsing Chen",
+  "K-2 Corporation",
+  "Minson Enterprises Co., Ltd.",
+  "Atomic Austria Gmbh",
+  "Wang-Chuan Chen",
+  "Skis Rossignol Sa",
+  "Mike Soo",
+  "Green Brian J",
+  "Triskate Technology, Llc",
+  "Triskate Technology, Llc",
+  "Cardiff Sport Technologies, Llc",
+  "Cardiff Sport Technologies, Llc",
+  "Weimin Hua",
+  "Tze-Hsuan YANG",
+  "Mizuno Usa, Inc.",
+  "Charles U Bosley",
+  "Joseph M Affronte",
+  "Norman B Smith",
+  "Ludwig Samuel",
+  "John P Mantos",
+  "Rosenzweig Julius",
+  "Blanklette Corp",
+  "Helmuth F Schneider",
+  "Ainsworth Harold",
+  "Rowena N Rigsby",
+  "Jeanne B Mckeon",
+  "Rowena N Rigsby",
+  "Sachs Maxwell",
+  "Harold H. England",
+  "L Simister",
+  "Messrs. Adidas Sportschuhfabriken Adi Dassler Kg",
+  "Atsuyoshi Shiina",
+  "Albert Mandel",
+  "Rossman Robert A",
+  "Scherz Hans Rudi",
+  "Consolidated Foods Corporation",
+  "Vullierme Sa",
+  "Trend Products Group",
+  "Pack Roger N",
+  "Slingshot Corporation",
+  "Aluxa Ag",
+  "Bis Broadcast Television Syste",
+  "Wong Jack",
+  "Gierveld Beheer B.V.",
+  "Hyde Athletic Industries, Inc.",
+  "Nordica S.P.A.",
+  "K-2 Corporation",
+  "Macpod Enterprises Ltd.",
+  "Roces S.R.L.",
+  "Yuh Jou Co., Ltd.",
+  "Young; Gang",
+  "Lu; Jinny",
+  "Rollerblade, Inc.",
+  "Arai; Kazuyuki",
+  "Huang; Yu-Lin",
+  "Chang; Sheng-Hsiung",
+  "Tai-Yuan Tsai",
+  "Bauer Italia S.P.A.",
+  "Sachs Maxwell",
+  "Charles U Bosley",
+  "Joseph M Affronte",
+  "Norman B Smith",
+  "Ludwig Samuel",
+  "John P Mantos",
+  "Rosenzweig Julius",
+  "Blanklette Corp",
+  "Helmuth F Schneider",
+  "Ainsworth Harold",
+  "Jeanne B Mckeon",
+  "Rowena N Rigsby",
+  "Rowena N Rigsby",
+  "Harold H. England",
+  "L Simister",
+  "Messrs. Adidas Sportschuhfabriken Adi Dassler Kg",
+  "Scherz Hans Rudi",
+  "Atsuyoshi Shiina",
+  "Albert Mandel",
+  "Rossman Robert A",
+  "Trend Products Group",
+  "Consolidated Foods Corporation",
+  "Vullierme Sa",
+  "Pack Roger N",
+  "Aluxa Ag",
+  "Slingshot Corporation",
+  "Macpod Enterprises Ltd.",
+  "Bis Broadcast Television Syste",
+  "Wong Jack",
+  "Nordica S.P.A.",
+  "Gierveld Beheer B.V.",
+  "Roces S.R.L.",
+  "Hyde Athletic Industries, Inc.",
+  "K-2 Corporation",
+  "Yuh Jou Co., Ltd.",
+  "Arai; Kazuyuki",
+  "Rollerblade, Inc.",
+  "Rollerblade, Inc.",
+  "Young; Gang",
+  "Bauer Italia S.P.A.",
+  "Lu; Jinny",
+  "Chang; Sheng-Hsiung",
+  "Huang; Yu-Lin",
+  "Tai-Yuan Tsai",
+  "Minson Enterprises Co., Ltd.",
+  "Minson Enterprises, Co. Ltd.",
+  "Minson Enterprises Co., Ltd.",
+  "Chien-Min Sung",
+  "Chien-Min Sung",
+  "Benetton Group S.P.A.",
+  "Yu Tze Gien",
+  "Skis Rossignol Sa",
+  "K-2 Corporation",
+  "K-2 Corporation",
+  "K-2 Corporation",
+  "Haugen Darrin John",
+  "K-2 Corporation",
+  "European Sports Enterprise Co., Ltd.",
+  "Far Great Plastics Ind Co Ltd",
+  "Far Great Plastics Ind Co Ltd",
+  "Ting-Hsing Chen",
+  "Andreas C. Wegener",
+  "Wegener Andreas C.",
+  "NORDICA S.p.A",
+  "Nordica S.P.A.",
+  "Mike Soo",
+  "Mike Soo",
+  "Mike Soo",
+  "Minson Enterprises Co., Ltd.",
+  "Minson Enterprises Co., Ltd.",
+  "Green Brian J",
+  "Green Brian J",
+  "Strappers, L.L.C.",
+  "Strapper Skates, Inc.",
+  "Chao Hsieh",
+  "Chao Hsieh",
+  "Ting-Hsing Chen",
+  "K-2 Corporation",
+  "K-2公司",
+  "Atomic Austria Gmbh",
+  "Wang-Chuan Chen",
+  "Mike Soo",
+  "Triskate Technology, Llc",
+  "Triskate Technology, Llc",
+  "Triskate Technology, Llc",
+  "Brian Green",
+  "Green Brian J",
+  "Cardiff Sport Technologies, Llc",
+  "Triskate Technology, Llc",
+  "Cardiff Sport Technologies, Llc",
+  "Weimin Hua",
+  "Tze-Hsuan YANG"
+ ],
+ "assignee_current": [
+  "Minson Enterprises Co Ltd"
+ ],
+ "application": "US09/141,170",
+ "priority_date": "1998-02-02",
+ "filing_date": "1998-08-27",
+ "publication_date": "2001-04-17",
+ "grant_date": "2001-04-17",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2018-08-27",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A skate includes a boot that includes a heel portion and a toe box portion. The heel portion is disposed on a wheel holder frame that holds a plurality of ground-engaging wheels. The toe box portion is disposed slidably on the wheel holder frame and is slidable in relation to the heel portion. The heel portion includes left and right forwardly extending vamp sections that extend into the toe box portion. The toe box portion includes an inside surface that extends from a forward tip transversely and rearwardly toward the heel portion in a curved fashion. The vamp sections engage the inside surface of the toe box portion such that the vamp sections are flexed inwardly or outwardly as the toe box is slid on the wheel holder frame thereby varying the width and the length of the boot.",
+ "family": [
+  "US20010015534A1",
+  "US6217039B1"
+ ],
+ "cites": [
+  {
+   "pn": "US831210A",
+   "title": "Adjustable slipper."
+  },
+  {
+   "pn": "US2009684A",
+   "title": "Adjustable shoe"
+  },
+  {
+   "pn": "US2112052A",
+   "title": "Shoe construction"
+  },
+  {
+   "pn": "US2391720A",
+   "title": "Footwear"
+  },
+  {
+   "pn": "US2497175A",
+   "title": "Shoe construction"
+  },
+  {
+   "pn": "US2523449A",
+   "title": "Adjustable foot covering"
+  },
+  {
+   "pn": "US2603889A",
+   "title": "Shoe"
+  },
+  {
+   "pn": "US2734284A",
+   "title": "Seurbom"
+  },
+  {
+   "pn": "US2745196A",
+   "title": "Shoe construction"
+  },
+  {
+   "pn": "US2746117A",
+   "title": "Tentering machines"
+  },
+  {
+   "pn": "US3027658A",
+   "title": "Expansible shoe"
+  },
+  {
+   "pn": "US3045367A",
+   "title": "Infant's shoe protector"
+  },
+  {
+   "pn": "US3058241A",
+   "title": "Expansible shoe"
+  },
+  {
+   "pn": "CA714751A",
+   "title": "Footwear"
+  },
+  {
+   "pn": "US3389481A",
+   "title": "Expandable shoe"
+  },
+  {
+   "pn": "US3744163A",
+   "title": "Baby expansion-slipper"
+  },
+  {
+   "pn": "US3993318A",
+   "title": "Roller-skate"
+  },
+  {
+   "pn": "US3997985A",
+   "title": "Stretchable shoe"
+  },
+  {
+   "pn": "US4060918A",
+   "title": "Longitudinally expandable shoe"
+  },
+  {
+   "pn": "US4083128A",
+   "title": "Adjustable boot"
+  },
+  {
+   "pn": "US4126323A",
+   "title": "Skate boot"
+  },
+  {
+   "pn": "US4554749A",
+   "title": "Slipper"
+  },
+  {
+   "pn": "FR2584936A1",
+   "title": "WHEEL WITH CASTERS OF PLASTIC MATERIAL"
+  },
+  {
+   "pn": "USRE32346E",
+   "title": "Trainer/learner skate"
+  },
+  {
+   "pn": "US4839972A",
+   "title": "Footwear with pivotal toe"
+  },
+  {
+   "pn": "US4944099A",
+   "title": "Expandable outsole"
+  },
+  {
+   "pn": "US4998358A",
+   "title": "Size-adjustable ski boot"
+  },
+  {
+   "pn": "FR2658371A1",
+   "title": "CIRCUIT ARRANGEMENT FOR PRODUCING A TORQUE SIGNAL WITH A REFERENCE SIGNAL, PARTICULARLY APPLICABLE TO DIGITAL VIDEO TECHNIQUE."
+  },
+  {
+   "pn": "FR2672812A1",
+   "title": "EXTENSIBLE CASTER SKATE."
+  },
+  {
+   "pn": "US5388846A",
+   "title": "Frame for a skate, method for the manufacture thereof, skating shoe and skate"
+  },
+  {
+   "pn": "US5400484A",
+   "title": "Adjustable roller skate"
+  },
+  {
+   "pn": "US5408763A",
+   "title": "Skate with aligned wheels having an adjustable quarter"
+  },
+  {
+   "pn": "US5452907A",
+   "title": "Skate with adjustable base and frame"
+  },
+  {
+   "pn": "US5459949A",
+   "title": "Fit and support system for the foot"
+  },
+  {
+   "pn": "US5475936A",
+   "title": "Skate with aligned wheels"
+  },
+  {
+   "pn": "US5484149A",
+   "title": "Adjustable roller skate structure"
+  },
+  {
+   "pn": "US5498009A",
+   "title": "Ice skate with an extendible sole plate"
+  },
+  {
+   "pn": "US5645288A",
+   "title": "Size adjustable in-line roller skate"
+  },
+  {
+   "pn": "US5678833A",
+   "title": "Adjustable fit in-line skate"
+  },
+  {
+   "pn": "US5682687A",
+   "title": "Size adjustable shoes"
+  },
+  {
+   "pn": "US5741018A",
+   "title": "Adjustable roller skate boot device"
+  },
+  {
+   "pn": "US5836592A",
+   "title": "Structure for in-line roller skates"
+  },
+  {
+   "pn": "US5842293A",
+   "title": "Adjustable shoe for in-line skate"
+  },
+  {
+   "pn": "US5934693A",
+   "title": "Skate structure, particularly for an in-line roller skate"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6315305B1",
+   "title": "Snowboard binding having adjustable toe"
+  },
+  {
+   "pn": "US6450510B1",
+   "title": "In-line roller skate having adjustable toe portion"
+  },
+  {
+   "pn": "US20030020244A1",
+   "title": "Wheeled skate device"
+  },
+  {
+   "pn": "US6547261B2",
+   "title": "Adjustment device, particularly for adjusting the size of an in-line roller skate"
+  },
+  {
+   "pn": "US20030116929A1",
+   "title": "Adjustable skate"
+  },
+  {
+   "pn": "GB2386563A",
+   "title": "An in-line skate adjustment device"
+  },
+  {
+   "pn": "US20040080126A1",
+   "title": "Roller skate with a micro adjustment device"
+  },
+  {
+   "pn": "US20040084862A1",
+   "title": "Adjustable in-line skate"
+  },
+  {
+   "pn": "US20040094917A1",
+   "title": "Adjustment device, particularly for adjusting the length of a skate"
+  },
+  {
+   "pn": "US6746027B1",
+   "title": "Adjustable skate having a bladder"
+  },
+  {
+   "pn": "US20040108665A1",
+   "title": "Adjustable skate"
+  },
+  {
+   "pn": "US20040119251A1",
+   "title": "Heel adjustable skate"
+  },
+  {
+   "pn": "US20040217562A1",
+   "title": "Expandable in-line skate"
+  },
+  {
+   "pn": "US20050046126A1",
+   "title": "Roller skate and wheel trucks therefor"
+  },
+  {
+   "pn": "US6883812B1",
+   "title": "Size adjustable in-line skates"
+  },
+  {
+   "pn": "US20050151331A1",
+   "title": "Roller skate with a micro adjustment device"
+  },
+  {
+   "pn": "US6918601B2",
+   "title": "Tool-less size-adjustable in-line skate"
+  },
+  {
+   "pn": "US6983942B2",
+   "title": "Adjustable skate"
+  },
+  {
+   "pn": "US20060145435A1",
+   "title": "Snowboard binding"
+  },
+  {
+   "pn": "US7144018B1",
+   "title": "In-line skate"
+  },
+  {
+   "pn": "US7216889B2",
+   "title": "Bindings for ski boots for snowboards"
+  },
+  {
+   "pn": "US7278641B1",
+   "title": "Adjustable skate"
+  },
+  {
+   "pn": "US20100127466A1",
+   "title": "Roller skate and wheel trucks therefor"
+  },
+  {
+   "pn": "US20110115174A1",
+   "title": "Roller skate"
+  },
+  {
+   "pn": "US20110193303A1",
+   "title": "Roller skate"
+  },
+  {
+   "pn": "US9056241B2",
+   "title": "Roller skate"
+  },
+  {
+   "pn": "WO2015105784A1",
+   "title": "Roller skate"
+  },
+  {
+   "pn": "US12383019B1",
+   "title": "Figure skate"
+  },
+  {
+   "pn": "US20260145048A1",
+   "title": "Telescoping shoe plate structure"
+  }
+ ],
+ "events": [
+  {
+   "date": "1998-08-27",
+   "type": "filed",
+   "title": "Application filed by Minson Enterprises Co Ltd"
+  },
+  {
+   "date": "1998-08-27",
+   "type": "priority",
+   "title": "Priority to US09/141,170"
+  },
+  {
+   "date": "1998-11-23",
+   "type": "reassignment",
+   "title": "Assigned to MINSON ENTERPRISES CO., LTD."
+  },
+  {
+   "date": "2001-04-12",
+   "type": "priority",
+   "title": "Priority to US09/833,758"
+  },
+  {
+   "date": "2001-04-17",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2001-04-17",
+   "type": "publication",
+   "title": "Publication of US6217039B1"
+  },
+  {
+   "date": "2001-10-30",
+   "type": "priority",
+   "title": "Priority to US10/004,163"
+  },
+  {
+   "date": "2002-12-19",
+   "type": "priority",
+   "title": "Priority to US10/325,604"
+  },
+  {
+   "date": "2002-12-19",
+   "type": "priority",
+   "title": "Priority to US10/325,666"
+  },
+  {
+   "date": "2018-08-27",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}
