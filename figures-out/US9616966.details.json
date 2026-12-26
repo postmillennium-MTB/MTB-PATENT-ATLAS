@@ -1,0 +1,510 @@
+{
+ "number": "US9616966",
+ "title": "Bicycle frame with reinforced motor mount",
+ "inventors": [
+  "Jan Talavasek",
+  "Vincent Patureau",
+  "Marco Sonderegger",
+  "Marc Pallure",
+  "Brandon Dale Sloan",
+  "Joseph Edward Buckley",
+  "Daniel Lentz",
+  "Jamie Stafford"
+ ],
+ "assignee_original": [
+  "Specialized Bicycle Components Inc",
+  "Zhejiang Right Digital Technology Co., Ltd.",
+  "Zhejiang Right Digital Technology Co., Ltd.",
+  "Zhejiang Right Digital Technology Co., Ltd.",
+  "Mohawknee S.R.L.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Scott Sports Sa",
+  "Accell Group N.V.",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Abus August Bremicker Sohne Kg",
+  "YT Industries GmbH",
+  "Avant Enterprises, Inc.",
+  "StaCyc, LLC",
+  "StaCyc, LLC",
+  "Shenzhen Sailvan Network Technology Co., Ltd.",
+  "Shenzhen happyrun Intelligent Technology Co., Ltd.",
+  "Dongyi Zhang",
+  "Huizhou Chaomahe Intelligent Vehicle Industry Co., Ltd.",
+  "StaCyc, LLC",
+  "Tianjin ant Yichuang Technology Co., Ltd.",
+  "Ali Horuz",
+  "Ali Horuz",
+  "Ningbo Chariot Industry Trade Co., Ltd.",
+  "Dongguan Wind Horse New Energy Technology Limited",
+  "Zhejiang Taotao Vehicles Co., Ltd.",
+  "Jun Yang",
+  "Specialized Bicycle Components, Inc.",
+  "Ninebot (Shenzhen) Tech Co., Ltd.",
+  "StaCyc, LLC",
+  "StaCyc, LLC",
+  "StaCyc, LLC",
+  "Hongdeng Tong",
+  "CLV, Inc. dba Pivot Cycles",
+  "StaCyc, LLC",
+  "Christopher Hudec",
+  "ヤマハ発動機株式会社",
+  "邵阳轻乐智能科技有限公司",
+  "邵阳轻乐智能科技有限公司",
+  "Pierer E-Bikes Deutschland Gmbh",
+  "Specialized Bicycle Components, Inc.",
+  "株式会社シマノ",
+  "Yeti Cycling, Llc",
+  "Brose Antriebstechnik GmbH & Co. Kommanditgesellschaft, Berlin",
+  "株式会社シマノ",
+  "Decathlon",
+  "太宇工業股份有限公司",
+  "Robert Bosch GmbH",
+  "Decathlon Sa",
+  "Porsche Ebike Performance Gmbh",
+  "Trek Bicycle Corporation",
+  "Dongguan Onesport Technology Co., Ltd",
+  "Specialized Bicycle Components, Inc.",
+  "Sram, Llc",
+  "Invanti (Beijing) Technology Co., Ltd",
+  "Haimiwei Intelligent Technology (Shanghai) Co., Ltd.",
+  "Specialized Bicycle Components, Inc.",
+  "Wanpeng Jia",
+  "Mingman Chen",
+  "Lan Quan",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Mattel, Inc.",
+  "Suzuki Kabushiki Kaisha",
+  "Shimano, Inc.",
+  "Holland Ronald A",
+  "Karl Johnson",
+  "Cameron Woods",
+  "Grace Gmbh & Co. Kg",
+  "Paul Laprade",
+  "Specialized Bicycle Components, Inc.",
+  "Fairly Bike Manufacturing Co., Ltd.",
+  "Winora-Staiger Gmbh",
+  "Mando Corporation",
+  "Specialized Bicycle Components, Inc.",
+  "Kawasaki Jukogyo Kabushiki Kaisha",
+  "Ktm Sportmotorcycle Ag",
+  "Taichung Trading, Llc Dba 3G Bikes",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Robert Bosch Gmbh",
+  "Gartner & Co J",
+  "Ofarrell F",
+  "Mitsubishi Heavy Ind Ltd",
+  "Thoemus Veloshop Ag",
+  "Winora Staiger Gmbh",
+  "Joy Industrial Co Ltd",
+  "li-he Yao",
+  "MPR GmbH & Co. KG",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Suzuki Kabushiki Kaisha",
+  "Mattel, Inc.",
+  "Shimano, Inc.",
+  "Holland Ronald A",
+  "Ktm Sportmotorcycle Ag",
+  "Karl Johnson",
+  "Cameron Woods",
+  "Fairly Bike Manufacturing Co., Ltd.",
+  "Paul Laprade",
+  "Kawasaki Jukogyo Kabushiki Kaisha",
+  "Grace Gmbh & Co. Kg",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Winora-Staiger Gmbh",
+  "Mando Corporation",
+  "Robert Bosch Gmbh",
+  "Taichung Trading, Llc Dba 3G Bikes",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "StaCyc, LLC",
+  "StaCyc, LLC",
+  "StaCyc, LLC",
+  "Zhejiang Right Digital Technology Co., Ltd.",
+  "Zhejiang Right Digital Technology Co., Ltd.",
+  "Abus August Bremicker Sohne Kg",
+  "Zhejiang Right Digital Technology Co., Ltd.",
+  "Mohawknee S.R.L.",
+  "Mohawknee S.R.L.",
+  "YT Industries GmbH",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Avant Enterprises, Inc.",
+  "Scott Sports Sa",
+  "Accell Group N.V.",
+  "StaCyc, LLC",
+  "StaCyc, LLC",
+  "StaCyc, LLC",
+  "StaCyc, LLC",
+  "StaCyc, LLC",
+  "Shenzhen Sailvan Network Technology Co., Ltd.",
+  "Ali Horuz",
+  "Ali Horuz",
+  "Tianjin ant Yichuang Technology Co., Ltd.",
+  "Ningbo Chariot Industry Trade Co., Ltd.",
+  "Dongyi Zhang",
+  "StaCyc, LLC",
+  "Huizhou Chaomahe Intelligent Vehicle Industry Co., Ltd.",
+  "Shenzhen happyrun Intelligent Technology Co., Ltd.",
+  "Zhejiang Taotao Vehicles Co., Ltd.",
+  "Ninebot (Shenzhen) Tech Co., Ltd.",
+  "Jun Yang",
+  "StaCyc, LLC",
+  "StaCyc, LLC",
+  "Hongdeng Tong",
+  "CLV, Inc. dba Pivot Cycles",
+  "Dongguan Wind Horse New Energy Technology Limited",
+  "StaCyc, LLC"
+ ],
+ "assignee_current": [
+  "Specialized Bicycle Components Holding Co Inc"
+ ],
+ "application": "US14/752,313",
+ "priority_date": "2015-06-26",
+ "filing_date": "2015-06-26",
+ "publication_date": "2017-04-11",
+ "grant_date": "2017-04-11",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2035-06-26",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "The present invention provides a bicycle comprising a motor mounted to a motor mount of the bicycle frame. The motor mount includes a down tube mount coupled to a down tube, a chainstay mount coupled to a chainstay, and a side brace secured to the down tube mount and wrapping around one side of the motor to the chainstay mount. Preferably, when viewed from the side, the side brace extends directly from the down tube mount to the chainstay mount. Preferably, the motor mount further comprises a lower support secured to the down tube mount and wrapped around a bottom of the motor to the chainstay mount. The motor mount can further include an upper support connecting the seat tube mount to the down tube mount. This upper support can include an upper flange secured to the motor.",
+ "family": [
+  "EP3109145A1",
+  "EP3109145B1",
+  "EP3800115A1",
+  "EP3800115B1",
+  "EP4279370A2",
+  "EP4279370A3",
+  "TW201700336A",
+  "US20160375954A1",
+  "US20170210443A1",
+  "US9616966B2"
+ ],
+ "cites": [
+  {
+   "pn": "US5915493A",
+   "title": "Sensor for electric power assisted vehicle"
+  },
+  {
+   "pn": "US5928020A",
+   "title": "Power connector system for a ride-on vehicle"
+  },
+  {
+   "pn": "US6152251A",
+   "title": "Power assist bicycle"
+  },
+  {
+   "pn": "US6380731B1",
+   "title": "Motor unit with an integrated speed sensor for a bicycle hub transmission"
+  },
+  {
+   "pn": "US7314109B2",
+   "title": "Electric bicycle"
+  },
+  {
+   "pn": "US20100133030A1",
+   "title": "Frame for a ride-on vehicle having a plurality of battery packs"
+  },
+  {
+   "pn": "US7753157B1",
+   "title": "Motorcycle with pedals"
+  },
+  {
+   "pn": "WO2012123455A1",
+   "title": "Cycle frame, in particular for electric bicycles, having a profile element defining a receptacle"
+  },
+  {
+   "pn": "US20130068549A1",
+   "title": "Bicycle with electrical drive system"
+  },
+  {
+   "pn": "US20130241175A1",
+   "title": "Torque element for a motor-driven bicycle"
+  },
+  {
+   "pn": "US8651212B2",
+   "title": "Battery holder"
+  },
+  {
+   "pn": "US20140060950A1",
+   "title": "Bicycle, in particular mountain bike, with an electrical drive"
+  },
+  {
+   "pn": "US20140076652A1",
+   "title": "Electric bicycle"
+  },
+  {
+   "pn": "US8727367B2",
+   "title": "Bicycle with integrated cable routing"
+  },
+  {
+   "pn": "US8892292B2",
+   "title": "Electric vehicle"
+  },
+  {
+   "pn": "US8973689B2",
+   "title": "Electrically operated vehicle with a rider saddle"
+  },
+  {
+   "pn": "US20150217833A1",
+   "title": "Bicycle with electric motor assist"
+  },
+  {
+   "pn": "US20150329172A1",
+   "title": "Electric propulsion control system"
+  },
+  {
+   "pn": "US20160031525A1",
+   "title": "Electric bicycle"
+  },
+  {
+   "pn": "US20160052594A1",
+   "title": "Pedal-driven vehicle, and method for operating the pedal-driven vehicle"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "USD828231S1",
+   "title": "Electric bicycle"
+  },
+  {
+   "pn": "USD847033S1",
+   "title": "Bicycle"
+  },
+  {
+   "pn": "USD847032S1",
+   "title": "Electric bicycle"
+  },
+  {
+   "pn": "USD894792S1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US10906609B2",
+   "title": "Ebike motor mount"
+  },
+  {
+   "pn": "US11046389B2",
+   "title": "Ebike battery mount"
+  },
+  {
+   "pn": "WO2021185487A1",
+   "title": "Electric bicycle"
+  },
+  {
+   "pn": "EP3901024A1",
+   "title": "Bicycle frame, battery unit and method for mounting the same"
+  },
+  {
+   "pn": "US11161567B2",
+   "title": "Electric bicycle"
+  },
+  {
+   "pn": "US11235838B2",
+   "title": "Battery lock for an electric vehicle"
+  },
+  {
+   "pn": "US11325678B2",
+   "title": "Battery unit, set with a battery unit and a receptacle device for receiving the battery unit and bicycle frame with such set"
+  },
+  {
+   "pn": "US11505280B2",
+   "title": "Electric bicycles"
+  },
+  {
+   "pn": "US11603165B2",
+   "title": "Bike frame having a drive module enclosure"
+  },
+  {
+   "pn": "US11654994B2",
+   "title": "Convertible motorized running cycle"
+  },
+  {
+   "pn": "USD1002440S1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "USD1005182S1",
+   "title": "Electric bicycle"
+  },
+  {
+   "pn": "USD1005183S1",
+   "title": "Electric bicycle"
+  },
+  {
+   "pn": "USD1005891S1",
+   "title": "Bicycle"
+  },
+  {
+   "pn": "USD1022804S1",
+   "title": "Electric bicycle"
+  },
+  {
+   "pn": "USD1029695S1",
+   "title": "Electric bicycle"
+  },
+  {
+   "pn": "USD1029694S1",
+   "title": "Electric bicycle"
+  },
+  {
+   "pn": "USD1043450S1",
+   "title": "Electric bicycle"
+  },
+  {
+   "pn": "USD1063711S1",
+   "title": "Beach bicycle frame"
+  },
+  {
+   "pn": "USD1079555S1",
+   "title": "Electric bicycle"
+  },
+  {
+   "pn": "USD1083687S1",
+   "title": "Child bicycle"
+  },
+  {
+   "pn": "USD1085950S1",
+   "title": "Electric bicycle"
+  },
+  {
+   "pn": "US12377934B2",
+   "title": "Bicycle with battery, motor and motor mount, wire routing, speed sensor, and dropper seat post"
+  },
+  {
+   "pn": "USD1109026S1",
+   "title": "Electric bicycle"
+  },
+  {
+   "pn": "US12565277B2",
+   "title": "Battery support frame for a bicycle"
+  },
+  {
+   "pn": "USD1138919S1",
+   "title": "Electric bicycle"
+  },
+  {
+   "pn": "USD1138918S1",
+   "title": "Electric bicycle"
+  },
+  {
+   "pn": "USD1140788S1",
+   "title": "Electric bicycle"
+  },
+  {
+   "pn": "US20260242028A1",
+   "title": "System and device for angling bicycle seat relative to bicycle frame"
+  },
+  {
+   "pn": "USD1161021S1",
+   "title": "Electric bicycle"
+  }
+ ],
+ "events": [
+  {
+   "date": "2015-06-26",
+   "type": "priority",
+   "title": "Priority to US14/752,313"
+  },
+  {
+   "date": "2015-06-26",
+   "type": "filed",
+   "title": "Application filed by Specialized Bicycle Components Inc"
+  },
+  {
+   "date": "2015-09-30",
+   "type": "reassignment",
+   "title": "Assigned to SPECIALIZED BICYCLE COMPONENTS, INC."
+  },
+  {
+   "date": "2016-06-24",
+   "type": "priority",
+   "title": "Priority to EP16176127.5A"
+  },
+  {
+   "date": "2016-06-24",
+   "type": "priority",
+   "title": "Priority to EP20210660.5A"
+  },
+  {
+   "date": "2016-06-24",
+   "type": "priority",
+   "title": "Priority to EP23201916.6A"
+  },
+  {
+   "date": "2016-06-24",
+   "type": "priority",
+   "title": "Priority to TW105120032A"
+  },
+  {
+   "date": "2016-12-29",
+   "type": "publication",
+   "title": "Publication of US20160375954A1"
+  },
+  {
+   "date": "2017-04-10",
+   "type": "priority",
+   "title": "Priority to US15/482,949"
+  },
+  {
+   "date": "2017-04-11",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2017-04-11",
+   "type": "publication",
+   "title": "Publication of US9616966B2"
+  },
+  {
+   "date": "2017-11-17",
+   "type": "priority",
+   "title": "Priority to US15/816,162"
+  },
+  {
+   "date": "2017-11-17",
+   "type": "priority",
+   "title": "Priority to US15/816,181"
+  },
+  {
+   "date": "2017-11-17",
+   "type": "priority",
+   "title": "Priority to US15/816,177"
+  },
+  {
+   "date": "2018-01-24",
+   "type": "priority",
+   "title": "Priority to US15/878,595"
+  },
+  {
+   "date": "2020-06-29",
+   "type": "priority",
+   "title": "Priority to US16/915,266"
+  },
+  {
+   "date": "2022-06-15",
+   "type": "priority",
+   "title": "Priority to US17/841,622"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2035-06-26",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}

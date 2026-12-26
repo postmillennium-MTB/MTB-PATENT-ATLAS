@@ -1,0 +1,367 @@
+{
+ "number": "US5842711",
+ "title": "Bicycle frame",
+ "inventors": [
+  "Gerard Legerot"
+ ],
+ "assignee_original": [
+  "Bird SA",
+  "Trek Bicycle Corporation",
+  "Trek Bicycle Corporation",
+  "Storck Bicycle GmbH, 65520 Bad Camberg",
+  "Cannondale Corporation",
+  "Prism Enterprises Lp",
+  "Leigh-Monstevens Keith V.",
+  "D'hoch Corporation",
+  "Aaron Mock",
+  "Specialized Bicycle Components, Inc.",
+  "Parkin Michael J.",
+  "D Aluisio Christopher P",
+  "Lin A P",
+  "Look Cycle International",
+  "Cycle Support West",
+  "Cycle Support West, Inc.",
+  "Chun-Hung Lin",
+  "Yuan Min An Enterprise Co., Ltd.",
+  "Specialized Bicycle Components, Inc.",
+  "Veritron Limited",
+  "Hsiu-Hao Chuang",
+  "Giant Manufacturing Co., Ltd.",
+  "Sram, Llc",
+  "俊之 木森",
+  "Hieta Tech Ltd",
+  "Exept S.r.l.",
+  "Lynx Aps",
+  "Moba Group B.V.",
+  "Moba Group Bv",
+  "Specialized Bicycle Components, Inc.",
+  "A-Pro Tech Co., Ltd.",
+  "Guerrilla Industries LLC",
+  "Guerrilla Industries LLC",
+  "Nisshinbo Ind Inc",
+  "Awise Fiber Technology Co Ltd",
+  "京叡 谷",
+  "Bridgestone Cycle Co",
+  "Beatrice Foods Co.",
+  "Angenieux Clb S. A.",
+  "Araya Industrial Co., Ltd.",
+  "General Electric Co.",
+  "Gleb Derujinsky",
+  "Sven Erik Malmstrom",
+  "Calfee Craig D",
+  "Trimble Brent J",
+  "Bayer Ag",
+  "Bellanca August T",
+  "Rohm And Haas Company",
+  "Pai Ching Dong",
+  "You Chin San",
+  "Legerot Gerard",
+  "Bridgestone Cycle Co. Ltd.",
+  "Bridgestone Cycle Co",
+  "Beatrice Foods Co.",
+  "Angenieux Clb S. A.",
+  "Sven Erik Malmstrom",
+  "Trimble Brent J",
+  "General Electric Co.",
+  "Gleb Derujinsky",
+  "Araya Industrial Co., Ltd.",
+  "Bellanca August T",
+  "Calfee Craig D",
+  "Bayer Ag",
+  "Rohm And Haas Company",
+  "You Chin San",
+  "Pai Ching Dong",
+  "Legerot Gerard",
+  "Prism Enterprises Lp",
+  "Trek Bicycle Corporation",
+  "Trek Bicycle Corporation",
+  "Parkin Michael J.",
+  "Cannondale Corporation",
+  "Cannondale Corporation",
+  "Storck Bicycle GmbH, 65520 Bad Camberg",
+  "Storck Bicycle GmbH",
+  "D'hoch Corporation",
+  "Leigh-Monstevens Keith V.",
+  "Trek Bicycle Corporation",
+  "Aaron Mock",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "D Aluisio Christopher P",
+  "Veritron Limited",
+  "Lin A P",
+  "Look Cycle International",
+  "Eric Julliard",
+  "Look Cycle Internat Sa",
+  "Look Cycle International",
+  "Cycle Support West",
+  "Cycle Support West, Inc.",
+  "Chun-Hung Lin",
+  "Sram, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Yuan Min An Enterprise Co., Ltd.",
+  "Hsiu-Hao Chuang",
+  "Giant Manufacturing Co., Ltd.",
+  "俊之 木森",
+  "Lynx Aps",
+  "Hieta Tech Ltd",
+  "Exept S.r.l.",
+  "Exept S.r.l.",
+  "Guerrilla Industries LLC",
+  "Astro Tech Co., Ltd.",
+  "Moba Group B.V.",
+  "モバ グループ ビー．ブイ．",
+  "Moba Group B.V.",
+  "Moba Group Bv",
+  "Specialized Bicycle Components, Inc.",
+  "Guerrilla Industries LLC",
+  "Astro Tech Co., Ltd.",
+  "A-Pro Tech Co., Ltd."
+ ],
+ "assignee_current": [
+  "Bird SA"
+ ],
+ "application": "US08/676,172",
+ "priority_date": "1994-11-16",
+ "filing_date": "1994-11-16",
+ "publication_date": "1998-12-01",
+ "grant_date": "1998-12-01",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2015-12-01",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle frame includes a body and a rigid or vertical suspension and an interchangeable triangular rear assembly. The body includes three pultruded profile sections interconnected by three overmolded housings made of a thermoplastic material comprising a semi-aromatic resin matrix. The interchangeable triangular rear assembly may be mechanically secured to the body via bosses and an output coupling. The frame has vibration damping properties. A method for making and assembling the same is also disclosed.",
+ "family": [
+  "JPH11500377A",
+  "US5842711A",
+  "WO1996015020A1"
+ ],
+ "cites": [
+  {
+   "pn": "DE2725979A1",
+   "title": "METHOD OF MANUFACTURING A BICYCLE FRAME"
+  },
+  {
+   "pn": "US4097639A",
+   "title": "Flamboyant finish and process for applying same"
+  },
+  {
+   "pn": "US4479662A",
+   "title": "Method and means for assembling the parts of cycle frames and the like"
+  },
+  {
+   "pn": "US4856800A",
+   "title": "Pipe joining construction of a bicycle frame"
+  },
+  {
+   "pn": "US4882383A",
+   "title": "Impact modified poly(alkenyl aromatic) resin compositions"
+  },
+  {
+   "pn": "US4900048A",
+   "title": "Integral seamless composite bicycle frame"
+  },
+  {
+   "pn": "GB2223711A",
+   "title": "Moulding fibre reinforced structural members"
+  },
+  {
+   "pn": "WO1990010570A1",
+   "title": "Lugless composite bicycle frame and method of manufacturing same"
+  },
+  {
+   "pn": "US4982975A",
+   "title": "Composite bicycle frame with pressure molded juncture"
+  },
+  {
+   "pn": "DE3934710A1",
+   "title": "IMPROVED METHOD FOR PRODUCING SEMI-FINISHED PRODUCTS / COMPOSITES"
+  },
+  {
+   "pn": "US5011172A",
+   "title": "Lightweight bicycle with improved front and rear wheel fork and method of constructing same"
+  },
+  {
+   "pn": "US5186993A",
+   "title": "Polymer blends"
+  },
+  {
+   "pn": "US5318819A",
+   "title": "Pipe joining construction of a bicycle frame"
+  },
+  {
+   "pn": "US5318742A",
+   "title": "Method of making bicycle tubular frame of plastic composite material"
+  },
+  {
+   "pn": "FR2705078A1",
+   "title": "Modifiable cycle frame, method for manufacturing and assembling it, its rear basic interchangeable system and its anti-vibration characteristics"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6164676A",
+   "title": "Variable reduction cross-linkage for rear suspension bicycle"
+  },
+  {
+   "pn": "US6203042B1",
+   "title": "Bicycle rear suspension system providing relative rearward motion of rear axle"
+  },
+  {
+   "pn": "DE20011358U1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "WO2001087697A1",
+   "title": "Living hinge member and suspension"
+  },
+  {
+   "pn": "US6723105B1",
+   "title": "Obstetrical vacuum extractor cup with soft molded lip"
+  },
+  {
+   "pn": "US20040100093A1",
+   "title": "Co-extruded tube with molded connector"
+  },
+  {
+   "pn": "US6742796B2",
+   "title": "Bicycle frame assembly"
+  },
+  {
+   "pn": "US20050006872A1",
+   "title": "Metal and reinforced plastic composite bicycle frame"
+  },
+  {
+   "pn": "US20050046142A1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US20050151344A1",
+   "title": "Living hinge member and suspension"
+  },
+  {
+   "pn": "US20060119069A1",
+   "title": "Bicycle wheel support with vibration isolation"
+  },
+  {
+   "pn": "US20060193682A1",
+   "title": "Non-metal joint structure for a bicycle seat post"
+  },
+  {
+   "pn": "EP1719693A1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "USD533812S1",
+   "title": "Men's bicycle frame"
+  },
+  {
+   "pn": "USD533811S1",
+   "title": "Woman's bicycle frame"
+  },
+  {
+   "pn": "US20080048410A1",
+   "title": "Bicycle tube connector"
+  },
+  {
+   "pn": "EP2028092A1",
+   "title": "Rear frame for bicycle"
+  },
+  {
+   "pn": "USD593457S1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US20090175970A1",
+   "title": "Stabilized Plant Extract and Its Therapeutic Use"
+  },
+  {
+   "pn": "US20090218786A1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US20090289435A1",
+   "title": "Composite Bicycle Frame"
+  },
+  {
+   "pn": "US9132884B2",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "JP2016164030A",
+   "title": "Frame body set, frame set, and main frame body for two-wheeler"
+  },
+  {
+   "pn": "GB2548833A",
+   "title": "Truss structure node joint"
+  },
+  {
+   "pn": "EP3464041A1",
+   "title": "Method of manufacturing a bicycle frame and bicycle made through said method"
+  },
+  {
+   "pn": "US11072385B2",
+   "title": "Bicycle frame with built-in and removable battery"
+  },
+  {
+   "pn": "WO2021235931A1",
+   "title": "Cylindrically shaped carbon fibre reinforced part and method for its manufacture"
+  },
+  {
+   "pn": "NL2026105B1",
+   "title": "Machine part"
+  },
+  {
+   "pn": "USD958702S1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US20230036877A1",
+   "title": "Bicycle frame component and method for thermoforming the same"
+  },
+  {
+   "pn": "US11572124B2",
+   "title": "Composite structures and methods of forming composite structures"
+  },
+  {
+   "pn": "US11745443B2",
+   "title": "Composite structures and methods of forming composite structures"
+  }
+ ],
+ "events": [
+  {
+   "date": "1994-11-16",
+   "type": "filed",
+   "title": "Application filed by Bird SA"
+  },
+  {
+   "date": "1998-09-09",
+   "type": "reassignment",
+   "title": "Assigned to BIRD S.A."
+  },
+  {
+   "date": "1998-12-01",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1998-12-01",
+   "type": "publication",
+   "title": "Publication of US5842711A"
+  },
+  {
+   "date": "2015-12-01",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}

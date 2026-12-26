@@ -1,0 +1,474 @@
+{
+ "number": "US7182358",
+ "title": "Bicycle",
+ "inventors": [
+  "Andreas Felsl",
+  "Stephan Albrecht"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Gustav Magenwirth Gmbh & Co. Kg",
+  "Fox Robert C",
+  "Hudak Boris",
+  "Sram, Llc",
+  "Fox Factory, Incorporated",
+  "Sram, Llc",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Louis Chuang",
+  "Fox Factory, Inc.",
+  "Edward Daniel Schnick",
+  "Gustav Magenwirth Gmbh & Co. Kg",
+  "Fox Factory, Inc.",
+  "조석귀",
+  "Sram, Llc",
+  "本田技研工業株式会社",
+  "Shimano Inc.",
+  "Maelstrom Innovations",
+  "Duncan Bayard STOTHERS",
+  "현대자동차 주식회사",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Zuma Innovation S L",
+  "Zeg Zweirad-Einkaufs-Genossenschaft Eg",
+  "Sram, Llc",
+  "Gen Motors Corp",
+  "Leslie Mark Ballamy",
+  "Showa Mfg",
+  "Bouvier Robert A",
+  "Showa Manufacturing Co., Ltd., Tokyo",
+  "St Hillaire Raymond P",
+  "Waugh David J",
+  "Shuler Jerry N",
+  "Burton John E",
+  "K.W. Hochschorner Gmbh",
+  "Suzuki Kabushiki Kaisha",
+  "Peter Kleinbreuer",
+  "Mazzoli Eric",
+  "Peter Mickenbecker",
+  "Oma Armanasco Roberto",
+  "Elio Iacono",
+  "Peter Wolschke",
+  "Edmund Reeves",
+  "Works Performance Products, Inc.",
+  "Anton Feger",
+  "Klein Bicycle Corporation",
+  "Sachsen-Zweirad Gmbh",
+  "Hyundai Motor Company",
+  "Garcia; Justiniano Garcia",
+  "Rockshox, Inc.",
+  "Kawasaki Heavy Ind Ltd",
+  "Felsl, Andreas, 83707 Bad Wiessee",
+  "Cannondale Corporation",
+  "K-2 Corporation",
+  "Van Der Veer Designers V.O.F., Deil",
+  "Theo Anschuetz",
+  "Marzocchi S.P.A.",
+  "Marzocchi S.P.A.",
+  "Arwit Greis",
+  "Albrecht, Stephan, 83627 Warngau",
+  "Voitl Peter",
+  "Giant Mfg. Co., Ltd",
+  "Andreas Felsl",
+  "Hiroyuki Miyoshi",
+  "Hideaki Ogura",
+  "Maverick American Llc",
+  "Becker William M.",
+  "Zuendapp Werke G M B H",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Huang Yeong Chien",
+  "Girvin, Inc.",
+  "Lai; Yung-Hsin",
+  "Kalloy Industrial Co., Ltd.",
+  "Kao; Yu-Ju",
+  "Hoose; Howard",
+  "Honda Motor Co Ltd",
+  "Oce Printing Systems Gmbh",
+  "本田技研工業株式会社",
+  "Research Group Three Inc.",
+  "John C. Smith",
+  "Gen Motors Corp",
+  "Leslie Mark Ballamy",
+  "Showa Mfg",
+  "Bouvier Robert A",
+  "Showa Manufacturing Co., Ltd., Tokyo",
+  "St Hillaire Raymond P",
+  "Waugh David J",
+  "Burton John E",
+  "Shuler Jerry N",
+  "K.W. Hochschorner Gmbh",
+  "Suzuki Kabushiki Kaisha",
+  "Peter Kleinbreuer",
+  "Mazzoli Eric",
+  "Peter Mickenbecker",
+  "Oma Armanasco Roberto",
+  "Elio Iacono",
+  "Peter Wolschke",
+  "Peter Wolschke",
+  "Edmund Reeves",
+  "Works Performance Products, Inc.",
+  "Klein Bicycle Corporation",
+  "Anton Feger",
+  "Anton Feger",
+  "Van Der Veer Designers V.O.F., Deil",
+  "Hyundai Motor Company",
+  "Sachsen-Zweirad Gmbh",
+  "Garcia; Justiniano Garcia",
+  "Marzocchi S.P.A.",
+  "Marzocchi S.P.A.",
+  "Cannondale Corporation",
+  "K-2 Corporation",
+  "Rockshox, Inc.",
+  "Kawasaki Heavy Ind Ltd",
+  "Felsl, Andreas, 83707 Bad Wiessee",
+  "Theo Anschuetz",
+  "Giant Mfg. Co., Ltd",
+  "Voitl Peter",
+  "Hiroyuki Miyoshi",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Arwit Greis",
+  "Albrecht, Stephan, 83627 Warngau",
+  "Andreas Felsl",
+  "Hideaki Ogura",
+  "Becker William M.",
+  "Maverick American Llc",
+  "Fox Factory, Incorporated",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory Inc.",
+  "Fox Robert C",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Gustav Magenwirth Gmbh & Co. Kg",
+  "Gustav Magenwirth Gmbh & Co. Kg",
+  "Hudak Boris",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Louis Chuang"
+ ],
+ "assignee_current": [
+  "SRAM LLC"
+ ],
+ "application": "US10/483,158",
+ "priority_date": "2001-07-06",
+ "filing_date": "2002-06-04",
+ "publication_date": "2007-02-27",
+ "grant_date": "2007-02-27",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2022-06-04",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "The invention relates to a bicycle adjusting device, in particular an adjusting device for adjusting the height of the front wheel suspension, the rear wheel suspension, the saddle or of the steering mechanism of a bicycle, e.g. of a mountain bike, a bicycle with at least one bicycle adjustment device, as well as a bicycle-steering head bearing system, whereby the adjustment has at least one double-acting piston-cylinder assembly with a first cylinder space ( 14 a, 34 a ) and a second cylinder space ( 15 a, 35 a ) in each case, and whereby the two cylinder spaces of the two adjustment devices are interconnectable by means of a fluid duct fitted for that purpose.",
+ "family": [
+  "DE10292917B4",
+  "DE10292917D2",
+  "US20040232650A1",
+  "US20060202442A1",
+  "US7182358B2",
+  "US7255359B2",
+  "WO2003004344A2",
+  "WO2003004344A3"
+ ],
+ "cites": [
+  {
+   "pn": "US2115072A",
+   "title": "Pneumatic suspension device"
+  },
+  {
+   "pn": "FR869445A",
+   "title": "Quick-change handlebar"
+  },
+  {
+   "pn": "GB570439A",
+   "title": "Improvements in or relating to steering mechanism, particularly for motor bicycles"
+  },
+  {
+   "pn": "US3861740A",
+   "title": "Saddle position adjusting device for a vehicle such as bicycle"
+  },
+  {
+   "pn": "US4159105A",
+   "title": "Shock absorber with adjustable spring load"
+  },
+  {
+   "pn": "DE3106122A1",
+   "title": "Motor cycle"
+  },
+  {
+   "pn": "US4410197A",
+   "title": "Shaft assembly for extending the height of the stem of a bicycle fork"
+  },
+  {
+   "pn": "US4582343A",
+   "title": "Lightweight rear-wheel bicycle suspension"
+  },
+  {
+   "pn": "US4679811A",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "US4735276A",
+   "title": "Apparatus for front suspension of motorcycle"
+  },
+  {
+   "pn": "EP0381805A2",
+   "title": "Handle bar front assembly"
+  },
+  {
+   "pn": "US5086866A",
+   "title": "Motorcycle having body height adjustor"
+  },
+  {
+   "pn": "DE4123643A1",
+   "title": "Bicycle with sprung wheels - has each damper connected to its pressure accumulator via manually-operated valve"
+  },
+  {
+   "pn": "FR2671324A1",
+   "title": "Device making it possible to modify the position of a cyclist whilst riding"
+  },
+  {
+   "pn": "DE4101745A1",
+   "title": "Suspension system for bicycle wheels - has rear stays with pivoted drop-outs"
+  },
+  {
+   "pn": "FR2679512A1",
+   "title": "ADJUSTABLE FIXING FOR THE HANDLEBAR OF A BICYCLE."
+  },
+  {
+   "pn": "WO1993021056A1",
+   "title": "Device for changing the riding position in two-wheel vehicles"
+  },
+  {
+   "pn": "WO1993023283A2",
+   "title": "Pneumatically suspended bicycle"
+  },
+  {
+   "pn": "US5320375A",
+   "title": "Interruptible shock absorber suspension for bicycles"
+  },
+  {
+   "pn": "US5348112A",
+   "title": "Motorcycle height adjuster"
+  },
+  {
+   "pn": "DE4334392A1",
+   "title": "bicycle"
+  },
+  {
+   "pn": "US5517878A",
+   "title": "Handlebar to steerer clamping device for bicycles"
+  },
+  {
+   "pn": "WO1997029007A1",
+   "title": "Suspension system for two-wheelers"
+  },
+  {
+   "pn": "US5803482A",
+   "title": "Shock absorber for automotive suspension"
+  },
+  {
+   "pn": "US5860660A",
+   "title": "Bicycle with pressure regulators on the wheels and shock absorbers"
+  },
+  {
+   "pn": "WO1999003721A1",
+   "title": "Adjustable suspension system having positive and negative springs"
+  },
+  {
+   "pn": "JPH11165684A",
+   "title": "Steering device with front fork"
+  },
+  {
+   "pn": "DE29810431U1",
+   "title": "Two-wheeler with variable suspension travel length"
+  },
+  {
+   "pn": "US5971116A",
+   "title": "Electronic suspension system for a wheeled vehicle"
+  },
+  {
+   "pn": "US5996745A",
+   "title": "Piezoelectric shock absorber valve"
+  },
+  {
+   "pn": "DE69604320T2",
+   "title": "Adjustable connecting device"
+  },
+  {
+   "pn": "DE19855161C1",
+   "title": "Height adjustable saddle for bicycle has three telescopic support tubes with internal springing and with a remote operated clamp to set the selected height"
+  },
+  {
+   "pn": "US6042091A",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US6044940A",
+   "title": "Remote-controlled hydropneumatic shock absorber"
+  },
+  {
+   "pn": "DE10001692A1",
+   "title": "Suspension for two-wheeled vehicles has telescopic hydraulic cylinders installed in pairs on both sides of axles as parallel fork at front and at rear as variable strutting between swinging fork and saddle tube"
+  },
+  {
+   "pn": "DE20005224U1",
+   "title": "bicycle"
+  },
+  {
+   "pn": "DE19953901A1",
+   "title": "Springing device with piston in cylinder, filling device of which has common input channel for both working cavities"
+  },
+  {
+   "pn": "US6286642B1",
+   "title": "Fluid regulating device for use with a shock-absorbing cylinder to obtain a variable shock absorbing effect"
+  },
+  {
+   "pn": "WO2001070563A1",
+   "title": "Bicycle"
+  },
+  {
+   "pn": "US20010030408A1",
+   "title": "Bicycle suspension"
+  },
+  {
+   "pn": "US20020008339A1",
+   "title": "Air spring"
+  },
+  {
+   "pn": "US20030193161A1",
+   "title": "Telescoping suspension fork having a quick release wheel axle clamp"
+  },
+  {
+   "pn": "US20050087953A1",
+   "title": "Bicycle fork cartridge assembly"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20070262557A1",
+   "title": "Telescopic fork"
+  },
+  {
+   "pn": "US20110031076A1",
+   "title": "Front bicycle suspension assembly with inertia valve"
+  },
+  {
+   "pn": "WO2013028138A2",
+   "title": "The bicycle, modifiable for uphill, downhill and/or trail conditions"
+  },
+  {
+   "pn": "US20140088828A1",
+   "title": "Bicycle suspension"
+  },
+  {
+   "pn": "US8727366B2",
+   "title": "Bicycle fork having lock-out, blow-off, and adjustable blow-off threshold"
+  },
+  {
+   "pn": "US8998231B2",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US9415653B2",
+   "title": "Gas spring with travel control"
+  },
+  {
+   "pn": "US9567029B2",
+   "title": "Integrated and self-contained suspension assembly having an on-the-fly adjustable air spring"
+  },
+  {
+   "pn": "US9802670B2",
+   "title": "Gas spring curve control in an adjustable volume gas pressurized device"
+  },
+  {
+   "pn": "US10018239B2",
+   "title": "Travel control for a gas spring and gas spring having very short travel modes"
+  },
+  {
+   "pn": "US10941828B2",
+   "title": "Gas spring with travel control"
+  },
+  {
+   "pn": "US11065755B2",
+   "title": "Foot-operated bicycle work stand"
+  }
+ ],
+ "events": [
+  {
+   "date": "2001-07-06",
+   "type": "external-priority",
+   "title": "Priority claimed from DE20111247U"
+  },
+  {
+   "date": "2002-02-20",
+   "type": "external-priority",
+   "title": "Priority claimed from DE20202656U"
+  },
+  {
+   "date": "2002-04-11",
+   "type": "external-priority",
+   "title": "Priority claimed from DE20205643U"
+  },
+  {
+   "date": "2002-06-04",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2004-11-25",
+   "type": "publication",
+   "title": "Publication of US20040232650A1"
+  },
+  {
+   "date": "2006-05-05",
+   "type": "priority",
+   "title": "Priority to US11/429,526"
+  },
+  {
+   "date": "2007-02-27",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2007-02-27",
+   "type": "publication",
+   "title": "Publication of US7182358B2"
+  },
+  {
+   "date": "2014-10-20",
+   "type": "reassignment",
+   "title": "Assigned to B-LABS AG"
+  },
+  {
+   "date": "2015-08-04",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2022-06-04",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

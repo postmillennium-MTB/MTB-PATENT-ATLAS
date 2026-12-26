@@ -1,0 +1,296 @@
+{
+ "number": "US5909890",
+ "title": "Device for locking and unlocking bicycle suspension systems",
+ "inventors": [
+  "Gregory D. Sachs",
+  "Richard K. Freshman",
+  "Thomas J. Griffith"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Trek Bicycle Corporation",
+  "Trek Bicycle Corporation",
+  "Miller Larry D.",
+  "Kuo Yung-Pin",
+  "Learned Rachel E.",
+  "Shimano, Inc.",
+  "혼다 기켄 고교 가부시키가이샤",
+  "Tan-Cheng Huang",
+  "Wen-Pin Chang",
+  "Edward Daniel Schnick",
+  "Specialized Bicycle Components, Inc.",
+  "Edgeworth Christopher M",
+  "Kind Shock Hi-Tech Co., Ltd.",
+  "Taiwan Hodaka Industrial Co., Ltd.",
+  "Taiwan Hodaka Industrial Co., Ltd.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "D3 Innovation Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Chyrus L Beck",
+  "Waugh David J",
+  "Clark Equipment Company",
+  "C. R. & I., Inc.",
+  "Airax",
+  "Edmund Reeves",
+  "Miyata Industry Co., Ltd.",
+  "Otto Gally",
+  "Bridgestone Cycle Co., Ltd.",
+  "Gt Bicycles, Inc.",
+  "Chyrus L Beck",
+  "Waugh David J",
+  "Clark Equipment Company",
+  "C. R. & I., Inc.",
+  "Airax",
+  "Otto Gally",
+  "Bridgestone Cycle Co., Ltd.",
+  "Edmund Reeves",
+  "Miyata Industry Co., Ltd.",
+  "Gt Bicycles, Inc.",
+  "Trek Bicycle Corporation",
+  "Trek Bicycle Corporation",
+  "Shimano, Inc.",
+  "혼다 기켄 고교 가부시키가이샤",
+  "Miller Larry D.",
+  "Larry D. Miller",
+  "Kuo Yung-Pin",
+  "Learned Rachel E.",
+  "Tan-Cheng Huang",
+  "Wen-Pin Chang",
+  "Specialized Bicycle Components, Inc.",
+  "Edward Daniel Schnick",
+  "Edward Daniel Schnick",
+  "Edgeworth Christopher M",
+  "Kind Shock Hi-Tech Co., Ltd.",
+  "Taiwan Hodaka Industrial Co., Ltd.",
+  "Taiwan Hodaka Industrial Co., Ltd.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc."
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US08/712,299",
+ "priority_date": "1996-09-11",
+ "filing_date": "1996-09-11",
+ "publication_date": "1999-06-08",
+ "grant_date": "1999-06-08",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2016-09-11",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "In a bicycle having a main frame, a wheel support frame pivotally attached to the main frame by a swing arm, and a suspension system coupled to the swing arm and the wheel support frame, a device for inhibiting the operation of the suspension system consisting of a body having a first end and a second end, the first end being pivotally attached to the swing arm and the second end being configured to detachably engage the main frame, such that when the second end of the body is engaged with the main frame, movement of the swing arm is substantially restricted. In the bicycle, a method of inhibiting the operation of the suspension system consisting the steps of providing the body having the first end and the second end; mounting the first end such that the first end is pivotally attached to the swing arm; and, pivoting the body from a disengaged position to an engaged position such that when the second end of the body is engaged with the main frame, movement of the swing arm is substantially restricted.",
+ "family": [
+  "US5909890A"
+ ],
+ "cites": [
+  {
+   "pn": "US519855A",
+   "title": "Clarence e"
+  },
+  {
+   "pn": "FR933079A",
+   "title": "Bicycle suspension"
+  },
+  {
+   "pn": "US2880451A",
+   "title": "Door closer"
+  },
+  {
+   "pn": "US4582343A",
+   "title": "Lightweight rear-wheel bicycle suspension"
+  },
+  {
+   "pn": "US4811983A",
+   "title": "Gas spring with latching stop mechanism for use on skid-steer loaders"
+  },
+  {
+   "pn": "US4890703A",
+   "title": "Retention device for application to control cylinders"
+  },
+  {
+   "pn": "US4989698A",
+   "title": "Control device for a lockable gas spring"
+  },
+  {
+   "pn": "US5320375A",
+   "title": "Interruptible shock absorber suspension for bicycles"
+  },
+  {
+   "pn": "US5335929A",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US5354085A",
+   "title": "Sprung bicycle"
+  },
+  {
+   "pn": "US5370411A",
+   "title": "Bicycle frame assembly"
+  },
+  {
+   "pn": "US5409249A",
+   "title": "Bicycle rear suspension system"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6164676A",
+   "title": "Variable reduction cross-linkage for rear suspension bicycle"
+  },
+  {
+   "pn": "US6203042B1",
+   "title": "Bicycle rear suspension system providing relative rearward motion of rear axle"
+  },
+  {
+   "pn": "US20040069073A1",
+   "title": "Anti-bob system for cycles"
+  },
+  {
+   "pn": "US6767024B1",
+   "title": "Front suspension system with lock device"
+  },
+  {
+   "pn": "US20050018793A1",
+   "title": "Hybrid turbo-mud for multiple access systems"
+  },
+  {
+   "pn": "US6863291B2",
+   "title": "Bicycle suspension"
+  },
+  {
+   "pn": "KR100472317B1",
+   "title": "Rear suspension mounting structure of motorcycle"
+  },
+  {
+   "pn": "EP1607319A1",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US20070029754A1",
+   "title": "Tension adjusting device for a transmission system of a bicycle"
+  },
+  {
+   "pn": "US20070187165A1",
+   "title": "Apparatus for promoting traction of a motorcycle rear wheel"
+  },
+  {
+   "pn": "US7552935B2",
+   "title": "Integrated bicycle shifting and suspension system"
+  },
+  {
+   "pn": "US20120187653A1",
+   "title": "Full suspension lock-out for a mountain bike that slides in, in place of the rear shock"
+  },
+  {
+   "pn": "US20150191208A1",
+   "title": "Cable-control seat stem adjustment device"
+  },
+  {
+   "pn": "US9878753B2",
+   "title": "Control unit for height adjustment of a bicycle seat post"
+  },
+  {
+   "pn": "US9878754B2",
+   "title": "Height adjusting device for a bicycle seat post"
+  },
+  {
+   "pn": "US20190308681A1",
+   "title": "Bicycle Seat Post Travel Adjustment Assembly"
+  },
+  {
+   "pn": "US10787215B1",
+   "title": "Dropper post assembly for a bicycle"
+  },
+  {
+   "pn": "US11767073B2",
+   "title": "Bicycle dropper seat post assembly with a locking spring cartridge"
+  },
+  {
+   "pn": "US11780520B1",
+   "title": "Bicycle dropper seat post assembly with a narrow gas spring cartridge"
+  },
+  {
+   "pn": "US11834121B2",
+   "title": "Bicycle dropper seat post assembly with a bottom mounted gas spring cartridge"
+  },
+  {
+   "pn": "US12024253B2",
+   "title": "Spring cartridge assembly with low oil level for bicycle dropper post"
+  },
+  {
+   "pn": "US20240227969A1",
+   "title": "Bicycle frame with vibration isolation"
+  },
+  {
+   "pn": "US12263905B2",
+   "title": "Bicycle seat post travel adjustment assembly"
+  },
+  {
+   "pn": "US12565274B2",
+   "title": "Bicycle seat with vibration isolation"
+  },
+  {
+   "pn": "US12715531B2",
+   "title": "Bicycle saddle with spring-based vibration isolation"
+  }
+ ],
+ "events": [
+  {
+   "date": "1996-09-11",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "1996-09-11",
+   "type": "priority",
+   "title": "Priority to US08/712,299"
+  },
+  {
+   "date": "1999-06-08",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1999-06-08",
+   "type": "publication",
+   "title": "Publication of US5909890A"
+  },
+  {
+   "date": "2016-09-11",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}

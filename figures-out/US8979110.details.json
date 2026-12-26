@@ -1,0 +1,616 @@
+{
+ "number": "US8979110",
+ "title": "Bicycle with battery mount",
+ "inventors": [
+  "Jan Talavasek",
+  "Amber R. Lucas",
+  "Ian Hamilton",
+  "Robert F. Meyer",
+  "Markus Spenninger",
+  "Holger Krauss"
+ ],
+ "assignee_original": [
+  "Specialized Bicycle Components Inc",
+  "Shimano Inc.",
+  "Felt Racing, Llc",
+  "Ford Global Technologies, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Fairly Bike Manufacturing Co., Ltd.",
+  "Far East Electric Bicycle Company Limited",
+  "Felt Racing, Llc",
+  "Astra Engineering Co., Ltd.",
+  "Specialized Bicycle Components, Inc.",
+  "Aima Technology Group Co., Ltd.",
+  "Darfon Electronics (Suzhou) Co., Ltd.",
+  "BH Bikes Europe, S.L.",
+  "Positive Energies ApS",
+  "Specialized Bicycle Components, Inc.",
+  "Shinmano Inc.",
+  "Beijing Niu Information Technology Co., Ltd.",
+  "Robert Bosch Gmbh",
+  "Lyft, Inc.",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Neutron Holdings, Inc. Dba Lime",
+  "Lyft, Inc.",
+  "Abus August Bremicker Sohne Kg",
+  "Shimano Inc.",
+  "Enermax Technology Corporation",
+  "Yaakov Oren Ben Shabat",
+  "YT Industries GmbH",
+  "Brose Antriebstechnik GmbH & Co. Kommanditgesellschaft, Berlin",
+  "Robert Bosch Gmbh",
+  "Robert Bosch Gmbh",
+  "Specialized Bicycle Components, Inc.",
+  "Trek Bicycle Corporation",
+  "Canyon Bicycles Gmbh",
+  "Sram, Llc",
+  "Koninklijke Gazelle N.V.",
+  "Mystromer Ag",
+  "德商查發傅利得利夏芬股份有限公司",
+  "Kawasaki Motors, Ltd.",
+  "Enve Composites Llc",
+  "Enve Composites Llc",
+  "Savvy Design Holdings Limited",
+  "川崎重工業株式会社",
+  "Campagnolo S.r.l.",
+  "Michael Shane Lofgren",
+  "松下知识产权经营株式会社",
+  "布里福运动公司",
+  "Michelin & Cie",
+  "Michelin & Cie",
+  "Bravo Sports",
+  "Craig Calfee",
+  "Bravo Sports",
+  "Bravo Sports",
+  "Robert Bosch Gmbh",
+  "Robert Bosch Gmbh",
+  "Biketec Ag",
+  "株式会社シマノ",
+  "삼성에스디아이 주식회사",
+  "株式会社シマノ",
+  "Grey Technology Ltd",
+  "Ride On Consulting S L",
+  "Bmz Batterien-Montage-Zentrum Gmbh",
+  "天津市神锚铝制品有限公司",
+  "天津市神锚铝制品有限公司",
+  "Ind Tech Res Inst",
+  "Shimano Inc.",
+  "QCS Quality Consult Service GmbH",
+  "北京小米移动软件有限公司",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "万莫夫私人有限责任公司",
+  "Biketec Ag",
+  "Zeg Zweirad-Einkaufs-Genossenschaft Eg",
+  "Canyon Bicycles Gmbh",
+  "杭州海鸿车业有限公司",
+  "Ebikemotion Tech S L",
+  "株式会社シマノ",
+  "株式会社シマノ",
+  "Shimano Inc.",
+  "江苏理工学院",
+  "株式会社シマノ",
+  "株式会社岛野",
+  "パナソニックＩｐマネジメント株式会社",
+  "株式会社シマノ",
+  "Bh Bikes Europe S L",
+  "株式会社シマノ",
+  "项灿",
+  "Gustave Boudoube",
+  "Specialized Bicycle Components, Inc.",
+  "浙江海得瑞机电有限公司",
+  "天成车料（深圳）有限公司",
+  "Shimano Inc.",
+  "宏碁股份有限公司",
+  "大陸商太普動力新能源（常熟）股份有限公司",
+  "Robert Bosch Gmbh",
+  "Robert Bosch Gmbh",
+  "Horizon Trade Group Llc",
+  "Ridetronic GmbH",
+  "Fantic Motor S P A",
+  "Canyon Bicycles Gmbh",
+  "パナソニックＩｐマネジメント株式会社",
+  "Oben Electric Vehicles Private Limited",
+  "Specialized Bicycle Components, Inc.",
+  "Rad Power Bikes Inc.",
+  "MPR GmbH & Co. KG",
+  "Greenworks (Jiangsu) Co., Ltd",
+  "MTS MarkenTechnikService GmbH & Co. KG",
+  "广州途发网络科技有限公司",
+  "Itt Defense, Inc.",
+  "Hans Schauff Fahrradfabrik",
+  "GIANT MANUFACTURING CO., LTD., Taichung Hsien",
+  "Murray Lipman",
+  "Campagnolo S.R.L.",
+  "Damon Daniel J.",
+  "Campagnolo S.R.L.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Ideal Bike Corp.",
+  "Protanium B.V.",
+  "Lau Vincent W S",
+  "Taiwan Hodaka Industrial Co., Ltd.",
+  "Jeong Yu-Mi",
+  "Binggeli Thomas",
+  "Fairly Bike Manufacturing Co., Ltd.",
+  "Beistegui Hermanos, S.L.",
+  "Campagnolo S.R.L.",
+  "Candito Alessandro",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Bosch Gmbh Robert",
+  "Black & Decker Inc",
+  "布莱克和戴克公司",
+  "本田技研工業株式会社",
+  "本田技研工業株式会社",
+  "Honda Motor Co Ltd",
+  "Black & Decker Inc.",
+  "Black & Decker Inc.",
+  "Honda Motor Co Ltd",
+  "Marquardt Gmbh",
+  "Sumitomo Wiring Systems, Ltd.",
+  "Suzuki Motor Corporation",
+  "ヤマハ発動機株式会社",
+  "本田技研工業株式会社",
+  "Welch Allyn, Inc.",
+  "E. Thomas Smerdon, Jr.",
+  "Black & Decker Inc.",
+  "Black & Decker Inc.",
+  "本田技研工業株式会社",
+  "Snap-On Technologies, Inc.",
+  "Black & Decker Inc.",
+  "株式会社マキタ",
+  "Black & Decker Inc.",
+  "Milwaukee Electric Tool Corporation",
+  "Shimano, Inc.",
+  "Robert Bosch Gmbh",
+  "Stryker Corporation",
+  "Ingersoll-Rand Company",
+  "日立工機株式会社",
+  "Louis Chuang",
+  "Black & Decker Inc.",
+  "Gee Ii Jack W",
+  "Janam Technologies, Llc",
+  "Mag Instrument, Inc.",
+  "Fluke Corporation",
+  "Makita Corp",
+  "Warsaw Orthopedic, Inc.",
+  "Robert Bosch Gmbh",
+  "Psion Inc.",
+  "Cycling Sports Group, Inc.",
+  "Milwaukee Electric Tool Corporation",
+  "株式会社マキタ",
+  "Shimano Inc.",
+  "ミルウォーキー エレクトリック ツール コーポレーションＭｉｌｗａｕｋｅｅ Ｅｌｅｃｔｒｉｃ Ｔｏｏｌｃｏｒｐｏｒａｔｉｏｎ",
+  "本田技研工業株式会社",
+  "本田技研工業株式会社",
+  "本田技研工業株式会社",
+  "SeeScan, Inc.",
+  "Itt Defense, Inc.",
+  "Hans Schauff Fahrradfabrik",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "GIANT MANUFACTURING CO., LTD., Taichung Hsien",
+  "Murray Lipman",
+  "Damon Daniel J.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Protanium B.V.",
+  "Protanium B.V.",
+  "Ideal Bike Corp.",
+  "Lau Vincent W S",
+  "Taiwan Hodaka Industrial Co., Ltd.",
+  "Jeong Yu-Mi",
+  "Binggeli Thomas",
+  "Fairly Bike Manufacturing Co., Ltd.",
+  "Beistegui Hermanos, S.L.",
+  "Campagnolo S.R.L.",
+  "Candito Alessandro",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Felt Racing, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Far East Electric Bicycle Company Limited",
+  "Fairly Bike Manufacturing Co., Ltd.",
+  "Darfon Electronics (Suzhou) Co., Ltd.",
+  "Darfon Electronics (Suzhou) Co., Ltd.",
+  "Aima Technology Group Co., Ltd.",
+  "Lynx Aps",
+  "Positive Energies ApS",
+  "Astra Engineering Co., Ltd.",
+  "Felt Racing, Llc",
+  "Robert Bosch Gmbh",
+  "BH Bikes Europe, S.L.",
+  "Abus August Bremicker Sohne Kg",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shinmano Inc.",
+  "YT Industries GmbH",
+  "Trek Bicycle Corporation",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Yaakov Oren Ben Shabat",
+  "Brose Antriebstechnik GmbH & Co. Kommanditgesellschaft, Berlin",
+  "Brose Antriebstechnik GmbH & Co. Kommanditgesellschaft",
+  "Robert Bosch Gmbh",
+  "Robert Bosch Gmbh",
+  "Robert Bosch Gmbh",
+  "Robert Bosch Gmbh",
+  "Beijing Niu Information Technology Co., Ltd.",
+  "Lyft, Inc.",
+  "Lyft, Inc.",
+  "Lyft, Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Neutron Holdings, Inc.",
+  "Neutron Holdings, Inc.",
+  "Neutron Holdings, Inc. Dba Lime",
+  "Lyft, Inc.",
+  "Lyft, Inc.",
+  "Lyft, Inc.",
+  "Lyft, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Enermax Technology Corporation",
+  "Specialized Bicycle Components, Inc.",
+  "Kawasaki Motors, Ltd.",
+  "Canyon Bicycles Gmbh",
+  "Canyon Bicycles Gmbh",
+  "德商查發傅利得利夏芬股份有限公司",
+  "Enve Composites Llc",
+  "Enve Composites Llc",
+  "Mystromer Ag",
+  "Koninklijke Gazelle N.V."
+ ],
+ "assignee_current": [
+  "Specialized Bicycle Components Holding Co Inc"
+ ],
+ "application": "US13/422,849",
+ "priority_date": "2012-03-16",
+ "filing_date": "2012-03-16",
+ "publication_date": "2015-03-17",
+ "grant_date": "2015-03-17",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2032-03-16",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle including a frame, a bottom bracket coupled to the frame and adapted to support a crankset, and a battery pack supported by the frame. The battery pack has a powered end cap with a tapered protrusion and a battery connector on an end of the tapered protrusion. The bicycle also includes a receiver supported by the frame and including a tapered socket in which the tapered protrusion is positioned. The tapered socket includes a power connector detachably coupled to the battery connector.",
+ "family": [
+  "DE102013204557A1",
+  "DE102013204557B4",
+  "TW201343473A",
+  "TW201711904A",
+  "TW201733851A",
+  "TWI579198B",
+  "TWI600581B",
+  "US20130241170A1",
+  "US20140175768A1",
+  "US20150183489A1",
+  "US20170144729A1",
+  "US8979110B2",
+  "US9580140B2",
+  "US9738347B2"
+ ],
+ "cites": [
+  {
+   "pn": "US5683831A",
+   "title": "Compact battery pack for a helmet mounted night vision device"
+  },
+  {
+   "pn": "DE19712326A1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "DE20018366U1",
+   "title": "Bicycle frame with internal cable routing"
+  },
+  {
+   "pn": "US6564893B2",
+   "title": "Pre-wired battery box for rapid installation and connection of batteries"
+  },
+  {
+   "pn": "US6669220B2",
+   "title": "Integrated control and power unit for use aboard a bicycle"
+  },
+  {
+   "pn": "US20050056474A1",
+   "title": "Battery retainer assembly for children's ride-on vehicles"
+  },
+  {
+   "pn": "US6923355B2",
+   "title": "Electronic control containment unit for bicycles"
+  },
+  {
+   "pn": "US20050280244A1",
+   "title": "Bicycle control apparatus mountable in a seat tube"
+  },
+  {
+   "pn": "US20060186158A1",
+   "title": "Water resisting apparatus for a bicycle electrical component"
+  },
+  {
+   "pn": "US7393125B1",
+   "title": "Combination of bicycle frame and battery"
+  },
+  {
+   "pn": "WO2008106976A1",
+   "title": "Bicycle frame with integrated and detachable battery"
+  },
+  {
+   "pn": "US20080226476A1",
+   "title": "Air pump with dual power supply"
+  },
+  {
+   "pn": "US20100175939A1",
+   "title": "Bike battery and control system mounting structure"
+  },
+  {
+   "pn": "WO2010101400A2",
+   "title": "Electric bicycle"
+  },
+  {
+   "pn": "US20100237585A1",
+   "title": "Bicycle frame for receiving a battery unit and associated battery unit"
+  },
+  {
+   "pn": "US20110042156A1",
+   "title": "Battery holder"
+  },
+  {
+   "pn": "DE202011000601U1",
+   "title": "Frame with integrated battery for a bicycle with treadle aid"
+  },
+  {
+   "pn": "US20120313344A1",
+   "title": "Bicycle on-board device and related mounting method"
+  },
+  {
+   "pn": "WO2014060829A2",
+   "title": "Container for carrying an inner tube and tool-holder for bicycles"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20150210351A1",
+   "title": "Bicycle power source holder"
+  },
+  {
+   "pn": "USD774980S1",
+   "title": "Bicycle top tube"
+  },
+  {
+   "pn": "US9550542B2",
+   "title": "Electric cycle"
+  },
+  {
+   "pn": "US9580141B2",
+   "title": "Bicycle frame with improved battery mount"
+  },
+  {
+   "pn": "US9611003B1",
+   "title": "Electric bicycle frame"
+  },
+  {
+   "pn": "US9745019B2",
+   "title": "Battery container and bicycle using the same"
+  },
+  {
+   "pn": "USD802487S1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US9902457B2",
+   "title": "Bicycle frame with a hidden battery pack"
+  },
+  {
+   "pn": "US20180072380A1",
+   "title": "Ebike battery with integral control panel"
+  },
+  {
+   "pn": "US9950602B2",
+   "title": "Installation structure for lithium battery box of electric vehicle"
+  },
+  {
+   "pn": "US10183591B2",
+   "title": "Electric bicycle and battery lift mechanism and battery carrying device thereof"
+  },
+  {
+   "pn": "US10343747B2",
+   "title": "Electric bicycle frame and electric bicycle"
+  },
+  {
+   "pn": "EP3423339A4",
+   "title": "BICYCLE FRAME WITH INTEGRATED AND REMOVABLE BATTERY"
+  },
+  {
+   "pn": "US10518841B2",
+   "title": "Ebike battery mount"
+  },
+  {
+   "pn": "US10850805B1",
+   "title": "Bicycle"
+  },
+  {
+   "pn": "USD916628S1",
+   "title": "Bicycle"
+  },
+  {
+   "pn": "US11024917B2",
+   "title": "Retaining element for use on an accumulator, and associated retaining device"
+  },
+  {
+   "pn": "US20210202923A1",
+   "title": "Vehicle battery securing systems and methods"
+  },
+  {
+   "pn": "US11161567B2",
+   "title": "Electric bicycle"
+  },
+  {
+   "pn": "US20210344152A1",
+   "title": "Flexible connector mechanism for light electrical vehicles"
+  },
+  {
+   "pn": "US20210402883A1",
+   "title": "Micromobility transit vehicle battery connection and lock systems and methods"
+  },
+  {
+   "pn": "US11235838B2",
+   "title": "Battery lock for an electric vehicle"
+  },
+  {
+   "pn": "US20220033032A1",
+   "title": "Battery holder for human-powered vehicle drive unit, drive unit for human-powered vehicle drive unit, and battery unit for human-powered vehicle drive unit"
+  },
+  {
+   "pn": "USD949061S1",
+   "title": "Electric bicycle frame"
+  },
+  {
+   "pn": "US20220123416A1",
+   "title": "Systems and methods for removable battery locking"
+  },
+  {
+   "pn": "US11325678B2",
+   "title": "Battery unit, set with a battery unit and a receptacle device for receiving the battery unit and bicycle frame with such set"
+  },
+  {
+   "pn": "US20220161891A1",
+   "title": "Locking device for locking an energy supply unit to a bicycle"
+  },
+  {
+   "pn": "US20220289328A1",
+   "title": "Holding device for releasably holding an energy store on a frame"
+  },
+  {
+   "pn": "US20220289336A1",
+   "title": "Holding device for releasably holding an accumulator at a frame"
+  },
+  {
+   "pn": "US11565769B2",
+   "title": "3-position battery latching system"
+  },
+  {
+   "pn": "US11572132B2",
+   "title": "Bicycle battery assembly"
+  },
+  {
+   "pn": "US20230065830A1",
+   "title": "Bicycle Frame Element"
+  },
+  {
+   "pn": "US20230234663A1",
+   "title": "Reinforcing device for reinforcing a bicycle frame, and bicycle frame having reinforcing device"
+  },
+  {
+   "pn": "US20240417018A1",
+   "title": "Bicycle battery assembly"
+  },
+  {
+   "pn": "US20250214668A1",
+   "title": "Locking and Unlocking Apparatus and Method"
+  },
+  {
+   "pn": "TWI918997B",
+   "title": "Device for establishing electrical connections for energy storage devices"
+  },
+  {
+   "pn": "US12583555B2",
+   "title": "Electric balance bike"
+  },
+  {
+   "pn": "US12630255B2",
+   "title": "Bicycle frame storage system"
+  },
+  {
+   "pn": "US12630246B2",
+   "title": "Bicycle cable retention and storage system"
+  }
+ ],
+ "events": [
+  {
+   "date": "2012-03-16",
+   "type": "filed",
+   "title": "Application filed by Specialized Bicycle Components Inc"
+  },
+  {
+   "date": "2012-03-16",
+   "type": "priority",
+   "title": "Priority to US13/422,849"
+  },
+  {
+   "date": "2012-04-26",
+   "type": "reassignment",
+   "title": "Assigned to SPECIALIZED BICYCLE COMPONENTS, INC."
+  },
+  {
+   "date": "2013-03-08",
+   "type": "priority",
+   "title": "Priority to TW102108299A"
+  },
+  {
+   "date": "2013-03-08",
+   "type": "priority",
+   "title": "Priority to TW106101457A"
+  },
+  {
+   "date": "2013-03-08",
+   "type": "priority",
+   "title": "Priority to TW106124446A"
+  },
+  {
+   "date": "2013-03-15",
+   "type": "priority",
+   "title": "Priority to DE102013204557.3A"
+  },
+  {
+   "date": "2013-09-19",
+   "type": "publication",
+   "title": "Publication of US20130241170A1"
+  },
+  {
+   "date": "2014-02-27",
+   "type": "priority",
+   "title": "Priority to US14/192,127"
+  },
+  {
+   "date": "2015-03-17",
+   "type": "priority",
+   "title": "Priority to US14/660,715"
+  },
+  {
+   "date": "2015-03-17",
+   "type": "publication",
+   "title": "Publication of US8979110B2"
+  },
+  {
+   "date": "2015-03-17",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2017-01-10",
+   "type": "priority",
+   "title": "Priority to US15/402,961"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2032-03-16",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}
