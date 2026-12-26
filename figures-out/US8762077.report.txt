@@ -1,0 +1,166 @@
+patent: US8762077
+source: https://patentimages.storage.googleapis.com/e5/9d/5d/9fe1d4a168d7f1/US8762077.pdf
+pages: 23
+per-page extracted text length: {1: 2952, 2: 121, 3: 85, 4: 61, 5: 58, 6: 68, 7: 210, 8: 147, 9: 186, 10: 117, 11: 130, 12: 70, 13: 69, 14: 75, 15: 70, 16: 70, 17: 73, 18: 7261, 19: 6921, 20: 6817, 21: 7982, 22: 7489, 23: 4684}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+US008762077B2
+
+(12) United States Patent
+
+(10) Patent No.:
+
+(54)
+
+US 8,762,077 B2
+
+(45) Date of Patent:
+
+Redmond et al.
+
+Jun. 24, 2014
+
+33/285; 73/1.08-1.09, 1.37, 1.75,379.01,
+73/379,07, 488, 493,510–511, 862.08,
+73/862.381, 862.391; 74/594.1,594.4,
+
+DEVICE AND METHOD FOR
+MEASUREMENT OF CYCLING POWER
+OUTPUT
+
+74/594.6
+
+(75) Inventors: Barry Redmond, Dublin (IE); Ian
+Philip Mellor, Dublin (IE)
+
+See application file for complete search history.
+(56)
+
+(73) Assignee: Brim Brothers Limited, Dublin (IE)
+(*) Notice: Subject to any disclaimer, the term of this
+patent is extended or adjusted under 35
+U.S.C. 154(b) by 504 days.
+(21) Appl. No.:
+
+12/996,903
+
+(22) PCT Fled:
+
+Jun. 8, 2009
+
+(86)
+
+PCT NO.:
+
+PCT/EP2009/004095
+
+S371 (c)(1),
+(2), (4) Date:
+
+Dec. 8, 2010
+
+(87)
+
+(30)
+(51)
+(52)
+(58)
+
+73,818
+
+11/2004 Vocket al. .
+
+... 702/142
+
+2006/0248965 A1
+
+1 1/2006 Wyatt et al. .............. T3,862.391
+
+2007/0245835 A1
+
+10, 2007 Hauschildt ............... T3,862.391
+
+(57)
+
+Apr. 14, 2011
+
+Foreign Application Priority Data
+Int. C.
+GOIL I/00
+B62M 3/00
+U.S. C.
+
+2004/0225467 A1
+
+8/2007 Costa et al. ....................... TO1/1
+
+2/2012 Wyatt et al.
+
+* cited by examiner
+Primary Examiner — Toan Le
+(74) Attorney, Agent, or Firm — Occhiuti & Rohlicek LLP
+
+Prior Publication Data
+
+Jun. 9, 2008
+
+7,257.468 B1*
+8,122,773 B2 *
+
+Corazza et al., Continuous Monitoring of the Physical Work and
+Power in Cycling, Sep. 9-13, 2002, 12th International Conference on
+Mechanics in Medicine and Biology, 10 pp.*
+
+PCT Pub. Date: Jan. 7, 2010
+US 2011 FOO87446 A1
+
+U.S. PATENT DOCUMENTS
+
+OTHER PUBLICATIONS
+
+PCT Pub. No.: WO2O1 O/OOO369
+
+(65)
+
+References Cited
+
+(IE) ................................... S2008/0470
+
+ABSTRACT
+
+The invention provides a measurement device and method for
+measuring a cyclist's power output, in response to an external
+force provided by said cyclist applied to a bicycle, including
+a force sensor (13), characterised in that said force sensor is
+embedded in a bicycle cleat (11) bolted to the shoe (10). The
+invention further provides an accelerometer (14) for measur
+ing a cyclist's power output. The inventive device and method
+provides a number of advantages over prior art solutions. The
+device of the invention means that the installation does not
+
+(2006.01)
+(2006.01)
+
+USPC ............................................ 702/44; 74/594.6
+Field of Classification Search
+
+USPC ..................... 702/44, 33, 41-43, 81, 84, 127,
+
+702/138-139, 141-142, 145, 148, 150-154,
+702/182-183, 189; 33/1 N, 1 PT 281-282,
+
+need any part of the bicycle to be replaced. The present
+invention does not restrict the type of components that may be
+used on the bicycle. Because the sensors are embedded in the
+cleat it is very simple to move the system to another bicycle.
+The invention also allows for detailed analysis of pedalling
+style, leading to improvements in efficiency.
+17 Claims, 16 Drawing Sheets
+
+Right pedal
+Right crank
+Chainring
+
+Sprocket and hub
+
+

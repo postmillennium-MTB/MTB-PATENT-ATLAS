@@ -1,0 +1,306 @@
+{
+ "number": "US9551623",
+ "title": "Apparatus for measuring and determining the force, the torque and the power on a crank, in particular the pedal crank of a bicycle",
+ "inventors": [
+  "Michael Biermann",
+  "Jean-Michel Asfour"
+ ],
+ "assignee_original": [
+  "MOMES GmbH",
+  "Giant Manufacturing Co., Ltd.",
+  "P&I System",
+  "Campagnolo S.R.L.",
+  "Marcin GOLEC",
+  "Pioneer Corporation",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Tq-Systems Gmbh",
+  "Rmd Group Ag",
+  "Power Pedals Pty Ltd",
+  "Saxonar Gmbh",
+  "Robert Bosch Gmbh",
+  "Robert Bosch Gmbh",
+  "Jenny Herbert",
+  "Michael J. Grassi",
+  "Tacx B V",
+  "松下电器产业株式会社",
+  "Rainer Oberheim",
+  "Wahoo Fitness Llc",
+  "Shimano Inc.",
+  "Harris Corporation",
+  "Schaeffler Technologies Gmbh & Co. Kg",
+  "Robert B. Boyette",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Saris Cycling Group, Inc.",
+  "GM Global Technology Operations LLC",
+  "セイコーエプソン株式会社",
+  "Robert Bosch Gmbh",
+  "Specialized Bicycle Components, Inc.",
+  "太仓市悦博电动科技有限公司",
+  "Robert Bosch Gmbh",
+  "河北工业大学",
+  "Tq-Systems Gmbh",
+  "Datum Electronics Ltd",
+  "Favero Electronics S R L",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Favero Electronics S R L",
+  "Favero Electronics S R L",
+  "法韦罗电子有限责任公司",
+  "Robert Bosch Gesellschaft mit beschränkter Haftung",
+  "中国矿业大学(北京)",
+  "美蓓亚三美株式会社",
+  "万虎健身有限责任公司",
+  "Zf Friedrichshafen Ag",
+  "广东高标智能科技股份有限公司",
+  "Morrison Thomas R",
+  "Keiper Dynavit Gmbh & Co.",
+  "Forschungsinstitut Fuer Koerperkultur Und Sport,De",
+  "Bower Grant L",
+  "Wolfgang Petzke",
+  "Look Cycle International",
+  "Plötz, Matthias John, Dr.",
+  "Velocomp, Llp",
+  "Gruben Kreg G",
+  "George David O'neill",
+  "Rmd Group Ag",
+  "Robert Bosch Gmbh",
+  "Università Degli Studi Roma Tre",
+  "Foundation Fitness, LLC",
+  "Look Cycle International",
+  "David John Longman",
+  "安徽埃力智能科技有限公司",
+  "Mark Fisher",
+  "Polar Electric Oy",
+  "Ulrich Schoberer",
+  "Cc Kinetics, Inc.",
+  "Siegfried Gerlitzki",
+  "Watson Edward M",
+  "Morrison Thomas R",
+  "Keiper Dynavit Gmbh & Co.",
+  "Forschungsinstitut Fuer Koerperkultur Und Sport,De",
+  "Bower Grant L",
+  "Wolfgang Petzke",
+  "Wolfgang Petzke",
+  "Look Cycle International",
+  "Plötz, Matthias John, Dr.",
+  "Velocomp, Llp",
+  "Gruben Kreg G",
+  "Mark Fisher",
+  "George David O'neill",
+  "Garmin Switzerland Gmbh",
+  "Rmd Group Ag",
+  "Look Cycle International",
+  "David John Longman",
+  "Robert Bosch Gmbh",
+  "Università Degli Studi Roma Tre",
+  "Foundation Fitness, LLC",
+  "Polar Electric Oy",
+  "安徽埃力智能科技有限公司",
+  "P&I System",
+  "Pioneer Corporation",
+  "Pioneer Corporation",
+  "Giant Manufacturing Co., Ltd.",
+  "Giant Manufacturing Co., Ltd.",
+  "Marcin GOLEC",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Tq-Systems Gmbh"
+ ],
+ "assignee_current": [
+  "MOMES GmbH"
+ ],
+ "application": "US13/148,197",
+ "priority_date": "2009-02-06",
+ "filing_date": "2010-02-05",
+ "publication_date": "2017-01-24",
+ "grant_date": "2017-01-24",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2033-07-31",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "The invention relates to an apparatus for measuring and determining the force, the torque and the power on a crank, in particular the pedal crank of a bicycle, comprising an evaluation device, in particular a bicycle computer, and at least one pedal, wherein the force and angular speed variables are converted into electrical signals and supplied to the evaluation device, the pedal comprises a pedal body, a deformation element, a pedal shaft and an angle transmitter, and wherein the force variable is determined by measuring the deformation of the deformation element using strain gauges, preferably by measuring the individual normal strains of the strain gauges, and wherein four pairs of strain gauges assigned to each other are arranged at different angles, preferably +/−45, with respect to the pedal shaft.",
+ "family": [
+  "AU2010210239A1",
+  "AU2010210239B2",
+  "DE202009001463U1",
+  "EP2394151A2",
+  "EP2394151B1",
+  "ES2480273T3",
+  "US20120166105A1",
+  "US9551623B2",
+  "WO2010088888A2",
+  "WO2010088888A3",
+  "WO2010088888A4"
+ ],
+ "cites": [
+  {
+   "pn": "US4423630A",
+   "title": "Cyclic power monitor"
+  },
+  {
+   "pn": "US5044371A",
+   "title": "Memory unit for controlling an ergometer"
+  },
+  {
+   "pn": "DD294673A5",
+   "title": "PEDAL FOR MEASURING THE TRETKRAFT EXERCISES DURING THE CYCLIC TRACK MOVEMENT IN CYCLING"
+  },
+  {
+   "pn": "US5257540A",
+   "title": "Portable apparatus for measuring force and power supplied to a pedal-driven cycle"
+  },
+  {
+   "pn": "DE4435174A1",
+   "title": "Force and power determination system for measuring force and power applied e.g at bicycle crank"
+  },
+  {
+   "pn": "EP1661606A1",
+   "title": "Pedal for measuring mechanical parameters"
+  },
+  {
+   "pn": "DE102005027181A1",
+   "title": "Mechanical power measurement device used on exercise bike, includes sensors separate from pedal axle measuring effort exerted upon pedals"
+  },
+  {
+   "pn": "US20070068273A1",
+   "title": "Apparatus for measuring total force in opposition to a moving vehicle and method of using"
+  },
+  {
+   "pn": "US20070137307A1",
+   "title": "Electromechanical force-magnitude, force-angle sensor"
+  },
+  {
+   "pn": "US20100024590A1",
+   "title": "System and device for measuring and analyzing forces applied by a cyclist on a pedal of a bicycle"
+  },
+  {
+   "pn": "WO2010109397A1",
+   "title": "Apparatus and method for measuring a force acting on a bicycle pedal in the direction of the pedal shaft"
+  },
+  {
+   "pn": "WO2011138138A1",
+   "title": "Method for identifying the state of pedal sensors of a bicycle with an electric drive, and control device therefor"
+  },
+  {
+   "pn": "WO2012059812A1",
+   "title": "Body for instrumented pedal and production process thereof"
+  },
+  {
+   "pn": "US20120214646A1",
+   "title": "Apparatus, system and method for power measurement"
+  },
+  {
+   "pn": "US8327723B2",
+   "title": "On-board device for a bicycle for measuring forces and bicycle equipped with such a measuring device"
+  },
+  {
+   "pn": "US20120330572A1",
+   "title": "Cyclic Cranked System Method and Related Devices"
+  },
+  {
+   "pn": "CN102853958A",
+   "title": "Six-axis force sensor of bicycle pedal"
+  },
+  {
+   "pn": "US8584529B2",
+   "title": "Crank arm with strain amplifier"
+  },
+  {
+   "pn": "US8584520B2",
+   "title": "Apparatus for pedalling measurement arrangement"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20170296896A1",
+   "title": "Measuring device and measuring method for pedal plane angle of bicycle"
+  },
+  {
+   "pn": "US10427043B2",
+   "title": "Bicycle-type game simulation device"
+  },
+  {
+   "pn": "US20190346318A1",
+   "title": "Bicycle component provided with a temperature-compensated stress/strain sensor"
+  },
+  {
+   "pn": "US10908632B2",
+   "title": "Device and method for use in cycling"
+  },
+  {
+   "pn": "US11235837B2",
+   "title": "Information output device"
+  },
+  {
+   "pn": "US11377169B2",
+   "title": "Bicycle crankarm and related crankset"
+  },
+  {
+   "pn": "US11401002B2",
+   "title": "Bicycle crankarm having a stress/strain detector for a torque meter or a power meter, and methods for manufacturing and using the crankarm"
+  },
+  {
+   "pn": "US11547004B2",
+   "title": "Bicycle component made of composite material and related manufacturing process"
+  },
+  {
+   "pn": "US11597469B2",
+   "title": "Bicycle crankarm provided with electric/electronic system"
+  },
+  {
+   "pn": "US20240175768A1",
+   "title": "External force measurement system, measurement method and electrically assisted bicycle"
+  }
+ ],
+ "events": [
+  {
+   "date": "2010-02-05",
+   "type": "filed",
+   "title": "Application filed by MOMES GmbH"
+  },
+  {
+   "date": "2012-06-28",
+   "type": "publication",
+   "title": "Publication of US20120166105A1"
+  },
+  {
+   "date": "2016-12-12",
+   "type": "reassignment",
+   "title": "Assigned to MOMES GMBH"
+  },
+  {
+   "date": "2017-01-24",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2017-01-24",
+   "type": "publication",
+   "title": "Publication of US9551623B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  },
+  {
+   "date": "2033-07-31",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

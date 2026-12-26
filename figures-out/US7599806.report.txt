@@ -1,0 +1,139 @@
+patent: US7599806
+source: https://patentimages.storage.googleapis.com/23/5d/5e/36276e72586ddb/US7599806.pdf
+pages: 18
+per-page extracted text length: {1: 2817, 2: 65, 3: 65, 4: 165, 5: 81, 6: 160, 7: 65, 8: 192, 9: 99, 10: 0, 11: 87, 12: 6290, 13: 7402, 14: 6355, 15: 3811, 16: 6065, 17: 6468, 18: 6113}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+US007599806B2
+
+(12) United States Patent
+
+(10) Patent No.:
+
+Hauschildt
+
+US 7,599,806 B2
+
+(45) Date of Patent:
+
+(54) PORTABLE POWER METER FOR
+
+Oct. 6, 2009
+
+2006/0248965 A1 * 1 1/2006 Wyatt et al. ............ T3,862.391
+
+CALCULATING POWERAPPLIED TO A
+PEDAL AND CRANKARMBASED DRIVE
+
+OTHER PUBLICATIONS
+
+MECHANISMAND AMETHOD OF
+CALCULATING THE POWER
+
+Caldwell. G. E. et al. “Pedal and Crank Kinetics in Uphill Cycling”.
+(1993), Journal of Applied Biomechanics, vol. 14, pp. 245-259.*
+Cavanagh PR, Sanderson DJ (1986). The biomechanics of cycling:
+
+(75) Inventor: Gunter Michael Hauschildt, Ottawa
+(CA)
+
+Studies of the pedaling mechanics of elite pursuit riders. In: Science
+of Cycling, Human Kinetics Books, Champaign, chi5.
+Smak, W. Neptune RR. Hull, ML (1999). The influence of pedaling
+rate
+on bilateral asymmetry in cycling. Journal of Biomechanics, 32.
+899-906.
+
+(73) Assignee: Gunter Hauschildt,s Ottawa,s Ontario
+c
+
+-r
+
+(*) Notice:
+
+Subj ect to any disclaimer, the term of this
+patent is extended or adjusted under 35
+U.S.C. 154(b) by 327 days.
+
+(21) Appl. No.: 11/276.885
+(22) Filed:
+
+Mar 17, 2006
+
+(65)
+
+Prior Publication Data
+
+US 2007/O245835A1
+
+Oct. 25, 2007
+
+(51) Int. Cl.
+GOIL 5/00
+
+(2006.01)
+
+Caldwell GE, Li L, McCole SD, Hagberg JM (1998). Pedal and
+
+Crank Kinetics in Uphill Cycling. Journal of Applied Biomechanics,
+14245-259.
+Stone C. Hull ML (1993). Rider/bicycle interaction loads during
+standing treadmill cycling. Journal of Applied Biomechanics, 9, 202
+218.
+Sanderson DJ (1991). The influence of cadence and power output on
+the biomechanics of force application during steady-rate cycling in
+competitive and recreational cyclists. Journal of Sports Sciences, 9,
+13.1-203.
+
+Sanderson DJ, Henning EM, Black AH (2000). The influence of
+cadence and power output on force application and in shoe pressure
+distribution during cycling by competitive and recreational cyclists.
+Journal of Sports Sciences, 18, 173-181.
+k .
+
+(52) U.S. Cl. ...................................... 702/44; 73/379,07
+(58) Field of Classification Search ................... 702/33,
+702/41, 42, 44, 85
+See application file for complete search history.
+
+cited by examiner
+Primary Examiner Manuel L. Barbee
+
+(56)
+
+A power meter for power a pedal and crank arm based drive
+mechanism measures and displays athletic performance
+information as a measure of a physical quantity, power, using
+a flexible force sensor inserted into a cycling shoe. Math
+ematical cycling models and data from the flexible force
+sensor are used to calculate the power.
+
+References Cited
+U.S. PATENT DOCUMENTS
+4,423,630 A
+5,031,455 A
+6,199,021 B1
+
+1, 1984 Morrison
+7, 1991 Cline
+3, 2001 Cote
+
+6,272,936 B1
+
+8/2001 Oreper
+
+6,356,848 B1
+
+3, 2002 Cote
+
+6,684.713 B2
+
+2/2004 Nissila ........................ 73/775
+
+(57)
+
+ABSTRACT
+
+12 Claims, 10 Drawing Sheets
+
+

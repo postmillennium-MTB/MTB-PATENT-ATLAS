@@ -1,0 +1,523 @@
+{
+ "number": "US6116114",
+ "title": "Rotatable spindle assembly utilizing two-piece spindle",
+ "inventors": [
+  "Craig H. Edwards"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Roland Bitz",
+  "Douglas Chiang",
+  "Body Bike International Aps",
+  "Yi-Chen Chi",
+  "Timothy Eugene Brummer",
+  "Jeffrey A. Soucek",
+  "Joerg Liebetrau",
+  "Bruno Mombrinie",
+  "Truvativ Int'l Co., Ltd.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.I.",
+  "Campagnolo S.R.L.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Ab Skf",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Duret Sarl Ets",
+  "Campagnolo S.R.L.",
+  "Stefan Spahr",
+  "Look Cycle International",
+  "株式会社荣技研",
+  "CarboFibretec GmbH",
+  "Brunswick Corporation",
+  "Seiko Epson Corporation",
+  "Aktiebolaget Skf",
+  "Campagnolo S.R.L.",
+  "松下电器产业株式会社",
+  "Shimano Inc.",
+  "Burton W Scott",
+  "Daniel R Taylor",
+  "Robert K Mclellan",
+  "Edwin S Leaycraft",
+  "Robert Henry Tate",
+  "Henry D Griswold",
+  "Frank M Osborne",
+  "Nicolas Gaston Bouillat",
+  "Cristina George R Di",
+  "Nova Products Of California In",
+  "Pont A Mousson",
+  "Wald Manufacturing Company, Inc.",
+  "Harry Bickerton Limited",
+  "Dedioniggi & Lova Tecnotubo",
+  "Shimano Industrial Company, Limited",
+  "Mcgill Manufacturing Company, Inc.",
+  "Belleri Tubes Chromes",
+  "Hopper Jr Willard C",
+  "Sakae Ringyo Co., Ltd.",
+  "Durham Roger O",
+  "Wang Chen Tsan",
+  "Societe Look",
+  "3T S.P.A.",
+  "Labinal S.A.",
+  "Innovative Bicycle Products, Inc.",
+  "Maeda Industries, Ltd.",
+  "Peerless-Winsmith, Inc.",
+  "Hsin Lung Accessories Co., Ltd.",
+  "Stewart John V",
+  "Schneider Darryl M",
+  "Chi Yi C",
+  "Edwards Craig H",
+  "Chi Yi Chen",
+  "Kalloy Industrial Co., Ltd.",
+  "Brion; Donald G.",
+  "Edwards; Craig H.",
+  "Edwards; Craig H.",
+  "Edwin S Leaycraft",
+  "Daniel R Taylor",
+  "Burton W Scott",
+  "Robert K Mclellan",
+  "Henry D Griswold",
+  "Robert Henry Tate",
+  "Frank M Osborne",
+  "Nicolas Gaston Bouillat",
+  "Cristina George R Di",
+  "Nova Products Of California In",
+  "Pont A Mousson",
+  "Wald Manufacturing Company, Inc.",
+  "Harry Bickerton Limited",
+  "Shimano Industrial Company, Limited",
+  "Dedioniggi & Lova Tecnotubo",
+  "Mcgill Manufacturing Company, Inc.",
+  "Hopper Jr Willard C",
+  "Belleri Tubes Chromes",
+  "Durham Roger O",
+  "Sakae Ringyo Co., Ltd.",
+  "Societe Look",
+  "3T S.P.A.",
+  "Wang Chen Tsan",
+  "Labinal S.A.",
+  "Maeda Industries, Ltd.",
+  "Innovative Bicycle Products, Inc.",
+  "Hsin Lung Accessories Co., Ltd.",
+  "Schneider Darryl M",
+  "Peerless-Winsmith, Inc.",
+  "Stewart John V",
+  "Chi Yi C",
+  "Edwards Craig H",
+  "Chi Yi Chen",
+  "Brion; Donald G.",
+  "Kalloy Industrial Co., Ltd.",
+  "Edwards; Craig H.",
+  "Edwards; Craig H.",
+  "Timothy Eugene Brummer",
+  "Roland Bitz",
+  "Jeffrey A. Soucek",
+  "Douglas Chiang",
+  "Bruno Mombrinie",
+  "Body Bike International Aps",
+  "Yi-Chen Chi",
+  "Truvativ Int'l Co., Ltd.",
+  "Joerg Liebetrau",
+  "Ab Skf",
+  "Seiko Epson Corporation",
+  "Raphael Schlanger",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.I.",
+  "Campagnolo S.R.L.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Campagnolo S.R.L.",
+  "CAMPAGNOLO S.r.l.",
+  "Campagnolo Spa",
+  "Campagnolo, S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Duret Sarl Ets",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Dt Swiss Inc.",
+  "Stefan Spahr",
+  "Brunswick Corporation",
+  "Look Cycle International",
+  "株式会社荣技研",
+  "株式会社荣技研",
+  "CarboFibretec GmbH",
+  "Aktiebolaget Skf",
+  "Aktiebolaget Skf",
+  "松下电器产业株式会社",
+  "Panasonic Corp",
+  "Panasonic Intellectual Property Management Co., Ltd.",
+  "松下电器产业株式会社",
+  "Shimano Inc.",
+  "Shimano Inc."
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US08/599,474",
+ "priority_date": "1993-08-23",
+ "filing_date": "1996-01-23",
+ "publication_date": "2000-09-12",
+ "grant_date": "2000-09-12",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2013-08-23",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A light-weight, strong and rigid rotatable spindle assembly utilizing a two-piece spindle suitable for employment in a variety of spindle applications, and in particular in a bicycle crankshaft assembly. Each spindle piece is integrally joined to a crank arm, and this joint, as well as the joint of the crank arm and the pedal tube, is reinforced with gussets. The two spindle pieces themselves are connected by means of a simple allen bolt within the interior of the bottom bracket shell, and this connection is thereby protected from the elements. As the two spindle pieces are pulled together by the allen bolt, they exert opposing forces on the inner race of a cartridge bearing, thereby fixing the lateral location of the spindle within the bottom bracket without exerting pre-load on the bearings. Proper alignment is easily accomplished by means of one or more spacers placed on either side of this inner race of the cartridge bearing. The two-piece spindle arrangement is also suitable for utilization in a bicycle wheel hub assembly or handlebar stem assembly.",
+ "family": [
+  "US6116114A"
+ ],
+ "cites": [
+  {
+   "pn": "DE200941C",
+   "title": ""
+  },
+  {
+   "pn": "US568082A",
+   "title": "Bicycle handle-bar and handle-bar-stem attachment"
+  },
+  {
+   "pn": "US593471A",
+   "title": "Island"
+  },
+  {
+   "pn": "US596846A",
+   "title": "Willis s"
+  },
+  {
+   "pn": "US602016A",
+   "title": "Handle-bar for bicycles"
+  },
+  {
+   "pn": "US615868A",
+   "title": "Handle-bar for bicycles"
+  },
+  {
+   "pn": "US622644A",
+   "title": "Bicycle crank-shaft"
+  },
+  {
+   "pn": "US623373A",
+   "title": "Stone"
+  },
+  {
+   "pn": "US627597A",
+   "title": "Means for attaching sprocket-wheels to crank-shafts."
+  },
+  {
+   "pn": "US648077A",
+   "title": "Crank-shaft."
+  },
+  {
+   "pn": "US650412A",
+   "title": "Shaft-coupling."
+  },
+  {
+   "pn": "US667232A",
+   "title": "Bicycle."
+  },
+  {
+   "pn": "US757154A",
+   "title": "Support for bicycle handle-bars."
+  },
+  {
+   "pn": "US774421A",
+   "title": "Handle-bar for bicycles."
+  },
+  {
+   "pn": "US846239A",
+   "title": "Crank-hanger."
+  },
+  {
+   "pn": "US1053150A",
+   "title": "Handle-bar for cycles."
+  },
+  {
+   "pn": "US3312139A",
+   "title": "Anchor bolt device securing joined members"
+  },
+  {
+   "pn": "US3391582A",
+   "title": "Removable handlebar"
+  },
+  {
+   "pn": "FR2237111A1",
+   "title": "Sealing joint for smooth ended piping - uses semi-cylindrical clamp pieces and flexible ribbed sealing ring"
+  },
+  {
+   "pn": "US4113395A",
+   "title": "Bicycle stem and fork tube assembly"
+  },
+  {
+   "pn": "US4191488A",
+   "title": "Securement arrangement for bicycle bearing assembly"
+  },
+  {
+   "pn": "FR2453771A3",
+   "title": "Bicycle handlebar mounting bracket - has bottom and to top jaws secured by screw and C=shaped plate with flanges seated in jaw grooves"
+  },
+  {
+   "pn": "US4259880A",
+   "title": "Multi-stage gear crank for a bicycle"
+  },
+  {
+   "pn": "US4403814A",
+   "title": "Method for locking an anti-friction bearing to a shaft and apparatus for accomplishing the same"
+  },
+  {
+   "pn": "FR2531026A1",
+   "title": "Bracket for bicycle handle bars."
+  },
+  {
+   "pn": "US4552468A",
+   "title": "Bicycle sealed bearing kit"
+  },
+  {
+   "pn": "US4642075A",
+   "title": "Multiple sprocket wheel"
+  },
+  {
+   "pn": "US4704919A",
+   "title": "Two-piece crankshaft for bicycles"
+  },
+  {
+   "pn": "US4741724A",
+   "title": "Chain wheel"
+  },
+  {
+   "pn": "US4793208A",
+   "title": "Crank-gear for bicycle or similar locomotion vehicle"
+  },
+  {
+   "pn": "US4794815A",
+   "title": "Attachment device for elements of bicycle handlebars, with gripping parts including two jaw members hinged together"
+  },
+  {
+   "pn": "US5015013A",
+   "title": "Connector fitting for connecting corrugated conduit sections"
+  },
+  {
+   "pn": "US5085063A",
+   "title": "Bicycle handlebar lock"
+  },
+  {
+   "pn": "US5133695A",
+   "title": "Bicycle multiple chainwheel"
+  },
+  {
+   "pn": "US5186068A",
+   "title": "Gear reducer with backlash eliminator"
+  },
+  {
+   "pn": "US5197349A",
+   "title": "Expander nut structure for a handlebar stem"
+  },
+  {
+   "pn": "US5201244A",
+   "title": "Bicycle handlebar stem extender"
+  },
+  {
+   "pn": "US5201243A",
+   "title": "Handlebar assembly"
+  },
+  {
+   "pn": "US5201242A",
+   "title": "Coupling for supporting a front fork in the head tube of a bicycle"
+  },
+  {
+   "pn": "US5251494A",
+   "title": "Light-weight, direct fixing device for handlebar stem"
+  },
+  {
+   "pn": "US5267485A",
+   "title": "Upper bearing assembly for a bicycle steerer tube"
+  },
+  {
+   "pn": "US5330302A",
+   "title": "Wedge-nut assembly for fastening bicycle stem tube in steerer tube"
+  },
+  {
+   "pn": "US5426997A",
+   "title": "Bicycle chain drive assembly"
+  },
+  {
+   "pn": "US5493937A",
+   "title": "Light-weight bicycle crankshaft assembly utilizing two-piece axle integrally joined to crank arms"
+  },
+  {
+   "pn": "US5766106A",
+   "title": "Crankset assembly"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6367352B1",
+   "title": "Crankset without dead center point, and assembly comprising such a crankset and a measuring appliance"
+  },
+  {
+   "pn": "US6386765B1",
+   "title": "Bottom bracket having a hollow shaft with larger diameter"
+  },
+  {
+   "pn": "WO2002047964A1",
+   "title": "Bicycle crank"
+  },
+  {
+   "pn": "US6435726B1",
+   "title": "Bottom bracket assembly for bicycles"
+  },
+  {
+   "pn": "US6443033B1",
+   "title": "Two-piece bicycle crankset"
+  },
+  {
+   "pn": "US6463828B1",
+   "title": "Expansion engagement crank assembly"
+  },
+  {
+   "pn": "US20040201199A1",
+   "title": "Learning-aid bicycle"
+  },
+  {
+   "pn": "EP1350147A4",
+   "title": "BICYCLE CRANK ASSEMBLY"
+  },
+  {
+   "pn": "US6983672B2",
+   "title": "Bicycle crank axle bearing assembly"
+  },
+  {
+   "pn": "EP1792820A1",
+   "title": "Crank assembly for a bicycle bottom bracket, shaft and pedal crank thereof"
+  },
+  {
+   "pn": "EP1792818A1",
+   "title": "Shaft element and pedal crank of a Bicycle bottom bracket, crank assembly comprising such a shaft element and pedal crank and method for assembling the crank assembly"
+  },
+  {
+   "pn": "US20070207631A1",
+   "title": "Bicycle bottom bracket assembly and adapter device for such an assembly"
+  },
+  {
+   "pn": "US20070204722A1",
+   "title": "Bicycle bottom bracket assembly"
+  },
+  {
+   "pn": "US20070295154A1",
+   "title": "Crankset assembly for a bicycle"
+  },
+  {
+   "pn": "US20070295157A1",
+   "title": "Crankset assembly for a bicycle"
+  },
+  {
+   "pn": "US20080124018A1",
+   "title": "Pedal Crank Bearing or Hub Bearing Arrangement"
+  },
+  {
+   "pn": "US20080236293A1",
+   "title": "Instrument-equipped bicycle component and detection unit for equipping such a component"
+  },
+  {
+   "pn": "US20090145262A1",
+   "title": "Bottom bracket assembly for a bicycle and shaft for such an assembly"
+  },
+  {
+   "pn": "FR2927878A1",
+   "title": "Pedal for cycle i.e. bicycle, has hollow axle receiving two crankarms on its respective ends, and cylindrical portion including thread for cooperating with threaded ring that stops rolling unit against one crankarm or intermediate set ring"
+  },
+  {
+   "pn": "US20090261553A1",
+   "title": "Assembly of bicycle components in mutual rotation and bicycle comprising such an assembly"
+  },
+  {
+   "pn": "US20090274406A1",
+   "title": "Hub, in particular for bicycles"
+  },
+  {
+   "pn": "US20100018345A1",
+   "title": "Integrally cast bicycle chain transmission"
+  },
+  {
+   "pn": "CN101758896A",
+   "title": "Fluted disc for bicycle"
+  },
+  {
+   "pn": "EP2221193A1",
+   "title": "Bicycle rear wheel hub component"
+  },
+  {
+   "pn": "US7811210B1",
+   "title": "Crank assembly for fitness equipment"
+  },
+  {
+   "pn": "US20100326233A1",
+   "title": "Bicycle crank assembly"
+  },
+  {
+   "pn": "US20110198479A1",
+   "title": "Cartridge Bottom Bracket for a Bicycle"
+  },
+  {
+   "pn": "US8616084B2",
+   "title": "Bicycle crank arm assembly"
+  },
+  {
+   "pn": "CN104144848A",
+   "title": "Electric bicycle"
+  },
+  {
+   "pn": "US20180354580A1",
+   "title": "Bicycle crank assembly"
+  }
+ ],
+ "events": [
+  {
+   "date": "1993-08-23",
+   "type": "external-priority",
+   "title": "Priority claimed from US08/109,966"
+  },
+  {
+   "date": "1996-01-23",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "1996-01-23",
+   "type": "priority",
+   "title": "Priority to US08/599,474"
+  },
+  {
+   "date": "2000-09-12",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2000-09-12",
+   "type": "publication",
+   "title": "Publication of US6116114A"
+  },
+  {
+   "date": "2013-08-23",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}

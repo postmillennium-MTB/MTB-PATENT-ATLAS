@@ -1,0 +1,639 @@
+{
+ "number": "US7967709",
+ "title": "Bicycle sprocket",
+ "inventors": [
+  "Atsuhiro Emura",
+  "Tetsu Nonoshita"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Vpower Racing U.S.A. Inc.",
+  "Shimano (Singapore) Pte. Ltd.",
+  "Chang Hui Lin",
+  "Stefan Blank",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "D3 Innovation Inc.",
+  "Vaughan Industries, Inc.",
+  "Sram, Llc",
+  "Calcino Corporation Pty Ltd",
+  "Wolf Tooth Components, LLC",
+  "Wolf Tooth Components, LLC",
+  "Shimano Inc.",
+  "Wolf Tooth Components, LLC",
+  "Vaughan Industries Inc.",
+  "Wolf Tooth Components, LLC",
+  "Wolf Tooth Components, LLC",
+  "Wolf Tooth Components, LLC",
+  "Ognibene S.P.A.",
+  "Wolf Tooth Components, LLC",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "D.Mag(Kunshan)New Material Technology Co., Ltd.",
+  "Contitech Antriebssysteme Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Flexicon Corporation",
+  "Icon Health & Fitness, Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Contitech Antriebssysteme Gmbh",
+  "Fox Factory, Inc.",
+  "Contitech Antriebssysteme Gmbh",
+  "Contitech Antriebssysteme Gmbh",
+  "NHI Mechanical Motion, LLC",
+  "Fox Factory, Inc.",
+  "Contitech Antriebssysteme Gmbh",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Centre National De La Recherche Scientifique",
+  "Fox Factory, Inc.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Campagnolo S.r.l.",
+  "Douglas Chiang",
+  "Tien Hsin Industries Co., Ltd.",
+  "Shimano Kk",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "株式会社シマノ",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "鼎镁（昆山）新材料科技有限公司",
+  "Shimano Inc.",
+  "Christianson Systems, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "浙江德清久胜车业有限公司",
+  "Shimano Inc.",
+  "株式会社シマノ",
+  "株式会社椿本チエイン",
+  "Hyman A Shapiro",
+  "Russel J Sherman",
+  "American Plastics Corp",
+  "Schwinn Bicycle Co",
+  "Wada Seiko Kabushiki Kaisha (Wada Seiko Co., Ltd.)",
+  "Mcgregor Sr John C",
+  "Kiser Jr Cecil M",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Mosley Earnest D",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Shimano Industrial Company Limited",
+  "Dana Corporation",
+  "Kingsbury Products Incorporated",
+  "White Eugene F",
+  "Skf Kugellagerfabriken Gmbh",
+  "Winnett Boyd",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "The Gates Rubber Company",
+  "Firma Carl Freudenberg",
+  "Joshua Paris",
+  "Briggs & Stratton Corporation",
+  "Tmj Properties, L.L.C.",
+  "Uni-Sunstar B.V.",
+  "Showa Corporation",
+  "Jiang, Chen-Xun, Dali, Taichung",
+  "Nichols David J.",
+  "Chattin Jesse R.",
+  "Miba Sintermetall Aktiengesellschaft",
+  "Shimano Inc.",
+  "Tomas Andel",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Douglas Chiang",
+  "Ind Tech Res Inst",
+  "L L S Lavorazioni Leghe Specia",
+  "Hyman A Shapiro",
+  "Russel J Sherman",
+  "American Plastics Corp",
+  "Schwinn Bicycle Co",
+  "Wada Seiko Kabushiki Kaisha (Wada Seiko Co., Ltd.)",
+  "Mcgregor Sr John C",
+  "Kiser Jr Cecil M",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Shimano Industrial Company Limited",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Mosley Earnest D",
+  "Dana Corporation",
+  "Kingsbury Products Incorporated",
+  "White Eugene F",
+  "Skf Kugellagerfabriken Gmbh",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Winnett Boyd",
+  "The Gates Rubber Company",
+  "Firma Carl Freudenberg",
+  "Briggs & Stratton Corporation",
+  "Joshua Paris",
+  "Uni-Sunstar B.V.",
+  "Tmj Properties, L.L.C.",
+  "Miba Sintermetall Aktiengesellschaft",
+  "Showa Corporation",
+  "Nichols David J.",
+  "Tomas Andel",
+  "Supersprox, A.S.",
+  "Jiang, Chen-Xun, Dali, Taichung",
+  "Chattin Jesse R.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Douglas Chiang",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Stefan Blank",
+  "Mxc Gmbh",
+  "Vpower Racing USA, Inc.",
+  "Vpower Racing U.S.A. Inc.",
+  "Shimano (Singapore) Pte., Ltd.",
+  "Shimano (Singapore) Pte. Ltd.",
+  "Chang Hui Lin",
+  "Vaughan Industries Inc.",
+  "Vaughan Industries, Inc.",
+  "Vaughan Industries Inc.",
+  "Vaughan Industries Inc.",
+  "Vaughan Industries Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Ognibene S.P.A.",
+  "Ognibene S.P.A.",
+  "Wolf Tooth Components, LLC",
+  "Wolf Tooth Components, LLC",
+  "Wolf Tooth Components, LLC",
+  "Wolf Tooth Components, LLC",
+  "Wolf Tooth Components, LLC",
+  "Wolf Tooth Components, LLC",
+  "Wolf Tooth Components, LLC",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Calcino Corporation Pty Ltd",
+  "D3 Innovation Inc.",
+  "D3 Innovation Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Contitech Antriebssysteme Gmbh",
+  "Contitech Antriebssysteme Gmbh",
+  "Contitech Antriebssysteme Gmbh",
+  "Contitech Antriebssysteme Gmbh",
+  "Shimano Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "D.Mag(Kunshan)New Material Technology Co., Ltd.",
+  "Shimano Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "株式会社岛野",
+  "Contitech Antriebssysteme Gmbh",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Flexicon Corporation",
+  "NHI Mechanical Motion, LLC",
+  "NHI Mechanical Motion, LLC",
+  "Contitech Antriebssysteme Gmbh",
+  "Fox Factory, Inc.",
+  "Centre National De La Recherche Scientifique",
+  "Campagnolo S.r.l.",
+  "Tien Hsin Industries Co., Ltd."
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US11/745,770",
+ "priority_date": "2006-05-12",
+ "filing_date": "2007-05-08",
+ "publication_date": "2011-06-28",
+ "grant_date": "2011-06-28",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2028-10-15",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A bicycle sprocket is provided with a metallic sprocket ring part and a non-metallic inner ring part. The metallic sprocket ring part has a crank facing surface, an opposing surface, an inner periphery and an outer periphery with a plurality of sprocket teeth arranged thereon. The sprocket ring part includes at least one connecting portion integrally formed with the sprocket ring part as a one-piece, unitary member. The non-metallic inner ring part at least partially overlaps the inner periphery of the metallic sprocket ring part to at least partially non-movably couple the non-metallic inner ring part to the metallic sprocket ring part with at least one selected portion being absent of the non-metallic inner ring part to allow relative elastic deformation between the metallic sprocket ring part and the non-metallic inner ring in an axial direction.",
+ "family": [
+  "DE102006022343A1",
+  "DE102006022343B4",
+  "US20070265122A1",
+  "US7967709B2"
+ ],
+ "cites": [
+  {
+   "pn": "US1181175A",
+   "title": "Sprocket-wheel flange."
+  },
+  {
+   "pn": "US2720119A",
+   "title": "Friction surface articles having high degree of wear resistance"
+  },
+  {
+   "pn": "US3180171A",
+   "title": "Thermoplastic resin covered gear and method of making same"
+  },
+  {
+   "pn": "US3477303A",
+   "title": "Double plateau sprocket assembly"
+  },
+  {
+   "pn": "US3990136A",
+   "title": "Method for producing revolving parts"
+  },
+  {
+   "pn": "US4044621A",
+   "title": "Sprocket structure and chain guard"
+  },
+  {
+   "pn": "US4078445A",
+   "title": "Composite sprocket or the like"
+  },
+  {
+   "pn": "US4227422A",
+   "title": "Chain device"
+  },
+  {
+   "pn": "US4240303A",
+   "title": "Chain sprocket with opposite frangible side guide plates"
+  },
+  {
+   "pn": "US4261214A",
+   "title": "Chain noise preventing device"
+  },
+  {
+   "pn": "US4278265A",
+   "title": "Rear hub for a bicycle having improved spoke protector mounting"
+  },
+  {
+   "pn": "US4317388A",
+   "title": "Gear wheel with vibration damping rings"
+  },
+  {
+   "pn": "US4367068A",
+   "title": "Universal bicycle sprocket hub"
+  },
+  {
+   "pn": "US4413981A",
+   "title": "Sheave"
+  },
+  {
+   "pn": "US4589860A",
+   "title": "Gear and method for making the same"
+  },
+  {
+   "pn": "US4798565A",
+   "title": "Chain wheel assembly"
+  },
+  {
+   "pn": "US4867733A",
+   "title": "Chain drive system"
+  },
+  {
+   "pn": "US5098346A",
+   "title": "Sprocket"
+  },
+  {
+   "pn": "US5224903A",
+   "title": "Chain wheel having a shrink ring made of a polymer material"
+  },
+  {
+   "pn": "US5725450A",
+   "title": "Device for preventing derailment of a bicycle chain"
+  },
+  {
+   "pn": "US5852951A",
+   "title": "Composite gear and method of making same"
+  },
+  {
+   "pn": "US5947852A",
+   "title": "Sprocket or gear with metal hub"
+  },
+  {
+   "pn": "US6367300B1",
+   "title": "Sprocket with thin body and grooved teeth"
+  },
+  {
+   "pn": "US6497041B2",
+   "title": "Method of producing resin gear"
+  },
+  {
+   "pn": "DE20218755U1",
+   "title": "Bicycle chain drive sprocket wheel has outer aluminium rim around carbon composite inner section"
+  },
+  {
+   "pn": "US20030199351A1",
+   "title": "Interchangeable motorcycle sprocket ring"
+  },
+  {
+   "pn": "US20040209721A1",
+   "title": "Cluster sprockets for bicycle transmissions and other prime movers"
+  },
+  {
+   "pn": "US6817959B1",
+   "title": "Chain wheel"
+  },
+  {
+   "pn": "EP1504988A2",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20050233850A1",
+   "title": "Lightweight sprocket"
+  },
+  {
+   "pn": "EP1609714A2",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20060205549A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20080312016A1",
+   "title": "Light weight Chain Wheel Having Concrete Structure"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20110312457A1",
+   "title": "Sprockets Made of Two Materials with Half Holes on the Edge of Central Portion"
+  },
+  {
+   "pn": "US20120196711A1",
+   "title": "Bicycle sprocket assembly"
+  },
+  {
+   "pn": "US20130116074A1",
+   "title": "Sprocket wheel for bicycle"
+  },
+  {
+   "pn": "US20130143704A1",
+   "title": "Sprocket"
+  },
+  {
+   "pn": "US20140335987A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20140335986A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20140335983A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US20150080160A1",
+   "title": "Bicycle sprocket for use with a multi-gear rear cassette"
+  },
+  {
+   "pn": "US9194476B2",
+   "title": "Sprocket assembly and a method for installing a removable tooth on a sprocket frame"
+  },
+  {
+   "pn": "US9328814B2",
+   "title": "Clad chainring"
+  },
+  {
+   "pn": "USD757832S1",
+   "title": "Sprocket"
+  },
+  {
+   "pn": "US9394987B2",
+   "title": "Sprocket"
+  },
+  {
+   "pn": "US9394986B2",
+   "title": "Sprocket"
+  },
+  {
+   "pn": "US9403578B1",
+   "title": "Bicycle sprocket assembly and bicycle rear sprocket assembly"
+  },
+  {
+   "pn": "US9404565B2",
+   "title": "Sprocket"
+  },
+  {
+   "pn": "US20170037951A1",
+   "title": "Sprocket assembly"
+  },
+  {
+   "pn": "US9581229B2",
+   "title": "Sprocket"
+  },
+  {
+   "pn": "US9581231B2",
+   "title": "Sprocket"
+  },
+  {
+   "pn": "US9581230B2",
+   "title": "Sprocket"
+  },
+  {
+   "pn": "US20170067551A1",
+   "title": "Silent Sprocket/Gear For Transmission Chains, In Particular For Motorcycles, And Mold Components For Its Production"
+  },
+  {
+   "pn": "US9625027B2",
+   "title": "Sprocket"
+  },
+  {
+   "pn": "US20170284528A1",
+   "title": "Bicycle component, bicycle sprocket, and bicycle composite sprocket"
+  },
+  {
+   "pn": "US20170292598A1",
+   "title": "Bicycle front sprocket"
+  },
+  {
+   "pn": "US20180180159A1",
+   "title": "Modified vehicle-used crankset composite structure"
+  },
+  {
+   "pn": "US20180274648A1",
+   "title": "Non-metal sprocket"
+  },
+  {
+   "pn": "US10315724B2",
+   "title": "Composite bicycle component"
+  },
+  {
+   "pn": "US10377445B2",
+   "title": "Bicycle front sprocket assembly"
+  },
+  {
+   "pn": "US20190277386A1",
+   "title": "Bicycle sprocket"
+  },
+  {
+   "pn": "US10493349B2",
+   "title": "Display on exercise device"
+  },
+  {
+   "pn": "US10537764B2",
+   "title": "Emergency stop with magnetic brake for an exercise device"
+  },
+  {
+   "pn": "US10561877B2",
+   "title": "Drop-in pivot configuration for stationary bike"
+  },
+  {
+   "pn": "US10625137B2",
+   "title": "Coordinated displays in an exercise device"
+  },
+  {
+   "pn": "US10625114B2",
+   "title": "Elliptical and stationary bicycle apparatus including row functionality"
+  },
+  {
+   "pn": "US10640299B1",
+   "title": "Wear indicator for sprocket tip"
+  },
+  {
+   "pn": "US10702736B2",
+   "title": "Exercise cycle"
+  },
+  {
+   "pn": "US10800482B2",
+   "title": "Bicycle crank arm and insert therefore"
+  },
+  {
+   "pn": "US10823269B2",
+   "title": "Bicycle rotor"
+  },
+  {
+   "pn": "US10989293B2",
+   "title": "Non-metal sprocket and bushing apparatus"
+  },
+  {
+   "pn": "US11014628B2",
+   "title": "Cinch direct mount 2X ring system"
+  },
+  {
+   "pn": "US11015694B2",
+   "title": "Bushing and hub to prevent back-rotation"
+  },
+  {
+   "pn": "US11098797B2",
+   "title": "Synchronous sprocket profile for non-metal sprockets"
+  },
+  {
+   "pn": "US11333235B2",
+   "title": "Hybrid drive component"
+  },
+  {
+   "pn": "US11359709B2",
+   "title": "Chainring"
+  },
+  {
+   "pn": "US11585423B2",
+   "title": "Composite sprocket"
+  },
+  {
+   "pn": "US11680633B2",
+   "title": "Chainring"
+  },
+  {
+   "pn": "US12145691B2",
+   "title": "Crank impact and wear protection article"
+  },
+  {
+   "pn": "US20250033739A1",
+   "title": "Reduction ratio changing device"
+  },
+  {
+   "pn": "US12227262B2",
+   "title": "Mid-sprocket assembly"
+  },
+  {
+   "pn": "US12673745B1",
+   "title": "Transmission sprocket"
+  },
+  {
+   "pn": "EP4810364A1",
+   "title": "Bicycle sprocket"
+  }
+ ],
+ "events": [
+  {
+   "date": "2007-05-08",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2007-05-08",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO INC."
+  },
+  {
+   "date": "2007-11-15",
+   "type": "publication",
+   "title": "Publication of US20070265122A1"
+  },
+  {
+   "date": "2011-06-28",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2011-06-28",
+   "type": "publication",
+   "title": "Publication of US7967709B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  },
+  {
+   "date": "2028-10-15",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

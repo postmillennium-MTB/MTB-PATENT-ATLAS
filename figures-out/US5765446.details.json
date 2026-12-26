@@ -1,0 +1,263 @@
+{
+ "number": "US5765446",
+ "title": "Control cable preload and sealing apparatus and system",
+ "inventors": [
+  "Sam H. Patterson",
+  "Frederick K. W. Day",
+  "Michael W. Larson",
+  "Brian Jordan",
+  "Alex Wassmann",
+  "Patrick Brady",
+  "David J. Zimberoff",
+  "Tyler D. Duston"
+ ],
+ "assignee_original": [
+  "SRAM LLC",
+  "Speed Control, Inc.",
+  "Shimano (Singapore) Pte. Ltd.",
+  "Avid Llc",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Ritchey Designs, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Manens Antoine P",
+  "Neco Technology Industry Co., Ltd.",
+  "Gregory Alan Ward",
+  "Schaeffler Technologies AG & Co. KG",
+  "Yuan-Hung WEN",
+  "Ad-Ii Engineering Inc.",
+  "Morse Controls Limited",
+  "Sram Corporation",
+  "Sram Corporation",
+  "Morse Controls Limited",
+  "Sram Corporation",
+  "Sram Corporation",
+  "Speed Control, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano (Singapore) Pte. Ltd.",
+  "Avid Llc",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "株式会社岛野",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Ritchey Designs, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Manens Antoine P",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Gregory Alan Ward",
+  "Neco Technology Industry Co., Ltd.",
+  "Schaeffler Technologies AG & Co. KG",
+  "Yuan-Hung WEN",
+  "Ad-Ii Engineering Inc."
+ ],
+ "assignee_current": [
+  "Bank of America NA",
+  "SRAM LLC"
+ ],
+ "application": "US08/698,048",
+ "priority_date": "1995-07-11",
+ "filing_date": "1996-08-15",
+ "publication_date": "1998-06-16",
+ "grant_date": "1998-06-16",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2015-07-11",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A cable preload system and device for providing an axial force to the control cable and sealing the control cable against contamination. The pre-load apparatus includes a braze-on, a cable connector, a resilient tubular member and a frame connector. The cable connector attaches one end of the tubular member to the control cable to form a static seal about the control cable. The frame connector attaches the other end of the tubular member to the frame. The tubular member is adapted to stretch between a first configuration and a second configuration to pre-load the control cable.",
+ "family": [
+  "US5765446A"
+ ],
+ "cites": [
+  {
+   "pn": "US4889005A",
+   "title": "Remote control mechanisms"
+  },
+  {
+   "pn": "US5102372A",
+   "title": "Bicycle derailleur cable actuating system"
+  },
+  {
+   "pn": "US5630338A",
+   "title": "Bicycle derailleur cable preload and sealing system"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "USD422194S",
+   "title": "Shift mechanism"
+  },
+  {
+   "pn": "US6405613B1",
+   "title": "Cable saver mechanism"
+  },
+  {
+   "pn": "US6439077B2",
+   "title": "Cable feed for a cable actuated bicycle component"
+  },
+  {
+   "pn": "US6510760B2",
+   "title": "Bicycle cable connector for splicing two cables in series"
+  },
+  {
+   "pn": "EP1219531A3",
+   "title": "Bicycle brake device"
+  },
+  {
+   "pn": "US20030230160A1",
+   "title": "Barend mounted twist shifter with integrated brake actuator for bicycle"
+  },
+  {
+   "pn": "US20050098339A1",
+   "title": "Bicycle cable seal fitting"
+  },
+  {
+   "pn": "US20060022425A1",
+   "title": "Bicycle electrical wiring support apparatus"
+  },
+  {
+   "pn": "EP1780106A2",
+   "title": "Bicycle wiring connector apparatus"
+  },
+  {
+   "pn": "US20080047841A1",
+   "title": "Electroprocessing profile control"
+  },
+  {
+   "pn": "US9010789B1",
+   "title": "Head parts assembly for a bicycle"
+  },
+  {
+   "pn": "US9334012B1",
+   "title": "Brake safety apparatus"
+  },
+  {
+   "pn": "US9828063B2",
+   "title": "Gear selector actuator"
+  },
+  {
+   "pn": "USD808306S1",
+   "title": "Bicycle cable"
+  },
+  {
+   "pn": "US11891155B2",
+   "title": "Bicycle front derailleur"
+  }
+ ],
+ "events": [
+  {
+   "date": "1995-07-11",
+   "type": "external-priority",
+   "title": "Priority claimed from US08/500,774"
+  },
+  {
+   "date": "1996-08-15",
+   "type": "priority",
+   "title": "Priority to US08/698,048"
+  },
+  {
+   "date": "1996-08-15",
+   "type": "filed",
+   "title": "Application filed by SRAM LLC"
+  },
+  {
+   "date": "1996-11-08",
+   "type": "reassignment",
+   "title": "Assigned to SRAM CORPORATION, AN ILLINOIS CORPORATION"
+  },
+  {
+   "date": "1998-06-16",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1998-06-16",
+   "type": "publication",
+   "title": "Publication of US5765446A"
+  },
+  {
+   "date": "1998-08-03",
+   "type": "reassignment",
+   "title": "Assigned to LASALLE NATIONAL BANK"
+  },
+  {
+   "date": "2000-11-22",
+   "type": "reassignment",
+   "title": "Assigned to BANK OF AMERICA, N.A., AS AGENT, A NATIONAL BANKING ASSOCIATION"
+  },
+  {
+   "date": "2001-04-30",
+   "type": "reassignment",
+   "title": "Assigned to BANK OF AMERICA, N.A., AS AGENT"
+  },
+  {
+   "date": "2007-11-13",
+   "type": "reassignment",
+   "title": "Assigned to SRAM CORPORATION"
+  },
+  {
+   "date": "2007-11-14",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK N.A., AS AGENT"
+  },
+  {
+   "date": "2008-10-01",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2008-10-01",
+   "type": "reassignment",
+   "title": "Assigned to SRAM CORPORATION"
+  },
+  {
+   "date": "2008-10-03",
+   "type": "reassignment",
+   "title": "Assigned to GENERAL ELECTRIC CAPITAL CORPORATION, AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2011-06-30",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2011-09-02",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A. AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2011-09-02",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A., AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2013-04-19",
+   "type": "reassignment",
+   "title": "Assigned to COMPOSITECH, INC., SRAM, LLC"
+  },
+  {
+   "date": "2015-07-11",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

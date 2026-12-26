@@ -1,0 +1,100 @@
+{
+ "number": "US5743546",
+ "title": "Bicycle crank arm shortener",
+ "inventors": [
+  "Paul G. Borthwick"
+ ],
+ "assignee_original": [
+  "Individual",
+  "David Gray",
+  "Darwin Products Inc",
+  "Febey Richard W",
+  "Buck; Vernon E.",
+  "Darwin Products Inc",
+  "Febey Richard W",
+  "Buck; Vernon E.",
+  "David Gray"
+ ],
+ "assignee_current": [
+  "MEL KORNBLUH D/B/A TANDEMS EAST"
+ ],
+ "application": "US08/614,049",
+ "priority_date": "1996-03-12",
+ "filing_date": "1996-03-12",
+ "publication_date": "1998-04-28",
+ "grant_date": "1998-04-28",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2016-03-12",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "The crank arm of a bicycle is selectively shortened by removing the pedal and attaching one end of the shortener to the pedal opening in the crank arm, with the other end of the shortener being locked to the crank arm by a pair of cams positioned against opposite side edges of the crank arm. Rotation of bolts through the eccentrically mounted cams causes the cams to snugly engage the crank arm side edges to lock the shortener to the crank arm.",
+ "family": [
+  "US5743546A"
+ ],
+ "cites": [
+  {
+   "pn": "US2749771A",
+   "title": "Pedal elevators"
+  },
+  {
+   "pn": "US5161430A",
+   "title": "Pedal stroke range adjusting device"
+  },
+  {
+   "pn": "US5566589A",
+   "title": "Bicycle crank arm extender"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20120065028A1",
+   "title": "Exercise bicycle"
+  }
+ ],
+ "events": [
+  {
+   "date": "1996-03-12",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "1996-03-12",
+   "type": "priority",
+   "title": "Priority to US08/614,049"
+  },
+  {
+   "date": "1998-04-28",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1998-04-28",
+   "type": "publication",
+   "title": "Publication of US5743546A"
+  },
+  {
+   "date": "2005-06-24",
+   "type": "reassignment",
+   "title": "Assigned to PRISM DESIGNS, INC."
+  },
+  {
+   "date": "2005-06-27",
+   "type": "reassignment",
+   "title": "Assigned to MEL KORNBLUH D/B/A TANDEMS EAST"
+  },
+  {
+   "date": "2016-03-12",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

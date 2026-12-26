@@ -1,0 +1,285 @@
+{
+ "number": "US7599806",
+ "title": "Portable power meter for calculating power applied to a pedal and crank arm based drive mechanism and a method of calculating the power",
+ "inventors": [
+  "Gunter Michael Hauschildt"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Nam Gyun Kim",
+  "Polar Electro Oy",
+  "Entecho Pty Ltd",
+  "Eric Degolier",
+  "Watteam Ltd",
+  "Polar Electro Oy",
+  "Watteam Ltd.",
+  "Shimano, Inc.",
+  "Brim Brothers Limited",
+  "Commissariat A L'energie Atomique Et Aux Energies Alternatives",
+  "Iee国际电子工程股份公司",
+  "Andrew Martin",
+  "Tau Orthopedics, Llc",
+  "Tau Orthopedics, Llc",
+  "Tau Orthopedics, Llc",
+  "Commissariat A L'energie Atomique Et Aux Energies Alternatives",
+  "Tau Orthopedics Llc",
+  "Pioneer Corporation",
+  "Tau Orthopedics, Llc",
+  "Tau Orthopedics, Llc",
+  "Garmin Switzerland Gmbh",
+  "Tau Orthopedics, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Yvan Champoux",
+  "Rti Sports Vertrieb Von Sportartikeln Gmbh",
+  "Ian Mellor",
+  "Rmd Group Ag",
+  "Silicon Valley Micro E Corporation",
+  "Saxonar Gmbh",
+  "MedHab, LLC",
+  "Med Hab, LLC",
+  "Luck Cycling Shoes, S.L.",
+  "Garmin Switzerland Gmbh",
+  "安徽智敏电气技术有限公司",
+  "北汽福田汽车股份有限公司",
+  "Magnes Ltd.",
+  "Marcin GOLEC",
+  "Power2Watt B V",
+  "青岛迈金智能科技有限公司",
+  "Wattbike Ip Ltd",
+  "Shimano Inc.",
+  "パイオニア株式会社",
+  "东华大学",
+  "奇石乐精密机械设备(上海)有限公司",
+  "Galan Ramon Carlos",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Morrison Thomas R",
+  "Cline David J",
+  "Cc Kinetics, Inc.",
+  "Tekscan, Inc",
+  "Polar Electro Oy",
+  "Wyatt Roland J",
+  "Morrison Thomas R",
+  "Cline David J",
+  "Cc Kinetics, Inc.",
+  "Polar Electro Oy",
+  "Tekscan, Inc",
+  "Polar Electro Oy",
+  "Wyatt Roland J",
+  "Industrial Cooperation Foundation Chonbuk National University",
+  "Nam Gyun Kim",
+  "Tau Orthopedics, Llc",
+  "Tau Orthopedics, Llc",
+  "Tau Orthopedics Llc",
+  "Tau Orthopedics, Inc.",
+  "Polar Electro Oy",
+  "Polar Electro Oy",
+  "Entecho Pty Ltd",
+  "Breakaway Innovations Pty Ltd",
+  "Eric DeGolier",
+  "Eric DeGolier",
+  "Eric Degolier",
+  "Commissariat A L'energie Atomique Et Aux Energies Alternatives",
+  "Commissariat à l'énergie atomique et aux énergies alternatives",
+  "Watteam Ltd",
+  "Watteam Ltd",
+  "Polar Electro Oy",
+  "Polar Electro Oy",
+  "Toshio Tetsuka",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Brim Brothers Limited",
+  "Iee国际电子工程股份公司",
+  "Watteam Ltd.",
+  "Garmin Switzerland Gmbh",
+  "Pioneer Corporation",
+  "Shimano Inc.",
+  "Andrew Martin",
+  "Tau Orthopedics, Inc.",
+  "Tau Orthopedics, Llc",
+  "Tau Orthopedics, Llc",
+  "Commissariat A L'energie Atomique Et Aux Energies Alternatives",
+  "Commissariat A L'energie Atomique Et Aux Energies Alternatives",
+  "Specialized Bicycle Components, Inc.",
+  "Tau Orthopedics, Llc"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US11/276,885",
+ "priority_date": "2006-03-17",
+ "filing_date": "2006-03-17",
+ "publication_date": "2009-10-06",
+ "grant_date": "2009-10-06",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2027-02-07",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A power meter for power a pedal and crank arm based drive mechanism measures and displays athletic performance information as a measure of a physical quantity, power, using a flexible force sensor inserted into a cycling shoe. Mathematical cycling models and data from the flexible force sensor are used to calculate the power.",
+ "family": [
+  "US20070245835A1",
+  "US7599806B2"
+ ],
+ "cites": [
+  {
+   "pn": "US4423630A",
+   "title": "Cyclic power monitor"
+  },
+  {
+   "pn": "US5031455A",
+   "title": "Bicycle power meter"
+  },
+  {
+   "pn": "US6199021B1",
+   "title": "Method and apparatus for measuring power output of one powering a chain driven vehicle"
+  },
+  {
+   "pn": "US6272936B1",
+   "title": "Pressure sensor"
+  },
+  {
+   "pn": "US6684713B2",
+   "title": "Measuring force transmitted by force transmission equipment"
+  },
+  {
+   "pn": "US20060248965A1",
+   "title": "Systems and methods of power output measurement"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20100042022A1",
+   "title": "Early rehabilitation training system"
+  },
+  {
+   "pn": "US20110041626A1",
+   "title": "Pedalling Measurement"
+  },
+  {
+   "pn": "WO2011063468A1",
+   "title": "Cyclic cranked system method and related devices"
+  },
+  {
+   "pn": "WO2011138590A1",
+   "title": "Real-time calculation of total longitudinal force and aerodynamic drag acting on a rider on a vehicle"
+  },
+  {
+   "pn": "WO2012111007A1",
+   "title": "A device, method and system for add on attachment of applied force strain sensor onto exercise equipment"
+  },
+  {
+   "pn": "US20130197744A1",
+   "title": "Pedalling Data Transfer"
+  },
+  {
+   "pn": "DE202013103644U1",
+   "title": "An apparatus and system for attachment mounting a strain gauge for an applied force on an exercise device"
+  },
+  {
+   "pn": "US20130233091A1",
+   "title": "Bicycle input force processing apparatus"
+  },
+  {
+   "pn": "WO2014009503A1",
+   "title": "Device and method for measuring forces applied to a cycling shoe"
+  },
+  {
+   "pn": "US20140297070A1",
+   "title": "Method for measuring power in a bicycle"
+  },
+  {
+   "pn": "CN105050443A",
+   "title": "Performance Sensing System for Pedal Driven Vehicles"
+  },
+  {
+   "pn": "US20160219968A1",
+   "title": "Footwear with performance measurement device"
+  },
+  {
+   "pn": "WO2016154287A1",
+   "title": "Toning garment with modular resistance unit docking platforms"
+  },
+  {
+   "pn": "US9656117B2",
+   "title": "Wearable resistance garment with power measurement"
+  },
+  {
+   "pn": "US9770617B2",
+   "title": "Low profile passive exercise garment"
+  },
+  {
+   "pn": "US20170334513A1",
+   "title": "Method and a system for estimation of a useful effort provided by an individual during a physical activity consisting in executing an alternating pedalling movement on a pedal device"
+  },
+  {
+   "pn": "US10004937B2",
+   "title": "Wearable modular resistance unit"
+  },
+  {
+   "pn": "US20180280761A1",
+   "title": "Riding posture outputting device"
+  },
+  {
+   "pn": "US10124205B2",
+   "title": "Toning garment with modular resistance unit docking platforms"
+  },
+  {
+   "pn": "WO2018209144A1",
+   "title": "Wearable resistance device with power monitoring"
+  },
+  {
+   "pn": "US10180368B2",
+   "title": "Method and apparatus for determining whether a cyclist is sitting or standing"
+  },
+  {
+   "pn": "US10561881B2",
+   "title": "Dynamic proprioception"
+  },
+  {
+   "pn": "US10675913B2",
+   "title": "Bicycle wheel hub with power meter"
+  }
+ ],
+ "events": [
+  {
+   "date": "2006-03-17",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2006-03-17",
+   "type": "priority",
+   "title": "Priority to US11/276,885"
+  },
+  {
+   "date": "2007-10-25",
+   "type": "publication",
+   "title": "Publication of US20070245835A1"
+  },
+  {
+   "date": "2009-10-06",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2009-10-06",
+   "type": "publication",
+   "title": "Publication of US7599806B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  },
+  {
+   "date": "2027-02-07",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

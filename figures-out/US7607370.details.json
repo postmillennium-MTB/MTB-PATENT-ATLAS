@@ -1,0 +1,235 @@
+{
+ "number": "US7607370",
+ "title": "Crank with clutch and coupler",
+ "inventors": [
+  "Franklin J. Day",
+  "Henry Molenda"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Day Franklin J",
+  "Hyundai Steel Company",
+  "Radu Kramer",
+  "Mark Bradley Sams",
+  "Radu Kramer",
+  "賴宜亨",
+  "Servando Soto Velasco",
+  "Life Fitness, Llc",
+  "Steven Heidecke",
+  "Martin Kraiss",
+  "Gregory Kenneth POMPEA",
+  "Martin Kraiss",
+  "朱海江",
+  "James L Coffield",
+  "Enterprise Mfg Co",
+  "Sperry Rand Corp",
+  "Crane Co",
+  "Schaeffer Jerome E",
+  "Thomas John C",
+  "Cammack Milton A",
+  "Proia; Cataldo",
+  "Franklin E. Barnett",
+  "Day; Franklin J.",
+  "Sanoh Industrial Co Ltd",
+  "Smartcranks Gmbh",
+  "Heinz Kettler Gmbh & Co.",
+  "Brian M. Watwood",
+  "Day Franklin J",
+  "James L Coffield",
+  "Enterprise Mfg Co",
+  "Sperry Rand Corp",
+  "Crane Co",
+  "Schaeffer Jerome E",
+  "Thomas John C",
+  "Cammack Milton A",
+  "Franklin E. Barnett",
+  "Proia; Cataldo",
+  "Day; Franklin J.",
+  "Sanoh Industrial Co Ltd",
+  "Heinz Kettler Gmbh & Co.",
+  "Smartcranks Gmbh",
+  "Manfred Walther",
+  "Brian M. Watwood",
+  "Day Franklin J",
+  "Day Franklin J",
+  "Hyundai Steel Company",
+  "Hyundai Steel Company",
+  "Radu Kramer",
+  "Radu Kramer",
+  "Mark Bradley Sams",
+  "賴宜亨",
+  "Servando Soto Velasco",
+  "Life Fitness, Llc",
+  "Steven Heidecke"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US11/205,234",
+ "priority_date": "2005-08-16",
+ "filing_date": "2005-08-16",
+ "publication_date": "2009-10-27",
+ "grant_date": "2009-10-27",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2027-03-19",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A crank including a mechanism capable of connecting the crank arm to a shaft to drive the shaft in rotation in either a unidirectional drive mode or a bidirectionally driving mode, the mechanism being quickly adjustable between modes. A coupler in the mechanism may be slidable between a first position engaging the crank arm with a hub portion fixedly mounted on the shaft and a second position in which a unidirectional clutch can operate to allow rotation of the crank arm freely about the shaft in one direction but cause rotation of the shaft in the opposition direction. The coupler may be arranged to be coupled only when the shaft is in a selected angular position.",
+ "family": [
+  "US20070039412A1",
+  "US7607370B2",
+  "WO2007021929A2",
+  "WO2007021929A3"
+ ],
+ "cites": [
+  {
+   "pn": "US1433259A",
+   "title": "Clutch for washing machines"
+  },
+  {
+   "pn": "US2130581A",
+   "title": "Fishing reel"
+  },
+  {
+   "pn": "US3198304A",
+   "title": "Mechanical coupling device having one way clutch and shaft aligning means"
+  },
+  {
+   "pn": "US3515250A",
+   "title": "Declutching mechanism"
+  },
+  {
+   "pn": "US3994509A",
+   "title": "Propulsion means for wheelchairs"
+  },
+  {
+   "pn": "US4303255A",
+   "title": "Vehicle multispeed drive system utilizing arm and leg power"
+  },
+  {
+   "pn": "US5322312A",
+   "title": "User-propelled vehicle"
+  },
+  {
+   "pn": "US5390773A",
+   "title": "Non-slip bicycle clutch"
+  },
+  {
+   "pn": "US5540111A",
+   "title": "Drive apparatus and method"
+  },
+  {
+   "pn": "US5860329A",
+   "title": "Pedaling mechanism for bicycles and the like"
+  },
+  {
+   "pn": "JP2000043779A",
+   "title": "Pedal position switching device for motorcycles, etc."
+  },
+  {
+   "pn": "WO2003101815A1",
+   "title": "Crank with freewheel"
+  },
+  {
+   "pn": "US6705443B2",
+   "title": "Freewheel clutch for a pedal vehicle and method of transmitting power using a freewheel clutch"
+  },
+  {
+   "pn": "US6893035B2",
+   "title": "Wheelchair drive mechanism"
+  },
+  {
+   "pn": "US20060094569A1",
+   "title": "Exercise machine and method for use in training selected muscle groups"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20100167881A1",
+   "title": "Crank mechanism and bicycle incorporating same"
+  },
+  {
+   "pn": "US20130142611A1",
+   "title": "Apparatus for turning steel products"
+  },
+  {
+   "pn": "US8702115B2",
+   "title": "Drive mechanism and bicycle drive system"
+  },
+  {
+   "pn": "US20140360314A1",
+   "title": "Crankset and bottom bracket assembly"
+  },
+  {
+   "pn": "US9115785B1",
+   "title": "Compact drive mechanism with selective reverse power output"
+  },
+  {
+   "pn": "TWI668036B",
+   "title": "Reversing crank module for fitness equipment"
+  },
+  {
+   "pn": "WO2020046097A1",
+   "title": "Automatic locking/unlocking system for traction systems actuated by pedal levers"
+  },
+  {
+   "pn": "US11865400B2",
+   "title": "Exercise machines having synchronizing clutch mechanism"
+  },
+  {
+   "pn": "WO2024197224A1",
+   "title": "Run cycle exercise device"
+  }
+ ],
+ "events": [
+  {
+   "date": "2005-08-16",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2005-08-16",
+   "type": "priority",
+   "title": "Priority to US11/205,234"
+  },
+  {
+   "date": "2005-08-16",
+   "type": "reassignment",
+   "title": "Assigned to DAY, FRANKLIN J."
+  },
+  {
+   "date": "2006-08-11",
+   "type": "priority",
+   "title": "Priority to PCT/US2006/031371"
+  },
+  {
+   "date": "2007-02-22",
+   "type": "publication",
+   "title": "Publication of US20070039412A1"
+  },
+  {
+   "date": "2009-10-27",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2009-10-27",
+   "type": "publication",
+   "title": "Publication of US7607370B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  },
+  {
+   "date": "2027-03-19",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

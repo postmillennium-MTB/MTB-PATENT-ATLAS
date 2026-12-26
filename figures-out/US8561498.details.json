@@ -1,0 +1,176 @@
+{
+ "number": "US8561498",
+ "title": "Bicycle eccentric bottom bracket",
+ "inventors": [
+  "Steve Domahidy"
+ ],
+ "assignee_original": [
+  "NINER Inc",
+  "Travis BRAUN",
+  "Industries Rad Inc.",
+  "Makita Corporation",
+  "鉅讚國際有限公司",
+  "Arctic Cat Inc.",
+  "Scott Sports S.A.",
+  "Wasser, Tobias, Dipl.-Ing.",
+  "赖森标",
+  "Henry Arthur Lamplugh",
+  "William H Fauber",
+  "Fred Steinkamp",
+  "Cannondale Corporation",
+  "Racer-Mate, Inc.",
+  "Chris Dodman",
+  "Henry Arthur Lamplugh",
+  "William H Fauber",
+  "Fred Steinkamp",
+  "Cannondale Corporation",
+  "Racer-Mate, Inc.",
+  "Chris Dodman",
+  "Travis BRAUN",
+  "Trek Bicycle Corporation",
+  "Industries Rad Inc.",
+  "Industries Rad Inc.",
+  "Makita Corporation",
+  "Makita Corporation",
+  "鉅讚國際有限公司",
+  "Arctic Cat Inc.",
+  "Arctic Cat Inc."
+ ],
+ "assignee_current": [
+  "Uwhk Ltd"
+ ],
+ "application": "US12/030,133",
+ "priority_date": "2008-02-12",
+ "filing_date": "2008-02-12",
+ "publication_date": "2013-10-22",
+ "grant_date": "2013-10-22",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2031-06-25",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "An eccentric bottom bracket for a bicycle. The eccentric bottom bracket includes opposing first and second members. The first member and the second member each include a body and a flange. Each body is sized and shaped to penetrate an opening of a bottom bracket shell of a bicycle. Each flange is sized and shaped to prevent complete admittance of the member into the bottom bracket shell. Each body also has a bearing guide with an axis that is parallel to but offset from a center axis of the bottom bracket shell when that body is fit into the bottom bracket shell. The eccentric bottom bracket also includes a tightening assembly for selectively applying a compressive force between the body of the first member and the body of the second member. The compressive force secures the first member and the second member to the bottom bracket shell.",
+ "family": [
+  "US20090199677A1",
+  "US8561498B2"
+ ],
+ "cites": [
+  {
+   "pn": "US515349A",
+   "title": "Eccentric"
+  },
+  {
+   "pn": "US517995A",
+   "title": "Herbert l"
+  },
+  {
+   "pn": "US620241A",
+   "title": "Axel levedahl"
+  },
+  {
+   "pn": "US628820A",
+   "title": "Bicycle, &c."
+  },
+  {
+   "pn": "US648937A",
+   "title": "Eccentric crank-hanger."
+  },
+  {
+   "pn": "US716129A",
+   "title": "Bicycle-gearing."
+  },
+  {
+   "pn": "US3733919A",
+   "title": "Adjustable eccentric bearing mountings background"
+  },
+  {
+   "pn": "US4808147A",
+   "title": "Adjustable bottom bracket assembly for bicycles"
+  },
+  {
+   "pn": "US6895834B1",
+   "title": "Adjustable crank for bicycles"
+  },
+  {
+   "pn": "US20060189426A1",
+   "title": "Eccentric bracket assembly"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20130165283A1",
+   "title": "Eccentric Bottom Bracket Assembly"
+  },
+  {
+   "pn": "US20130214507A1",
+   "title": "Bicycle frame with adjustable geometry"
+  },
+  {
+   "pn": "US20140073467A1",
+   "title": "Belt drive for a motor-driven tool"
+  },
+  {
+   "pn": "TWI602733B",
+   "title": "Adjustable Bottom Bracket Shells Mechanism"
+  },
+  {
+   "pn": "US20230242212A1",
+   "title": "Adjustable belt drive assembly, system and method"
+  }
+ ],
+ "events": [
+  {
+   "date": "2008-02-12",
+   "type": "filed",
+   "title": "Application filed by NINER Inc"
+  },
+  {
+   "date": "2008-02-12",
+   "type": "priority",
+   "title": "Priority to US12/030,133"
+  },
+  {
+   "date": "2008-02-12",
+   "type": "reassignment",
+   "title": "Assigned to NINER, INC."
+  },
+  {
+   "date": "2009-08-13",
+   "type": "publication",
+   "title": "Publication of US20090199677A1"
+  },
+  {
+   "date": "2012-08-29",
+   "type": "reassignment",
+   "title": "Assigned to PMC FINANCIAL SERVICES GROUP, LLC"
+  },
+  {
+   "date": "2013-10-22",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2013-10-22",
+   "type": "publication",
+   "title": "Publication of US8561498B2"
+  },
+  {
+   "date": "2018-03-22",
+   "type": "reassignment",
+   "title": "Assigned to UWHK LIMITED"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2031-06-25",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

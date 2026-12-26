@@ -1,0 +1,447 @@
+{
+ "number": "US9097598",
+ "title": "Torque sensor",
+ "inventors": [
+  "Michael J. Grassi"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Rotor Componentes Tecnologicos S.L.",
+  "Future Motion, Inc.",
+  "Future Motion, Inc.",
+  "Rolf Østergaard ApS",
+  "Michael Grassi",
+  "Campagnolo S.R.L.",
+  "Specialized Bicycle Components, Inc.",
+  "Schaeffler Technologies Ag & Co Kg",
+  "Future Motion, Inc.",
+  "Future Motion, Inc.",
+  "Future Motion, Inc.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Sram, Llc",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Yu-Yu Chen",
+  "Future Motion, Inc.",
+  "Future Motion, Inc.",
+  "Future Motion, Inc.",
+  "Future Motion, Inc.",
+  "федеральное государственное бюджетное образовательное учреждение высшего образования \"Нижегородский государственный технический университет им. Р.Е. Алексеева\" (НГТУ)",
+  "Foundation Fitness, LLC",
+  "Foundation Fitness Llc",
+  "田中貴金属工業株式会社",
+  "Foundation Fitness, LLC",
+  "Robert Bosch Gmbh",
+  "삼성전기주식회사",
+  "Vladimir Savchenko",
+  "Ashton Instruments, Inc.",
+  "深圳前海零距物联网科技有限公司",
+  "深圳前海零距物联网科技有限公司",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Ncte Ag",
+  "Farrokh JANABI-SHARIFI",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Zf Friedrichshafen Ag",
+  "Sram, Llc",
+  "Tecat Performance Systems, Llc",
+  "Level Engineering, Inc.",
+  "太仓市悦博电动科技有限公司",
+  "太仓市悦博电动科技有限公司",
+  "Conti Temic Microelectronic Gmbh",
+  "Ceramicspeed Sport A/S",
+  "Ceramicspeed Sport A/S",
+  "株式会社シマノ",
+  "Ncte Ag",
+  "Scott Sports Sa",
+  "中国船舶科学研究中心（中国船舶重工集团公司第七0二研究所）",
+  "昆山攀登电子科技有限公司",
+  "Datum Electronics Ltd",
+  "昆山攀登电子科技有限公司",
+  "Douglas Anderson",
+  "常州瑞神安医疗器械有限公司",
+  "Oechsler Ag",
+  "Bikone Bearings S L",
+  "Favero Electronics S R L",
+  "Favero Electronics S R L",
+  "Core Sensing Gmbh",
+  "法韦罗电子有限责任公司",
+  "株式会社村田製作所",
+  "財團法人工業技術研究院",
+  "TQ-Systems GmbH",
+  "Easting Electronics Societa’ A Responsabilita’ Limitata",
+  "株式会社シマノ",
+  "Porsche Ebike Performance Gmbh",
+  "Sram, Llc",
+  "四艾创新公司",
+  "Ulrich Schoberer",
+  "Avery Ltd W & T",
+  "Japan Electronics Industry, Ltd.",
+  "High Sierra Cycle Center",
+  "Wolfgang Petzke",
+  "Polar Electro Oy",
+  "Japan Electronics Industry, Limited",
+  "Siegfried Gerlitzki",
+  "Graber Products, Inc.",
+  "Opti-Bike Llc",
+  "Japan Electronics Industry Co., Ltd.",
+  "Kim Kang Y",
+  "Freudenberg-Nok General Partnership",
+  "Shimano Inc.",
+  "James Isaac Meyer",
+  "Brim Brothers Limited",
+  "Science & Engineering Services, Inc.",
+  "George David O'neill",
+  "Robert Masterton Smith",
+  "Momes Gmbh",
+  "Saris Cycling Group, Inc.",
+  "Mark Fisher",
+  "Shimano Inc.",
+  "Polar Electro Oy",
+  "Animal Bikes, Inc.",
+  "Wolfgang Petzke",
+  "Power Pedals Pty Ltd",
+  "SCHOBERER, Ulrich",
+  "Ulrich Schoberer",
+  "Avery Ltd W & T",
+  "Japan Electronics Industry, Limited",
+  "Japan Electronics Industry, Ltd.",
+  "Japan Electronics Industry, Limited",
+  "Japan Electronics Industry, Limited",
+  "High Sierra Cycle Center",
+  "Japan Electronics Industry Co., Ltd.",
+  "Wolfgang Petzke",
+  "Polar Electro Oy",
+  "Polar Electro Oy",
+  "Polar Electro Oy",
+  "Siegfried Gerlitzki",
+  "Graber Products, Inc.",
+  "Opti-Bike Llc",
+  "Science & Engineering Services, Inc.",
+  "Kim Kang Y",
+  "Freudenberg-Nok General Partnership",
+  "Robert Masterton Smith",
+  "James Isaac Meyer",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Mark Fisher",
+  "Brim Brothers Limited",
+  "Garmin Switzerland Gmbh",
+  "George David O'neill",
+  "Saris Cycling Group, Inc.",
+  "Momes Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Polar Electro Oy",
+  "Polar Electro Oy",
+  "Animal Bikes, Inc.",
+  "Rotor Componentes Tecnologicos S.L.",
+  "Rotor Componentes Tecnologicos S.L.",
+  "Future Motion, Inc.",
+  "Future Motion, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Rolf Østergaard ApS",
+  "Schaeffler Technologies Ag & Co Kg",
+  "Future Motion, Inc.",
+  "Michael Grassi",
+  "Michael Grassi",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Future Motion, Inc.",
+  "Future Motion, Inc.",
+  "Future Motion, Inc.",
+  "Future Motion, Inc.",
+  "Future Motion, Inc.",
+  "Yu-Yu Chen",
+  "Yu-Yu Chen",
+  "Future Motion, Inc.",
+  "Future Motion, Inc.",
+  "федеральное государственное бюджетное образовательное учреждение высшего образования \"Нижегородский государственный технический университет им. Р.Е. Алексеева\" (НГТУ)",
+  "Федеральное государственное бюджетное научное учреждение \"Федеральный исследовательский центр Институт прикладной физики им. А.В. Гапонова-Грехова Российской академии наук\" (ИПФ РАН)"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US13/550,932",
+ "priority_date": "2011-07-18",
+ "filing_date": "2012-07-17",
+ "publication_date": "2015-08-04",
+ "grant_date": "2015-08-04",
+ "status": "Active - Reinstated",
+ "expiry_events": [
+  {
+   "date": "2033-11-14",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A torque sensor for a human-powered object includes a spindle connecting crank arms of the object. In one embodiment, the object can be a bicycle. The torque sensor further includes at least one strain gauge mounted to the spindle in a shear pattern to measure shear strain perpendicular to a radius of the spindle. In some embodiments, the torque sensor further includes a carrier fixed to a hollow interior of the spindle, where at least one strain gauge is mounted to the spindle via the carrier. Advantageously, the torque sensor provides a low cost method to measure power.",
+ "family": [
+  "EP2734822A1",
+  "EP3364164A1",
+  "EP3364164B1",
+  "ES2749600T3",
+  "JP2014521105A",
+  "US20130024137A1",
+  "US9097598B2",
+  "WO2013012870A1"
+ ],
+ "cites": [
+  {
+   "pn": "WO1989000401A1",
+   "title": "Powermeter for a crank drive"
+  },
+  {
+   "pn": "GB2216671A",
+   "title": "Weighing apparatus for rail vehicles"
+  },
+  {
+   "pn": "US5186042A",
+   "title": "Device for measuring action force of wheel and device for measuring stress of structure"
+  },
+  {
+   "pn": "US5361649A",
+   "title": "Bicycle crank and pedal assembly"
+  },
+  {
+   "pn": "DE4435174A1",
+   "title": "Force and power determination system for measuring force and power applied e.g at bicycle crank"
+  },
+  {
+   "pn": "EP0909940A2",
+   "title": "Method and apparatus for measuring power output and for measuring tension and vibrational frequency of a elongate flexible member"
+  },
+  {
+   "pn": "US6032520A",
+   "title": "Device for measuring action force of wheel and device for measuring stress of structure"
+  },
+  {
+   "pn": "US6356847B1",
+   "title": "Method and device for determining the torque exerted on a rotating body which can be rotationally driven around a rotational axis"
+  },
+  {
+   "pn": "US6418797B1",
+   "title": "Apparatus and method for sensing power in a bicycle"
+  },
+  {
+   "pn": "US6629574B2",
+   "title": "Electric bicycle and methods"
+  },
+  {
+   "pn": "US7055382B2",
+   "title": "Wheel-acting force measuring device"
+  },
+  {
+   "pn": "US20060120208A1",
+   "title": "Delay-locked loop having a pre-shift phase detector"
+  },
+  {
+   "pn": "US20070000336A1",
+   "title": "Torque cell"
+  },
+  {
+   "pn": "EP1978343A2",
+   "title": "Torsion-detecting sleeve member and torque-detecting device"
+  },
+  {
+   "pn": "US20090120208A1",
+   "title": "Crankset based bicycle power measurement"
+  },
+  {
+   "pn": "WO2010000369A1",
+   "title": "Device and method for measurement of cycling power output"
+  },
+  {
+   "pn": "US20100006760A1",
+   "title": "Ultraviolet lidar for detection of biological warfare agents"
+  },
+  {
+   "pn": "US20100024590A1",
+   "title": "System and device for measuring and analyzing forces applied by a cyclist on a pedal of a bicycle"
+  },
+  {
+   "pn": "US20100093494A1",
+   "title": "Method and apparatus for measuring and monitoring torque exerted during pedalling of a bicycle or the like equipment"
+  },
+  {
+   "pn": "WO2010088888A2",
+   "title": "Apparatus for measuring and determining the force, the torque and the power on a crank, in particular the pedal crank of a bicycle"
+  },
+  {
+   "pn": "US7775128B2",
+   "title": "Cassette-based power meter"
+  },
+  {
+   "pn": "US20100263468A1",
+   "title": "Crank arm with strain amplifier"
+  },
+  {
+   "pn": "US20100282001A1",
+   "title": "Bicycle bottom bracket force sensor"
+  },
+  {
+   "pn": "US20110041626A1",
+   "title": "Pedalling Measurement"
+  },
+  {
+   "pn": "US20120090424A1",
+   "title": "Bicycle pedal assembly"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20160209281A1",
+   "title": "Pedaling Torque and Power Measuring Device for a Bicycle"
+  },
+  {
+   "pn": "US9908580B2",
+   "title": "Vehicle rider detection using strain gauges"
+  },
+  {
+   "pn": "US9999827B2",
+   "title": "Self-balancing skateboard with strain-based controls and suspensions"
+  },
+  {
+   "pn": "US10313445B2",
+   "title": "Sensor device for a bicycle"
+  },
+  {
+   "pn": "WO2019148045A1",
+   "title": "Shaft minimizing ellipticalization strain error"
+  },
+  {
+   "pn": "US20190346318A1",
+   "title": "Bicycle component provided with a temperature-compensated stress/strain sensor"
+  },
+  {
+   "pn": "US10675913B2",
+   "title": "Bicycle wheel hub with power meter"
+  },
+  {
+   "pn": "US11079015B2",
+   "title": "Transmission having torque measurement device"
+  },
+  {
+   "pn": "US11123629B1",
+   "title": "Suspension systems for an electric skateboard"
+  },
+  {
+   "pn": "US11273364B1",
+   "title": "Self-stabilizing skateboard"
+  },
+  {
+   "pn": "US11299059B1",
+   "title": "Self-stabilizing skateboard"
+  },
+  {
+   "pn": "US11377169B2",
+   "title": "Bicycle crankarm and related crankset"
+  },
+  {
+   "pn": "US11401002B2",
+   "title": "Bicycle crankarm having a stress/strain detector for a torque meter or a power meter, and methods for manufacturing and using the crankarm"
+  },
+  {
+   "pn": "US11511826B2",
+   "title": "Bicycle axle assembly including a power meter"
+  },
+  {
+   "pn": "US11547004B2",
+   "title": "Bicycle component made of composite material and related manufacturing process"
+  },
+  {
+   "pn": "US11597469B2",
+   "title": "Bicycle crankarm provided with electric/electronic system"
+  },
+  {
+   "pn": "US20230134323A1",
+   "title": "Signal detection device for bicycle pedal"
+  },
+  {
+   "pn": "US11840303B2",
+   "title": "Suspension system for a one-wheeled vehicle"
+  },
+  {
+   "pn": "US11890528B1",
+   "title": "Concave side rails for one-wheeled vehicles"
+  },
+  {
+   "pn": "US12005340B2",
+   "title": "Suspension systems for an electric skateboard"
+  },
+  {
+   "pn": "US12187373B1",
+   "title": "Skateboard footpads having foot engagement structures and traction inserts"
+  },
+  {
+   "pn": "RU2837056C1",
+   "title": "Method for measuring force of crank hot stamping press by torque of take-up shaft"
+  }
+ ],
+ "events": [
+  {
+   "date": "2012-07-17",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2012-07-17",
+   "type": "priority",
+   "title": "Priority to EP12750894.3A"
+  },
+  {
+   "date": "2012-07-17",
+   "type": "priority",
+   "title": "Priority to EP18157165.4A"
+  },
+  {
+   "date": "2012-07-17",
+   "type": "priority",
+   "title": "Priority to JP2014521719A"
+  },
+  {
+   "date": "2012-07-17",
+   "type": "priority",
+   "title": "Priority to US13/550,932"
+  },
+  {
+   "date": "2012-07-17",
+   "type": "priority",
+   "title": "Priority to PCT/US2012/047079"
+  },
+  {
+   "date": "2013-01-24",
+   "type": "publication",
+   "title": "Publication of US20130024137A1"
+  },
+  {
+   "date": "2015-08-04",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2015-08-04",
+   "type": "publication",
+   "title": "Publication of US9097598B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active - Reinstated"
+  },
+  {
+   "date": "2033-11-14",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+patent: US9097598
+source: https://patentimages.storage.googleapis.com/e0/71/ac/b7bc9d3133dd4e/US9097598.pdf
+pages: 14
+per-page extracted text length: {1: 3068, 2: 1549, 3: 0, 4: 0, 5: 42, 6: 56, 7: 60, 8: 98, 9: 160, 10: 6880, 11: 7899, 12: 7939, 13: 7472, 14: 4136}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+US009097598B2
+
+(12) United States Patent
+
+(10) Patent No.:
+
+Grassi
+(54) TORQUE SENSOR
+(76)
+
+Inventor:
+
+Michael J. Grassi, Duluth, MN (US)
+
+Subject to any disclaimer, the term of this
+
+patent is extended or adjusted under 35
+U.S.C. 154(b) by 485 days.
+(21) Appl. No.: 13/550,932
+(22) Filed:
+
+Jul. 17, 2012
+
+(65)
+
+O'Neill et al.
+
+. . . . . . . . . . . . 73/379.01
+
+... 73,862.49
+
+FOREIGN PATENT DOCUMENTS
+DE
+EP
+
+(2006.01)
+(2011.01)
+(2006.01)
+(2006.01)
+
+4435174 A1 * 3, 1996
+O 386 005 B1
+9, 1990
+
+(Continued)
+OTHER PUBLICATIONS
+
+CPC ........... G01L 3/04: G01L 25/003; G01L 1700;
+
+G01L 3/00; G01L 3/108
+USPC ..................... 702/43, 44, 94; 73/146,115.07,
+
+73/862.631, 826.627, 826.338, 826.041:
+74,594.2
+
+See application file for complete search history.
+References Cited
+U.S. PATENT DOCUMENTS
+
+5,186,042 A * 2/1993 Miyazaki ................... 73/11507
+5,361,649 A * 1 1/1994 Slocum, Jr. .................. T4,594.2
+
+6,032,520 A * 3/2000 Miyazaki ...
+73,115.07
+6,138,505 A * 10/2000 Miyazaki ........................ T3,146
+6,356,847 B1
+6,356,848 B1
+6,418,797 B1
+
+2/2012 Sasaki ............
+
+(Continued)
+
+(52) U.S. Cl.
+CPC. G0IL 3/108 (2013.01); G0IL I/00 (2013.01);
+G0IL3/04 (2013.01)
+(58) Field of Classification Search
+
+(56)
+
+9, 2011
+
+8,387.470 B2 * 3/2013 Tuulari et al. ............ T3/862,627
+
+Jan. 24, 2013
+
+(51) Int. Cl.
+GOIL 3/10
+G06F 9/00
+GOIL I/00
+GOIL 3/04
+
+8,011,242 B2 ck
+
+8,117,923 B2 *
+
+2006, O120208 A1
+6/2006 Kim
+2007/OOOO336 A1* 1/2007 Berdichevsky et al. . 73/862.324
+2009/0120208 A1
+5/2009 Meyer
+2010, 0006760 A1
+1/2010 Lee et al.
+2010.0024.590 A1* 2/2010 O'Neill et al. ............... T4,594.1
+2010/0093494 A1* 4/2010 Smith ............................... 482/8
+2010/0263468 A1* 10/2010 Fisher et al. .................... T4/469
+2010/0282001 A1* 11/2010 Sasaki ........................ T3,862.49
+
+Prior Publication Data
+
+US 2013/OO24137 A1
+
+Aug. 4, 2015
+
+6,832,512 B2 * 12/2004 Miyazaki ........................ T3,146
+7,055.382 B2 * 6/2006 Miyazaki ........................ T3,146
+7,775,128 B2 8/2010 Roessingh et al.
+
+-
+
+(*) Notice:
+
+US 9,097,598 B2
+
+(45) Date of Patent:
+
+3, 2002 Gerlitzki
+3, 2002 Cote et al.
+7/2002 Ambrosina et al.
+
+6,629,574 B2 * 10/2003 Turner ....................... 180,206.4
+
+Hack, Keith, blog titled “V3—Power Meter The Complete How
+To', dated Jan. 16, 2013, pp. 1-7 http://Keithhack.blogspot.com.
+
+(Continued)
+Primary Examiner — Carol STsai
+(74) Attorney, Agent, or Firm — Fay Sharpe LLP
+(57)
+
+ABSTRACT
+
+A torque sensor for a human-powered object includes a
+spindle connecting crank arms of the object. In one embodi
+ment, the object can be a bicycle. The torque sensor further
+includes at least one strain gauge mounted to the spindle in a
+shear pattern to measure shear strain perpendicular to a radius
+of the spindle. In some embodiments, the torque sensor fur
+ther includes a carrier fixed to a hollow interior of the spindle,
+where at least one strain gauge is mounted to the spindle via
+the carrier. Advantageously, the torque sensor provides a low
+cost method to measure power.
+19 Claims, 7 Drawing Sheets
+
+

@@ -1,0 +1,343 @@
+{
+ "number": "US6314834",
+ "title": "Hollow crank arm",
+ "inventors": [
+  "Garrett A. Smith",
+  "Michael A. Kozuschek",
+  "David A. Nelson"
+ ],
+ "assignee_original": [
+  "Truvativ International Co Ltd",
+  "Douglas Chiang",
+  "Cheng-Xun Jiang",
+  "Bruno Mombrinie",
+  "Cheng-Xun Jiang",
+  "Joris Van Raemdonck",
+  "Bruno Mombrinie",
+  "Compositech, Inc.",
+  "Shimano Inc.",
+  "Stronglight Sa",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Cannondale Bicycle Corporation",
+  "Airbus France",
+  "Cycling Sports Group, Inc.",
+  "Craig Edwards",
+  "Wei-Yu Cheng",
+  "骑行运动集团有限公司",
+  "余其越",
+  "The Hive Global, Inc.",
+  "The Hive Global, Inc.",
+  "The Hive Global, Inc.",
+  "The Hive Global, Inc.",
+  "The Hive Global, Inc.",
+  "The Hive Global Inc.",
+  "Sram, Llc",
+  "The Hive Global Inc.",
+  "Wilhelm Bruckwilder",
+  "Masson Ets",
+  "Kastan B Linn",
+  "Durham Roger O",
+  "Michel Bezin",
+  "David Lindfield",
+  "Thun Alfred & Co Gmbh",
+  "Seattle Bike Supply",
+  "Ocean State International, Inc.",
+  "John Trenerry",
+  "Christensen; Roland",
+  "Edwards; Craig H.",
+  "Durham; Roger O.",
+  "Karsdon; Jeffrey",
+  "Shimano, Inc.",
+  "Brewer Science, Inc.",
+  "Wilhelm Bruckwilder",
+  "Masson Ets",
+  "Kastan B Linn",
+  "Durham Roger O",
+  "Michel Bezin",
+  "David Lindfield",
+  "Thun Alfred & Co Gmbh",
+  "Seattle Bike Supply",
+  "John Trenerry",
+  "Ocean State International, Inc.",
+  "Edwards; Craig H.",
+  "Christensen; Roland",
+  "Durham; Roger O.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Karsdon; Jeffrey",
+  "Brewer Science, Inc.",
+  "Bruno Mombrinie",
+  "Bruno Mombrinie",
+  "Bruno Mombrinie",
+  "Douglas Chiang",
+  "Compositech, Inc.",
+  "Compositech, Inc.",
+  "Cheng-Xun Jiang",
+  "Joris Van Raemdonck",
+  "Cheng-Xun Jiang",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Stronglight Sa Sa",
+  "Stronglight S.A.",
+  "Stronglight Sa",
+  "Airbus France",
+  "Airbus Operation Sas",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Cannondale Bicycle Corporation",
+  "Cycling Sports Group, Inc.",
+  "Cycling Sports Group, Inc.",
+  "Cycling Sports Group, Inc.",
+  "Cycling Sports Group, Inc.",
+  "Craig Hawley Edwards",
+  "Craig Hawley Edwards",
+  "Craig Edwards",
+  "Craig Edwards",
+  "Wei-Yu Cheng",
+  "骑行运动集团有限公司",
+  "Cycling Sports Group, Inc.",
+  "The Hive Global, Inc.",
+  "The Hive Global, Inc.",
+  "The Hive Global, Inc.",
+  "余其越",
+  "The Hive Global, Inc.",
+  "The Hive Global Inc.",
+  "The Hive Global, Inc.",
+  "Sram, Llc",
+  "The Hive Global Inc."
+ ],
+ "assignee_current": [
+  "Truvativ International Co Ltd"
+ ],
+ "application": "US09/236,810",
+ "priority_date": "1999-01-25",
+ "filing_date": "1999-01-25",
+ "publication_date": "2001-11-13",
+ "grant_date": "2001-11-13",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2019-01-25",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A hollow bicycle crank arm 10 is fabricated from first and second components 11, 21 that are affixed at a joint 20 that is distal from the crank spindle mounting boss 12. The joint 20 is at least partially transverse to the long axis of the crank arm 10. Each component 11, 21 has a relatively-solid mounting boss 12, 22 for attaching a crank spindle or a pedal. One, or both components have a tubular portion 15 integral with the mounting boss 12, 22. Integration of mounting boss and tubular portions enables economic fabrication of a structurally-optimal design, and eliminates the need for a joint proximate to the mounting boss 12, 22.",
+ "family": [
+  "US6314834B1"
+ ],
+ "cites": [
+  {
+   "pn": "FR417313A",
+   "title": "Crank for bicycles, etc."
+  },
+  {
+   "pn": "FR861561A",
+   "title": "Right and left cranks for men's, women's, children's and tandem bicycles not having a toy character"
+  },
+  {
+   "pn": "FR980071A",
+   "title": "Improvements to bottom bracket cranks for cycles and others"
+  },
+  {
+   "pn": "FR981600A",
+   "title": "Crank for cycle or other cranksets and its labrication process"
+  },
+  {
+   "pn": "US4358967A",
+   "title": "Foot operated crank assembly"
+  },
+  {
+   "pn": "US4704919A",
+   "title": "Two-piece crankshaft for bicycles"
+  },
+  {
+   "pn": "US4811626A",
+   "title": "Bicycle pedal crank"
+  },
+  {
+   "pn": "GB2225296A",
+   "title": "Bicycle crank"
+  },
+  {
+   "pn": "DE3902272A1",
+   "title": "CRANKS FOR BICYCLES"
+  },
+  {
+   "pn": "US5010785A",
+   "title": "Crank arm for a bicylce"
+  },
+  {
+   "pn": "US5179873A",
+   "title": "Bicycle crank assembly"
+  },
+  {
+   "pn": "US5197353A",
+   "title": "Crank and spider assembly for bicycle"
+  },
+  {
+   "pn": "US5435869A",
+   "title": "Method for manufacturing a composite crank arm"
+  },
+  {
+   "pn": "US5493937A",
+   "title": "Light-weight bicycle crankshaft assembly utilizing two-piece axle integrally joined to crank arms"
+  },
+  {
+   "pn": "US5623856A",
+   "title": "Bicycle crank arm with internal flange"
+  },
+  {
+   "pn": "US5791202A",
+   "title": "Tetrahelical/curved bicycle crank-arm connecting rod for human/mechanical powered machines and the like"
+  },
+  {
+   "pn": "US5819600A",
+   "title": "Bicycle crank arm parts/assembly and assembly tools"
+  },
+  {
+   "pn": "US5919599A",
+   "title": "Thermosetting anti-reflective coatings at deep ultraviolet"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6508002B1",
+   "title": "Bicycle crank arm and method of making same"
+  },
+  {
+   "pn": "US6564675B1",
+   "title": "Crank arm for bicycles"
+  },
+  {
+   "pn": "WO2002032751A3",
+   "title": "Bicycle crank set"
+  },
+  {
+   "pn": "US6612033B1",
+   "title": "Method for making hollow bicycle cranks"
+  },
+  {
+   "pn": "EP1378433A1",
+   "title": "Hollow bicycle crank"
+  },
+  {
+   "pn": "USD485791S1",
+   "title": "Two-piece bicycle crank set"
+  },
+  {
+   "pn": "US20050145061A1",
+   "title": "High performance bicycle crank"
+  },
+  {
+   "pn": "US20050217417A1",
+   "title": "Bicycle crank arm"
+  },
+  {
+   "pn": "US20060033305A1",
+   "title": "Cycle crank"
+  },
+  {
+   "pn": "US20070295154A1",
+   "title": "Crankset assembly for a bicycle"
+  },
+  {
+   "pn": "US20070295157A1",
+   "title": "Crankset assembly for a bicycle"
+  },
+  {
+   "pn": "EP2036811A2",
+   "title": "Composite crank assembly"
+  },
+  {
+   "pn": "US20090100963A1",
+   "title": "Hollow structural rod and production method thereof"
+  },
+  {
+   "pn": "US20100230926A1",
+   "title": "Unitary crown fork assembly and method of fabrication"
+  },
+  {
+   "pn": "US20110120262A1",
+   "title": "Crankarm and crankset comprising same"
+  },
+  {
+   "pn": "US20130085043A1",
+   "title": "Bicycle bottom bracket"
+  },
+  {
+   "pn": "CN105143031A",
+   "title": "Crank spindle assembly and method of fabrication"
+  },
+  {
+   "pn": "CN109572911A",
+   "title": "A kind of bicycle hollow crank shaft assemblies and its manufacturing method"
+  },
+  {
+   "pn": "US11142280B2",
+   "title": "Bicycle crank with spindle attachment structure"
+  },
+  {
+   "pn": "US11351815B2",
+   "title": "Bicycle cassette with clamping connection"
+  },
+  {
+   "pn": "US11485449B2",
+   "title": "Bicycle cassette with locking connection"
+  },
+  {
+   "pn": "US11932351B2",
+   "title": "Conical bicycle cassette sprocket structure"
+  },
+  {
+   "pn": "US12030586B2",
+   "title": "Seal for bicycle crank with differential chainring motion"
+  },
+  {
+   "pn": "US12233975B2",
+   "title": "Telescopic bicycle seatpost with adjustable height and fixed frame insertion"
+  },
+  {
+   "pn": "US12280852B2",
+   "title": "Bicycle crank arm"
+  },
+  {
+   "pn": "US12643343B2",
+   "title": "Hub system, method and device with adjustable deadband"
+  }
+ ],
+ "events": [
+  {
+   "date": "1999-01-25",
+   "type": "filed",
+   "title": "Application filed by Truvativ International Co Ltd"
+  },
+  {
+   "date": "1999-01-25",
+   "type": "priority",
+   "title": "Priority to US09/236,810"
+  },
+  {
+   "date": "2001-11-13",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2001-11-13",
+   "type": "publication",
+   "title": "Publication of US6314834B1"
+  },
+  {
+   "date": "2019-01-25",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}

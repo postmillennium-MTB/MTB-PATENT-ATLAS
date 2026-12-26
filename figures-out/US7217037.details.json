@@ -1,0 +1,126 @@
+{
+ "number": "US7217037",
+ "title": "Eccentric bracket assembly",
+ "inventors": [
+  "Chris Dodman",
+  "James Gardner",
+  "Curt Davis"
+ ],
+ "assignee_original": [
+  "Cannondale Bicycle Corp",
+  "Bushnell Dennis L",
+  "Guillaume Girout",
+  "Cannondale Bicycle Corporation",
+  "Trek Bicycle Corporation",
+  "Sram Deutschland Gmbh",
+  "Ming Cycle Ind Co Ltd",
+  "Niner, Inc.",
+  "Cannondale Corporation",
+  "Cannondale Corporation",
+  "Bushnell Dennis L",
+  "Bikebiz, III, Inc.",
+  "Guillaume Girout",
+  "Dagg",
+  "Cannondale Bicycle Corporation",
+  "Cannondale Bicycle Corporation",
+  "Cannondale Bicycle Corporation",
+  "Trek Bicycle Corporation"
+ ],
+ "assignee_current": [
+  "BlackRock Capital Investment Corp"
+ ],
+ "application": "US11/062,132",
+ "priority_date": "2005-02-18",
+ "filing_date": "2005-02-18",
+ "publication_date": "2007-05-15",
+ "grant_date": "2007-05-15",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2025-04-14",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "An adjustable eccentric bracket assembly for a bicycle provided with at least two wedge surfaces in a body member designed to co-act with at least one wedge member having a wedge surface, where upon axial displacement of the wedge member relative to the body member, the wedge member is laterally displaced so as to selectively engage with an inner surface of a shell in which the body member is received.",
+ "family": [
+  "US20060189426A1",
+  "US7217037B2"
+ ],
+ "cites": [
+  {
+   "pn": "US4808147A",
+   "title": "Adjustable bottom bracket assembly for bicycles"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20080268994A1",
+   "title": "Eccentric bottom bracket assembly"
+  },
+  {
+   "pn": "US20080315553A1",
+   "title": "Bicycle adapted to different forms of cycling"
+  },
+  {
+   "pn": "US20090058038A1",
+   "title": "Bicycle frame and drive link case therefore"
+  },
+  {
+   "pn": "US9168969B2",
+   "title": "Eccentric bottom bracket assembly"
+  }
+ ],
+ "events": [
+  {
+   "date": "2005-02-18",
+   "type": "filed",
+   "title": "Application filed by Cannondale Bicycle Corp"
+  },
+  {
+   "date": "2005-02-18",
+   "type": "priority",
+   "title": "Priority to US11/062,132"
+  },
+  {
+   "date": "2005-04-18",
+   "type": "reassignment",
+   "title": "Assigned to CANNONDALE BICYCLE CORPORATION"
+  },
+  {
+   "date": "2006-01-18",
+   "type": "reassignment",
+   "title": "Assigned to BLACKROCK KELSO CAPITAL CORPORATION, AS AGENT"
+  },
+  {
+   "date": "2006-08-24",
+   "type": "publication",
+   "title": "Publication of US20060189426A1"
+  },
+  {
+   "date": "2007-05-15",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2007-05-15",
+   "type": "publication",
+   "title": "Publication of US7217037B2"
+  },
+  {
+   "date": "2008-02-06",
+   "type": "reassignment",
+   "title": "Assigned to CANNONDALE BICYCLE CORPORATION"
+  },
+  {
+   "date": "2025-04-14",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}

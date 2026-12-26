@@ -1,0 +1,197 @@
+{
+ "number": "US6341946",
+ "title": "Continuously adjustable telescopic pedal crank length",
+ "inventors": [
+  "John Falk Kelley"
+ ],
+ "assignee_original": [
+  "International Business Machines Corp",
+  "Charles Schuft",
+  "Continental Automotive Gmbh",
+  "Hirdes, Rüdiger, Dr. med. dent.",
+  "Keun Hyoung Lee",
+  "Etienne Hammann",
+  "Tq-Systems Gmbh",
+  "欧小虎",
+  "Baker Welch E",
+  "W Beam",
+  "Fernand S Lapeyre",
+  "Berclaz Rene Louis",
+  "Chattin Jesse R",
+  "Jesse Chattin",
+  "La Xi",
+  "Freder Stuckenbrok",
+  "Jose Trevizo",
+  "Sander Keith D",
+  "Francois Garneau",
+  "Wan; Joo S.",
+  "Kang; Byung Nam",
+  "Baker Welch E",
+  "W Beam",
+  "Fernand S Lapeyre",
+  "Berclaz Rene Louis",
+  "Chattin Jesse R",
+  "Jesse Chattin",
+  "Freder Stuckenbrok",
+  "La Xi",
+  "Jose Trevizo",
+  "Sander Keith D",
+  "Francois Garneau",
+  "Wan; Joo S.",
+  "Kang; Byung Nam",
+  "Charles Schuft",
+  "Continental Automotive Gmbh",
+  "Hirdes, Rüdiger, Dr. med. dent.",
+  "Keun Hyoung Lee",
+  "Keun Hyoung Lee",
+  "Keun Hyoung Lee",
+  "Etienne Hammann",
+  "Tq-Systems Gmbh",
+  "欧小虎"
+ ],
+ "assignee_current": [
+  "International Business Machines Corp"
+ ],
+ "application": "US09/332,024",
+ "priority_date": "1999-06-14",
+ "filing_date": "1999-06-14",
+ "publication_date": "2002-01-29",
+ "grant_date": "2002-01-29",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2019-06-14",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A apparatus for gearless shifting, includes at least one crank, and an arm assembly, coupled to the at least one crank, for telescoping to adjust a length of the at least one crank, to selectively and controllably adjust a stroke length of the at least one crank. A pump also is provided including a variable-stroke length apparatus.",
+ "family": [
+  "US6341946B1"
+ ],
+ "cites": [
+  {
+   "pn": "US516137A",
+   "title": "Coe tyler"
+  },
+  {
+   "pn": "US641728A",
+   "title": "Bicyce driving mechanism."
+  },
+  {
+   "pn": "US3789696A",
+   "title": "Pedal extenders for bicycle"
+  },
+  {
+   "pn": "US3888136A",
+   "title": "Adjustable pedal and crank system for foot propelled vehicles"
+  },
+  {
+   "pn": "US4125239A",
+   "title": "Pedal mechanism"
+  },
+  {
+   "pn": "US4446754A",
+   "title": "Pedal telescoping device"
+  },
+  {
+   "pn": "US4519271A",
+   "title": "Pedal telescoping device"
+  },
+  {
+   "pn": "US4706516A",
+   "title": "Pedal mechanism for a bicycle having the pedal crank radially movable therein"
+  },
+  {
+   "pn": "US4807491A",
+   "title": "Pedal crank as well as a pedal crank drive for bicycles or the like and a mounting for such a pedal crank drive"
+  },
+  {
+   "pn": "US4882945A",
+   "title": "Pedal extension device"
+  },
+  {
+   "pn": "US4960013A",
+   "title": "Bicycle crank assembly"
+  },
+  {
+   "pn": "US5207119A",
+   "title": "Pedal mechanism for a human propulsion vehicle"
+  },
+  {
+   "pn": "US5566590A",
+   "title": "Crank device"
+  },
+  {
+   "pn": "US6152471A",
+   "title": "Variable pedal driving device of bicycle"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20060066073A1",
+   "title": "Pedal drive"
+  },
+  {
+   "pn": "US20080199333A1",
+   "title": "Compressor Unit"
+  },
+  {
+   "pn": "DE102007014163A1",
+   "title": "Crank drive, particularly hand or pedal crank drive for bicycle, drive shaft of traction mechanism gear is fastened to fixed crank arm and pedal is arranged at its free end"
+  },
+  {
+   "pn": "US20110121536A1",
+   "title": "Retractable/extendable crank using a cylindrical cam, an end cam, or a swash plate cam, and bicycle using the same"
+  },
+  {
+   "pn": "FR3023534A1",
+   "title": "PEDALIER, IN PARTICULAR BICYCLE PEDAL."
+  },
+  {
+   "pn": "DE102019101806A1",
+   "title": "PEDAL CRANK WITH LENGTH ADJUSTMENT"
+  },
+  {
+   "pn": "WO2026031747A1",
+   "title": "Purely mechanical continuously variable transmission for variable-cycle bidirectional drive device for bicycle"
+  }
+ ],
+ "events": [
+  {
+   "date": "1999-06-14",
+   "type": "filed",
+   "title": "Application filed by International Business Machines Corp"
+  },
+  {
+   "date": "1999-06-14",
+   "type": "priority",
+   "title": "Priority to US09/332,024"
+  },
+  {
+   "date": "1999-06-14",
+   "type": "reassignment",
+   "title": "Assigned to INTERNATIONAL BUSINESS MACHINES CORPORATION"
+  },
+  {
+   "date": "2002-01-29",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2002-01-29",
+   "type": "publication",
+   "title": "Publication of US6341946B1"
+  },
+  {
+   "date": "2019-06-14",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}

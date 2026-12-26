@@ -1,0 +1,167 @@
+patent: US9551623
+source: https://patentimages.storage.googleapis.com/86/bf/4f/05018566c3ba70/US9551623.pdf
+pages: 13
+per-page extracted text length: {1: 2728, 2: 1864, 3: 276, 4: 97, 5: 67, 6: 254, 7: 114, 8: 7544, 9: 7401, 10: 6624, 11: 5839, 12: 6249, 13: 4150}
+
+=== FRONT PAGE TEXT (primary source -- check the entry against this) ===
+USO09551623B2
+
+(12) United States Patent
+
+(10) Patent No.:
+
+Biermann et al.
+
+US 9,551,623 B2
+
+(45) Date of Patent:
+
+(54) APPARATUS FOR MEASURING AND
+
+(58) Field of Classification Search
+
+DETERMINING THE FORCE, THE TORQUE
+AND THE POWER ON A CRANK, IN
+
+CPC .............. A61B 5/22; G06F 17/40: G01L 3/00;
+G01L 3/242: A63B 24/0062
+
+PARTICULAR THE PEDAL CRANK OFA
+BICYCLE
+
+Jan. 24, 2017
+
+(Continued)
+
+(56)
+
+(75) Inventors: Michael Biermann, Darmstadt (DE);
+Jean-Michel Asfour, Weinheim (DE)
+
+References Cited
+U.S. PATENT DOCUMENTS
+1/1984 Morrison
+
+4,423,630 A
+5,044,371 A *
+
+(73) Assignee: Momes GmbH, Heidelberg (DE)
+
+9/1991 Lautenschlager ...... A63B 24/OO
+600,520
+
+(*) Notice:
+
+Subject to any disclaimer, the term of this
+patent is extended or adjusted under 35
+U.S.C. 154(b) by 1272 days.
+
+(21) Appl. No.:
+
+13/148,197.
+
+(22) PCT Filed:
+
+Feb. 5, 2010
+
+(86). PCT No.:
+
+PCT/DE2O1 O/OOO121
+
+S 371 (c)(1),
+(2), (4) Date: Mar. 7, 2012
+(87) PCT Pub. No.: WO2010/088888
+PCT Pub. Date: Aug. 12, 2010
+(65)
+
+Prior Publication Data
+
+US 2012/O166105 A1
+
+(Continued)
+FOREIGN PATENT DOCUMENTS
+CN
+DE
+
+102853958
+294673 A5
+
+(Continued)
+OTHER PUBLICATIONS
+
+R.F. Reiser II; M.L. Peterson and J. P. Broker; "Instrumented
+
+bicycle pedals for dynamic measurement of propulsive cycling
+loads”, 2003, Sports Engineering, 6, 41-48.*
+
+(Continued)
+Primary Examiner — Gregory J Toatley
+Assistant Examiner — Eman Alkafawi
+
+(74) Attorney, Agent, or Firm — Boyle Fredrickson, S.C.
+
+Jun. 28, 2012
+
+(57)
+
+(30)
+
+Foreign Application Priority Data
+
+Feb. 6, 2009
+
+(DE) ........................ 10 2009 OO1 463
+
+(51) Int. Cl.
+GOIL I/00
+GOIL 3/24
+
+1, 2013
+10, 1991
+
+(2006.01)
+(2006.01)
+
+(Continued)
+(52) U.S. Cl.
+CPC ........... G0IL 3/242 (2013.01); A63B 24/0062
+
+(2013.01); B62M 3/08 (2013.01); B62M 6/50
+(2013.01);
+(Continued)
+
+ABSTRACT
+
+The invention relates to an apparatus for measuring and
+determining the force, the torque and the power on a crank,
+in particular the pedal crank of a bicycle, comprising an
+evaluation device, in particular a bicycle computer, and at
+least one pedal, wherein the force and angular speed vari
+ables are converted into electrical signals and Supplied to the
+evaluation device, the pedal comprises a pedal body, a
+deformation element, a pedal shaft and an angle transmitter,
+and wherein the force variable is determined by measuring
+the deformation of the deformation element using strain
+gauges, preferably by measuring the individual normal
+strains of the strain gauges, and wherein four pairs of strain
+(Continued)
+Microcontroller
+Radio module
+
+Resistor-to-Digital-Converter
+Stain gages (DMS)
+Deformation body
+Pedal shaft
+
+Pedal body
+
+Relative angle sensor
+
+Trigger element
+Bicycle computer
+
+Inclination angle sensor
+
+11 right
+
+

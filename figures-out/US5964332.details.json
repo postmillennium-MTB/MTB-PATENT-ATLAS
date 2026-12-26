@@ -1,0 +1,556 @@
+{
+ "number": "US5964332",
+ "title": "Rear hub drive engagement mechanism",
+ "inventors": [
+  "Christopher D. King"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Taylor Anthony G",
+  "Kun Teng Industry Co., Ltd.",
+  "Mavic Sa",
+  "Shimano, Inc.",
+  "Dt Swiss, Inc.",
+  "William Shook",
+  "Jean-Yves Delale",
+  "中山新宝五金弹簧有限公司",
+  "Jochen Klieber",
+  "Dt Swiss Ag",
+  "Paul Laprade",
+  "Kunshan Henry Metal Technology Co., Ltd.",
+  "中国航空动力机械研究所",
+  "Bear Corporation",
+  "宁波力盟工业有限公司",
+  "SRAM Deutschland GmbH",
+  "Schaeffler Technologies Gmbh & Co. Kg",
+  "京瓷办公信息系统株式会社",
+  "Shimano Inc.",
+  "ChristiansonSystems, Inc.",
+  "骑记(厦门)科技有限公司",
+  "骑记(厦门)科技有限公司",
+  "Enve Composites, Llc",
+  "Propulsion Powercycle Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Yuan Hong Bicycle Parts Co., Ltd.",
+  "株式会社岛野",
+  "Arc287Bc Corporation",
+  "张家港川梭车业有限公司",
+  "Sram Deutschland Gmbh",
+  "Chosen Co., Ltd",
+  "Sram Deutschland Gmbh",
+  "Shimano Inc.",
+  "Konstantyn Vladimirovich Bogdanov",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Drivetrain Tech Solution Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Veselin Mandaric",
+  "Shimano Inc.",
+  "Industry Nine LLC",
+  "Shimano Inc.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Shimano Inc.",
+  "Jose Fernando Hsu",
+  "Mariusz Kozak",
+  "Mariusz Kozak",
+  "Wilderness Trail Bikes Licensing, Inc.",
+  "Robert Bosch Gmbh",
+  "Shimano Inc.",
+  "Shenzhen Nanbo Automation Equipment Co., Ltd",
+  "Sram Deutschland Gmbh",
+  "The Hive Global, Inc.",
+  "Robert Bosch Gmbh",
+  "Gerrit Wilmink",
+  "Bendix Aviat Corp",
+  "Fijn Mechanische Ind Becker S",
+  "Bendix Corp",
+  "Bendix Corp",
+  "Bendix Corp",
+  "Ingersoll-Rand Company",
+  "Francis Bes",
+  "Brown Lawrence G",
+  "Maeda Industries, Ltd.",
+  "Cha Pyong I",
+  "Ochs David N",
+  "Mcconaghy; Robert F.",
+  "Lin; Tsun-Huo",
+  "Gerrit Wilmink",
+  "Bendix Aviat Corp",
+  "Fijn Mechanische Ind Becker S",
+  "Bendix Corp",
+  "Bendix Corp",
+  "Bendix Corp",
+  "Brown Lawrence G",
+  "Ingersoll-Rand Company",
+  "Francis Bes",
+  "Maeda Industries, Ltd.",
+  "Cha Pyong I",
+  "Ochs David N",
+  "Mcconaghy; Robert F.",
+  "Lin; Tsun-Huo",
+  "Anthony G. Taylor",
+  "Taylor Anthony G",
+  "Kun Teng Industry Co., Ltd.",
+  "Mavic Sa",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Dt Swiss, Inc.",
+  "Jean-Yves Delale",
+  "Bear Corporation",
+  "William Shook",
+  "William Shook",
+  "Paul Laprade",
+  "Jochen Klieber",
+  "Jochen Klieber",
+  "Dt Swiss Ag",
+  "Dt Swiss Inc.",
+  "DT Swiss AG",
+  "中山新宝五金弹簧有限公司",
+  "中山新宝精密科技有限公司",
+  "Kunshan Henry Metal Technology Co., Ltd.",
+  "宁波力盟工业有限公司",
+  "Sram德国有限公司",
+  "Sram德国有限公司",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "SRAM Deutschland GmbH",
+  "SRAM Deutschland GmbH",
+  "Christianson Systems, Inc.",
+  "Christianson Systems, Inc.",
+  "ChristiansonSystems, Inc.",
+  "Christianson Systems Inc",
+  "中国航空动力机械研究所",
+  "中国航空动力机械研究所",
+  "Schaeffler Technologies AG & Co. KG",
+  "舍弗勒技术股份两合公司",
+  "Schaeffler Technologies Gmbh & Co. Kg",
+  "京瓷办公信息系统株式会社",
+  "Kyocera Document Solutions Inc.",
+  "Kyocera Document Solutions Inc.",
+  "京瓷办公信息系统株式会社",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "日商島野股份有限公司",
+  "Shimano Inc.",
+  "Propulsion Powercycle Inc.",
+  "Enve Composites, Llc",
+  "Enve Composites, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Arc287Bc Corporation",
+  "骑记(厦门)科技有限公司",
+  "骑记(厦门)科技有限公司",
+  "骑记(厦门)科技有限公司",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "日商島野股份有限公司",
+  "株式会社岛野",
+  "株式会社岛野",
+  "Yuan Hong Bicycle Parts Co., Ltd.",
+  "Yuan Hong Bicycle Parts Co., Ltd.",
+  "株式会社岛野",
+  "株式会社岛野",
+  "Konstantyn Vladimirovich Bogdanov",
+  "Konstantyn Vladimirovich Bogdanov",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Chosen Co., Ltd",
+  "Shimano Inc.",
+  "Veselin Mandaric",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "张家港川梭车业有限公司",
+  "Shimano Inc.",
+  "Industry Nine Componenty Inc.",
+  "Industry Nine LLC",
+  "Drivetrain Tech Solution Inc.",
+  "Shenzhen Nanbo Automation Equipment Co., Ltd",
+  "Sram Deutschland Gmbh",
+  "Tien Hsin Industries Co., Ltd.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Jose Fernando Hsu",
+  "Jose Fernando Hsu",
+  "Mariusz Kozak",
+  "Mariusz Kozak",
+  "Wilderness Trail Bikes Licensing, Inc.",
+  "The Hive Global, Inc.",
+  "Robert Bosch Gmbh",
+  "Robert Bosch Gmbh",
+  "Shimano Inc."
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US08/919,417",
+ "priority_date": "1996-09-05",
+ "filing_date": "1997-08-27",
+ "publication_date": "1999-10-12",
+ "grant_date": "1999-10-12",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2017-08-27",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "An engagement mechanism is provided within the rear hub of a bicycle to allow drive sprockets attached to the rear hub to transmit drive motion from the crankset to the rear wheel. The assembly uses a pair of engaging face gears with saw tooth-shaped teeth to accomplish the torque transfer/freewheeling. While one gear is in a fixed axial position, the other is allowed to move axially along a helical spline. A light spring backs up this moveable gear to hold it against the other. When the moveable gear is rotated in one direction, the teeth having their faces parallel to the axis push against each other squarely, transferring the rotating motion from one to the other. Yet in the other direction of rotation, the faces of the teeth are askew to the axis forming ramps by which the fixed gear pushes the moveable gear away from it along the axis. This allows the teeth of the moveable gear to jump over the teeth of the fixed gear causing no rotating force to be transferred to the other and thus freewheeling. The helical spline acts like a screw thread; in the engaging direction of rotation, it pulls and clamps the movable gear to the fixed gear. Once engaged, the helix continues to apply ",
+ "family": [
+  "US5964332A"
+ ],
+ "cites": [
+  {
+   "pn": "GB445759A",
+   "title": "Improvements in and relating to free-wheel hubs for cycles"
+  },
+  {
+   "pn": "US2181242A",
+   "title": "Freewheeling drive"
+  },
+  {
+   "pn": "US3010553A",
+   "title": "Clutch for freewheel cycle hub"
+  },
+  {
+   "pn": "US3306409A",
+   "title": "Centrifugally-controlled, helicallysplined dentil overrunning clutch"
+  },
+  {
+   "pn": "US3319755A",
+   "title": "Starter clutch device with centrifugal clutch separating means"
+  },
+  {
+   "pn": "US3458019A",
+   "title": "Starter engaging mechanism"
+  },
+  {
+   "pn": "US4261452A",
+   "title": "Overrunning clutch"
+  },
+  {
+   "pn": "US4353447A",
+   "title": "Cycle freewheel assembly and cycle wheel therefor"
+  },
+  {
+   "pn": "US4461375A",
+   "title": "One-way transmission system for bicycles or the like"
+  },
+  {
+   "pn": "US4593799A",
+   "title": "One way clutch mechanism for bicycle freewheel hub"
+  },
+  {
+   "pn": "US5125489A",
+   "title": "High-torque dual-purpose hub assembly for the rear wheel of a multispeed bicycle"
+  },
+  {
+   "pn": "US5136892A",
+   "title": "Variable speed shaft drive mechanism for bicycles"
+  },
+  {
+   "pn": "US5515957A",
+   "title": "Uni-directional transmission with positive engagement and disengagement features"
+  },
+  {
+   "pn": "US5518096A",
+   "title": "Rear hub transmission mechanism for bicycles"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "WO2000019120A1",
+   "title": "Redundant freewheeling bicycle apparatus and method"
+  },
+  {
+   "pn": "US6244405B1",
+   "title": "Free-wheel hub transmission mechanism"
+  },
+  {
+   "pn": "FR2814700A1",
+   "title": "Body of rear hub of bicycle wheel consists of sleeve, with splined outer surface, with leading edges of splines formed into bearing surface, between ridges of splines."
+  },
+  {
+   "pn": "US20040165805A1",
+   "title": "Bearing apparatus for a bicycle hub"
+  },
+  {
+   "pn": "US7562755B2",
+   "title": "Rear wheel hub, in particular for bicycles"
+  },
+  {
+   "pn": "US20100224458A1",
+   "title": "Bicycle coasting mechanism"
+  },
+  {
+   "pn": "US20100317479A1",
+   "title": "Chainset with interchangeable chainrings"
+  },
+  {
+   "pn": "CN102328724A",
+   "title": "Bicycle rear sprocket assembly"
+  },
+  {
+   "pn": "EP2415616A1",
+   "title": "Rear hub with spur gear cogging"
+  },
+  {
+   "pn": "DE102011110199A1",
+   "title": "hub"
+  },
+  {
+   "pn": "US20130068549A1",
+   "title": "Bicycle with electrical drive system"
+  },
+  {
+   "pn": "EP2594411A1",
+   "title": "Hub assembly with ratchet member movable in one direction"
+  },
+  {
+   "pn": "CN103244578A",
+   "title": "Overrunning clutch"
+  },
+  {
+   "pn": "US8544626B2",
+   "title": "High efficiency bicycle hub"
+  },
+  {
+   "pn": "CN103587645A",
+   "title": "Fastened eight-gear speed change operation device for bicycle"
+  },
+  {
+   "pn": "EP2722549A2",
+   "title": "Freewheeling hub for a bicycle"
+  },
+  {
+   "pn": "US20140353107A1",
+   "title": "Wedge one-way clutch with gear thrust activation"
+  },
+  {
+   "pn": "CN104235227A",
+   "title": "One-way clutch and driving device having the same"
+  },
+  {
+   "pn": "DE102015100785A1",
+   "title": "TRAVEL HUB"
+  },
+  {
+   "pn": "US9102197B2",
+   "title": "Freewheel hub"
+  },
+  {
+   "pn": "CN106476531A",
+   "title": "Hub structure and bicycle"
+  },
+  {
+   "pn": "CN106476533A",
+   "title": "Hub structure and bicycle"
+  },
+  {
+   "pn": "US9610802B2",
+   "title": "Bicycle wheel hub with molded spoke holes"
+  },
+  {
+   "pn": "US9643683B2",
+   "title": "Electric bicycle and propulsion system therefor"
+  },
+  {
+   "pn": "US9649880B2",
+   "title": "Bicycle hub assembly"
+  },
+  {
+   "pn": "US9707801B2",
+   "title": "Bicycle hub assembly"
+  },
+  {
+   "pn": "CN107082102A",
+   "title": "Bicycle transmission system and its multiple rear sprocket assembly"
+  },
+  {
+   "pn": "US20170246904A1",
+   "title": "Bicycle hub assembly and bicycle transmission system"
+  },
+  {
+   "pn": "US20170361650A1",
+   "title": "Silent hub structure"
+  },
+  {
+   "pn": "CN107585256A",
+   "title": "Bicycle rear sprocket assembly and bicycle rear sprocket"
+  },
+  {
+   "pn": "US9902461B2",
+   "title": "Rider-powered vehicles and mechanisms thereof"
+  },
+  {
+   "pn": "CN107738722A",
+   "title": "A kind of cone pulley speed change Dual-wheel driving device"
+  },
+  {
+   "pn": "US10189304B2",
+   "title": "Hub for a bicycle"
+  },
+  {
+   "pn": "US10406856B2",
+   "title": "Bicycle hub apparatus"
+  },
+  {
+   "pn": "US10421316B2",
+   "title": "Freewheel hub for a bicycle"
+  },
+  {
+   "pn": "US10507690B2",
+   "title": "Bicycle hub assembly"
+  },
+  {
+   "pn": "DE112017007405T5",
+   "title": "Coupling mechanism for a bicycle or for a bicycle with an additional electric drive"
+  },
+  {
+   "pn": "US10752320B2",
+   "title": "Bicycle rear hub assembly"
+  },
+  {
+   "pn": "US10780737B2",
+   "title": "Bicycle hub"
+  },
+  {
+   "pn": "US10946931B2",
+   "title": "Bicycle rear sprocket assembly and bicycle drive train"
+  },
+  {
+   "pn": "US10960707B2",
+   "title": "Bicycle hub having unidirectional transmission apparatus in opposite position"
+  },
+  {
+   "pn": "US11059541B2",
+   "title": "Bicycle hub assembly"
+  },
+  {
+   "pn": "US11179967B2",
+   "title": "Bicycle hub assembly"
+  },
+  {
+   "pn": "US11208171B2",
+   "title": "Drive assembly for a bicycle"
+  },
+  {
+   "pn": "US11220309B2",
+   "title": "Bicycle rear sprocket assembly"
+  },
+  {
+   "pn": "US11293500B2",
+   "title": "Individually phased pawl drive mechanism"
+  },
+  {
+   "pn": "US11332213B2",
+   "title": "Bicycle rear sprocket assembly and bicycle drive train"
+  },
+  {
+   "pn": "US20220161596A1",
+   "title": "Bicycle hub"
+  },
+  {
+   "pn": "US20220213939A1",
+   "title": "Planar ratchet assembly for human-powered vehicle"
+  },
+  {
+   "pn": "US20230122994A1",
+   "title": "Bicycle rear hub drive mechanism"
+  },
+  {
+   "pn": "WO2024013616A1",
+   "title": "Bicycle rear wheel"
+  },
+  {
+   "pn": "WO2024013615A1",
+   "title": "Bicycle rear wheel"
+  },
+  {
+   "pn": "WO2024097274A1",
+   "title": "Vehicle wheel hub assembly"
+  },
+  {
+   "pn": "US20240208606A1",
+   "title": "Freewheel of a Vehicle"
+  },
+  {
+   "pn": "US12510125B2",
+   "title": "Hub for human-powered vehicle"
+  },
+  {
+   "pn": "US12606268B2",
+   "title": "Transmission mechanism and bicycle"
+  },
+  {
+   "pn": "US12617233B2",
+   "title": "Bicycle wheel hub"
+  },
+  {
+   "pn": "US20260274003A1",
+   "title": "Hub system, method and device with adjustable deadband"
+  },
+  {
+   "pn": "US12829176B2",
+   "title": "Freewheel of a vehicle"
+  }
+ ],
+ "events": [
+  {
+   "date": "1997-08-27",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "1997-08-27",
+   "type": "priority",
+   "title": "Priority to US08/919,417"
+  },
+  {
+   "date": "1999-10-12",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1999-10-12",
+   "type": "publication",
+   "title": "Publication of US5964332A"
+  },
+  {
+   "date": "2017-08-27",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

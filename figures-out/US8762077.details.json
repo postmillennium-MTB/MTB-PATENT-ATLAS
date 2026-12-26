@@ -1,0 +1,308 @@
+{
+ "number": "US8762077",
+ "title": "Device and method for measurement of cycling power output",
+ "inventors": [
+  "Barry Redmond",
+  "Ian Phillip Mellor"
+ ],
+ "assignee_original": [
+  "Brim Brothers Ltd",
+  "Brim Brothers Limited",
+  "Tau Orthopedics, Llc",
+  "Tau Orthopedics, Llc",
+  "Sheng-Chia Optical Co., Ltd.",
+  "Magnes Ltd.",
+  "Tau Orthopedics, Llc",
+  "Tau Orthopedics, Llc",
+  "Tau Orthopedics, Llc",
+  "Tau Orthopedics, Llc",
+  "Coreyak Llc",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Coreyak Llc",
+  "Tau Orthopedics, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Coreyak Llc",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Orpyx Medical Technologies Inc.",
+  "Degolier Eric",
+  "Ar Innovation Ag",
+  "Ar Innovation Ag",
+  "MedHab, LLC",
+  "Med Hab, LLC",
+  "Robert Bosch Gmbh",
+  "Michael J. Grassi",
+  "Guy AHARON",
+  "Icon Health & Fitness, Inc.",
+  "Polar Electro Oy",
+  "パイオニア株式会社",
+  "Storck Bicycle Gmbh",
+  "Saris Cycling Group, Inc.",
+  "Luck Cycling Shoes, S.L.",
+  "MedHab, LLC",
+  "爱康保健健身有限公司",
+  "爱康保健健身有限公司",
+  "Icon Health & Fitness, Inc.",
+  "Saris Cycling Group, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "广西大学",
+  "medica - Medizintechnik GmbH",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "美商愛康運動與健康公司",
+  "美商愛康運動與健康公司",
+  "Josef Kevin Lucero Degodoi",
+  "Franklin J. Day",
+  "Jakob Kai Teksler",
+  "美商愛康運動與健康公司",
+  "Marcin GOLEC",
+  "Zhor Tech",
+  "國立臺灣師範大學",
+  "Sram, Llc",
+  "Robert Bosch Gesellschaft mit beschränkter Haftung",
+  "Phyling",
+  "Bike Technological Developments, S.L.",
+  "Vock Curtis A.",
+  "Wyatt Roland J",
+  "George Costa",
+  "Gunter Hauschildt",
+  "Vock Curtis A.",
+  "George Costa",
+  "Wyatt Roland J",
+  "Roland Jeffrey Wyatt",
+  "Gunter Hauschildt",
+  "Tau Orthopedics, Inc.",
+  "Tau Orthopedics, Llc",
+  "Tau Orthopedics, Llc",
+  "Tau Orthopedics, Llc",
+  "Tau Orthopedics Llc",
+  "Brim Brothers Limited",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Tau Orthopedics, Llc",
+  "Tau Orthopedics, Inc.",
+  "Sheng-Chia Optical Co., Ltd.",
+  "Magnes Ltd.",
+  "Icon Health & Fitness, Inc.",
+  "Tau Orthopedics, Llc",
+  "Icon Health & Fitness, Inc.",
+  "Coreyak Llc",
+  "Coreyak Llc",
+  "Coreyak Llc",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Tau Orthopedics, Llc",
+  "Icon Health & Fitness, Inc.",
+  "Icon Health & Fitness, Inc.",
+  "Ifit Inc.",
+  "Orpyx Medical Technologies Inc."
+ ],
+ "assignee_current": [
+  "SRAM LLC"
+ ],
+ "application": "US12/996,903",
+ "priority_date": "2008-06-09",
+ "filing_date": "2009-06-08",
+ "publication_date": "2014-06-24",
+ "grant_date": "2014-06-24",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2030-10-25",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "The invention provides a measurement device and method for measuring a cyclist's power output, in response to an external force provided by said cyclist applied to a bicycle, including a force sensor ( 13 ), characterised in that said force sensor is embedded in a bicycle cleat ( 11 ) bolted to the shoe ( 10 ). The invention further provides an accelerometer ( 14 ) for measuring a cyclist's power output. The inventive device and method provides a number of advantages over prior art solutions. The device of the invention means that the installation does not need any part of the bicycle to be replaced. The present invention does not restrict the type of components that may be used on the bicycle. Because the sensors are embedded in the cleat it is very simple to move the system to another bicycle. The invention also allows for detailed analysis of pedalling style, leading to improvements in efficiency.",
+ "family": [
+  "AU2009266095A1",
+  "AU2009266095B2",
+  "CA2727052A1",
+  "CA2727052C",
+  "EP2300796A1",
+  "EP2300796B1",
+  "IES20080470A2",
+  "US20110087446A1",
+  "US8762077B2",
+  "WO2010000369A1"
+ ],
+ "cites": [
+  {
+   "pn": "US20040225467A1",
+   "title": "Systems for assessing athletic performance"
+  },
+  {
+   "pn": "US20060248965A1",
+   "title": "Systems and methods of power output measurement"
+  },
+  {
+   "pn": "US7257468B1",
+   "title": "Apparatus and method for measuring dynamic parameters for a driven wheel"
+  },
+  {
+   "pn": "US20070245835A1",
+   "title": "Portable power meter for calculating power applied to a pedal and crank arm based drive mechanism and a method of calculating the power"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20150177083A1",
+   "title": "Device and method for measuring forces applied to a cycling shoe"
+  },
+  {
+   "pn": "US9375603B2",
+   "title": "Garment for elevating physiological load under motion"
+  },
+  {
+   "pn": "WO2016154287A1",
+   "title": "Toning garment with modular resistance unit docking platforms"
+  },
+  {
+   "pn": "US20170003311A1",
+   "title": "Method for Detecting Bicycle Pedaling Frequencies"
+  },
+  {
+   "pn": "EP3136069A1",
+   "title": "A force sensor"
+  },
+  {
+   "pn": "US9656117B2",
+   "title": "Wearable resistance garment with power measurement"
+  },
+  {
+   "pn": "US9770617B2",
+   "title": "Low profile passive exercise garment"
+  },
+  {
+   "pn": "US10124205B2",
+   "title": "Toning garment with modular resistance unit docking platforms"
+  },
+  {
+   "pn": "WO2018209144A1",
+   "title": "Wearable resistance device with power monitoring"
+  },
+  {
+   "pn": "US10155131B2",
+   "title": "Exercise assembly for performing different rowing routines"
+  },
+  {
+   "pn": "US10279212B2",
+   "title": "Strength training apparatus with flywheel and related methods"
+  },
+  {
+   "pn": "US10471299B2",
+   "title": "Systems and methods for cooling internal exercise equipment components"
+  },
+  {
+   "pn": "US10500473B2",
+   "title": "Console positioning"
+  },
+  {
+   "pn": "US10556167B1",
+   "title": "Exercise assembly for performing different rowing routines"
+  },
+  {
+   "pn": "US10561881B2",
+   "title": "Dynamic proprioception"
+  },
+  {
+   "pn": "US10561894B2",
+   "title": "Treadmill with removable supports"
+  },
+  {
+   "pn": "US10569123B2",
+   "title": "Deck adjustment interface"
+  },
+  {
+   "pn": "US10661114B2",
+   "title": "Body weight lift mechanism on treadmill"
+  },
+  {
+   "pn": "US10729965B2",
+   "title": "Audible belt guide in a treadmill"
+  },
+  {
+   "pn": "US10786706B2",
+   "title": "Cycling shoe power sensors"
+  },
+  {
+   "pn": "US10881936B2",
+   "title": "Exercise assembly for performing different rowing routines"
+  },
+  {
+   "pn": "US10932517B2",
+   "title": "Pressure sensor to quantify work"
+  },
+  {
+   "pn": "US10953305B2",
+   "title": "Strength exercise mechanisms"
+  },
+  {
+   "pn": "US20240149171A1",
+   "title": "System and method for creating a cryptographically secured digital asset"
+  }
+ ],
+ "events": [
+  {
+   "date": "2009-06-08",
+   "type": "filed",
+   "title": "Application filed by Brim Brothers Ltd"
+  },
+  {
+   "date": "2010-12-08",
+   "type": "reassignment",
+   "title": "Assigned to BRIM BROTHERS LIMITED"
+  },
+  {
+   "date": "2011-04-14",
+   "type": "publication",
+   "title": "Publication of US20110087446A1"
+  },
+  {
+   "date": "2014-06-24",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2014-06-24",
+   "type": "publication",
+   "title": "Publication of US8762077B2"
+  },
+  {
+   "date": "2018-05-17",
+   "type": "reassignment",
+   "title": "Assigned to SARIS CYCLING GROUP, INC."
+  },
+  {
+   "date": "2019-04-26",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  },
+  {
+   "date": "2030-10-25",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}
