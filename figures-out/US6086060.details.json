@@ -1,0 +1,561 @@
+{
+ "number": "US6086060",
+ "title": "Hydraulic suspension unit",
+ "inventors": [
+  "Brian D. Berthold"
+ ],
+ "assignee_original": [
+  "Individual",
+  "K2 Bike, Inc.",
+  "Dana Corporation",
+  "Progressive Suspension, Inc.,",
+  "Fima Dreff",
+  "Gregory Hitchcock",
+  "Progressive Suspension, Inc.",
+  "Oric Holding, L.P.",
+  "University Of Nevada",
+  "Aircell Engineering, Inc.",
+  "Gorodisher Alexander V",
+  "Brehob Wayne M",
+  "Elliptical Mobile Solutions LLC",
+  "Fox Factory, Inc.",
+  "Elliptical Mobile Solutions, LLC",
+  "Stabiliz Orthopedics, LLC",
+  "Lee Dong-Rak",
+  "Mobile Intelligence Corporation",
+  "Elliptical Mobile Solutions, LLC",
+  "Oshkosh Corporation",
+  "Fox Factory, Inc.",
+  "Quality Manufacturing Inc.",
+  "Fox Factory, Inc.",
+  "Quality Manufacturing Inc.",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Oshkosh Corporation",
+  "Quality Manufacturing Inc.",
+  "无锡南洋职业技术学院",
+  "Hitachi Astemo, Ltd.",
+  "Fox Factory, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Robert C.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Joseph Franklin",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Toyo Tire & Rubber Co., Ltd.",
+  "Bart Vandewal",
+  "Fox Factory, Inc.",
+  "Dt Swiss, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Oehlins Racing Ab",
+  "Hunter Joseph",
+  "Specialized Bicycle Components, Inc.",
+  "Penske Racing Shocks",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "John Marking",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "David M Haugen",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Y S S Thailand Co Ltd",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Durashox Technology Co., Ltd.",
+  "Fox Factory, Inc.",
+  "Zf Friedrichshafen Ag",
+  "上海骆氏减震件有限公司",
+  "九江学院",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Cane Creek Cycling Components",
+  "ヤマハ発動機株式会社",
+  "Oshkosh Defense, Llc",
+  "Polaris Industries Inc.",
+  "Ｋｙｂ株式会社",
+  "Icon Vehicle Dynamics Llc",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Y.S.S. (Thailand) Co., Ltd.",
+  "株式会社ショーワ",
+  "Fox Factory, Inc.",
+  "Liquidspring Technologies, Inc.",
+  "久鼎金属实业股份有限公司",
+  "Reyco Granning, Llc",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "Audi Ag",
+  "Deere & Company",
+  "Polaris Industries Inc.",
+  "Polaris Industries Inc.",
+  "西安精密机械研究所",
+  "Sandvik Mining and Construction Oy",
+  "주식회사 에이티에스",
+  "Polaris Inc",
+  "DRiV Automotive Inc.",
+  "Polaris Industries Inc.",
+  "Polaris Industries, Inc.",
+  "Polaris Industries Inc.",
+  "Fox Factory, Inc.",
+  "Polaris Industries Inc.",
+  "Houdaille Hershey Corp",
+  "American Steel Foundries",
+  "Raymond C Pierce",
+  "Ezbelent Georges Eugene",
+  "British Messier Ltd",
+  "Gen Motors Corp",
+  "Krizan Roy",
+  "Howard S Ross",
+  "Ford Motor Co",
+  "Citroen Sa Andre",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Supalla Steven A",
+  "Nyman Bengt E",
+  "Fichtel & Sachs Ag",
+  "Messier-Hispano-Bugatti",
+  "Kaspar Lochner",
+  "Bayerische Motoren Werke Aktiengesellschaft",
+  "White Power Production B.V.",
+  "Bridgestone Corporation",
+  "S.A.M.M. - Societe D'applications Des Machines Motrices",
+  "Nhk Spring Co., Ltd.",
+  "Nhk Spring Co., Ltd.",
+  "Richardson Donald G",
+  "Nhk Spring Co., Ltd.",
+  "Fried. Krupp Gmbh",
+  "Smith J Marlow",
+  "Charles Curnutt",
+  "Richardson Technologies, Ltd.",
+  "Tokico Ltd.",
+  "Fichtel & Sachs Ag",
+  "Houdaille Hershey Corp",
+  "American Steel Foundries",
+  "Ezbelent Georges Eugene",
+  "Raymond C Pierce",
+  "Gen Motors Corp",
+  "British Messier Ltd",
+  "Howard S Ross",
+  "Krizan Roy",
+  "Ford Motor Co",
+  "Citroen Sa Andre",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Supalla Steven A",
+  "Nyman Bengt E",
+  "Messier-Hispano-Bugatti",
+  "Fichtel & Sachs Ag",
+  "Bayerische Motoren Werke Aktiengesellschaft",
+  "Kaspar Lochner",
+  "White Power Production B.V.",
+  "Nhk Spring Co., Ltd.",
+  "Nhk Spring Co., Ltd.",
+  "Bridgestone Corporation",
+  "S.A.M.M. - Societe D'applications Des Machines Motrices",
+  "Fried. Krupp Gmbh",
+  "Richardson Donald G",
+  "Nhk Spring Co., Ltd.",
+  "Richardson Technologies, Ltd.",
+  "Smith J Marlow",
+  "Tokico Ltd.",
+  "Charles Curnutt",
+  "Fichtel & Sachs Ag",
+  "K2 Bike, Inc.",
+  "Oric Holding, L.P.",
+  "Oric Holding, L.P.",
+  "Dana Corporation",
+  "Turner Technology Group",
+  "Progressive Suspension, Inc.,",
+  "Turner Technology Group",
+  "Progressive Suspension Inc.",
+  "Progressive Suspension, Inc.",
+  "Turner Technology Group, Inc.",
+  "Iq Isolation Quality, Inc.",
+  "Iq Isolation Quality, Inc.",
+  "Gregory Hitchcock",
+  "Gregory Hitchcock",
+  "Gorodisher Alexander V",
+  "Fima Dreff",
+  "Iq Isolation Quality, Inc.",
+  "Progressive Suspension, Inc.",
+  "Progressive Suspension, Inc.",
+  "University Of Nevada",
+  "University Of Nevada",
+  "Aircell Engineering, Inc.",
+  "Aircell Engineering, Inc.",
+  "Brehob Wayne M",
+  "Mobile Intelligence Corporation",
+  "Mobile Intelligence Corporation",
+  "Elliptical Mobile Solutions LLC",
+  "Suspension Systems Technologies, Llc",
+  "Elliptical Mobile Solutions, LLC",
+  "Scalematrix",
+  "Elliptical Mobile Solutions, LLC",
+  "William Becker",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Elliptical Mobile Solutions, LLC",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Stabiliz Orthopedics, LLC",
+  "Stabiliz Orthopedics, LLC",
+  "Stabiliz Orthopaedics, LLC",
+  "Douglas Cerynik",
+  "Lee Dong-Rak",
+  "S & T Daewoo Co. Ltd.",
+  "Oshkosh Defense, Llc",
+  "Oshkosh Defense, Llc",
+  "Oshkosh Defense, Llc",
+  "Oshkosh Defense, Llc",
+  "Oshkosh Corporation",
+  "Oshkosh Corporation",
+  "Oshkosh Defense, Llc",
+  "Oshkosh Defense, Llc",
+  "Oshkosh Defense, Llc",
+  "Fox Factory, Inc.",
+  "Quality Manufacturing Inc.",
+  "Quality Manufacturing Inc.",
+  "Quality Manufacturing Inc.",
+  "Quality Manufacturing Inc.",
+  "Quality Manufacturing Inc.",
+  "Quality Manufacturing Inc.",
+  "Quality Manufacturing Inc.",
+  "Oshkosh Corporation",
+  "Oshkosh Corporation",
+  "Oshkosh Corporation",
+  "Oshkosh Corporation",
+  "Oshkosh Corporation",
+  "Oshkosh Corporation",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Yamaha Hatsudoki Kabushiki Kaisha",
+  "Hitachi Astemo, Ltd.",
+  "Hitachi Astemo, Ltd.",
+  "无锡南洋职业技术学院",
+  "Fox Factory, Inc."
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US09/365,165",
+ "priority_date": "1996-08-02",
+ "filing_date": "1999-08-02",
+ "publication_date": "2000-07-11",
+ "grant_date": "2000-07-11",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2016-08-02",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "An improved hydraulic suspension unit has a springing force and rebound damping which are related to one another so as to allow certain wheel movements to occur without the resistance of rebound damping. A primary springing force provided by a pressurized gas, a coil spring, an elastomer or any combination thereof acts directly through the shock fluid via a floating piston, bladder or flexible diaphragm. The primary spring force acts directly through the fluid, and thus directly on a rebound damping valve so that the rebound damping valve is only able to dampen the stored energy of the spring, allowing other extension movements of the suspension unit to take place undamped, if these movements are not caused by the spring returning stored energy. The spring provides a maximum in tuning and adjustment capability for varying conditions with easily variable reload and rate. The rebound damping valve can also be adjusted, both to determine the maximum rebound resistance when damping springing energy, and thus maximum shock shaft velocity, and to determine the magnitude of the shaft movements that are allowed to occur without rebound damping.",
+ "family": [
+  "US5957252A",
+  "US6086060A"
+ ],
+ "cites": [
+  {
+   "pn": "US2371705A",
+   "title": "Hydraulic shock absorber"
+  },
+  {
+   "pn": "US2471294A",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US2483430A",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US2512269A",
+   "title": "Hydraulic shock absorber"
+  },
+  {
+   "pn": "GB794354A",
+   "title": "Improvements in or relating to shock absorbers for aircraft"
+  },
+  {
+   "pn": "US2869685A",
+   "title": "Inertia controlled shock absorber system"
+  },
+  {
+   "pn": "US2877872A",
+   "title": "Damping means for vehicle dip and sway"
+  },
+  {
+   "pn": "US2957703A",
+   "title": "Inertia responsive shock absorber arrangement for vehicle"
+  },
+  {
+   "pn": "US3127958A",
+   "title": "Shock absorber with improved relief valve structure"
+  },
+  {
+   "pn": "US3522941A",
+   "title": "Hydraulic suspension system having a plurality of accumulators"
+  },
+  {
+   "pn": "US3945626A",
+   "title": "Vehicular springing means"
+  },
+  {
+   "pn": "US4153237A",
+   "title": "Hydrapneumatic suspension unit and valving structure"
+  },
+  {
+   "pn": "US4159106A",
+   "title": "Vehicular suspension unit"
+  },
+  {
+   "pn": "US4311302A",
+   "title": "Shock absorber device"
+  },
+  {
+   "pn": "US4405119A",
+   "title": "Oleopneumatic suspension with variable throttle orifices, especially for aircraft landing gear"
+  },
+  {
+   "pn": "US4452437A",
+   "title": "Hydraulic-operating shock and vibration absorber and damper"
+  },
+  {
+   "pn": "US4478431A",
+   "title": "Suspension system for vehicles"
+  },
+  {
+   "pn": "US4732244A",
+   "title": "Hydraulic shock damper assembly for use in vehicles"
+  },
+  {
+   "pn": "US4858733A",
+   "title": "Electroviscous liquid-filled suspension device and control damping device therefor"
+  },
+  {
+   "pn": "US4859006A",
+   "title": "Hydropneumatic jack"
+  },
+  {
+   "pn": "US4880213A",
+   "title": "Gas spring apparatus"
+  },
+  {
+   "pn": "US4921224A",
+   "title": "Car suspension system"
+  },
+  {
+   "pn": "US4958706A",
+   "title": "Adjustable shock absorbers"
+  },
+  {
+   "pn": "US4997009A",
+   "title": "Accumulator"
+  },
+  {
+   "pn": "US5031732A",
+   "title": "Shock absorber for a vehicle"
+  },
+  {
+   "pn": "US5094325A",
+   "title": "Vehicle shock absorber assembly"
+  },
+  {
+   "pn": "US5190126A",
+   "title": "Shock absorber with air cavity controlled orifices"
+  },
+  {
+   "pn": "US5332068A",
+   "title": "Self contained automatic terrain condition adjusting shock absorber"
+  },
+  {
+   "pn": "US5351790A",
+   "title": "Hydraulic suspension device for automobile"
+  },
+  {
+   "pn": "US5477947A",
+   "title": "Automobile shock absorber with frequency-selective action"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6382370B1",
+   "title": "Shock absorber with an adjustable lock-out value and two-stage flow restriction"
+  },
+  {
+   "pn": "US6561325B2",
+   "title": "Vehicle suspension with remote spring"
+  },
+  {
+   "pn": "US20040020730A1",
+   "title": "Hydraulic dampers with pressure regulated control valve"
+  },
+  {
+   "pn": "US20050046137A1",
+   "title": "Hydraulic suspension device and system for controlling wheel hop"
+  },
+  {
+   "pn": "US20050150731A1",
+   "title": "Controllable compressible fluid damper"
+  },
+  {
+   "pn": "US20050178626A1",
+   "title": "Pressure regulating dampers"
+  },
+  {
+   "pn": "US20050200058A1",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US20060016649A1",
+   "title": "Controllable magneto-rheological fluid devices for motion-damping"
+  },
+  {
+   "pn": "US20060027989A1",
+   "title": "Control system for motorcycle fork"
+  },
+  {
+   "pn": "US20060108173A1",
+   "title": "Hydraulic damper integrated into steering rack for attenuating steering nibble"
+  },
+  {
+   "pn": "US20080314656A1",
+   "title": "Vehicle System and Method for Accessing Denied Terrain"
+  },
+  {
+   "pn": "US20100044990A1",
+   "title": "Method and apparatus for a pneumatically sprung caster mechanism"
+  },
+  {
+   "pn": "US7699146B1",
+   "title": "Suspension damper having inertia valve and user adjustable pressure-relief"
+  },
+  {
+   "pn": "US20100110634A1",
+   "title": "Method and apparatus for an environmentally-protected electronic equipment enclosure"
+  },
+  {
+   "pn": "US20100249850A1",
+   "title": "Orthopedic Fixation Device with Bioresorbable Layer"
+  },
+  {
+   "pn": "US20100263971A1",
+   "title": "Damper for continuously variably adjusting damping force"
+  },
+  {
+   "pn": "US8365847B2",
+   "title": "Jumping for reaching denied terrain"
+  },
+  {
+   "pn": "US8424832B2",
+   "title": "Method and apparatus for an adaptive suspension support system"
+  },
+  {
+   "pn": "US20130264784A1",
+   "title": "Gas spring assembly for a vehicle suspension system"
+  },
+  {
+   "pn": "US8950558B2",
+   "title": "Dampers with thermal expansion compensation"
+  },
+  {
+   "pn": "US9156172B2",
+   "title": "Robot skeletal components"
+  },
+  {
+   "pn": "US20150321533A1",
+   "title": "Adjustable blow-off suspension"
+  },
+  {
+   "pn": "US9605952B2",
+   "title": "Touch sensitive robotic gripper"
+  },
+  {
+   "pn": "US20180094689A1",
+   "title": "Shock absorber, vehicle, and snowmobile"
+  },
+  {
+   "pn": "US10221055B2",
+   "title": "Leveling system for lift device"
+  },
+  {
+   "pn": "US10718359B2",
+   "title": "Devices and systems for producing rotational actuation"
+  },
+  {
+   "pn": "CN112406448A",
+   "title": "Induction type power suspension for new energy automobile"
+  },
+  {
+   "pn": "US20210354523A1",
+   "title": "Suspension control device"
+  },
+  {
+   "pn": "US20250360766A1",
+   "title": "Motorized adjustment of a damper bleed"
+  }
+ ],
+ "events": [
+  {
+   "date": "1999-08-02",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "1999-08-02",
+   "type": "priority",
+   "title": "Priority to US09/365,165"
+  },
+  {
+   "date": "2000-07-11",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2000-07-11",
+   "type": "publication",
+   "title": "Publication of US6086060A"
+  },
+  {
+   "date": "2016-08-02",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}
