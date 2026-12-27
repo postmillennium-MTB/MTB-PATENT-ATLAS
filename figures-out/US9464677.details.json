@@ -1,0 +1,132 @@
+{
+ "number": "US9464677",
+ "title": "Center-pull hydraulic brake caliper structure for a bicycle",
+ "inventors": [
+  "Yu-Ming Huang"
+ ],
+ "assignee_original": [
+  "Tektro Technology Corp",
+  "巨大機械工業股份有限公司",
+  "Shimano Inc.",
+  "Robert D Insko",
+  "Bosch Gmbh Robert",
+  "Girling Limited",
+  "Akebono Brake Industry Co., Ltd.",
+  "Rockshox, Inc.",
+  "Costa Vincenzo F",
+  "Shimano Inc.",
+  "Wayne-Ian Moore",
+  "Chao Kung Chen",
+  "Robert D Insko",
+  "Bosch Gmbh Robert",
+  "Girling Limited",
+  "Akebono Brake Industry Co., Ltd.",
+  "Rockshox, Inc.",
+  "Costa Vincenzo F",
+  "Shimano Inc.",
+  "Wayne-Ian Moore",
+  "Chao Kung Chen"
+ ],
+ "assignee_current": [
+  "Tektro Technology Corp"
+ ],
+ "application": "US14/634,739",
+ "priority_date": "2015-02-28",
+ "filing_date": "2015-02-28",
+ "publication_date": "2016-10-11",
+ "grant_date": "2016-10-11",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2035-02-28",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A center-pull hydraulic brake caliper structure for a bicycle is disclosed. The movable tube is rotated by the outer convex ring and then one end of the movable tube distant from the outer convex ring is distant from or against the first flange to adjust the position of the flowing openings and to make the pressure of oil and air not influence the use of brake.",
+ "family": [
+  "US20160252146A1",
+  "US9464677B2"
+ ],
+ "cites": [
+  {
+   "pn": "US2189904A",
+   "title": "Hydraulic brake for motorcycles and bicycles"
+  },
+  {
+   "pn": "US3718373A",
+   "title": "Arrangement for controlling the brake systems of trailers or the like"
+  },
+  {
+   "pn": "US4032200A",
+   "title": "Anti-skid hydraulic braking systems for vehicles"
+  },
+  {
+   "pn": "US4257496A",
+   "title": "Disc brake of hydraulically operated type"
+  },
+  {
+   "pn": "US5632362A",
+   "title": "Bicycle disc brake"
+  },
+  {
+   "pn": "US20070296266A1",
+   "title": "Integrated motorcycle brake and suspension system"
+  },
+  {
+   "pn": "US20140038757A1",
+   "title": "Hydraulic bicycle component"
+  },
+  {
+   "pn": "US20140158487A1",
+   "title": "Hydraulic brake device for a bicycle"
+  },
+  {
+   "pn": "US20140231203A1",
+   "title": "Hydraulic brake master cylinder"
+  }
+ ],
+ "cited_by": [],
+ "events": [
+  {
+   "date": "2015-02-28",
+   "type": "filed",
+   "title": "Application filed by Tektro Technology Corp"
+  },
+  {
+   "date": "2015-02-28",
+   "type": "priority",
+   "title": "Priority to US14/634,739"
+  },
+  {
+   "date": "2016-09-01",
+   "type": "publication",
+   "title": "Publication of US20160252146A1"
+  },
+  {
+   "date": "2016-09-13",
+   "type": "reassignment",
+   "title": "Assigned to TEKTRO TECHNOLOGY CORP"
+  },
+  {
+   "date": "2016-10-11",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2016-10-11",
+   "type": "publication",
+   "title": "Publication of US9464677B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2035-02-28",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}

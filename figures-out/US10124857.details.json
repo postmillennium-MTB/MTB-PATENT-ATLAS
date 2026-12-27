@@ -1,0 +1,121 @@
+{
+ "number": "US10124857",
+ "title": "Clutch unit of bicycle derailleur",
+ "inventors": [
+  "Kuei-Jung CHAN"
+ ],
+ "assignee_original": [
+  "AD II Engineering Inc",
+  "Shimano Inc.",
+  "速瑞达自行车零件（佛山）有限公司",
+  "Th Industries Co., Ltd.",
+  "Tektro Technology Corporation",
+  "Shimano (Singapore) Pte. Ltd.",
+  "SRAM Deutschland GmbH",
+  "Ad-Ii Engineering Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Kun Teng Industry Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Kun Teng Industry Co., Ltd.",
+  "Kun Teng Industry Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc."
+ ],
+ "assignee_current": [
+  "AD II Engineering Inc"
+ ],
+ "application": "US15/388,585",
+ "priority_date": "2016-05-24",
+ "filing_date": "2016-12-22",
+ "publication_date": "2018-11-13",
+ "grant_date": "2018-11-13",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2036-12-26",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A clutch unit of a bicycle derailleur includes a main body, a cover for the main body, a positioning assembly, and a pressure-applying assembly. Both assemblies are received in a space between the main body and the cover. The main body has a top side with a receiving groove and is pivotally connected with a rotating shaft, which extends out of a bottom portion of the receiving groove. The positioning assembly includes a ratchet, a pawl, and an elastic member. The ratchet is pivotally connected in the receiving groove, can rotate with the rotating shaft, and has ratchet teeth annularly arranged at an equal spacing. The pawl is adjacent to and can move toward and away from the ratchet, has a meshing tooth for meshing with the corresponding ratchet tooth, and is elastically biased toward the ratchet by the elastic member. The pressure-applying assembly applies resistance to the ratchet.",
+ "family": [
+  "US10124857B2",
+  "US20170343063A1"
+ ],
+ "cites": [
+  {
+   "pn": "US20120083371A1",
+   "title": "Bicycle derailleur with rotation resistance"
+  },
+  {
+   "pn": "US20120083372A1",
+   "title": "Bicycle derailleur with rotation resistance"
+  },
+  {
+   "pn": "US20140062174A1",
+   "title": "Hub assembly for a bicycle"
+  },
+  {
+   "pn": "US9290235B2",
+   "title": "Bicycle derailleur"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20210155316A1",
+   "title": "Derailleur for human-powered vehicle"
+  }
+ ],
+ "events": [
+  {
+   "date": "2016-05-24",
+   "type": "external-priority",
+   "title": "Priority claimed from TW105116155A"
+  },
+  {
+   "date": "2016-05-24",
+   "type": "external-priority",
+   "title": "Priority claimed from TW105116158A"
+  },
+  {
+   "date": "2016-12-22",
+   "type": "filed",
+   "title": "Application filed by AD II Engineering Inc"
+  },
+  {
+   "date": "2016-12-27",
+   "type": "reassignment",
+   "title": "Assigned to AD-II ENGINEERING INC."
+  },
+  {
+   "date": "2017-11-30",
+   "type": "publication",
+   "title": "Publication of US20170343063A1"
+  },
+  {
+   "date": "2018-11-13",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2018-11-13",
+   "type": "publication",
+   "title": "Publication of US10124857B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2036-12-26",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "number": "US9334017",
+ "title": "Electronic rear derailleur",
+ "inventors": [
+  "Alfredo Sala",
+  "Douglas Chiang"
+ ],
+ "assignee_original": [
+  "Tien Hsin Industries Co Ltd",
+  "坎培诺洛有限公司",
+  "Th Industries Co., Ltd.",
+  "Zuma Innovation S.L",
+  "Tien Hsin Industries Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Tien Hsin Industries Co., Ltd",
+  "Hazem Nihad Hamed",
+  "Sram, Llc",
+  "Praxis Works LLC",
+  "Shimano Inc.",
+  "天心工業股份有限公司",
+  "Sram德国有限公司",
+  "傳誠技研有限公司",
+  "Hsu; Yi-Hsung",
+  "Chen; Cheng Hsiung",
+  "Wendler; Jochen",
+  "Shimano, Inc.",
+  "Campagnolo Srl",
+  "Shimano, Inc.",
+  "Ivica Durdevic",
+  "Campagnolo S.R.L.",
+  "Hsu; Yi-Hsung",
+  "Wendler; Jochen",
+  "Chen; Cheng Hsiung",
+  "Shimano, Inc.",
+  "Campagnolo Srl",
+  "Shimano, Inc.",
+  "Ivica Durdevic",
+  "Campagnolo S.R.L.",
+  "Campagnolo S.R.L.",
+  "坎培诺洛有限公司",
+  "Th Industries Co., Ltd.",
+  "Tien Hsin Industries Co., Ltd",
+  "Zuma Innovation S.L",
+  "Tien Hsin Industries Co., Ltd.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Hazem Nihad Hamed",
+  "Hazem Nihad Hamed"
+ ],
+ "assignee_current": [
+  "Tien Hsin Industries Co Ltd"
+ ],
+ "application": "US14/211,421",
+ "priority_date": "2014-03-14",
+ "filing_date": "2014-03-14",
+ "publication_date": "2016-05-10",
+ "grant_date": "2016-05-10",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2034-12-27",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "An electronic rear derailleur comprising a fixing part, a drive element, a transmission assembly, a linkage unit, and a chain adjusting portion. The fixing part has a first joint and a fixing end. The drive element drives a drive wheel. The transmission assembly has a transmission shaft and a transmission element. The linkage unit includes a base, a revolving wheel, and a gear set. The revolving wheel is engaged with the drive portion, and the gear set is disposed in the base. The base has a first and a second end, and the chain adjusting portion has a second joint pivotally connected to the second end, so that the chain adjusting portion rotates relative to the base. The gear set is connected with the first and the second joint so as to make the first and the second joint synchronizely rotate, so that the adjusting portion shifts the chain.",
+ "family": [
+  "US20150259031A1",
+  "US9334017B2"
+ ],
+ "cites": [
+  {
+   "pn": "US5514041A",
+   "title": "Electronic bicycle derailleur control apparatus"
+  },
+  {
+   "pn": "US5873283A",
+   "title": "Motorized control for a derailleur"
+  },
+  {
+   "pn": "US5890979A",
+   "title": "Variable transmission apparatus for bicycles"
+  },
+  {
+   "pn": "US6367833B1",
+   "title": "Automatic shifting control device for a bicycle"
+  },
+  {
+   "pn": "US20030060314A1",
+   "title": "Electrically powered actuator, particularly for controlling a bicycle components, for example a front or rear bicycle derailleur"
+  },
+  {
+   "pn": "US6993995B2",
+   "title": "Shift positioning device for a bicycle transmission"
+  },
+  {
+   "pn": "US20130110335A1",
+   "title": "Method and device for automatically controlling the gear of an electric bicycle transmission"
+  },
+  {
+   "pn": "US20150126314A1",
+   "title": "Motor driven derailleur for a bicycle gearshift"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "CN108482573A",
+   "title": "Bicycle electric rear chiain-moving device"
+  },
+  {
+   "pn": "US10343748B2",
+   "title": "Electronic rear derailleur for bicycle"
+  },
+  {
+   "pn": "WO2021099208A1",
+   "title": "Rear derailleur with wireless actuator"
+  },
+  {
+   "pn": "US20210387696A1",
+   "title": "Electronic rear derailleur"
+  },
+  {
+   "pn": "US20210403124A1",
+   "title": "Bicycle derailleur and link pin for bicycle derailleur"
+  },
+  {
+   "pn": "US20210403125A1",
+   "title": "Bicycle derailleur, bicycle gear structure, bicycle motor unit, and front derailleur"
+  },
+  {
+   "pn": "US20210403126A1",
+   "title": "Front derailleur and chain guide of bicycle derailleur"
+  },
+  {
+   "pn": "US11472509B2",
+   "title": "Rear deraileur of bicycle"
+  },
+  {
+   "pn": "US20230278666A1",
+   "title": "Rear Derailleur Electrical Actuator"
+  },
+  {
+   "pn": "US20230312054A1",
+   "title": "Bicycle derailleur"
+  }
+ ],
+ "events": [
+  {
+   "date": "2014-03-14",
+   "type": "filed",
+   "title": "Application filed by Tien Hsin Industries Co Ltd"
+  },
+  {
+   "date": "2014-03-14",
+   "type": "priority",
+   "title": "Priority to US14/211,421"
+  },
+  {
+   "date": "2014-03-14",
+   "type": "reassignment",
+   "title": "Assigned to TIEN HSIN INDUSTRIES CO., LTD."
+  },
+  {
+   "date": "2015-09-17",
+   "type": "publication",
+   "title": "Publication of US20150259031A1"
+  },
+  {
+   "date": "2016-05-10",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2016-05-10",
+   "type": "publication",
+   "title": "Publication of US9334017B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2034-12-27",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

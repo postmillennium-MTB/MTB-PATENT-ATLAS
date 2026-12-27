@@ -1,0 +1,124 @@
+{
+ "number": "US10850719",
+ "title": "Anti-lock brake device",
+ "inventors": [
+  "Po-Hsien Huang",
+  "Tzu-Chang Wang"
+ ],
+ "assignee_original": [
+  "Tektro Technology Corp",
+  "彥豪金屬工業股份有限公司",
+  "彥豪金屬工業股份有限公司",
+  "Robert Bosch Gmbh",
+  "彥豪金屬工業股份有限公司",
+  "珠海蓝图运动科技股份有限公司",
+  "建德市五星车业有限公司",
+  "Girling Ltd",
+  "Bosch Gmbh Robert",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Nissin Kogyo Kk",
+  "Bosch Corp",
+  "Philips Corp",
+  "陈志铿",
+  "Kwang Yang Motor Co",
+  "Ming-Chang Shih",
+  "Chung Shan Inst Of Science",
+  "同济大学",
+  "Girling Ltd",
+  "Bosch Gmbh Robert",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Nissin Kogyo Kk",
+  "Bosch Corp"
+ ],
+ "assignee_current": [
+  "Tektro Technology Corp"
+ ],
+ "application": "US16/398,723",
+ "priority_date": "2018-05-04",
+ "filing_date": "2019-04-30",
+ "publication_date": "2020-12-01",
+ "grant_date": "2020-12-01",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2039-07-23",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "The disclosure provides an anti-lock brake device including an oil pressure tank, a first piston and a second piston. The oil pressure tank has an internal space, an oil inlet and an oil outlet that are connected to one another. The first piston is slidably located in the internal space, and has a first oil channel penetrating a contact portion of the first piston and connected to the oil inlet. The second piston is slidably located in the internal space and includes a push portion, and an outer diameter of the push portion is smaller than that of the contact portion. When the second piston is in a closed position, a chamber having a first unoccupied volume is formed in the internal space. When the second piston is moved from the closed position to a depressurized position, the first volume of the chamber is increased to a second volume.",
+ "family": [
+  "CN110435804A",
+  "CN110435804B",
+  "TW201946824A",
+  "TWI649232B",
+  "US10850719B2",
+  "US20190337501A1"
+ ],
+ "cites": [
+  {
+   "pn": "US3694038A",
+   "title": "Actuator assemblies for hydraulic braking systems"
+  },
+  {
+   "pn": "GB2033516A",
+   "title": "Anti-skid brake pressure modulator"
+  },
+  {
+   "pn": "US4315659A",
+   "title": "Vehicular anti-skid brake device"
+  },
+  {
+   "pn": "US4421359A",
+   "title": "Vehicular anti-lock brake device"
+  },
+  {
+   "pn": "JPH08225071A",
+   "title": "Hydraulic control valve for brake pressure control"
+  },
+  {
+   "pn": "JP2014121959A",
+   "title": "Stroke simulator and brake control system"
+  }
+ ],
+ "cited_by": [],
+ "events": [
+  {
+   "date": "2019-04-30",
+   "type": "filed",
+   "title": "Application filed by Tektro Technology Corp"
+  },
+  {
+   "date": "2019-04-30",
+   "type": "reassignment",
+   "title": "Assigned to TEKTRO TECHNOLOGY CORPORATION"
+  },
+  {
+   "date": "2019-11-07",
+   "type": "publication",
+   "title": "Publication of US20190337501A1"
+  },
+  {
+   "date": "2020-12-01",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2020-12-01",
+   "type": "publication",
+   "title": "Publication of US10850719B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2039-07-23",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "number": "US8613346",
+ "title": "Device for adjusting the free stroke in hydraulic brakes of bicycles or motorcycles",
+ "inventors": [
+  "Giancarlo Vezzoli"
+ ],
+ "assignee_original": [
+  "Formula Srl",
+  "Formula S.R.L.",
+  "Brembo N V",
+  "Sram, Llc",
+  "Tien Hsin Industries Co., Ltd.",
+  "Saf-Holland Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Carl Freudenberg Kg",
+  "Boge Gmbh",
+  "Brembo Spa",
+  "Tony Leng",
+  "Chin-Hwang Chou",
+  "Sram Corporation",
+  "Formula S.r.L.",
+  "Technische Universiteit Delft",
+  "Giancarlo Vezzoli",
+  "Pellyfren Ag Schaffhausen",
+  "Thierry Christian Yves Amalvy",
+  "Gustav Magenwirth GmbH & Co, 72574 Bad Urach",
+  "Shimano Inc.",
+  "Boge Gmbh",
+  "Brembo Spa",
+  "Tony Leng",
+  "Chin-Hwang Chou",
+  "Sram Corporation",
+  "Formula S.r.L.",
+  "Formula S.R.L.",
+  "Technische Universiteit Delft",
+  "Giancarlo Vezzoli",
+  "Formula S.R.L.",
+  "Formula S.A.S. Di “Formula Group S.R.L.” & C.",
+  "Brembo N V",
+  "Brembo N.V."
+ ],
+ "assignee_current": [
+  "Formula Srl"
+ ],
+ "application": "US12/958,561",
+ "priority_date": "2009-12-04",
+ "filing_date": "2010-12-02",
+ "publication_date": "2013-12-24",
+ "grant_date": "2013-12-24",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2031-08-07",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A device for adjusting the free stroke for hydraulic brakes of bicycles or motorcycles of the type including a pump assembly ( 4 ) for operating an actuator element ( 16 ), and a communication line ( 17 ) for a working fluid, set between a pump assembly and an actuator element, the device including an expansion chamber ( 25 ) set along the communication line between the pump assembly and the actuator element.",
+ "family": [
+  "EP2338778A1",
+  "EP2338778B1",
+  "IT1396533B1",
+  "ITFI20090254A1",
+  "US20110135521A1",
+  "US8613346B2"
+ ],
+ "cites": [
+  {
+   "pn": "GB2141498A",
+   "title": "An hydraulic piston and cylinder assembly"
+  },
+  {
+   "pn": "IT218037Z2",
+   "title": "POSITION REGULATOR FOR MANUAL CONTROL LEVERS, APPLIED TO HANDLEBARS"
+  },
+  {
+   "pn": "US6336525B1",
+   "title": "Disc brake oil pressure adjusting device for bikes"
+  },
+  {
+   "pn": "US20020070084A1",
+   "title": "Bicycle brake assembly with an anti-dead-lock device"
+  },
+  {
+   "pn": "US6804961B2",
+   "title": "Master cylinder lever for a hydraulic disk brake having on the fly dead-band adjustment"
+  },
+  {
+   "pn": "EP1514757A1",
+   "title": "Apparatus for controlling hydraulic brakes in bicycles motorcycles and the like"
+  },
+  {
+   "pn": "WO2007111510A1",
+   "title": "Hydraulic brake-system for a bicycle"
+  },
+  {
+   "pn": "US20100052415A1",
+   "title": "Hydraulic pump"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20140360829A1",
+   "title": "Hydraulic pump"
+  },
+  {
+   "pn": "IT202400029121A1",
+   "title": "LEVER DEVICE FOR OPERATION OF THE BRAKE OR CLUTCH OF A VEHICLE EQUIPPED WITH HANDLEBAR"
+  }
+ ],
+ "events": [
+  {
+   "date": "2010-12-02",
+   "type": "filed",
+   "title": "Application filed by Formula Srl"
+  },
+  {
+   "date": "2010-12-02",
+   "type": "reassignment",
+   "title": "Assigned to FORMULA S.R.L."
+  },
+  {
+   "date": "2011-06-09",
+   "type": "publication",
+   "title": "Publication of US20110135521A1"
+  },
+  {
+   "date": "2013-12-24",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2013-12-24",
+   "type": "publication",
+   "title": "Publication of US8613346B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2031-08-07",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

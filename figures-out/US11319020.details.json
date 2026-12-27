@@ -1,0 +1,412 @@
+{
+ "number": "US11319020",
+ "title": "Derailleur assembly",
+ "inventors": [
+  "Bo-Yi LIAO",
+  "Yu-Ming Huang"
+ ],
+ "assignee_original": [
+  "Tektro Technology Corp",
+  "Tien Hsin Industries Co., Ltd.",
+  "Tien Hsin Industries Co., Ltd",
+  "Tien Hsin Industries Co., Ltd.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Tektro Technology Corporation",
+  "Shimano Inc.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Ad-Ii Engineering Inc.",
+  "彥豪金屬工業股份有限公司",
+  "Shimano Inc.",
+  "彥豪金屬工業股份有限公司",
+  "天心工業股份有限公司",
+  "Campagnolo Srl",
+  "Campagnolo Srl",
+  "Campagnolo Srl",
+  "珠海蓝图运动科技股份有限公司",
+  "天心工業股份有限公司",
+  "Brian J Stuhlmuller",
+  "Campagnolo S.R.L.",
+  "Shimano, Inc.",
+  "Valentino Campagnolo",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Campagnolo Srl",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Campagnolo, S.R.I.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Campagnolo, S.R.L.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Rotor Componentes Tecnologicos S.L.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Tektro Technology Corporation",
+  "Campagnolo S.R.L.",
+  "Praxis Works LLC",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Brian J Stuhlmuller",
+  "Campagnolo S.R.L.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Valentino Campagnolo",
+  "Shimano Inc.",
+  "Campagnolo Srl",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Campagnolo, S.R.I.",
+  "Campagnolo, S.R.L.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Rotor Componentes Tecnologicos S.L.",
+  "Shimano, Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Tektro Technology Corporation",
+  "Campagnolo S.R.L.",
+  "Praxis Works LLC",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Shimano Inc.",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Tien Hsin Industries Co., Ltd",
+  "Tien Hsin Industries Co., Ltd.",
+  "Tien Hsin Industries Co., Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Tektro Technology Corporation",
+  "Tien Hsin Industries Co., Ltd.",
+  "Ad-Ii Engineering Inc."
+ ],
+ "assignee_current": [
+  "Tektro Technology Corp"
+ ],
+ "application": "US16/372,564",
+ "priority_date": "2018-04-03",
+ "filing_date": "2019-04-02",
+ "publication_date": "2022-05-03",
+ "grant_date": "2022-05-03",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2040-08-21",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "The disclosure relates to a derailleur assembly including a connecting member, a power module, a linkage member, and a driving module. The power module includes a base body and a battery assembly, wherein the battery assembly is disposed on the base body. The linkage member is pivotably disposed on the base body via a first pivot shaft, and the linkage member is pivotably disposed on the connecting member via a second pivot shaft. The driving module includes a casing and a motor, wherein the casing is pivotably disposed on the base body via a third pivot shaft, the casing is pivotably disposed on the connecting member via a fourth pivot shaft, and the motor is disposed in the casing and is electrically connected to the battery assembly.",
+ "family": [
+  "CN208630797U",
+  "TWM562815U",
+  "US11319020B2",
+  "US20190300112A1"
+ ],
+ "cites": [
+  {
+   "pn": "US3919891A",
+   "title": "Electrical gear changer for chain driven vehicle"
+  },
+  {
+   "pn": "US5480356A",
+   "title": "Speed change device for bicycles"
+  },
+  {
+   "pn": "US6162140A",
+   "title": "Motor driven derailleur"
+  },
+  {
+   "pn": "US6623389B1",
+   "title": "Gear shift device for bicycles"
+  },
+  {
+   "pn": "US20030207732A1",
+   "title": "Method and apparatus for controlling a bicycle transmission"
+  },
+  {
+   "pn": "US6676549B1",
+   "title": "Motion sensor for use with a bicycle sprocket assembly"
+  },
+  {
+   "pn": "US20040014541A1",
+   "title": "Actuator for a bicycle gear-shift"
+  },
+  {
+   "pn": "US20040102270A1",
+   "title": "Electrically operated derailleur with power storing mechanism"
+  },
+  {
+   "pn": "US20040102269A1",
+   "title": "Combined analog and digital derailleur position processing apparatus"
+  },
+  {
+   "pn": "US20040116221A1",
+   "title": "Bicycle derailleur with a misalignment inhibiting structure"
+  },
+  {
+   "pn": "US20040138017A1",
+   "title": "Rotation direction detection apparatus"
+  },
+  {
+   "pn": "US20050187050A1",
+   "title": "Bicycle derailleur with a motor disposed within a linkage mechanism"
+  },
+  {
+   "pn": "US20050199083A1",
+   "title": "Powered actuator for a bicycle gearshift, with a controlled friction mechanism"
+  },
+  {
+   "pn": "US20050215369A1",
+   "title": "Apparatus for adjusting a position of a bicycle control device"
+  },
+  {
+   "pn": "US20050239587A1",
+   "title": "Electric bicycle derailleur"
+  },
+  {
+   "pn": "US20060100045A1",
+   "title": "Apparatus for mounting a bicycle electrical component"
+  },
+  {
+   "pn": "US20060105869A1",
+   "title": "Bicycle component with axle fixing structure"
+  },
+  {
+   "pn": "US20060183584A1",
+   "title": "Apparatus for inhibiting undesirable movement of a bicycle electrical component"
+  },
+  {
+   "pn": "US20070173360A1",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US20070191159A1",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US20080227572A1",
+   "title": "Electrically operated derailleur with force overload protection"
+  },
+  {
+   "pn": "US7467567B2",
+   "title": "Gear reduction apparatus for a bicycle component"
+  },
+  {
+   "pn": "US20090209375A1",
+   "title": "Bicycle component position correcting device"
+  },
+  {
+   "pn": "US20090215561A1",
+   "title": "Electrically operated derailleur with a power storing mechanism"
+  },
+  {
+   "pn": "US20090291789A1",
+   "title": "Motion resisting apparatus for a bicycle derailleur"
+  },
+  {
+   "pn": "US7704173B2",
+   "title": "Motorized bicycle derailleur assembly"
+  },
+  {
+   "pn": "US7942768B2",
+   "title": "Electrically operated derailleur that re-engages a disengaged derailleur force overload clutch"
+  },
+  {
+   "pn": "US8002655B2",
+   "title": "Actuator device for a bicycle gearshift"
+  },
+  {
+   "pn": "US20110320093A1",
+   "title": "Bicycle control system"
+  },
+  {
+   "pn": "US8137223B2",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US20120322591A1",
+   "title": "Rear derailleur and gear shift system"
+  },
+  {
+   "pn": "US20140087901A1",
+   "title": "Rear derailleur"
+  },
+  {
+   "pn": "US8870693B2",
+   "title": "Bicycle derailleur with rotation resistance and tactile feedback"
+  },
+  {
+   "pn": "US8882618B2",
+   "title": "Rear derailleur"
+  },
+  {
+   "pn": "US8900078B2",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US20140378252A1",
+   "title": "Bicycle Single-Acted Gear-Shifting Device and Its Unidirectional Operator Mechanism"
+  },
+  {
+   "pn": "US8974331B2",
+   "title": "Bicycle derailleur"
+  },
+  {
+   "pn": "US20150111675A1",
+   "title": "Electromechanical rear derailleur"
+  },
+  {
+   "pn": "US20160107723A1",
+   "title": "Derailleur"
+  },
+  {
+   "pn": "US20160152301A1",
+   "title": "Derailleur of a bicycle gearshift and method for electronically controlling a bicycle gearshift"
+  },
+  {
+   "pn": "US20170066501A1",
+   "title": "Belt-aligned derailleur"
+  },
+  {
+   "pn": "US20180244345A1",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US20180354586A1",
+   "title": "Electric bicycle derailleur"
+  },
+  {
+   "pn": "US20190100279A1",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US20190300092A1",
+   "title": "Electric component for human powered vehicle and control system for human powered vehicle"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20220297798A1",
+   "title": "Electronic derailleur"
+  },
+  {
+   "pn": "US11472509B2",
+   "title": "Rear deraileur of bicycle"
+  },
+  {
+   "pn": "US11498644B2",
+   "title": "Rear deraileur of bicycle"
+  },
+  {
+   "pn": "US20230166813A1",
+   "title": "Bracket apparatus and bracket assembly"
+  },
+  {
+   "pn": "US20230227123A1",
+   "title": "Rear derailleur"
+  },
+  {
+   "pn": "US12202573B2",
+   "title": "Bicycle rear derailleur"
+  },
+  {
+   "pn": "US12304593B2",
+   "title": "Derailleur for human-powered vehicle"
+  },
+  {
+   "pn": "US12617492B1",
+   "title": "Electronic derailleur"
+  },
+  {
+   "pn": "US12815286B1",
+   "title": "Electronic rear derailleur"
+  }
+ ],
+ "events": [
+  {
+   "date": "2019-04-02",
+   "type": "filed",
+   "title": "Application filed by Tektro Technology Corp"
+  },
+  {
+   "date": "2019-04-02",
+   "type": "reassignment",
+   "title": "Assigned to TEKTRO TECHNOLOGY CORPORATION"
+  },
+  {
+   "date": "2019-10-03",
+   "type": "publication",
+   "title": "Publication of US20190300112A1"
+  },
+  {
+   "date": "2022-05-03",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2022-05-03",
+   "type": "publication",
+   "title": "Publication of US11319020B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2040-08-21",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}
