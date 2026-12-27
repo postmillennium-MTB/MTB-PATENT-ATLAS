@@ -1,8 +1,0 @@
-{
-  "readme": "Fixes from an outside audit, each checked first. The two PI ROPE cards now carry their DE numbers (DE102017116754B4, DE202017104416U1), so their Google Patents links open the German documents; old shared links still work. Jurisdiction set on Leitner (WO), K.I.S. (WO) and GT i-Drive (EP), which showed US. Replaced three dead links (Hayes, Specialized, CamelBak); the Specialized card drops the 2003 study and 8 watt figure, which the new page does not state. Fixed the footer licence link (a trailing slash gave a 404). Added missing brand tags on 9 cards (Felt, Girvin, Answer, Hayes, Canyon, Pivot, Intense, Atherton). Widened the tap area of the FR button in list views. The split-pivot.com link stays http: its https certificate is self-signed.",
-  "whats_new": {
-    "go": "DE102017116754B4",
-    "en": "Fixed: the two PI ROPE spoke patents now open their German (DE) documents",
-    "fr": "Corrigé : les deux brevets de rayons PI ROPE ouvrent désormais leurs documents allemands (DE)"
-  }
-}
