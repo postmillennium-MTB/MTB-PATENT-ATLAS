@@ -629,6 +629,8 @@ const { checkNote, readNotes } = require('./apply_updates');
     // tool: hidden marker for repair/maintenance tool cards (Jon, 2026-12-19). Not shown
     // anywhere on the page and not a category: a tagged card keeps its own cat (most are
     // "comp"; Peaty's inflator is "wheel", Specialized SWAT is "frame").
+    // intro: y is the year the design appeared (no patent located), so the card says "Introduced".
+    if (d.intro != null && (d.intro !== true || d.num || d.np || d.g != null || d.exp != null)) schema.push(`${id}: intro must be true or omitted, with num, g and exp null and no np`);
     if (d.tool != null && d.tool !== true) schema.push(`${id}: tool must be true or omitted`);
     // bikepacking: hidden tag (Jon, 2026-12-20) on racks, bags, pannier mounts, trailers and
     // other carry gear; passes() adds the word to the search text so a search finds them.
