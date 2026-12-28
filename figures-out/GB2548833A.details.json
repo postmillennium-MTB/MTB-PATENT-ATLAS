@@ -1,0 +1,115 @@
+{
+ "number": "GB2548833A",
+ "title": "Truss structure node joint",
+ "inventors": [
+  "Lionel Farmer Benjamin",
+  "Hawkins Andrew",
+  "Edward Haythornthwaite Merlyn",
+  "Henry Ben Robarts-Arnold James"
+ ],
+ "assignee_original": [
+  "Hieta Technologies Ltd",
+  "ヘンケル・アクチェンゲゼルシャフト・ウント・コムパニー・コマンディットゲゼルシャフト・アウフ・アクチェン",
+  "福特全球技术公司",
+  "山东大城防腐保温安装工程有限公司",
+  "Georgia Southern University Research And Service Foundation, Inc.",
+  "Gasiorowski Roman J",
+  "Masanori Yasuhara",
+  "Bird S.A.",
+  "Gsw Inc.",
+  "林胜源",
+  "湖南省金为型材有限公司",
+  "King Liu",
+  "Raleigh Industries Ltd",
+  "Borealis Ind Ab",
+  "The Boeing Company",
+  "Zodiac Seats US LLC",
+  "Gasiorowski Roman J",
+  "Bird S.A.",
+  "Masanori Yasuhara",
+  "Gsw Inc.",
+  "林胜源",
+  "湖南省金为型材有限公司",
+  "ヘンケル・アクチェンゲゼルシャフト・ウント・コムパニー・コマンディットゲゼルシャフト・アウフ・アクチェン"
+ ],
+ "assignee_current": [
+  "Hieta Technologies Ltd"
+ ],
+ "application": "GB1605177.3A",
+ "priority_date": "2016-03-29",
+ "filing_date": "2016-03-29",
+ "publication_date": "2017-10-04",
+ "grant_date": "",
+ "status": "Withdrawn",
+ "expiry_events": [],
+ "abstract": "A truss structure, e.g. a bicycle frame, is formed with a truss structure node 4 having inner and outer collar walls 8 and 10. This provides a clevis 12 to receive a strut wall of a hollow strut 6, creating a double lap joint. Additive manufacturing may be used to create a deep clevis 12 with a thin inner 8 and outer collar 10 wall. An adhesive injection port 16 may be used to insert adhesive 14 into the base of the clevis 12, or a syringe may be used, following degreasing and roughening of the joint. Adhesive 14 may be squeezed and flow between the strut wall 6 and inner 8 and outer 10 collar wall during assembly. The inner 8 and/or outer collar wall 10 may be tapered to reduce peeling of the double lap joint. Structure 6 may have a circular or non-circular cross-section (e.g. elliptical or square, figs 5 & 6). The strut wall 6 and clevis 12 may have a matching non-uniform shape.",
+ "family": [
+  "GB201605177D0",
+  "GB2548833A",
+  "WO2017168131A1"
+ ],
+ "cites": [
+  {
+   "pn": "US5211415A",
+   "title": "Bicycle frame with channel member"
+  },
+  {
+   "pn": "JPH0891271A",
+   "title": "Connection method of joint and pipe in bicycle"
+  },
+  {
+   "pn": "US5842711A",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US6308937B1",
+   "title": "Railing system"
+  },
+  {
+   "pn": "CN200960971Y",
+   "title": "Chainstay articulation improvement"
+  },
+  {
+   "pn": "CN102619830A",
+   "title": "Two-way connection assembly used for connecting tubing"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "JP2025500247A",
+   "title": "Bonding method and apparatus"
+  }
+ ],
+ "events": [
+  {
+   "date": "2016-03-29",
+   "type": "filed",
+   "title": "Application filed by Hieta Technologies Ltd"
+  },
+  {
+   "date": "2016-03-29",
+   "type": "priority",
+   "title": "Priority to GB1605177.3A"
+  },
+  {
+   "date": "2016-05-11",
+   "type": "publication",
+   "title": "Publication of GB201605177D0"
+  },
+  {
+   "date": "2017-03-24",
+   "type": "priority",
+   "title": "Priority to PCT/GB2017/050841"
+  },
+  {
+   "date": "2017-10-04",
+   "type": "publication",
+   "title": "Publication of GB2548833A"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Withdrawn"
+  }
+ ]
+}
