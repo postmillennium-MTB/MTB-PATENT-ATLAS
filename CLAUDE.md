@@ -143,6 +143,7 @@ For his usual "batches of 7" request, see *Batches of 7* below instead.
   nums: ["…"],        // optional, real multi-patent portfolios only
   pt: "design",       // optional; changes the term rule
   j: "DE",            // optional; omit for US
+  intro: true,        // optional; patent not yet located: y is the year the design appeared, card says "Introduced"
   np: true,           // optional; confirmed no patent: true|"trademark"|"standard"|"secret"
   cat: "susp",        // susp fork drive wheel comp emtb frame transport tech
   tool: true,         // optional, hidden; see "Tool cards" below
