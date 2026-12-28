@@ -60,8 +60,8 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 | **Total entries** | 1143 |
 | **Year range** | 1869 – 2026 |
 | **Active patents** | 448 |
-| **Expired patents** | 630 |
-| **Pending applications** | 39 |
+| **Expired patents** | 631 |
+| **Pending applications** | 38 |
 | **Confirmed no patent** | 12 |
 | **Status unknown** | 14 |
 | **Litigated entries** | 35 |
