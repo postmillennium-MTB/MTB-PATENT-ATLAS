@@ -966,7 +966,7 @@ It is the icon set for every PMR tool, and the Atlas already uses it throughout.
 
 ## License and notice (do not remove)
 
-This repo is licensed under PolyForm Noncommercial 1.0.0 (`LICENSE`). Every edit and rebuild must keep: the `Required Notice:` line at the top of `LICENSE`; the (c) / SPDX comment right after the doctype of each HTML page; and the visible `.pmr-license` footer on each page. Do not remove, reword or hide them. New pages get the same footer. Third-party material keeps its own license: never relicense it, and keep its notices. Jon holds the copyright and decides any license change.
+This repo is all rights reserved (`LICENSE`; Jon switched from PolyForm Noncommercial in December 2026). The notice, word for word: "© 2026 Post Millennium Renaissance. All rights reserved. Patent documents and third-party images are not covered." Every edit and rebuild must keep: that line at the top of `LICENSE`; the © comment right after the doctype of each HTML page; and the visible `.pmr-license` footer on each page. Do not remove, reword or hide them, and do not bring PolyForm back: it is named only in the note about earlier copies. New pages get the same footer. Third-party material keeps its own license: never relicense it, and keep its notices. Jon holds the copyright and decides any license change.
 
 ## Gazette theme and text-size dial (added 2026-12-01)
 
