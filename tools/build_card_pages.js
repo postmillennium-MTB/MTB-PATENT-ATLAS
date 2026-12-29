@@ -216,7 +216,7 @@ function page(ref, d, linkRef) {
 <p><a href="${esc(dest)}">Open this card in the MTB Patent Atlas</a></p>
 <h1>${esc(title)}</h1>
 <p>${esc(desc)}</p>
-<div class="pmr-license"><p>&copy; 2026 Post Millennium Renaissance &middot; <a href="https://www.postmillenniumrenaissance.com/">postmillenniumrenaissance.com</a> &middot; Free for noncommercial use under <a href="https://polyformproject.org/licenses/noncommercial/1.0.0">PolyForm Noncommercial 1.0.0</a>. Source studies remain the property of their authors.</p></div>
+<div class="pmr-license"><p>&copy; 2026 Post Millennium Renaissance &middot; <a href="https://www.postmillenniumrenaissance.com/">postmillenniumrenaissance.com</a> &middot; Free for noncommercial use under <a href="https://polyformproject.org/licenses/noncommercial/1.0.0">PolyForm Noncommercial 1.0.0</a>. All other rights reserved. Patent documents and third-party images are not covered by this license.</p></div>
 </body>
 </html>
 `;
