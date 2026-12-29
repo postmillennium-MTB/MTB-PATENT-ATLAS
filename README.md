@@ -431,10 +431,10 @@ Ideas on the list. None is scheduled and any may change or never ship.
 
 ## License
 
-Copyright (c) 2026 Post Millennium Renaissance (https://www.postmillenniumrenaissance.com).
+© 2026 Post Millennium Renaissance. All rights reserved. Patent documents and third-party images are not covered.
 
-Released under the [PolyForm Noncommercial License 1.0.0](LICENSE). In short: free to use, copy, modify and share for any noncommercial purpose, including personal use, research, education, and use by charities, environmental-protection organizations and government institutions. Commercial use needs a separate license; ask through postmillenniumrenaissance.com. Copies must keep the `Required Notice:` line in `LICENSE`. The license text controls over this summary.
+Earlier copies: versions of this repository published before this notice were offered under the PolyForm Noncommercial License 1.0.0. Copies already obtained under that license keep the rights it gave them. See [LICENSE](LICENSE).
 
 **Credits.** Created by Jon (RedFoxRun / Post Millennium Renaissance), who decides what goes in, makes the judgment calls and reviews changes before they merge. Research, card text, the French translation and most of the code are drafted with Claude, Anthropic's AI model, working in this repository; commits from Claude sessions carry a Claude co-author line. Some card images are AI-made illustrations, labelled on the card as not patent drawings. Patent drawings come from the published patent documents, which are public records, and each card links back to its patent. Drawings marked as illustrations or sketches are labelled on the card and are not patent drawings.
 
-Facts, figures and quotations taken from third-party studies and sources remain the property of their authors. This license covers only this project's own code, selection and arrangement of material, and original text. Third-party components keep their own licenses.
+Facts, figures and quotations taken from third-party studies and sources remain the property of their authors. This notice covers only this project's own code, selection and arrangement of material, and original text. Third-party components keep their own licenses.
