@@ -4,5 +4,199 @@
     "go": "7044347",
     "en": "New cards: seven rack, storage, folding bike, tool and lock patents",
     "fr": "Nouvelles fiches : sept brevets de porte-vélos, rangement, vélo pliant, outil et antivol"
-  }
+  },
+  "drawings": [
+    {
+      "file": "pictures4/US6572500B2.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US6364799B1.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US5941135A.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US5941135A.1.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US5941135A.2.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US6276234B1.1.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US6276234B1.2.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US6305243B1.2.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US7762571B2.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US7762571B2.1.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US7762571B2.2.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US7204350B2.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US7204350B2.1.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US6085523A.1.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US6964323B2.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US6964323B2.1.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US6964323B2.2.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US7044272B2.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US6517096B2.2.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US6767024B1.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US6767024B1.1.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US8382134B2.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US8382134B2.1.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US6340509B1.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US6340509B1.1.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US6340509B1.2.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US9616966B2.1.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US9616966B2.2.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US6892604B2.2.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US7407176B2.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US7407176B2.1.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US7407176B2.2.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US6095538A.1.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US6209954B1.2.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US8070308B1.2.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US6478128B2.1.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US6478128B2.2.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US7044347B1.1.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US7044347B1.2.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US6296162B1.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US6296162B1.1.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US6296162B1.2.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US6085954A.1.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US6085954A.2.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US5975551A.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US5975551A.1.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US5975551A.2.png",
+      "change": "Turned 90° clockwise before it was added."
+    },
+    {
+      "file": "pictures4/US6092444A.1.png",
+      "change": "Turned 90° clockwise before it was added."
+    }
+  ]
 }
