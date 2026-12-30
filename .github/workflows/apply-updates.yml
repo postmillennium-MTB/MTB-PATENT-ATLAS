@@ -15,7 +15,8 @@
 # the run shows red.
 #
 # Also rebuilds docs/atlas-cards.csv (tools/cards_csv.js), the one-row-per-card
-# table of every card's properties.
+# table of every card's properties, and adds each note's "drawings" to
+# docs/drawing-changes.md, the record of every drawing that was changed.
 #
 # Adds no runtime dependency to index.html. Deleting this file means the
 # notes and counts must be applied by hand:
@@ -66,7 +67,7 @@ jobs:
               exit 0
             fi
             COUNTS_STRICT=1 BASE_REF=HEAD node tools/verify_data.js > verify.log || { tail -40 verify.log; exit 1; }
-            git add -A README.md CHANGELOG.md index.html updates docs/atlas-cards.csv
+            git add -A README.md CHANGELOG.md index.html updates docs/atlas-cards.csv docs/drawing-changes.md
             git commit -m "Apply update notes and sync counts"
             if git push origin HEAD:main; then exit 0; fi
             echo "main moved while applying; retrying ($attempt)"

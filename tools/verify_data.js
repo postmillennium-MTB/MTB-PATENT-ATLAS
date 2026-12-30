@@ -621,6 +621,16 @@ const { checkNote, readNotes } = require('./apply_updates');
   } else console.log(`new cards: ${base} not available, skipped (set BASE_REF to compare)`);
 }
 
+/* Every changed drawing is written down (docs/drawing-changes.md). Runs where
+   git can see main; CI has its own run in drawings-folder.yml. */
+{
+  const r = require('./check_drawing_notes').unnoted();
+  if (r && r.missing.length) {
+    console.error('::error::Drawing(s) changed without a note: ' + r.missing.join(', ') + '. Add one with python3 tools/drawing_note.py <file> "<what was done>".');
+    hardFailures.push('drawing changed without a note');
+  } else console.log(r ? 'changed drawings: all noted' : 'changed drawings: nothing to compare with, skipped');
+}
+
 /* Card schema (added 2026-12-19, code audit). Values the page only reads
    correctly when they are one of a fixed set, and facts that can't both be
    true. Each of these passes on every card today, so a failure means a new

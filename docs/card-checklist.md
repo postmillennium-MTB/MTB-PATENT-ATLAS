@@ -93,6 +93,14 @@ broken, so you don't have to police them by eye.
       down the edge, means the sheet came sideways. Fix it with
       `python3 tools/rotate_picture.py pictures4/<file>` (90° clockwise; `--ccw`
       or `--180` if needed; rebuilds the thumbnail), then look again.
+- [ ] **Lines too thin or gray to read on a phone?** Follow
+      `docs/drawing-cleanup.md`; don't invent a new fix.
+- [ ] **Changed a drawing in any way, even slightly?** It needs a note
+      (`updates/drawing-<name>.json`). `rotate_picture.py` and
+      `clean_drawing.py` write it; otherwise
+      `python3 tools/drawing_note.py <file> "<what was done>"`. Cutting off the
+      margin and the patent header doesn't count. **(checked for drawings
+      already in the repo)**
 - [ ] `imgs[]` order: the most recognisable figure first (it becomes the
       thumbnail everywhere). Each has `alt` (what is drawn, with its reference
       numerals) and `caption`, both languages.

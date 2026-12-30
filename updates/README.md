@@ -22,6 +22,13 @@ change (`huffy-d319612.json`, `batch-20.json`; any name, just unique):
 - `whats_new`: required when the PR adds cards (`verify_data.js` fails
   otherwise); optional for other changes readers would notice. `go` is the
   ref of one card the line opens.
+- `drawings`: for a drawing that was changed, however slightly. A list of
+  `{"file": "pictures4/US1234567A.png", "change": "Turned 90° clockwise."}`;
+  each becomes a row of `docs/drawing-changes.md`. `tools/clean_drawing.py` and
+  `tools/rotate_picture.py` write these notes themselves
+  (`drawing-<name>.json`), and `tools/drawing_note.py` writes one for any other
+  change. Such a note needs no `readme` text; add it when the change is worth a
+  changelog line.
 - No date: the date is the day the note is applied on `main`, which is the day
   the change went live (Colorado time).
 

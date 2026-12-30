@@ -19,6 +19,12 @@
                       "fr": "La fiche du Rapidfire de Shimano porte ..." }
      }
 
+   "drawings" (optional) lists drawings that were changed, however slightly:
+     "drawings": [ { "file": "pictures4/US1234567A.png", "change": "Turned 90° clockwise." } ]
+   Each becomes one row of docs/drawing-changes.md. A note may hold only
+   "drawings"; then it adds no changelog bullet. tools/clean_drawing.py and
+   tools/rotate_picture.py write these notes themselves.
+
    The date is not in the note: it is the day the note is applied (Colorado
    time), which is the day the change went live.
 
@@ -31,6 +37,7 @@ const path = require('path');
 
 const ROOT = path.join(__dirname, '..');
 const DIR = path.join(ROOT, 'updates');
+const DRAWING_LOG = path.join(ROOT, 'docs', 'drawing-changes.md');
 
 function today() {
   const i = process.argv.indexOf('--date');
@@ -43,8 +50,18 @@ function today() {
 function checkNote(note, name, isRef) {
   const bad = [];
   if (!note || typeof note !== 'object' || Array.isArray(note)) return [`${name}: not a JSON object`];
-  const extra = Object.keys(note).filter(k => !['readme', 'whats_new'].includes(k));
-  if (extra.length) bad.push(`${name}: unknown field(s) ${extra.join(', ')} (allowed: readme, whats_new)`);
+  const extra = Object.keys(note).filter(k => !['readme', 'whats_new', 'drawings'].includes(k));
+  if (extra.length) bad.push(`${name}: unknown field(s) ${extra.join(', ')} (allowed: readme, whats_new, drawings)`);
+  const dr = note.drawings;
+  if (dr !== undefined) {
+    if (!Array.isArray(dr) || !dr.length) bad.push(`${name}: "drawings" must be a non-empty list of {file, change}`);
+    else dr.forEach((d, i) => {
+      if (!d || typeof d.file !== 'string' || !/^pictures[^/]*\/[^/|]+$/.test(d.file)) bad.push(`${name}: drawings[${i}].file must be a drawing's path, e.g. pictures4/US1234567A.png`);
+      if (!d || typeof d.change !== 'string' || !d.change.trim()) bad.push(`${name}: drawings[${i}].change must say what was changed`);
+    });
+  }
+  // a note that only records drawings needs no changelog bullet
+  if (note.readme === undefined && dr !== undefined && note.whats_new == null) return bad;
   if (typeof note.readme !== 'string' || !note.readme.trim()) bad.push(`${name}: "readme" must be a non-empty string`);
   else if (/^\s*-|^\s*\d{4}-\d{2}-\d{2}:/.test(note.readme)) bad.push(`${name}: "readme" is the bullet text only; leave out "- " and the date`);
   const w = note.whats_new;
@@ -76,6 +93,12 @@ function whatsNewLine(date, w) {
   return `  {date:${q(date)},${go} text:{en:${q(w.en.trim())}, fr:${q(w.fr.trim())}}},`;
 }
 
+/* One row of docs/drawing-changes.md. "|" would end the table cell. */
+function drawingRow(date, d) {
+  const cell = t => t.trim().replace(/\s+/g, ' ').replace(/\|/g, '\\|');
+  return `| ${date} | [${cell(d.file)}](../${encodeURI(d.file)}) | ${cell(d.change)} |`;
+}
+
 function main() {
   const notes = readNotes();
   if (!notes.length) { console.log('apply_updates: no update notes.'); return; }
@@ -90,8 +113,12 @@ function main() {
   // (Until 2026-12-19 they went at the end of README.md.)
   const readmePath = path.join(ROOT, 'CHANGELOG.md');
   let readme = fs.readFileSync(readmePath, 'utf8').replace(/\s*$/, '\n');
-  for (const n of notes) readme += `- ${date}: ${n.note.readme.trim().replace(/\s*\n\s*/g, ' ')}\n`;
+  for (const n of notes) if (n.note.readme) readme += `- ${date}: ${n.note.readme.trim().replace(/\s*\n\s*/g, ' ')}\n`;
   fs.writeFileSync(readmePath, readme);
+
+  // Drawing changes: rows go at the end of the table, which ends the file.
+  const rows = notes.flatMap(n => (n.note.drawings || []).map(d => drawingRow(date, d)));
+  if (rows.length) fs.appendFileSync(DRAWING_LOG, (fs.readFileSync(DRAWING_LOG, 'utf8').endsWith('\n') ? '' : '\n') + rows.join('\n') + '\n');
 
   // WHATS_NEW: newest first, so the last note applied ends up on top.
   const wn = notes.filter(n => n.note.whats_new);
@@ -106,8 +133,8 @@ function main() {
   }
 
   for (const n of notes) fs.unlinkSync(n.file);
-  console.log(`apply_updates: ${notes.length} note(s) applied for ${date} (${wn.length} What's new line(s)).`);
+  console.log(`apply_updates: ${notes.length} note(s) applied for ${date} (${wn.length} What's new line(s), ${rows.length} drawing change(s)).`);
 }
 
-module.exports = { checkNote, readNotes };
+module.exports = { checkNote, readNotes, drawingRow };
 if (require.main === module) main();
