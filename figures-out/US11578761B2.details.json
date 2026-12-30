@@ -1,0 +1,205 @@
+{
+ "number": "US11578761B2",
+ "title": "Bicycle sprocket arrangement",
+ "inventors": [
+  "Tomonari Oka"
+ ],
+ "assignee_original": [
+  "Shimano Inc",
+  "Sunstar Engineering Inc.",
+  "Centre National De La Recherche Scientifique",
+  "Shimano Inc.",
+  "SRAM Deutschland GmbH",
+  "Sram Deutschland Gmbh",
+  "Zf Friedrichshafen Ag",
+  "彥豪金屬工業股份有限公司",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "Sram Deutschland Gmbh",
+  "日馳企業股份有限公司",
+  "Maeda Industries, Ltd.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Shimano, Inc.",
+  "William B Shook",
+  "Shimano Inc.",
+  "Shimano, Inc.",
+  "Sram De Gmbh",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Maeda Industries, Ltd.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Sunstar Engineering Inc.",
+  "Sunstar Engineering Inc.",
+  "Sunstar Engineering Inc.",
+  "Centre National De La Recherche Scientifique"
+ ],
+ "assignee_current": [
+  "Shimano Inc"
+ ],
+ "application": "US16/673,980",
+ "priority_date": "2019-03-22",
+ "filing_date": "2019-11-05",
+ "publication_date": "2023-02-14",
+ "grant_date": "2023-02-14",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2040-12-30",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A bicycle sprocket arrangement comprises an internal spline configured to be engaged with an external spline of a sprocket support body of a bicycle hub assembly. The internal spline includes a plurality of internal-spline driving surfaces configured to transmit a rotational driving force between the bicycle sprocket arrangement and the bicycle hub assembly in a circumferential direction. The plurality of internal-spline driving surfaces includes at least four first internal-spline driving surfaces and at least one second internal-spline driving surface. The at least four first internal-spline driving surfaces are respectively arranged on at least four of nine first internal-spline driving positions equally arranged in the circumferential direction about a rotational center axis at a first internal-spline pitch angle which is equal to 40 degrees. The at least one second internal-spline driving surface is offset from the nine first internal-spline driving positions in the circumferential direction about the rotational center axis.",
+ "family": [
+  "CN111717324A",
+  "CN111717324B",
+  "CN114655350A",
+  "CN114655350B",
+  "DE102020107818A1",
+  "TW202035183A",
+  "TWI839482B",
+  "US11578761B2",
+  "US20200300307A1"
+ ],
+ "cites": [
+  {
+   "pn": "US4869710A",
+   "title": "Multiple freewheel for bicycle"
+  },
+  {
+   "pn": "US20160223033A1",
+   "title": "Bicycle hub assembly"
+  },
+  {
+   "pn": "US20180346067A1",
+   "title": "Bicycle rear sprocket assembly"
+  },
+  {
+   "pn": "US20180346064A1",
+   "title": "Bicycle hub assembly"
+  },
+  {
+   "pn": "CN108973524A",
+   "title": "bicycle rear hub assembly"
+  },
+  {
+   "pn": "US20190127022A1",
+   "title": "Bicycle rear sprocket assembly"
+  },
+  {
+   "pn": "US20200239106A1",
+   "title": "Bicycle sprocket arrangement"
+  },
+  {
+   "pn": "US20200298619A1",
+   "title": "Sprocket support body and bicycle hub assembly"
+  },
+  {
+   "pn": "US20200300307A1",
+   "title": "Bicycle sprocket arrangement"
+  },
+  {
+   "pn": "US11179967B2",
+   "title": "Bicycle hub assembly"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20220186799A1",
+   "title": "Rotation transmission disc"
+  },
+  {
+   "pn": "US20250033739A1",
+   "title": "Reduction ratio changing device"
+  }
+ ],
+ "events": [
+  {
+   "date": "2019-11-05",
+   "type": "filed",
+   "title": "Application filed by Shimano Inc"
+  },
+  {
+   "date": "2019-11-05",
+   "type": "priority",
+   "title": "Priority to US16/673,980"
+  },
+  {
+   "date": "2019-11-05",
+   "type": "reassignment",
+   "title": "Assigned to SHIMANO INC."
+  },
+  {
+   "date": "2020-01-22",
+   "type": "priority",
+   "title": "Priority to CN202010080198.4A"
+  },
+  {
+   "date": "2020-01-22",
+   "type": "priority",
+   "title": "Priority to CN202210386800.6A"
+  },
+  {
+   "date": "2020-03-06",
+   "type": "priority",
+   "title": "Priority to TW109107425A"
+  },
+  {
+   "date": "2020-03-20",
+   "type": "priority",
+   "title": "Priority to DE102020107818.8A"
+  },
+  {
+   "date": "2020-09-24",
+   "type": "publication",
+   "title": "Publication of US20200300307A1"
+  },
+  {
+   "date": "2023-02-14",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2023-02-14",
+   "type": "publication",
+   "title": "Publication of US11578761B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2040-12-30",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}
