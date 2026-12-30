@@ -1,0 +1,113 @@
+{
+ "number": "US20230415847A1",
+ "title": "Drive Device for an Electric Bicycle and Electric Bicycle",
+ "inventors": [
+  "Johannes Biechele"
+ ],
+ "assignee_original": [
+  "Porsche eBike Performance GmbH",
+  "舍弗勒技术股份两合公司",
+  "Fazua Gmbh",
+  "Zhuhai Kwunhing Machinery & Electronic Co. Ltd.",
+  "Porsche Ebike Performance Gmbh",
+  "Zf Friedrichshafen Ag",
+  "Oechsler Ag",
+  "Harold Spanski",
+  "Tq-Systems Gmbh",
+  "Brose Fahrzeugteile Gmbh & Co. Kommanditgesellschaft, Coburg",
+  "Unicorn Energy GmbH",
+  "Zf Friedrichshafen Ag",
+  "中國大陸商珠海市鈞興機電有限公司",
+  "珠海市钧兴机电有限公司",
+  "舍弗勒技术股份两合公司",
+  "Zhuhai Kwunhing Machinery & Electronic Co. Ltd.",
+  "Fazua Gmbh",
+  "Porsche Ebike Performance Gmbh",
+  "Zf Friedrichshafen Ag"
+ ],
+ "assignee_current": [
+  "Fazua GmbH",
+  "Porsche eBike Performance GmbH"
+ ],
+ "application": "US18/253,363",
+ "priority_date": "2020-11-19",
+ "filing_date": "2021-10-04",
+ "publication_date": "2023-12-28",
+ "grant_date": "2026-08-25",
+ "status": "Granted",
+ "expiry_events": [
+  {
+   "date": "2042-11-10",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "In an embodiment a driving device for an electric bicycle includes a motor unit having an electric motor configured to drive the electric bicycle, a first gear stage and a second gear stage, wherein the first gear stage is coupled to the motor unit on the one hand and to the second gear stage on the other hand, wherein the second gear stage is configured to output a torque configured to drive the electric bicycle, and wherein the second gear stage is a strain wave gear and is arrangeable coaxially with respect to an axis of rotation of a pedal crank of the electric bicycle.",
+ "family": [
+  "CN116615372A",
+  "CN116615372B",
+  "DE102020130601B3",
+  "US12715542B2",
+  "WO2022106106A1"
+ ],
+ "cites": [
+  {
+   "pn": "CN109866866A",
+   "title": "Electric Bicycle and Transmission"
+  },
+  {
+   "pn": "DE102020130599B3",
+   "title": "Driving device for a bicycle and bicycle"
+  },
+  {
+   "pn": "US11713097B2",
+   "title": "Harmonic drive system for pedal electric cycle"
+  },
+  {
+   "pn": "US20240025512A1",
+   "title": "Driving device for an electric bicycle and electric bicycle"
+  },
+  {
+   "pn": "DE102023200995B3",
+   "title": "Wave gear for a drive train of an at least partially electrically powered bicycle"
+  }
+ ],
+ "cited_by": [],
+ "events": [
+  {
+   "date": "2021-10-04",
+   "type": "filed",
+   "title": "Application filed by Porsche eBike Performance GmbH"
+  },
+  {
+   "date": "2023-06-28",
+   "type": "reassignment",
+   "title": "Assigned to PORSCHE EBIKE PERFORMANCE GMBH"
+  },
+  {
+   "date": "2023-12-28",
+   "type": "publication",
+   "title": "Publication of US20230415847A1"
+  },
+  {
+   "date": "2026-08-25",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2026-08-25",
+   "type": "publication",
+   "title": "Publication of US12715542B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2042-11-10",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

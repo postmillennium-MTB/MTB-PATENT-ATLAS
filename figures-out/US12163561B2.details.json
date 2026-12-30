@@ -1,0 +1,132 @@
+{
+ "number": "US12163561B2",
+ "title": "Clutch or brake system for a torque transmission with a planetary gear",
+ "inventors": [
+  "Roëll Marie Van Druten"
+ ],
+ "assignee_original": [
+  "Classified Cycling BV",
+  "Shenzhen Nanbo Automation Equipment Co., Ltd",
+  "Classified Cycling Bv",
+  "Classified Cycling Bv",
+  "克拉瑟法特赛科凌有限公司",
+  "克拉瑟法特赛科凌有限公司",
+  "Classified Cycling Bv",
+  "Classified Cycling Bv",
+  "Classified Cycling Bv",
+  "Classified Cycling Bv",
+  "Classified Cycling Bv",
+  "Classified Cycling Bv",
+  "Jen-chih Liu",
+  "Advancing Technologies B.V.",
+  "Advancing Technologies B.V.",
+  "Advatech B.V.",
+  "Jen-chih Liu",
+  "Advancing Technologies B.V.",
+  "Advancing Technologies B.V.",
+  "Advancing Technologies B.V.",
+  "Advancing Technologies B.V.",
+  "Advatech B.V.",
+  "Classified Cycling B.V.",
+  "Shenzhen Nanbo Automation Equipment Co., Ltd"
+ ],
+ "assignee_current": [
+  "Classified Cycling BV"
+ ],
+ "application": "US18/009,163",
+ "priority_date": "2020-06-08",
+ "filing_date": "2021-06-07",
+ "publication_date": "2024-12-10",
+ "grant_date": "2024-12-10",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2041-06-07",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A clutch or brake system for a torque transmission. The clutch or brake system includes a first rotatable unit connectable to an input or output, including at least one first abutment surface and a second rotatable unit connectable to an output or input, respectively, including at least one second abutment surface arranged for selectively engaging the first abutment surface. The first and second abutment surfaces are adapted to each other so as to allow disengaging under load. The system includes a third rotatable unit including at least one retaining member, the third unit being arranged for selectively being in a first rotational position or a second rotational position relative to the second rotatable unit, wherein the at least one retaining member in the first rotational position locks the at least one second abutment surface for rotationally coupling the second rotatable unit to the first rotatable unit.",
+ "family": [
+  "EP4162170A1",
+  "US12163561B2",
+  "US20230220887A1",
+  "WO2021249945A1"
+ ],
+ "cites": [
+  {
+   "pn": "US20160305496A1",
+   "title": "Control assembly of an internal clutch"
+  },
+  {
+   "pn": "WO2018199757A2",
+   "title": "Clutch system for a torque transmission"
+  },
+  {
+   "pn": "WO2020085911A2",
+   "title": "Transmission system"
+  },
+  {
+   "pn": "WO2021080431A1",
+   "title": "Transmission system"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US12606268B2",
+   "title": "Transmission mechanism and bicycle"
+  }
+ ],
+ "events": [
+  {
+   "date": "2020-06-08",
+   "type": "external-priority",
+   "title": "Priority claimed from NL2025786A"
+  },
+  {
+   "date": "2021-06-07",
+   "type": "filed",
+   "title": "Application filed by Classified Cycling BV"
+  },
+  {
+   "date": "2023-03-23",
+   "type": "reassignment",
+   "title": "Assigned to CLASSIFIED CYCLING B.V."
+  },
+  {
+   "date": "2023-04-21",
+   "type": "reassignment",
+   "title": "Assigned to CLASSIFIED CYCLING B.V."
+  },
+  {
+   "date": "2023-07-13",
+   "type": "publication",
+   "title": "Publication of US20230220887A1"
+  },
+  {
+   "date": "2024-12-10",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2024-12-10",
+   "type": "publication",
+   "title": "Publication of US12163561B2"
+  },
+  {
+   "date": "2025-01-31",
+   "type": "reassignment",
+   "title": "Assigned to CLASSIFIED CYCLING BV"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2041-06-07",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

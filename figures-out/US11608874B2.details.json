@@ -1,0 +1,138 @@
+{
+ "number": "US11608874B2",
+ "title": "Rocker joint roller chain",
+ "inventors": [
+  "Jason Smith",
+  "Alexander Jacobson Rosenberry"
+ ],
+ "assignee_original": [
+  "CeramicSpeed Sport AS",
+  "Fmc Corporation",
+  "Borg-Warner Automotive, K.K.",
+  "Luk Lamellen Und Kupplungsbau Beteiligungs Kg",
+  "Iwis Motorsysteme Gmbh & Co. Kg",
+  "Iwis Motorsysteme Gmbh & Co. Kg",
+  "Sram Deutschland",
+  "Frank Lincoln Morse",
+  "Whitney Mfg Co",
+  "Morse Chain Co",
+  "Morse Chain Co",
+  "Morse Chain Co",
+  "株式会社椿本チエイン",
+  "株式会社椿本チエイン",
+  "Fmc Corporation",
+  "Borg-Warner Automotive, K.K.",
+  "Luk Lamellen Und Kupplungsbau Beteiligungs Kg",
+  "Iwis Motorsysteme Gmbh & Co. Kg",
+  "Iwis Motorsysteme Gmbh & Co. Kg",
+  "Sram Deutschland"
+ ],
+ "assignee_current": [
+  "CeramicSpeed Sport AS"
+ ],
+ "application": "US17/181,005",
+ "priority_date": "2021-02-22",
+ "filing_date": "2021-02-22",
+ "publication_date": "2023-03-21",
+ "grant_date": "2023-03-21",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2041-09-27",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A bicycle chain includes a pair of outer plates, a pair of inner plates, and a connecting pin assembly. The pair of outer plates defines a width of the bicycle chain in a transverse direction, and the pair of inner plates is positioned at least partially between the pair of outer plates. The connecting pin assembly connects the pair of outer plates with the pair of inner plates and includes a first rocker pin, a second rocker pin, and a center pin between the first rocker pin and the second rocker pin in a longitudinal direction. A length of the center pin in the transverse direction is less than the width of the bicycle chain.",
+ "family": [
+  "CN114954771A",
+  "EP4047238A1",
+  "TW202242277A",
+  "US11608874B2",
+  "US20220268336A1"
+ ],
+ "cites": [
+  {
+   "pn": "US4186617A",
+   "title": "Rocker joint roller chain"
+  },
+  {
+   "pn": "US6572504B2",
+   "title": "Silent chain with a guide washer having a single central aperture for a center pin"
+  },
+  {
+   "pn": "US20070298922A1",
+   "title": "Plate-link chain"
+  },
+  {
+   "pn": "US20140171246A1",
+   "title": "Low-friction articulated bushing chain"
+  },
+  {
+   "pn": "US20150211603A1",
+   "title": "Friction- and wear-reducing joint for a bush chain or roller chain"
+  },
+  {
+   "pn": "US20200158208A1",
+   "title": "Chain link for bicycles"
+  }
+ ],
+ "cited_by": [],
+ "events": [
+  {
+   "date": "2021-02-22",
+   "type": "filed",
+   "title": "Application filed by CeramicSpeed Sport AS"
+  },
+  {
+   "date": "2021-02-22",
+   "type": "priority",
+   "title": "Priority to US17/181,005"
+  },
+  {
+   "date": "2021-02-23",
+   "type": "reassignment",
+   "title": "Assigned to CERAMICSPEED SPORT A/S"
+  },
+  {
+   "date": "2022-02-21",
+   "type": "priority",
+   "title": "Priority to CN202210155379.8A"
+  },
+  {
+   "date": "2022-02-21",
+   "type": "priority",
+   "title": "Priority to EP22157811.5A"
+  },
+  {
+   "date": "2022-02-22",
+   "type": "priority",
+   "title": "Priority to TW111106286A"
+  },
+  {
+   "date": "2022-08-25",
+   "type": "publication",
+   "title": "Publication of US20220268336A1"
+  },
+  {
+   "date": "2023-03-21",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2023-03-21",
+   "type": "publication",
+   "title": "Publication of US11608874B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2041-09-27",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}
