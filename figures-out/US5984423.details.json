@@ -1,0 +1,264 @@
+{
+ "number": "US5984423",
+ "title": "Wheel hub retaining device",
+ "inventors": [
+  "William M. Becker"
+ ],
+ "assignee_original": [
+  "Rockshox Inc",
+  "Shimano Inc.",
+  "Answer Products, Inc.",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Addink Brad J",
+  "Ashman J Leonard",
+  "Becker William M",
+  "Shimano (Singapore) Pte. Ltd.",
+  "Neal Henderson",
+  "Neal Henderson",
+  "Fox Factory, Inc.",
+  "Ford Global Technologies, Llc",
+  "Raphael Schlanger",
+  "Fox Factory, Inc.",
+  "Sram, Llc",
+  "Hyundai Motor Company",
+  "S.A.F.E.-Q.R. Corporation",
+  "Shimano Inc.",
+  "S.A.F.E.-Q.R. Corporation",
+  "Shimano Inc.",
+  "S.A.F.E.-Q.R. Corporation",
+  "S.A.F.E.-Q.R. Corporation",
+  "Shimano Inc.",
+  "株式会社シマノ",
+  "Shimano Inc.",
+  "Shimano Inc.",
+  "Answer Products, Inc.",
+  "Shimano Inc.",
+  "Fox Factory, Inc.",
+  "Andrew Laird",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Andrew Laird",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Ashman J Leonard",
+  "Ashman J Leonard",
+  "Addink Brad J",
+  "Trek Bicycle Corporation",
+  "Becker William M",
+  "Fox Factory, Inc.",
+  "Raphael Schlanger",
+  "Raphael Schlanger",
+  "Sram, Llc",
+  "Shimano (Singapore) Pte. Ltd.",
+  "Shimano (Singapore) Pte. Ltd.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Ford Global Technologies, Llc",
+  "Ford Global Technologies, Llc",
+  "Neal Henderson",
+  "Neal Henderson",
+  "Hyundai Motor Company"
+ ],
+ "assignee_current": [
+  "SRAM LLC"
+ ],
+ "application": "US09/054,585",
+ "priority_date": "1997-10-07",
+ "filing_date": "1998-04-03",
+ "publication_date": "1999-11-16",
+ "grant_date": "1999-11-16",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2018-04-03",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A hub retainer device for maintaining the position of a bicycle wheel, particularly the wheel hub, with respect to a bicycle fork dropout. The hub retainer device includes a base portion dimensioned to fit securely within a recess defined in an outer surface of a bicycle fork dropout. The bicycle wheel skewer rod is passed through a hole defined in the base portion of the hub retainer device. The hub retainer further includes a projecting portion shaped to fit securely within the dropout slot. Preferably, a shoulder portion extends from the projecting portion beyond the inside surface of the dropout and is shaped to receive a shoulder on the wheel hub or an axle stub. Thus, loads on the wheel are transferred to the interface between the hub and hub retainer rather than to the interface between the skewer rod and the dropout as in prior art configurations not having a hub retainer as described.",
+ "family": [
+  "AU9784598A",
+  "US5984423A",
+  "WO1999017942A1"
+ ],
+ "cites": [
+  {
+   "pn": "US5383716A",
+   "title": "Quick-release bicycle axle fastener"
+  },
+  {
+   "pn": "US5531510A",
+   "title": "Hub mechanism for a bicycle"
+  },
+  {
+   "pn": "US5653512A",
+   "title": "Quick-release bicycle axle fastener nut"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US6409281B1",
+   "title": "Bicycle hub with spacer and detachable freewheel"
+  },
+  {
+   "pn": "US6412803B1",
+   "title": "Front fork for cycles"
+  },
+  {
+   "pn": "US6435622B1",
+   "title": "Bicycle hub with threaded spacer and detachable freewheel"
+  },
+  {
+   "pn": "US6669306B1",
+   "title": "Bicycle hub axle assembly"
+  },
+  {
+   "pn": "US20080191545A1",
+   "title": "Axles, Such as for Bicycles"
+  },
+  {
+   "pn": "US20090236818A1",
+   "title": "Bicycle wheel assembly"
+  },
+  {
+   "pn": "US20090243255A1",
+   "title": "Cycle wheel mounting system"
+  },
+  {
+   "pn": "US20090322054A1",
+   "title": "Methods and apparatus for suspension damping with reduced cavitation and effects"
+  },
+  {
+   "pn": "US20130140876A1",
+   "title": "Bicycle axle assembly"
+  },
+  {
+   "pn": "USD741777S1",
+   "title": "Bicycle wheel skewer"
+  },
+  {
+   "pn": "USD742297S1",
+   "title": "Bicycle wheel skewer"
+  },
+  {
+   "pn": "US9227690B1",
+   "title": "Axle adapter assembly"
+  },
+  {
+   "pn": "US20160016634A1",
+   "title": "Wheel coupling"
+  },
+  {
+   "pn": "US20160121961A1",
+   "title": "Axle connector adapter assembly"
+  },
+  {
+   "pn": "US9845130B2",
+   "title": "Axle adapter assembly"
+  },
+  {
+   "pn": "US10189305B2",
+   "title": "Bicycle front wheel hub with torque tube"
+  },
+  {
+   "pn": "US11029138B2",
+   "title": "Drop-out mounting structure for wheel alignment"
+  }
+ ],
+ "events": [
+  {
+   "date": "1998-04-03",
+   "type": "filed",
+   "title": "Application filed by Rockshox Inc"
+  },
+  {
+   "date": "1998-04-03",
+   "type": "priority",
+   "title": "Priority to US09/054,585"
+  },
+  {
+   "date": "1998-10-05",
+   "type": "priority",
+   "title": "Priority to AU97845/98A"
+  },
+  {
+   "date": "1998-10-05",
+   "type": "priority",
+   "title": "Priority to PCT/US1998/020839"
+  },
+  {
+   "date": "1999-11-16",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "1999-11-16",
+   "type": "publication",
+   "title": "Publication of US5984423A"
+  },
+  {
+   "date": "2003-05-13",
+   "type": "reassignment",
+   "title": "Assigned to SRAM CORPORATION"
+  },
+  {
+   "date": "2007-11-14",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK N.A., AS AGENT"
+  },
+  {
+   "date": "2008-10-01",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2008-10-01",
+   "type": "reassignment",
+   "title": "Assigned to SRAM CORPORATION"
+  },
+  {
+   "date": "2008-10-03",
+   "type": "reassignment",
+   "title": "Assigned to GENERAL ELECTRIC CAPITAL CORPORATION, AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2011-06-30",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2011-09-02",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A. AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2011-09-02",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A., AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2013-04-19",
+   "type": "reassignment",
+   "title": "Assigned to COMPOSITECH, INC., SRAM, LLC"
+  },
+  {
+   "date": "2018-04-03",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}
