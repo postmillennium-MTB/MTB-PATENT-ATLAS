@@ -1,0 +1,175 @@
+{
+ "number": "US11845509B2",
+ "title": "Bicycle suspension",
+ "inventors": [
+  "Michel Giroux",
+  "Christophe RIOPEL-BENOIT"
+ ],
+ "assignee_original": [
+  "Cycles Devinci Inc",
+  "Specialized Bicycle Components, Inc.",
+  "Orbea, S.Coop.",
+  "Priority Outdoor Products, Llc",
+  "Priority Outdoor Products, Llc",
+  "Priority Outdoor Products, LLC",
+  "Telepathy Bikes, Llc",
+  "Cannondale Corporation",
+  "Bike Technology Dev Limited",
+  "Trek Bicycle Corporation",
+  "Adrian Michael Griffiths",
+  "David Weagle",
+  "David Evans",
+  "Edward Alsop",
+  "Robert James Barr",
+  "Hugh McLeay",
+  "W. Hank MATHESON",
+  "Brent Neilson",
+  "Yeti Cycling, Llc",
+  "Cannondale Corporation",
+  "Trek Bicycle Corporation",
+  "Bike Technology Dev Limited",
+  "Adrian Michael Griffiths",
+  "David Evans",
+  "Split Pivot, Inc.",
+  "David Weagle",
+  "Edward Alsop",
+  "Trek Bicycle Corporation",
+  "Hugh McLeay",
+  "Hugh McLEAY",
+  "W. Hank MATHESON",
+  "Robert James Barr",
+  "Brent Neilson",
+  "Yeti Cycling, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Orbea, S.Coop."
+ ],
+ "assignee_current": [
+  "Cycles Devinci Inc"
+ ],
+ "application": "US17/186,602",
+ "priority_date": "2020-03-06",
+ "filing_date": "2021-02-26",
+ "publication_date": "2023-12-19",
+ "grant_date": "2023-12-19",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2042-06-04",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A bicycle has a frame with a rear suspension defining a suspension travel. The rear suspension includes a wheel link, a separate brake link, and a shock linkage. The wheel link is connected to the frame. The wheel link and the brake link are connected to each other via a floating pivot concentric with the rear wheel axis. The wheel link having an idler with a pivot axis below a projection line extending from the floating pivot to the main fixed pivot axis. The main fixed pivot axis is higher than the floating pivot when the rear suspension is at rest. The shock linkage is mounted to the frame via a fixed shock linkage pivot and interconnects the brake link and a shock absorber fixed on the frame.",
+ "family": [
+  "US11845509B2",
+  "US20210276659A1"
+ ],
+ "cites": [
+  {
+   "pn": "US5413368A",
+   "title": "Bicycle with trailing arm wheel suspensions"
+  },
+  {
+   "pn": "GB2338216A",
+   "title": "Bicycle with articulating rear wheel"
+  },
+  {
+   "pn": "US6045470A",
+   "title": "Front derailleur with chainline controlling idler cog"
+  },
+  {
+   "pn": "US7210695B2",
+   "title": "Suspension systems"
+  },
+  {
+   "pn": "US20080067772A1",
+   "title": "Vehicle suspension systems for seperated acceleration responses"
+  },
+  {
+   "pn": "US7395892B2",
+   "title": "Cycle suspension assembly"
+  },
+  {
+   "pn": "US20130093160A1",
+   "title": "Adjustable Geometry Bicycle Rear Wheel Suspension System"
+  },
+  {
+   "pn": "GB2522461A",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "US9168977B2",
+   "title": "Vehicle suspension system"
+  },
+  {
+   "pn": "US9908583B2",
+   "title": "Bicycle rear suspension with a two axis wheel path"
+  },
+  {
+   "pn": "US10377442B2",
+   "title": "Suspension for a bicycle"
+  },
+  {
+   "pn": "US20210269117A1",
+   "title": "6-bar vehicle suspension linkage with drive train idler"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20240190532A1",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "US20240326950A1",
+   "title": "System and method for modifying the geometry of a bicycle"
+  }
+ ],
+ "events": [
+  {
+   "date": "2020-03-09",
+   "type": "external-priority",
+   "title": "Priority claimed from CA3075064A"
+  },
+  {
+   "date": "2021-02-26",
+   "type": "filed",
+   "title": "Application filed by Cycles Devinci Inc"
+  },
+  {
+   "date": "2021-02-26",
+   "type": "priority",
+   "title": "Priority to US17/186,602"
+  },
+  {
+   "date": "2021-03-02",
+   "type": "reassignment",
+   "title": "Assigned to CYCLES DEVINCI INC."
+  },
+  {
+   "date": "2021-09-09",
+   "type": "publication",
+   "title": "Publication of US20210276659A1"
+  },
+  {
+   "date": "2023-12-19",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2023-12-19",
+   "type": "publication",
+   "title": "Publication of US11845509B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2042-06-04",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}

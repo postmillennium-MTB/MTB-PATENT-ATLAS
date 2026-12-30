@@ -1,0 +1,1430 @@
+{
+ "number": "US12565274B2",
+ "title": "Bicycle seat with vibration isolation",
+ "inventors": [
+  "Paul A. Gilmore",
+  "Michael Paul Rowe",
+  "Umesh N. Gandhi",
+  "Sanay S. Tandon"
+ ],
+ "assignee_original": [
+  "Toyota Motor Corp",
+  "Toyota Motor Engineering and Manufacturing North America Inc",
+  "Nicholas Payton",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Frank Douglas",
+  "Gurdon H Williams",
+  "Burton H Sills",
+  "Cushion Handle Bar Co",
+  "Westinghouse Electric & Mfg Co",
+  "Cardwell Westinghouse Co",
+  "Matilda K Hay",
+  "Borg Warner",
+  "Weber Hermann",
+  "Robert B Kinzbach",
+  "William H A Boyd",
+  "Sabre Res Corp",
+  "Gen Motors Corp",
+  "Kearney & Trecker Corp",
+  "Orner Harry",
+  "Moulton Consultants Ltd",
+  "Charles D Lucas",
+  "Moulton Consultants Ltd",
+  "Singer Co",
+  "Tom H. Thompson",
+  "Webb James E",
+  "Cincinnati Milling Machine Co",
+  "Southwestern Ind Inc",
+  "Steirische Gubstahlwerke Ag",
+  "Inca Mfg Corp",
+  "N Teeri",
+  "Gen Electric",
+  "Int Harvester Co",
+  "Byron Jackson Inc",
+  "Imperial Chemical Industries Limited",
+  "General Electric Company",
+  "John Slater",
+  "Herring Arthur J Jr",
+  "Allis-Chalmers Corporation",
+  "Pratt Thomas A",
+  "Seymour-Sheridan, Inc.",
+  "Lord Corporation",
+  "Nissan Motor Company, Limited",
+  "Westinghouse Electric Corp.",
+  "Teleco Oilfield Services Inc.",
+  "Karl Eickmann",
+  "Karl Eickmann",
+  "Rollman Bruce L",
+  "Buckler Clive E",
+  "Firma Carl Freudenberg",
+  "Kastan B Linn",
+  "Platus David L",
+  "Rosdon Engineering And Manufacturing Pty. Ltd.",
+  "Moore James D",
+  "General Motors Corporation",
+  "Allsop, Inc.",
+  "Knapp Engineering",
+  "Minus K Technology, Inc.",
+  "Roadmaster Corporation",
+  "Miyata Industry Co., Ltd.",
+  "Otto Gally",
+  "Connell Limited Partnership",
+  "Halson Designs, Inc.",
+  "Gt Bicycles, Inc.",
+  "Leitner; Horst",
+  "Mcfarland; Ryan J.",
+  "Hwang; Chiuon T.",
+  "Moreau; Gregory J.",
+  "Roadmaster Corporation",
+  "Lin; Attain",
+  "89908, Inc.",
+  "Kabushiki Kaisha Daikin Seisakusho",
+  "Softride, Inc.",
+  "Collins; Benjamin C.",
+  "Brigden; Paul H.",
+  "Motorola, Inc.",
+  "Minus K Technology, Inc.",
+  "Hals Biomechanics As",
+  "Frey Dieter Dipl Designer Fh",
+  "Sachs; Gregory D.",
+  "Cannondale Corporation",
+  "Hsu; Tzu-Sun",
+  "Selle Tech Industrial Co., Ltd.",
+  "Hals-Lauritzen A/S",
+  "Gt Bicycles, Inc.",
+  "K2 Bike Inc.",
+  "Yu-Jen Wang",
+  "Klaus Kramer-Massow",
+  "Daniel Lee",
+  "Jeeng-Neng Fan",
+  "Cato Hals Design As",
+  "Freightliner Llc",
+  "Dpd, Inc.",
+  "Kevin L. Maret",
+  "Chih-Wang Yu",
+  "Katsuichi Murayama",
+  "Tsai-Yun Yu",
+  "Nitinol Technologies, Inc.",
+  "杨百钧",
+  "Terry L. Sechler",
+  "Fox Factory, Inc.",
+  "株式会社栄技研",
+  "Bernardo Yuri Beresnitzky",
+  "Promiles",
+  "Christini Steven J.",
+  "Joerg Liebetrau",
+  "Joerg Liebetrau",
+  "Georg Scheck",
+  "Hung-Chang Chao",
+  "Milsco Manufacturing, A Unit Of Jason Incorporated",
+  "Larry D. Miller",
+  "Illinois Tool Works, Inc.",
+  "Fujiwara Wheel:Kk",
+  "Santa Cruz Bicycles, Inc.",
+  "Jung-Yu Hsu",
+  "Yen-Jen You",
+  "National Seating Company, Inc.",
+  "Trek Bicycle Corporation",
+  "Motoczysz Llc",
+  "Evans Robert W",
+  "Nir Yifrah",
+  "Lu Daniel T F",
+  "Kirsi Schussler",
+  "Karbon Kinetics Limited",
+  "John Arnce",
+  "Santa Cruz Bicycles, Inc.",
+  "Gm Global Technology Operations, Inc. The Regents Of The University Of Michigan",
+  "Craig Calfee",
+  "Christian Rochon",
+  "Yeti Cycling, Llc",
+  "Ritchey Designs, Inc.",
+  "Salvant Thomas A",
+  "Techno-Sciences, Inc. (corporation)",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Rode John E",
+  "Specialized Bicycle Components, Inc.",
+  "Toyota Boshoku Corp",
+  "Kazak Composites, Incorporated",
+  "Specialized Bicycle Components, Inc.",
+  "Airbus Operations (S.A.S.)",
+  "Cnh America Llc",
+  "Somnium, Inc.",
+  "Emmanuel Antonot",
+  "厦门嘉达环保建造工程有限公司",
+  "Kroozn, Llc",
+  "A-Enterprises, Inc.",
+  "Edbert E. L. Dittmar",
+  "Cirrus Cycles, Inc.",
+  "Zyoom Llc",
+  "Arc Bikes Llc",
+  "Mark Greenhill",
+  "KinderBike, Ltd",
+  "Schaeffler Technologies Gmbh & Co. Kg",
+  "Diamant S.R.L.",
+  "Bicycle Fabrications Llc",
+  "Wayne Lumpkin",
+  "Johnson Controls Technology Company",
+  "安徽工程大学",
+  "The Aerospace Corporation",
+  "Firestone Industrial Products Company, Llc",
+  "Mobius Protection Systems Ltd.",
+  "REP Concepts, Inc.",
+  "Delta Tooling Co., Ltd.",
+  "Selle Royal S.P.A.",
+  "Ford Global Technologies, Llc",
+  "Hrl Laboratories, Llc",
+  "Gaudet Machine Works Inc.",
+  "Ford Global Technologies, Llc",
+  "Yeti Cycling, Llc",
+  "Simon Peter Evans",
+  "Edward Mondello",
+  "DDK Group Co., Ltd., Taiwan Branch (Brunei)",
+  "Yeti Cycling, Llc",
+  "Dah Ken Industrial Co., Ltd.",
+  "Redshift Sports Llc",
+  "Taiwan Hodaka Industrial Co., Ltd.",
+  "Hrl Laboratories, Llc",
+  "Hrl Laboratories, Llc",
+  "Prosnitz Solutions Llc",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Strider Sports International, Inc.",
+  "O'Reilly Enterprises, Inc",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyoto Motor Engineering & Manufacturing North America, Inc.",
+  "Darrell W. Voss",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "삼성중공업 주식회사",
+  "DRiV Automotive Inc.",
+  "Yeti Cyclying, Llc",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "O'reilly Enterprises, Incorporated",
+  "钱远治",
+  "Composite Technology Concepts, Llc",
+  "Edward Wonik YI",
+  "Yeti Cycling, Llc",
+  "鄭麗華",
+  "Sram, Llc",
+  "Yeti Cycling, Llc",
+  "Mga Entertainment, Inc.",
+  "深圳大学",
+  "Honda Motor Co., Ltd.",
+  "Zuma Innovation S.L.",
+  "Toyota Motor Engineering & Manufacturing North Ameria, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "浙江林博出行科技有限公司",
+  "Toyota Motor Engineering & Manufacturing North America. Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Vitamin I Factory Co., Ltd.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Ktm Ag",
+  "Yousee B.V.",
+  "Vitamin I Factory Co., Ltd.",
+  "Countershox Llc",
+  "Frank Douglas",
+  "Gurdon H Williams",
+  "Burton H Sills",
+  "Cushion Handle Bar Co",
+  "Westinghouse Electric & Mfg Co",
+  "Weber Hermann",
+  "Cardwell Westinghouse Co",
+  "Matilda K Hay",
+  "Borg Warner",
+  "Robert B Kinzbach",
+  "William H A Boyd",
+  "Kearney & Trecker Corp",
+  "Gen Motors Corp",
+  "Sabre Res Corp",
+  "Charles D Lucas",
+  "Orner Harry",
+  "Moulton Consultants Ltd",
+  "Moulton Consultants Ltd",
+  "Singer Co",
+  "Tom H. Thompson",
+  "Webb James E",
+  "Southwestern Ind Inc",
+  "Steirische Gubstahlwerke Ag",
+  "Cincinnati Milling Machine Co",
+  "N Teeri",
+  "Inca Mfg Corp",
+  "Gen Electric",
+  "Int Harvester Co",
+  "Byron Jackson Inc",
+  "Imperial Chemical Industries Limited",
+  "John Slater",
+  "General Electric Company",
+  "Herring Arthur J Jr",
+  "Karl Eickmann",
+  "Allis-Chalmers Corporation",
+  "Karl Eickmann",
+  "Pratt Thomas A",
+  "Nissan Motor Company, Limited",
+  "Seymour-Sheridan, Inc.",
+  "Lord Corporation",
+  "Westinghouse Electric Corp.",
+  "Teleco Oilfield Services Inc.",
+  "Rollman Bruce L",
+  "Buckler Clive E",
+  "Firma Carl Freudenberg",
+  "Knapp Engineering",
+  "Minus K Technology, Inc.",
+  "Platus David L",
+  "Minus K Technology, Inc.",
+  "Rosdon Engineering And Manufacturing Pty. Ltd.",
+  "Otto Gally",
+  "Softride, Inc.",
+  "Allsop, Inc.",
+  "Kastan B Linn",
+  "Cannondale Corporation",
+  "Cannondale Corporation",
+  "Collins; Benjamin C.",
+  "Leitner; Horst",
+  "89908, Inc.",
+  "Moore James D",
+  "General Motors Corporation",
+  "Roadmaster Corporation",
+  "Roadmaster Corporation",
+  "Miyata Industry Co., Ltd.",
+  "Frey Dieter Dipl Designer Fh",
+  "Hals Biomechanics As",
+  "Connell Limited Partnership",
+  "Gt Bicycles, Inc.",
+  "Kabushiki Kaisha Daikin Seisakusho",
+  "Brigden; Paul H.",
+  "Moreau; Gregory J.",
+  "Halson Designs, Inc.",
+  "Hwang; Chiuon T.",
+  "Santa Cruz Bicycles, Inc.",
+  "Lin; Attain",
+  "Mcfarland; Ryan J.",
+  "Hals-Lauritzen A/S",
+  "Motorola, Inc.",
+  "Sachs; Gregory D.",
+  "Klaus Kramer-Massow",
+  "K2 Bike Inc.",
+  "Nitinol Technologies, Inc.",
+  "Hsu; Tzu-Sun",
+  "Gt Bicycles, Inc.",
+  "Selle Tech Industrial Co., Ltd.",
+  "Cato Hals Design As",
+  "Freightliner Llc",
+  "Yu-Jen Wang",
+  "Kevin L. Maret",
+  "Katsuichi Murayama",
+  "Jeeng-Neng Fan",
+  "Terry L. Sechler",
+  "Dpd, Inc.",
+  "Daniel Lee",
+  "Chih-Wang Yu",
+  "株式会社栄技研",
+  "Tsai-Yun Yu",
+  "Fox Factory, Inc.",
+  "Promiles",
+  "Georg Scheck",
+  "Ritchey Designs, Inc.",
+  "Milsco Manufacturing, A Unit Of Jason Incorporated",
+  "Bernardo Yuri Beresnitzky",
+  "杨百钧",
+  "Nir Yifrah",
+  "Christini Steven J.",
+  "Larry D. Miller",
+  "Joerg Liebetrau",
+  "Joerg Liebetrau",
+  "Illinois Tool Works, Inc.",
+  "Trek Bicycle Corporation",
+  "National Seating Company, Inc.",
+  "Hung-Chang Chao",
+  "Motoczysz Llc",
+  "Jung-Yu Hsu",
+  "Fujiwara Wheel:Kk",
+  "Yeti Cycling, Llc",
+  "Edbert E. L. Dittmar",
+  "Yen-Jen You",
+  "Kirsi Schussler",
+  "Santa Cruz Bicycles, Inc.",
+  "Evans Robert W",
+  "Halliburton Energy Services, Inc.",
+  "Halliburton Energy Services, Inc.",
+  "Emmanuel Antonot",
+  "A-Enterprises, Inc.",
+  "Techno-Sciences, Inc. (corporation)",
+  "Lu Daniel T F",
+  "Kazak Composites, Incorporated",
+  "Craig Calfee",
+  "Cnh America Llc",
+  "Karbon Kinetics Limited",
+  "John Arnce",
+  "Salvant Thomas A",
+  "Gm Global Technology Operations, Inc. The Regents Of The University Of Michigan",
+  "Somnium, Inc.",
+  "Kroozn, Llc",
+  "Kroozn, Llc",
+  "Airbus Operations (S.A.S.)",
+  "Christian Rochon",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "John E. Rode",
+  "Rode John E",
+  "Toyota Boshoku Corp",
+  "Specialized Bicycle Components, Inc.",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Gaudet Machine Works Inc.",
+  "Schaeffler Technologies Gmbh & Co. Kg",
+  "Cirrus Cycles, Inc.",
+  "Cirrus Cycles, Inc.",
+  "Arc Bikes Llc",
+  "Diamant S.R.L.",
+  "Bicycle Fabrications Llc",
+  "Johnson Controls Technology Company",
+  "厦门嘉达环保建造工程有限公司",
+  "The Aerospace Corporation",
+  "Zyoom Llc",
+  "Yeti Cyclying, Llc",
+  "Simon Peter Evans",
+  "Hrl Laboratories, Llc",
+  "Mark Greenhill",
+  "KinderBike, Ltd",
+  "Delta Tooling Co., Ltd.",
+  "Redshift Sports Llc",
+  "Selle Royal S.P.A.",
+  "Selle Royal S.P.A.",
+  "Wayne Lumpkin",
+  "安徽工程大学",
+  "Darrell W. Voss",
+  "Firestone Industrial Products Company, Llc",
+  "Ford Global Technologies, Llc",
+  "Mobius Protection Systems Ltd.",
+  "REP Concepts, Inc.",
+  "Ford Global Technologies, Llc",
+  "Prosnitz Solutions Llc",
+  "Edward Mondello",
+  "DDK Group Co., Ltd., Taiwan Branch (Brunei)",
+  "Taiwan Hodaka Industrial Co., Ltd.",
+  "Hrl Laboratories, Llc",
+  "Hrl Laboratories, Llc",
+  "O'reilly Enterprises, Incorporated",
+  "O'Reilly Enterprises, Inc",
+  "Dah Ken Industrial Co., Ltd.",
+  "Yeti Cycling, Llc",
+  "Edward Wonik YI",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Strider Sports International, Inc.",
+  "Strider Sports International, Inc.",
+  "Yeti Cycling, Llc",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyoto Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Yousee B.V.",
+  "Zuma Innovation S.L.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "삼성중공업 주식회사",
+  "Honda Motor Co., Ltd.",
+  "Mga Entertainment, Inc.",
+  "Sram, Llc",
+  "DRiV Automotive Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Composite Technology Concepts, Llc",
+  "Vitamin I Factory Co., Ltd.",
+  "钱远治",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North Ameria, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "鄭麗華",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Countershox Llc",
+  "深圳大学",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Toyota Motor Engineering & Manufacturing North America. Inc.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "浙江林博出行科技有限公司",
+  "Vitamin I Factory Co., Ltd.",
+  "Toyota Motor Engineering & Manufacturing North America, Inc.",
+  "Ktm Ag",
+  "Nicholas Payton"
+ ],
+ "assignee_current": [
+  "Toyota Motor Engineering and Manufacturing North America Inc"
+ ],
+ "application": "US18/084,195",
+ "priority_date": "2022-12-19",
+ "filing_date": "2022-12-19",
+ "publication_date": "2026-03-03",
+ "grant_date": "2026-03-03",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2044-03-25",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A bicycle seat suspension can include one or more movable body members. The one or more movable body members can be configured to be operatively connected to a bicycle saddle. The one or more movable body members can be configured to change configuration when a load is applied to the bicycle saddle. The bicycle seat suspension can also include a vibration isolator. The vibration isolator can be configured to exhibit a non-linear stiffness profile including a region of quasi-zero stiffness. The vibration isolator can be operatively positioned such that, when the one or more movable body members change configuration responsive to a load being applied to the bicycle saddle, the one or more movable body members can engage the vibration isolator. As a result, the vibration isolator can isolate a person seated on the bicycle saddle from vibrations transferred through the bicycle saddle.",
+ "family": [
+  "US12565274B2",
+  "US20240199158A1",
+  "WO2024137321A1"
+ ],
+ "cites": [
+  {
+   "pn": "US82276A",
+   "title": "Julien fkanqois belleville"
+  },
+  {
+   "pn": "US626602A",
+   "title": "Bicycle handle-bar"
+  },
+  {
+   "pn": "US640756A",
+   "title": "Bicycle-chain guard."
+  },
+  {
+   "pn": "US714121A",
+   "title": "Bicycle."
+  },
+  {
+   "pn": "US771841A",
+   "title": "Bicycle handle-bar."
+  },
+  {
+   "pn": "US1468835A",
+   "title": "Cushioning device for the handle bars of motor vycles, bicycles, and like vehicles employing handle bars"
+  },
+  {
+   "pn": "US1826597A",
+   "title": "Spring element"
+  },
+  {
+   "pn": "US2121835A",
+   "title": "Bolster spring unit"
+  },
+  {
+   "pn": "US2162719A",
+   "title": "Combination spring bellows control device"
+  },
+  {
+   "pn": "US2263107A",
+   "title": "Vehicle spring suspension"
+  },
+  {
+   "pn": "US2325561A",
+   "title": "Spring suspension for vehicle wheels"
+  },
+  {
+   "pn": "US2655935A",
+   "title": "Pressure relief valve assembly"
+  },
+  {
+   "pn": "US2753177A",
+   "title": "Friction spring shock absorber"
+  },
+  {
+   "pn": "US2973015A",
+   "title": "Bellows structure"
+  },
+  {
+   "pn": "US2991655A",
+   "title": "Elliptic spring construction for speed switch"
+  },
+  {
+   "pn": "US3010713A",
+   "title": "Counterbalance"
+  },
+  {
+   "pn": "US3080160A",
+   "title": "Spring mechanism"
+  },
+  {
+   "pn": "US3083038A",
+   "title": "Telescopic spring suspension systems for the front wheels of bicycles, mopeds, motor scooters and motor cycles"
+  },
+  {
+   "pn": "US3107905A",
+   "title": "Belleville spring elastic suspension"
+  },
+  {
+   "pn": "US3195923A",
+   "title": "Frames for two-wheeled cycle vehicles"
+  },
+  {
+   "pn": "US3366082A",
+   "title": "Stitch forming mechanism for sewing machines"
+  },
+  {
+   "pn": "US3394631A",
+   "title": "Bellows mechanism"
+  },
+  {
+   "pn": "US3430942A",
+   "title": "Belleville spring assembly with elastic guides"
+  },
+  {
+   "pn": "US3559512A",
+   "title": "Series vibration damper"
+  },
+  {
+   "pn": "US3574347A",
+   "title": "Mechanical actuator having adjustable spring rate"
+  },
+  {
+   "pn": "US3608883A",
+   "title": "Spring"
+  },
+  {
+   "pn": "US3743266A",
+   "title": "Energy absorbing isolation system"
+  },
+  {
+   "pn": "US3836195A",
+   "title": "Belleville disk spring pillar assembly"
+  },
+  {
+   "pn": "US3856242A",
+   "title": "Mounting apparatus for a surge voltage arrester"
+  },
+  {
+   "pn": "US3858665A",
+   "title": "Bulldozer frame with strut stress limiter"
+  },
+  {
+   "pn": "US3873079A",
+   "title": "Belleville spring cartridge"
+  },
+  {
+   "pn": "US3980016A",
+   "title": "Pressing apparatus"
+  },
+  {
+   "pn": "US4168101A",
+   "title": "Spring assembly for a high pressure thrust bearing"
+  },
+  {
+   "pn": "US4179135A",
+   "title": "Motorcycle front wheel suspension system"
+  },
+  {
+   "pn": "US4215841A",
+   "title": "Vibration absorption kit for vehicle seats"
+  },
+  {
+   "pn": "US4351556A",
+   "title": "Seat suspension"
+  },
+  {
+   "pn": "US4421337A",
+   "title": "Bicycle with resiliently yieldable wheel supports"
+  },
+  {
+   "pn": "US4457213A",
+   "title": "Bellows structure and method"
+  },
+  {
+   "pn": "US4530491A",
+   "title": "Compact low-frequency engine mounting"
+  },
+  {
+   "pn": "US4568067A",
+   "title": "Strut suspension for an automotive vehicle"
+  },
+  {
+   "pn": "US4612429A",
+   "title": "Multiple-impact shock absorbing means for circuit interrupter and other apparatus"
+  },
+  {
+   "pn": "US4779852A",
+   "title": "Vibration isolator and shock absorber device with conical disc springs"
+  },
+  {
+   "pn": "US4799654A",
+   "title": "Fluid flow facilitating arrangement which includes a coned ring"
+  },
+  {
+   "pn": "US4824338A",
+   "title": "Pump arrangement which includes axially extending cylindrical ring noses on coned rings with a centering ring and seal ring radially of the face wherein two of the ring nose are oppositionally directed and laid together"
+  },
+  {
+   "pn": "US4850643A",
+   "title": "Bicycle seat"
+  },
+  {
+   "pn": "US4925203A",
+   "title": "Semi-recumbent bicycle with adjustable frame"
+  },
+  {
+   "pn": "US4984777A",
+   "title": "Flexible bearing with a disk spring having an S-shaped spring constant curve"
+  },
+  {
+   "pn": "US5163697A",
+   "title": "Bicycle shock absorbing and energy damping apparatus"
+  },
+  {
+   "pn": "US5178357A",
+   "title": "Vibration isolation system"
+  },
+  {
+   "pn": "US5222709A",
+   "title": "Vehicle seat suspension unit"
+  },
+  {
+   "pn": "US5248159A",
+   "title": "Lightweight self-adjusting semihydraulic suspension system"
+  },
+  {
+   "pn": "US5263694A",
+   "title": "Upper mount assembly for a suspension damper"
+  },
+  {
+   "pn": "US5285697A",
+   "title": "Shock absorbing bicycle handlebar assembly"
+  },
+  {
+   "pn": "US5301974A",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US5310157A",
+   "title": "Vibration isolation system"
+  },
+  {
+   "pn": "US5314207A",
+   "title": "Bicycle with simulated motorcycle parts"
+  },
+  {
+   "pn": "US5335929A",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US5354085A",
+   "title": "Sprung bicycle"
+  },
+  {
+   "pn": "US5390903A",
+   "title": "Variable force die spring assembly"
+  },
+  {
+   "pn": "US5417446A",
+   "title": "Air damping for bicycle shock absorbing fork"
+  },
+  {
+   "pn": "US5441292A",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "US5462302A",
+   "title": "Double swingarm front suspension for bicycles and motorcycles"
+  },
+  {
+   "pn": "US5489139A",
+   "title": "Parallel link seatpost suspension"
+  },
+  {
+   "pn": "US5498013A",
+   "title": "Bicycle frame having shock absorbing device"
+  },
+  {
+   "pn": "US5501477A",
+   "title": "Bicycle"
+  },
+  {
+   "pn": "US5505493A",
+   "title": "Bicycle with simulated motorcycle parts"
+  },
+  {
+   "pn": "US5507476A",
+   "title": "Shock-absorbing assembly for bicycle saddle"
+  },
+  {
+   "pn": "US5509679A",
+   "title": "Rear suspension for bicycles"
+  },
+  {
+   "pn": "US5509676A",
+   "title": "Shock absorber for a bicycle front fork"
+  },
+  {
+   "pn": "US5511444A",
+   "title": "Shock-absorbing bicycle handlebar assembly"
+  },
+  {
+   "pn": "US5570896A",
+   "title": "Bicycle rear wheel suspension"
+  },
+  {
+   "pn": "US5599034A",
+   "title": "Single arm bicycle suspension fork"
+  },
+  {
+   "pn": "US5669598A",
+   "title": "Spring retainer and alignment method"
+  },
+  {
+   "pn": "US5669594A",
+   "title": "Vibration isolating system"
+  },
+  {
+   "pn": "US5678457A",
+   "title": "Adjustable bicycle handlebar stem with a built-in shock absorber"
+  },
+  {
+   "pn": "DE4232655C2",
+   "title": "Seat device for two-wheeled and / or multi-wheeled vehicles"
+  },
+  {
+   "pn": "US5909890A",
+   "title": "Device for locking and unlocking bicycle suspension systems"
+  },
+  {
+   "pn": "US5924714A",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US5954355A",
+   "title": "Shock-absorbing structure of bicycle front fork"
+  },
+  {
+   "pn": "US6007148A",
+   "title": "Bicycle saddle"
+  },
+  {
+   "pn": "US6089656A",
+   "title": "Spring-action seat suspension assembly for a two-wheeler"
+  },
+  {
+   "pn": "US6099010A",
+   "title": "Bicycle with crank assembly suspension system"
+  },
+  {
+   "pn": "US6164424A",
+   "title": "Shock absorber with bypass damping"
+  },
+  {
+   "pn": "US6176476B1",
+   "title": "Suspension seatpost for the seat of a bicycle"
+  },
+  {
+   "pn": "US6244610B1",
+   "title": "Two wheeled vehicle, especially a bicycle"
+  },
+  {
+   "pn": "US6260918B1",
+   "title": "Bicycle saddle"
+  },
+  {
+   "pn": "US6260870B1",
+   "title": "Structure telescopic-type front fork cushion for bicycles"
+  },
+  {
+   "pn": "US6270065B1",
+   "title": "Seat suspension assembly for a two-wheeler"
+  },
+  {
+   "pn": "US6354556B1",
+   "title": "Seat suspension method"
+  },
+  {
+   "pn": "US6371463B1",
+   "title": "Constant-force pseudoelastic springs and applications thereof"
+  },
+  {
+   "pn": "US6409130B1",
+   "title": "Pivoting suspension seat post for a bicycle seat"
+  },
+  {
+   "pn": "US20020084620A1",
+   "title": "Mini bicycle"
+  },
+  {
+   "pn": "US6425598B2",
+   "title": "Folding bicycle"
+  },
+  {
+   "pn": "US6443524B1",
+   "title": "Bicycle saddle having a shock-absorbing structure"
+  },
+  {
+   "pn": "US6530564B1",
+   "title": "Nitinol impact absorbers"
+  },
+  {
+   "pn": "CN2548884Y",
+   "title": "Lifting saddle of bicycles"
+  },
+  {
+   "pn": "US6581494B2",
+   "title": "Bicycle riding trainer"
+  },
+  {
+   "pn": "US6592136B2",
+   "title": "Bicycle fork cartridge assembly"
+  },
+  {
+   "pn": "CN1460081A",
+   "title": "Suspension type saddle supporting structure"
+  },
+  {
+   "pn": "US6659488B1",
+   "title": "Tricycle"
+  },
+  {
+   "pn": "US6712374B2",
+   "title": "Two-wheeled vehicle with rear suspension"
+  },
+  {
+   "pn": "US20040061305A1",
+   "title": "Rear wheel suspension system for a bicycle"
+  },
+  {
+   "pn": "US20040070165A1",
+   "title": "Learning-aid bicycle"
+  },
+  {
+   "pn": "US20040201199A1",
+   "title": "Learning-aid bicycle"
+  },
+  {
+   "pn": "US20040245830A1",
+   "title": "Motor vehicle seat"
+  },
+  {
+   "pn": "US6886845B2",
+   "title": "Detachable bicycle"
+  },
+  {
+   "pn": "US6935693B2",
+   "title": "Seat suspension"
+  },
+  {
+   "pn": "US6935157B2",
+   "title": "Anti-bob system for cycles"
+  },
+  {
+   "pn": "US6939097B2",
+   "title": "Ground washer"
+  },
+  {
+   "pn": "JP2006027497A",
+   "title": "Bicycle saddle lifting device"
+  },
+  {
+   "pn": "USRE39159E1",
+   "title": "Bicycle wheel travel path for selectively applying chainstay lengthening effect and apparatus for providing same"
+  },
+  {
+   "pn": "US20060260432A1",
+   "title": "Handlebar adjusting device for a bicycle"
+  },
+  {
+   "pn": "US7146877B2",
+   "title": "Handlebar shock absorbing system for bicycles"
+  },
+  {
+   "pn": "US7152839B2",
+   "title": "Vehicle seating system with improved vibration isolation"
+  },
+  {
+   "pn": "US7168726B2",
+   "title": "Ultra lightweight, high efficiency bicycle suspension"
+  },
+  {
+   "pn": "US7207585B2",
+   "title": "Front suspension for motorcycle"
+  },
+  {
+   "pn": "US20070138720A1",
+   "title": "Belleville spring guide system"
+  },
+  {
+   "pn": "US7261310B2",
+   "title": "Bicycle with adjustable orientation of the seat and the pedals with respect to the handlebars"
+  },
+  {
+   "pn": "US20080054595A1",
+   "title": "Bicycle frame with a counter-rotating four bar linkage system"
+  },
+  {
+   "pn": "US20090025833A1",
+   "title": "Damping apparatus, use of a shape memory alloy and method for changing damping characteristics"
+  },
+  {
+   "pn": "WO2009027681A1",
+   "title": "Bicycle seat post"
+  },
+  {
+   "pn": "US7540516B2",
+   "title": "Machine for a floating handlebar system"
+  },
+  {
+   "pn": "US7581743B2",
+   "title": "Bicycle rear wheel suspension system with controlled variable shock rate"
+  },
+  {
+   "pn": "US20090226691A1",
+   "title": "Shape memory alloy cables"
+  },
+  {
+   "pn": "US7591475B1",
+   "title": "Simplified rear suspension for a bicycle or the like"
+  },
+  {
+   "pn": "USD614538S1",
+   "title": "Bike"
+  },
+  {
+   "pn": "US7722072B2",
+   "title": "Rear suspension system for a bicycle"
+  },
+  {
+   "pn": "US7722070B2",
+   "title": "System and method for connecting parts"
+  },
+  {
+   "pn": "US7798513B1",
+   "title": "Method and apparatus for training a person to ride a bicycle"
+  },
+  {
+   "pn": "US7822522B2",
+   "title": "Adaptive energy absorption system for a vehicle seat"
+  },
+  {
+   "pn": "US7874576B2",
+   "title": "Adjustable airbag systems for vehicles"
+  },
+  {
+   "pn": "US20110037210A1",
+   "title": "Stackable belleville spring"
+  },
+  {
+   "pn": "US8006993B1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "JP2011201378A",
+   "title": "Assembling structure for vehicle seat"
+  },
+  {
+   "pn": "US8053068B2",
+   "title": "Shape memory alloy composite material shock and vibration isolator devices"
+  },
+  {
+   "pn": "US20110285106A1",
+   "title": "Bicycle shock with extension arms"
+  },
+  {
+   "pn": "US20120018577A1",
+   "title": "Engine mounting with an adapted load/deformation curve"
+  },
+  {
+   "pn": "US8166626B2",
+   "title": "Method and a jig for mounting a stack of belleville springs"
+  },
+  {
+   "pn": "US8185988B2",
+   "title": "Grid spring mattress"
+  },
+  {
+   "pn": "US20120223504A1",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "CN202811955U",
+   "title": "Vibration isolator for belleville spring"
+  },
+  {
+   "pn": "US8464609B2",
+   "title": "Convertible, push-bicycle for a child"
+  },
+  {
+   "pn": "US8556284B2",
+   "title": "Sectional bicycle"
+  },
+  {
+   "pn": "US8585026B2",
+   "title": "Bifurcated spring system with strain control cams"
+  },
+  {
+   "pn": "US20140110979A1",
+   "title": "Suspension Systems and Methods for Bicycles"
+  },
+  {
+   "pn": "US20140174247A1",
+   "title": "Handlebar shock absorber"
+  },
+  {
+   "pn": "US8807585B2",
+   "title": "Seat tube assembly for a bicycle or the like"
+  },
+  {
+   "pn": "US20140265468A1",
+   "title": "Adjustable riding seat"
+  },
+  {
+   "pn": "US20140274582A1",
+   "title": "Training Equipment with Alternative Assembly Modules"
+  },
+  {
+   "pn": "US8919751B2",
+   "title": "Riveted diaphragm spring hysteresis package"
+  },
+  {
+   "pn": "US8925949B2",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US20150115569A1",
+   "title": "Bicycle rear suspension with a two axis wheel path"
+  },
+  {
+   "pn": "US9156521B2",
+   "title": "Bicycle frame rear suspension with flexing frame segment"
+  },
+  {
+   "pn": "US20150298580A1",
+   "title": "Vehicle seat slide device"
+  },
+  {
+   "pn": "CN103899704B",
+   "title": "A kind of damping adjustable shock isolation platform with accurate zero stiffness"
+  },
+  {
+   "pn": "US9194452B2",
+   "title": "High stiffness vibration damping apparatus, methods and systems"
+  },
+  {
+   "pn": "US20160009156A1",
+   "title": "Suspension isolation assemblies as well as suspension systems including same"
+  },
+  {
+   "pn": "US20160068085A1",
+   "title": "Directed impact absorption systems and methods"
+  },
+  {
+   "pn": "US20160075400A1",
+   "title": "Convertible motorized running cycle"
+  },
+  {
+   "pn": "US20160082870A1",
+   "title": "Seat suspension"
+  },
+  {
+   "pn": "US20160152290A1",
+   "title": "Saddle for bicycles or motorcycles"
+  },
+  {
+   "pn": "US9359036B2",
+   "title": "Folding bicycle"
+  },
+  {
+   "pn": "US9394950B1",
+   "title": "Short-beam negative stiffness elements"
+  },
+  {
+   "pn": "US9408428B2",
+   "title": "Force limiting device"
+  },
+  {
+   "pn": "US9550542B2",
+   "title": "Electric cycle"
+  },
+  {
+   "pn": "US9561834B2",
+   "title": "Link suspension system"
+  },
+  {
+   "pn": "US9669891B2",
+   "title": "Bicycle for children"
+  },
+  {
+   "pn": "US9714065B2",
+   "title": "Modifiable bicycle system"
+  },
+  {
+   "pn": "US9764788B1",
+   "title": "Compound vibration absorption assembly for bike saddle"
+  },
+  {
+   "pn": "US9821879B2",
+   "title": "Reciprocating rail movement suspension system"
+  },
+  {
+   "pn": "US9926033B1",
+   "title": "Handlebar shock absorbing device of bicycles"
+  },
+  {
+   "pn": "US9950760B2",
+   "title": "Multiple position bicycle seat post"
+  },
+  {
+   "pn": "US9981713B2",
+   "title": "Suspension device for bicycle front fork"
+  },
+  {
+   "pn": "US20180195570A1",
+   "title": "Adjustable negative stiffness systems"
+  },
+  {
+   "pn": "US20180195571A1",
+   "title": "Adjustable negative stiffness mechanisms"
+  },
+  {
+   "pn": "US10039953B2",
+   "title": "Cycle-type exercise equipment conversion apparatus and methods of converting thereof"
+  },
+  {
+   "pn": "US20180312086A1",
+   "title": "Lattice based seat cushion to improve comfort and vibration isolation"
+  },
+  {
+   "pn": "US20180339744A1",
+   "title": "Conversion Bicycle Apparatus"
+  },
+  {
+   "pn": "US10300974B1",
+   "title": "Balance bike conversion systems"
+  },
+  {
+   "pn": "US20190186588A1",
+   "title": "Vibration isolator mechanism with adjustable force-deflection characteristics"
+  },
+  {
+   "pn": "US20190186589A1",
+   "title": "Vibration isolator with series and/or parallel conical disc spring member arrangements"
+  },
+  {
+   "pn": "US20190186587A1",
+   "title": "Vibration isolator mechanism with adjustable force application mechanism"
+  },
+  {
+   "pn": "US10351206B2",
+   "title": "Vehicle terrain-tracking systems"
+  },
+  {
+   "pn": "US10532672B1",
+   "title": "Adjustable firmness seat suspension and seat incorporating the same"
+  },
+  {
+   "pn": "KR102106610B1",
+   "title": "Life boat for emergency escape"
+  },
+  {
+   "pn": "US20200238781A1",
+   "title": "Suspension having electrically-controllable material"
+  },
+  {
+   "pn": "US10766563B2",
+   "title": "Rail suspension with integral shock and dampening mechanism"
+  },
+  {
+   "pn": "US20200298732A1",
+   "title": "Vehicle seat with morphing portions"
+  },
+  {
+   "pn": "US10850785B2",
+   "title": "Balance bike conversion systems"
+  },
+  {
+   "pn": "CN112061292A",
+   "title": "Bicycle damping handlebar stem"
+  },
+  {
+   "pn": "US20200393013A1",
+   "title": "Shock Isolators Utilizing Multiple Disc Springs"
+  },
+  {
+   "pn": "US20210009228A1",
+   "title": "Squat bicycle"
+  },
+  {
+   "pn": "US10926830B2",
+   "title": "Vehicle suspension linkage"
+  },
+  {
+   "pn": "TWM612680U",
+   "title": "Spring mattress"
+  },
+  {
+   "pn": "US11040754B2",
+   "title": "Dampers for bicycle suspension components"
+  },
+  {
+   "pn": "US11173983B2",
+   "title": "Vehicle suspension linkage"
+  },
+  {
+   "pn": "US11242113B2",
+   "title": "Child's riding bike that converts between a balance bike and a pedal-powered bicycle"
+  },
+  {
+   "pn": "CN114033062A",
+   "title": "Self-resetting multidirectional shock insulation support"
+  },
+  {
+   "pn": "US11299231B2",
+   "title": "Steering structure for saddle riding vehicle"
+  },
+  {
+   "pn": "US11312445B2",
+   "title": "Coupled suspension system for bicycles"
+  },
+  {
+   "pn": "US20220145957A1",
+   "title": "Vibration Isolator with Zero Poisson's Ratio Outer Tube"
+  },
+  {
+   "pn": "US20220145958A1",
+   "title": "Vibration isolator with flexible housing"
+  },
+  {
+   "pn": "US20220144152A1",
+   "title": "Vehicle seat assembly incorporating quasi-zero/negative stiffness vibration isolators"
+  },
+  {
+   "pn": "US20220153370A1",
+   "title": "Bicycle saddle with vibration isolators"
+  },
+  {
+   "pn": "US11338711B1",
+   "title": "Lateral vibration isolator mechanism for vehicle seat back"
+  },
+  {
+   "pn": "US20220196109A1",
+   "title": "Vibration isolation for rotating machines"
+  },
+  {
+   "pn": "US20220196111A1",
+   "title": "Vibration isolation for rotating machines"
+  },
+  {
+   "pn": "US20220299084A1",
+   "title": "Vibration Isolator Pre-Load Mechanism"
+  },
+  {
+   "pn": "US20220299083A1",
+   "title": "Stacked Disk Spring Vibration Isolator with Increased Lateral Load Capacity"
+  },
+  {
+   "pn": "CN217575496U",
+   "title": "Four-connecting-rod double-shock-absorbing electric bicycle"
+  },
+  {
+   "pn": "US11565763B1",
+   "title": "Bicycle saddle with spring-based vibration isolation"
+  },
+  {
+   "pn": "US11603153B1",
+   "title": "Bicycle saddle with super elastic material member activated vibration isolation"
+  },
+  {
+   "pn": "US11628898B1",
+   "title": "Vibration isolation for bicycle saddle using super elastic material members"
+  },
+  {
+   "pn": "US11827299B2",
+   "title": "Bicycle saddle with spring-based vibration isolation"
+  },
+  {
+   "pn": "US20240083535A1",
+   "title": "Bicycle for ride practice and bike frame therefor"
+  },
+  {
+   "pn": "US20240199158A1",
+   "title": "Bicycle seat with vibration isolation"
+  },
+  {
+   "pn": "US20240253725A1",
+   "title": "Bicycle-assembly"
+  },
+  {
+   "pn": "US12134439B2",
+   "title": "Tilting suspension for a vehicle"
+  },
+  {
+   "pn": "US12246792B2",
+   "title": "Detachable pedal unit for bicycle and bicycle"
+  },
+  {
+   "pn": "US12337926B2",
+   "title": "Method and apparatus for stabilizing front fork suspension of a bike"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20250065972A1",
+   "title": "Positionable Seat Post Assembly"
+  }
+ ],
+ "events": [
+  {
+   "date": "2022-12-19",
+   "type": "filed",
+   "title": "Application filed by Toyota Motor Corp, Toyota Motor Engineering and Manufacturing North America Inc"
+  },
+  {
+   "date": "2022-12-19",
+   "type": "priority",
+   "title": "Priority to US18/084,195"
+  },
+  {
+   "date": "2023-12-14",
+   "type": "priority",
+   "title": "Priority to PCT/US2023/083964"
+  },
+  {
+   "date": "2024-06-20",
+   "type": "publication",
+   "title": "Publication of US20240199158A1"
+  },
+  {
+   "date": "2026-03-03",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2026-03-03",
+   "type": "publication",
+   "title": "Publication of US12565274B2"
+  },
+  {
+   "date": "2026-05-22",
+   "type": "reassignment",
+   "title": "Assigned to TOYOTA MOTOR ENGINEERING & MANUFACTURING NORTH AMERICA, INC."
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2044-03-25",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}
