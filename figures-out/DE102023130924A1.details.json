@@ -1,0 +1,87 @@
+{
+ "number": "DE102023130924A1",
+ "title": "Handle for bicycles",
+ "inventors": [
+  "Matthias Hochstein",
+  "Hubertus Tigges"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Internorm Kunststofftechnik Gmbh",
+  "Seiko Giken K.K., Tokyo",
+  "Klaus Mildenberger",
+  "Robert K. Gulotta",
+  "장완순",
+  "MG Components GmbH & Co. KG",
+  "Seiko Giken K.K., Tokyo",
+  "Klaus Mildenberger",
+  "Robert K. Gulotta"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "DE102023130924.2A",
+ "priority_date": "2023-11-08",
+ "filing_date": "2023-11-08",
+ "publication_date": "2025-05-08",
+ "grant_date": "",
+ "status": "Pending",
+ "expiry_events": [],
+ "abstract": "The invention relates to a handle (100) for a bicycle handlebar or the like, the grip (140) of which is movable in a radially, axially and/or torsional manner with dampened movement relative to a support (110) connected to the bicycle handlebar.",
+ "family": [
+  "DE102023130924A1",
+  "EP4805263A1",
+  "WO2025099016A1"
+ ],
+ "cites": [
+  {
+   "pn": "FR867659A",
+   "title": "Handle for cycles or similar devices"
+  },
+  {
+   "pn": "DE3111885A1",
+   "title": "VIBRATION DAMPER"
+  },
+  {
+   "pn": "DE102012110074A1",
+   "title": "Sprung bike handle especially in wing shape"
+  },
+  {
+   "pn": "US20180362111A1",
+   "title": "Bicycle Handlebar Cushioning Assembly"
+  }
+ ],
+ "cited_by": [],
+ "events": [
+  {
+   "date": "2023-11-08",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2023-11-08",
+   "type": "priority",
+   "title": "Priority to DE102023130924.2A"
+  },
+  {
+   "date": "2024-11-05",
+   "type": "priority",
+   "title": "Priority to EP24812694.8A"
+  },
+  {
+   "date": "2024-11-05",
+   "type": "priority",
+   "title": "Priority to PCT/EP2024/081231"
+  },
+  {
+   "date": "2025-05-08",
+   "type": "publication",
+   "title": "Publication of DE102023130924A1"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Pending"
+  }
+ ]
+}

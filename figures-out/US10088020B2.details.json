@@ -1,0 +1,459 @@
+{
+ "number": "US10088020B2",
+ "title": "Belt drive system",
+ "inventors": [
+  "Michael Cody"
+ ],
+ "assignee_original": [
+  "Gates Corp",
+  "Abb Schweiz Ag",
+  "Arntz Beteiligungs Gmbh & Co. Kg",
+  "Gregory A. Godsey",
+  "Gates Corporation",
+  "Gates Corporation",
+  "Contitech Antriebssysteme Gmbh",
+  "Saudi Arabian Oil Company",
+  "盖茨公司",
+  "Hacking Sean Colin",
+  "Hutchinson",
+  "Contitech Deutschland Gmbh",
+  "Contitech Deutschland Gmbh",
+  "Contitech Deutschland Gmbh",
+  "Contitech Deutschland Gmbh",
+  "Contitech Deutschland Gmbh",
+  "Contitech Deutschland Gmbh",
+  "苏州斯凯斯工业部件有限公司",
+  "Gates Corporation",
+  "深圳市健坤运动器材有限公司",
+  "Singer Mfg Co",
+  "Continental Gummi Werke Ag",
+  "Pic Design Corp",
+  "Charles T Beall",
+  "Sol A Levy Jr",
+  "Kiekhaefer Corp",
+  "Pig Design Corp",
+  "Outboard Marine Corp",
+  "Gates Rubber Co",
+  "Dayco Corp",
+  "W Berg",
+  "W Berg",
+  "Gates Rubber Co",
+  "J Lane",
+  "North American Rockwell",
+  "Gates Rubber Co",
+  "Potter Instrument Company, Inc.",
+  "International Harvester Company",
+  "Oy Tampella Ab",
+  "Unitta Co., Ltd.",
+  "Industrie Pirelli S.P.A.",
+  "The Goodyear Tire & Rubber Company",
+  "Kozachevsky Gennady G",
+  "Ernest Kleinebenne",
+  "Dahl Frank L",
+  "Breco Kunststoffverarbeitungs-Gmbh & Co. Kg",
+  "Kabushiki Kaisha Toshiba",
+  "Nikko Co., Ltd.",
+  "Tsubakimoto Chain Co.",
+  "Xerox Corporation",
+  "Sumitomo Rubber Industries, Ltd.",
+  "The Gates Corporation",
+  "The Gates Corporation",
+  "The Gates Corporation",
+  "Ebert Kettenspanntechnik Gmbh",
+  "The Gates Corporation",
+  "The Gates Corporation",
+  "Benchmark Drives GmbH & Co. KG",
+  "Ludwig Dierl",
+  "Trek Bicycle Corporation",
+  "Sram, Llc",
+  "Singer Mfg Co",
+  "Continental Gummi Werke Ag",
+  "Pic Design Corp",
+  "Charles T Beall",
+  "Sol A Levy Jr",
+  "Kiekhaefer Corp",
+  "Pig Design Corp",
+  "Outboard Marine Corp",
+  "Gates Rubber Co",
+  "Dayco Corp",
+  "W Berg",
+  "W Berg",
+  "North American Rockwell",
+  "Gates Rubber Co",
+  "J Lane",
+  "Gates Rubber Co",
+  "Potter Instrument Company, Inc.",
+  "International Harvester Company",
+  "Oy Tampella Ab",
+  "Unitta Co., Ltd.",
+  "Industrie Pirelli S.P.A.",
+  "The Goodyear Tire & Rubber Company",
+  "Kozachevsky Gennady G",
+  "Ernest Kleinebenne",
+  "Dahl Frank L",
+  "Breco Kunststoffverarbeitungs-Gmbh & Co. Kg",
+  "Kabushiki Kaisha Toshiba",
+  "Nikko Co., Ltd.",
+  "Tsubakimoto Chain Co.",
+  "Xerox Corporation",
+  "Sumitomo Rubber Industries, Ltd.",
+  "The Gates Corporation",
+  "The Gates Corporation",
+  "The Gates Corporation",
+  "Ludwig Dierl",
+  "The Gates Corporation",
+  "Ebert Kettenspanntechnik Gmbh",
+  "Trek Bicycle Corporation",
+  "Benchmark Drives GmbH & Co. KG",
+  "The Gates Corporation",
+  "Abb Schweiz Ag",
+  "Abb Schweiz Ag",
+  "Arntz Beteiligungs Gmbh & Co. Kg",
+  "Arntz Beteiligungs Gmbh & Co. Kg",
+  "Gregory A. Godsey",
+  "Grecal, Llc.",
+  "Gates Corporation",
+  "Gates Corporation"
+ ],
+ "assignee_current": [
+  "Gates Corp"
+ ],
+ "application": "US15/201,080",
+ "priority_date": "2016-07-01",
+ "filing_date": "2016-07-01",
+ "publication_date": "2018-10-02",
+ "grant_date": "2018-10-02",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2037-02-27",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A belt drive system comprising a belt having a plurality of longitudinally spaced belt teeth, the belt further comprising a longitudinal groove extending in the endless direction of the belt through the belt teeth, a sprocket comprising a plurality of sprocket teeth on an outer circumference of the sprocket, each of the sprocket teeth extending parallel to the rotation axis, and each sprocket tooth configured to be received between adjacent belt teeth, and a first planar fin extending from at least one side of a sprocket tooth, the first planar fin configured to cooperatively engage the longitudinal groove, the first planar fin extending in a direction normal to a sprocket axis of rotation, the first planar fin having a width no greater than 20% of a sprocket groove width (W).",
+ "family": [
+  "AU2017291326A1",
+  "AU2017291326B2",
+  "AU2018271340A1",
+  "AU2018271340B2",
+  "CA3025679A1",
+  "CA3025679C",
+  "CA3080457A1",
+  "CA3080457C",
+  "CN109311522A",
+  "CN109311522B",
+  "EP3478561A1",
+  "EP3478561B1",
+  "EP3486157A1",
+  "EP3486157B1",
+  "MX2018015669A",
+  "PT3478561T",
+  "PT3486157T",
+  "TW201807333A",
+  "TW201908624A",
+  "TWI646276B",
+  "TWI743419B",
+  "US10088020B2",
+  "US11092217B2",
+  "US20180003273A1",
+  "US20190003559A1",
+  "WO2018005231A1"
+ ],
+ "cites": [
+  {
+   "pn": "US2412114A",
+   "title": "Driving device"
+  },
+  {
+   "pn": "US2770977A",
+   "title": "Belt transmissions"
+  },
+  {
+   "pn": "US3026737A",
+   "title": "Belt transmission system"
+  },
+  {
+   "pn": "US3120409A",
+   "title": "Belt drive for track type tractor"
+  },
+  {
+   "pn": "US3156126A",
+   "title": "Positive belt drives"
+  },
+  {
+   "pn": "US3338107A",
+   "title": "Positive drive system"
+  },
+  {
+   "pn": "US3436801A",
+   "title": "Method of making geared pulley to eliminate burrs in pulley groove and to facilitate entry of belt into pulley"
+  },
+  {
+   "pn": "US3472563A",
+   "title": "Vehicle track"
+  },
+  {
+   "pn": "US3575474A",
+   "title": "Positive drive system for an endless track"
+  },
+  {
+   "pn": "US3722962A",
+   "title": "Drive sprocket"
+  },
+  {
+   "pn": "US3748917A",
+   "title": "Transmission belt"
+  },
+  {
+   "pn": "US3821906A",
+   "title": "Transmission belt"
+  },
+  {
+   "pn": "US3853016A",
+   "title": "Crop gathering belt"
+  },
+  {
+   "pn": "US3854272A",
+   "title": "Crop gathering belt"
+  },
+  {
+   "pn": "US3878734A",
+   "title": "Flexible power transmission belt"
+  },
+  {
+   "pn": "US3888132A",
+   "title": "Positive drive belt and system"
+  },
+  {
+   "pn": "US4027587A",
+   "title": "Pulley construction for high speed printer belt"
+  },
+  {
+   "pn": "US4072062A",
+   "title": "Self-cleaning sprocket"
+  },
+  {
+   "pn": "US4545778A",
+   "title": "Cog-belt-driven, noise-suppressed power transmission device"
+  },
+  {
+   "pn": "US4571224A",
+   "title": "Belt drive system"
+  },
+  {
+   "pn": "US4573953A",
+   "title": "Driving belt"
+  },
+  {
+   "pn": "US4634409A",
+   "title": "Idler pulley"
+  },
+  {
+   "pn": "US4846771A",
+   "title": "Cogged belt with reinforcing element in the form of corrugated band"
+  },
+  {
+   "pn": "US4846489A",
+   "title": "Pedal-driven vehicle"
+  },
+  {
+   "pn": "US4862757A",
+   "title": "Translatory drive linkage type of power transmission apparatus"
+  },
+  {
+   "pn": "US5013286A",
+   "title": "Belt drive comprising a toothed belt and a toothed pulley"
+  },
+  {
+   "pn": "US5230665A",
+   "title": "Driving force transmission apparatus, method for producing the same, and extendible structure therewith"
+  },
+  {
+   "pn": "US5484321A",
+   "title": "Radio-controlled track vehicles"
+  },
+  {
+   "pn": "US5908364A",
+   "title": "Chain drive mechanism having noise preventing structure"
+  },
+  {
+   "pn": "US6099427A",
+   "title": "Self-cleaning pulley device and toner image reproduction machine including same"
+  },
+  {
+   "pn": "US6848757B2",
+   "title": "Elastic crawler traveling apparatus and sprocket for crawler belt used in the same"
+  },
+  {
+   "pn": "USD544894S1",
+   "title": "Sprocket"
+  },
+  {
+   "pn": "USD545333S1",
+   "title": "Sprocket"
+  },
+  {
+   "pn": "USD592107S1",
+   "title": "Sprocket"
+  },
+  {
+   "pn": "DE102010020527A1",
+   "title": "Synchronous belt drive for use in mechanical- and vehicle construction, has positioning elements arranged along width direction of tooth gap base of tooth plate in head circle between teeth correspond to recesses of synchronous belt"
+  },
+  {
+   "pn": "US8136827B2",
+   "title": "Belt drive system"
+  },
+  {
+   "pn": "US8480109B1",
+   "title": "Belt drive system"
+  },
+  {
+   "pn": "DE102012104846A1",
+   "title": "Toothed wheel for belt drive for electric bicycle/e-bike, has toothed segment rotatably fixedly mounted at carrier part and including teeth and gaps, at which toothed belt engages, and carrier part including holes for mounting at shaft"
+  },
+  {
+   "pn": "US8979689B2",
+   "title": "Synchronous flat belt drive"
+  },
+  {
+   "pn": "US9222568B2",
+   "title": "Bicycle power train cogs"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20180355965A1",
+   "title": "Sprocket for a Synchronous Drive Belt System"
+  },
+  {
+   "pn": "US20210024172A1",
+   "title": "Belt drive"
+  },
+  {
+   "pn": "US11009100B2",
+   "title": "Helical belt assembly, method of use, and kit therefore"
+  },
+  {
+   "pn": "USD959337S1",
+   "title": "Spokes for sprocket"
+  },
+  {
+   "pn": "USD1138950S1",
+   "title": "Sprocket"
+  }
+ ],
+ "events": [
+  {
+   "date": "2016-07-01",
+   "type": "filed",
+   "title": "Application filed by Gates Corp"
+  },
+  {
+   "date": "2016-07-01",
+   "type": "priority",
+   "title": "Priority to US15/201,080"
+  },
+  {
+   "date": "2016-08-18",
+   "type": "reassignment",
+   "title": "Assigned to GATES CORPORATION"
+  },
+  {
+   "date": "2017-06-22",
+   "type": "priority",
+   "title": "Priority to PT177349438T"
+  },
+  {
+   "date": "2017-06-22",
+   "type": "priority",
+   "title": "Priority to PCT/US2017/038795"
+  },
+  {
+   "date": "2017-06-22",
+   "type": "priority",
+   "title": "Priority to CA3080457A"
+  },
+  {
+   "date": "2017-06-22",
+   "type": "priority",
+   "title": "Priority to CN201780037179.XA"
+  },
+  {
+   "date": "2017-06-22",
+   "type": "priority",
+   "title": "Priority to EP17734943.8A"
+  },
+  {
+   "date": "2017-06-22",
+   "type": "priority",
+   "title": "Priority to EP18211963.6A"
+  },
+  {
+   "date": "2017-06-22",
+   "type": "priority",
+   "title": "Priority to MX2018015669A"
+  },
+  {
+   "date": "2017-06-22",
+   "type": "priority",
+   "title": "Priority to AU2017291326A"
+  },
+  {
+   "date": "2017-06-22",
+   "type": "priority",
+   "title": "Priority to PT182119636T"
+  },
+  {
+   "date": "2017-06-22",
+   "type": "priority",
+   "title": "Priority to CA3025679A"
+  },
+  {
+   "date": "2017-06-29",
+   "type": "priority",
+   "title": "Priority to TW106121804A"
+  },
+  {
+   "date": "2017-06-29",
+   "type": "priority",
+   "title": "Priority to TW107142508A"
+  },
+  {
+   "date": "2018-01-04",
+   "type": "publication",
+   "title": "Publication of US20180003273A1"
+  },
+  {
+   "date": "2018-09-07",
+   "type": "priority",
+   "title": "Priority to US16/124,365"
+  },
+  {
+   "date": "2018-10-02",
+   "type": "publication",
+   "title": "Publication of US10088020B2"
+  },
+  {
+   "date": "2018-10-02",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2018-11-29",
+   "type": "priority",
+   "title": "Priority to AU2018271340A"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2037-02-27",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}
