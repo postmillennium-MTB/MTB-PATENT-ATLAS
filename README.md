@@ -6,7 +6,7 @@
 
 🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
 
-- **What it is:** An interactive timeline of mountain bike intellectual property: 1143 entries (patents, applications and a few inventions confirmed never patented) spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
+- **What it is:** An interactive timeline of mountain bike intellectual property: 1164 entries (patents, applications and a few inventions confirmed never patented) spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
 - **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are probably still in force.
 - **Languages:** English and French, switchable in the header.
 
@@ -57,10 +57,10 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 
 | | |
 |---|---|
-| **Total entries** | 1143 |
+| **Total entries** | 1164 |
 | **Year range** | 1869 – 2026 |
-| **Active patents** | 446 |
-| **Expired patents** | 633 |
+| **Active patents** | 448 |
+| **Expired patents** | 652 |
 | **Pending applications** | 38 |
 | **Confirmed no patent** | 12 |
 | **Status unknown** | 14 |
@@ -69,7 +69,7 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 | **Brands** | 299 |
 | **Named inventors** | 80 |
 | **Non-US jurisdictions** | 14 (AU, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, SE, TW, WO) |
-| **Verified entries** | 1090 |
+| **Verified entries** | 1111 |
 | **Medium confidence** | 20 |
 | **Draft / in progress** | 33 |
 
