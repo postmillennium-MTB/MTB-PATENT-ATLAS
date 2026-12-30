@@ -1,3 +1,0 @@
-{
-  "readme": "Set process for making a faint patent drawing bolder: `docs/drawing-cleanup.md` and `tools/clean_drawing.py`, which reproduces the ten drawings cleaned up on 2026-12-24 exactly. New record of every drawing that was changed, even slightly: `docs/drawing-changes.md` (233 earlier changes traced from the repo's history), kept up by a note in each pull request and a check. No card or drawing changed."
-}
