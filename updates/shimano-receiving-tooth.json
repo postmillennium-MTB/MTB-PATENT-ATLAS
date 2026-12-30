@@ -1,3 +1,8 @@
 {
-  "readme": "Shimano offset-tooth sprocket card (US 10,358,186): the summary now states the receiving tooth that claim 1 requires (engages the outer link plates, shorter than at least one of the first and second teeth). Read in the claim text on uspto.report. No tier change."
+  "readme": "Shimano offset-tooth sprocket card (US 10,358,186): the summary now states the receiving tooth that claim 1 requires (engages the outer link plates, shorter than at least one of the first and second teeth). Read in the claim text on uspto.report. No tier change. New compare panel (COMPARE_SETS) on that card, US 10,295,041 and US 10,359,106: one highlighted tooth detail per patent, side by side, each linking to its card, with a line saying they are separate applications filed in 2016 under one title. Details cropped from Figs. 8, 7 and 15; the orange is added.",
+  "whats_new": {
+    "go": "10359106",
+    "en": "Three look-alike Shimano chainring patents now show their differences side by side",
+    "fr": "Trois brevets de plateaux Shimano qui se ressemblent montrent maintenant leurs différences côte à côte"
+  }
 }

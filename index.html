@@ -865,6 +865,31 @@ main{max-width:880px;margin:0 auto;padding:var(--sp-4) var(--sp-4) var(--sp-8);
 .patent-fig details[open] summary{border-bottom:1px solid var(--card-border)}
 .patent-fig figcaption{padding:var(--sp-1) var(--sp-2);font-family:var(--font-mono);font-size:var(--fs-2xs);color:var(--ink-soft);border-top:1px solid var(--card-border);text-align:right}
 .patent-fig figcaption a{color:var(--primary);text-decoration:none}
+/* "Compare" panel (COMPARE_SETS): the same detail of a few sibling patents side
+   by side, shown on each of their cards. One row per patent on a phone, columns
+   from 640px. The pictures keep the sheet's white in every theme, like .patent-fig. */
+.cmp-set{margin-top:var(--sp-3);border:1px solid var(--card-border);border-radius:var(--radius);overflow:hidden;background:var(--surface);max-width:760px}
+.cmp-head{padding:var(--sp-2) var(--sp-3);background:var(--chip-bg);border-bottom:1px solid var(--card-border)}
+.cmp-title{font-size:var(--fs-base);font-weight:700;line-height:var(--lh-ui);color:var(--ink)}
+.cmp-intro{margin-top:var(--sp-1);font-size:var(--fs-md);line-height:var(--lh-body);color:var(--ink)}
+.cmp-item,.cmp-item.card-xref{color:var(--ink);font-weight:400;text-decoration:none}
+.cmp-item{display:grid;grid-template-columns:42% minmax(0,1fr);border-top:1px solid var(--card-border)}
+.cmp-item:first-child{border-top:0}
+.cmp-item img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;align-self:center;background:#fff}
+.cmp-pic{display:flex;background:#fff;border-right:1px solid var(--card-border)}
+.cmp-txt{padding:var(--sp-2) var(--sp-3);font-size:var(--fs-sm);line-height:var(--lh-body)}
+.cmp-lbl{display:block;font-size:var(--fs-base);font-weight:700;line-height:var(--lh-ui)}
+.cmp-num{display:block;margin-top:var(--sp-1);font-family:var(--font-mono);font-size:var(--fs-xs);color:var(--ink-soft)}
+a.cmp-item .cmp-num{color:var(--primary);font-weight:600;text-decoration:underline;text-underline-offset:2px}
+a.cmp-item:focus-visible{outline:2px solid var(--focus,var(--primary));outline-offset:-2px}
+.cmp-note{padding:var(--sp-1) var(--sp-3);border-top:1px solid var(--card-border);font-family:var(--font-mono);font-size:var(--fs-2xs);line-height:var(--lh-ui);color:var(--ink-soft)}
+.cmp-noimg .cmp-item{grid-template-columns:minmax(0,1fr)}
+@media(min-width:640px){
+  .cmp-list{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+  .cmp-item{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr;border-top:0;border-left:1px solid var(--card-border)}
+  .cmp-item:first-child{border-left:0}
+  .cmp-pic{border-right:0;border-bottom:1px solid var(--card-border)}
+}
 /* Facts strip: the first thing in an open card. A tinted panel so it reads as
    reference facts, apart from the story text under it. */
 .meta{display:flex;flex-wrap:wrap;gap:var(--sp-2) var(--sp-3);margin:0 0 var(--sp-3);padding:var(--sp-2);background:var(--chip-bg);border:1px solid var(--card-border);border-radius:8px;font-family:var(--font-mono);font-size:var(--fs-2xs)}
@@ -1650,6 +1675,7 @@ html[data-theme="gazette"]{
 [data-theme="gazette"] .cm-seg button[aria-pressed=true],[data-theme="gazette"] .cm-btn[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 [data-theme="gazette"] .cm-go{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 [data-theme="gazette"] .patent-fig{background:var(--paper);border:2px solid var(--ink);border-radius:0}
+[data-theme="gazette"] .cmp-set{border:2px solid var(--ink);border-radius:0}
 [data-theme="gazette"] .patent-fig img{mix-blend-mode:multiply}
 [data-theme="gazette"] .view-seg{background:transparent;border:2px solid var(--ink);border-radius:0}
 [data-theme="gazette"] .view-btn{border-radius:0;color:var(--ink)}
@@ -4626,6 +4652,7 @@ const T = {
     copyLink:"Copy link", shareX:"Share on X", shareFacebook:"Share on Facebook", shareReddit:"Share on Reddit", skipToAtlas:"Skip to the Atlas",
     copiedConfirm:"✓ Copied", copyLinkShown:"Copy the link shown",
     shareText:"MTB Patent Atlas — 1143 mountain bike patents and applications, 1869 to present.",
+    cmpHere:"this card",
     clearFilters:"Clear filters", linkMissingSearch:"That link points to an entry that has moved or been renamed. These are the closest matches.", linkMissingHome:"That link points to an entry that has moved or been renamed, so here is the Atlas home.", linkNoticeClose:"Dismiss", searchBest:"Best matches", searchRest:"Also mentioned", backToTheme:name=>`Back to ${name}`, tourKicker:n=>`Tour · ${n} stops`, tourGo:"Take the tour →", nbPill:"Not a bike", nbTitle:"Not a bike", nbKicker:n=>`Rabbit hole · ${n} patents`, nbIntro:"A side trip: patents from outside the bike world, picked because they are interesting.", nbBack:"← Back to the Atlas", nbWhyLbl:"Why I like it:", jonNoteLbl:"A note from Jon:", tourNextStop:"Next stop:", tourEnd:"Last stop on this tour.", tourBack:"Back to the rabbit holes",
     goingFreeSoonChip:"Expiring soon",
     goingFreeSoonTip:"Active patents whose estimated expiration falls within the next 2 years.",
@@ -4871,6 +4898,7 @@ const T = {
     copyLink:"Copier le lien", shareX:"Partager sur X", shareFacebook:"Partager sur Facebook", shareReddit:"Partager sur Reddit", skipToAtlas:"Aller à l'Atlas",
     copiedConfirm:"✓ Copié", copyLinkShown:"Copier le lien affiché",
     shareText:"MTB Patent Atlas — 1143 brevets et demandes de brevets liés au VTT, de 1869 à aujourd'hui.",
+    cmpHere:"cette fiche",
     clearFilters:"Effacer les filtres", linkMissingSearch:"Ce lien mène à une fiche déplacée ou renommée. Voici les résultats les plus proches.", linkMissingHome:"Ce lien mène à une fiche déplacée ou renommée : voici l'accueil de l'Atlas.", linkNoticeClose:"Fermer", searchBest:"Meilleurs résultats", searchRest:"Également mentionné", backToTheme:name=>`Retour au thème « ${name} »`, tourKicker:n=>`Parcours · ${n} étapes`, tourGo:"Suivre le parcours →", nbPill:"Hors vélo", nbTitle:"Hors vélo", nbKicker:n=>`Terrier · ${n} brevets`, nbIntro:"Une excursion : des brevets venus d'en dehors du monde du vélo, choisis parce qu'ils sont intéressants.", nbBack:"← Retour à l'Atlas", nbWhyLbl:"Pourquoi je l'aime :", jonNoteLbl:"Une note de Jon :", tourNextStop:"Étape suivante :", tourEnd:"Dernière étape de ce parcours.", tourBack:"Retour aux pistes",
     goingFreeSoonChip:"Expire bientôt",
     goingFreeSoonTip:"Brevets actifs dont l'expiration estimée survient dans les 2 prochaines années.",
@@ -6213,6 +6241,55 @@ function stripCardLinks(str){
 
 /* eraKey (optional) marks the first card of an era in the grid view, which has
    no era sections to carry the id the era bars scroll to. */
+/* ======== COMPARE PANEL (Jon, 2026-12-30) ========
+   A small side-by-side for separate patents that look alike: one detail
+   picture and one line per patent, shown on every card in the set, each panel
+   linking to its card. For sibling patents only; members of one family belong
+   on one card. Schema:
+     { title:{en,fr}, intro:{en,fr}, note:{en,fr},     // note: where the pictures come from
+       items:[{card:<cardRef>, src, alt:{en,fr}, label:{en,fr}, text:{en,fr}}] }
+   Pictures are 4:3 (800x600), named <patent>-tooth.png style in pictures4/.
+   tools/verify_data.js checks that every card and picture exists. */
+const COMPARE_SETS = [
+  {
+    title:{en:"Three Shimano patents, one chainring idea",fr:"Trois brevets Shimano, une même idée de plateau"},
+    intro:{en:"Shimano filed all three in 2016 under the same title. In each, one kind of tooth fits the chain's outer links and another fits its inner links. Each patent then claims a different detail, shown in orange. They are separate applications, not one patent family.",
+           fr:"Shimano a déposé les trois en 2016 sous le même titre. Dans chacun, un type de dent s'adapte aux maillons extérieurs de la chaîne et un autre aux maillons intérieurs. Chaque brevet revendique ensuite un détail différent, montré en orange. Ce sont des demandes distinctes, pas une seule famille de brevets."},
+    note:{en:"Details cropped from Figs. 7, 15 and 8 of the patents. The orange is added.",fr:"Détails tirés des Fig. 7, 15 et 8 des brevets. L'orange est ajouté."},
+    items:[
+      {card:"10295041", src:"pictures4/US10295041B2-tooth.png",
+       label:{en:"Beveled edge",fr:"Bord biseauté"},
+       text:{en:"A chamfer on the driving side of the narrow tooth guides the chain on smoothly.",fr:"Un chanfrein du côté entraînement de la dent étroite guide la chaîne en douceur."},
+       alt:{en:"Detail of Fig. 7 of US 10,295,041: a narrow tooth with the first chamfer 24 colored orange along its driving surface 22C",fr:"Détail de la Fig. 7 de l'US 10 295 041 : une dent étroite, le premier chanfrein 24 en orange le long de sa surface d'entraînement 22C"}},
+      {card:"10359106", src:"pictures4/US10359106B2-tooth.png",
+       label:{en:"Shorter tooth",fr:"Dent plus courte"},
+       text:{en:"The inner-link tooth stands only 1.5 to 2.9 mm above the line through the chain pins, to catch the chain sooner when it runs at an angle.",fr:"La dent des maillons intérieurs ne dépasse que de 1,5 à 2,9 mm la ligne des axes de la chaîne, pour saisir plus tôt une chaîne qui arrive de biais."},
+       alt:{en:"Detail of Fig. 15 of US 10,359,106: the short second tooth 26, colored orange above the reference line RL1, beside the taller first tooth 24",fr:"Détail de la Fig. 15 de l'US 10 359 106 : la seconde dent courte 26, en orange au-dessus de la ligne de référence RL1, à côté de la première dent plus haute 24"}},
+      {card:"10358186", src:"pictures4/US10358186B2-tooth.png",
+       label:{en:"Off-center teeth",fr:"Dents décentrées"},
+       text:{en:"The two kinds of teeth are centered on different lines, to hold the chain better and still shift. The orange band is the gap.",fr:"Les deux types de dents sont centrés sur des lignes différentes, pour mieux tenir la chaîne tout en permettant les passages. La bande orange est l'écart."},
+       alt:{en:"Detail of Fig. 8 of US 10,358,186: a second tooth 36 in cross-section with a first tooth behind it, and an orange band between their center planes CP12 and CP11",fr:"Détail de la Fig. 8 de l'US 10 358 186 : une seconde dent 36 en coupe devant une première dent, avec une bande orange entre leurs plans médians CP12 et CP11"}}
+    ]
+  }
+];
+function compareHTML(ref){
+  const set=COMPARE_SETS.find(c=>c.items.some(i=>i.card===ref));
+  if(!set) return "";
+  const pics=viewMode!=="text"; /* the text view loads no drawings */
+  const items=set.items.map(i=>{
+    const num=`US ${i.card.replace(/\B(?=(\d{3})+$)/g,state.lang==="fr"?"\u00a0":",")}`;
+    const here=i.card===ref;
+    const inner=`${pics?`<span class="cmp-pic"><img src="${escAttr(i.src)}" alt="${escAttr(tx(i.alt))}" width="800" height="600" loading="lazy" decoding="async"></span>`:""}
+      <span class="cmp-txt"><span class="cmp-lbl">${tx(i.label)}</span>${tx(i.text)}<span class="cmp-num">${num}${here?` · ${t("cmpHere")}`:" →"}</span></span>`;
+    return here?`<div class="cmp-item" aria-current="true">${inner}</div>`
+      :`<a class="cmp-item card-xref" href="#p=${encodeURIComponent(i.card)}" data-xref="${i.card}">${inner}</a>`;
+  }).join("");
+  return `<section class="cmp-set${pics?"":" cmp-noimg"}" aria-label="${escAttr(tx(set.title))}">
+    <div class="cmp-head"><div class="cmp-title">${tx(set.title)}</div><div class="cmp-intro">${tx(set.intro)}</div></div>
+    <div class="cmp-list">${items}</div>
+    ${pics?`<div class="cmp-note">${tx(set.note)}</div>`:""}
+  </section>`;
+}
 /* Standard lines by card type: an automatic reminder of what this kind of
    record does and does not mean, so it never has to be repeated by hand in
    each card's own s/w. At most two lines: one for the record type (design
@@ -6501,6 +6578,7 @@ function cardHTML(d,eraKey,part){
       </div>
       ${d.clever?`<p class="clever"><b>${t("cleverLbl")}</b> ${tx(d.clever)}</p>`:""}
       <p>${cardLinks(tx(d.s))}</p>
+      ${compareHTML(ref)}
       ${figHTML}
       ${linkHTML}
       ${d.w?`<p class="why">${t("whyItMatters")} ${cardLinks(tx(d.w))}</p>`:""}

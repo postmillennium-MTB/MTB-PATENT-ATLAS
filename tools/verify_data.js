@@ -355,6 +355,29 @@ console.log('card cross-links:', xrefs.length, '(all targets resolve)');
   }
 }
 
+/* Compare panels (COMPARE_SETS): every item must be a live card's headline
+   number, its picture must exist, and every text needs both languages. */
+{
+  const src = html.match(/const COMPARE_SETS = \[([\s\S]*?)\n\];/);
+  if (!src) hardFailures.push('COMPARE_SETS not found in index.html');
+  else {
+    const sets = eval('[' + src[1] + '\n]'), seen = new Set();
+    const two = f => f && f.en && f.fr;
+    sets.forEach(s => {
+      const k = (s.title && s.title.en) || '(untitled)';
+      if (!two(s.title) || !two(s.intro) || !two(s.note)) hardFailures.push(`compare set "${k}": title, intro and note need en and fr`);
+      s.items.forEach(i => {
+        if (D.filter(d => d.num === i.card).length !== 1) hardFailures.push(`compare set "${k}": card ${i.card} matches no single entry`);
+        if (seen.has(i.card)) hardFailures.push(`compare set "${k}": card ${i.card} is in two sets`);
+        seen.add(i.card);
+        if (!fs.existsSync(path.join(repoRoot, i.src))) hardFailures.push(`compare set "${k}": missing picture ${i.src}`);
+        if (!two(i.label) || !two(i.text) || !two(i.alt)) hardFailures.push(`compare set "${k}" ${i.card}: label, text and alt need en and fr`);
+      });
+    });
+    console.log(`compare sets: ${sets.length} (${seen.size} cards)`);
+  }
+}
+
 /* Card wording rules (docs/card-checklist.md; CLAUDE.md "Sourcing and wording").
    Reader-facing text states facts about the patent, never the research
    behind it: no "this pass", "was not read", "the user", "web search",
