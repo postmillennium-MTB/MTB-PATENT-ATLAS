@@ -307,3 +307,8 @@ Three kinds of older change left no trace and may be missing:
 | 2026-12-30 | [pictures4/US5975551A.1.png](../pictures4/US5975551A.1.png) | Turned 90° clockwise before it was added. |
 | 2026-12-30 | [pictures4/US5975551A.2.png](../pictures4/US5975551A.2.png) | Turned 90° clockwise before it was added. |
 | 2026-12-30 | [pictures4/US6092444A.1.png](../pictures4/US6092444A.1.png) | Turned 90° clockwise before it was added. |
+| 2026-12-30 | [pictures2/EP3359441B1.png](../pictures2/EP3359441B1.png) | Turned 90° clockwise. |
+| 2026-12-30 | [pictures/US10926830B2.1.png](../pictures/US10926830B2.1.png) | Turned 90° clockwise. |
+| 2026-12-30 | [pictures/US20170066501A1.2.png](../pictures/US20170066501A1.2.png) | Turned 90° clockwise. |
+| 2026-12-30 | [pictures/US20240158041A1.1.png](../pictures/US20240158041A1.1.png) | Turned 90° clockwise. |
+| 2026-12-30 | [pictures2/US9051021B2.1.png](../pictures2/US9051021B2.1.png) | Turned 90° clockwise. |
