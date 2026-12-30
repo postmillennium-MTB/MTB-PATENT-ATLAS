@@ -1,0 +1,99 @@
+{
+ "number": "US20240149970A1",
+ "title": "Vibration damper, bicycle fork, spring strut, and use of a vibration damper",
+ "inventors": [
+  "Michael Heyer",
+  "Hanno Luczak",
+  "Dennis Gundlach",
+  "Daniel Hansen"
+ ],
+ "assignee_original": [
+  "ThyssenKrupp AG",
+  "ThyssenKrupp Bilstein GmbH",
+  "Thyssenkrupp Ag",
+  "Thyssenkrupp Ag",
+  "Gilles Vautour",
+  "Stefan Deferme",
+  "Daimlerchrysler Ag",
+  "Thyssenkrupp Bilstein Suspension Gmbh",
+  "Shimano Inc., Sakai",
+  "Showa Corporation",
+  "ThyssenKrupp Bilstein GmbH",
+  "Zf Sachs Ag",
+  "Thyssenkrupp Bilstein Gmbh",
+  "Zf Friedrichshafen Ag",
+  "Trw Automotive Gmbh",
+  "Gilles Vautour",
+  "Stefan Deferme",
+  "Daimlerchrysler Ag",
+  "Thyssenkrupp Bilstein Suspension Gmbh",
+  "Shimano Inc., Sakai",
+  "Showa Corporation"
+ ],
+ "assignee_current": [
+  "ThyssenKrupp AG",
+  "ThyssenKrupp Bilstein GmbH"
+ ],
+ "application": "US18/384,793",
+ "priority_date": "2022-11-07",
+ "filing_date": "2023-10-27",
+ "publication_date": "2024-05-09",
+ "grant_date": "",
+ "status": "Pending",
+ "expiry_events": [],
+ "abstract": "A vibration damper with amplitude-dependent damping, with a cylindrical compensation space attached fluidically, in parallel to the vibration damper and is split by way of a displaceable separating piston, the vibration damper comprising a working piston, the working piston being received displaceably in a damper tube, the working piston dividing the damper tube into a first damping space and a second damping space, the separating piston being received axially displaceably in the compensation space, the separating piston dividing the compensation space into a first part space and a second part space, the first part space being connected fluidically to the first damping space, the second part space being connected fluidically to the damping space, the vibration damper being equipped with a throttle device for influencing the fluid flow between the first part space and the first damping space and/or between the second part space and the second damping space.",
+ "family": [
+  "CN117989265A",
+  "DE102022129375A1",
+  "US20240149970A1"
+ ],
+ "cites": [
+  {
+   "pn": "US5096026A",
+   "title": "Double-acting hydraulic piston"
+  },
+  {
+   "pn": "US20050056506A1",
+   "title": "Stroke dependent bypass"
+  },
+  {
+   "pn": "DE10360140A1",
+   "title": "Damping device for a motor vehicle"
+  },
+  {
+   "pn": "US20070125610A1",
+   "title": "Vibration damper having an amplitude-selective damping device"
+  },
+  {
+   "pn": "DE102008053092A1",
+   "title": "Bicycle suspension system, has adjusting body including surface area for contacting channel surface during closed position of damping unit, where surface area has form curved relative to main fluid flow direction"
+  },
+  {
+   "pn": "US20170058987A1",
+   "title": "Pressure damping device"
+  }
+ ],
+ "cited_by": [],
+ "events": [
+  {
+   "date": "2023-10-27",
+   "type": "filed",
+   "title": "Application filed by ThyssenKrupp AG, ThyssenKrupp Bilstein GmbH"
+  },
+  {
+   "date": "2024-05-09",
+   "type": "publication",
+   "title": "Publication of US20240149970A1"
+  },
+  {
+   "date": "2024-08-12",
+   "type": "reassignment",
+   "title": "Assigned to THYSSENKRUPP AG, THYSSENKRUPP BILSTEIN GMBH"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Pending"
+  }
+ ]
+}

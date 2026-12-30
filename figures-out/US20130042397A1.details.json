@@ -1,0 +1,795 @@
+{
+ "number": "US20130042397A1",
+ "title": "Helmet",
+ "inventors": [
+  "Peter Halldin"
+ ],
+ "assignee_original": [
+  "Mips AB",
+  "James Michael Johnston",
+  "Blake Henderson",
+  "Lionhead Helmet Intellectual Properties, Lp",
+  "Massimo Simonaggio",
+  "Mips Ab",
+  "Smid, Petr",
+  "Donald Edward Morgan",
+  "Lisa Ferrara",
+  "Oakley, Inc.",
+  "Sebastian Yoon",
+  "Bell Sports, Inc.",
+  "Peter G. MEADE",
+  "Tate Technology, Llc",
+  "American Doctors Online, Inc.",
+  "Microsoft Technology Licensing, Llc",
+  "Titon Corp., S.A.",
+  "Bell Sports, Inc.",
+  "Locatelli S.p.A.",
+  "Joseph A. Valentino, SR.",
+  "Diffusion Technology Research, LLC",
+  "Mips Ab",
+  "Mips Ab",
+  "Apex Biomedical Company, Llc",
+  "Lionhead Helmet Intellectual Properties, Lp",
+  "Trek Bicycle Corporation",
+  "Mips Ab",
+  "Leatt Corporation",
+  "Mips AB",
+  "Bell Sports, Inc.",
+  "Hexr Ltd",
+  "Bell Sports, Inc.",
+  "Mips Ab",
+  "Mips Ab",
+  "Globus (Shetland) Ltd.",
+  "Lionhead Helmet Intellectual Properties, Lp",
+  "Bell Sports, Inc.",
+  "Lionhead Helmet Intellectual Properties, Lp",
+  "WB Development Company, LLC",
+  "John Hooman Kasraei",
+  "Eurofoam S R L",
+  "Tianqi Technology Co (Ningbo) Ltd",
+  "Tianqi Technology Co (Ningbo) Ltd",
+  "Hexr Ltd",
+  "Lionhead Helmet Intellectual Properties, Lp",
+  "Daniel Eamon Abram",
+  "Mips Ab",
+  "Locatelli S.P.A.",
+  "Locatelli S.P.A.",
+  "Bell Sports, Inc.",
+  "ABUS August Bremicker Söhne KG",
+  "Hexr Ltd",
+  "Jason Christopher Wilson",
+  "George Tfe Scp",
+  "Titon Ideas Inc",
+  "Mips Ab",
+  "O·申普夫",
+  "6D头盔有限责任公司",
+  "6D Helmets, Llc",
+  "6D Helmets, Llc",
+  "6D Helmets, Llc",
+  "6D Helmets, Llc",
+  "Simon Fraser University",
+  "Bauer Hockey Corp.",
+  "Riddell, Inc.",
+  "Zedel",
+  "Xenith, Llc",
+  "Oliver Schimpf",
+  "Bell Sports, Inc.",
+  "Bell Sports, Inc.",
+  "Apex Biomedical Company Llc",
+  "Wesley W. O. Krueger",
+  "Wesley W. O. Krueger",
+  "Wesley W. O. Krueger",
+  "Wesley W. O. Krueger",
+  "Wesley W. O. Krueger",
+  "Wesley W. O. Krueger",
+  "Wesley W. O. Krueger",
+  "Wesley W. O. Krueger",
+  "Bell Sports, Inc.",
+  "University Of Washington Through Its Center For Commercialization",
+  "Bell Sports, Inc.",
+  "Uvex Sports Gmbh & Co. Kg",
+  "Bauer Hockey Corp.",
+  "Virginia Commonwealth University",
+  "Charles Owen And Company (Bow) Ltd",
+  "Bell Sports, Inc.",
+  "Carter J. Kovarik",
+  "Carter J. Kovarik",
+  "Bell Sports, Inc.",
+  "The Uab Research Foundation, Inc.",
+  "Pending System Gmbh & Co. Kg",
+  "Albert Williams",
+  "Albert Williams",
+  "University Of Washington",
+  "Nolangroup S.P.A.",
+  "Alphacore Tecnologia e Desenvolvimento de Capaceted S.A.",
+  "顶点生物医药有限责任公司",
+  "Mips Ab",
+  "Anomaly Action Sports S.r.l.",
+  "Anomaly Action Sports S R L",
+  "Bauer Hockey, Llc",
+  "中国科学院长春应用化学研究所",
+  "Brad W. Maloney",
+  "Brad W. Maloney",
+  "Mips Ab",
+  "Mips Ab",
+  "瑞典Poc公司",
+  "Wavecel, Llc",
+  "Mips Ab",
+  "John Sodec, Jr.",
+  "Titon Ideas, Inc.",
+  "Poc Sweden Ab",
+  "Mips Ab",
+  "Zhenghui Gu",
+  "帕克与钻石有限公司",
+  "Ku, Cheng-Huei",
+  "Bell Sports, Inc.",
+  "临泽县新世纪塑业有限责任公司",
+  "Ryan C. EILER",
+  "Thomas M. Stade",
+  "Alpinestars Res Srl",
+  "Mips Ab",
+  "Robert T. Bayer",
+  "Mips Ab",
+  "Mips Ab",
+  "Mips Ab",
+  "Louis Garneau Sports Inc.",
+  "Mips Ab",
+  "The United States Of America As Represented By The Secretary Of The Army",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Forhed Sprl",
+  "Specialized Bicycle Components, Inc.",
+  "Brian Timlick",
+  "豐閣行銷設計有限公司",
+  "Steven Benjamin Beckman",
+  "Mips Ab",
+  "Mips Ab",
+  "Mips Ab",
+  "Mips Ab",
+  "Mips Ab",
+  "Mips Ab",
+  "Mips Ab",
+  "Tianqi Technology Co (Ningbo) Ltd",
+  "Alpinestars Res Spa",
+  "Alpinestars Res Spa",
+  "Mips Ab",
+  "國立中正大學",
+  "SQlab GmbH",
+  "Sqlab Gmbh",
+  "Mips Ab",
+  "문승환",
+  "Draeger Safety Ag & Co. Kgaa",
+  "Mips Ab",
+  "Mips Ab",
+  "Mips Ab",
+  "Hexr Ltd",
+  "Studson, Inc.",
+  "Studson, Inc.",
+  "Studson, Inc.",
+  "Studson, Inc.",
+  "DoubleThree, LLC",
+  "Mips Ab",
+  "Centurion Safety Products Ltd",
+  "Mips Ab",
+  "George TFE SCP",
+  "George TFE SCP",
+  "Piers Christian Storey",
+  "Mips Ab",
+  "Mips Ab",
+  "Louis Garneau Sports Inc.",
+  "Univ Bologna Alma Mater Studiorum",
+  "Mips Ab",
+  "Mips Ab",
+  "Mips Ab",
+  "Dacy Pro Limited",
+  "Mips Ab",
+  "Mips Ab",
+  "Brainguard Technologies, Inc.",
+  "주식회사 로드원",
+  "DoubleThree, LLC",
+  "Autoliv Development Ab",
+  "Mips Ab",
+  "Studson, Inc.",
+  "Trek Bicycle Corporation",
+  "Plastidue S R L",
+  "이창민",
+  "Mips Ab",
+  "Mips Ab",
+  "Mips Ab",
+  "Mips Ab",
+  "Univ Bologna Alma Mater Studiorum",
+  "Daniel Eamon Abram",
+  "Mips Ab",
+  "Mips Ab",
+  "Plastidue S.r.l.",
+  "Mips Ab",
+  "Mips Ab",
+  "John W Lohrenz",
+  "Tetsuo Nomiyama",
+  "Griffiths William S",
+  "Du Pont Canada Inc.",
+  "Schultz Robert J",
+  "Liu Huei Yu",
+  "Tecno-Fluidos, S.L.",
+  "Kengo Nakayama",
+  "Neuroprevention Scandinavia Ab",
+  "Milliren Charles M",
+  "Mips Ab",
+  "Xenith, Llc",
+  "K.U. Leuven Research & Development",
+  "The University Of British Columbia",
+  "Sabic Innovative Plastics Ip B.V.",
+  "Mips Ab",
+  "Mine Safety Appliances Co",
+  "Joseph Buegeleisen Co",
+  "Gentex Corp",
+  "American Safety Equip",
+  "Nomiyama Tetsuo T",
+  "Ho; Chang H.",
+  "Phillips Kenneth D",
+  "Randemo, Inc.",
+  "Motherlode, L.L.C.",
+  "A.V.E.",
+  "New Max Srl",
+  "株式会社アライヘルメット",
+  "Future Foam Technology, Llc",
+  "김진길",
+  "Agv Spa",
+  "Phillips Helmets Ltd",
+  "Madey Steven M.",
+  "Dennis Piper",
+  "Lajos Fehervizy",
+  "John, Heinz",
+  "Bell Sports, Inc.",
+  "塚崎 文雄",
+  "Full90 Sports, Inc.",
+  "Meng-Fong Shieh",
+  "Artisent, Inc.",
+  "Yuitto:Kk",
+  "Андрей Анатольевич Гришин",
+  "Three Eleven Distrib Pty Ltd",
+  "Basf Aktiengesellschaft",
+  "章宏 中町",
+  "Daniel Garr",
+  "Государственное образовательное учреждение высшего профессионального образования \"Оренбургская государственная медицинская академия Федерального агентства по здравоохранению и социальному развитию\" (ГОУ ВПО ОрГМА Росздрава)",
+  "Qualcomm Incorporated",
+  "Mips Ab",
+  "陶氏环球技术有限责任公司",
+  "O·申普夫",
+  "John W Lohrenz",
+  "Tetsuo Nomiyama",
+  "Griffiths William S",
+  "Du Pont Canada Inc.",
+  "Schultz Robert J",
+  "Liu Huei Yu",
+  "Tecno-Fluidos, S.L.",
+  "Neuroprevention Scandinavia Ab",
+  "Kengo Nakayama",
+  "Milliren Charles M",
+  "K.U. Leuven Research & Development",
+  "Xenith, Llc",
+  "The University Of British Columbia",
+  "The University Of British Columbia",
+  "Mips Ab",
+  "Mips Ab",
+  "Mips Ab",
+  "Sabic Innovative Plastics Ip B.V.",
+  "James Michael Johnston",
+  "Lionhead Helmet Intellectual Properties, Lp",
+  "Lionhead Helmet Intellectual Properties, Lp",
+  "Lionhead Helmet Intellectual Properties, Lp",
+  "Lionhead Helmet Intellectual Properties, Lp",
+  "Lionhead Helmet Intellectual Properties, Lp",
+  "Lionhead Helmet Intellectual Properties, Lp",
+  "Lionhead Helmet Intellectual Properties, Lp",
+  "WB Development Company, LLC",
+  "Bell Sports, Inc.",
+  "Bell Sports, Inc.",
+  "Apex Biomedical Company, Llc",
+  "Blake Henderson",
+  "Sebastian Yoon",
+  "ミップス エービー",
+  "Mips Ab",
+  "Mips Ab",
+  "Massimo Simonaggio",
+  "Lisa Ferrara",
+  "Lisa Ferrara",
+  "American Doctors Online, Inc.",
+  "Leatt Corporation",
+  "Smid, Petr",
+  "Strategic Sports Limited",
+  "Donald Edward Morgan",
+  "Strategie Sports Limited",
+  "Oakley, Inc.",
+  "Oakley, Inc.",
+  "Bell Sports, Inc.",
+  "Bell Sports, Inc.",
+  "Bell Sports, Inc.",
+  "Bell Sports, Inc.",
+  "Bell Sports, Inc.",
+  "Bell Sports, Inc.",
+  "Mips Ab",
+  "Bell Sports, Inc.",
+  "Bell Sports, Inc.",
+  "Bell Sports, Inc.",
+  "Bell Sports, Inc.",
+  "Peter G. MEADE",
+  "Peter G. MEADE",
+  "Tate Technology, Llc",
+  "Tate Technology, Llc",
+  "Tate Technology, Llc",
+  "Mips Ab",
+  "Mips Ab",
+  "Mips AB",
+  "Microsoft Technology Licensing, Llc",
+  "Microsoft Technology Licensing, Llc",
+  "Titon Ideas, Inc.",
+  "Titon Corp., S.A.",
+  "Trek Bicycle Corporation",
+  "Trek Bicycle Corporation",
+  "Trek Bicycle Corporation",
+  "Trek Bicycle Corporation",
+  "Trek Bicycle Corporation",
+  "Locatelli S.p.A.",
+  "Locatelli S.P.A.",
+  "Diffusion Technology Research, LLC",
+  "Joseph A. Valentino, SR.",
+  "Diffusion Technology Research, LLC",
+  "Bell Sports, Inc.",
+  "Bell Sports, Inc.",
+  "Bell Sports, Inc.",
+  "Bell Sports, Inc.",
+  "Locatelli S.P.A.",
+  "Hexr Ltd",
+  "Globus (Shetland) Ltd.",
+  "Globus (Shetland) Ltd.",
+  "Lionhead Helmet Intellectual Properties, Lp",
+  "Lionhead Helmet Intellectual Properties, Lp",
+  "Mips Ab",
+  "Mips Ab",
+  "Mips Ab",
+  "Mips Ab",
+  "Mips Ab",
+  "Mips Ab",
+  "John Hooman Kasraei",
+  "Hexr Ltd",
+  "Daniel Eamon Abram",
+  "Lionhead Helmet Intellectual Properties, Lp",
+  "Tianqi Technology Co (Ningbo) Ltd",
+  "ABUS August Bremicker Söhne KG",
+  "Titon Ideas Inc",
+  "Lionhead Helmet Intellectual Properties, Lp",
+  "Eurofoam S R L",
+  "Eurofoam S.R.L.",
+  "Tianqi Technology Co (Ningbo) Ltd",
+  "George Tfe Scp",
+  "Jason Christopher Wilson",
+  "Lionhead Helmet Intellectual Properties, Lp",
+  "Hexr Ltd"
+ ],
+ "assignee_current": [
+  "Mips AB"
+ ],
+ "application": "US13/263,981",
+ "priority_date": "2010-05-07",
+ "filing_date": "2011-05-03",
+ "publication_date": "2013-02-21",
+ "grant_date": "2013-11-12",
+ "status": "Granted",
+ "expiry_events": [
+  {
+   "date": "2031-05-03",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A helmet comprising an energy absorbing layer ( 2 ) and a sliding facilitator ( 5 ) is provided. The sliding facilitator is provided inside of the energy absorbing layer ( 2 ). A method of manufacturing a helmet comprising a sliding facilitator is further provided. The method comprising the steps of: providing an energy absorbing layer in the mould, and providing a sliding facilitator contacting the energy absorbing layer.",
+ "family": [
+  "AU2011249110A1",
+  "AU2011249110B2",
+  "AU2011249110C1",
+  "BR112012028491A2",
+  "BR112012028491B1",
+  "CA2798542A1",
+  "CA2798542C",
+  "CN102905570A",
+  "CN102905570B",
+  "CN105661730A",
+  "CN105661730B",
+  "CN202019831U",
+  "DE202011110992U1",
+  "DE202011110995U1",
+  "EP2440082A1",
+  "EP2440082A4",
+  "EP2440082B1",
+  "EP2896308A1",
+  "EP2896308B1",
+  "EP3092912A1",
+  "EP3092912B1",
+  "EP3231306A1",
+  "EP3231306B1",
+  "EP3527098A2",
+  "EP3527098A3",
+  "EP3527098B1",
+  "ES2539702T3",
+  "ES2639618T3",
+  "ES2639647T3",
+  "ES2735204T3",
+  "ES2893406T3",
+  "JP2013529263A",
+  "JP2016196727A",
+  "JP2016196728A",
+  "JP2017160589A",
+  "JP2019105024A",
+  "JP5998126B2",
+  "JP6261145B2",
+  "JP6261146B2",
+  "JP6659619B2",
+  "JP6952734B2",
+  "KR101802490B1",
+  "KR101937078B1",
+  "KR101937079B1",
+  "KR101937080B1",
+  "KR20130115087A",
+  "KR20170132354A",
+  "KR20170132355A",
+  "KR20170132903A",
+  "MX2012012969A",
+  "NO2896308T3",
+  "NO3092912T3",
+  "NZ603948A",
+  "PH12012502201A1",
+  "PL2440082T3",
+  "PL3231306T3",
+  "PL3527098T3",
+  "PT2440082E",
+  "PT3231306T",
+  "PT3527098T",
+  "RU2012152550A",
+  "RU2564596C2",
+  "SE1050458A1",
+  "SE534868C2",
+  "TR201910062T4",
+  "US10212979B2",
+  "US10874160B2",
+  "US11291262B2",
+  "US20140096311A1",
+  "US20160113347A1",
+  "US20160316845A1",
+  "US20170231312A1",
+  "US20190116908A1",
+  "US20200397086A9",
+  "US20210076768A1",
+  "US8578520B2",
+  "US9603406B2",
+  "US9955745B2",
+  "WO2011139224A1",
+  "ZA201208952B"
+ ],
+ "cites": [
+  {
+   "pn": "US3039108A",
+   "title": "Protective helmet"
+  },
+  {
+   "pn": "US4012794A",
+   "title": "Impact-absorbing helmet"
+  },
+  {
+   "pn": "US4064565A",
+   "title": "Helmet structure"
+  },
+  {
+   "pn": "US4307471A",
+   "title": "Protective helmet"
+  },
+  {
+   "pn": "US4472472A",
+   "title": "Protective device"
+  },
+  {
+   "pn": "US5204998A",
+   "title": "Safety helmet with bellows cushioning device"
+  },
+  {
+   "pn": "US5815846A",
+   "title": "Resistant helmet assembly"
+  },
+  {
+   "pn": "US20010032351A1",
+   "title": "Helmet"
+  },
+  {
+   "pn": "US6658671B1",
+   "title": "Protective helmet"
+  },
+  {
+   "pn": "US7341776B1",
+   "title": "Protective foam with skin"
+  },
+  {
+   "pn": "US20100115686A1",
+   "title": "Apparatus at a protective helmet"
+  },
+  {
+   "pn": "US7774866B2",
+   "title": "Impact energy management method and system"
+  },
+  {
+   "pn": "US7930771B2",
+   "title": "Protective helmet"
+  },
+  {
+   "pn": "US8156569B2",
+   "title": "Protective helmet with movable outer shell relative to inner shell"
+  },
+  {
+   "pn": "US8182023B2",
+   "title": "Plastically deformable spring energy management systems and methods for making and using the same"
+  },
+  {
+   "pn": "US20130040524A1",
+   "title": "Intermediate Layer of Friction Decreasing Material"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20140090155A1",
+   "title": "Systems and methods for attenuating rotational acceleration of the head"
+  },
+  {
+   "pn": "US20140223641A1",
+   "title": "Helmet with custom foam liner and removable / replaceable layers of crushable energy absorption material"
+  },
+  {
+   "pn": "US9032558B2",
+   "title": "Helmet system"
+  },
+  {
+   "pn": "ITPD20130359A1",
+   "title": "HELMET STRUCTURE"
+  },
+  {
+   "pn": "US20160073723A1",
+   "title": "Connecting arrangement and helmet comprising such a connecting arrangement"
+  },
+  {
+   "pn": "EP3050449A1",
+   "title": "Helmet comprising energy-absorbing layer"
+  },
+  {
+   "pn": "US20160242484A1",
+   "title": "Pendulum Impact Damping System"
+  },
+  {
+   "pn": "US20160302496A1",
+   "title": "Composite devices and methods for providing protection against traumatic tissue injury"
+  },
+  {
+   "pn": "WO2016205757A1",
+   "title": "Sports helmet having modular components"
+  },
+  {
+   "pn": "US9545125B2",
+   "title": "Magnetic segmented sport equipment"
+  },
+  {
+   "pn": "WO2017100775A1",
+   "title": "Protective helmet with multiple energy management liners"
+  },
+  {
+   "pn": "US20170367427A1",
+   "title": "Zero impact head gear"
+  },
+  {
+   "pn": "US20180110281A1",
+   "title": "Helmet including magnetic suspension system"
+  },
+  {
+   "pn": "US10034511B1",
+   "title": "Athletic helmet with magnetic system"
+  },
+  {
+   "pn": "US20180341286A1",
+   "title": "Fit system using collapsible beams for wearable articles"
+  },
+  {
+   "pn": "WO2019073425A1",
+   "title": "Fluid-actuated impact protection system and method"
+  },
+  {
+   "pn": "US10271603B2",
+   "title": "Protective helmet with multiple pseudo-spherical energy management liners"
+  },
+  {
+   "pn": "EP3479714A1",
+   "title": "Protective helmet"
+  },
+  {
+   "pn": "US20190159541A1",
+   "title": "Protective helmet"
+  },
+  {
+   "pn": "US10342280B2",
+   "title": "Protective helmet"
+  },
+  {
+   "pn": "US10492557B2",
+   "title": "Helmet"
+  },
+  {
+   "pn": "US20200037690A1",
+   "title": "Helmet"
+  },
+  {
+   "pn": "US10834987B1",
+   "title": "Protective liner for helmets and other articles"
+  },
+  {
+   "pn": "US10869520B1",
+   "title": "Helmet"
+  },
+  {
+   "pn": "US10939720B2",
+   "title": "Cycling helmet"
+  },
+  {
+   "pn": "WO2021122388A1",
+   "title": "Connector"
+  },
+  {
+   "pn": "US11197511B2",
+   "title": "Helmet"
+  },
+  {
+   "pn": "EP3624625B1",
+   "title": "Helmet"
+  },
+  {
+   "pn": "US11304470B2",
+   "title": "Cycling helmet with rotational impact attenuation"
+  },
+  {
+   "pn": "US20220232924A1",
+   "title": "Helmet"
+  },
+  {
+   "pn": "US11510453B2",
+   "title": "Protective bicycle helmet with internal ventilation fit system comprising expanded connectors"
+  },
+  {
+   "pn": "WO2022248616A1",
+   "title": "Helmet"
+  },
+  {
+   "pn": "WO2022248619A1",
+   "title": "Helmet and device for helmet"
+  },
+  {
+   "pn": "US20220386730A1",
+   "title": "Safety helmet"
+  },
+  {
+   "pn": "US11547166B1",
+   "title": "Helmet"
+  },
+  {
+   "pn": "US20230086118A1",
+   "title": "Protective bicycle helmet with internal ventilation fit system comprising expanded connectors"
+  },
+  {
+   "pn": "US11641904B1",
+   "title": "Helmet"
+  },
+  {
+   "pn": "US11805826B2",
+   "title": "Personal impact protection device"
+  },
+  {
+   "pn": "US11930875B2",
+   "title": "Impact reduction system for personal protective devices"
+  },
+  {
+   "pn": "IT202200025137A1",
+   "title": "HELMET WITH FLOATING PADDING"
+  },
+  {
+   "pn": "US20240237777A1",
+   "title": "Helmet fit pad connector"
+  },
+  {
+   "pn": "US12102158B2",
+   "title": "Helmet coupler and helmet with helmet coupler"
+  },
+  {
+   "pn": "US20240334997A1",
+   "title": "Helmet with protective features"
+  },
+  {
+   "pn": "US12121095B1",
+   "title": "Helmet"
+  },
+  {
+   "pn": "US20250000192A1",
+   "title": "A novel protective helmet"
+  },
+  {
+   "pn": "US20250089837A1",
+   "title": "Connector"
+  },
+  {
+   "pn": "US12274324B2",
+   "title": "Protective helmet"
+  },
+  {
+   "pn": "US12279664B2",
+   "title": "Protective helmet"
+  },
+  {
+   "pn": "US12439991B2",
+   "title": "Impact attenuating helmet with inner and outer liner and securing attachment"
+  },
+  {
+   "pn": "US12439989B2",
+   "title": "Liner"
+  },
+  {
+   "pn": "WO2026022176A1",
+   "title": "Helmet, comprising a reactive layer and reusable connectors"
+  },
+  {
+   "pn": "US12593882B1",
+   "title": "Multipurpose bibs"
+  },
+  {
+   "pn": "US20260232065A1",
+   "title": "Helmet"
+  },
+  {
+   "pn": "EP4558001A4",
+   "title": "Shock absorption sub-arrangement for a helmet with elastomer component and/or temperature-activated engagement or disengagement mechanism and method for manufacturing therether"
+  }
+ ],
+ "events": [
+  {
+   "date": "2011-05-03",
+   "type": "filed",
+   "title": "Application filed by Mips AB"
+  },
+  {
+   "date": "2011-05-03",
+   "type": "priority",
+   "title": "Priority to US13/263,981"
+  },
+  {
+   "date": "2012-01-18",
+   "type": "reassignment",
+   "title": "Assigned to MIPS AB"
+  },
+  {
+   "date": "2013-02-21",
+   "type": "publication",
+   "title": "Publication of US20130042397A1"
+  },
+  {
+   "date": "2013-11-12",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2013-11-12",
+   "type": "publication",
+   "title": "Publication of US8578520B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2031-05-03",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ]
+}

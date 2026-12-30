@@ -1,0 +1,613 @@
+{
+ "number": "US7815207B2",
+ "title": "Rear wheel suspension system for a two-wheeled vehicle",
+ "inventors": [
+  "Christopher S. Currie"
+ ],
+ "assignee_original": [
+  "Individual",
+  "Sotto Llc",
+  "Sotto Llc",
+  "Sotto Llc",
+  "Arnel Marcelo Andal",
+  "Kang Alan H",
+  "Edward Alsop",
+  "Specialized Bicycle Components, Inc.",
+  "Christopher Canfield",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "USUL Corporation",
+  "Darrell W. Voss",
+  "Darrell W Voss",
+  "Darrell W Voss",
+  "Damon Madsen",
+  "Yeti Cyclying, Llc",
+  "Yeti Cycling, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Yeti Cycling, Llc",
+  "Damon Madsen",
+  "苏州锂智车业科技有限公司",
+  "Yeti Cycling, Llc",
+  "Darrell W Voss",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Promiles Snc",
+  "Mz Motor Co. Ltd.",
+  "Christopher Hudec",
+  "Canyon Bicycles Gmbh",
+  "Samuel Hu",
+  "Roger PISÀ CANYELLES",
+  "安驰达科技（天津）有限公司",
+  "Bultaco Compania Espanola Espa",
+  "Bolger Joseph E",
+  "Yamaha, Hatsudoki Kabushiki Kaisha",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Waugh David J",
+  "Mert Lawwill",
+  "Mert Lawwill",
+  "Gt Bicycles, Inc.",
+  "Gt Bicycles, Inc.",
+  "Otto Gally",
+  "Gt Bicycles, Inc.",
+  "Gt Bicycles, Inc.",
+  "Rockshox, Inc.",
+  "89908, Inc.",
+  "Outland Design Technologies, Inc.",
+  "Farris; Mark S.",
+  "Outland Design Techologies, Inc.",
+  "Schwinn Cycling & Fitness Inc.",
+  "Cannondale Corporation",
+  "Outback Bicycles, Inc.",
+  "Schwinn Cycling & Fitness Inc.",
+  "Busby; James S.",
+  "Busby; James S.",
+  "Gt Bicycles, Inc.",
+  "Schwinn Cycling & Fitness Inc.",
+  "Klein Bicycle Corporation",
+  "Sinclair; Christopher Jeffery",
+  "Merida Industry Co., Ltd.",
+  "Trek Bicycle Corporation",
+  "Peter Guenther",
+  "Trek Bicycle Corporation",
+  "James B. Klassen",
+  "Robert Torre",
+  "Anthony S. Ellsworth",
+  "Renault Sport",
+  "Maverick American Llc",
+  "Robin Tuluie",
+  "Paul Muser",
+  "Rocky Mountain Bicycles",
+  "David Weagle",
+  "Specialized Bicycle Components, Inc.",
+  "Ryan Michael Carroll",
+  "Atb Sales Limited",
+  "Felt Racing, Llc",
+  "Santa Cruz Bicycles, Inc.",
+  "Giant Manufacturing Co., Ltd.",
+  "Neal Tate Saiki",
+  "Manfred Gingl",
+  "Rocky Mountain Bicycles-A Division Of Procycle Group Inc.",
+  "Santa Cruz Bicycles, Inc.",
+  "Atb Sales Limited",
+  "Anthony S. Ellsworth",
+  "Lu Daniel T F",
+  "Ryan Michael Carroll",
+  "Giant Manufacturing Co., Ltd.",
+  "William Brand",
+  "Bultaco Compania Espanola Espa",
+  "Yamaha, Hatsudoki Kabushiki Kaisha",
+  "Bolger Joseph E",
+  "Honda Giken Kogyo Kabushiki Kaisha",
+  "Waugh David J",
+  "Mert Lawwill",
+  "Mert Lawwill",
+  "Otto Gally",
+  "89908, Inc.",
+  "Leitner; Horst",
+  "Specialized Bicycle Components, Inc.",
+  "Gt Bicycles, Inc.",
+  "Gt Bicycles, Inc.",
+  "Gt Bicycles, Inc.",
+  "Gt Bicycles, Inc.",
+  "Farris; Mark S.",
+  "Rockshox, Inc.",
+  "Outland Design Techologies, Inc.",
+  "James B. Klassen",
+  "Outland Design Technologies, Inc.",
+  "Santa Cruz Bicycles, Inc.",
+  "Schwinn Cycling & Fitness Inc.",
+  "Klein Bicycle Corporation",
+  "Schwinn Cycling & Fitness Inc.",
+  "Schwinn Cycling & Fitness Inc.",
+  "Busby; James S.",
+  "Cannondale Corporation",
+  "Peter Guenther",
+  "Renault Sport",
+  "Outback Bicycles, Inc.",
+  "Gt Bicycles, Inc.",
+  "Busby; James S.",
+  "Trek Bicycle Corporation",
+  "Trek Bicycle Corporation",
+  "Anthony S. Ellsworth",
+  "Anthony S. Ellsworth",
+  "Anthony S. Ellsworth",
+  "Anthony S. Ellsworth",
+  "Anthony S. Ellsworth",
+  "Paul Muser",
+  "Sinclair; Christopher Jeffery",
+  "Merida Industry Co., Ltd.",
+  "Robin Tuluie",
+  "Maverick American Llc",
+  "Maverick American Llc",
+  "Robert Torre",
+  "Rocky Mountain Bicycles",
+  "Atb Sales Limited",
+  "Ryan Michael Carroll",
+  "Ryan Michael Carroll",
+  "Manfred Gingl",
+  "Specialized Bicycle Components, Inc.",
+  "Neal Tate Saiki",
+  "David Weagle",
+  "David Weagle",
+  "David Weagle",
+  "Giant Manufacturing Co., Ltd.",
+  "Giant Manufacturing Co., Ltd.",
+  "Atb Sales Limited",
+  "Rocky Mountain Bicycles-A Division Of Procycle Group Inc.",
+  "Felt Racing, Llc",
+  "Santa Cruz Bicycles, Inc.",
+  "Lu Daniel T F",
+  "Yeti Cycling, Llc",
+  "Kang Alan H",
+  "Sotto Llc",
+  "Sotto Group LLC",
+  "Sotto Llc",
+  "Sotto Llc",
+  "Sotto, Llc",
+  "Sotto Group, Llc",
+  "Arnel Marcelo Andal",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Trek Bicycle Corporation",
+  "Edward Alsop",
+  "Christopher Canfield",
+  "Yeti Cyclying, Llc",
+  "USUL Corporation",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Darrell W Voss",
+  "Darrell W. Voss",
+  "Darrell W Voss",
+  "Darrell W Voss",
+  "Damon Madsen",
+  "Damon Madsen",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Specialized Bicycle Components, Inc.",
+  "Yeti Cycling, Llc",
+  "苏州锂智车业科技有限公司",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc",
+  "Yeti Cycling, Llc"
+ ],
+ "assignee_current": [
+  "Individual"
+ ],
+ "application": "US12/163,488",
+ "priority_date": "2007-06-28",
+ "filing_date": "2008-06-27",
+ "publication_date": "2010-10-19",
+ "grant_date": "2010-10-19",
+ "status": "Active",
+ "expiry_events": [
+  {
+   "date": "2028-12-19",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ],
+ "abstract": "A rear wheel suspension system for a two-wheeled vehicle is provided. The suspension system includes a rear frame pivotally connected to a main frame by at least an upper linkage and a lower linkage. The linkages are positioned such that the pivotal connection between the rear frame and the lower linkage is forward of the pivotal connection between the main frame and the lower linkage. Further, the rear wheel suspension system includes a biasing member such as a spring or shock absorber which allows the suspension to absorb impacts resulting from obstacles or irregularities in the surface of a terrain.",
+ "family": [
+  "US20090001686A1",
+  "US7815207B2"
+ ],
+ "cites": [
+  {
+   "pn": "US3917313A",
+   "title": "Motorcycle suspension system"
+  },
+  {
+   "pn": "US3974892A",
+   "title": "Motorcycle rear wheel suspension"
+  },
+  {
+   "pn": "US3982770A",
+   "title": "Bicycle suspension"
+  },
+  {
+   "pn": "US4505492A",
+   "title": "Rear suspension system for motorcycles"
+  },
+  {
+   "pn": "US4582343A",
+   "title": "Lightweight rear-wheel bicycle suspension"
+  },
+  {
+   "pn": "US4789174A",
+   "title": "Suspension bicycle"
+  },
+  {
+   "pn": "US5121937A",
+   "title": "Suspension bicycle"
+  },
+  {
+   "pn": "US5244224A",
+   "title": "Rocker arm rear suspension bicycle"
+  },
+  {
+   "pn": "US5306036A",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "US5354085A",
+   "title": "Sprung bicycle"
+  },
+  {
+   "pn": "US5409249A",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "US5441292A",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "US5452910A",
+   "title": "Rear wheel suspension for a bicycle and bicycle equipped therewith"
+  },
+  {
+   "pn": "US5509679A",
+   "title": "Rear suspension for bicycles"
+  },
+  {
+   "pn": "US5553881A",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "US5611557A",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US5628524A",
+   "title": "Bicycle wheel travel path for selectively applying chainstay lengthening effect and apparatus for providing same"
+  },
+  {
+   "pn": "US5725227A",
+   "title": "Suspension system for a bicycle"
+  },
+  {
+   "pn": "US5791674A",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US5921572A",
+   "title": "Continuously compensating bicycle suspension system"
+  },
+  {
+   "pn": "US5957473A",
+   "title": "Rear suspension bicycle"
+  },
+  {
+   "pn": "US6056307A",
+   "title": "Bicycle anti-dive braking system"
+  },
+  {
+   "pn": "US6073950A",
+   "title": "Bicycle with crank assembly suspension system"
+  },
+  {
+   "pn": "US6099010A",
+   "title": "Bicycle with crank assembly suspension system"
+  },
+  {
+   "pn": "US6102421A",
+   "title": "Rear suspension for a bicycle"
+  },
+  {
+   "pn": "US6109636A",
+   "title": "High efficiency bicycle frame suspension"
+  },
+  {
+   "pn": "US6131934A",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "US6161858A",
+   "title": "Mountain bike frame"
+  },
+  {
+   "pn": "US6164676A",
+   "title": "Variable reduction cross-linkage for rear suspension bicycle"
+  },
+  {
+   "pn": "US6199886B1",
+   "title": "Rear suspension system for bicycle"
+  },
+  {
+   "pn": "US6203042B1",
+   "title": "Bicycle rear suspension system providing relative rearward motion of rear axle"
+  },
+  {
+   "pn": "US6206397B1",
+   "title": "Bicycle wheel travel path for selectively applying chainstay lengthening effect and apparatus for providing same"
+  },
+  {
+   "pn": "US6283487B1",
+   "title": "Parallelogram bicycle suspension system"
+  },
+  {
+   "pn": "US6378885B1",
+   "title": "Bicycle suspension apparatus and related method"
+  },
+  {
+   "pn": "US6386568B1",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "US6450521B1",
+   "title": "Suspension system for a vehicle"
+  },
+  {
+   "pn": "US6581711B1",
+   "title": "Suspension assembly with compact design with low center of gravity application"
+  },
+  {
+   "pn": "US6755432B2",
+   "title": "Suspension system for bicycle"
+  },
+  {
+   "pn": "US6843494B2",
+   "title": "Rear suspension system for two-wheeled vehicles, particularly bicycles"
+  },
+  {
+   "pn": "US20050067810A1",
+   "title": "Bicycle suspension systems"
+  },
+  {
+   "pn": "US6880847B2",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "US6886846B2",
+   "title": "Rear bicycle suspension"
+  },
+  {
+   "pn": "US6969081B2",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "US7066481B1",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "USRE39159E1",
+   "title": "Bicycle wheel travel path for selectively applying chainstay lengthening effect and apparatus for providing same"
+  },
+  {
+   "pn": "US20060181053A1",
+   "title": "Bicycle suspension system"
+  },
+  {
+   "pn": "US7100930B2",
+   "title": "Bicycle rear suspension system"
+  },
+  {
+   "pn": "US7104562B2",
+   "title": "Cantilever rear suspension for a bicycle"
+  },
+  {
+   "pn": "US7216883B2",
+   "title": "Bicycle with rear suspension"
+  },
+  {
+   "pn": "US20070108725A1",
+   "title": "Bicycle rear wheel suspension system with controlled variable shock rate"
+  },
+  {
+   "pn": "US7240912B2",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "US7296815B2",
+   "title": "Bicycle suspension apparatus and related method"
+  },
+  {
+   "pn": "US20080054595A1",
+   "title": "Bicycle frame with a counter-rotating four bar linkage system"
+  },
+  {
+   "pn": "US7350797B2",
+   "title": "Rear bicycle suspension"
+  },
+  {
+   "pn": "US7566066B2",
+   "title": "Bicycle rear suspension system"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20090261556A1",
+   "title": "Bicycle Rear Suspension System Linkage"
+  },
+  {
+   "pn": "US20090261557A1",
+   "title": "Bicycle Rear Suspension System"
+  },
+  {
+   "pn": "US20110018228A1",
+   "title": "Bicycle Rear Suspension Linkage"
+  },
+  {
+   "pn": "US20110140387A1",
+   "title": "Suspension System for Chain-Driven or Belt-Driven Vehicles"
+  },
+  {
+   "pn": "US8136829B1",
+   "title": "Force channelling centralization mountain bike and frame"
+  },
+  {
+   "pn": "US20130093160A1",
+   "title": "Adjustable Geometry Bicycle Rear Wheel Suspension System"
+  },
+  {
+   "pn": "US8622411B1",
+   "title": "Bicycle frame"
+  },
+  {
+   "pn": "US9061729B2",
+   "title": "Suspension system for wheeled vehicles"
+  },
+  {
+   "pn": "US10293881B2",
+   "title": "Rear suspension system for a bicycle"
+  },
+  {
+   "pn": "US10343742B2",
+   "title": "Link suspension system"
+  },
+  {
+   "pn": "US20190225291A1",
+   "title": "Bicycle with suspended crank and saddle"
+  },
+  {
+   "pn": "US10457348B2",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "US10457349B2",
+   "title": "Vehicle component"
+  },
+  {
+   "pn": "US10618595B2",
+   "title": "Vehicle"
+  },
+  {
+   "pn": "US10723410B2",
+   "title": "Vehicle"
+  },
+  {
+   "pn": "US10745078B2",
+   "title": "Rear wheel suspension system for a two-wheeled vehicle"
+  },
+  {
+   "pn": "US10766563B2",
+   "title": "Rail suspension with integral shock and dampening mechanism"
+  },
+  {
+   "pn": "US10822048B2",
+   "title": "Reciprocating rail movement suspension system"
+  },
+  {
+   "pn": "US10850796B2",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "US10850798B2",
+   "title": "Bicycle rear suspension"
+  },
+  {
+   "pn": "US10926830B2",
+   "title": "Vehicle suspension linkage"
+  },
+  {
+   "pn": "US10933941B2",
+   "title": "Rear wheel suspension system for a two-wheeled vehicle"
+  },
+  {
+   "pn": "WO2021114292A1",
+   "title": "Shock-absorbing bicycle"
+  },
+  {
+   "pn": "US11173983B2",
+   "title": "Vehicle suspension linkage"
+  },
+  {
+   "pn": "US11548587B2",
+   "title": "Vehicle"
+  },
+  {
+   "pn": "US12077241B2",
+   "title": "Multi-body vehicle suspension linkage"
+  },
+  {
+   "pn": "US12145684B2",
+   "title": "Constrained multiple instantaneous velocity center linkage assembly for vehicle suspension"
+  },
+  {
+   "pn": "US12384484B2",
+   "title": "Integrated motor mount and suspension pivot"
+  },
+  {
+   "pn": "US12522316B2",
+   "title": "Vehicle suspension linkage"
+  },
+  {
+   "pn": "US12617488B2",
+   "title": "Two-wheeled vehicle with configurable idler"
+  }
+ ],
+ "events": [
+  {
+   "date": "2008-06-27",
+   "type": "filed",
+   "title": "Application filed by Individual"
+  },
+  {
+   "date": "2008-06-27",
+   "type": "priority",
+   "title": "Priority to US12/163,488"
+  },
+  {
+   "date": "2009-01-01",
+   "type": "publication",
+   "title": "Publication of US20090001686A1"
+  },
+  {
+   "date": "2010-10-19",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2010-10-19",
+   "type": "publication",
+   "title": "Publication of US7815207B2"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Active"
+  },
+  {
+   "date": "2028-12-19",
+   "type": "legal-status",
+   "title": "Adjusted expiration"
+  }
+ ]
+}
