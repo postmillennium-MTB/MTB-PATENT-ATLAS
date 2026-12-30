@@ -4,6 +4,7 @@
     python3 tools/test_clean_drawing.py
 """
 import sys
+import tempfile
 from pathlib import Path
 
 import numpy as np
@@ -37,6 +38,14 @@ for s, width in ((0, 1), (1, 3), (2, 5)):
     check(f"strength {s} makes a 1 px line {width} px wide", ink(c.thicken(img, s))[30].sum() == width)
 check("thickening never removes ink", bool((ink(c.thicken(img, 1)) >= ink(img)).all()))
 check("blank paper stays blank", not ink(c.thicken(paper(40, 40)[0], 2)).any())
+
+# a European sheet stored as a negative comes out as black lines on white
+with tempfile.TemporaryDirectory() as tmp:
+    neg = Image.new("L", (1800, 2400), 0)
+    ImageDraw.Draw(neg).line([(200, 200), (1600, 2200)], fill=255, width=6)
+    neg.save(f"{tmp}/neg.pdf", resolution=300)
+    sheet, _ = c.scan_from_pdf(Path(tmp) / "neg.pdf", 1)
+    check("a negative sheet is turned back to black on white", 200 < np.asarray(sheet).mean() < 255)
 
 # size
 check("a wide drawing is shrunk to 1400 px", c.finish(paper(2800, 1000)[0]).size == (1400, 500))

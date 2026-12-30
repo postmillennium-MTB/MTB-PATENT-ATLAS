@@ -112,6 +112,10 @@ def scan_from_pdf(pdf, page):
             sys.exit(f"error: page {page} of {pdf} gave no picture")
         img = Image.open(files[0]).convert("L")
         img.load()
+    # European PDFs store the sheet as a stencil, which comes out as a negative:
+    # white lines on black. A drawing sheet is mostly paper, so turn it back.
+    if np.asarray(img).mean() < 100:
+        img = ImageOps.invert(img)
     return img, how
 
 
