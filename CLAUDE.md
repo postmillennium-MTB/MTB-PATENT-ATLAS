@@ -92,6 +92,11 @@ For his usual "batches of 7" request, see *Batches of 7* below instead.
    reference numerals, in both languages.
    **Look at every drawing:** if a figure or its printed header sits sideways,
    rotate it with `tools/rotate_picture.py` (see `docs/card-checklist.md`).
+   **Look too faint?** `docs/drawing-cleanup.md` is the set process for making
+   lines bolder (`tools/clean_drawing.py`). Don't improvise another.
+   **Every change to a drawing, even slight, is noted** (Jon, 2026-12-30). Those
+   two tools write the note (`updates/drawing-<name>.json`; commit it); for any
+   other change run `tools/drawing_note.py`. The record is `docs/drawing-changes.md`.
 4. **Write the card** from `card.json`, following `docs/card-checklist.md`
    (facts, brand-first title, `hook`, `clever`, `s`, `w`, images). Place it
    next to related cards (`entry.js near`). Register new `who[]` names in
@@ -247,6 +252,8 @@ never hand-drawn. Details: "Icons" in `docs/reference.md`.
 |---|---|
 | A registry (`LANDING_THEMES`, `RABBIT_HOLES`, tours, `LINKAGE_MODELS`, `SEARCH_SYNONYMS`, `WHATS_NEW`…) | "Registries" in `docs/reference.md`, then the comment above it in `index.html` |
 | Match tab, citation tab, card link pages, thumbnails | "File map" in `docs/reference.md`; `tools/README.md` |
+| "Clean up this drawing", "make the lines bolder", "which drawings are faint" | `docs/drawing-cleanup.md` |
+| Which drawings were changed, and how | `docs/drawing-changes.md` |
 | Expiry-rule reasoning | "Expiration rule" in `docs/reference.md`; `tools/patent_term.js` |
 | A lead or a dead end | `RESEARCH_QUEUE.md` (check it before researching) |
 | Larger review | "Periodic audit checklist" in `docs/reference.md` |

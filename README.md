@@ -224,6 +224,7 @@ Patent drawings are in **`pictures/`**, **`pictures2/`**, **`pictures3/`** and *
 - **New bike drawings go in `pictures4/`.** A card's image path names the folder its file is in (`pictures4/US1234567A.png`).
 - A drawing uploaded to `pictures/` by mistake still works, but a check on every upload (**Drawings folder check** in the Actions tab) shows a warning so it can be moved.
 - Thumbnails stay together in `pictures/thumbs/`, named after the drawing, so a file name must be unique across all the drawing folders.
+- **Changed drawings are on record.** Every drawing that was cleaned up, turned or otherwise modified, even slightly, is listed with what was done in [`docs/drawing-changes.md`](docs/drawing-changes.md). Nothing was redrawn: a clean-up only thickens the lines already in the patent's scan. The set process is in [`docs/drawing-cleanup.md`](docs/drawing-cleanup.md); to use it, ask Claude to "clean up the drawing on this card".
 - Each folder should stay under about 600 files; `node tools/verify_data.js` notes it when one gets close. Start `pictures5/` when `pictures4/` nears 600. Non-bike drawings live in `pictures-not-a-bike/`.
 
 ---

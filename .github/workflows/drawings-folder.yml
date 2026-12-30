@@ -7,17 +7,22 @@
 # is in), so this only warns -- it never fails the run. The warning shows on the
 # run's Summary page and as an annotation.
 
+# Second job (added 2026-12-30): every change to an existing drawing, however
+# slight, is written down in docs/drawing-changes.md. A pull request that
+# changes one without a note fails here and the message says how to add it. An
+# upload straight to main (GitHub's web page) only gets a warning.
+
 name: Drawings folder check
 
 on:
   pull_request:
     branches: [main]
     paths:
-      - "pictures/**"
+      - "pictures*/**"
   push:
     branches: [main]
     paths:
-      - "pictures/**"
+      - "pictures*/**"
 
 permissions:
   contents: read
@@ -44,3 +49,14 @@ jobs:
           else
             echo "No new files in pictures/."
           fi
+
+  notes:
+    runs-on: ubuntu-latest
+    steps:
+      # two commits deep: HEAD^1 is main (pull request) or main before the push
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Every changed drawing has a note
+        run: node tools/check_drawing_notes.js --base HEAD^1 ${{ github.event_name == 'push' && '--warn' || '' }}

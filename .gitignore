@@ -7,3 +7,6 @@ tools/node_modules
 # PR silently empty while every step still reports success. Its candidates
 # are meant to be deleted by hand once the chosen figure has been renamed
 # into pictures/, not kept out of git in the first place.
+
+# Previews from tools/clean_drawing.py: look at them, then --out writes the chosen one.
+clean-out/

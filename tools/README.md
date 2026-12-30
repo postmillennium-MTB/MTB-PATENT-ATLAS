@@ -134,6 +134,30 @@ opens a pull request with whatever is new. Until that PR is merged the page
 still works: a card whose thumbnail is missing loads the full-size drawing.
 That workflow has not yet run on GitHub; the first real run is its test.
 
+## `clean_drawing.py` — making a faint drawing bolder
+
+Takes a figure out of the patent PDF at full scan size, thickens its lines
+evenly and saves it at card size. It previews three strengths and circles any
+small gap that filled in or got pinched shut (a 6 that would read as an 8); nothing is written to a drawings folder until
+`--strength N --out <file>`. When to use it, how to choose and what never to
+do: `docs/drawing-cleanup.md`. Needs Pillow, numpy and poppler-utils.
+
+```bash
+python3 tools/clean_drawing.py US10850799B2 --url <pdf link> --page 7 --rotate cw   # preview in clean-out/
+python3 tools/clean_drawing.py --survey 30      # the faintest lead drawings
+python3 tools/test_clean_drawing.py             # self-test, no network
+```
+
+## `drawing_note.py` / `check_drawing_notes.js` — the record of changed drawings
+
+Every change to a drawing is listed in `docs/drawing-changes.md`.
+`clean_drawing.py` and `rotate_picture.py` call `drawing_note.py`, which writes
+`updates/drawing-<name>.json`; `apply_updates.js` turns it into a row after the
+merge. `check_drawing_notes.js` fails a pull request that changes an existing
+drawing without a note (`drawings-folder.yml` runs it, and so does
+`verify_data.js` where git can see `main`). A drawing uploaded over an old one
+straight on `main` only gets a warning.
+
 ## `fetch_patent_figure.py` — patent drawings, semi-automated
 
 Replaces the mechanical half of adding a drawing: find the PDF, work out which
