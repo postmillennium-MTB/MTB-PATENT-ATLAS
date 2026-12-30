@@ -1,0 +1,253 @@
+{
+ "number": "US6708999",
+ "title": "Indicator for a bicycle suspension system for indicating travel of the suspension system",
+ "inventors": [
+  "Jeffrey J. Baltes",
+  "Mark J. Norris",
+  "Kevin F. Wesling"
+ ],
+ "assignee_original": [
+  "SRAM LLC",
+  "Perry Eugene D",
+  "Rekluse Motor Sports",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Jimmy Francis Elizaga",
+  "林威廷",
+  "Brent Lorscheider",
+  "Decathlon",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Brent Lorscheider",
+  "Brent Lorscheider",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Canyon Bicycles Gmbh",
+  "Marzocchi S.P.A.",
+  "Marzocchi S.P.A.",
+  "株式会社ショーワ",
+  "Itochu Corp",
+  "章妙法",
+  "Marco Volz",
+  "Marzocchi S.P.A.",
+  "Marzocchi S.P.A.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Perry Eugene D",
+  "Rekluse Motor Sports, Inc",
+  "Rekluse Motor Sports",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Fox Factory, Inc.",
+  "Brent Lorscheider",
+  "Brent Lorscheider",
+  "Jimmy Francis Elizaga",
+  "林威廷",
+  "Decathlon",
+  "Decathlon",
+  "Brent Lorscheider",
+  "Fox Factory, Inc."
+ ],
+ "assignee_current": [
+  "SRAM LLC"
+ ],
+ "application": "US10/065,941",
+ "priority_date": "2002-12-02",
+ "filing_date": "2002-12-02",
+ "publication_date": "2004-03-23",
+ "grant_date": "2004-03-23",
+ "status": "Expired - Lifetime",
+ "expiry_events": [
+  {
+   "date": "2022-12-02",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "A bicycle suspension system that includes an indicator for displaying the travel of a bicycle suspension system in response to an applied load. The system includes an inner tube telescopically engaging with the outer tube along an axis. A biasing mechanism biases the inner and outer tube apart from each other along the axis. The indicator is disposed along a length of the inner and outer tubes. The indicator may include a plurality of markings on the inner tube and a pointer on the outer tube. Each marking corresponds to a distance that the inner and outer tubes may be displaced relative to each other. The suspension system may include an adjustment mechanism that adjusts the distance the inner and outer tubes may be displaced relative to each other in response to an applied load. The rider may select the desired travel by actuating the adjustment mechanism to align the marking corresponding to the desired travel with the pointer. The indicator allows the rider to easily determine and select the travel of the suspension system without having to use a separate measuring device.",
+ "family": [
+  "CN100542878C",
+  "CN1714021A",
+  "DE60306805D1",
+  "DE60306805T2",
+  "EP1567408A1",
+  "EP1567408B1",
+  "US6708999B1",
+  "WO2004050463A1"
+ ],
+ "cites": [
+  {
+   "pn": "US6042091A",
+   "title": "Shock absorber"
+  },
+  {
+   "pn": "US6260832B1",
+   "title": "Shock absorber with adjustable compression and rebound"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20060243526A1",
+   "title": "Scaffold locking mechanism with tension indicator"
+  },
+  {
+   "pn": "US20080067861A1",
+   "title": "Retrofit adjustable eccentric front motorcycle axle"
+  },
+  {
+   "pn": "US20080179796A1",
+   "title": "Travel control for a gas spring and gas spring having very short travel modes"
+  },
+  {
+   "pn": "US20110204549A1",
+   "title": "Gas spring curve control in an adjustable volume gas pressurized device"
+  },
+  {
+   "pn": "GB2510103A",
+   "title": "Suspension play indicator"
+  },
+  {
+   "pn": "CN103991502A",
+   "title": "bicycle shock absorber"
+  },
+  {
+   "pn": "US9145029B2",
+   "title": "Double-step offset axle"
+  },
+  {
+   "pn": "US20160167730A1",
+   "title": "Telescopic suspension device fitted with a pretension tracking system"
+  },
+  {
+   "pn": "US9415653B2",
+   "title": "Gas spring with travel control"
+  },
+  {
+   "pn": "US9567029B2",
+   "title": "Integrated and self-contained suspension assembly having an on-the-fly adjustable air spring"
+  },
+  {
+   "pn": "US9738117B1",
+   "title": "Double-step offset axle"
+  },
+  {
+   "pn": "US10518579B1",
+   "title": "Split offset axle"
+  },
+  {
+   "pn": "US10941828B2",
+   "title": "Gas spring with travel control"
+  },
+  {
+   "pn": "US20250163988A1",
+   "title": "Shock sag value generating assembly"
+  }
+ ],
+ "events": [
+  {
+   "date": "2002-12-02",
+   "type": "filed",
+   "title": "Application filed by SRAM LLC"
+  },
+  {
+   "date": "2002-12-02",
+   "type": "priority",
+   "title": "Priority to US10/065,941"
+  },
+  {
+   "date": "2003-01-21",
+   "type": "reassignment",
+   "title": "Assigned to SRAM CORPORATION"
+  },
+  {
+   "date": "2003-12-02",
+   "type": "priority",
+   "title": "Priority to CNB2003801040345A"
+  },
+  {
+   "date": "2003-12-02",
+   "type": "priority",
+   "title": "Priority to DE60306805T"
+  },
+  {
+   "date": "2003-12-02",
+   "type": "priority",
+   "title": "Priority to EP03790161A"
+  },
+  {
+   "date": "2003-12-02",
+   "type": "priority",
+   "title": "Priority to PCT/US2003/038036"
+  },
+  {
+   "date": "2004-03-23",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2004-03-23",
+   "type": "publication",
+   "title": "Publication of US6708999B1"
+  },
+  {
+   "date": "2007-11-14",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK N.A., AS AGENT"
+  },
+  {
+   "date": "2008-10-01",
+   "type": "reassignment",
+   "title": "Assigned to SRAM CORPORATION"
+  },
+  {
+   "date": "2008-10-01",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2008-10-03",
+   "type": "reassignment",
+   "title": "Assigned to GENERAL ELECTRIC CAPITAL CORPORATION, AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2011-06-30",
+   "type": "reassignment",
+   "title": "Assigned to SRAM, LLC"
+  },
+  {
+   "date": "2011-09-02",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A. AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2011-09-02",
+   "type": "reassignment",
+   "title": "Assigned to JPMORGAN CHASE BANK, N.A., AS ADMINISTRATIVE AGENT"
+  },
+  {
+   "date": "2013-04-19",
+   "type": "reassignment",
+   "title": "Assigned to COMPOSITECH, INC., SRAM, LLC"
+  },
+  {
+   "date": "2022-12-02",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Lifetime"
+  }
+ ]
+}

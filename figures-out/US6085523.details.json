@@ -1,0 +1,290 @@
+{
+ "number": "US6085523",
+ "title": "Master cylinder piston adjustment",
+ "inventors": [
+  "James A. Buckley",
+  "James J. Dimsey"
+ ],
+ "assignee_original": [
+  "Hayes Brake Inc",
+  "Bass Richard Arnold",
+  "Yen-Chieh Mao",
+  "Dethmers Manufacturing Company",
+  "Avid, L.L.C.",
+  "Sram Corporation",
+  "Campbell Darren J.",
+  "Borgwarner Inc.",
+  "Hayes Disc Brake, Llc",
+  "Sram Corporation",
+  "Metso Paper, Inc.",
+  "Jones Christopher S",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Vette Brakes & Products, Inc.",
+  "Angelo Gonzalez",
+  "Bosch Gmbh Robert",
+  "Labonte John A.",
+  "Stabilus Gmbh",
+  "Knorr-Bremse Systeme für Nutzfahrzeuge GmbH",
+  "Bosch Gmbh Robert",
+  "Knorr-Bremse Systeme für Nutzfahrzeuge GmbH",
+  "Charles Robert Schueller",
+  "Bendix Corp",
+  "Holley Carburetor Co",
+  "Carborundum Co",
+  "Aisin Seiki",
+  "Gen Motors France",
+  "The B. F. Goodrich Company",
+  "Volkswagenwerk Ag",
+  "Watanabe Eng",
+  "General Motors Corporation",
+  "Allied Corporation",
+  "Lucas Industries Limited Company",
+  "Automotive Products Plc",
+  "Kelsey-Hayes Company",
+  "Jidosha Kiki Co., Ltd.",
+  "Hayes Industrial Brake, Inc.",
+  "Tetsuo Haraikawa",
+  "Anestis L. Logothetis",
+  "Tokico Ltd",
+  "Stewart Components",
+  "Bendix Corp",
+  "Holley Carburetor Co",
+  "Carborundum Co",
+  "Aisin Seiki",
+  "Gen Motors France",
+  "The B. F. Goodrich Company",
+  "Volkswagenwerk Ag",
+  "Watanabe Eng",
+  "General Motors Corporation",
+  "Allied Corporation",
+  "Automotive Products Plc",
+  "Lucas Industries Limited Company",
+  "Kelsey-Hayes Company",
+  "Jidosha Kiki Co., Ltd.",
+  "Hayes Industrial Brake, Inc.",
+  "A P Racing Limited",
+  "Bass Richard Arnold",
+  "Sram, Llc",
+  "Sram, Llc",
+  "Avid, L.L.C.",
+  "Sram Corporation",
+  "Sram Corporation",
+  "Sram, Llc",
+  "Sram Corporation",
+  "Sram Llc",
+  "Sram, Llc",
+  "Sram Corporation",
+  "Sram Corporation",
+  "Sram Corporation",
+  "Sram Llc",
+  "Sram Corporation",
+  "Sram Corporation",
+  "Sram Corporation",
+  "Sram Corporation",
+  "Yen-Chieh Mao",
+  "Ching-Huan Tseng",
+  "Dethmers Manufacturing Company",
+  "Campbell Darren J.",
+  "Hayes Bicycle Group, Inc.",
+  "Campbell Darren J",
+  "Borgwarner Inc.",
+  "Hayes Disc Brake, Llc",
+  "Metso Paper, Inc.",
+  "Jones Christopher S",
+  "株式会社岛野",
+  "日商島野股份有限公司",
+  "株式会社岛野",
+  "Shimano Inc.",
+  "Shimano Inc."
+ ],
+ "assignee_current": [
+  "HB Performance Systems Inc"
+ ],
+ "application": "US09/103,296",
+ "priority_date": "1998-02-10",
+ "filing_date": "1998-06-23",
+ "publication_date": "2000-07-11",
+ "grant_date": "2000-07-11",
+ "status": "Expired - Fee Related",
+ "expiry_events": [
+  {
+   "date": "2018-02-10",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  }
+ ],
+ "abstract": "An improved braking system includes a valving arrangement which permits reduction of deadband regardless of a randomly selectable piston home position or permits adjustment of the deadband. The system includes a fluid reservoir, a piston located in a cylinder including a reservoir port, a first fluid channel connecting the reservoir to the reservoir port, a brake actuator, and a second fluid channel connecting the cylinder to the brake actuator. The piston is moveable within the cylinder to produce fluid flow within the first channel. A first valve is disposed between the reservoir and the cylinder to prevent fluid flow from the cylinder to the reservoir when the piston is moved to pressurize fluid in the second fluid channel.",
+ "family": [
+  "US6082509A",
+  "US6085523A"
+ ],
+ "cites": [
+  {
+   "pn": "US3064432A",
+   "title": "Master cylinder construction"
+  },
+  {
+   "pn": "US3186174A",
+   "title": "Hydraulic master cylinder"
+  },
+  {
+   "pn": "US3621945A",
+   "title": "Disc brakes"
+  },
+  {
+   "pn": "US3792433A",
+   "title": "Master cylinder for hydraulic braking system"
+  },
+  {
+   "pn": "GB1366446A",
+   "title": "Disc brake assembly"
+  },
+  {
+   "pn": "US4093043A",
+   "title": "Caliper type disc brake"
+  },
+  {
+   "pn": "GB2017236A",
+   "title": "Disc Brake of the Floating Calliper Type"
+  },
+  {
+   "pn": "GB2056601A",
+   "title": "Disc brake"
+  },
+  {
+   "pn": "US4445334A",
+   "title": "Quick take-up master cylinder"
+  },
+  {
+   "pn": "EP0214373A1",
+   "title": "Disc brake parking actuator having multi-directional adjustability"
+  },
+  {
+   "pn": "US4913267A",
+   "title": "Vehicle disc brakes of the liquid cooled type"
+  },
+  {
+   "pn": "US4941323A",
+   "title": "Hydraulic cylinder provided with a seal-less piston"
+  },
+  {
+   "pn": "US5038895A",
+   "title": "Automatic adjusting mechanism for a disc brake assembly having a mechanically actuated parking brake"
+  },
+  {
+   "pn": "US5251446A",
+   "title": "Master cylinder with annular spacer"
+  },
+  {
+   "pn": "US5529150A",
+   "title": "Parking brake"
+  }
+ ],
+ "cited_by": [
+  {
+   "pn": "US20030150680A1",
+   "title": "Brake fluid circulation"
+  },
+  {
+   "pn": "US20030184149A1",
+   "title": "Variable ratio of force-enlargement master cylinder of a braking system"
+  },
+  {
+   "pn": "US6658844B1",
+   "title": "Plastic master cylinder for hydraulic brake system"
+  },
+  {
+   "pn": "US20040055840A1",
+   "title": "Reach adjustment mechanism for a master cylinder lever of a hydraulic disc brake"
+  },
+  {
+   "pn": "US20050061590A1",
+   "title": "Master cylinder lever for a hydraulic disc brake having a backpack reservoir"
+  },
+  {
+   "pn": "US20050199450A1",
+   "title": "Lever assembly and master cylinder"
+  },
+  {
+   "pn": "US20060065509A1",
+   "title": "Self bleeding system"
+  },
+  {
+   "pn": "USD522422S1",
+   "title": "Master cylinder"
+  },
+  {
+   "pn": "US7204350B2",
+   "title": "Master cylinder lever for a hydraulic disc brake having favorable handle pivot geometry"
+  },
+  {
+   "pn": "US20070090145A1",
+   "title": "Vacuum Belt Conveyor of a Web Forming Machine for Transferring a Threading Tail"
+  },
+  {
+   "pn": "US20080155982A1",
+   "title": "Hydraulic Brake Master Cylinder"
+  },
+  {
+   "pn": "CN105836027A",
+   "title": "Bicycle operating device"
+  },
+  {
+   "pn": "US20160327070A1",
+   "title": "Bicycle operating device"
+  }
+ ],
+ "events": [
+  {
+   "date": "1998-06-23",
+   "type": "filed",
+   "title": "Application filed by Hayes Brake Inc"
+  },
+  {
+   "date": "1998-06-23",
+   "type": "priority",
+   "title": "Priority to US09/103,296"
+  },
+  {
+   "date": "1998-09-03",
+   "type": "reassignment",
+   "title": "Assigned to HAYES BRAKE, INC."
+  },
+  {
+   "date": "2000-07-11",
+   "type": "granted",
+   "title": "Application granted"
+  },
+  {
+   "date": "2000-07-11",
+   "type": "publication",
+   "title": "Publication of US6085523A"
+  },
+  {
+   "date": "2005-06-14",
+   "type": "reassignment",
+   "title": "Assigned to HAYES BRAKE HOLDING COMPANY, LLC"
+  },
+  {
+   "date": "2005-06-14",
+   "type": "reassignment",
+   "title": "Assigned to M&I MARSHALL & ILSLEY BANK"
+  },
+  {
+   "date": "2005-06-21",
+   "type": "reassignment",
+   "title": "Assigned to HB PERFORMANCE SYSTEMS, INC."
+  },
+  {
+   "date": "2018-02-10",
+   "type": "legal-status",
+   "title": "Anticipated expiration"
+  },
+  {
+   "date": "",
+   "type": "legal-status",
+   "title": "Expired - Fee Related"
+  }
+ ]
+}
