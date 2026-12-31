@@ -581,3 +581,4 @@ Three kinds of older change left no trace and may be missing:
 | 2026-12-31 | [pictures2/US712784A.png](../pictures2/US712784A.png) | Turned 90 degrees clockwise so the frame stands upright, restored the cut-off top edge, and removed the signatures. |
 | 2026-12-31 | [pictures3/US944795A.png](../pictures3/US944795A.png) | Replaced a cut-off scan with the full sheet (Figs. 1 to 4). |
 | 2026-12-31 | [pictures/US11697473B2.2.png](../pictures/US11697473B2.2.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures/US10328993B2_b.png](../pictures/US10328993B2_b.png) | Turned 90° clockwise. |

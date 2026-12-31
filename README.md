@@ -59,11 +59,11 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 |---|---|
 | **Total entries** | 1189 |
 | **Year range** | 1869 – 2026 |
-| **Active patents** | 453 |
-| **Expired patents** | 674 |
+| **Active patents** | 450 |
+| **Expired patents** | 675 |
 | **Pending applications** | 27 |
 | **Confirmed no patent** | 12 |
-| **Status unknown** | 23 |
+| **Status unknown** | 25 |
 | **Litigated entries** | 37 |
 | **Patent Fights (named rivalries)** | 9 |
 | **Brands** | 301 |
