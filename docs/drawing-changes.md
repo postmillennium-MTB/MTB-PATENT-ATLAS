@@ -544,3 +544,5 @@ Three kinds of older change left no trace and may be missing:
 | 2026-12-31 | [pictures2/US6446771B1.1.png](../pictures2/US6446771B1.1.png) | Turned 90° clockwise. |
 | 2026-12-31 | [pictures2/US6446771B1.png](../pictures2/US6446771B1.png) | Turned 90° clockwise. |
 | 2026-12-31 | [pictures2/US7147207B2.1.png](../pictures2/US7147207B2.1.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures2/US8006993B1.1.png](../pictures2/US8006993B1.1.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures2/US8006993B1.png](../pictures2/US8006993B1.png) | Turned 90° clockwise. |
