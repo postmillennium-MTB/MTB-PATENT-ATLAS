@@ -537,3 +537,10 @@ Three kinds of older change left no trace and may be missing:
 | 2026-12-31 | [pictures2/US6286642B1.png](../pictures2/US6286642B1.png) | Turned 90° clockwise. |
 | 2026-12-31 | [pictures2/US6361059B1.1.png](../pictures2/US6361059B1.1.png) | Turned 90° clockwise. |
 | 2026-12-31 | [pictures2/US7163223B2.1.png](../pictures2/US7163223B2.1.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures/US10094443B2.1.png](../pictures/US10094443B2.1.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures/US10094443B2.png](../pictures/US10094443B2.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures/US10415662B2.png](../pictures/US10415662B2.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures/US10443671B2.png](../pictures/US10443671B2.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures2/US6446771B1.1.png](../pictures2/US6446771B1.1.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures2/US6446771B1.png](../pictures2/US6446771B1.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures2/US7147207B2.1.png](../pictures2/US7147207B2.1.png) | Turned 90° clockwise. |
