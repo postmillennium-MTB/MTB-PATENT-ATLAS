@@ -64,7 +64,7 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 | **Pending applications** | 38 |
 | **Confirmed no patent** | 12 |
 | **Status unknown** | 14 |
-| **Litigated entries** | 35 |
+| **Litigated entries** | 37 |
 | **Patent Fights (named rivalries)** | 9 |
 | **Brands** | 301 |
 | **Named inventors** | 80 |
