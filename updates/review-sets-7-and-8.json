@@ -1,8 +1,0 @@
-{
-  "readme": "**Card review, sets 7 and 8 (100 cards checked against the patent records, about 60 corrected).** Rewrote two cards that said more than their patents do: the Fox multiple-gas-volume family now leads with US 9,156,325 (old links still work), lists all six patents, runs to 2030 and describes the valve and knob instead of volume spacers; the Lauf card now says the 2012 US patent claims only the fork, and shows Fig. 9 for the rear suspension. Corrected the RockShox D406,083 crown (the middle arches up), the Structure expiry (2036, full term), Yakima 12,420,719 (two beams), Saris's city, the Nicolai, BikeYoke, Sportworks and Fox 12,715,257 texts, and the descriptions of about 20 drawings. Added drawings to the Fox 11,602,971, Nicolai, Sotto 8,430,415 and Specialized GENIE cards. Added missing US family members and granted foreign counterparts to 28 cards, and family counts to six titles. Chinese and Taiwanese counterparts are left out. Tiers unchanged.",
-  "whats_new": {
-    "go": "9156325",
-    "en": "Updated: Fox's air springs with extra gas volumes, now with all six patents",
-    "fr": "Mis à jour : les ressorts à air Fox à volumes de gaz ajoutés, avec les six brevets"
-  }
-}
