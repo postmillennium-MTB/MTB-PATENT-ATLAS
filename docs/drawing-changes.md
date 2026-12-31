@@ -582,3 +582,6 @@ Three kinds of older change left no trace and may be missing:
 | 2026-12-31 | [pictures3/US944795A.png](../pictures3/US944795A.png) | Replaced a cut-off scan with the full sheet (Figs. 1 to 4). |
 | 2026-12-31 | [pictures/US11697473B2.2.png](../pictures/US11697473B2.2.png) | Turned 90° clockwise. |
 | 2026-12-31 | [pictures/US10328993B2_b.png](../pictures/US10328993B2_b.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures/US3364762A.png](../pictures/US3364762A.png) | Trimmed a sliver off the bottom, where a cut-off word from the sheet's signature block was showing. |
+| 2026-12-31 | [pictures/US4765443A.png](../pictures/US4765443A.png) | Trimmed a sliver off the top, where the cut-off label of the figure above was showing. |
+| 2026-12-31 | [pictures2/US6182991B1.1.png](../pictures2/US6182991B1.1.png) | Turned 90° clockwise. |
