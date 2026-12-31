@@ -1,0 +1,3 @@
+{
+  "readme": "Fixed 14 cards that said Yeti's patents cite them. Google Patents' own citation lists for US 9,102,378, US 9,821,879 and US 11,173,983 (checked Dec 30, 2026) don't include 13 of them: US 6,343,807, 6,382,370, 6,513,823, 6,592,108, 6,783,142, 7,374,028, 8,162,344, 8,684,367, 8,955,653, 8,960,389, 9,650,094, 10,351,206 and 10,737,546. US 8,376,382 is cited by two of the three, not all three. Four European cards (EP 1,060,979, 1,669,282, 1,781,530 and 1,819,583) stay as they are: US 11,173,983 does cite them, three of them through their international versions."
+}
