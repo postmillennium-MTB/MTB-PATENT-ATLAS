@@ -173,6 +173,7 @@ take by default.
   a: "Assignee / inventor",   // free text, shown on the card — NOT translated (see above)
   num: "1234567",             // primary patent number — plain digits, no commas, no "US" prefix
   nums: ["1234567","7654321"],// OPTIONAL — only when a real portfolio needs multiple linked numbers
+  sn: ["US20060197306"],         // OPTIONAL — search only, never shown: publication/application numbers the text no longer prints
   pt: "design",               // OPTIONAL — omit for utility patents; "design" changes the exp-term math
   cat: "susp",                // susp | fork | drive | wheel | comp | emtb | frame | transport
   st: "active",               // active | expired | pending | unknown
