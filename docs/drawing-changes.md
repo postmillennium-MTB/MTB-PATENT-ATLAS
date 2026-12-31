@@ -575,3 +575,8 @@ Three kinds of older change left no trace and may be missing:
 | 2026-12-31 | [pictures/US4671525A.1.png](../pictures/US4671525A.1.png) | Turned 90° clockwise. |
 | 2026-12-31 | [pictures/US4671525A.1.png](../pictures/US4671525A.1.png) | Turned 90 degrees clockwise so the ground line is level, and the empty margin was cropped. |
 | 2026-12-31 | [pictures3/WO2003064214A1.png](../pictures3/WO2003064214A1.png) | Cropped to Fig. 1; the sheet number, Figs. 2 and 7 and the printed footer were removed. |
+| 2026-12-31 | [pictures4/US12134296B2.png](../pictures4/US12134296B2.png) | Turned 90 degrees clockwise so the bike stands upright. |
+| 2026-12-31 | [pictures/US5295702A.png](../pictures/US5295702A.png) | Cropped off the sideways page header. |
+| 2026-12-31 | [pictures2/US5628524A.1.png](../pictures2/US5628524A.1.png) | Cropped off the sideways page header. |
+| 2026-12-31 | [pictures2/US712784A.png](../pictures2/US712784A.png) | Turned 90 degrees clockwise so the frame stands upright, restored the cut-off top edge, and removed the signatures. |
+| 2026-12-31 | [pictures3/US944795A.png](../pictures3/US944795A.png) | Replaced a cut-off scan with the full sheet (Figs. 1 to 4). |
