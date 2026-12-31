@@ -492,3 +492,21 @@ Three kinds of older change left no trace and may be missing:
 | 2026-12-30 | [pictures3/USD863199S1.1.png](../pictures3/USD863199S1.1.png) | Cleaned up from page 5 of the patent PDF (native scan, 2560 x 3300 px), turned 90° clockwise, cut to 546,507,2461,2111, lines thickened (strength 1), reduced to 1400 px wide. Nothing redrawn. Replaces the earlier picture. |
 | 2026-12-30 | [pictures3/USD866407S1.1.png](../pictures3/USD866407S1.1.png) | Cleaned up from page 3 of the patent PDF (native scan, 2560 x 3300 px), cut to 323,442,2203,3024, lines thickened (strength 1), reduced to 1400 px wide. Nothing redrawn. Replaces the earlier picture. |
 | 2026-12-30 | [pictures3/USD906223S1.1.png](../pictures3/USD906223S1.1.png) | Cleaned up from page 8 of the patent PDF (native scan, 2560 x 3300 px), turned 90° clockwise, cut to 155,443,2976,2071, lines thickened (strength 1), reduced to 1400 px wide. Nothing redrawn. Replaces the earlier picture. |
+| 2026-12-30 | [pictures4/US6443033B1.1.png](../pictures4/US6443033B1.1.png) | Turned 90° clockwise. |
+| 2026-12-30 | [pictures4/US9874308B2.png](../pictures4/US9874308B2.png) | Turned 90° clockwise. |
+| 2026-12-30 | [pictures3/US10940907B2.png](../pictures3/US10940907B2.png) | Cropped again from the patent's own sheet and turned 90 degrees clockwise, so the bike stands upright and the figure number and labels are complete. |
+| 2026-12-30 | [pictures3/US11511824B2.png](../pictures3/US11511824B2.png) | Turned 90° clockwise. |
+| 2026-12-30 | [pictures3/US4763957A.1.png](../pictures3/US4763957A.1.png) | Trimmed the printed page header off the right side. |
+| 2026-12-30 | [pictures3/US4763957A.png](../pictures3/US4763957A.png) | Trimmed the printed page header off the top. |
+| 2026-12-30 | [pictures3/US4891037A.png](../pictures3/US4891037A.png) | Cropped again from the patent's own sheet, so the saddle and handlebar at the top are no longer cut off. |
+| 2026-12-30 | [pictures3/US5711042A.1.png](../pictures3/US5711042A.1.png) | Turned 90° clockwise. |
+| 2026-12-30 | [pictures4/US6024370A.1.png](../pictures4/US6024370A.1.png) | Turned 90° clockwise. |
+| 2026-12-30 | [pictures2/DE102023130924A1.2.png](../pictures2/DE102023130924A1.2.png) | Trimmed the printed page footer off the bottom. |
+| 2026-12-30 | [pictures2/DE102023130924A1.png](../pictures2/DE102023130924A1.png) | Trimmed the printed page text off both sides. |
+| 2026-12-30 | [pictures3/US4875608A.1.png](../pictures3/US4875608A.1.png) | Cropped again from the patent's own sheet, so nothing at the right edge is cut off. |
+| 2026-12-30 | [pictures3/US4875608A.png](../pictures3/US4875608A.png) | Cropped again from the patent's own sheet, so nothing at the right edge is cut off. |
+| 2026-12-30 | [pictures3/US5558261A.1.png](../pictures3/US5558261A.1.png) | Cropped again from the patent's own sheet, so the top is no longer cut off. |
+| 2026-12-30 | [pictures3/US5570825A.png](../pictures3/US5570825A.png) | Cropped again from the patent's own sheet, so the top is no longer cut off. |
+| 2026-12-30 | [pictures3/US6123498A.png](../pictures3/US6123498A.png) | Turned 90° clockwise. |
+| 2026-12-30 | [pictures3/US6736301B1.1.png](../pictures3/US6736301B1.1.png) | Replaced Fig. 3, which shows an older rack, with Fig. 6, the rack this patent describes, turned upright. |
+| 2026-12-30 | [pictures3/US6736301B1.png](../pictures3/US6736301B1.png) | Replaced Fig. 1, which shows an older rack, with Fig. 5, the rack this patent describes. |
