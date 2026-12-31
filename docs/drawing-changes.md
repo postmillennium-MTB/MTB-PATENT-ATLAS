@@ -492,3 +492,5 @@ Three kinds of older change left no trace and may be missing:
 | 2026-12-30 | [pictures3/USD863199S1.1.png](../pictures3/USD863199S1.1.png) | Cleaned up from page 5 of the patent PDF (native scan, 2560 x 3300 px), turned 90° clockwise, cut to 546,507,2461,2111, lines thickened (strength 1), reduced to 1400 px wide. Nothing redrawn. Replaces the earlier picture. |
 | 2026-12-30 | [pictures3/USD866407S1.1.png](../pictures3/USD866407S1.1.png) | Cleaned up from page 3 of the patent PDF (native scan, 2560 x 3300 px), cut to 323,442,2203,3024, lines thickened (strength 1), reduced to 1400 px wide. Nothing redrawn. Replaces the earlier picture. |
 | 2026-12-30 | [pictures3/USD906223S1.1.png](../pictures3/USD906223S1.1.png) | Cleaned up from page 8 of the patent PDF (native scan, 2560 x 3300 px), turned 90° clockwise, cut to 155,443,2976,2071, lines thickened (strength 1), reduced to 1400 px wide. Nothing redrawn. Replaces the earlier picture. |
+| 2026-12-30 | [pictures4/US6443033B1.1.png](../pictures4/US6443033B1.1.png) | Turned 90° clockwise. |
+| 2026-12-30 | [pictures4/US9874308B2.png](../pictures4/US9874308B2.png) | Turned 90° clockwise. |
