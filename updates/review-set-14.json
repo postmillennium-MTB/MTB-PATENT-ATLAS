@@ -1,8 +1,0 @@
-{
-  "readme": "**Card review, set 14 (fifty existing cards checked against the patent records).** The Specialized sag-setting shock card led with an abandoned application (US 2019/0093731) and read as expired; its family has six granted US patents, active until 2032, so the card now leads with the parent, US 8,480,064. Added a drawing of the claimed part to six cards (US 7,052,028, 6,880,847, 7,210,695, 10,850,796, 10,435,111 and the sag shock). Three filing years, seven lapse dates, one design application number and one SRAM expiry fixed. US 7,052,029 and US 7,059,620 joined their Specialized families, and granted foreign counterparts were added to eleven. Chinese and Taiwanese counterparts are left out. Tiers unchanged.",
-  "whats_new": {
-    "go": "8480064",
-    "en": "Corrected: Specialized's sit-and-bleed sag shock now leads with its granted patent, active until 2032",
-    "fr": "Corrigé : l'amortisseur Specialized qui règle son sag en selle s'ouvre désormais sur son brevet délivré, actif jusqu'en 2032"
-  }
-}

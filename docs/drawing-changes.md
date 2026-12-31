@@ -555,3 +555,12 @@ Three kinds of older change left no trace and may be missing:
 | 2026-12-31 | [pictures2/US8833785B2.1.png](../pictures2/US8833785B2.1.png) | Turned 90° clockwise. |
 | 2026-12-31 | [pictures2/US8960389B2.1.png](../pictures2/US8960389B2.1.png) | Turned 90° clockwise. |
 | 2026-12-31 | [pictures4/US9650094B2.2.png](../pictures4/US9650094B2.2.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures/DK181643B1.1.png](../pictures/DK181643B1.1.png) | Cropped off the sideways page number and a stray mark in the margin. |
+| 2026-12-31 | [pictures/DK181643B1.2.png](../pictures/DK181643B1.2.png) | Cropped off a stray mark in the margin. |
+| 2026-12-31 | [pictures4/US10850796B2.png](../pictures4/US10850796B2.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures4/US20190093731A1.1.png](../pictures4/US20190093731A1.1.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures/US20200009908A1.1.png](../pictures/US20200009908A1.1.png) | Replaced with the same figure from US 11,220,133, because the old crop cut off the bottom of the part. |
+| 2026-12-31 | [pictures/US2132317A.png](../pictures/US2132317A.png) | Replaced with a fresh crop of the same sheet that shows the whole frame; the old one cut off the head casting. Turned upright, and the inventor's signature in the margin removed. |
+| 2026-12-31 | [pictures2/US591306A.png](../pictures2/US591306A.png) | Cropped off sideways page text at the right edge. |
+| 2026-12-31 | [pictures4/US6880847B2.1.png](../pictures4/US6880847B2.1.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures4/US7210695B2.1.png](../pictures4/US7210695B2.1.png) | Turned 90° clockwise. |
