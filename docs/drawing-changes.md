@@ -546,3 +546,12 @@ Three kinds of older change left no trace and may be missing:
 | 2026-12-31 | [pictures2/US7147207B2.1.png](../pictures2/US7147207B2.1.png) | Turned 90° clockwise. |
 | 2026-12-31 | [pictures2/US8006993B1.1.png](../pictures2/US8006993B1.1.png) | Turned 90° clockwise. |
 | 2026-12-31 | [pictures2/US8006993B1.png](../pictures2/US8006993B1.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures2/US6360857B1.1.png](../pictures2/US6360857B1.1.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures2/US6360857B1.png](../pictures2/US6360857B1.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures2/US6382370B1.1.png](../pictures2/US6382370B1.1.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures2/US6382370B1.1.png](../pictures2/US6382370B1.1.png) | Cropped off the sideways patent page header at the right edge. |
+| 2026-12-31 | [pictures2/US6382370B1.png](../pictures2/US6382370B1.png) | Cropped off the sideways patent page header at the right edge; the drawing itself is unchanged. |
+| 2026-12-31 | [pictures2/US6783142B1.1.png](../pictures2/US6783142B1.1.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures2/US8833785B2.1.png](../pictures2/US8833785B2.1.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures2/US8960389B2.1.png](../pictures2/US8960389B2.1.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures4/US9650094B2.2.png](../pictures4/US9650094B2.2.png) | Turned 90° clockwise. |
