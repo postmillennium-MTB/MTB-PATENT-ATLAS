@@ -6,7 +6,7 @@
 
 🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
 
-- **What it is:** An interactive timeline of mountain bike intellectual property: 1189 entries (patents, applications and a few inventions confirmed never patented) spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
+- **What it is:** An interactive timeline of mountain bike intellectual property: 1190 entries (patents, applications and a few inventions confirmed never patented) spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
 - **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are probably still in force.
 - **Languages:** English and French, switchable in the header.
 
@@ -57,20 +57,20 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 
 | | |
 |---|---|
-| **Total entries** | 1189 |
+| **Total entries** | 1190 |
 | **Year range** | 1869 – 2026 |
-| **Active patents** | 450 |
-| **Expired patents** | 677 |
-| **Pending applications** | 27 |
+| **Active patents** | 454 |
+| **Expired patents** | 676 |
+| **Pending applications** | 26 |
 | **Confirmed no patent** | 12 |
-| **Status unknown** | 23 |
+| **Status unknown** | 22 |
 | **Litigated entries** | 38 |
 | **Patent Fights (named rivalries)** | 9 |
 | **Brands** | 301 |
 | **Named inventors** | 80 |
 | **Non-US jurisdictions** | 13 (AU, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, TW, WO) |
-| **Verified entries** | 1143 |
-| **Medium confidence** | 16 |
+| **Verified entries** | 1145 |
+| **Medium confidence** | 15 |
 | **Draft / in progress** | 30 |
 
 The five status rows (active, expired, pending, confirmed no patent, status unknown) add up to the total. "Status unknown" covers leads whose patent, or whose legal status, hasn't been confirmed. "Active" and "expired" are the Atlas's reading of the record, mostly from estimated expiry dates (see *Methodology*), not a legal opinion.
