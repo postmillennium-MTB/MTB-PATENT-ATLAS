@@ -525,3 +525,15 @@ Three kinds of older change left no trace and may be missing:
 | 2026-12-30 | [pictures3/WO2015044955A2.1.png](../pictures3/WO2015044955A2.1.png) | Turned 90° clockwise. |
 | 2026-12-30 | [pictures3/WO2024146678A1.1.png](../pictures3/WO2024146678A1.1.png) | Trimmed the printed page header and the empty margins. The drawing itself is unchanged. |
 | 2026-12-30 | [pictures3/WO2024146678A1.png](../pictures3/WO2024146678A1.png) | Trimmed the printed page header and the empty margins. The drawing itself is unchanged. |
+| 2026-12-31 | [pictures2/EP1394439A1.1.png](../pictures2/EP1394439A1.1.png) | Trimmed the edge to remove a stray page number. |
+| 2026-12-31 | [pictures2/EP1394439A1.png](../pictures2/EP1394439A1.png) | Trimmed the edge to remove a stray page number. |
+| 2026-12-31 | [pictures2/EP2965974A1.png](../pictures2/EP2965974A1.png) | Trimmed the edge to remove a stray page number. |
+| 2026-12-31 | [pictures2/EP3441291A1.png](../pictures2/EP3441291A1.png) | Trimmed the edge to remove a stray page number. |
+| 2026-12-31 | [pictures2/EP3936421B1.png](../pictures2/EP3936421B1.png) | Trimmed the edge to remove a stray page number. |
+| 2026-12-31 | [pictures2/EP3936421B1_fig3.png](../pictures2/EP3936421B1_fig3.png) | Trimmed the edge to remove a stray page number. |
+| 2026-12-31 | [pictures2/EP4516653A1.png](../pictures2/EP4516653A1.png) | Trimmed the edge to remove a stray page number. |
+| 2026-12-31 | [pictures2/EP4516653A1_fig3.png](../pictures2/EP4516653A1_fig3.png) | Trimmed the edge to remove a stray page number. |
+| 2026-12-31 | [pictures2/US6286642B1.1.png](../pictures2/US6286642B1.1.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures2/US6286642B1.png](../pictures2/US6286642B1.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures2/US6361059B1.1.png](../pictures2/US6361059B1.1.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures2/US7163223B2.1.png](../pictures2/US7163223B2.1.png) | Turned 90° clockwise. |
