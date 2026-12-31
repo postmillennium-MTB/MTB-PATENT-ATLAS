@@ -564,3 +564,14 @@ Three kinds of older change left no trace and may be missing:
 | 2026-12-31 | [pictures2/US591306A.png](../pictures2/US591306A.png) | Cropped off sideways page text at the right edge. |
 | 2026-12-31 | [pictures4/US6880847B2.1.png](../pictures4/US6880847B2.1.png) | Turned 90° clockwise. |
 | 2026-12-31 | [pictures4/US7210695B2.1.png](../pictures4/US7210695B2.1.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures/US10703441B2.png](../pictures/US10703441B2.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures/US11345432B2.png](../pictures/US11345432B2.png) | Replaced: the old file was Fig. 1A, the whole bicycle, already shown on the same card. This is Figs. 4A to 4C from the patent sheet, the tapered fork arm the patent claims. |
+| 2026-12-31 | [pictures/US11345432B2_b.jpeg](../pictures/US11345432B2_b.jpeg) | Cropped off the printed patent header above Fig. 2A. |
+| 2026-12-31 | [pictures/US11945539B2.png](../pictures/US11945539B2.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures/US1283030A.png](../pictures/US1283030A.png) | Replaced with a fresh crop of Fig. 1 from the patent sheet; the old one cut off part of the number 22 at the top. |
+| 2026-12-31 | [pictures4/US20040061305A1.1.png](../pictures4/US20040061305A1.1.png) | Turned 90 degrees clockwise from the sheet so the frame sits upright. |
+| 2026-12-31 | [pictures/US3921869A.png](../pictures/US3921869A.png) | Replaced with a fresh crop of Fig. 1 from the patent sheet, turned upright; the old one cut off the wheels on the right. Bits of the neighboring Fig. 2 were painted out. |
+| 2026-12-31 | [pictures/US4171077A.png](../pictures/US4171077A.png) | Replaced with a fresh crop of Fig. 1 from the patent sheet; the old one cut off the bottom of the wheels. |
+| 2026-12-31 | [pictures/US4671525A.1.png](../pictures/US4671525A.1.png) | Turned 90° clockwise. |
+| 2026-12-31 | [pictures/US4671525A.1.png](../pictures/US4671525A.1.png) | Turned 90 degrees clockwise so the ground line is level, and the empty margin was cropped. |
+| 2026-12-31 | [pictures3/WO2003064214A1.png](../pictures3/WO2003064214A1.png) | Cropped to Fig. 1; the sheet number, Figs. 2 and 7 and the printed footer were removed. |
