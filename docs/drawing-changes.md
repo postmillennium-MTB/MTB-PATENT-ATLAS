@@ -510,3 +510,18 @@ Three kinds of older change left no trace and may be missing:
 | 2026-12-30 | [pictures3/US6123498A.png](../pictures3/US6123498A.png) | Turned 90° clockwise. |
 | 2026-12-30 | [pictures3/US6736301B1.1.png](../pictures3/US6736301B1.1.png) | Replaced Fig. 3, which shows an older rack, with Fig. 6, the rack this patent describes, turned upright. |
 | 2026-12-30 | [pictures3/US6736301B1.png](../pictures3/US6736301B1.png) | Replaced Fig. 1, which shows an older rack, with Fig. 5, the rack this patent describes. |
+| 2026-12-30 | [pictures3/US11618530B1.2.png](../pictures3/US11618530B1.2.png) | Turned 90° clockwise. |
+| 2026-12-30 | [pictures3/US3151878A.png](../pictures3/US3151878A.png) | Trimmed the black scanning bar and the empty margin at the bottom of the sheet. The drawing itself is unchanged. |
+| 2026-12-30 | [pictures3/US4039200A.png](../pictures3/US4039200A.png) | Trimmed the black scanning bar and the empty margin at the bottom of the sheet. The drawing itself is unchanged. |
+| 2026-12-30 | [pictures3/US4194041A.png](../pictures3/US4194041A.png) | Trimmed the black scanning bar and the empty margin at the bottom of the sheet. The drawing itself is unchanged. |
+| 2026-12-30 | [pictures3/US6015360A.1.png](../pictures3/US6015360A.1.png) | Turned 90° clockwise. |
+| 2026-12-30 | [pictures2/US6139456A.1.png](../pictures2/US6139456A.1.png) | Turned 90° clockwise. |
+| 2026-12-30 | [pictures2/US6350212B1.1.png](../pictures2/US6350212B1.1.png) | Turned 90° clockwise. |
+| 2026-12-30 | [pictures2/US6564675B1.1.png](../pictures2/US6564675B1.1.png) | Turned upside down. |
+| 2026-12-30 | [pictures2/US8336683B2.1.png](../pictures2/US8336683B2.1.png) | Turned 90° clockwise. |
+| 2026-12-30 | [pictures3/US9950764B2.1.png](../pictures3/US9950764B2.1.png) | Turned 90° clockwise. |
+| 2026-12-30 | [pictures3/US9964196B2.1.png](../pictures3/US9964196B2.1.png) | Turned 90° clockwise. |
+| 2026-12-30 | [pictures3/USD390506S.1.png](../pictures3/USD390506S.1.png) | Trimmed the printed page header and the empty margins. The drawing itself is unchanged. |
+| 2026-12-30 | [pictures3/WO2015044955A2.1.png](../pictures3/WO2015044955A2.1.png) | Turned 90° clockwise. |
+| 2026-12-30 | [pictures3/WO2024146678A1.1.png](../pictures3/WO2024146678A1.1.png) | Trimmed the printed page header and the empty margins. The drawing itself is unchanged. |
+| 2026-12-30 | [pictures3/WO2024146678A1.png](../pictures3/WO2024146678A1.png) | Trimmed the printed page header and the empty margins. The drawing itself is unchanged. |
