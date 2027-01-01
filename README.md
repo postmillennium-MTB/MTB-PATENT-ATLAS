@@ -59,19 +59,19 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 |---|---|
 | **Total entries** | 1190 |
 | **Year range** | 1869 – 2026 |
-| **Active patents** | 452 |
-| **Expired patents** | 676 |
+| **Active patents** | 450 |
+| **Expired patents** | 673 |
 | **Pending applications** | 26 |
 | **Confirmed no patent** | 12 |
-| **Status unknown** | 24 |
+| **Status unknown** | 29 |
 | **Litigated entries** | 39 |
 | **Patent Fights (named rivalries)** | 9 |
 | **Brands** | 301 |
 | **Named inventors** | 80 |
 | **Non-US jurisdictions** | 13 (AU, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, TW, WO) |
-| **Verified entries** | 1146 |
-| **Medium confidence** | 15 |
-| **Draft / in progress** | 29 |
+| **Verified entries** | 1148 |
+| **Medium confidence** | 14 |
+| **Draft / in progress** | 28 |
 
 The five status rows (active, expired, pending, confirmed no patent, status unknown) add up to the total. "Status unknown" covers leads whose patent, or whose legal status, hasn't been confirmed. "Active" and "expired" are the Atlas's reading of the record, mostly from estimated expiry dates (see *Methodology*), not a legal opinion.
 
