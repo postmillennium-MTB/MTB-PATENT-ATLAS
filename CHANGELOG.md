@@ -1055,3 +1055,4 @@ Counts synced: README At-a-glance (293→294 total, 95→96 expired, 177→183 v
 - 2026-12-31: Monark Silver King spring fork, US 2,752,167 (Propst and Blaho, filed 1952, granted 1956, expired 1973), with both drawing sheets. Tier v (read from the patent PDF). Monark added to the brand list.
 - 2026-12-31: Fact-check round twenty-six: the Specialized shock yoke now runs to March 2031, the date of its European family patent.
 - 2026-12-31: Fact-check rounds twenty-seven to twenty-nine: later expiry years from German or European family patents on the Hudec sag-point linkage, the Voss two-link swingarm, and the Specialized suspension seatpost, off-center rocker bolts and shock extension.
+- 2026-12-31: Fact-check: the Apple touch-screen card now says the swipe-guessing rules are claimed by the sibling patent US 7,479,949, and that US 8,564,544 claims the choice of category icons.
