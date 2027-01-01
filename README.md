@@ -59,8 +59,8 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 |---|---|
 | **Total entries** | 1190 |
 | **Year range** | 1869 – 2026 |
-| **Active patents** | 453 |
-| **Expired patents** | 670 |
+| **Active patents** | 456 |
+| **Expired patents** | 667 |
 | **Pending applications** | 26 |
 | **Confirmed no patent** | 12 |
 | **Status unknown** | 29 |
