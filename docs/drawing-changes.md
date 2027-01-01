@@ -589,3 +589,4 @@ Three kinds of older change left no trace and may be missing:
 | 2026-12-31 | [pictures/US2151533A.png](../pictures/US2151533A.png) | Turned upright and cropped to Figs. 1 and 2: the sheet prints the frame on its side. The printed header and signature are cut off. No line changed. |
 | 2026-12-31 | [pictures2/US5632362A.png](../pictures2/US5632362A.png) | Cropped: the sheet's header, printed sideways beside the figure, is cut off. No line changed. |
 | 2026-12-31 | [pictures2/US9102197B2.png](../pictures2/US9102197B2.png) | Turned upright and cropped: the sheet prints Fig. 8 on its side. The printed header is cut off. No line changed. |
+| 2026-12-31 | [pictures/US4733881A.png](../pictures/US4733881A.png) | Cropped off the sideways page header (patent number, date and sheet number) at the right edge. The drawing itself is unchanged. |
