@@ -199,7 +199,7 @@ D.forEach(d => ['s', 'w', 'long'].forEach(f => {
    edit that drops one side fails CI instead of silently orphaning the other. */
 const REQUIRED_CROSSLINKS = [
   ['615003', '667348'],    // Crampon design patents D615,003 <-> D667,348
-  ['9701361', '10088020'], // Spot Brand Living Link <-> Gates CenterTrack / Drop-Out
+  ['9701361', '8136827'], // Spot Brand Living Link <-> Gates CenterTrack / Drop-Out
   ['7934739', '11091219'], // Niner CVA <-> Niner MCR full-suspension gravel frame
   ['11155217', '863199'],  // Thule modular hitch rack <-> Thule wheel-cradle design
   ['11155217', '906223'],  // Thule modular hitch rack <-> Thule platform carrier design
