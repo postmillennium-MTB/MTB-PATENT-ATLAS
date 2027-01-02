@@ -6,7 +6,7 @@
 
 🔗 **Live:** [postmillenniumrenaissance.com/atlas](https://postmillenniumrenaissance.com/atlas)
 
-- **What it is:** An interactive timeline of mountain bike intellectual property: 1191 entries (patents, applications and a few inventions confirmed never patented) spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
+- **What it is:** An interactive timeline of mountain bike intellectual property: 1190 entries (patents, applications and a few inventions confirmed never patented) spanning 1869 to 2026, in nine categories, with litigation views, a stats dashboard and five visual themes. One HTML file that opens in any browser.
 - **Who it's for:** riders, engineers, journalists and trail advocates who want to know who invented the parts on their bike and which patents are probably still in force.
 - **Languages:** English and French, switchable in the header.
 
@@ -57,13 +57,13 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 
 | | |
 |---|---|
-| **Total entries** | 1191 |
+| **Total entries** | 1190 |
 | **Year range** | 1869 – 2026 |
 | **Active patents** | 456 |
 | **Expired patents** | 668 |
-| **Pending applications** | 27 |
+| **Pending applications** | 25 |
 | **Confirmed no patent** | 12 |
-| **Status unknown** | 28 |
+| **Status unknown** | 29 |
 | **Litigated entries** | 39 |
 | **Patent Fights (named rivalries)** | 9 |
 | **Brands** | 302 |
@@ -71,7 +71,7 @@ Spotted a wrong number, date, status or name? [Open a GitHub issue with the "Cor
 | **Non-US jurisdictions** | 13 (AU, CN, DE, EP, ES, EU, FR, GB, IT, NZ, PL, TW, WO) |
 | **Verified entries** | 1150 |
 | **Medium confidence** | 13 |
-| **Draft / in progress** | 28 |
+| **Draft / in progress** | 27 |
 
 The five status rows (active, expired, pending, confirmed no patent, status unknown) add up to the total. "Status unknown" covers leads whose patent, or whose legal status, hasn't been confirmed. "Active" and "expired" are the Atlas's reading of the record, mostly from estimated expiry dates (see *Methodology*), not a legal opinion.
 
