@@ -1065,3 +1065,4 @@ Counts synced: README At-a-glance (293→294 total, 95→96 expired, 177→183 v
 - 2027-01-01: Fox cam thru-axle card: US 10,611,426 has 236 days of patent term adjustment and runs to January 2030, not 2029.
 - 2027-01-01: GT RTS/LTS suspension card: US 5,901,974 and US 6,056,307 lapsed for unpaid fees in May 2011 and May 2012; the text no longer says the parent lasted to its full term.
 - 2027-01-01: Card fixes: Yeti Switch Infinity now lists EP 2,782,820 and expires 2032; the Park Tool clamp is a lever and toggle link, not a cam; the Rocky Mountain 6,843,494 card describes chainstay growth, not shock leverage; CushCore foam volume, Knolly US 11,312,447 term, Wolf Tooth lapses, ODI owner at grant and AMP fork owner corrected.
+- 2027-01-01: Segway balancing patents card: Segway held them by February 2013, not first in January 2015. Aenomaly SwitchGrade card: US 12,448,072 is assigned to Noel Dolotallas, not the company.
