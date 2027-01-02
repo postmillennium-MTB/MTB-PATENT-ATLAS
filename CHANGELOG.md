@@ -1062,3 +1062,5 @@ Counts synced: README At-a-glance (293→294 total, 95→96 expired, 177→183 v
 - 2027-01-01: Douglas/Gusterhuber modular drive card (EP 2,812,233): the lapse sentence now names the countries where the 2020 fees went unpaid. Status stays expired. No lapse is recorded for France.
 - 2027-01-01: Christini all-wheel-drive card (US 6,182,991): a garbled sentence now states the mechanism in the specification, a front wheel geared at 0.9876 to 1 on a freewheeling hub.
 - 2027-01-01: Lennon aero bar card (US 4,750,754): the US patent was assigned to Scott in March 1988, before grant; the European patent stayed with Lennon with a license to Scott recorded. The card no longer says he only licensed it.
+- 2027-01-01: Fox cam thru-axle card: US 10,611,426 has 236 days of patent term adjustment and runs to January 2030, not 2029.
+- 2027-01-01: GT RTS/LTS suspension card: US 5,901,974 and US 6,056,307 lapsed for unpaid fees in May 2011 and May 2012; the text no longer says the parent lasted to its full term.
