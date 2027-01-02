@@ -1064,3 +1064,4 @@ Counts synced: README At-a-glance (293→294 total, 95→96 expired, 177→183 v
 - 2027-01-01: Lennon aero bar card (US 4,750,754): the US patent was assigned to Scott in March 1988, before grant; the European patent stayed with Lennon with a license to Scott recorded. The card no longer says he only licensed it.
 - 2027-01-01: Fox cam thru-axle card: US 10,611,426 has 236 days of patent term adjustment and runs to January 2030, not 2029.
 - 2027-01-01: GT RTS/LTS suspension card: US 5,901,974 and US 6,056,307 lapsed for unpaid fees in May 2011 and May 2012; the text no longer says the parent lasted to its full term.
+- 2027-01-01: Card fixes: Yeti Switch Infinity now lists EP 2,782,820 and expires 2032; the Park Tool clamp is a lever and toggle link, not a cam; the Rocky Mountain 6,843,494 card describes chainstay growth, not shock leverage; CushCore foam volume, Knolly US 11,312,447 term, Wolf Tooth lapses, ODI owner at grant and AMP fork owner corrected.
